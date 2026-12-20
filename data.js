@@ -50,15 +50,15 @@ window.TEAFaiData = (function () {
 
   /* 계열 이름은 일본어를 따로 적어 둡니다(차별 설명은 영어로 내려갑니다) */
   var JA_GROUP_LINES = {
-    green: "摘んだあと24時間でほぼすべてが決まる、時間との勝負。",
-    white: "萎凋して乾かす、それだけ。だから葉の質がそのまま出る。",
-    yellow: "悶黄というひと工程が生むやわらかな甘み。六大茶類で最も希少。",
-    oolong: "狙ったところで正確に止める半発酵の芸術。",
-    black: "完全発酵。赤い水色とミルクに負けない力はここから生まれる。",
-    dark: "時間が保存期間ではなく材料になるお茶。",
-    blend: "産地の異なる葉を混ぜたり香りを付けたりして、一つの完成した味に仕上げるお茶。",
-    everyday: "穀物・根・実を炒るか乾かして淹れる一杯と、花や葉をそのまま淹れるハーブティー。カフェインなしで一日のそばに。",
-    etc: "どのグループにもきれいに収まらないお茶を集めました。",
+    green: "緑茶 — 摘んだあと24時間でほぼすべてが決まる、時間との勝負です。",
+    white: "萎凋して乾かす白茶 — それだけだから葉の質がそのまま出ます。",
+    yellow: "悶黄というひと工程が生むやわらかな甘みの黄茶 — 六大茶類で最も希少です。",
+    oolong: "烏龍茶 — 狙ったところで正確に止める半発酵の芸術です。",
+    black: "完全発酵の紅茶 — 赤い水色とミルクに負けない力はここから生まれます。",
+    dark: "黒茶・プーアル茶 — 時間が保存期間ではなく材料になるお茶です。",
+    blend: "着香茶・ブレンド茶 — 産地の異なる葉を混ぜたり香りを付けたりして、一つの完成した味に仕上げるお茶です。",
+    everyday: "代用茶・ハーブティー — 穀物・根・実を炒るか乾かして淹れる一杯と、花や葉をそのまま淹れるハーブティーで、カフェインなしで一日のそばに。",
+    etc: "その他のお茶 — どのグループにもきれいに収まらないお茶を集めました。",
   };
 
   var JA_GROUPS = {
@@ -91,7 +91,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "녹차",
-        oneLine: "딴 뒤 24시간 안에 모든 것이 결정되는, 시간과의 싸움.",
+        oneLine: "녹차 — 딴 뒤 24시간 안에 모든 것이 결정되는, 시간과의 싸움입니다.",
         oxidation: "0%",
         ratioNote: "150ml에 2~3g — 티스푼 한 스푼 남짓",
         rounds: "3~4회",
@@ -199,7 +199,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 8,
       ko: {
         name: "백차",
-        oneLine: "위조하고 말린다. 그게 전부라서 잎의 품질이 그대로 드러난다.",
+        oneLine: "위조하고 말린다 — 그게 전부라서 잎의 품질이 그대로 드러난다.",
         oxidation: "5~10%",
         ratioNote: "은침은 3g, 수미처럼 잎이 두꺼우면 4g",
         rounds: "4~5회",
@@ -239,7 +239,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "白茶",
-        oneLine: "萎凋后晒干，如此而已，所以叶子的品质一览无遗。",
+        oneLine: "萎凋后晒干，如此而已——所以叶子的品质一览无遗。",
         oxidation: "5~10%",
         ratioNote: "银针3克，寿眉这种叶厚的则用4克",
         rounds: "4~5泡",
@@ -258,7 +258,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "白茶",
-        oneLine: "萎凋後晒乾，如此而已，所以葉子的品質一覽無遺。",
+        oneLine: "萎凋後晒乾，如此而已——所以葉子的品質一覽無遺。",
         oxidation: "5~10%",
         ratioNote: "銀針3公克，壽眉這種葉厚的則用4公克",
         rounds: "4~5泡",
@@ -277,7 +277,7 @@ window.TEAFaiData = (function () {
       },
       yue: {
         "name": "白茶",
-        "oneLine": "萎凋之後曬乾，就係咁多，所以葉嘅質素一睇就知。",
+        "oneLine": "萎凋之後曬乾，就係咁多——所以葉嘅質素一睇就知。",
         "oxidation": "5~10%",
         "ratioNote": "銀針3克，壽眉呢類葉厚嘅就用4克",
         "rounds": "4~5泡",
@@ -404,7 +404,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 45,
       ko: {
         name: "우롱차",
-        oneLine: "원하는 지점에서 정확히 멈추는 반발효의 예술.",
+        oneLine: "우롱차 — 원하는 지점에서 정확히 멈추는 반발효의 예술입니다.",
         oxidation: "15~70%",
         ratioNote: "개완 5~7g에 110ml, 서양식 찻잔 5g에 300ml",
         rounds: "7~10회",
@@ -423,7 +423,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Oolong tea",
-        oneLine: "The art of semi-oxidation: stopping at exactly the point you want.",
+        oneLine: "The art of semi-oxidation — stopping at exactly the point you want.",
         oxidation: "15–70%",
         ratioNote: "5–7 g to 110 ml in a gaiwan; 5 g to 300 ml in a Western cup",
         rounds: "7–10 infusions",
@@ -510,7 +510,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 90,
       ko: {
         name: "홍차",
-        oneLine: "완전 산화. 붉은색과 우유를 견디는 힘이 여기서 나온다.",
+        oneLine: "완전 산화 — 붉은색과 우유를 견디는 힘이 여기서 나온다.",
         oxidation: "80~95%",
         ratioNote: "우유를 넣을 차는 5g에 200ml로 더 진하게",
         rounds: "1~2회",
@@ -528,7 +528,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Black tea",
-        oneLine: "Fully oxidised. The red colour and the strength to carry milk come from here.",
+        oneLine: "Fully oxidised — The red colour and the strength to carry milk come from here.",
         oxidation: "80–95%",
         ratioNote: "For milk tea, use 5 g to 200 ml for a stronger cup",
         rounds: "1–2 infusions",
@@ -548,7 +548,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "红茶",
-        oneLine: "完全发酵。红色的汤色与承受牛奶的力量都在这里。",
+        oneLine: "完全发酵——红色的汤色与承受牛奶的力量都在这里。",
         oxidation: "80~95%",
         ratioNote: "要加奶的茶用5克配200毫升，泡得更浓一些",
         rounds: "1~2泡",
@@ -565,7 +565,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "紅茶",
-        oneLine: "完全發酵。紅色的湯色與承受牛奶的力量都在這裡。",
+        oneLine: "完全發酵——紅色的湯色與承受牛奶的力量都在這裡。",
         oxidation: "80~95%",
         ratioNote: "要加奶的茶用5公克配200毫升，泡得更濃一些",
         rounds: "1~2泡",
@@ -582,7 +582,7 @@ window.TEAFaiData = (function () {
       },
       yue: {
         "name": "紅茶",
-        "oneLine": "完全發酵。紅色嘅湯色同頂得住奶嘅力量都喺呢度。",
+        "oneLine": "完全發酵——紅色嘅湯色同頂得住奶嘅力量都喺呢度。",
         "oxidation": "80~95%",
         "ratioNote": "要加奶嘅茶用5克配200毫升，沖濃啲",
         "rounds": "1~2泡",
@@ -612,7 +612,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 100,
       ko: {
         name: "흑차 · 보이차",
-        oneLine: "시간이 보관 기간이 아니라 재료가 되는 차.",
+        oneLine: "흑차 · 보이차 — 시간이 보관 기간이 아니라 재료가 되는 차입니다.",
         oxidation: "후발효",
         ratioNote: "개완·자사호 5g에 100ml, 세차 1~2회",
         rounds: "8회 이상",
@@ -630,7 +630,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Dark tea · Pu-erh",
-        oneLine: "Time is not a shelf life here; it is an ingredient.",
+        oneLine: "Time is not a shelf life here — it is an ingredient.",
         oxidation: "Post-fermented",
         ratioNote: "5 g to 100 ml in a gaiwan or Yixing pot; rinse once or twice",
         rounds: "8 or more infusions",
@@ -650,7 +650,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "黑茶 · 普洱茶",
-        oneLine: "在这里，时间不是保质期而是原料。",
+        oneLine: "在这里——时间不是保质期而是原料。",
         oxidation: "后发酵",
         ratioNote: "盖碗或紫砂壶5克配100毫升，洗茶1~2次",
         rounds: "8泡以上",
@@ -667,7 +667,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "黑茶 · 普洱茶",
-        oneLine: "在這裡，時間不是保存期限而是原料。",
+        oneLine: "在這裡——時間不是保存期限而是原料。",
         oxidation: "後發酵",
         ratioNote: "蓋碗或紫砂壺5公克配100毫升，洗茶1~2次",
         rounds: "8泡以上",
@@ -684,7 +684,7 @@ window.TEAFaiData = (function () {
       },
       yue: {
         "name": "黑茶 · 普洱",
-        "oneLine": "喺呢度，時間唔係保存期限，而係原料。",
+        "oneLine": "喺呢度，時間唔係保存期限——而係原料。",
         "oxidation": "後發酵",
         "ratioNote": "蓋碗或者紫砂壺5克配100毫升，洗茶1~2次",
         "rounds": "8泡以上",
@@ -714,7 +714,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 85,
       ko: {
           name: "가향차 · 블렌딩차",
-          oneLine: "여러 산지의 잎을 섞거나 향을 입혀, 하나의 완성된 맛으로 만드는 차.",
+          oneLine: "가향차 · 블렌딩차 — 여러 산지의 잎을 섞거나 향을 입혀, 하나의 완성된 맛으로 만드는 차입니다.",
           oxidation: "베이스 차에 따라 다름",
           ratioNote: "200ml에 2~3g — 티백 하나 분량",
           rounds: "1~2회",
@@ -744,7 +744,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
           name: "窨制茶 · 拼配茶",
-          oneLine: "把不同产地的叶片拼配，或加以熏香，做成一种完整风味的茶。",
+          oneLine: "把不同产地的叶片拼配——或加以熏香，做成一种完整风味的茶。",
           oxidation: "视基底而定",
           ratioNote: "200毫升配2~3克——约一个茶包",
           rounds: "1~2泡",
@@ -759,7 +759,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
           name: "窨製茶 · 拼配茶",
-          oneLine: "把不同產地的葉片拼配，或加以薰香，做成一種完整風味的茶。",
+          oneLine: "把不同產地的葉片拼配——或加以薰香，做成一種完整風味的茶。",
           oxidation: "視基底而定",
           ratioNote: "200毫升配2~3克——約一個茶包",
           rounds: "1~2泡",
@@ -894,7 +894,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "기타",
-        oneLine: "어느 그룹에도 딱 맞지 않는 차를 모았습니다. 카페인이 있는 마테처럼 분류의 경계에 선 차들이 여기 있습니다.",
+        oneLine: "어느 그룹에도 딱 맞지 않는 차를 모았습니다 — 카페인이 있는 마테처럼 분류의 경계에 선 차들이 여기 있습니다.",
         oxidation: "차마다 다름",
         ratioNote: "차마다 다릅니다",
         rounds: "차마다 다릅니다",
@@ -954,7 +954,7 @@ window.TEAFaiData = (function () {
       },
       ja: {
         name: "その他",
-        oneLine: "どのグループにもきれいに収まらないお茶。カフェインのあるマテのように、分類の境目にあるお茶を集めました。",
+        oneLine: "どのグループにもきれいに収まらないお茶——カフェインのあるマテのように、分類の境目にあるお茶を集めました。",
         oxidation: "お茶ごとに異なる",
         ratioNote: "お茶ごとに異なります",
         rounds: "お茶ごとに異なります",
@@ -1010,7 +1010,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "서호용정",
-        oneLine: "중국 십대명차의 으뜸으로 꼽히는 서호의 덖음 녹차입니다. 납작하게 덖은 잎에서 덖은 콩·밤의 고소함과 맑은 단맛이 피어납니다.",
+        oneLine: "중국 십대명차의 으뜸으로 꼽히는 서호의 덖음 녹차 — 납작하게 덖은 잎에서 덖은 콩·밤의 고소함과 맑은 단맛이 피어납니다.",
         oxidation: "0%",
         ratioNote: "150ml에 3g, 유리잔이면 물을 먼저",
         rounds: "3~4회",
@@ -1097,7 +1097,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "벽라춘 (동정)",
-        oneLine: "동정산 이른 봄 싹으로 만든, 솜털과 맑은 꽃·과일 향이 특징인 가늘게 말린 녹차입니다.",
+        oneLine: "동정산 이른 봄 싹으로 만든 가늘게 말린 녹차 — 솜털과 맑은 꽃·과일 향이 특징입니다.",
         oxidation: "0%",
         ratioNote: "150ml에 3g, 낮은 온도가 핵심",
         rounds: "3~4회",
@@ -1110,7 +1110,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Biluochun",
-        oneLine: "A slender rolled green tea from early-spring Dongting Mountain buds, noted for downy shoots and clear floral-fruity aroma.",
+        oneLine: "A slender rolled green tea from early-spring Dongting Mountain buds — noted for downy shoots and clear floral-fruity aroma.",
         oxidation: "0%",
         ratioNote: "3 g to 150 ml; low temperature is the whole trick",
         rounds: "3–4 infusions",
@@ -1123,7 +1123,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "碧螺春",
-        oneLine: "以洞庭山早春嫩芽制成，条索细卷、白毫显露，花果清香为其特点。",
+        oneLine: "以洞庭山早春嫩芽制成——条索细卷、白毫显露，花果清香为其特点。",
         oxidation: "0%",
         ratioNote: "150毫升配3克，低温是关键",
         rounds: "3~4泡",
@@ -1136,7 +1136,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "碧螺春",
-        oneLine: "以洞庭山早春嫩芽製成，條索細捲、白毫顯露，花果清香為其特點。",
+        oneLine: "以洞庭山早春嫩芽製成——條索細捲、白毫顯露，花果清香為其特點。",
         oxidation: "0%",
         ratioNote: "150毫升配3公克，低溫是關鍵",
         rounds: "3~4泡",
@@ -1447,7 +1447,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 0,
       ko: {
         name: "말차",
-        oneLine: "차광 재배한 덴차를 곱게 갈아 물에 풀어 마시는, 짙은 녹색과 감칠맛의 가루차입니다.",
+        oneLine: "차광 재배한 덴차를 곱게 갈아 물에 풀어 마시는 가루차 — 짙은 녹색과 감칠맛이 특징입니다.",
         oxidation: "0%",
         ratioNote: "우스차 2g에 60ml, 고이차는 4g에 60ml",
         rounds: "1회",
@@ -1460,7 +1460,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Matcha",
-        oneLine: "Finely milled shade-grown tencha whisked into water, deep green with pronounced savoury taste.",
+        oneLine: "Finely milled shade-grown tencha whisked into water — deep green with pronounced savoury taste.",
         oxidation: "0%",
         ratioNote: "2 g to 60 ml for usucha; 4 g to 60 ml for koicha",
         rounds: "One bowl",
@@ -1473,7 +1473,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "抹茶",
-        oneLine: "遮阴栽培的碾茶细磨成粉，调水饮用，色泽深绿、鲜味突出。",
+        oneLine: "遮阴栽培的碾茶细磨成粉——调水饮用，色泽深绿、鲜味突出。",
         oxidation: "0%",
         ratioNote: "薄茶2克配60毫升，浓茶4克配60毫升",
         rounds: "1碗",
@@ -1486,7 +1486,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "抹茶",
-        oneLine: "遮陰栽培的碾茶細磨成粉，調水飲用，色澤深綠、鮮味突出。",
+        oneLine: "遮陰栽培的碾茶細磨成粉——調水飲用，色澤深綠、鮮味突出。",
         oxidation: "0%",
         ratioNote: "薄茶2公克配70毫升，濃茶4公克配70毫升",
         rounds: "1碗",
@@ -1623,7 +1623,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 5,
       ko: {
         name: "백호은침",
-        oneLine: "복정·정화의 굵은 싹만 골라 위조·건조한, 은빛 솜털과 맑은 단맛의 백차입니다.",
+        oneLine: "복정·정화의 굵은 싹만 골라 위조·건조한 백차 — 은빛 솜털과 맑은 단맛이 특징입니다.",
         oxidation: "5%",
         ratioNote: "200ml에 3g",
         rounds: "4~5회",
@@ -1636,7 +1636,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Silver Needle",
-        oneLine: "Bud-only white tea from Fuding and Zhenghe, withered and dried, silvery-downy with clear sweetness.",
+        oneLine: "Bud-only white tea from Fuding and Zhenghe — withered and dried, silvery-downy with clear sweetness.",
         oxidation: "5%",
         ratioNote: "3 g to 200 ml",
         rounds: "4–5 infusions",
@@ -1649,7 +1649,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "白毫银针",
-        oneLine: "福鼎、政和肥壮芽头经萎凋干燥而成，银毫显露，甘甜清雅。",
+        oneLine: "福鼎、政和肥壮芽头经萎凋干燥而成——银毫显露，甘甜清雅。",
         oxidation: "5%",
         ratioNote: "200毫升配3克",
         rounds: "4~5泡",
@@ -1662,7 +1662,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "白毫銀針",
-        oneLine: "福鼎、政和肥壯芽頭經萎凋乾燥而成，銀毫顯露，甘甜清雅。",
+        oneLine: "福鼎、政和肥壯芽頭經萎凋乾燥而成——銀毫顯露，甘甜清雅。",
         oxidation: "5%",
         ratioNote: "200毫升配3公克",
         rounds: "4~5泡",
@@ -1797,7 +1797,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 10,
       ko: {
         name: "수미",
-        oneLine: "잎 위주로 만드는 복건 백차의 등급으로, 건초와 대추의 단맛이 짙은 황색 수색에 담기며 오래 보관해 마시는 차입니다.",
+        oneLine: "잎 위주로 만드는 복건 백차의 등급 — 건초와 대추의 단맛이 짙은 황색 수색에 담기며 오래 보관해 마시는 차입니다.",
         oxidation: "10%",
         ratioNote: "200ml에 4g, 끓여 마실 때는 5g에 500ml",
         rounds: "4~5회",
@@ -1810,7 +1810,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Shou Mei",
-        oneLine: "The leaf-based grade of Fujian white tea: hay-and-date sweetness in a deep yellow liquor, made to be kept and aged.",
+        oneLine: "The leaf-based grade of Fujian white tea — hay-and-date sweetness in a deep yellow liquor, made to be kept and aged.",
         oxidation: "10%",
         ratioNote: "4 g to 200 ml; 5 g to 500 ml when simmering",
         rounds: "4–5 infusions",
@@ -1823,7 +1823,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "寿眉",
-        oneLine: "福建白茶中以叶为主的等级，干草与红枣的甜盛在深黄汤色里，适合久放品饮。",
+        oneLine: "福建白茶中以叶为主的等级——干草与红枣的甜盛在深黄汤色里，适合久放品饮。",
         oxidation: "10%",
         ratioNote: "200毫升配4克，煮饮则5克配500毫升",
         rounds: "4~5泡",
@@ -1836,7 +1836,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "壽眉",
-        oneLine: "福建白茶中以葉為主的等級，乾草與紅棗的甜盛在深黃湯色裡，適合久放品飲。",
+        oneLine: "福建白茶中以葉為主的等級——乾草與紅棗的甜盛在深黃湯色裡，適合久放品飲。",
         oxidation: "10%",
         ratioNote: "200毫升配4公克，煮飲則5公克配500毫升",
         rounds: "4~5泡",
@@ -1885,7 +1885,7 @@ window.TEAFaiData = (function () {
       oxidationValue: 15,
       ko: {
         name: "노백차",
-        oneLine: "백차를 3년 이상 묵힌 복건의 숙성 백차입니다. 호박빛 수색에 대추·말린 과일·약재 향과 둥근 단맛이 겹칩니다.",
+        oneLine: "백차를 3년 이상 묵힌 복건의 숙성 백차 — 호박빛 수색에 대추·말린 과일·약재 향과 둥근 단맛이 겹칩니다.",
         oxidation: "15%",
         ratioNote: "200ml에 5g, 끓여 마시면 5g에 500ml",
         rounds: "5회 이상",
@@ -1898,7 +1898,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Aged White",
-        oneLine: "Fujian white tea aged three years or more, with an amber liquor of jujube, dried fruit and herbs over rounded sweetness.",
+        oneLine: "Fujian white tea aged three years or more — with an amber liquor of jujube, dried fruit and herbs over rounded sweetness.",
         oxidation: "15%",
         ratioNote: "5 g to 200 ml; 5 g to 500 ml when simmering",
         rounds: "5 or more infusions",
@@ -1911,7 +1911,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "老白茶",
-        oneLine: "福建白茶陈放三年以上者，汤色琥珀，红枣、干果与药材香叠加，甜味圆润。",
+        oneLine: "福建白茶陈放三年以上者，汤色琥珀——红枣、干果与药材香叠加，甜味圆润。",
         oxidation: "15%",
         ratioNote: "200毫升配5克，煮饮则5克配500毫升",
         rounds: "5泡以上",
@@ -1924,7 +1924,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "老白茶",
-        oneLine: "福建白茶陳放三年以上者，湯色琥珀，紅棗、乾果與藥材香疊加，甜味圓潤。",
+        oneLine: "福建白茶陳放三年以上者，湯色琥珀——紅棗、乾果與藥材香疊加，甜味圓潤。",
         oxidation: "15%",
         ratioNote: "200毫升配5公克，煮飲則5公克配500毫升",
         rounds: "5泡以上",
@@ -1971,7 +1971,7 @@ window.TEAFaiData = (function () {
       },
       ko: {
         name: "공미",
-        oneLine: "채차 군체종의 어린 싹과 잎으로 만든 복건 백차로, 건초와 꽃향 뒤에 대추 같은 단맛이 이어집니다.",
+        oneLine: "채차 군체종의 어린 싹과 잎으로 만든 복건 백차 — 건초와 꽃향 뒤에 대추 같은 단맛이 이어집니다.",
         oxidation: "10%",
         ratioNote: "200ml에 4g",
         rounds: "4~5회",
@@ -1984,7 +1984,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Gong Mei",
-        oneLine: "A Fujian white tea from tender shoots of cai cha seedling bushes, with hay and florals followed by date-like sweetness.",
+        oneLine: "A Fujian white tea from tender shoots of cai cha seedling bushes — with hay and florals followed by date-like sweetness.",
         oxidation: "10%",
         ratioNote: "4 g to 200 ml",
         rounds: "4–5 infusions",
@@ -1997,7 +1997,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "贡眉",
-        oneLine: "以菜茶群体种嫩梢制成的福建白茶，干草与花香之后是枣般的甜味。",
+        oneLine: "以菜茶群体种嫩梢制成的福建白茶——干草与花香之后是枣般的甜味。",
         oxidation: "10%",
         ratioNote: "200毫升配4克",
         rounds: "4~5泡",
@@ -2010,7 +2010,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "貢眉",
-        oneLine: "以菜茶群體種嫩梢製成的福建白茶，乾草與花香之後是棗般的甜味。",
+        oneLine: "以菜茶群體種嫩梢製成的福建白茶——乾草與花香之後是棗般的甜味。",
         oxidation: "10%",
         ratioNote: "200毫升配4公克",
         rounds: "4~5泡",
@@ -2264,7 +2264,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "여산운무",
-        "강서성 여산의 안개 산지에서 나는 덖음 녹차로, 솜털 많은 잎과 맑은 수색, 감칠맛이 특징입니다.",
+        "강서성 여산의 안개 산지에서 나는 덖음 녹차 — 솜털 많은 잎과 맑은 수색, 감칠맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -2279,7 +2279,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lushan Yunwu",
-        "Pan-fired green tea from the mist region of Mount Lu in Jiangxi, marked by downy leaf, a clear liquor and umami.",
+        "Pan-fired green tea from the mist region of Mount Lu in Jiangxi — marked by downy leaf, a clear liquor and umami.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -2294,7 +2294,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "庐山云雾",
-        "江西庐山雾区的炒青绿茶，以多毫叶子、清澈汤色与鲜味为特征。",
+        "江西庐山雾区的炒青绿茶——以多毫叶子、清澈汤色与鲜味为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -2309,7 +2309,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "廬山雲霧",
-        "江西廬山霧區的炒青綠茶，以多毫葉子、清澈湯色與鮮味為特徵。",
+        "江西廬山霧區的炒青綠茶——以多毫葉子、清澈湯色與鮮味為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -2416,7 +2416,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "겐마이차",
-        "덖은 쌀과 일본 녹차를 섞은 블렌딩차로, 누룽지 같은 고소함 아래 풀 향이 깔립니다.",
+        "덖은 쌀과 일본 녹차를 섞은 블렌딩차 — 누룽지 같은 고소함 아래 풀 향이 깔립니다.",
         "0%",
         "130ml에 3g (현미 포함)",
         "2~3회",
@@ -2431,7 +2431,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Genmaicha",
-        "A Japanese blend of green tea and roasted rice, with scorched-rice toastiness over a grassy green base.",
+        "A Japanese blend of green tea and roasted rice — with scorched-rice toastiness over a grassy green base.",
         "0%",
         "3 g to 130 ml (rice included)",
         "2–3 infusions",
@@ -2446,7 +2446,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "玄米茶",
-        "日本绿茶与炒米的拼配茶，锅巴般的炒香之下衬着青草香。",
+        "日本绿茶与炒米的拼配茶——锅巴般的炒香之下衬着青草香。",
         "0%",
         "130毫升配3克（含玄米）",
         "2~3泡",
@@ -2461,7 +2461,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "玄米茶",
-        "日本綠茶與炒米的拼配茶，鍋巴般的炒香之下襯著青草香。",
+        "日本綠茶與炒米的拼配茶——鍋巴般的炒香之下襯著青草香。",
         "0%",
         "200毫升配3公克（含玄米）",
         "2~3泡",
@@ -2566,7 +2566,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "세작",
-        "곡우 뒤 채엽한 잎으로 만드는 한국 녹차 등급으로, 우전보다 진한 풀 향과 고소함이 특징입니다.",
+        "곡우 뒤 채엽한 잎으로 만드는 한국 녹차 등급 — 우전보다 진한 풀 향과 고소함이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3회",
@@ -2581,7 +2581,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Sejak",
-        "A Korean green-tea grade made from leaf plucked after Gogu, with stronger grass and toast than ujeon.",
+        "A Korean green-tea grade made from leaf plucked after Gogu — with stronger grass and toast than ujeon.",
         "0%",
         "3 g to 150 ml",
         "3 infusions",
@@ -2596,7 +2596,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "细雀",
-        "以谷雨后采摘的叶制成的韩国绿茶等级，青草香与焙香比雨前更浓。",
+        "以谷雨后采摘的叶制成的韩国绿茶等级——青草香与焙香比雨前更浓。",
         "0%",
         "150毫升配3克",
         "3泡",
@@ -2611,7 +2611,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "細雀",
-        "以穀雨後採摘的葉製成的韓國綠茶等級，青草香與焙香比雨前更濃。",
+        "以穀雨後採摘的葉製成的韓國綠茶等級——青草香與焙香比雨前更濃。",
         "0%",
         "150毫升配3公克",
         "3泡",
@@ -2639,7 +2639,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "중작",
-        "5월에 딴 1심3엽으로 만드는 한국 녹차 등급으로, 구수한 덖음 향과 또렷한 떫음이 함께 옵니다.",
+        "5월에 딴 1심3엽으로 만드는 한국 녹차 등급 — 구수한 덖음 향과 또렷한 떫음이 함께 옵니다.",
         "0%",
         "150ml에 3g",
         "3회",
@@ -2654,7 +2654,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jungjak",
-        "A Korean green-tea grade made from one bud and three leaves picked in May, with toasted aroma and clear astringency together.",
+        "A Korean green-tea grade made from one bud and three leaves picked in May — with toasted aroma and clear astringency together.",
         "0%",
         "3 g to 150 ml",
         "3 infusions",
@@ -2669,7 +2669,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "中雀",
-        "用5月采摘的一芽三叶制作的韩国绿茶等级，焙香与清晰的涩感并存。",
+        "用5月采摘的一芽三叶制作的韩国绿茶等级——焙香与清晰的涩感并存。",
         "0%",
         "150毫升配3克",
         "3泡",
@@ -2684,7 +2684,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "中雀",
-        "用5月採摘的一芽三葉製作的韓國綠茶等級，焙香與清晰的澀感並存。",
+        "用5月採摘的一芽三葉製作的韓國綠茶等級——焙香與清晰的澀感並存。",
         "0%",
         "150毫升配3公克",
         "3泡",
@@ -2712,7 +2712,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "대작",
-        "초여름의 굵은 잎으로 만드는 한국 녹차의 마지막 채엽 등급으로, 구수함과 또렷한 떫음이 특징입니다.",
+        "초여름의 굵은 잎으로 만드는 한국 녹차의 마지막 채엽 등급 — 구수함과 또렷한 떫음이 특징입니다.",
         "0%",
         "150ml에 3g, 끓여 마셔도",
         "2~3회",
@@ -2727,7 +2727,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Daejak",
-        "The last Korean green-tea picking grade, made from coarse early-summer leaf, marked by toast and clear astringency.",
+        "The last Korean green-tea picking grade — made from coarse early-summer leaf, marked by toast and clear astringency.",
         "0%",
         "3 g to 150 ml; good simmered",
         "2–3 infusions",
@@ -2742,7 +2742,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "大雀",
-        "用初夏粗叶制作的韩国绿茶最后采摘等级，以焙香与清晰涩感为特征。",
+        "用初夏粗叶制作的韩国绿茶最后采摘等级——以焙香与清晰涩感为特征。",
         "0%",
         "150毫升配3克，也可煮",
         "2~3泡",
@@ -2757,7 +2757,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "大雀",
-        "用初夏粗葉製作的韓國綠茶最後採摘等級，以焙香與清晰澀感為特徵。",
+        "用初夏粗葉製作的韓國綠茶最後採摘等級——以焙香與清晰澀感為特徵。",
         "0%",
         "150毫升配3公克，也可煮",
         "2~3泡",
@@ -2788,7 +2788,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "죽로",
-        "대나무 이슬이라는 이름을 지닌 하동 야생형 차밭의 솥덖음 녹차로, 꽃 향과 감칠맛이 부드럽게 이어집니다.",
+        "대나무 이슬이라는 이름을 지닌 하동 야생형 차밭의 솥덖음 녹차 — 꽃 향과 감칠맛이 부드럽게 이어집니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -2803,7 +2803,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jukro",
-        "A cauldron-fired green tea from Hadong's wild-style gardens, bearing the name 'bamboo dew', with floral aroma and soft umami.",
+        "A cauldron-fired green tea from Hadong's wild-style gardens — bearing the name 'bamboo dew', with floral aroma and soft umami.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -2818,7 +2818,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "竹露",
-        "源自河东野生型茶园的锅炒绿茶，名为“竹露”，花香与鲜味柔和延续。",
+        "源自河东野生型茶园的锅炒绿茶——名为“竹露”，花香与鲜味柔和延续。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -2833,7 +2833,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "竹露",
-        "源自河東野生型茶園的鍋炒綠茶，名為「竹露」，花香與鮮味柔和延續。",
+        "源自河東野生型茶園的鍋炒綠茶——名為「竹露」，花香與鮮味柔和延續。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -2863,7 +2863,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "군산은침",
-        "동정호 군산도의 싹만으로 만드는 황차로, 종이에 싸 익힌 황금빛 싹이 맑은 행황 수색과 순한 단맛을 냅니다.",
+        "동정호 군산도의 싹만으로 만드는 황차 — 종이에 싸 익힌 황금빛 싹이 맑은 행황 수색과 순한 단맛을 냅니다.",
         "10%",
         "150ml에 3g",
         "3회",
@@ -2878,7 +2878,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Junshan Yinzhen",
-        "A bud-only yellow tea from Junshan Island in Dongting Lake: paper-yellowed golden buds giving a clear apricot liquor and smooth sweetness.",
+        "A bud-only yellow tea from Junshan Island in Dongting Lake — paper-yellowed golden buds giving a clear apricot liquor and smooth sweetness.",
         "10%",
         "3 g to 150 ml",
         "3 infusions",
@@ -2893,7 +2893,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "君山银针",
-        "洞庭湖君山岛纯芽制成的黄茶，纸包闷黄的金黄芽头带来杏黄汤色与甘醇滋味。",
+        "洞庭湖君山岛纯芽制成的黄茶——纸包闷黄的金黄芽头带来杏黄汤色与甘醇滋味。",
         "10%",
         "150毫升配3克",
         "3泡",
@@ -2908,7 +2908,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "君山銀針",
-        "洞庭湖君山島純芽製成的黃茶，紙包悶黃的金黃芽頭帶來杏黃湯色與甘醇滋味。",
+        "洞庭湖君山島純芽製成的黃茶——紙包悶黃的金黃芽頭帶來杏黃湯色與甘醇滋味。",
         "10%",
         "150毫升配3公克",
         "3泡",
@@ -2937,7 +2937,7 @@ window.TEAFaiData = (function () {
       ox: 15,
       ko: [
         "몽정황아",
-        "사천 몽정산의 싹 황차입니다. 종이에 싸서 익힌 싹에서 옥수수·버터 향과 부드러운 감칠맛이 납니다.",
+        "사천 몽정산의 싹 황차 — 종이에 싸서 익힌 싹에서 옥수수·버터 향과 부드러운 감칠맛이 납니다.",
         "15%",
         "150ml에 3g",
         "3회",
@@ -2952,7 +2952,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Mengding Huangya",
-        "A bud yellow tea from Mount Mengding in Sichuan; paper-wrapped, yellowed buds give sweet corn and butter with soft umami.",
+        "A bud yellow tea from Mount Mengding in Sichuan — paper-wrapped, yellowed buds give sweet corn and butter with soft umami.",
         "15%",
         "3 g to 150 ml",
         "3 infusions",
@@ -2967,7 +2967,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "蒙顶黄芽",
-        "四川蒙顶山的芽形黄茶，纸包闷黄的芽头带来玉米、黄油香与柔和鲜味。",
+        "四川蒙顶山的芽形黄茶——纸包闷黄的芽头带来玉米、黄油香与柔和鲜味。",
         "15%",
         "150毫升配3克",
         "3泡",
@@ -2982,7 +2982,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "蒙頂黃芽",
-        "四川蒙頂山的芽形黃茶，紙包悶黃的芽頭帶來玉米、奶油香與柔和鮮味。",
+        "四川蒙頂山的芽形黃茶——紙包悶黃的芽頭帶來玉米、奶油香與柔和鮮味。",
         "15%",
         "150毫升配3公克",
         "3泡",
@@ -3011,7 +3011,7 @@ window.TEAFaiData = (function () {
       ox: 15,
       ko: [
         "곽산황아",
-        "안휘 곽산의 황차입니다. 가볍게 익힌 잎에서 곡물 향과 감칠맛, 옅은 떫음이 맑은 황록빛 수색에 담깁니다.",
+        "안휘 곽산의 황차 — 가볍게 익힌 잎에서 곡물 향과 감칠맛, 옅은 떫음이 맑은 황록빛 수색에 담깁니다.",
         "15%",
         "150ml에 3g",
         "3회",
@@ -3026,7 +3026,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Huoshan Huangya",
-        "A yellow tea from Huoshan, Anhui; lightly yellowed leaf gives grain aroma and umami with faint astringency in a clear yellow-green liquor.",
+        "A yellow tea from Huoshan, Anhui — lightly yellowed leaf gives grain aroma and umami with faint astringency in a clear yellow-green liquor.",
         "15%",
         "3 g to 150 ml",
         "3 infusions",
@@ -3041,7 +3041,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "霍山黄芽",
-        "安徽霍山的黄茶，轻闷黄的叶片带谷物香与鲜味，尾端微涩，汤色黄绿清澈。",
+        "安徽霍山的黄茶，轻闷黄的叶片带谷物香与鲜味——尾端微涩，汤色黄绿清澈。",
         "15%",
         "150毫升配3克",
         "3泡",
@@ -3056,7 +3056,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "霍山黃芽",
-        "安徽霍山的黃茶，輕悶黃的葉片帶穀物香與鮮味，尾端微澀，湯色黃綠清澈。",
+        "安徽霍山的黃茶，輕悶黃的葉片帶穀物香與鮮味——尾端微澀，湯色黃綠清澈。",
         "15%",
         "150毫升配3公克",
         "3泡",
@@ -3087,7 +3087,7 @@ window.TEAFaiData = (function () {
       ox: 30,
       ko: [
         "철관음 (안계)",
-        "안계 철관음 품종으로 만든, 난초 같은 꽃향과 여러 번 우려도 이어지는 단맛의 우롱차입니다.",
+        "안계 철관음 품종으로 만든 우롱차 — 난초 같은 꽃향과 여러 번 우려도 이어지는 단맛이 특징입니다.",
         "30%",
         "개완 110ml에 7g",
         "7~8회",
@@ -3102,7 +3102,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Anxi Tieguanyin",
-        "Anxi Tieguanyin-cultivar oolong with orchid-like floral aroma and sweetness lasting through many infusions.",
+        "Anxi Tieguanyin-cultivar oolong — orchid-like floral aroma and sweetness lasting through many infusions.",
         "30%",
         "7 g to 110 ml in a gaiwan",
         "7–8 infusions",
@@ -3117,7 +3117,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安溪铁观音",
-        "安溪铁观音品种制成的乌龙茶，兰花香清雅，甘甜耐泡。",
+        "安溪铁观音品种制成的乌龙茶——兰花香清雅，甘甜耐泡。",
         "30%",
         "盖碗110毫升配7克",
         "7~8泡",
@@ -3132,7 +3132,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安溪鐵觀音",
-        "安溪鐵觀音品種製成的烏龍茶，蘭花香清雅，甘甜耐泡。",
+        "安溪鐵觀音品種製成的烏龍茶——蘭花香清雅，甘甜耐泡。",
         "30%",
         "蓋碗110毫升配7公克",
         "7~8泡",
@@ -3163,7 +3163,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "대홍포",
-        "무이산 암벽 미기후와 배화가 만드는 암운의 대표 우롱차입니다.",
+        "무이산의 대표 우롱차 — 암벽 미기후와 배화가 만드는 암운이 특징입니다.",
         "55%",
         "개완 110ml에 7g",
         "8~10회",
@@ -3178,7 +3178,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Da Hong Pao (Wuyi)",
-        "The emblematic Wuyi rock oolong, defined by cliff microclimate and roast",
+        "The emblematic Wuyi rock oolong — defined by cliff microclimate and roast",
         "55%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -3193,7 +3193,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "武夷大红袍",
-        "武夷崖壁微气候与焙火共同塑造岩韵的代表乌龙茶",
+        "代表性武夷乌龙茶——武夷崖壁微气候与焙火共同塑造岩韵",
         "55%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -3208,7 +3208,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "武夷大紅袍",
-        "武夷崖壁微氣候與焙火共同塑造岩韻的代表烏龍茶",
+        "代表性武夷烏龍茶——武夷崖壁微氣候與焙火共同塑造岩韻",
         "55%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -3238,7 +3238,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "봉황 단총",
-        "봉황산 고목을 한 그루씩 따로 만드는 우롱으로, 향형마다 치자·난초·꿀 향이 선명하고 회감이 남습니다.",
+        "봉황산 고목을 한 그루씩 따로 만드는 우롱 — 향형마다 치자·난초·꿀 향이 선명하고 회감이 남습니다.",
         "40%",
         "개완 110ml에 7g",
         "10회 이상",
@@ -3253,7 +3253,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Phoenix Dancong",
-        "An oolong made bush by bush from old Phoenix Mountain trees, each aroma type showing clear gardenia, orchid or honey notes with returning sweetness.",
+        "An oolong made bush by bush from old Phoenix Mountain trees — each aroma type showing clear gardenia, orchid or honey notes with returning sweetness.",
         "40%",
         "7 g to 110 ml in a gaiwan",
         "10 or more infusions",
@@ -3268,7 +3268,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "凤凰单丛",
-        "凤凰山古树逐株单独制作的乌龙，各香型栀子、兰花、蜜香分明，并带回甘。",
+        "凤凰山古树逐株单独制作的乌龙——各香型栀子、兰花、蜜香分明，并带回甘。",
         "40%",
         "盖碗110毫升配7克",
         "10泡以上",
@@ -3283,7 +3283,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "鳳凰單叢",
-        "鳳凰山古樹逐株單獨製作的烏龍，各香型梔子、蘭花、蜜香分明，並帶回甘。",
+        "鳳凰山古樹逐株單獨製作的烏龍——各香型梔子、蘭花、蜜香分明，並帶回甘。",
         "40%",
         "蓋碗110毫升配7公克",
         "10泡以上",
@@ -3312,7 +3312,7 @@ window.TEAFaiData = (function () {
       ox: 25,
       ko: [
         "동정 우롱",
-        "대만 녹곡 동정산의 중배화 우롱으로, 청심오룡의 난향과 덖은 곡물의 고소함이 부드러운 단맛과 균형을 이룹니다.",
+        "대만 녹곡 동정산의 중배화 우롱 — 청심오룡의 난향과 덖은 곡물의 고소함이 부드러운 단맛과 균형을 이룹니다.",
         "25%",
         "150ml에 6g",
         "6~8회",
@@ -3327,7 +3327,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dong Ding",
-        "The medium-roasted oolong of Dongding Mountain, Lugu, Taiwan: Qingxin orchid aroma and roasted-grain warmth balanced over soft sweetness.",
+        "The medium-roasted oolong of Dongding Mountain, Lugu, Taiwan — Qingxin orchid aroma and roasted-grain warmth balanced over soft sweetness.",
         "25%",
         "6 g to 150 ml",
         "6–8 infusions",
@@ -3342,7 +3342,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "冻顶乌龙",
-        "台湾鹿谷冻顶山的中焙乌龙，青心乌龙的兰花香与烤谷物香在柔和甜味上取得平衡。",
+        "台湾鹿谷冻顶山的中焙乌龙——青心乌龙的兰花香与烤谷物香在柔和甜味上取得平衡。",
         "25%",
         "150毫升配6克",
         "6~8泡",
@@ -3357,7 +3357,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "凍頂烏龍",
-        "台灣鹿谷凍頂山的中焙烏龍，青心烏龍的蘭花香與烤穀物香在柔和甜味上取得平衡。",
+        "台灣鹿谷凍頂山的中焙烏龍——青心烏龍的蘭花香與烤穀物香在柔和甜味上取得平衡。",
         "25%",
         "150毫升配6公克",
         "6~8泡",
@@ -3387,7 +3387,7 @@ window.TEAFaiData = (function () {
       ox: 20,
       ko: [
         "고산 우롱 (아리산)",
-        "자이현 대아리산 차구, 해발 1,000m 이상에서 나는 청향형 고산 우롱입니다. 난초 같은 꽃향과 맑고 긴 단맛, 적은 떫음이 특징입니다.",
+        "자이현 대아리산 차구, 해발 1,000m 이상에서 나는 청향형 고산 우롱 — 난초 같은 꽃향과 맑고 긴 단맛, 적은 떫음이 특징입니다.",
         "20%",
         "150ml에 6g",
         "6~8회",
@@ -3417,7 +3417,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "阿里山高山乌龙",
-        "产于嘉义大阿里山茶区、海拔1000米以上的清香型高山乌龙，兰花般花香、清澈绵长的甘甜与低涩为其特征。",
+        "产于嘉义大阿里山茶区、海拔1000米以上的清香型高山乌龙——兰花般花香、清澈绵长的甘甜与低涩为其特征。",
         "20%",
         "150毫升配6克",
         "6~8泡",
@@ -3432,7 +3432,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "阿里山高山烏龍",
-        "產於嘉義大阿里山茶區、海拔1000米以上的清香型高山烏龍，蘭花般花香、清澈綿長的甘甜與低澀為其特徵。",
+        "產於嘉義大阿里山茶區、海拔1000米以上的清香型高山烏龍——蘭花般花香、清澈綿長的甘甜與低澀為其特徵。",
         "20%",
         "150毫升配6公克",
         "6~8泡",
@@ -3462,7 +3462,7 @@ window.TEAFaiData = (function () {
       ox: 60,
       ko: [
         "동방미인",
-        "소록엽선이 문 잎의 꿀·과일 향을 살린 대만 백호우롱입니다.",
+        "대만 백호우롱 — 소록엽선이 문 잎의 꿀·과일 향을 살렸습니다.",
         "60%",
         "150ml에 6g",
         "5~6회",
@@ -3477,7 +3477,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Oriental Beauty",
-        "Taiwan Baihao oolong built on honeyed, fruity leafhopper-bitten shoots",
+        "Taiwan Baihao oolong built on honeyed — fruity leafhopper-bitten shoots",
         "60%",
         "6 g to 150 ml",
         "5–6 infusions",
@@ -3492,7 +3492,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "东方美人",
-        "以小绿叶蝉叮咬叶的蜜果香为特色的台湾白毫乌龙",
+        "台湾白毫乌龙——以小绿叶蝉叮咬叶的蜜果香为特色",
         "60%",
         "150毫升配6克",
         "5~6泡",
@@ -3507,7 +3507,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "東方美人",
-        "以小綠葉蟬叮咬葉的蜜果香為特色的臺灣白毫烏龍",
+        "臺灣白毫烏龍——以小綠葉蟬叮咬葉的蜜果香為特色",
         "60%",
         "150毫升配6公克",
         "5~6泡",
@@ -3556,7 +3556,7 @@ window.TEAFaiData = (function () {
       },
       ko: {
         name: "사계춘",
-        oneLine: "1985년 무자에서 선발된 대만 품종의 우롱입니다. 가볍게 산화한 잎에서 치자·재스민 꽃향과 가벼운 단맛이 납니다.",
+        oneLine: "1985년 무자에서 선발된 대만 품종의 우롱 — 가볍게 산화한 잎에서 치자·재스민 꽃향과 가벼운 단맛이 납니다.",
         oxidation: "15~20%",
         ratioNote: "150ml에 4g",
         rounds: "3~4회",
@@ -3569,7 +3569,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Si Ji Chun",
-        oneLine: "A Taiwanese oolong cultivar selected in Muzha in 1985; lightly oxidised leaf gives gardenia and jasmine florals with light sweetness.",
+        oneLine: "A Taiwanese oolong cultivar selected in Muzha in 1985 — lightly oxidised leaf gives gardenia and jasmine florals with light sweetness.",
         oxidation: "15–20%",
         ratioNote: "4 g to 150 ml",
         rounds: "3–4 infusions",
@@ -3582,7 +3582,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "四季春",
-        oneLine: "1985年在木栅选育的台湾乌龙品种，轻发酵叶片带栀子、茉莉花香与轻盈甜味。",
+        oneLine: "1985年在木栅选育的台湾乌龙品种——轻发酵叶片带栀子、茉莉花香与轻盈甜味。",
         oxidation: "15~20%",
         ratioNote: "150毫升配4克",
         rounds: "3~4泡",
@@ -3595,7 +3595,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "四季春",
-        oneLine: "1985年在木柵選育的台灣烏龍品種，輕發酵葉片帶梔子、茉莉花香與輕盈甜味。",
+        oneLine: "1985年在木柵選育的台灣烏龍品種——輕發酵葉片帶梔子、茉莉花香與輕盈甜味。",
         oxidation: "15~20%",
         ratioNote: "150毫升配4公克",
         rounds: "3~4泡",
@@ -3643,7 +3643,7 @@ window.TEAFaiData = (function () {
       },
       ko: {
         name: "금훤",
-        oneLine: "1981년 등록된 대만 12호 품종의 우롱입니다. 잎 자체에서 우유·크림 향과 꽃향이 나고 둥근 단맛이 남습니다.",
+        oneLine: "1981년 등록된 대만 12호 품종의 우롱 — 잎 자체에서 우유·크림 향과 꽃향이 나고 둥근 단맛이 남습니다.",
         oxidation: "15~20%",
         ratioNote: "150ml에 4g",
         rounds: "3~4회",
@@ -3656,7 +3656,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Jin Xuan",
-        oneLine: "Taiwan's TTES No. 12 oolong, registered in 1981; the leaf itself gives milk and cream with florals and rounded sweetness.",
+        oneLine: "Taiwan's TTES No. 12 oolong, registered in 1981 — the leaf itself gives milk and cream with florals and rounded sweetness.",
         oxidation: "15–20%",
         ratioNote: "4 g to 150 ml",
         rounds: "3–4 infusions",
@@ -3669,7 +3669,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "金萱乌龙",
-        oneLine: "1981年登记的台茶12号乌龙，叶片本身散发牛奶、奶油香与花香，甜味圆润。",
+        oneLine: "1981年登记的台茶12号乌龙——叶片本身散发牛奶、奶油香与花香，甜味圆润。",
         oxidation: "15~20%",
         ratioNote: "150毫升配4克",
         rounds: "3~4泡",
@@ -3682,7 +3682,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "金萱烏龍",
-        oneLine: "1981年登記的台茶12號烏龍，葉片本身散發牛奶、奶油香與花香，甜味圓潤。",
+        oneLine: "1981年登記的台茶12號烏龍——葉片本身散發牛奶、奶油香與花香，甜味圓潤。",
         oxidation: "15~20%",
         ratioNote: "150毫升配4公克",
         rounds: "3~4泡",
@@ -3730,7 +3730,7 @@ window.TEAFaiData = (function () {
       },
       ko: {
         name: "포종 (문산)",
-        oneLine: "산화 8~12%의 조형 청차로, 난초·치자를 닮은 꽃향과 맑은 단맛이 특징입니다.",
+        oneLine: "산화 8~12%의 조형 청차 — 난초·치자를 닮은 꽃향과 맑은 단맛이 특징입니다.",
         oxidation: "8~12%",
         ratioNote: "150ml에 3g",
         rounds: "3회",
@@ -3743,7 +3743,7 @@ window.TEAFaiData = (function () {
       },
       en: {
         name: "Wen Shan Pouchong",
-        oneLine: "A strip-style oolong oxidised only 8–12 per cent, with orchid- and gardenia-like florals over clear sweetness.",
+        oneLine: "A strip-style oolong oxidised only 8–12 per cent — with orchid- and gardenia-like florals over clear sweetness.",
         oxidation: "8–12%",
         ratioNote: "3 g to 150 ml",
         rounds: "3 infusions",
@@ -3756,7 +3756,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
         name: "文山包种茶",
-        oneLine: "氧化8~12%的条形青茶，以兰花、栀子般的花香与清甜为特征。",
+        oneLine: "氧化8~12%的条形青茶——以兰花、栀子般的花香与清甜为特征。",
         oxidation: "8~12%",
         ratioNote: "150毫升配3克",
         rounds: "3泡",
@@ -3769,7 +3769,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
         name: "文山包種茶",
-        oneLine: "氧化8~12%的條形青茶，以蘭花、梔子般的花香與清甜為特徵。",
+        oneLine: "氧化8~12%的條形青茶——以蘭花、梔子般的花香與清甜為特徵。",
         oxidation: "8~12%",
         ratioNote: "150毫升配3公克",
         rounds: "3泡",
@@ -3839,7 +3839,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "포종 (청심)",
-    "oneLine": "청심오룡 품종을 가볍게 산화시켜 조형으로 만든 대만 포종차로, 난초·치자를 닮은 맑은 꽃향이 특징입니다.",
+    "oneLine": "청심오룡 품종을 가볍게 산화시켜 조형으로 만든 대만 포종차 — 난초·치자를 닮은 맑은 꽃향이 특징입니다.",
     "oxidation": "8~12%",
     "ratioNote": "150ml에 3g",
     "rounds": "3~4회",
@@ -3855,7 +3855,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Taiwanese baozhong made from the Qingxin Oolong cultivar, lightly oxidised and strip-rolled, with clear orchid- and gardenia-like florals.",
+    "oneLine": "Taiwanese baozhong made from the Qingxin Oolong cultivar — lightly oxidised and strip-rolled, with clear orchid- and gardenia-like florals.",
     "oxidation": "8–12%",
     "ratioNote": "3 g to 150 ml",
     "rounds": "3–4 infusions",
@@ -3871,7 +3871,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "青心包种茶",
-    "oneLine": "以青心乌龙品种轻氧化、条形揉捻制成的台湾包种茶，以兰花、栀子般的清澈花香为特征。",
+    "oneLine": "以青心乌龙品种轻氧化、条形揉捻制成的台湾包种茶——以兰花、栀子般的清澈花香为特征。",
     "oxidation": "8~12%",
     "ratioNote": "150毫升配3克",
     "rounds": "3~4泡",
@@ -3887,7 +3887,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "青心包種茶",
-    "oneLine": "以青心烏龍品種輕氧化、條形揉捻製成的台灣包種茶，以蘭花、梔子般的清澈花香為特徵。",
+    "oneLine": "以青心烏龍品種輕氧化、條形揉捻製成的台灣包種茶——以蘭花、梔子般的清澈花香為特徵。",
     "oxidation": "8~12%",
     "ratioNote": "150毫升配3公克",
     "rounds": "3~4泡",
@@ -3920,7 +3920,7 @@ window.TEAFaiData = (function () {
       ox: 85,
       ko: [
         "다즐링",
-        "겨울 휴면 뒤 첫 봄 싹으로 만드는 밝고 꽃향 나는 다즐링 홍차입니다.",
+        "다즐링 홍차 — 겨울 휴면 뒤 첫 봄 싹으로 만들며 밝고 꽃향이 납니다.",
         "85%",
         "200ml에 3g",
         "1~2회",
@@ -3935,7 +3935,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Darjeeling First Flush",
-        "Bright, floral Darjeeling black tea from the first spring shoots after dormancy",
+        "Darjeeling black tea — bright, floral, from the first spring shoots after dormancy",
         "85%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -3950,7 +3950,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "大吉岭春摘",
-        "以冬季休眠后首批春芽制成的明亮花香大吉岭红茶",
+        "大吉岭红茶——以冬季休眠后首批春芽制成，带明亮花香",
         "85%",
         "200毫升配3克",
         "1~2泡",
@@ -3965,7 +3965,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "大吉嶺春摘",
-        "以冬季休眠後首批春芽製成的明亮花香大吉嶺紅茶",
+        "大吉嶺紅茶——以冬季休眠後首批春芽製成，帶明亮花香",
         "85%",
         "200毫升配3公克",
         "1~2泡",
@@ -3994,7 +3994,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "아쌈 오서독스",
-        "브라마푸트라강 유역 저지대의 대엽종으로 만드는 홍차입니다. 몰트·꿀·건포도 향과 두꺼운 바디가 특징이며, 오서독스와 CTC 두 양식이 있습니다.",
+        "브라마푸트라강 유역 저지대의 대엽종으로 만드는 홍차 — 몰트·꿀·건포도 향과 두꺼운 바디가 특징이며, 오서독스와 CTC 두 양식이 있습니다.",
         "95%",
         "200ml에 5g, 밀크티는 150ml에 5g",
         "1~2회",
@@ -4024,7 +4024,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "传统阿萨姆",
-        "以布拉马普特拉河谷低地大叶种制成的红茶，麦芽、蜂蜜与葡萄干香盛于厚实茶体，有传统制法与CTC两种样式。",
+        "以布拉马普特拉河谷低地大叶种制成的红茶——麦芽、蜂蜜与葡萄干香盛于厚实茶体，有传统制法与CTC两种样式。",
         "95%",
         "200毫升配5克，奶茶用150毫升配5克",
         "1~2泡",
@@ -4039,7 +4039,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "傳統阿薩姆",
-        "以布拉馬普特拉河谷低地大葉種製成的紅茶，麥芽、蜂蜜與葡萄乾香盛於厚實茶體，有傳統製法與CTC兩種樣式。",
+        "以布拉馬普特拉河谷低地大葉種製成的紅茶——麥芽、蜂蜜與葡萄乾香盛於厚實茶體，有傳統製法與CTC兩種樣式。",
         "95%",
         "200毫升配5公克，奶茶用150毫升配5公克",
         "1~2泡",
@@ -4068,7 +4068,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "아쌈 CTC",
-        "과립 잎이 진한 붉은빛과 강한 몰트를 내는 아쌈 홍차로, 우유·향신료 속에서도 중심이 유지됩니다.",
+        "과립 잎이 진한 붉은빛과 강한 몰트를 내는 아쌈 홍차 — 우유·향신료 속에서도 중심이 유지됩니다.",
         "95%",
         "150ml에 3g, 스트레이트는 200ml에 3g",
         "1~2회",
@@ -4083,7 +4083,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Assam CTC",
-        "Assam black tea whose granule leaf brews deep red and bold malt that holds its centre through milk and spice.",
+        "Assam black tea — its granule leaf brews deep red with bold malt that holds its centre through milk and spice.",
         "95%",
         "3 g to 150 ml; 3 g to 200 ml straight",
         "1–2 infusions",
@@ -4098,7 +4098,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "阿萨姆CTC",
-        "颗粒叶冲出深红色汤与浓烈麦芽香的阿萨姆红茶，在牛奶与香料中也能守住中心。",
+        "颗粒叶冲出深红色汤与浓烈麦芽香的阿萨姆红茶——在牛奶与香料中也能守住中心。",
         "95%",
         "150毫升配3克，直饮200毫升配3克",
         "1~2泡",
@@ -4113,7 +4113,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "阿薩姆CTC",
-        "顆粒葉沖出深紅色湯與濃烈麥芽香的阿薩姆紅茶，在牛奶與香料中也能守住中心。",
+        "顆粒葉沖出深紅色湯與濃烈麥芽香的阿薩姆紅茶——在牛奶與香料中也能守住中心。",
         "95%",
         "150毫升配3公克，直飲200毫升配3公克",
         "1~2泡",
@@ -4141,7 +4141,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "닐기리",
-        "해발 1,000~2,500m 고지대에서 만드는 홍차로, 밝은 시트러스·꽃향과 깨끗한 끝맛이 특징입니다.",
+        "해발 1,000~2,500m 고지대에서 만드는 홍차 — 밝은 시트러스·꽃향과 깨끗한 끝맛이 특징입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4156,7 +4156,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Nilgiri",
-        "Black tea from gardens at 1,000–2,500 metres, with bright citrus and floral scent and a clean finish.",
+        "Black tea from gardens at 1,000–2,500 metres — with bright citrus and floral scent and a clean finish.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -4171,7 +4171,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "尼尔吉里",
-        "海拔1000~2500米高山所产红茶，以明亮的柑橘、花香与干净尾韵为特征。",
+        "海拔1000~2500米高山所产红茶——以明亮的柑橘、花香与干净尾韵为特征。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4186,7 +4186,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "尼爾吉里",
-        "海拔1000~2500公尺高山所產紅茶，以明亮的柑橘、花香與乾淨尾韻為特徵。",
+        "海拔1000~2500公尺高山所產紅茶——以明亮的柑橘、花香與乾淨尾韻為特徵。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4214,7 +4214,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "누와라 엘리야",
-        "평균 해발 약 2,000m 고지대의 홍차로, 옅은 황금빛 수색과 섬세한 꽃향이 특징입니다.",
+        "평균 해발 약 2,000m 고지대의 홍차 — 옅은 황금빛 수색과 섬세한 꽃향이 특징입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4229,7 +4229,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Nuwara Eliya",
-        "Black tea from a district averaging about 2,000 metres, with a pale golden liquor and delicate floral scent.",
+        "Black tea from a district averaging about 2,000 metres — with a pale golden liquor and delicate floral scent.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -4244,7 +4244,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "努沃勒埃利耶",
-        "平均海拔约2000米高山所产红茶，以淡金汤色与细腻花香为特征。",
+        "平均海拔约2000米高山所产红茶——以淡金汤色与细腻花香为特征。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4259,7 +4259,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "努沃勒埃利耶",
-        "平均海拔約2000公尺高山所產紅茶，以淡金湯色與細膩花香為特徵。",
+        "平均海拔約2000公尺高山所產紅茶——以淡金湯色與細膩花香為特徵。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4287,7 +4287,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "우다 푸셀라와",
-        "실론 7대 산지 중 가장 작은 산지의 홍차로, 분홍빛 수색과 옅은 장미 향, 중간 바디가 특징입니다.",
+        "실론 7대 산지 중 가장 작은 산지의 홍차 — 분홍빛 수색과 옅은 장미 향, 중간 바디가 특징입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4317,7 +4317,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "乌达普塞拉瓦",
-        "锡兰七大产区中最小产区的红茶，汤色带粉红、淡淡玫瑰香、中等汤体为特征。",
+        "锡兰七大产区中最小产区的红茶——汤色带粉红、淡淡玫瑰香、中等汤体为特征。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4332,7 +4332,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "烏達普塞拉瓦",
-        "錫蘭七大產區中最小產區的紅茶，湯色帶粉紅、淡淡玫瑰香、中等湯體為特徵。",
+        "錫蘭七大產區中最小產區的紅茶——湯色帶粉紅、淡淡玫瑰香、中等湯體為特徵。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4360,7 +4360,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "우바",
-        "동쪽 사면 고지대의 홍차로, 7~9월 건기 차의 청량한 향과 산뜻한 수렴감이 특징입니다.",
+        "동쪽 사면 고지대의 홍차 — 7~9월 건기 차의 청량한 향과 산뜻한 수렴감이 특징입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4375,7 +4375,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Uva",
-        "High-grown black tea from the eastern slopes, marked by the cool scent and brisk astringency of the July–September dry season.",
+        "High-grown black tea from the eastern slopes — marked by the cool scent and brisk astringency of the July–September dry season.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -4390,7 +4390,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "乌伐",
-        "东坡高山红茶，以7~9月旱季茶的清凉香气与爽利收敛为特征。",
+        "东坡高山红茶——以7~9月旱季茶的清凉香气与爽利收敛为特征。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4405,7 +4405,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "烏伐",
-        "東坡高山紅茶，以7~9月旱季茶的清涼香氣與爽利收斂為特徵。",
+        "東坡高山紅茶——以7~9月旱季茶的清涼香氣與爽利收斂為特徵。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4433,7 +4433,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "딤불라",
-        "황금빛 주황 수색과 둥근 균형이 특징인 스리랑카 고지대 오서독스 홍차입니다.",
+        "스리랑카 고지대 오서독스 홍차 — 황금빛 주황 수색과 둥근 균형이 특징입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4448,7 +4448,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dimbula",
-        "A high-grown Sri Lankan orthodox black tea with a golden-orange liquor and rounded balance.",
+        "High-grown Sri Lankan orthodox black tea — golden-orange liquor and rounded balance.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -4463,7 +4463,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "丁布拉",
-        "斯里兰卡高地传统红茶，汤色金橙，口感均衡圆润。",
+        "斯里兰卡高地传统红茶——汤色金橙，口感均衡圆润。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4478,7 +4478,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "丁布拉",
-        "斯里蘭卡高地傳統紅茶，湯色金橙，口感均衡圓潤。",
+        "斯里蘭卡高地傳統紅茶——湯色金橙，口感均衡圓潤。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4506,7 +4506,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "사바라가무와",
-        "습한 서남부 저지대의 실론 홍차로, 붉은 기운의 짙은 수색에 캐러멜과 익은 과일의 단맛이 둥글게 담깁니다.",
+        "습한 서남부 저지대의 실론 홍차 — 붉은 기운의 짙은 수색에 캐러멜과 익은 과일의 단맛이 둥글게 담깁니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4536,7 +4536,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "萨巴拉加穆瓦",
-        "潮湿西南低地的锡兰红茶，深红汤色中圆润地盛着焦糖与熟果的甜味。",
+        "潮湿西南低地的锡兰红茶——深红汤色中圆润地盛着焦糖与熟果的甜味。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4551,7 +4551,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "薩巴拉加穆瓦",
-        "潮濕西南低地的錫蘭紅茶，深紅湯色中圓潤地盛著焦糖與熟果的甜味。",
+        "潮濕西南低地的錫蘭紅茶——深紅湯色中圓潤地盛著焦糖與熟果的甜味。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4579,7 +4579,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "캔디",
-        "구릿빛 수색과 단단한 바디가 특징인 스리랑카 중지대 홍차로, 실론차 산업의 출발점입니다.",
+        "구릿빛 수색과 단단한 바디가 특징인 스리랑카 중지대 홍차 — 실론차 산업의 출발점입니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -4594,7 +4594,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Kandy",
-        "A mid-grown Sri Lankan black tea with a coppery liquor and firm body, from the district where the Ceylon industry began.",
+        "A mid-grown Sri Lankan black tea with a coppery liquor and firm body — from the district where the Ceylon industry began.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -4609,7 +4609,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "康提",
-        "斯里兰卡中海拔红茶，汤色铜亮、茶体强劲，出自锡兰茶产业的发源地。",
+        "斯里兰卡中海拔红茶——汤色铜亮、茶体强劲，出自锡兰茶产业的发源地。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -4624,7 +4624,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "康提",
-        "斯里蘭卡中海拔紅茶，湯色銅亮、茶體強勁，出自錫蘭茶產業的發源地。",
+        "斯里蘭卡中海拔紅茶——湯色銅亮、茶體強勁，出自錫蘭茶產業的發源地。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -4652,7 +4652,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "루후나",
-        "남부 저지대의 실론 홍차로, 짙은 붉은 수색과 굵은 몰트, 단단한 떫음이 우유를 받아 내는 한 잔입니다.",
+        "남부 저지대의 실론 홍차 — 짙은 붉은 수색과 굵은 몰트, 단단한 떫음이 우유를 받아 내는 한 잔입니다.",
         "90%",
         "200ml에 4g",
         "1~2회",
@@ -4682,7 +4682,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "鲁忽努",
-        "南部低地的锡兰红茶，深红汤色、宽广麦芽与坚实涩感，经得起加奶的一杯。",
+        "南部低地的锡兰红茶——深红汤色、宽广麦芽与坚实涩感，经得起加奶的一杯。",
         "90%",
         "200毫升配4克",
         "1~2泡",
@@ -4697,7 +4697,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "魯忽努",
-        "南部低地的錫蘭紅茶，深紅湯色、寬廣麥芽與堅實澀感，經得起加奶的一杯。",
+        "南部低地的錫蘭紅茶——深紅湯色、寬廣麥芽與堅實澀感，經得起加奶的一杯。",
         "90%",
         "200毫升配4公克",
         "1~2泡",
@@ -4727,7 +4727,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "기문",
-        "1875년 무렵 안휘성 기문에서 복건 제법을 들여와 만든 공부홍차입니다. 가늘게 만 잎에서 장미·난초·꿀이 겹친 기문향이 길게 피어납니다.",
+        "1875년 무렵 안휘성 기문에서 복건 제법을 들여와 만든 공부홍차 — 가늘게 만 잎에서 장미·난초·꿀이 겹친 기문향이 길게 피어납니다.",
         "90%",
         "150ml에 3g",
         "1~2회",
@@ -4757,7 +4757,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "祁门红茶",
-        "1875年前后在安徽祁门引入福建制法制成的工夫红茶，细卷的叶片绽放玫瑰、兰花与蜂蜜交叠的祁门香，余韵悠长。",
+        "1875年前后在安徽祁门引入福建制法制成的工夫红茶——细卷的叶片绽放玫瑰、兰花与蜂蜜交叠的祁门香，余韵悠长。",
         "90%",
         "150毫升配3克",
         "1~2泡",
@@ -4772,7 +4772,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "祁門紅茶",
-        "1875年前後在安徽祁門引入福建製法製成的工夫紅茶，細捲的葉片綻放玫瑰、蘭花與蜂蜜交疊的祁門香，餘韻悠長。",
+        "1875年前後在安徽祁門引入福建製法製成的工夫紅茶——細捲的葉片綻放玫瑰、蘭花與蜂蜜交疊的祁門香，餘韻悠長。",
         "90%",
         "150毫升配3公克",
         "1~2泡",
@@ -4800,7 +4800,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "정산소종",
-        "무이산 동목관의 소종홍차로, 완전 산화 뒤 소나무 연기로 말려 훈연 향과 말린 과일의 단맛이 겹치는 차입니다.",
+        "무이산 동목관의 소종홍차 — 완전 산화 뒤 소나무 연기로 말려 훈연 향과 말린 과일의 단맛이 겹치는 차입니다.",
         "95%",
         "200ml에 3g",
         "1~2회",
@@ -4815,7 +4815,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lapsang Souchong",
-        "A souchong black tea from Tongmuguan in the Wuyi Mountains, fully oxidised and dried over pine smoke so that smokiness overlaps the sweetness of dried fruit.",
+        "A souchong black tea from Tongmuguan in the Wuyi Mountains — fully oxidised and dried over pine smoke so that smokiness overlaps the sweetness of dried fruit.",
         "95%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -4830,7 +4830,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "正山小种",
-        "产于武夷山桐木关的小种红茶，充分氧化后以松烟干燥，烟香与干果的甜味相互交叠。",
+        "产于武夷山桐木关的小种红茶——充分氧化后以松烟干燥，烟香与干果的甜味相互交叠。",
         "95%",
         "200毫升配3克",
         "1~2泡",
@@ -4845,7 +4845,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "正山小種",
-        "產於武夷山桐木關的小種紅茶，充分氧化後以松煙乾燥，煙香與乾果的甜味相互交疊。",
+        "產於武夷山桐木關的小種紅茶——充分氧化後以松煙乾燥，煙香與乾果的甜味相互交疊。",
         "95%",
         "200毫升配3公克",
         "1~2泡",
@@ -4875,7 +4875,7 @@ window.TEAFaiData = (function () {
       ox: 85,
       ko: [
         "금준미",
-        "동목관 채차의 싹만으로 연기를 쓰지 않고 만든, 꿀향이 특징인 홍차입니다.",
+        "동목관 채차의 싹만으로 연기를 쓰지 않고 만든 홍차 — 꿀향이 특징입니다.",
         "85%",
         "150ml에 3g",
         "2회",
@@ -4890,7 +4890,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jin Jun Mei",
-        "A bud-only black tea from Tongmuguan caicha, made without smoke and marked by a honeyed aroma.",
+        "A bud-only black tea from Tongmuguan caicha — made without smoke and marked by a honeyed aroma.",
         "85%",
         "3 g to 150 ml",
         "2 infusions",
@@ -4905,7 +4905,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金骏眉",
-        "以桐木关菜茶单芽制成、不用烟熏的红茶，以蜜香为特征。",
+        "以桐木关菜茶单芽制成、不用烟熏的红茶——以蜜香为特征。",
         "85%",
         "150毫升配3克",
         "2泡",
@@ -4920,7 +4920,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金駿眉",
-        "以桐木關菜茶單芽製成、不用煙燻的紅茶，以蜜香為特徵。",
+        "以桐木關菜茶單芽製成、不用煙燻的紅茶——以蜜香為特徵。",
         "85%",
         "150毫升配3公克",
         "2泡",
@@ -4949,7 +4949,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "전홍",
-        "운남 대엽종으로 만든, 황금빛 팁과 꿀향·두꺼운 바디가 특징인 홍차입니다.",
+        "운남 대엽종으로 만든 홍차 — 황금빛 팁과 꿀향·두꺼운 바디가 특징입니다.",
         "95%",
         "200ml에 5g",
         "1~2회",
@@ -4964,7 +4964,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dianhong",
-        "A black tea from Yunnan's large-leaf variety, marked by golden tips, honeyed aroma and a thick body.",
+        "A black tea from Yunnan's large-leaf variety — marked by golden tips, honeyed aroma and a thick body.",
         "95%",
         "5 g to 200 ml",
         "1–2 infusions",
@@ -4979,7 +4979,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "滇红",
-        "以云南大叶种制成的红茶，以金色芽尖、蜜香与厚茶体为特征。",
+        "以云南大叶种制成的红茶——以金色芽尖、蜜香与厚茶体为特征。",
         "95%",
         "200毫升配5克",
         "1~2泡",
@@ -4994,7 +4994,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "滇紅",
-        "以雲南大葉種製成的紅茶，以金色芽尖、蜜香與厚茶體為特徵。",
+        "以雲南大葉種製成的紅茶——以金色芽尖、蜜香與厚茶體為特徵。",
         "95%",
         "200毫升配5公克",
         "1~2泡",
@@ -5024,7 +5024,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "마살라 차이",
-        "홍차를 우유·설탕·향신료와 끓이는 인도식 블렌딩으로, 생강과 카다멈의 향이 층을 이룹니다.",
+        "홍차를 우유·설탕·향신료와 끓이는 인도식 블렌딩 — 생강과 카다멈의 향이 층을 이룹니다.",
         "95%",
         "150ml에 5g, 우유 반을 섞어",
         "1회",
@@ -5039,7 +5039,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Masala Chai",
-        "An Indian blend of black tea boiled with milk, sugar and spices, layered with ginger and cardamom.",
+        "An Indian blend of black tea boiled with milk — sugar and spices, layered with ginger and cardamom.",
         "95%",
         "5 g to 150 ml, then half milk",
         "One boil",
@@ -5054,7 +5054,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "马萨拉茶",
-        "印度式拼配：将红茶与牛奶、糖和香料同煮，生姜与豆蔻香气层层展开。",
+        "印度式拼配——将红茶与牛奶、糖和香料同煮，生姜与豆蔻香气层层展开。",
         "95%",
         "150毫升配5克，再加一半牛奶",
         "1次",
@@ -5069,7 +5069,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "馬薩拉茶",
-        "印度式拼配：將紅茶與牛奶、糖和香料同煮，生薑與豆蔻香氣層層展開。",
+        "印度式拼配——將紅茶與牛奶、糖和香料同煮，生薑與豆蔻香氣層層展開。",
         "95%",
         "150毫升配5公克，再加一半牛奶",
         "1次",
@@ -5098,7 +5098,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "테미 (시킴)",
-        "시킴 테미 다원의 오서독스 홍차로, 흰 꽃과 옅은 머스캣이 부드러운 바디 위에 가볍게 피어납니다.",
+        "시킴 테미 다원의 오서독스 홍차 — 흰 꽃과 옅은 머스캣이 부드러운 바디 위에 가볍게 피어납니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -5128,7 +5128,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "锡金泰米",
-        "锡金泰米茶园的正统红茶，白花与淡麝香葡萄轻轻绽放在柔和的汤体之上。",
+        "锡金泰米茶园的正统红茶——白花与淡麝香葡萄轻轻绽放在柔和的汤体之上。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -5143,7 +5143,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "錫金泰米",
-        "錫金泰米茶園的正統紅茶，白花與淡麝香葡萄輕輕綻放在柔和的湯體之上。",
+        "錫金泰米茶園的正統紅茶——白花與淡麝香葡萄輕輕綻放在柔和的湯體之上。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -5172,7 +5172,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "일람",
-        "일람을 중심으로 한 동부 구릉의 오서독스 홍차로, 플러시별 향의 차이가 또렷합니다.",
+        "일람을 중심으로 한 동부 구릉의 오서독스 홍차 — 플러시별 향의 차이가 또렷합니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -5187,7 +5187,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ilam (Nepal)",
-        "An orthodox black tea from the eastern hills centred on Ilam, with clear differences between flushes.",
+        "An orthodox black tea from the eastern hills centred on Ilam — with clear differences between flushes.",
         "90%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -5202,7 +5202,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "伊拉姆",
-        "以伊拉姆为中心的东部丘陵传统红茶，各季节风味差异清晰。",
+        "以伊拉姆为中心的东部丘陵传统红茶——各季节风味差异清晰。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -5217,7 +5217,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "伊拉姆",
-        "以伊拉姆為中心的東部丘陵傳統紅茶，各季節風味差異清晰。",
+        "以伊拉姆為中心的東部丘陵傳統紅茶——各季節風味差異清晰。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -5246,7 +5246,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "케냐 CTC",
-        "적도 고지의 CTC 홍차로, 붉은 수색과 맥아 향, 우유를 견디는 활기 있는 떫음이 특징입니다.",
+        "적도 고지의 CTC 홍차 — 붉은 수색과 맥아 향, 우유를 견디는 활기 있는 떫음이 특징입니다.",
         "95%",
         "200ml에 4g",
         "1~2회",
@@ -5261,7 +5261,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "CTC (Kenya)",
-        "A CTC black tea from equatorial highlands, with red liquor, malt and brisk astringency that stands up to milk.",
+        "A CTC black tea from equatorial highlands — with red liquor, malt and brisk astringency that stands up to milk.",
         "95%",
         "4 g to 200 ml",
         "1–2 infusions",
@@ -5276,7 +5276,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "肯尼亚CTC",
-        "赤道高地的CTC红茶，汤色红亮，带麦芽香与耐牛奶的爽利涩感。",
+        "赤道高地的CTC红茶，汤色红亮——带麦芽香与耐牛奶的爽利涩感。",
         "95%",
         "200毫升配4克",
         "1~2泡",
@@ -5291,7 +5291,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "肯亞CTC",
-        "赤道高地的CTC紅茶，湯色紅亮，帶麥芽香與耐牛奶的爽利澀感。",
+        "赤道高地的CTC紅茶，湯色紅亮——帶麥芽香與耐牛奶的爽利澀感。",
         "95%",
         "200毫升配4公克",
         "1~2泡",
@@ -5322,7 +5322,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "잭살",
-        "지리산 자락 하동의 소엽종 잎을 산화시킨 홍차로, 꿀과 말린 과일, 몰트의 고소함이 부드러운 떫음에 담깁니다.",
+        "지리산 자락 하동의 소엽종 잎을 산화시킨 홍차 — 꿀과 말린 과일, 몰트의 고소함이 부드러운 떫음에 담깁니다.",
         "90%",
         "150ml에 3g",
         "1~2회",
@@ -5352,7 +5352,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "河东雀舌红茶",
-        "以智异山麓河东小叶种叶片氧化的红茶，蜂蜜、干果与麦芽盛在柔和的涩感之中。",
+        "以智异山麓河东小叶种叶片氧化的红茶——蜂蜜、干果与麦芽盛在柔和的涩感之中。",
         "90%",
         "150毫升配3克",
         "1~2泡",
@@ -5367,7 +5367,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "河東雀舌紅茶",
-        "以智異山麓河東小葉種葉片氧化的紅茶，蜂蜜、乾果與麥芽盛在柔和的澀感之中。",
+        "以智異山麓河東小葉種葉片氧化的紅茶——蜂蜜、乾果與麥芽盛在柔和的澀感之中。",
         "90%",
         "150毫升配3公克",
         "1~2泡",
@@ -5396,7 +5396,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "일월담",
-        "대차18호 품종으로 만든 일월담 홍차로, 박하와 계피를 닮은 향신료 향이 특징입니다.",
+        "대차18호 품종으로 만든 일월담 홍차 — 박하와 계피를 닮은 향신료 향이 특징입니다.",
         "95%",
         "200ml에 5g",
         "1~2회",
@@ -5411,7 +5411,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Sun Moon Lake",
-        "A Sun Moon Lake black tea from the Taiwan Tea No. 18 cultivar, marked by mint and cinnamon-like spice.",
+        "A Sun Moon Lake black tea from the Taiwan Tea No. 18 cultivar — marked by mint and cinnamon-like spice.",
         "95%",
         "5 g to 200 ml",
         "1–2 infusions",
@@ -5426,7 +5426,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "日月潭",
-        "以台茶18号品种制成的日月潭红茶，以薄荷与肉桂似的香料香为特征。",
+        "以台茶18号品种制成的日月潭红茶——以薄荷与肉桂似的香料香为特征。",
         "95%",
         "200毫升配5克",
         "1~2泡",
@@ -5441,7 +5441,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "日月潭",
-        "以台茶18號品種製成的日月潭紅茶，以薄荷與肉桂似的香料香為特徵。",
+        "以台茶18號品種製成的日月潭紅茶——以薄荷與肉桂似的香料香為特徵。",
         "95%",
         "200毫升配5公克",
         "1~2泡",
@@ -5472,7 +5472,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "캉그라",
-        "다울라다르 산맥 기슭의 오서독스 홍차로, 꽃 향과 마른 나무 향 위에 달콤한 여운이 온순하게 이어집니다.",
+        "다울라다르 산맥 기슭의 오서독스 홍차 — 꽃 향과 마른 나무 향 위에 달콤한 여운이 온순하게 이어집니다.",
         "약 90%",
         "250ml에 2.5~3g",
         "2~3회",
@@ -5504,7 +5504,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "康格拉",
-        "道拉达尔山麓的正统红茶，花香与干木香之上温和地延续着甘甜的余韵。",
+        "道拉达尔山麓的正统红茶——花香与干木香之上温和地延续着甘甜的余韵。",
         "约90%",
         "250毫升配2.5~3克",
         "2~3泡",
@@ -5520,7 +5520,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "康格拉",
-        "道拉達爾山麓的正統紅茶，花香與乾木香之上溫和地延續著甘甜的餘韻。",
+        "道拉達爾山麓的正統紅茶——花香與乾木香之上溫和地延續著甘甜的餘韻。",
         "約90%",
         "250毫升配2.5~3公克",
         "2~3泡",
@@ -5552,7 +5552,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "문나르",
-        "남인도 서고츠 산맥 고산 지대의 홍차로, 비스킷·몰트 향과 황금빛 수색, 상쾌한 힘과 둥근 바디가 특징입니다.",
+        "남인도 서고츠 산맥 고산 지대의 홍차 — 비스킷·몰트 향과 황금빛 수색, 상쾌한 힘과 둥근 바디가 특징입니다.",
         "약 95%",
         "250ml에 2.5g",
         "2~3회",
@@ -5584,7 +5584,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "穆纳尔",
-        "南印度西高止山脉高山红茶，饼干与麦芽香、金黄汤色，爽利的劲道与圆润汤体并存。",
+        "南印度西高止山脉高山红茶——饼干与麦芽香、金黄汤色，爽利的劲道与圆润汤体并存。",
         "约95%",
         "250毫升配2.5克",
         "2~3泡",
@@ -5600,7 +5600,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "穆納爾",
-        "南印度西高止山脈高山紅茶，餅乾與麥芽香、金黃湯色，爽利的勁道與圓潤湯體並存。",
+        "南印度西高止山脈高山紅茶——餅乾與麥芽香、金黃湯色，爽利的勁道與圓潤湯體並存。",
         "約95%",
         "250毫升配2.5公克",
         "2~3泡",
@@ -5627,7 +5627,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "보이 생차",
-        "운남 대엽종 쇄청모차를 압착한 차로, 젊은 시절의 꽃향과 떫음이 보관 중 말린 과일과 약재 향으로 익어 가는 보이차입니다.",
+        "운남 대엽종 쇄청모차를 압착한 차 — 젊은 시절의 꽃향과 떫음이 보관 중 말린 과일과 약재 향으로 익어 가는 보이차입니다.",
         "후발효 · 생차",
         "개완 100ml에 5g, 세차 1회",
         "8회 이상",
@@ -5642,7 +5642,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Sheng Pu-erh",
-        "Pressed sun-dried maocha of Yunnan large-leaf tea, whose youthful floral aroma and astringency mature in storage toward dried fruit and medicinal herbs.",
+        "Pressed sun-dried maocha of Yunnan large-leaf tea — whose youthful floral aroma and astringency mature in storage toward dried fruit and medicinal herbs.",
         "Post-fermented · raw",
         "5 g to 100 ml in a gaiwan; rinse once",
         "8 or more infusions",
@@ -5657,7 +5657,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "普洱生茶",
-        "以云南大叶种晒青毛茶压制而成，年轻时的花香与涩感在存放中陈化为干果与药材香的普洱茶。",
+        "以云南大叶种晒青毛茶压制而成——年轻时的花香与涩感在存放中陈化为干果与药材香的普洱茶。",
         "后发酵 · 生茶",
         "盖碗100毫升配5克，洗茶一次",
         "8泡以上",
@@ -5672,7 +5672,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "普洱生茶",
-        "以雲南大葉種曬青毛茶壓製而成，年輕時的花香與澀感在存放中陳化為乾果與藥材香的普洱茶。",
+        "以雲南大葉種曬青毛茶壓製而成——年輕時的花香與澀感在存放中陳化為乾果與藥材香的普洱茶。",
         "後發酵 · 生茶",
         "蓋碗100毫升配5公克，洗茶一次",
         "8泡以上",
@@ -5697,7 +5697,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "보이 숙차",
-        "운남 대엽종을 악퇴 발효해 부드럽고 짙게 만든 보이 숙차입니다.",
+        "운남 대엽종을 악퇴 발효해 만든 보이 숙차 — 부드럽고 짙게 완성됩니다.",
         "후발효 · 숙차",
         "개완 100ml에 5g, 세차 2회",
         "8회 이상",
@@ -5712,7 +5712,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shou Pu-erh",
-        "Yunnan large-leaf puerh made soft and dark through pile fermentation",
+        "Yunnan large-leaf puerh — made soft and dark through pile fermentation",
         "Post-fermented · ripe",
         "5 g to 100 ml; rinse twice",
         "8 or more infusions",
@@ -5727,7 +5727,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "普洱熟茶",
-        "云南大叶种经渥堆发酵制成的柔滑深醇普洱熟茶",
+        "云南大叶种普洱熟茶——经渥堆发酵制成，柔滑深醇",
         "后发酵 · 熟茶",
         "盖碗100毫升配5克，洗茶两次",
         "8泡以上",
@@ -5742,7 +5742,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "普洱熟茶",
-        "雲南大葉種經渥堆發酵製成的柔滑深醇普洱熟茶",
+        "雲南大葉種普洱熟茶——經渥堆發酵製成，柔滑深醇",
         "後發酵 · 熟茶",
         "蓋碗100毫升配5公克，洗茶兩次",
         "8泡以上",
@@ -5768,7 +5768,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "안화 흑차",
-        "호남 안화의 흑차 총칭으로, 소나무 연기와 대추 향, 부드러운 단맛이 특징입니다.",
+        "호남 안화의 흑차 총칭 — 소나무 연기와 대추 향, 부드러운 단맛이 특징입니다.",
         "후발효",
         "5g에 150ml",
         "6회 이상",
@@ -5783,7 +5783,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Anhua Dark Tea",
-        "The collective dark tea of Anhua in Hunan, marked by pine smoke, date-like aroma and soft sweetness.",
+        "The collective dark tea of Anhua in Hunan — marked by pine smoke, date-like aroma and soft sweetness.",
         "Post-fermented",
         "5 g to 150 ml",
         "6 or more infusions",
@@ -5798,7 +5798,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安化黑茶",
-        "湖南安化黑茶的总称，以松烟香、红枣香与柔和甜味为特征。",
+        "湖南安化黑茶的总称——以松烟香、红枣香与柔和甜味为特征。",
         "后发酵",
         "5克配150毫升",
         "6泡以上",
@@ -5813,7 +5813,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安化黑茶",
-        "湖南安化黑茶的總稱，以松煙香、紅棗香與柔和甜味為特徵。",
+        "湖南安化黑茶的總稱——以松煙香、紅棗香與柔和甜味為特徵。",
         "後發酵",
         "5公克配150毫升",
         "6泡以上",
@@ -5838,7 +5838,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "육보차",
-        "광서 육보진의 흑차로, 붉고 진하며 묵고 순한 맛과 빈랑 향이 기준입니다.",
+        "광서 육보진의 흑차 — 붉고 진하며 묵고 순한 맛과 빈랑 향이 기준입니다.",
         "후발효",
         "5g에 150ml",
         "6회 이상",
@@ -5853,7 +5853,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Liu Bao",
-        "The dark tea of Liubao in Guangxi, judged by a red, deep, aged and mellow cup with betel-nut aroma.",
+        "The dark tea of Liubao in Guangxi, judged by a red — deep, aged and mellow cup with betel-nut aroma.",
         "Post-fermented",
         "5 g to 150 ml",
         "6 or more infusions",
@@ -5868,7 +5868,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "六堡茶",
-        "广西六堡镇的黑茶，以红、浓、陈、醇与槟榔香为标准。",
+        "广西六堡镇的黑茶——以红、浓、陈、醇与槟榔香为标准。",
         "后发酵",
         "5克配150毫升",
         "6泡以上",
@@ -5883,7 +5883,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "六堡茶",
-        "廣西六堡鎮的黑茶，以紅、濃、陳、醇與檳榔香為標準。",
+        "廣西六堡鎮的黑茶——以紅、濃、陳、醇與檳榔香為標準。",
         "後發酵",
         "5公克配150毫升",
         "6泡以上",
@@ -5912,7 +5912,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "청태전",
-        "장흥에서 복원된 엽전 모양 발효차로, 흙과 약재, 대추의 따뜻한 향이 특징입니다.",
+        "장흥에서 복원된 엽전 모양 발효차 — 흙과 약재, 대추의 따뜻한 향이 특징입니다.",
         "후발효",
         "한 조각(5g)에 200ml",
         "3회 이상",
@@ -5927,7 +5927,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Cheongtaejeon",
-        "A coin-shaped fermented tea revived in Jangheung, with warm notes of earth, herbs and jujube.",
+        "A coin-shaped fermented tea revived in Jangheung — with warm notes of earth, herbs and jujube.",
         "Post-fermented",
         "One coin (5 g) to 200 ml",
         "3 or more infusions",
@@ -5942,7 +5942,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "青苔钱",
-        "在长兴复原的铜钱形发酵茶，以泥土、药材与红枣的温暖香为特征。",
+        "在长兴复原的铜钱形发酵茶——以泥土、药材与红枣的温暖香为特征。",
         "后发酵",
         "一枚（5克）配200毫升",
         "3泡以上",
@@ -5957,7 +5957,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "青苔錢",
-        "在長興復原的銅錢形發酵茶，以泥土、藥材與紅棗的溫暖香為特徵。",
+        "在長興復原的銅錢形發酵茶——以泥土、藥材與紅棗的溫暖香為特徵。",
         "後發酵",
         "一枚（5公克）配200毫升",
         "3泡以上",
@@ -5989,7 +5989,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "얼 그레이",
-        "베르가못 오일로 가향한 홍차의 갈래 이름으로, 시트러스와 꽃 향 아래 홍차의 몸체가 받치는 블렌딩차입니다.",
+        "베르가못 오일로 가향한 홍차의 갈래 이름 — 시트러스와 꽃 향 아래 홍차의 몸체가 받치는 블렌딩차입니다.",
         "95%",
         "잎 1에 물 60 — 3g에 200ml",
         "1~2회",
@@ -6004,7 +6004,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Earl Grey",
-        "The category name for black tea flavoured with bergamot oil, a blend in which citrus and floral aroma are supported beneath by the body of black tea.",
+        "The category name for black tea flavoured with bergamot oil — a blend in which citrus and floral aroma are supported beneath by the body of black tea.",
         "95%",
         "1 part leaf to 60 water — 3 g to 200 ml",
         "1–2 infusions",
@@ -6019,7 +6019,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "伯爵茶",
-        "以佛手柑油调香的红茶类别名称，柑橘与花香之下由红茶的茶体托住的拼配茶。",
+        "以佛手柑油调香的红茶类别名称——柑橘与花香之下由红茶的茶体托住的拼配茶。",
         "95%",
         "叶1对水60——3克配200毫升",
         "1~2泡",
@@ -6034,7 +6034,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "伯爵茶",
-        "以佛手柑油調香的紅茶類別名稱，柑橘與花香之下由紅茶的茶體托住的拼配茶。",
+        "以佛手柑油調香的紅茶類別名稱——柑橘與花香之下由紅茶的茶體托住的拼配茶。",
         "95%",
         "葉1對水60——3公克配200毫升",
         "1~2泡",
@@ -6062,7 +6062,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "레이디 그레이",
-        "베르가못에 레몬·오렌지 껍질을 더해 얼 그레이보다 부드럽게 설계한 가향 홍차입니다.",
+        "베르가못에 레몬·오렌지 껍질을 더한 가향 홍차 — 얼 그레이보다 부드럽게 설계했습니다.",
         "95%",
         "200ml에 3g",
         "1~2회",
@@ -6077,7 +6077,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lady Grey",
-        "A flavoured black tea designed softer than Earl Grey, with lemon and orange peel added to bergamot.",
+        "A flavoured black tea designed softer than Earl Grey — with lemon and orange peel added to bergamot.",
         "95%",
         "3 g to 200 ml",
         "1–2 infusions",
@@ -6092,7 +6092,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "仕女伯爵茶",
-        "调香红茶，在佛手柑之外加入柠檬皮与橙皮，设计得比伯爵茶更柔和。",
+        "调香红茶，在佛手柑之外加入柠檬皮与橙皮——设计得比伯爵茶更柔和。",
         "95%",
         "200毫升配3克",
         "1~2泡",
@@ -6107,7 +6107,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "仕女伯爵茶",
-        "調香紅茶，在佛手柑之外加入檸檬皮與橙皮，設計得比伯爵茶更柔和。",
+        "調香紅茶，在佛手柑之外加入檸檬皮與橙皮——設計得比伯爵茶更柔和。",
         "95%",
         "200毫升配3公克",
         "1~2泡",
@@ -6136,7 +6136,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "잉글리쉬 브렉퍼스트",
-        "우유를 넣어도 맛이 남도록 설계된 진한 홍차 블렌드로, 맥아 향과 몸체가 중심입니다.",
+        "우유를 넣어도 맛이 남도록 설계된 진한 홍차 블렌드 — 맥아 향과 몸체가 중심입니다.",
         "95%",
         "200ml에 4g",
         "1~2회",
@@ -6151,7 +6151,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "English Breakfast",
-        "A strong black-tea blend designed to keep its flavour with milk, centred on malt and body.",
+        "A strong black-tea blend designed to keep its flavour with milk — centred on malt and body.",
         "95%",
         "4 g to 200 ml",
         "1–2 infusions",
@@ -6166,7 +6166,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "英式早餐茶",
-        "为加奶后仍有茶味而设计的浓红茶拼配，以麦芽香与茶体为中心。",
+        "为加奶后仍有茶味而设计的浓红茶拼配——以麦芽香与茶体为中心。",
         "95%",
         "200毫升配4克",
         "1~2泡",
@@ -6181,7 +6181,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "英式早餐茶",
-        "為加奶後仍有茶味而設計的濃紅茶拼配，以麥芽香與茶體為中心。",
+        "為加奶後仍有茶味而設計的濃紅茶拼配——以麥芽香與茶體為中心。",
         "95%",
         "200毫升配4公克",
         "1~2泡",
@@ -6210,7 +6210,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "자스민 녹차",
-        "녹차에 자스민꽃 향을 옮긴 가향차로, 달콤한 흰 꽃 향 아래 감칠맛이 받칩니다.",
+        "녹차에 자스민꽃 향을 옮긴 가향차 — 달콤한 흰 꽃 향 아래 감칠맛이 받칩니다.",
         "90% (녹차 베이스)",
         "200ml에 4g",
         "1~2회",
@@ -6225,7 +6225,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jasmine Green Tea",
-        "Green tea scented with jasmine blossoms, sweet white-flower fragrance over umami.",
+        "Green tea scented with jasmine blossoms — sweet white-flower fragrance over umami.",
         "90% (green base)",
         "4 g to 200 ml",
         "1–2 infusions",
@@ -6240,7 +6240,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "茉莉绿茶",
-        "以茉莉花窨香的绿茶，甜美白花香之下衬着鲜味。",
+        "以茉莉花窨香的绿茶——甜美白花香之下衬着鲜味。",
         "90%（绿茶基底）",
         "200毫升配4克",
         "1~2泡",
@@ -6255,7 +6255,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "茉莉綠茶",
-        "以茉莉花窨香的綠茶，甜美白花香之下襯著鮮味。",
+        "以茉莉花窨香的綠茶——甜美白花香之下襯著鮮味。",
         "90%（綠茶基底）",
         "200毫升配4公克",
         "1~2泡",
@@ -6286,7 +6286,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "홍콩 블렌딩",
-        "실론 홍차를 등급별로 섞어 진하게 우려 무가당 연유를 더하는 홍콩식 밀크티의 바탕입니다.",
+        "실론 홍차를 등급별로 섞은 홍콩식 밀크티의 바탕 — 진하게 우려 무가당 연유를 더합니다.",
         "95%",
         "200ml에 8g, 연유는 취향껏",
         "1회",
@@ -6301,7 +6301,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hong Kong Blending",
-        "The base for Hong Kong milk tea: graded Ceylon teas brewed strong with evaporated milk.",
+        "The base for Hong Kong milk tea — graded Ceylon teas brewed strong with evaporated milk.",
         "95%",
         "8 g to 200 ml; milk to taste",
         "One brew",
@@ -6316,7 +6316,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "港式拼配茶",
-        "港式奶茶的基底：多等级锡兰红茶浓泡后加入淡奶。",
+        "港式奶茶的基底——多等级锡兰红茶浓泡后加入淡奶。",
         "95%",
         "200毫升配8克，淡奶按口味",
         "1次",
@@ -6331,7 +6331,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "港式拼配茶",
-        "港式奶茶的基底：多等級錫蘭紅茶濃泡後加入淡奶。",
+        "港式奶茶的基底——多等級錫蘭紅茶濃泡後加入淡奶。",
         "95%",
         "200毫升配8公克，淡奶按口味",
         "1次",
@@ -6363,10 +6363,10 @@ window.TEAFaiData = (function () {
       m: 2,
       ox: 0,
       x: {"en": ["Ripe jujubes are dried, split and simmered, or preserved in honey or sugar as cheong and dissolved in hot water. Simmering foregrounds the fruit's sweetness and texture; cheong favours storage and convenience.", "Jujubes are an auspicious fruit of wedding rites and ancestral tables, and simmering them turned the ritual fruit into an everyday winter drink."], "ko": ["잘 익은 대추를 골라 말린 뒤 반으로 갈라 물에 달이거나, 꿀·설탕에 재워 청으로 만들어 뜨거운 물에 탑니다. 달이는 방식은 과육의 단맛과 질감을, 청은 저장성과 간편함을 앞세웁니다.", "대추는 혼례 폐백과 제사상에 오르는 길상의 열매로 전해지며, 그 열매를 달인 차는 겨울 찻자리의 일상 음료가 되었습니다."], "zh-CN": ["挑选熟枣晒干后剖开煎煮，或以蜂蜜、砂糖蜜渍成酱冲入热水。煎煮突出果肉的甜味与质感，蜜渍则便于保存与饮用。", "红枣是婚礼与祭祀供桌上的吉祥果实，煎成茶后成为冬季日常饮品。"], "zh-TW": ["挑選熟棗曬乾後剖開煎煮，或以蜂蜜、砂糖蜜漬成醬沖入熱水。煎煮突出果肉的甜味與質感，蜜漬則便於保存與飲用。", "紅棗是婚禮與祭祀供桌上的吉祥果實，煎成茶後成為冬季日常飲品。"]},
-      ko: ["대추", "말린 대추를 달이거나 청으로 타는 한국의 겨울 음료로, 농축된 과일 단맛과 둥근 바디가 특징입니다.", "무산화 · 카페인 없음", "대추 5~6개 또는 청 2큰술에 200ml", "1회 (청은 물만 더해 여러 번)", "95도에서 5분. 청이라면 뜨거운 물에 타서.", "한국 전역에서 재배되며 경북 경산과 충북 보은이 대표 산지로 거론됩니다. 품종·수확 시기·건조 방식이 품질을 함께 좌우합니다.", "말린 과일의 단맛에 옅은 캐러멜 향이 겹치고, 질감은 부드럽고 둥글게 전개됩니다.", "한과, 밤, 겨울 간식.", "대추를 반으로 갈라 달이면 당이 빨리 우러납니다. 색이 진해지면 불을 줄여 탄 향이 앞서지 않게 하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "진한 단맛이 약과·인절미·호두과자와 잘 어울리고 밤양갱과도 결이 맞습니다. 기름진 명절 음식을 먹은 뒤 마시면 달콤함이 입안을 부드럽게 정리해 줍니다. 초콜릿케이크처럼 단 디저트와는 단맛이 겹쳐 피하는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 말린 대추는 습기와 벌레에 약하므로 밀봉해 서늘한 곳에 두고 여름에는 냉장하십시오. 청은 개봉 후 냉장하고 마른 숟가락으로 덜어 쓰십시오."],
-      en: ["Date Tea", "A Korean winter drink of simmered dried jujubes or jujube cheong, marked by concentrated fruit sweetness and a round body.", "None · caffeine-free", "5–6 dates or 2 spoons of cheong to 200 ml", "One brew (cheong can be topped up)", "95 °C for 5 minutes; with cheong, simply dissolve in hot water.", "Grown across Korea, with Gyeongsan and Boeun the best-known origins; cultivar, harvest timing and drying jointly govern quality.", "Dried-fruit sweetness layered with a faint caramel note, unfolding in a soft, round texture.", "Korean sweets, chestnuts, winter snacks.", "Split the fruit so the sugars escape faster, and ease the heat as the colour deepens so no burnt note takes over.", "Its deep sweetness pairs well with yakgwa, injeolmi, and walnut cakes, and matches chestnut yanggaeng in character. After rich holiday food, the sweetness gently settles the palate. Avoid sweet desserts like chocolate cake, where the sweetness overlaps and cloys.", null, "Keep dried jujubes sealed in a cool place against moisture and insects, refrigerating in summer; refrigerate cheong after opening and use a dry spoon."],
-      "zh-CN": ["红枣茶", "韩国冬季饮品，以干枣煎煮或枣酱冲泡，果实甜味浓缩，汤体圆润。", "不发酵 · 无咖啡因", "红枣5~6颗或蜜渍2勺配200毫升", "1次（蜜渍可续水多次）", "95度泡5分钟；蜜渍直接用热水冲开。", "韩国各地均有栽培，庆山与报恩为代表产地；品种、采收时期与干燥方式共同决定品质。", "干果甜味叠加淡淡焦糖香，质感柔和圆润。", "韩式点心、栗子、冬季零食。", "将枣剖开煎煮，糖分溶出更快；汤色变深时减小火候，避免焦香突出。", "它深厚的甘甜与药果、豆粉年糕和核桃糕很搭配，与栗子羊羹气质相合。丰盛的节日食物之后，这份甘甜能温和地安抚味觉。避免巧克力蛋糕这类甜点心，甜味叠加会变得腻人。", null, "干枣怕潮与虫蛀，应密封置于阴凉处，夏季冷藏；枣酱开封后冷藏，并用干勺取用。"],
-      "zh-TW": ["紅棗茶", "韓國冬季飲品，以乾棗煎煮或棗醬沖泡，果實甜味濃縮，湯體圓潤。", "不發酵 · 無咖啡因", "紅棗5~6顆或蜜漬2勺配200毫升", "1次（蜜漬可續水多次）", "95度泡5分鐘；蜜漬直接用熱水沖開。", "韓國各地均有栽培，慶山與報恩為代表產地；品種、採收時期與乾燥方式共同決定品質。", "乾果甜味疊加淡淡焦糖香，質感柔和圓潤。", "韓式點心、栗子、冬季零食。", "將棗剖開煎煮，糖分溶出更快；湯色變深時減小火候，避免焦香突出。", "深沉的甜味與藥菓、黃豆粉年糕和核桃糕很搭，與栗子羊羹的風格也很合。豐盛的節慶料理之後，這份甜味能溫和地安頓味蕾。避免巧克力蛋糕這類甜膩的甜點，甜味重疊會變得膩口。", null, "乾棗怕潮與蟲蛀，應密封置於陰涼處，夏季冷藏；棗醬開封後冷藏，並用乾勺取用。"]
+      ko: ["대추", "말린 대추를 달이거나 청으로 타는 한국의 겨울 음료 — 농축된 과일 단맛과 둥근 바디가 특징입니다.", "무산화 · 카페인 없음", "대추 5~6개 또는 청 2큰술에 200ml", "1회 (청은 물만 더해 여러 번)", "95도에서 5분. 청이라면 뜨거운 물에 타서.", "한국 전역에서 재배되며 경북 경산과 충북 보은이 대표 산지로 거론됩니다. 품종·수확 시기·건조 방식이 품질을 함께 좌우합니다.", "말린 과일의 단맛에 옅은 캐러멜 향이 겹치고, 질감은 부드럽고 둥글게 전개됩니다.", "한과, 밤, 겨울 간식.", "대추를 반으로 갈라 달이면 당이 빨리 우러납니다. 색이 진해지면 불을 줄여 탄 향이 앞서지 않게 하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "진한 단맛이 약과·인절미·호두과자와 잘 어울리고 밤양갱과도 결이 맞습니다. 기름진 명절 음식을 먹은 뒤 마시면 달콤함이 입안을 부드럽게 정리해 줍니다. 초콜릿케이크처럼 단 디저트와는 단맛이 겹쳐 피하는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 말린 대추는 습기와 벌레에 약하므로 밀봉해 서늘한 곳에 두고 여름에는 냉장하십시오. 청은 개봉 후 냉장하고 마른 숟가락으로 덜어 쓰십시오."],
+      en: ["Date Tea", "A Korean winter drink of simmered dried jujubes or jujube cheong — marked by concentrated fruit sweetness and a round body.", "None · caffeine-free", "5–6 dates or 2 spoons of cheong to 200 ml", "One brew (cheong can be topped up)", "95 °C for 5 minutes; with cheong, simply dissolve in hot water.", "Grown across Korea, with Gyeongsan and Boeun the best-known origins; cultivar, harvest timing and drying jointly govern quality.", "Dried-fruit sweetness layered with a faint caramel note, unfolding in a soft, round texture.", "Korean sweets, chestnuts, winter snacks.", "Split the fruit so the sugars escape faster, and ease the heat as the colour deepens so no burnt note takes over.", "Its deep sweetness pairs well with yakgwa, injeolmi, and walnut cakes, and matches chestnut yanggaeng in character. After rich holiday food, the sweetness gently settles the palate. Avoid sweet desserts like chocolate cake, where the sweetness overlaps and cloys.", null, "Keep dried jujubes sealed in a cool place against moisture and insects, refrigerating in summer; refrigerate cheong after opening and use a dry spoon."],
+      "zh-CN": ["红枣茶", "韩国冬季饮品，以干枣煎煮或枣酱冲泡——果实甜味浓缩，汤体圆润。", "不发酵 · 无咖啡因", "红枣5~6颗或蜜渍2勺配200毫升", "1次（蜜渍可续水多次）", "95度泡5分钟；蜜渍直接用热水冲开。", "韩国各地均有栽培，庆山与报恩为代表产地；品种、采收时期与干燥方式共同决定品质。", "干果甜味叠加淡淡焦糖香，质感柔和圆润。", "韩式点心、栗子、冬季零食。", "将枣剖开煎煮，糖分溶出更快；汤色变深时减小火候，避免焦香突出。", "它深厚的甘甜与药果、豆粉年糕和核桃糕很搭配，与栗子羊羹气质相合。丰盛的节日食物之后，这份甘甜能温和地安抚味觉。避免巧克力蛋糕这类甜点心，甜味叠加会变得腻人。", null, "干枣怕潮与虫蛀，应密封置于阴凉处，夏季冷藏；枣酱开封后冷藏，并用干勺取用。"],
+      "zh-TW": ["紅棗茶", "韓國冬季飲品，以乾棗煎煮或棗醬沖泡——果實甜味濃縮，湯體圓潤。", "不發酵 · 無咖啡因", "紅棗5~6顆或蜜漬2勺配200毫升", "1次（蜜漬可續水多次）", "95度泡5分鐘；蜜漬直接用熱水沖開。", "韓國各地均有栽培，慶山與報恩為代表產地；品種、採收時期與乾燥方式共同決定品質。", "乾果甜味疊加淡淡焦糖香，質感柔和圓潤。", "韓式點心、栗子、冬季零食。", "將棗剖開煎煮，糖分溶出更快；湯色變深時減小火候，避免焦香突出。", "深沉的甜味與藥菓、黃豆粉年糕和核桃糕很搭，與栗子羊羹的風格也很合。豐盛的節慶料理之後，這份甜味能溫和地安頓味蕾。避免巧克力蛋糕這類甜膩的甜點，甜味重疊會變得膩口。", null, "乾棗怕潮與蟲蛀，應密封置於陰涼處，夏季冷藏；棗醬開封後冷藏，並用乾勺取用。"]
     },
     {
       id: "herb-ginger",
@@ -6379,10 +6379,10 @@ window.TEAFaiData = (function () {
       sub: "Ginger Tea",
       ox: 0,
       x: {"en": ["Ginger is sliced thin and preserved in honey or sugar as cheong, or dried and simmered. Slice thickness and the honey ratio set the balance of heat and sweetness.", "Ginger tea was made to each household's own ratio in winter kitchens, layering the spice's uses as seasoning, medicine and food into one cup."], "ko": ["생강을 얇게 썰어 꿀·설탕에 재워 청으로 만들거나, 말린 생강을 달여 마십니다. 써는 두께와 꿀의 비율이 매운맛과 단맛의 균형을 정합니다.", "생강차는 겨울 부엌에서 집집마다 다른 비율로 만들어 온 음료로 전해지며, 향신료·약재·음식 재료의 쓰임이 한 잔에 겹칩니다."], "zh-CN": ["生姜切薄片以蜂蜜或砂糖蜜渍成酱，或晒干煎煮。姜片厚度与蜂蜜比例决定辣味与甜味的平衡。", "生姜茶是冬季厨房各家按自家比例制作的饮品，香料、药材与食材的用途叠于一杯。"], "zh-TW": ["生薑切薄片以蜂蜜或砂糖蜜漬成醬，或曬乾煎煮。薑片厚度與蜂蜜比例決定辣味與甜味的平衡。", "生薑茶是冬季廚房各家按自家比例製作的飲品，香料、藥材與食材的用途疊於一杯。"]},
-      ko: ["생강", "얇게 썬 생강을 꿀에 절이거나 달여 마시는 음료로, 알싸한 매운맛과 단맛의 긴장이 특징입니다.", "무산화 · 카페인 없음", "청 2큰술에 200ml", "1회", "95도 물에 타서. 생강을 직접 썬다면 5분 우립니다.", "따뜻하고 습한 기후에서 재배되며 중국 산동성 라이우가 이름난 산지이고 한국에서도 기릅니다. 수확 시기에 따라 매운맛의 결이 달라집니다.", "알싸한 향과 목에 남는 열감 위에 꿀의 단맛이 겹쳐 전개됩니다.", "감기 기운이 있을 때, 식후.", "너무 오래 끓이면 향이 줄고 매운맛만 남으므로, 뜨거운 물에 타거나 짧게 우려 내십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "알싸한 매운맛과 단맛이 인절미·곶감·약식처럼 달고 쫀득한 간식과 균형을 이룹니다. 추운 날 구운 고구마와 함께하면 온기가 더해져 잘 어울립니다. 떡볶이 같은 매운 음식과는 매운맛이 겹쳐 피하세요.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 청은 개봉 후 냉장하고 깨끗한 숟가락으로 덜어 쓰십시오. 곰팡이나 이상한 신맛이 나면 드시지 마십시오."],
-      en: ["Ginger Tea", "A drink of ginger preserved in honey or simmered, defined by the tension between pungent heat and sweetness.", "None · caffeine-free", "2 spoons of cheong to 200 ml", "One brew", "Stir into 95 °C water; sliced fresh ginger needs 5 minutes.", "Grown in warm, humid climates; Laiwu in Shandong is a named origin and Korea grows its own. Harvest timing changes the texture of the heat.", "Pungent aroma and lingering warmth in the throat, layered with honeyed sweetness.", "When a cold is coming, or after a meal.", "Long boiling strips the aroma and leaves only pungency, so dissolve it in hot water or steep briefly.", "Its pungent heat and sweetness balance sweet, chewy snacks like injeolmi, dried persimmon, and yaksik. With roasted sweet potato on a cold day, the warmth adds up nicely. Avoid spicy food like tteokbokki, where the heat overlaps.", null, "Refrigerate cheong after opening and use a clean spoon; do not drink it if it smells mouldy or oddly sour."],
-      "zh-CN": ["生姜茶", "以蜂蜜蜜渍或煎煮生姜的饮品，特征是辛辣与甜味之间的张力。", "不发酵 · 无咖啡因", "蜜渍2勺配200毫升", "1次", "用95度水冲开；现切生姜则泡5分钟。", "栽培于温暖湿润气候，中国山东莱芜为知名产地，韩国也有种植；采收时期改变辣味的质地。", "辛香与喉间余热之上，叠加蜂蜜的甜味。", "快感冒时，或饭后。", "久煮会使香气减少、只剩辣味，宜以热水冲开或短时浸泡。", "它辛辣的热感与甘甜能平衡豆粉年糕、柿饼和药食这类甜糯的小吃。寒冷的日子里配上烤红薯，暖意叠加得很舒服。避免辣炒年糕等辛辣食物，辣味会重叠。", null, "姜酱开封后冷藏，用干净勺子取用；若有霉味或异常酸味请勿饮用。"],
-      "zh-TW": ["生薑茶", "以蜂蜜蜜漬或煎煮生薑的飲品，特征是辛辣與甜味之間的張力。", "不發酵 · 無咖啡因", "蜜漬2勺配200毫升", "1次", "用95度水沖開；現切生薑則泡5分鐘。", "栽培於溫暖濕潤氣候，中國山東萊蕪為知名產地，韓國也有種植；採收時期改變辣味的質地。", "辛香與喉間餘熱之上，疊加蜂蜜的甜味。", "快感冒時，或飯後。", "久煮會使香氣減少、只剩辣味，宜以熱水沖開或短時浸泡。", "辛辣的熱感與甜味，能平衡黃豆粉年糕、柿餅和藥食這類香甜有嚼勁的點心。冷天裡配上烤地瓜，暖意疊加起來特別舒服。避免辣炒年糕等辛辣食物，辣味會重疊。", null, "薑醬開封後冷藏，用乾淨勺子取用；若有霉味或異常酸味請勿飲用。"]
+      ko: ["생강", "얇게 썬 생강을 꿀에 절이거나 달여 마시는 음료 — 알싸한 매운맛과 단맛의 긴장이 특징입니다.", "무산화 · 카페인 없음", "청 2큰술에 200ml", "1회", "95도 물에 타서. 생강을 직접 썬다면 5분 우립니다.", "따뜻하고 습한 기후에서 재배되며 중국 산동성 라이우가 이름난 산지이고 한국에서도 기릅니다. 수확 시기에 따라 매운맛의 결이 달라집니다.", "알싸한 향과 목에 남는 열감 위에 꿀의 단맛이 겹쳐 전개됩니다.", "감기 기운이 있을 때, 식후.", "너무 오래 끓이면 향이 줄고 매운맛만 남으므로, 뜨거운 물에 타거나 짧게 우려 내십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "알싸한 매운맛과 단맛이 인절미·곶감·약식처럼 달고 쫀득한 간식과 균형을 이룹니다. 추운 날 구운 고구마와 함께하면 온기가 더해져 잘 어울립니다. 떡볶이 같은 매운 음식과는 매운맛이 겹쳐 피하세요.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 청은 개봉 후 냉장하고 깨끗한 숟가락으로 덜어 쓰십시오. 곰팡이나 이상한 신맛이 나면 드시지 마십시오."],
+      en: ["Ginger Tea", "A drink of ginger preserved in honey or simmered — defined by the tension between pungent heat and sweetness.", "None · caffeine-free", "2 spoons of cheong to 200 ml", "One brew", "Stir into 95 °C water; sliced fresh ginger needs 5 minutes.", "Grown in warm, humid climates; Laiwu in Shandong is a named origin and Korea grows its own. Harvest timing changes the texture of the heat.", "Pungent aroma and lingering warmth in the throat, layered with honeyed sweetness.", "When a cold is coming, or after a meal.", "Long boiling strips the aroma and leaves only pungency, so dissolve it in hot water or steep briefly.", "Its pungent heat and sweetness balance sweet, chewy snacks like injeolmi, dried persimmon, and yaksik. With roasted sweet potato on a cold day, the warmth adds up nicely. Avoid spicy food like tteokbokki, where the heat overlaps.", null, "Refrigerate cheong after opening and use a clean spoon; do not drink it if it smells mouldy or oddly sour."],
+      "zh-CN": ["生姜茶", "以蜂蜜蜜渍或煎煮生姜的饮品——特征是辛辣与甜味之间的张力。", "不发酵 · 无咖啡因", "蜜渍2勺配200毫升", "1次", "用95度水冲开；现切生姜则泡5分钟。", "栽培于温暖湿润气候，中国山东莱芜为知名产地，韩国也有种植；采收时期改变辣味的质地。", "辛香与喉间余热之上，叠加蜂蜜的甜味。", "快感冒时，或饭后。", "久煮会使香气减少、只剩辣味，宜以热水冲开或短时浸泡。", "它辛辣的热感与甘甜能平衡豆粉年糕、柿饼和药食这类甜糯的小吃。寒冷的日子里配上烤红薯，暖意叠加得很舒服。避免辣炒年糕等辛辣食物，辣味会重叠。", null, "姜酱开封后冷藏，用干净勺子取用；若有霉味或异常酸味请勿饮用。"],
+      "zh-TW": ["生薑茶", "以蜂蜜蜜漬或煎煮生薑的飲品——特征是辛辣與甜味之間的張力。", "不發酵 · 無咖啡因", "蜜漬2勺配200毫升", "1次", "用95度水沖開；現切生薑則泡5分鐘。", "栽培於溫暖濕潤氣候，中國山東萊蕪為知名產地，韓國也有種植；採收時期改變辣味的質地。", "辛香與喉間餘熱之上，疊加蜂蜜的甜味。", "快感冒時，或飯後。", "久煮會使香氣減少、只剩辣味，宜以熱水沖開或短時浸泡。", "辛辣的熱感與甜味，能平衡黃豆粉年糕、柿餅和藥食這類香甜有嚼勁的點心。冷天裡配上烤地瓜，暖意疊加起來特別舒服。避免辣炒年糕等辛辣食物，辣味會重疊。", null, "薑醬開封後冷藏，用乾淨勺子取用；若有霉味或異常酸味請勿飲用。"]
     },
     {
       id: "fruit-yuja",
@@ -6401,10 +6401,10 @@ window.TEAFaiData = (function () {
       m: 1,
       ox: 0,
       x: {"en": ["Late-autumn yuja is sliced whole, seeds removed, preserved in honey or sugar as cheong, then dissolved in hot water. The peel ratio sets the balance of aroma and bitterness.", "Putting up yuja-cheong for winter, one jar lasting the season, is remembered household work, its scent tied to south-coast origins."], "ko": ["늦가을 유자를 껍질째 썰어 씨를 정리하고 꿀·설탕에 재워 청을 만든 뒤, 뜨거운 물에 타서 마십니다. 껍질 비율이 향과 쌉싸름함의 균형을 정합니다.", "겨울에 유자청을 담가 한 병으로 계절을 나는 집안일의 풍경이 전해지며, 남해안 산지의 이름과 향이 함께 기억됩니다."], "zh-CN": ["晚秋柚子连皮切片去籽，以蜂蜜或砂糖蜜渍成酱，再冲入热水。果皮比例决定香气与苦味的平衡。", "冬季制作柚子酱、一罐度过一季是被讲述的家务景象，其香气与南海岸产地一同被记住。"], "zh-TW": ["晚秋柚子連皮切片去籽，以蜂蜜或砂糖蜜漬成醬，再沖入熱水。果皮比例決定香氣與苦味的平衡。", "冬季製作柚子醬、一罐度過一季是被講述的家務景象，其香氣與南海岸產地一同被記住。"]},
-      ko: ["유자", "유자를 껍질째 꿀에 절인 청을 타는 겨울 음료로, 감귤 껍질의 향과 산뜻한 산미가 특징입니다.", "무산화 · 카페인 없음", "청 2큰술에 200ml", "1회", "80도 물에 타야 향이 살아 있습니다.", "전남 고흥·완도 등 남해안이 대표 산지입니다. 늦가을 일조와 해풍, 껍질 비율이 향을 좌우합니다.", "감귤 껍질의 상쾌한 향과 산미 위에 꿀의 단맛이 겹치고, 끝은 옅게 쌉싸름합니다.", "과일, 디저트, 목이 아플 때.", "끓는 물보다 80℃ 안팎의 물이 휘발성 껍질 향을 살립니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "상큼한 유자 향과 새콤달콤함이 카스텔라·마들렌·치즈케이크의 버터 풍미를 산뜻하게 씻어 줍니다. 가벼운 샌드위치와도 잘 맞습니다. 진한 초콜릿 디저트와는 향이 부딪힐 수 있어 피하는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 청은 개봉 후 냉장하고 마른 숟가락으로 덜어 곰팡이를 막으십시오. 향이 살아 있을 때 몇 달 안에 드십시오."],
-      en: ["Citron Tea", "A winter drink of whole yuja preserved in honey, marked by citrus-peel aroma and bright acidity.", "None · caffeine-free", "2 spoons of cheong to 200 ml", "One brew", "80 °C keeps the aroma; boiling water flattens it.", "Goheung and Wando on the south coast are the leading origins; late-autumn sun, sea wind and peel ratio govern the scent.", "Fresh peel aroma and acidity layered with honeyed sweetness, finishing faintly bitter.", "Fruit, desserts, a sore throat.", "Water around 80 °C rather than boiling keeps the volatile peel aroma alive.", "The bright citron aroma and sweet-tart flavor refreshingly wash down the buttery richness of castella, madeleines, and cheesecake. It also suits a light sandwich. Avoid dark chocolate desserts, whose aroma can clash with the citron.", null, "Refrigerate the cheong after opening and use a dry spoon against mould; drink within a few months while the aroma lives."],
-      "zh-CN": ["柚子茶", "将柚子连皮以蜂蜜蜜渍冲泡的冬季饮品，特征是柑橘皮香与明亮酸味。", "不发酵 · 无咖啡因", "蜜渍2勺配200毫升", "1次", "用80度水冲，香气才在。", "全罗南道高兴、莞岛等南海岸为代表产地；晚秋日照、海风与果皮比例决定香气。", "果皮清香与酸味之上叠加蜂蜜甜味，尾端淡淡苦味。", "水果、甜点、嗓子不舒服时。", "约80℃的水比沸水更能保留挥发性的果皮香气。", "明亮的柚子香气与酸甜滋味能清爽地洗去卡斯特拉、玛德琳和芝士蛋糕的黄油浓郁感。配清淡的三明治也很合适。避免黑巧克力甜点，其香气可能与柚子相冲。", null, "柚子酱开封后冷藏，用干勺取用防霉；趁香气新鲜数月内饮用。"],
-      "zh-TW": ["柚子茶", "將柚子連皮以蜂蜜蜜漬沖泡的冬季飲品，特征是柑橘皮香與明亮酸味。", "不發酵 · 無咖啡因", "蜜漬2勺配200毫升", "1次", "用80度水沖，香氣才在。", "全羅南道高興、莞島等南海岸為代表產地；晚秋日照、海風與果皮比例決定香氣。", "果皮清香與酸味之上疊加蜂蜜甜味，尾端淡淡苦味。", "水果、甜點、嗓子不舒服時。", "約80℃的水比沸水更能保留揮發性的果皮香氣。", "明亮的柚子香氣與酸甜滋味，能清爽地洗去卡斯特拉蛋糕、瑪德蓮和起司蛋糕的奶油濃郁感。也適合搭配清淡的三明治。避免黑巧克力甜點，其香氣可能與柚子相衝。", null, "柚子醬開封後冷藏，用乾勺取用防霉；趁香氣新鮮數月內飲用。"]
+      ko: ["유자", "유자를 껍질째 꿀에 절인 청을 타는 겨울 음료 — 감귤 껍질의 향과 산뜻한 산미가 특징입니다.", "무산화 · 카페인 없음", "청 2큰술에 200ml", "1회", "80도 물에 타야 향이 살아 있습니다.", "전남 고흥·완도 등 남해안이 대표 산지입니다. 늦가을 일조와 해풍, 껍질 비율이 향을 좌우합니다.", "감귤 껍질의 상쾌한 향과 산미 위에 꿀의 단맛이 겹치고, 끝은 옅게 쌉싸름합니다.", "과일, 디저트, 목이 아플 때.", "끓는 물보다 80℃ 안팎의 물이 휘발성 껍질 향을 살립니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "상큼한 유자 향과 새콤달콤함이 카스텔라·마들렌·치즈케이크의 버터 풍미를 산뜻하게 씻어 줍니다. 가벼운 샌드위치와도 잘 맞습니다. 진한 초콜릿 디저트와는 향이 부딪힐 수 있어 피하는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 청은 개봉 후 냉장하고 마른 숟가락으로 덜어 곰팡이를 막으십시오. 향이 살아 있을 때 몇 달 안에 드십시오."],
+      en: ["Citron Tea", "A winter drink of whole yuja preserved in honey — marked by citrus-peel aroma and bright acidity.", "None · caffeine-free", "2 spoons of cheong to 200 ml", "One brew", "80 °C keeps the aroma; boiling water flattens it.", "Goheung and Wando on the south coast are the leading origins; late-autumn sun, sea wind and peel ratio govern the scent.", "Fresh peel aroma and acidity layered with honeyed sweetness, finishing faintly bitter.", "Fruit, desserts, a sore throat.", "Water around 80 °C rather than boiling keeps the volatile peel aroma alive.", "The bright citron aroma and sweet-tart flavor refreshingly wash down the buttery richness of castella, madeleines, and cheesecake. It also suits a light sandwich. Avoid dark chocolate desserts, whose aroma can clash with the citron.", null, "Refrigerate the cheong after opening and use a dry spoon against mould; drink within a few months while the aroma lives."],
+      "zh-CN": ["柚子茶", "将柚子连皮以蜂蜜蜜渍冲泡的冬季饮品——特征是柑橘皮香与明亮酸味。", "不发酵 · 无咖啡因", "蜜渍2勺配200毫升", "1次", "用80度水冲，香气才在。", "全罗南道高兴、莞岛等南海岸为代表产地；晚秋日照、海风与果皮比例决定香气。", "果皮清香与酸味之上叠加蜂蜜甜味，尾端淡淡苦味。", "水果、甜点、嗓子不舒服时。", "约80℃的水比沸水更能保留挥发性的果皮香气。", "明亮的柚子香气与酸甜滋味能清爽地洗去卡斯特拉、玛德琳和芝士蛋糕的黄油浓郁感。配清淡的三明治也很合适。避免黑巧克力甜点，其香气可能与柚子相冲。", null, "柚子酱开封后冷藏，用干勺取用防霉；趁香气新鲜数月内饮用。"],
+      "zh-TW": ["柚子茶", "將柚子連皮以蜂蜜蜜漬沖泡的冬季飲品——特征是柑橘皮香與明亮酸味。", "不發酵 · 無咖啡因", "蜜漬2勺配200毫升", "1次", "用80度水沖，香氣才在。", "全羅南道高興、莞島等南海岸為代表產地；晚秋日照、海風與果皮比例決定香氣。", "果皮清香與酸味之上疊加蜂蜜甜味，尾端淡淡苦味。", "水果、甜點、嗓子不舒服時。", "約80℃的水比沸水更能保留揮發性的果皮香氣。", "明亮的柚子香氣與酸甜滋味，能清爽地洗去卡斯特拉蛋糕、瑪德蓮和起司蛋糕的奶油濃郁感。也適合搭配清淡的三明治。避免黑巧克力甜點，其香氣可能與柚子相衝。", null, "柚子醬開封後冷藏，用乾勺取用防霉；趁香氣新鮮數月內飲用。"]
     },
     {
       id: "fruit-omija",
@@ -6423,10 +6423,10 @@ window.TEAFaiData = (function () {
       m: 1,
       ox: 0,
       x: {"en": ["Berries ripened red in September are dried and infused, or preserved in sugar as cheong and drunk cold. Long hot steeping strengthens astringency.", "The five-flavour name is a story that leads sensation; in fact sourness and sweetness stand out, the rest felt as nuance."], "ko": ["9월 붉게 익은 열매를 말려 우려내거나 설탕에 재워 청으로 만들어 차게 타서 마십니다. 뜨거운 물에 오래 우리면 떫음이 강해집니다.", "다섯 가지 맛이라는 이름이 감각을 이끄는 이야기로 전해지며, 실제로는 신맛과 단맛이 또렷하고 나머지는 뉘앙스로 느껴집니다."], "zh-CN": ["9月变红成熟的果实晒干冲泡，或以砂糖蜜渍成酱冷饮。热水久泡会使涩感增强。", "“五味”之名是引导感官的故事；实际上酸味与甜味鲜明，其余只是细微感。"], "zh-TW": ["9月變紅成熟的果實曬乾沖泡，或以砂糖蜜漬成醬冷飲。熱水久泡會使澀感增強。", "「五味」之名是引導感官的故事；實際上酸味與甜味鮮明，其餘只是細微感。"]},
-      ko: ["오미자", "붉은 오미자 열매를 우려내거나 청으로 타는 음료로, 또렷한 신맛과 붉은 수색이 특징입니다.", "무산화 · 카페인 없음", "청 2큰술에 200ml, 냉수도 좋습니다", "1회", "찬물에 타면 산뜻하고, 뜨거운 물에는 향이 날아갑니다.", "경북 문경과 강원 정선이 대표 산지입니다. 서늘한 산지에서 9월 무렵 붉게 익은 열매를 씁니다.", "신맛이 먼저 오고 단맛이 받치며, 옅은 쓴맛과 떫음이 배경으로 겹칩니다.", "여름 화채, 한과.", "찬물 추출이나 차게 탄 청이 산미를 살립니다. 뜨거운 물에 오래 우리면 떫음이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "다섯 가지 맛 중에서도 또렷한 신맛이 삼겹살이나 전처럼 기름진 음식의 느끼함을 씻어 줍니다. 화전·인절미 같은 떡과도 새콤달콤하게 어울립니다. 레몬타르트처럼 신맛이 강한 디저트와는 신맛이 겹쳐 피하세요.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 말린 열매는 습기에 뭉치고 상하기 쉬우니 밀봉해 서늘하고 어두운 곳에 두고 개봉 후 냉장하십시오. 빛에 붉은빛이 바랩니다."],
-      en: ["Schisandra Tea", "A drink of red schisandra berries, infused or as cheong, marked by clear sourness and a red liquor.", "None · caffeine-free", "2 spoons of cheong to 200 ml; cold water works too", "One brew", "Cold water keeps it bright; hot water drives the aroma off.", "Mungyeong and Jeongseon are the leading origins; berries ripened red around September in cool mountain country are used.", "Sourness first, sweetness supporting, faint bitterness and astringency layered behind.", "Summer fruit punch, Korean sweets.", "Cold extraction or chilled cheong keeps the acidity bright; long hot steeping strengthens astringency.", "Its clear sourness, foremost of the five flavors, washes away the greasiness of rich food like pork belly and jeon. It also goes sweetly and tartly with rice cakes like hwajeon and injeolmi. Avoid strongly sour desserts like lemon tart, where the sourness doubles up.", null, "Dried berries clump and spoil with moisture, so seal them somewhere cool and dark and refrigerate after opening; light fades the red."],
-      "zh-CN": ["五味子茶", "以红色五味子果实冲泡或蜜渍的饮品，特征是鲜明酸味与红色汤色。", "不发酵 · 无咖啡因", "蜜渍2勺配200毫升，冷水也可", "1次", "冷水冲更清爽，热水会把香气赶走。", "庆尚北道闻庆与江原道旌善为代表产地，使用凉爽山地约9月变红成熟的果实。", "酸味先至，甜味支撑，淡淡苦味与涩感叠于背景。", "夏日花菜、韩式点心。", "冷泡或冷饮蜜渍酱可保留酸味的明亮；热水久泡涩感增强。", "五味之中最为突出的清亮酸味，能洗去五花肉、煎饼等丰盛食物的油腻。配花煎饼、豆粉年糕等米糕也酸甜相宜。避免柠檬塔等酸味强烈的甜点，酸味会叠加。", null, "干果受潮易结块变质，应密封置于阴凉暗处，开封后冷藏；光照会使红色褪去。"],
-      "zh-TW": ["五味子茶", "以紅色五味子果實沖泡或蜜漬的飲品，特征是鮮明酸味與紅色湯色。", "不發酵 · 無咖啡因", "蜜漬2勺配200毫升，冷水也可", "1次", "冷水沖更清爽，熱水會把香氣趕走。", "慶尚北道聞慶與江原道旌善為代表產地，使用涼爽山地約9月變紅成熟的果實。", "酸味先至，甜味支撐，淡淡苦味與澀感疊於背景。", "夏日花菜、韓式點心。", "冷泡或冷飲蜜漬醬可保留酸味的明亮；熱水久泡澀感增強。", "五味之中最突出的清澈酸味，能洗去五花肉、煎餅等豐盛食物的油膩。也與花煎、黃豆粉年糕等年糕類酸甜相配。避免檸檬塔等酸味強烈的甜點，酸味會加倍。", null, "乾果受潮易結塊變質，應密封置於陰涼暗處，開封後冷藏；光照會使紅色褪去。"]
+      ko: ["오미자", "붉은 오미자 열매를 우려내거나 청으로 타는 음료 — 또렷한 신맛과 붉은 수색이 특징입니다.", "무산화 · 카페인 없음", "청 2큰술에 200ml, 냉수도 좋습니다", "1회", "찬물에 타면 산뜻하고, 뜨거운 물에는 향이 날아갑니다.", "경북 문경과 강원 정선이 대표 산지입니다. 서늘한 산지에서 9월 무렵 붉게 익은 열매를 씁니다.", "신맛이 먼저 오고 단맛이 받치며, 옅은 쓴맛과 떫음이 배경으로 겹칩니다.", "여름 화채, 한과.", "찬물 추출이나 차게 탄 청이 산미를 살립니다. 뜨거운 물에 오래 우리면 떫음이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "다섯 가지 맛 중에서도 또렷한 신맛이 삼겹살이나 전처럼 기름진 음식의 느끼함을 씻어 줍니다. 화전·인절미 같은 떡과도 새콤달콤하게 어울립니다. 레몬타르트처럼 신맛이 강한 디저트와는 신맛이 겹쳐 피하세요.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 말린 열매는 습기에 뭉치고 상하기 쉬우니 밀봉해 서늘하고 어두운 곳에 두고 개봉 후 냉장하십시오. 빛에 붉은빛이 바랩니다."],
+      en: ["Schisandra Tea", "A drink of red schisandra berries — infused or as cheong, marked by clear sourness and a red liquor.", "None · caffeine-free", "2 spoons of cheong to 200 ml; cold water works too", "One brew", "Cold water keeps it bright; hot water drives the aroma off.", "Mungyeong and Jeongseon are the leading origins; berries ripened red around September in cool mountain country are used.", "Sourness first, sweetness supporting, faint bitterness and astringency layered behind.", "Summer fruit punch, Korean sweets.", "Cold extraction or chilled cheong keeps the acidity bright; long hot steeping strengthens astringency.", "Its clear sourness, foremost of the five flavors, washes away the greasiness of rich food like pork belly and jeon. It also goes sweetly and tartly with rice cakes like hwajeon and injeolmi. Avoid strongly sour desserts like lemon tart, where the sourness doubles up.", null, "Dried berries clump and spoil with moisture, so seal them somewhere cool and dark and refrigerate after opening; light fades the red."],
+      "zh-CN": ["五味子茶", "以红色五味子果实冲泡或蜜渍的饮品——特征是鲜明酸味与红色汤色。", "不发酵 · 无咖啡因", "蜜渍2勺配200毫升，冷水也可", "1次", "冷水冲更清爽，热水会把香气赶走。", "庆尚北道闻庆与江原道旌善为代表产地，使用凉爽山地约9月变红成熟的果实。", "酸味先至，甜味支撑，淡淡苦味与涩感叠于背景。", "夏日花菜、韩式点心。", "冷泡或冷饮蜜渍酱可保留酸味的明亮；热水久泡涩感增强。", "五味之中最为突出的清亮酸味，能洗去五花肉、煎饼等丰盛食物的油腻。配花煎饼、豆粉年糕等米糕也酸甜相宜。避免柠檬塔等酸味强烈的甜点，酸味会叠加。", null, "干果受潮易结块变质，应密封置于阴凉暗处，开封后冷藏；光照会使红色褪去。"],
+      "zh-TW": ["五味子茶", "以紅色五味子果實沖泡或蜜漬的飲品——特征是鮮明酸味與紅色湯色。", "不發酵 · 無咖啡因", "蜜漬2勺配200毫升，冷水也可", "1次", "冷水沖更清爽，熱水會把香氣趕走。", "慶尚北道聞慶與江原道旌善為代表產地，使用涼爽山地約9月變紅成熟的果實。", "酸味先至，甜味支撐，淡淡苦味與澀感疊於背景。", "夏日花菜、韓式點心。", "冷泡或冷飲蜜漬醬可保留酸味的明亮；熱水久泡澀感增強。", "五味之中最突出的清澈酸味，能洗去五花肉、煎餅等豐盛食物的油膩。也與花煎、黃豆粉年糕等年糕類酸甜相配。避免檸檬塔等酸味強烈的甜點，酸味會加倍。", null, "乾果受潮易結塊變質，應密封置於陰涼暗處，開封後冷藏；光照會使紅色褪去。"]
     },
     {
       id: "herb-ssanghwa",
@@ -6439,10 +6439,10 @@ window.TEAFaiData = (function () {
       sub: "Ssanghwa Tea",
       ox: 0,
       x: {"en": ["White peony, prepared rehmannia, astragalus, angelica, cnidium, cinnamon and licorice are decocted long with ginger and jujube; licorice and jujube sweetness and cinnamon and ginger aroma tune the bitterness.", "Served with a floating yolk in the old dabang, ssanghwa is remembered as a scene of one era's tea-house culture."], "ko": ["백작약·숙지황·황기·당귀·천궁·계피·감초에 생강·대추를 더해 오래 달입니다. 감초와 대추의 단맛, 계피와 생강의 향이 쓴맛을 조율합니다.", "다방에서 노른자를 띄워 내던 풍경이 한 시대 찻집 문화를 보여 주는 이야기로 전해집니다."], "zh-CN": ["白芍、熟地黄、黄芪、当归、川芎、桂皮、甘草加生姜、红枣久煎；甘草与红枣的甜味、桂皮与生姜的香气调和苦味。", "旧茶坊中浮着蛋黄的双和茶，被讲述为一个时代茶馆文化的场景。"], "zh-TW": ["白芍、熟地黃、黃芪、當歸、川芎、桂皮、甘草加生薑、紅棗久煎；甘草與紅棗的甜味、桂皮與生薑的香氣調和苦味。", "舊茶坊中浮著蛋黃的雙和茶，被講述為一個時代茶館文化的場景。"]},
-      ko: ["쌍화차", "아홉 가지 약재를 달인 한방차로, 쓴맛과 단맛이 깊고 묵직하게 겹쳐지는 것이 특징입니다.", "무산화 · 카페인 없음", "한 팩(200ml)을 그대로", "1회", "달인 액을 데워 마십니다. 계란노른자를 풀어 넣기도 합니다.", "여러 산지의 약재가 모이는 블렌딩입니다. 재료의 산지·가공 상태와 배합 비율이 품질을 정합니다.", "약재의 쓴맛과 단맛 위에 계피·생강의 따뜻한 향이 겹쳐 전개됩니다.", "피로할 때, 겨울, 식후.", "데워서 드시고, 꿀이나 대추청을 더하면 쓴맛이 둥글어집니다. 약 복용·임신 중에는 구성을 확인하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "깊고 달콤한 약재 풍미가 약식·인절미·곶감 같은 겨울 간식과 잘 어울리고, 구운 밤과도 결이 맞습니다. 진한 바디가 든든한 간식의 무게를 받아 줍니다. 샐러드처럼 가벼운 음식과는 차의 풍미가 너무 강해 피하는 게 좋습니다.", null, "구매 요령: 구성과 유통기한이 표시된 소포장을 고르십시오. 보관 방법: 약재 향이 빠지고 습기에 벌레가 생기기 쉬우니 밀봉해 건조하고 서늘한 곳에 두십시오."],
-      en: ["Ssanghwa Tea", "A herbal decoction of nine medicinals, marked by bitterness and sweetness layered deep and heavy.", "None · caffeine-free", "One 200 ml pack, as is", "One brew", "Warm the decoction; some stir in an egg yolk.", "A blend of medicinals from many origins; ingredient origin, processing state and ratio set the quality.", "Medicinal bitterness and sweetness layered with the warm aroma of cinnamon and ginger.", "When tired, in winter, after meals.", "Serve warm; honey or jujube cheong rounds the bitterness. Check ingredients if medicated or pregnant.", "Its deep, sweet herbal flavor pairs well with winter snacks like yaksik, injeolmi, and dried persimmon, and matches roasted chestnuts too. The full body stands up to hearty snacks. Avoid light food like salads, where the tea's flavor overwhelms.", null, "Seal and keep dry and cool, as aroma fades and moisture invites insects; choose small packs listing ingredients and expiry."],
-      "zh-CN": ["双和茶", "九味药材煎煮的韩方茶，特征是苦味与甜味深沉厚重地叠加。", "不发酵 · 无咖啡因", "一包（200毫升）直接喝", "1次", "把熬好的药汤温热喝，也有人打一个蛋黄进去。", "多地药材的拼配；原料产地、加工状态与配比决定品质。", "药材苦味与甜味之上，叠加桂皮与生姜的暖香。", "疲劳时、冬天、饭后。", "温热饮用，加蜂蜜或红枣酱可使苦味圆润；服药或怀孕者请确认成分。", "它深厚甘甜的草本风味与药食、豆粉年糕、柿饼等冬日小吃很搭配，也配烤栗子。饱满的体感能站稳于扎实的小吃旁。避免沙拉等清淡食物，茶的风味会压过食物。", null, "密封置于干燥阴凉处，香气易散、受潮易生虫；选择标明成分与保质期的小包装。"],
-      "zh-TW": ["雙和茶", "九味藥材煎煮的韓方茶，特征是苦味與甜味深沉厚重地疊加。", "不發酵 · 無咖啡因", "一包（200毫升）直接喝", "1次", "把熬好的藥湯溫熱喝，也有人打一個蛋黃進去。", "多地藥材的拼配；原料產地、加工狀態與配比決定品質。", "藥材苦味與甜味之上，疊加桂皮與生薑的暖香。", "疲勞時、冬天、飯後。", "溫熱飲用，加蜂蜜或紅棗醬可使苦味圓潤；服藥或懷孕者請確認成分。", "深沉香甜的藥草風味，與藥食、黃豆粉年糕、柿餅等冬季點心很搭，配烤栗子也不錯。厚實的茶身能駕馭扎實的點心。避免沙拉等清淡食物，茶的風味會壓過食物。", null, "密封置於乾燥陰涼處，香氣易散、受潮易生蟲；選擇標明成分與保質期的小包裝。"]
+      ko: ["쌍화차", "아홉 가지 약재를 달인 한방차 — 쓴맛과 단맛이 깊고 묵직하게 겹쳐지는 것이 특징입니다.", "무산화 · 카페인 없음", "한 팩(200ml)을 그대로", "1회", "달인 액을 데워 마십니다. 계란노른자를 풀어 넣기도 합니다.", "여러 산지의 약재가 모이는 블렌딩입니다. 재료의 산지·가공 상태와 배합 비율이 품질을 정합니다.", "약재의 쓴맛과 단맛 위에 계피·생강의 따뜻한 향이 겹쳐 전개됩니다.", "피로할 때, 겨울, 식후.", "데워서 드시고, 꿀이나 대추청을 더하면 쓴맛이 둥글어집니다. 약 복용·임신 중에는 구성을 확인하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "깊고 달콤한 약재 풍미가 약식·인절미·곶감 같은 겨울 간식과 잘 어울리고, 구운 밤과도 결이 맞습니다. 진한 바디가 든든한 간식의 무게를 받아 줍니다. 샐러드처럼 가벼운 음식과는 차의 풍미가 너무 강해 피하는 게 좋습니다.", null, "구매 요령: 구성과 유통기한이 표시된 소포장을 고르십시오. 보관 방법: 약재 향이 빠지고 습기에 벌레가 생기기 쉬우니 밀봉해 건조하고 서늘한 곳에 두십시오."],
+      en: ["Ssanghwa Tea", "A herbal decoction of nine medicinals — marked by bitterness and sweetness layered deep and heavy.", "None · caffeine-free", "One 200 ml pack, as is", "One brew", "Warm the decoction; some stir in an egg yolk.", "A blend of medicinals from many origins; ingredient origin, processing state and ratio set the quality.", "Medicinal bitterness and sweetness layered with the warm aroma of cinnamon and ginger.", "When tired, in winter, after meals.", "Serve warm; honey or jujube cheong rounds the bitterness. Check ingredients if medicated or pregnant.", "Its deep, sweet herbal flavor pairs well with winter snacks like yaksik, injeolmi, and dried persimmon, and matches roasted chestnuts too. The full body stands up to hearty snacks. Avoid light food like salads, where the tea's flavor overwhelms.", null, "Seal and keep dry and cool, as aroma fades and moisture invites insects; choose small packs listing ingredients and expiry."],
+      "zh-CN": ["双和茶", "九味药材煎煮的韩方茶——特征是苦味与甜味深沉厚重地叠加。", "不发酵 · 无咖啡因", "一包（200毫升）直接喝", "1次", "把熬好的药汤温热喝，也有人打一个蛋黄进去。", "多地药材的拼配；原料产地、加工状态与配比决定品质。", "药材苦味与甜味之上，叠加桂皮与生姜的暖香。", "疲劳时、冬天、饭后。", "温热饮用，加蜂蜜或红枣酱可使苦味圆润；服药或怀孕者请确认成分。", "它深厚甘甜的草本风味与药食、豆粉年糕、柿饼等冬日小吃很搭配，也配烤栗子。饱满的体感能站稳于扎实的小吃旁。避免沙拉等清淡食物，茶的风味会压过食物。", null, "密封置于干燥阴凉处，香气易散、受潮易生虫；选择标明成分与保质期的小包装。"],
+      "zh-TW": ["雙和茶", "九味藥材煎煮的韓方茶——特征是苦味與甜味深沉厚重地疊加。", "不發酵 · 無咖啡因", "一包（200毫升）直接喝", "1次", "把熬好的藥湯溫熱喝，也有人打一個蛋黃進去。", "多地藥材的拼配；原料產地、加工狀態與配比決定品質。", "藥材苦味與甜味之上，疊加桂皮與生薑的暖香。", "疲勞時、冬天、飯後。", "溫熱飲用，加蜂蜜或紅棗醬可使苦味圓潤；服藥或懷孕者請確認成分。", "深沉香甜的藥草風味，與藥食、黃豆粉年糕、柿餅等冬季點心很搭，配烤栗子也不錯。厚實的茶身能駕馭扎實的點心。避免沙拉等清淡食物，茶的風味會壓過食物。", null, "密封置於乾燥陰涼處，香氣易散、受潮易生蟲；選擇標明成分與保質期的小包裝。"]
     },
     {
       id: "herb-dunggulle",
@@ -6455,10 +6455,10 @@ window.TEAFaiData = (function () {
       sub: "Solomon's Seal Tea",
       ox: 0,
       x: {"en": ["Autumn-dug rhizomes are washed, sliced, dried and roasted for a savoury aroma; the roast degree sets the balance of nuttiness and bitterness.", "Familiar as the drink set out instead of water in restaurants, it earned its standing at the everyday table."], "ko": ["가을에 캔 뿌리줄기를 씻어 썰고 말린 뒤 덖어 구수한 향을 냅니다. 덖음의 정도가 고소함과 쓴맛의 균형을 정합니다.", "식당의 물 대신 놓이는 음료로 익숙해진 둥굴레차는 일상 식탁에서 위상을 얻은 덖은 뿌리차로 전해집니다."], "zh-CN": ["秋季挖出的根茎洗净切片晒干后烘焙出香醇气息；烘焙程度决定香醇与苦味的平衡。", "作为餐馆中代替水的饮品为人熟知，其地位得自日常餐桌。"], "zh-TW": ["秋季挖出的根莖洗淨切片曬乾後烘焙出香醇氣息；烘焙程度決定香醇與苦味的平衡。", "作為餐館中代替水的飲品為人熟知，其地位得自日常餐桌。"]},
-      ko: ["둥굴레", "둥굴레 뿌리줄기를 말려 덖은 뿌리차로, 구수한 향과 옅은 단맛, 물처럼 가벼운 질감이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "95도에서 5분. 끓이면 더 구수합니다.", "한국 산지의 그늘진 땅에서 자라며 가을에 캔 뿌리줄기를 씁니다. 종의 차이와 덖음 정도가 맛을 좌우합니다.", "덖은 곡물을 닮은 구수한 향에 옅은 단맛이 겹치고 떫음은 거의 없습니다.", "식후, 밤, 디저트.", "덖은 뿌리는 5분 이상 우려야 맛이 나며, 끓이면 구수함이 깊어집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "덖은 뿌리의 구수함과 은은한 단맛이 김밥·주먹밥 같은 밥 요리와 자연스럽게 어울리고, 구운 고구마와도 잘 맞습니다. 자극이 적어 일상 식사 곁에 두기 좋습니다. 향신료가 강한 음식과는 구수한 맛이 묻혀 피하는 게 좋습니다.", null, "구매 요령: 조각이 고르고 지나치게 검지 않은 최근 제품을 고르십시오. 보관 방법: 덖은 향은 공기 중에 서서히 빠지니 밀봉해 습기 없는 곳에 두십시오."],
-      en: ["Solomon's Seal Tea", "A root tea of dried, roasted Solomon's seal rhizome, marked by savoury aroma, faint sweetness and a water-light texture.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes; simmering makes it nuttier.", "Grown in shaded Korean mountain soil; autumn-dug rhizomes are used. Species differences and roast degree govern taste.", "Roasted-grain savouriness layered with faint sweetness and almost no astringency.", "After meals, at night, with dessert.", "Steep the roasted root at least five minutes; simmering deepens the savouriness.", "The roasted root's toastiness and gentle sweetness go naturally with rice dishes like gimbap and rice balls, and with roasted sweet potato too. Mild and easy, it suits everyday meals. Avoid strongly spiced food, which buries its toasty flavor.", null, "The roast aroma fades in air, so seal it away from moisture; choose even, not over-blackened, recent stock."],
-      "zh-CN": ["玉竹茶", "玉竹根茎晒干烘焙的根茶，特征是香醇气息、淡淡甜味与如水般轻盈的质感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟，煮则更香。", "生长于韩国山地阴处，使用秋季挖出的根茎；种的差异与烘焙程度决定味道。", "烘焙谷物般的香醇叠加淡淡甜味，几乎没有涩感。", "饭后、夜里、配甜点。", "烘焙根至少浸泡5分钟，煎煮可使香醇更深。", "烤根茎的烘焙香与柔和甘甜自然地配紫菜包饭、饭团等米饭类食物，也配烤红薯。温和易饮，适合日常餐食。避免调味强烈的食物，会掩埋它的烘焙香。", null, "烘焙香会在空气中逐渐散失，应密封置于无潮处；选择切片均匀、不过黑的近期产品。"],
-      "zh-TW": ["玉竹茶", "玉竹根莖曬乾烘焙的根茶，特征是香醇氣息、淡淡甜味與如水般輕盈的質感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘，煮則更香。", "生長於韓國山地陰處，使用秋季挖出的根莖；種的差異與烘焙程度決定味道。", "烘焙穀物般的香醇疊加淡淡甜味，幾乎沒有澀感。", "飯後、夜裡、配甜點。", "烘焙根至少浸泡5分鐘，煎煮可使香醇更深。", "烤根的焦香與溫和甜味，與海苔飯捲、飯糰等米食自然相配，配烤地瓜也很好。味道溫和易飲，適合日常餐食。避免香料味重的食物，會掩蓋它的焦香。", null, "烘焙香會在空氣中逐漸散失，應密封置於無潮處；選擇切片均勻、不過黑的近期產品。"]
+      ko: ["둥굴레", "둥굴레 뿌리줄기를 말려 덖은 뿌리차 — 구수한 향과 옅은 단맛, 물처럼 가벼운 질감이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "95도에서 5분. 끓이면 더 구수합니다.", "한국 산지의 그늘진 땅에서 자라며 가을에 캔 뿌리줄기를 씁니다. 종의 차이와 덖음 정도가 맛을 좌우합니다.", "덖은 곡물을 닮은 구수한 향에 옅은 단맛이 겹치고 떫음은 거의 없습니다.", "식후, 밤, 디저트.", "덖은 뿌리는 5분 이상 우려야 맛이 나며, 끓이면 구수함이 깊어집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "덖은 뿌리의 구수함과 은은한 단맛이 김밥·주먹밥 같은 밥 요리와 자연스럽게 어울리고, 구운 고구마와도 잘 맞습니다. 자극이 적어 일상 식사 곁에 두기 좋습니다. 향신료가 강한 음식과는 구수한 맛이 묻혀 피하는 게 좋습니다.", null, "구매 요령: 조각이 고르고 지나치게 검지 않은 최근 제품을 고르십시오. 보관 방법: 덖은 향은 공기 중에 서서히 빠지니 밀봉해 습기 없는 곳에 두십시오."],
+      en: ["Solomon's Seal Tea", "A root tea of dried, roasted Solomon's seal rhizome — marked by savoury aroma, faint sweetness and a water-light texture.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes; simmering makes it nuttier.", "Grown in shaded Korean mountain soil; autumn-dug rhizomes are used. Species differences and roast degree govern taste.", "Roasted-grain savouriness layered with faint sweetness and almost no astringency.", "After meals, at night, with dessert.", "Steep the roasted root at least five minutes; simmering deepens the savouriness.", "The roasted root's toastiness and gentle sweetness go naturally with rice dishes like gimbap and rice balls, and with roasted sweet potato too. Mild and easy, it suits everyday meals. Avoid strongly spiced food, which buries its toasty flavor.", null, "The roast aroma fades in air, so seal it away from moisture; choose even, not over-blackened, recent stock."],
+      "zh-CN": ["玉竹茶", "玉竹根茎晒干烘焙的根茶——特征是香醇气息、淡淡甜味与如水般轻盈的质感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟，煮则更香。", "生长于韩国山地阴处，使用秋季挖出的根茎；种的差异与烘焙程度决定味道。", "烘焙谷物般的香醇叠加淡淡甜味，几乎没有涩感。", "饭后、夜里、配甜点。", "烘焙根至少浸泡5分钟，煎煮可使香醇更深。", "烤根茎的烘焙香与柔和甘甜自然地配紫菜包饭、饭团等米饭类食物，也配烤红薯。温和易饮，适合日常餐食。避免调味强烈的食物，会掩埋它的烘焙香。", null, "烘焙香会在空气中逐渐散失，应密封置于无潮处；选择切片均匀、不过黑的近期产品。"],
+      "zh-TW": ["玉竹茶", "玉竹根莖曬乾烘焙的根茶——特征是香醇氣息、淡淡甜味與如水般輕盈的質感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘，煮則更香。", "生長於韓國山地陰處，使用秋季挖出的根莖；種的差異與烘焙程度決定味道。", "烘焙穀物般的香醇疊加淡淡甜味，幾乎沒有澀感。", "飯後、夜裡、配甜點。", "烘焙根至少浸泡5分鐘，煎煮可使香醇更深。", "烤根的焦香與溫和甜味，與海苔飯捲、飯糰等米食自然相配，配烤地瓜也很好。味道溫和易飲，適合日常餐食。避免香料味重的食物，會掩蓋它的焦香。", null, "烘焙香會在空氣中逐漸散失，應密封置於無潮處；選擇切片均勻、不過黑的近期產品。"]
     },
     {
       id: "herb-barley",
@@ -6471,10 +6471,10 @@ window.TEAFaiData = (function () {
       sub: "Barley Tea",
       ox: 0,
       x: {"en": ["Hulled barley is roasted in its husk, boiled, then cooled and drunk; roast degree sets the balance of savouriness and bitterness.", "Remembered as the refrigerator jug of summer, it is a grain tea that occupied the place of water."], "ko": ["겉보리를 껍질째 덖어 끓는 물에 넣고 끓인 뒤 식혀 마십니다. 덖음의 정도가 구수함과 쓴맛의 균형을 정합니다.", "냉장고의 보리차 주전자로 기억되는 일상 음료로, 물의 자리를 차지해 온 곡물차로 전해집니다."], "zh-CN": ["带壳大麦连壳烘焙后煮水，放凉饮用；烘焙程度决定香醇与苦味的平衡。", "作为夏季冰箱中的茶壶被记住，是占据水之位置的谷物茶。"], "zh-TW": ["帶殼大麥連殼烘焙後煮水，放涼飲用；烘焙程度決定香醇與苦味的平衡。", "作為夏季冰箱中的茶壺被記住，是佔據水之位置的穀物茶。"]},
-      ko: ["보리", "겉보리를 덖어 끓여 마시는 일상 음료로, 구수한 향과 깔끔한 뒷맛이 특징입니다.", "무산화 · 카페인 없음", "1L에 덖은 보리 20g", "1회 (끓여 계속 마심)", "끓는 물에 10분.", "한국 전역에서 재배되는 겉보리를 껍질째 덖어 씁니다. 산지보다 덖음 기술과 신선도가 맛을 정합니다.", "구수한 덖은 곡물 향이 먼저 오고 뒷맛은 깔끔하게 정리됩니다.", "모든 식사, 매운 음식.", "끓는 물에 넣어 끓인 뒤 식혀 두고 마십니다. 오래 끓이면 색과 향이 진해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구수하고 깔끔한 맛이 비빔밥·김치찌개·삼겹살 등 한식 전반과 두루 잘 어울립니다. 기름진 음식을 먹을 때 함께 마시면 입안이 개운해집니다. 향이 섬세한 꽃 디저트와는 구수한 향이 앞설 수 있어 따로 즐기는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 습기와 주방 냄새를 먹기 쉬우니 밀폐 용기에 나눠 담아 서늘한 곳에 두십시오. 끓인 차는 냉장 보관하십시오."],
-      en: ["Barley Tea", "An everyday drink of roasted hulled barley boiled in water, marked by savoury aroma and a clean finish.", "None · caffeine-free", "20 g roasted barley to 1 L", "One boil, drunk through the day", "Simmer 10 minutes in boiling water.", "Hulled barley grown across Korea, roasted in its husk; roasting skill and freshness matter more than origin.", "Savoury roasted-grain aroma first, finishing clean.", "Every meal, spicy food.", "Boil in water, then cool and drink through the day; longer boiling deepens colour and aroma.", "Its toasty, clean taste goes with Korean food across the board — bibimbap, kimchi stew, pork belly. Drunk alongside rich food, it refreshes the palate. With delicately scented floral desserts, its toastiness can take over, so enjoy it separately.", null, "Divide into airtight containers in a cool place against moisture and kitchen smells; refrigerate the boiled tea."],
-      "zh-CN": ["麦茶", "带壳大麦烘焙煮水饮用的日常饮品，特征是香醇气息与干净余味。", "不发酵 · 无咖啡因", "1升水配炒大麦20克", "1次（煮后整天喝）", "沸水煮10分钟。", "使用韩国各地栽培的带壳大麦连壳烘焙；烘焙技术与新鲜度比产地更重要。", "香醇的烘焙谷物香先至，余味干净。", "所有餐食、辛辣料理。", "入水煮沸后放凉全天饮用；久煮色香加深。", "它烘焙而清爽的味道几乎能配所有韩餐——拌饭、泡菜汤、五花肉。随丰盛食物一起喝，能让口腔清爽。配香气精致的花香甜点时，它的烘焙香可能占据主导，那时请分开享用。", null, "分装密封容器置于阴凉处，防潮与厨房气味；煮好的茶冷藏保存。"],
-      "zh-TW": ["麥茶", "帶殼大麥烘焙煮水飲用的日常飲品，特征是香醇氣息與乾淨餘味。", "不發酵 · 無咖啡因", "1升水配炒大麥20公克", "1次（煮後整天喝）", "沸水煮10分鐘。", "使用韓國各地栽培的帶殼大麥連殼烘焙；烘焙技術與新鮮度比產地更重要。", "香醇的烘焙穀物香先至，餘味乾淨。", "所有餐食、辛辣料理。", "入水煮沸後放涼全天飲用；久煮色香加深。", "焦香清爽的滋味，與拌飯、泡菜湯、五花肉等韓式料理幾乎全面相配。配豐盛食物一起喝，能讓味蕾清爽。與香氣細緻的花香甜點同席時，焦香可能喧賓奪主，建議分開享用。", null, "分裝密封容器置於陰涼處，防潮與廚房氣味；煮好的茶冷藏保存。"]
+      ko: ["보리", "겉보리를 덖어 끓여 마시는 일상 음료 — 구수한 향과 깔끔한 뒷맛이 특징입니다.", "무산화 · 카페인 없음", "1L에 덖은 보리 20g", "1회 (끓여 계속 마심)", "끓는 물에 10분.", "한국 전역에서 재배되는 겉보리를 껍질째 덖어 씁니다. 산지보다 덖음 기술과 신선도가 맛을 정합니다.", "구수한 덖은 곡물 향이 먼저 오고 뒷맛은 깔끔하게 정리됩니다.", "모든 식사, 매운 음식.", "끓는 물에 넣어 끓인 뒤 식혀 두고 마십니다. 오래 끓이면 색과 향이 진해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구수하고 깔끔한 맛이 비빔밥·김치찌개·삼겹살 등 한식 전반과 두루 잘 어울립니다. 기름진 음식을 먹을 때 함께 마시면 입안이 개운해집니다. 향이 섬세한 꽃 디저트와는 구수한 향이 앞설 수 있어 따로 즐기는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 습기와 주방 냄새를 먹기 쉬우니 밀폐 용기에 나눠 담아 서늘한 곳에 두십시오. 끓인 차는 냉장 보관하십시오."],
+      en: ["Barley Tea", "An everyday drink of roasted hulled barley boiled in water — marked by savoury aroma and a clean finish.", "None · caffeine-free", "20 g roasted barley to 1 L", "One boil, drunk through the day", "Simmer 10 minutes in boiling water.", "Hulled barley grown across Korea, roasted in its husk; roasting skill and freshness matter more than origin.", "Savoury roasted-grain aroma first, finishing clean.", "Every meal, spicy food.", "Boil in water, then cool and drink through the day; longer boiling deepens colour and aroma.", "Its toasty, clean taste goes with Korean food across the board — bibimbap, kimchi stew, pork belly. Drunk alongside rich food, it refreshes the palate. With delicately scented floral desserts, its toastiness can take over, so enjoy it separately.", null, "Divide into airtight containers in a cool place against moisture and kitchen smells; refrigerate the boiled tea."],
+      "zh-CN": ["麦茶", "带壳大麦烘焙煮水饮用的日常饮品——特征是香醇气息与干净余味。", "不发酵 · 无咖啡因", "1升水配炒大麦20克", "1次（煮后整天喝）", "沸水煮10分钟。", "使用韩国各地栽培的带壳大麦连壳烘焙；烘焙技术与新鲜度比产地更重要。", "香醇的烘焙谷物香先至，余味干净。", "所有餐食、辛辣料理。", "入水煮沸后放凉全天饮用；久煮色香加深。", "它烘焙而清爽的味道几乎能配所有韩餐——拌饭、泡菜汤、五花肉。随丰盛食物一起喝，能让口腔清爽。配香气精致的花香甜点时，它的烘焙香可能占据主导，那时请分开享用。", null, "分装密封容器置于阴凉处，防潮与厨房气味；煮好的茶冷藏保存。"],
+      "zh-TW": ["麥茶", "帶殼大麥烘焙煮水飲用的日常飲品——特征是香醇氣息與乾淨餘味。", "不發酵 · 無咖啡因", "1升水配炒大麥20公克", "1次（煮後整天喝）", "沸水煮10分鐘。", "使用韓國各地栽培的帶殼大麥連殼烘焙；烘焙技術與新鮮度比產地更重要。", "香醇的烘焙穀物香先至，餘味乾淨。", "所有餐食、辛辣料理。", "入水煮沸後放涼全天飲用；久煮色香加深。", "焦香清爽的滋味，與拌飯、泡菜湯、五花肉等韓式料理幾乎全面相配。配豐盛食物一起喝，能讓味蕾清爽。與香氣細緻的花香甜點同席時，焦香可能喧賓奪主，建議分開享用。", null, "分裝密封容器置於陰涼處，防潮與廚房氣味；煮好的茶冷藏保存。"]
     },
     {
       id: "herb-persimmon",
@@ -6487,10 +6487,10 @@ window.TEAFaiData = (function () {
       sub: "Persimmon Leaf Tea",
       ox: 0,
       x: {"en": ["Early-summer leaves are picked and steamed or dried; steaming inactivates enzymes and reduces astringency and browning.", "Enjoying the household persimmon tree's leaves in summer first is remembered life culture."], "ko": ["초여름 감잎을 따서 찌거나 말려 만듭니다. 찌는 가공은 효소를 실활시켜 떫음과 갈변을 줄입니다.", "집집마다 있던 감나무의 잎을 여름에 먼저 즐기는 생활 문화로 전해집니다."], "zh-CN": ["初夏采叶蒸制或晒干；蒸制使酶失活，减少涩感与褐变。", "夏天先享用家中柿树的叶子，是被讲述的生活文化。"], "zh-TW": ["初夏採葉蒸製或曬乾；蒸製使酶失活，減少澀感與褐變。", "夏天先享用家中柿樹的葉子，是被講述的生活文化。"]},
-      ko: ["감잎", "초여름 감잎을 찌거나 말려 만든 잎차로, 옅은 풀 향과 단맛, 적은 떫음이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "90도에서 3분.", "한국 전역의 감나무에서 6~7월 잎을 따 씁니다. 채취 시기와 찌는 가공 여부가 맛을 좌우합니다.", "옅은 풀 향과 단맛이 부드럽게 이어지고 떫음은 적습니다.", "식후, 간식.", "잎을 찐 제품은 떫음이 적습니다. 90℃에서 3분 안팎이 적당합니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "은은한 풀 향과 옅은 떫음이 인절미·절편처럼 달고 쫀득한 떡의 단맛을 잡아 줍니다. 가벼운 샌드위치와도 무난하게 어울립니다. 신맛이 강한 음식과는 떫은맛이 도드라질 수 있어 피하는 게 좋습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 얇은 잎은 빛에 색과 향이 바래고 쉽게 부서지니 불투명한 용기에 밀봉해 눌리지 않게 두십시오."],
-      en: ["Persimmon Leaf Tea", "A leaf tea of early-summer persimmon leaves, steamed or dried, marked by faint green aroma, sweetness and low astringency.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "90 °C for 3 minutes.", "Leaves picked in June and July from persimmon trees across Korea; picking time and steaming govern taste.", "Faint green aroma and sweetness continuing softly, with little astringency.", "After meals, with snacks.", "Steamed-leaf products are less astringent; about three minutes at 90 °C suits.", "Its soft green aroma and light astringency rein in the sweetness of chewy rice cakes like injeolmi and jeolpyeon. It also goes easily with a light sandwich. Avoid strongly sour food, which can make the astringency stand out.", null, "Thin leaves fade and crumble in light, so seal them in an opaque container without crushing."],
-      "zh-CN": ["柿叶茶", "初夏柿叶蒸制或晒干的叶茶，特征是淡淡青草香、甜味与少涩感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "90度泡3分钟。", "使用韩国各地柿树6~7月的叶子；采叶时期与是否蒸制决定味道。", "淡淡青草香与甜味柔和延续，涩感少。", "饭后、配点心。", "蒸叶产品涩感较少；90℃约3分钟适宜。", "柔和的青绿香气与淡淡涩感能收住豆粉年糕、印花米糕等黏糯米糕的甜味。配清淡三明治也轻松。避免酸味强烈的食物，会让涩感更突出。", null, "薄叶遇光褪色易碎，应密封于不透明容器中，避免挤压。"],
-      "zh-TW": ["柿葉茶", "初夏柿葉蒸製或曬乾的葉茶，特征是淡淡青草香、甜味與少澀感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "90度泡3分鐘。", "使用韓國各地柿樹6~7月的葉子；採葉時期與是否蒸製決定味道。", "淡淡青草香與甜味柔和延續，澀感少。", "飯後、配點心。", "蒸葉產品澀感較少；90℃約3分鐘適宜。", "柔和的青綠香氣與淡淡澀味，能收住黃豆粉年糕、切片年糕等有嚼勁年糕的甜味。也容易搭配清淡的三明治。避免酸味強的食物，會讓澀味更突出。", null, "薄葉遇光褪色易碎，應密封於不透明容器中，避免擠壓。"]
+      ko: ["감잎", "초여름 감잎을 찌거나 말려 만든 잎차 — 옅은 풀 향과 단맛, 적은 떫음이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "90도에서 3분.", "한국 전역의 감나무에서 6~7월 잎을 따 씁니다. 채취 시기와 찌는 가공 여부가 맛을 좌우합니다.", "옅은 풀 향과 단맛이 부드럽게 이어지고 떫음은 적습니다.", "식후, 간식.", "잎을 찐 제품은 떫음이 적습니다. 90℃에서 3분 안팎이 적당합니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "은은한 풀 향과 옅은 떫음이 인절미·절편처럼 달고 쫀득한 떡의 단맛을 잡아 줍니다. 가벼운 샌드위치와도 무난하게 어울립니다. 신맛이 강한 음식과는 떫은맛이 도드라질 수 있어 피하는 게 좋습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 얇은 잎은 빛에 색과 향이 바래고 쉽게 부서지니 불투명한 용기에 밀봉해 눌리지 않게 두십시오."],
+      en: ["Persimmon Leaf Tea", "A leaf tea of early-summer persimmon leaves — steamed or dried, marked by faint green aroma, sweetness and low astringency.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "90 °C for 3 minutes.", "Leaves picked in June and July from persimmon trees across Korea; picking time and steaming govern taste.", "Faint green aroma and sweetness continuing softly, with little astringency.", "After meals, with snacks.", "Steamed-leaf products are less astringent; about three minutes at 90 °C suits.", "Its soft green aroma and light astringency rein in the sweetness of chewy rice cakes like injeolmi and jeolpyeon. It also goes easily with a light sandwich. Avoid strongly sour food, which can make the astringency stand out.", null, "Thin leaves fade and crumble in light, so seal them in an opaque container without crushing."],
+      "zh-CN": ["柿叶茶", "初夏柿叶蒸制或晒干的叶茶——特征是淡淡青草香、甜味与少涩感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "90度泡3分钟。", "使用韩国各地柿树6~7月的叶子；采叶时期与是否蒸制决定味道。", "淡淡青草香与甜味柔和延续，涩感少。", "饭后、配点心。", "蒸叶产品涩感较少；90℃约3分钟适宜。", "柔和的青绿香气与淡淡涩感能收住豆粉年糕、印花米糕等黏糯米糕的甜味。配清淡三明治也轻松。避免酸味强烈的食物，会让涩感更突出。", null, "薄叶遇光褪色易碎，应密封于不透明容器中，避免挤压。"],
+      "zh-TW": ["柿葉茶", "初夏柿葉蒸製或曬乾的葉茶——特征是淡淡青草香、甜味與少澀感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "90度泡3分鐘。", "使用韓國各地柿樹6~7月的葉子；採葉時期與是否蒸製決定味道。", "淡淡青草香與甜味柔和延續，澀感少。", "飯後、配點心。", "蒸葉產品澀感較少；90℃約3分鐘適宜。", "柔和的青綠香氣與淡淡澀味，能收住黃豆粉年糕、切片年糕等有嚼勁年糕的甜味。也容易搭配清淡的三明治。避免酸味強的食物，會讓澀味更突出。", null, "薄葉遇光褪色易碎，應密封於不透明容器中，避免擠壓。"]
     },
     {
       id: "herb-mulberry",
@@ -6503,10 +6503,10 @@ window.TEAFaiData = (function () {
       sub: "Mulberry Leaf Tea",
       ox: 0,
       x: {"en": ["Late-spring and summer leaves are dried and roasted, turning green aroma savoury; roast degree balances nuttiness and burnt notes.", "The silkworm's food leaf moving into the teacup with sericulture's decline is its remembered story."], "ko": ["늦봄·여름 뽕잎을 말려 덖어 풀 향을 고소함으로 바꿉니다. 덖음 정도가 고소함과 탄내의 균형을 정합니다.", "누에의 먹이던 잎이 양잠 산업의 변화와 함께 찻잔으로 옮겨 온 사례로 전해집니다."], "zh-CN": ["春末夏季桑叶晒干烘焙，将青草香转为香醇；烘焙程度平衡香醇与焦味。", "蚕食之叶随养蚕产业变化走入茶杯，是其被讲述的故事。"], "zh-TW": ["春末夏季桑葉曬乾烘焙，將青草香轉為香醇；烘焙程度平衡香醇與焦味。", "蠶食之葉隨養蠶產業變化走入茶杯，是其被講述的故事。"]},
-      ko: ["뽕잎", "뽕잎을 말려 덖은 잎차로, 고소함과 옅은 단맛, 깔끔한 뒷맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "95도에서 5분.", "한국·중국에서 재배되며 늦봄~여름 잎을 씁니다. 채취 시기와 덖음 정도가 맛을 좌우합니다.", "덖은 잎의 고소함과 옅은 단맛이 부드럽게 이어지고 떫음은 적습니다.", "식후에 가볍게.", "덖은 잎은 95℃에서 5분 안팎 우려야 맛이 납니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "담백한 풀 향과 옅은 단맛이 비빔밥·나물·두부 요리 같은 채소 중심 식사와 잘 어울립니다. 맛이 순해 식사 흐름을 방해하지 않습니다. 양념이 진한 고기 요리와는 차의 담백함이 묻혀 아쉬울 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 덖은 잎은 습기를 먹으면 눅눅해지고 고소함이 줄으니 밀봉해 건조한 곳에 두십시오."],
-      en: ["Mulberry Leaf Tea", "A leaf tea of dried, roasted mulberry leaves, marked by savouriness, faint sweetness and a clean finish.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes.", "Grown in Korea and China; late-spring to summer leaves are used. Picking time and roast degree govern taste.", "Roasted-leaf savouriness and faint sweetness, with little astringency.", "Lightly, after meals.", "Steep about five minutes at 95 °C for the roasted leaf to give its taste.", "Its plain green aroma and light sweetness suit vegetable-centered meals like bibimbap, seasoned greens, and tofu dishes. The gentle taste never interrupts the meal. With heavily seasoned meat dishes, its mildness gets buried.", null, "Roasted leaf turns limp and loses savouriness with moisture, so seal it somewhere dry."],
-      "zh-CN": ["桑叶茶", "桑叶晒干烘焙的叶茶，特征是香醇、淡淡甜味与干净余味。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟。", "韩国与中国栽培，使用春末至夏季叶子；采叶时期与烘焙程度决定味道。", "烘焙叶的香醇与淡淡甜味柔和延续，涩感少。", "饭后轻轻一杯。", "95℃浸泡约5分钟，烘焙叶的味道才出得来。", "朴素的青绿香气与淡淡甘甜适合拌饭、拌野菜、豆腐菜等以蔬菜为主的餐食。温和的味道不会打断用餐。配调味浓重的肉菜时，它的温和会被掩埋。", null, "烘焙叶受潮会变软、香醇减少，应密封置于干燥处。"],
-      "zh-TW": ["桑葉茶", "桑葉曬乾烘焙的葉茶，特征是香醇、淡淡甜味與乾淨餘味。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘。", "韓國與中國栽培，使用春末至夏季葉子；採葉時期與烘焙程度決定味道。", "烘焙葉的香醇與淡淡甜味柔和延續，澀感少。", "飯後輕輕一杯。", "95℃浸泡約5分鐘，烘焙葉的味道才出得來。", "樸實的青綠香氣與淡淡甜味，適合拌飯、涼拌野菜、豆腐料理等以蔬菜為主的餐食。溫和的滋味不會打擾一餐。配重口味的肉類料理時，它的清淡會被掩蓋。", null, "烘焙葉受潮會變軟、香醇減少，應密封置於乾燥處。"]
+      ko: ["뽕잎", "뽕잎을 말려 덖은 잎차 — 고소함과 옅은 단맛, 깔끔한 뒷맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "95도에서 5분.", "한국·중국에서 재배되며 늦봄~여름 잎을 씁니다. 채취 시기와 덖음 정도가 맛을 좌우합니다.", "덖은 잎의 고소함과 옅은 단맛이 부드럽게 이어지고 떫음은 적습니다.", "식후에 가볍게.", "덖은 잎은 95℃에서 5분 안팎 우려야 맛이 납니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "담백한 풀 향과 옅은 단맛이 비빔밥·나물·두부 요리 같은 채소 중심 식사와 잘 어울립니다. 맛이 순해 식사 흐름을 방해하지 않습니다. 양념이 진한 고기 요리와는 차의 담백함이 묻혀 아쉬울 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 덖은 잎은 습기를 먹으면 눅눅해지고 고소함이 줄으니 밀봉해 건조한 곳에 두십시오."],
+      en: ["Mulberry Leaf Tea", "A leaf tea of dried, roasted mulberry leaves — marked by savouriness, faint sweetness and a clean finish.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes.", "Grown in Korea and China; late-spring to summer leaves are used. Picking time and roast degree govern taste.", "Roasted-leaf savouriness and faint sweetness, with little astringency.", "Lightly, after meals.", "Steep about five minutes at 95 °C for the roasted leaf to give its taste.", "Its plain green aroma and light sweetness suit vegetable-centered meals like bibimbap, seasoned greens, and tofu dishes. The gentle taste never interrupts the meal. With heavily seasoned meat dishes, its mildness gets buried.", null, "Roasted leaf turns limp and loses savouriness with moisture, so seal it somewhere dry."],
+      "zh-CN": ["桑叶茶", "桑叶晒干烘焙的叶茶——特征是香醇、淡淡甜味与干净余味。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟。", "韩国与中国栽培，使用春末至夏季叶子；采叶时期与烘焙程度决定味道。", "烘焙叶的香醇与淡淡甜味柔和延续，涩感少。", "饭后轻轻一杯。", "95℃浸泡约5分钟，烘焙叶的味道才出得来。", "朴素的青绿香气与淡淡甘甜适合拌饭、拌野菜、豆腐菜等以蔬菜为主的餐食。温和的味道不会打断用餐。配调味浓重的肉菜时，它的温和会被掩埋。", null, "烘焙叶受潮会变软、香醇减少，应密封置于干燥处。"],
+      "zh-TW": ["桑葉茶", "桑葉曬乾烘焙的葉茶——特征是香醇、淡淡甜味與乾淨餘味。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘。", "韓國與中國栽培，使用春末至夏季葉子；採葉時期與烘焙程度決定味道。", "烘焙葉的香醇與淡淡甜味柔和延續，澀感少。", "飯後輕輕一杯。", "95℃浸泡約5分鐘，烘焙葉的味道才出得來。", "樸實的青綠香氣與淡淡甜味，適合拌飯、涼拌野菜、豆腐料理等以蔬菜為主的餐食。溫和的滋味不會打擾一餐。配重口味的肉類料理時，它的清淡會被掩蓋。", null, "烘焙葉受潮會變軟、香醇減少，應密封置於乾燥處。"]
     },
     {
       id: "herb-lotus",
@@ -6519,10 +6519,10 @@ window.TEAFaiData = (function () {
       sub: "Lotus Leaf Tea",
       ox: 0,
       x: {"en": ["Summer leaves are dried, cut and infused; added roasting brings savouriness, and long steeping strengthens bitterness.", "Drinking the leaf long used to transfer aroma, as in lotus-leaf rice, meets that scent directly."], "ko": ["여름 연잎을 말려 조각내어 우려 마십니다. 덖음을 더하면 고소한 뉘앙스가 생기고, 오래 우리면 쓴맛이 강해집니다.", "연잎밥처럼 향을 옮기는 재료로 쓰여 온 연잎을 차로 마시는 것은 그 향을 직접 만나는 방식으로 전해집니다."], "zh-CN": ["夏季荷叶晒干切块冲泡；追加烘焙带来香醇，久泡苦味增强。", "饮用长期用作传递香气材料的荷叶，如荷叶饭，是直接接触其香气的方式。"], "zh-TW": ["夏季荷葉曬乾切塊沖泡；追加烘焙帶來香醇，久泡苦味增強。", "飲用長期用作傳遞香氣材料的荷葉，如荷葉飯，是直接接觸其香氣的方式。"]},
-      ko: ["연잎", "여름 연잎을 말려 우린 잎차로, 풀 향과 옅은 쓴맛의 청량한 정리가 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "2회", "90도에서 3분. 오래 우리면 씁니다.", "한국·중국 연못의 여름 연잎을 말려 씁니다. 수질과 채취 시기, 건조 방식이 품질을 좌우합니다.", "풀 향과 옅은 쓴맛이 청량하게 입안을 정리하고 여운은 깔끔합니다.", "기름진 식사 뒤, 여름.", "2g이면 충분합니다. 오래 우리거나 많이 넣으면 쓴맛이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "깔끔하고 옅게 쌉쌀한 맛이 연잎밥·찹쌀떡처럼 담백한 음식과 잘 어울립니다. 기름기가 적은 찜 요리와도 결이 맞아 식후가 산뜻합니다. 양념이 강한 음식과는 섬세한 향이 묻혀 피하는 게 좋습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 넓은 잎 조각은 빛과 습기에 향이 바래니 불투명한 용기에 밀봉해 눌리지 않게 두십시오."],
-      en: ["Lotus Leaf Tea", "A leaf tea of dried summer lotus leaves, marked by green aroma and faint bitterness tidying the palate.", "None · caffeine-free", "2 g to 200 ml", "2 infusions", "90 °C for 3 minutes; longer turns it bitter.", "Summer leaves from Korean and Chinese ponds, dried; water quality, picking time and drying govern quality.", "Green aroma and faint bitterness refreshing the palate, with a clean finish.", "After rich meals, in summer.", "Two grams suffice; long steeping or much leaf strengthens bitterness.", "Its clean, faintly bitter taste pairs well with plain food like lotus-leaf rice and glutinous rice cakes. It also matches low-fat steamed dishes, leaving a fresh finish. Avoid strongly seasoned food, which buries its delicate aroma.", null, "Broad leaf pieces fade in light and moisture, so seal them in an opaque container without crushing."],
-      "zh-CN": ["荷叶茶", "夏季荷叶晒干冲泡的叶茶，特征是青草香与淡淡苦味清爽整理口腔。", "不发酵 · 无咖啡因", "200毫升配2克", "2泡", "90度泡3分钟，久了会苦。", "使用韩国与中国池塘的夏季荷叶晒干；水质、采叶时期与干燥方式决定品质。", "青草香与淡淡苦味清爽整理口腔，余味干净。", "油腻餐后、夏天。", "2克足够；久泡或叶多苦味增强。", "清净而微苦的味道与荷叶饭、糯米糕等朴素食物很搭配。也配低脂蒸菜，收尾清爽。避免调味强烈的食物，会掩埋它细腻的香气。", null, "宽叶块怕光怕潮香气褪去，应密封于不透明容器，避免挤压。"],
-      "zh-TW": ["荷葉茶", "夏季荷葉曬乾沖泡的葉茶，特征是青草香與淡淡苦味清爽整理口腔。", "不發酵 · 無咖啡因", "200毫升配2公克", "2泡", "90度泡3分鐘，久了會苦。", "使用韓國與中國池塘的夏季荷葉曬乾；水質、採葉時期與乾燥方式決定品質。", "青草香與淡淡苦味清爽整理口腔，餘味乾淨。", "油膩餐後、夏天。", "2公克足夠；久泡或葉多苦味增強。", "乾淨、微苦的滋味，與荷葉飯、糯米年糕等樸實食物很搭。也適合低脂的蒸食，收尾清新。避免重口味的食物，會掩蓋它細緻的香氣。", null, "寬葉塊怕光怕潮香氣褪去，應密封於不透明容器，避免擠壓。"]
+      ko: ["연잎", "여름 연잎을 말려 우린 잎차 — 풀 향과 옅은 쓴맛의 청량한 정리가 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "2회", "90도에서 3분. 오래 우리면 씁니다.", "한국·중국 연못의 여름 연잎을 말려 씁니다. 수질과 채취 시기, 건조 방식이 품질을 좌우합니다.", "풀 향과 옅은 쓴맛이 청량하게 입안을 정리하고 여운은 깔끔합니다.", "기름진 식사 뒤, 여름.", "2g이면 충분합니다. 오래 우리거나 많이 넣으면 쓴맛이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "깔끔하고 옅게 쌉쌀한 맛이 연잎밥·찹쌀떡처럼 담백한 음식과 잘 어울립니다. 기름기가 적은 찜 요리와도 결이 맞아 식후가 산뜻합니다. 양념이 강한 음식과는 섬세한 향이 묻혀 피하는 게 좋습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 넓은 잎 조각은 빛과 습기에 향이 바래니 불투명한 용기에 밀봉해 눌리지 않게 두십시오."],
+      en: ["Lotus Leaf Tea", "A leaf tea of dried summer lotus leaves — marked by green aroma and faint bitterness tidying the palate.", "None · caffeine-free", "2 g to 200 ml", "2 infusions", "90 °C for 3 minutes; longer turns it bitter.", "Summer leaves from Korean and Chinese ponds, dried; water quality, picking time and drying govern quality.", "Green aroma and faint bitterness refreshing the palate, with a clean finish.", "After rich meals, in summer.", "Two grams suffice; long steeping or much leaf strengthens bitterness.", "Its clean, faintly bitter taste pairs well with plain food like lotus-leaf rice and glutinous rice cakes. It also matches low-fat steamed dishes, leaving a fresh finish. Avoid strongly seasoned food, which buries its delicate aroma.", null, "Broad leaf pieces fade in light and moisture, so seal them in an opaque container without crushing."],
+      "zh-CN": ["荷叶茶", "夏季荷叶晒干冲泡的叶茶——特征是青草香与淡淡苦味清爽整理口腔。", "不发酵 · 无咖啡因", "200毫升配2克", "2泡", "90度泡3分钟，久了会苦。", "使用韩国与中国池塘的夏季荷叶晒干；水质、采叶时期与干燥方式决定品质。", "青草香与淡淡苦味清爽整理口腔，余味干净。", "油腻餐后、夏天。", "2克足够；久泡或叶多苦味增强。", "清净而微苦的味道与荷叶饭、糯米糕等朴素食物很搭配。也配低脂蒸菜，收尾清爽。避免调味强烈的食物，会掩埋它细腻的香气。", null, "宽叶块怕光怕潮香气褪去，应密封于不透明容器，避免挤压。"],
+      "zh-TW": ["荷葉茶", "夏季荷葉曬乾沖泡的葉茶——特征是青草香與淡淡苦味清爽整理口腔。", "不發酵 · 無咖啡因", "200毫升配2公克", "2泡", "90度泡3分鐘，久了會苦。", "使用韓國與中國池塘的夏季荷葉曬乾；水質、採葉時期與乾燥方式決定品質。", "青草香與淡淡苦味清爽整理口腔，餘味乾淨。", "油膩餐後、夏天。", "2公克足夠；久泡或葉多苦味增強。", "乾淨、微苦的滋味，與荷葉飯、糯米年糕等樸實食物很搭。也適合低脂的蒸食，收尾清新。避免重口味的食物，會掩蓋它細緻的香氣。", null, "寬葉塊怕光怕潮香氣褪去，應密封於不透明容器，避免擠壓。"]
     },
     {
       id: "herb-balloonflower",
@@ -6535,10 +6535,10 @@ window.TEAFaiData = (function () {
       sub: "Balloon Flower Root Tea",
       ox: 0,
       x: {"en": ["Autumn roots are dried and simmered; peeling degree and decoction time set the bitterness.", "The mountain-dug medicinal root, simmered, is remembered as a household winter drink."], "ko": ["가을 도라지 뿌리를 말려 달여 마십니다. 껍질을 벗기는 정도와 달이는 시간이 쓴맛의 강도를 정합니다.", "산에서 캐는 약초로 이야기되어 온 도라지의 뿌리를 달인 차는 겨울 집안 음료로 전해집니다."], "zh-CN": ["秋季桔梗根晒干煎煮；去皮程度与煎煮时间决定苦味强度。", "山中采挖的药草桔梗根煎成茶，是冬季家庭饮品。"], "zh-TW": ["秋季桔梗根曬乾煎煮；去皮程度與煎煮時間決定苦味強度。", "山中採挖的藥草桔梗根煎成茶，是冬季家庭飲品。"]},
-      ko: ["도라지", "도라지 뿌리를 말려 달인 뿌리차로, 옅은 쓴맛과 단맛, 깊은 뿌리 향이 특징입니다.", "무산화 · 카페인 없음", "200ml에 5g", "2회", "95도에서 10분, 끓이면 더 진합니다.", "한국 산지와 밭에서 재배되며 가을 뿌리를 씁니다. 재배 연수와 껍질 가공이 맛을 좌우합니다.", "옅은 쓴맛과 단맛이 겹치고 뿌리 특유의 향이 깊게 우러납니다.", "목이 아플 때, 겨울.", "말린 뿌리는 끓여야 맛이 납니다. 대추를 곁들이면 쓴맛이 부드러워집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "쌉쌀한 뿌리 맛이 약식·곶감처럼 단맛이 있는 간식과 균형을 이루고, 구운 고구마와도 잘 어울립니다. 대추를 곁들여 달이면 쓴맛이 부드러워집니다. 매운 음식과는 쌉쌀함이 겹쳐 자극적으로 느껴질 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 말린 뿌리는 습기에 곰팡이가 생기기 쉬우니 밀봉해 건조한 곳에 두고 개봉 후 냉장하십시오."],
-      en: ["Balloon Flower Root Tea", "A root tea of dried balloon flower root simmered, marked by faint bitterness, sweetness and deep root aroma.", "None · caffeine-free", "5 g to 200 ml", "2 infusions", "95 °C for 10 minutes; simmering goes deeper.", "Grown in Korean mountain and field soil; autumn roots are used. Cultivation years and peeling govern taste.", "Faint bitterness and sweetness layered, the root's aroma steeping deep.", "A sore throat, winter.", "The dried root needs simmering to give its taste; jujube alongside softens bitterness.", "The bittersweet root flavor balances sweet snacks like yaksik and dried persimmon, and goes well with roasted sweet potato. Decocted with jujube, the bitterness softens. With spicy food, the bitterness can stack up and feel harsh.", null, "Dried roots mould easily with moisture, so seal them somewhere dry and refrigerate after opening."],
-      "zh-CN": ["桔梗茶", "桔梗根晒干煎煮的根茶，特征是淡淡苦味、甜味与深沉根香。", "不发酵 · 无咖啡因", "200毫升配5克", "2泡", "95度泡10分钟，煮更浓。", "韩国山地与田地栽培，使用秋季根；栽培年数与去皮加工决定味道。", "淡淡苦味与甜味叠加，根特有香气深深溶出。", "嗓子疼时、冬天。", "干根需煎煮才出味；佐以红枣可柔和苦味。", "苦甜的根茎风味能平衡药食、柿饼等甜味小吃，也配烤红薯。与红枣一起煎煮，苦味会柔和下来。配辛辣食物时，苦味叠加会显得刺口。", null, "干根受潮易生霉，应密封置于干燥处，开封后冷藏。"],
-      "zh-TW": ["桔梗茶", "桔梗根曬乾煎煮的根茶，特征是淡淡苦味、甜味與深沉根香。", "不發酵 · 無咖啡因", "200毫升配5公克", "2泡", "95度泡10分鐘，煮更濃。", "韓國山地與田地栽培，使用秋季根；栽培年數與去皮加工決定味道。", "淡淡苦味與甜味疊加，根特有香氣深深溶出。", "嗓子疼時、冬天。", "乾根需煎煮才出味；佐以紅棗可柔和苦味。", "苦甜的根部風味能平衡藥食、柿餅等甜點心，配烤地瓜也很好。與大棗一起煎煮，苦味會變柔和。配辛辣食物時，苦味會疊加而顯得刺口。", null, "乾根受潮易生霉，應密封置於乾燥處，開封後冷藏。"]
+      ko: ["도라지", "도라지 뿌리를 말려 달인 뿌리차 — 옅은 쓴맛과 단맛, 깊은 뿌리 향이 특징입니다.", "무산화 · 카페인 없음", "200ml에 5g", "2회", "95도에서 10분, 끓이면 더 진합니다.", "한국 산지와 밭에서 재배되며 가을 뿌리를 씁니다. 재배 연수와 껍질 가공이 맛을 좌우합니다.", "옅은 쓴맛과 단맛이 겹치고 뿌리 특유의 향이 깊게 우러납니다.", "목이 아플 때, 겨울.", "말린 뿌리는 끓여야 맛이 납니다. 대추를 곁들이면 쓴맛이 부드러워집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "쌉쌀한 뿌리 맛이 약식·곶감처럼 단맛이 있는 간식과 균형을 이루고, 구운 고구마와도 잘 어울립니다. 대추를 곁들여 달이면 쓴맛이 부드러워집니다. 매운 음식과는 쌉쌀함이 겹쳐 자극적으로 느껴질 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 말린 뿌리는 습기에 곰팡이가 생기기 쉬우니 밀봉해 건조한 곳에 두고 개봉 후 냉장하십시오."],
+      en: ["Balloon Flower Root Tea", "A root tea of dried balloon flower root simmered — marked by faint bitterness, sweetness and deep root aroma.", "None · caffeine-free", "5 g to 200 ml", "2 infusions", "95 °C for 10 minutes; simmering goes deeper.", "Grown in Korean mountain and field soil; autumn roots are used. Cultivation years and peeling govern taste.", "Faint bitterness and sweetness layered, the root's aroma steeping deep.", "A sore throat, winter.", "The dried root needs simmering to give its taste; jujube alongside softens bitterness.", "The bittersweet root flavor balances sweet snacks like yaksik and dried persimmon, and goes well with roasted sweet potato. Decocted with jujube, the bitterness softens. With spicy food, the bitterness can stack up and feel harsh.", null, "Dried roots mould easily with moisture, so seal them somewhere dry and refrigerate after opening."],
+      "zh-CN": ["桔梗茶", "桔梗根晒干煎煮的根茶——特征是淡淡苦味、甜味与深沉根香。", "不发酵 · 无咖啡因", "200毫升配5克", "2泡", "95度泡10分钟，煮更浓。", "韩国山地与田地栽培，使用秋季根；栽培年数与去皮加工决定味道。", "淡淡苦味与甜味叠加，根特有香气深深溶出。", "嗓子疼时、冬天。", "干根需煎煮才出味；佐以红枣可柔和苦味。", "苦甜的根茎风味能平衡药食、柿饼等甜味小吃，也配烤红薯。与红枣一起煎煮，苦味会柔和下来。配辛辣食物时，苦味叠加会显得刺口。", null, "干根受潮易生霉，应密封置于干燥处，开封后冷藏。"],
+      "zh-TW": ["桔梗茶", "桔梗根曬乾煎煮的根茶——特征是淡淡苦味、甜味與深沉根香。", "不發酵 · 無咖啡因", "200毫升配5公克", "2泡", "95度泡10分鐘，煮更濃。", "韓國山地與田地栽培，使用秋季根；栽培年數與去皮加工決定味道。", "淡淡苦味與甜味疊加，根特有香氣深深溶出。", "嗓子疼時、冬天。", "乾根需煎煮才出味；佐以紅棗可柔和苦味。", "苦甜的根部風味能平衡藥食、柿餅等甜點心，配烤地瓜也很好。與大棗一起煎煮，苦味會變柔和。配辛辣食物時，苦味會疊加而顯得刺口。", null, "乾根受潮易生霉，應密封置於乾燥處，開封後冷藏。"]
     },
     {
       id: "herb-mugwort",
@@ -6551,10 +6551,10 @@ window.TEAFaiData = (function () {
       sub: "Mugwort Tea",
       ox: 0,
       x: {"en": ["Young March-April mugwort is shade-dried and infused; later picking strengthens bitterness and fibre.", "Spoken of as a plant in the Dangun myth, it carries the memory of spring gathering as a seasonal event."], "ko": ["3~4월 어린 쑥을 그늘에서 말려 우려 마십니다. 채취 시기가 늦어질수록 쓴맛과 섬유가 강해집니다.", "단군 신화에 등장하는 식물로 전해지며, 봄 쑥을 캐는 계절 행사의 기억이 겹칩니다."], "zh-CN": ["3~4月嫩艾阴干冲泡；采摘越晚苦味与纤维越强。", "被讲述为檀君神话中的植物，叠加春季采艾的季节活动记忆。"], "zh-TW": ["3~4月嫩艾陰乾沖泡；採摘越晚苦味與纖維越強。", "被講述為檀君神話中的植物，疊加春季採艾的季節活動記憶。"]},
-      ko: ["쑥", "봄 어린 쑥을 말려 우린 계절 잎차로, 풀 향과 옅은 쓴맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "2회", "90도에서 3분.", "한국 전역에서 자라며 3~4월 어린 순을 씁니다. 오염되지 않은 곳의 재료인지 확인이 중요합니다.", "풀 향과 옅은 쓴맛이 따뜻하게 피어오르고 여운에 쑥 향이 남습니다.", "봄, 식후.", "말린 쑥은 2g이면 충분합니다. 진하게 오래 마시는 방식은 피하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "짙은 쑥 향과 쌉쌀함이 쑥떡·쑥버무리·인절미 같은 떡과 자연스럽게 어울립니다. 쌉쌀한 뒷맛이 떡의 단맛을 잡아 줘 물리지 않습니다. 향이 강한 커피나 향신료 음식과는 쑥 향이 부딪힐 수 있습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 풀 향은 공기 중에 빨리 빠지니 밀봉해 빛이 닿지 않는 서늘한 곳에 두십시오."],
-      en: ["Mugwort Tea", "A seasonal leaf tea of dried spring mugwort shoots, marked by green aroma and faint bitterness.", "None · caffeine-free", "2 g to 200 ml", "2 infusions", "90 °C for 3 minutes.", "Grows across Korea; March-April young shoots are used. Verifying unpolluted material matters.", "Green aroma and faint bitterness rising warmly, mugwort scent in the finish.", "Spring, after meals.", "Two grams of dried mugwort suffice; avoid drinking it strong over long periods.", "Its deep mugwort aroma and bitterness go naturally with rice cakes like mugwort tteok, ssuk-beomuri, and injeolmi. The bitter finish reins in the cakes' sweetness so they never cloy. Strong coffee or spiced food can clash with the mugwort scent.", null, "The green aroma escapes quickly in air, so seal it somewhere cool and dark."],
-      "zh-CN": ["艾草茶", "春季嫩艾晒干冲泡的季节叶茶，特征是青草香与淡淡苦味。", "不发酵 · 无咖啡因", "200毫升配2克", "2泡", "90度泡3分钟。", "韩国各地生长，使用3~4月嫩芽；确认原料未受污染很重要。", "青草香与淡淡苦味温暖升起，余味留艾香。", "春天、饭后。", "干艾2克足够；避免长期浓饮。", "深厚的艾草香气与苦味自然地配艾草年糕、艾草米糕和豆粉年糕。苦味的收尾收住米糕的甜味，不会腻人。浓咖啡或香料味食物可能与艾草香相冲。", null, "青草香在空气中散失快，应密封置于避光阴凉处。"],
-      "zh-TW": ["艾草茶", "春季嫩艾曬乾沖泡的季節葉茶，特征是青草香與淡淡苦味。", "不發酵 · 無咖啡因", "200毫升配2公克", "2泡", "90度泡3分鐘。", "韓國各地生長，使用3~4月嫩芽；確認原料未受污染很重要。", "青草香與淡淡苦味溫暖升起，餘味留艾香。", "春天、飯後。", "乾艾2公克足夠；避免長期濃飲。", "深沉的艾草香氣與苦味，與艾草年糕、艾草蒸糕、黃豆粉年糕等年糕自然相配。苦味的收尾能收住年糕的甜味，不易膩口。濃咖啡或香料食物可能與艾草香相衝。", null, "青草香在空氣中散失快，應密封置於避光陰涼處。"]
+      ko: ["쑥", "봄 어린 쑥을 말려 우린 계절 잎차 — 풀 향과 옅은 쓴맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "2회", "90도에서 3분.", "한국 전역에서 자라며 3~4월 어린 순을 씁니다. 오염되지 않은 곳의 재료인지 확인이 중요합니다.", "풀 향과 옅은 쓴맛이 따뜻하게 피어오르고 여운에 쑥 향이 남습니다.", "봄, 식후.", "말린 쑥은 2g이면 충분합니다. 진하게 오래 마시는 방식은 피하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "짙은 쑥 향과 쌉쌀함이 쑥떡·쑥버무리·인절미 같은 떡과 자연스럽게 어울립니다. 쌉쌀한 뒷맛이 떡의 단맛을 잡아 줘 물리지 않습니다. 향이 강한 커피나 향신료 음식과는 쑥 향이 부딪힐 수 있습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 풀 향은 공기 중에 빨리 빠지니 밀봉해 빛이 닿지 않는 서늘한 곳에 두십시오."],
+      en: ["Mugwort Tea", "A seasonal leaf tea of dried spring mugwort shoots — marked by green aroma and faint bitterness.", "None · caffeine-free", "2 g to 200 ml", "2 infusions", "90 °C for 3 minutes.", "Grows across Korea; March-April young shoots are used. Verifying unpolluted material matters.", "Green aroma and faint bitterness rising warmly, mugwort scent in the finish.", "Spring, after meals.", "Two grams of dried mugwort suffice; avoid drinking it strong over long periods.", "Its deep mugwort aroma and bitterness go naturally with rice cakes like mugwort tteok, ssuk-beomuri, and injeolmi. The bitter finish reins in the cakes' sweetness so they never cloy. Strong coffee or spiced food can clash with the mugwort scent.", null, "The green aroma escapes quickly in air, so seal it somewhere cool and dark."],
+      "zh-CN": ["艾草茶", "春季嫩艾晒干冲泡的季节叶茶——特征是青草香与淡淡苦味。", "不发酵 · 无咖啡因", "200毫升配2克", "2泡", "90度泡3分钟。", "韩国各地生长，使用3~4月嫩芽；确认原料未受污染很重要。", "青草香与淡淡苦味温暖升起，余味留艾香。", "春天、饭后。", "干艾2克足够；避免长期浓饮。", "深厚的艾草香气与苦味自然地配艾草年糕、艾草米糕和豆粉年糕。苦味的收尾收住米糕的甜味，不会腻人。浓咖啡或香料味食物可能与艾草香相冲。", null, "青草香在空气中散失快，应密封置于避光阴凉处。"],
+      "zh-TW": ["艾草茶", "春季嫩艾曬乾沖泡的季節葉茶——特征是青草香與淡淡苦味。", "不發酵 · 無咖啡因", "200毫升配2公克", "2泡", "90度泡3分鐘。", "韓國各地生長，使用3~4月嫩芽；確認原料未受污染很重要。", "青草香與淡淡苦味溫暖升起，餘味留艾香。", "春天、飯後。", "乾艾2公克足夠；避免長期濃飲。", "深沉的艾草香氣與苦味，與艾草年糕、艾草蒸糕、黃豆粉年糕等年糕自然相配。苦味的收尾能收住年糕的甜味，不易膩口。濃咖啡或香料食物可能與艾草香相衝。", null, "青草香在空氣中散失快，應密封置於避光陰涼處。"]
     },
     {
       id: "herb-chamomile",
@@ -6567,10 +6567,10 @@ window.TEAFaiData = (function () {
       sub: "Chamomile",
       ox: 0,
       x: {"en": ["Only flowers are picked and dried; less stem keeps the scent clear. Steeping covered retains volatile aroma.", "Spoken of as a bedtime tea, it became herbal tea's representative name alongside that custom."], "ko": ["꽃만 골라 따서 말리며, 줄기 혼입이 적을수록 향이 맑습니다. 뚜껑을 덮어 우리면 휘발성 향이 덜 날아갑니다.", "잠들기 전의 차로 이야기되는 음용 관습과 함께 허브차의 대표 이름이 되었습니다."], "zh-CN": ["只采花晒干，茎混入越少香气越清；盖盖浸泡减少挥发性香气散失。", "作为睡前茶被讲述，与这一习惯一同成为花草茶的代表名称。"], "zh-TW": ["只採花曬乾，莖混入越少香氣越清；蓋蓋浸泡減少揮發性香氣散失。", "作為睡前茶被講述，與這一習慣一同成為花草茶的代表名稱。"]},
-      ko: ["캐모마일", "저먼 캐모마일 꽃을 말린 꽃차로, 사과·꿀·건초 향과 부드러운 단맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g (꽃 1작은술)", "1~2회", "95도에서 5분, 뚜껑을 덮어.", "이집트 나일강 델타와 독일 등이 재배 산지입니다. 꽃만 골라 말리는 수확 방식이 품질을 가릅니다.", "사과·꿀·건초 향이 부드럽게 퍼지고 떫음은 거의 없습니다.", "밤, 디저트, 꿀 한 스푼.", "끓는 물에 5분, 뚜껑을 덮어 향을 잡으십시오. 국화과 알레르기가 있으시면 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "사과를 닮은 부드러운 꽃향이 마들렌·스콘·비스킷 같은 구운 과자와 잘 어울립니다. 꿀을 곁들인 토스트와도 향의 결이 맞습니다. 마늘 향이 강한 음식과는 섬세한 꽃향이 묻혀 피하는 게 좋습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃송이는 빛과 습기에 향이 바라고 쉽게 부서지니 밀봉해 어두운 곳에 두고 눌러 담지 마십시오."],
-      en: ["Chamomile", "A flower tea of dried German chamomile, marked by apple, honey and hay aroma and soft sweetness.", "None · caffeine-free", "2 g (a teaspoon of flowers) to 200 ml", "1–2 infusions", "95 °C for 5 minutes with the lid on.", "Egypt's Nile Delta and Germany are growing origins; picking only flowers divides quality.", "Apple, honey and hay aroma spreading softly, with almost no astringency.", "Night, desserts, a spoon of honey.", "Five minutes in boiling water, covered to keep aroma. Take care with Asteraceae allergy.", "Its soft, apple-like floral aroma pairs well with baked goods like madeleines, scones, and biscuits. It also matches honey toast in character. Avoid garlicky food, which buries the delicate floral scent.", null, "Heads fade and crumble with light and moisture, so seal them in the dark without packing down."],
-      "zh-CN": ["洋甘菊", "德国洋甘菊花晒干的花茶，特征是苹果、蜂蜜、干草香与柔和甜味。", "不发酵 · 无咖啡因", "200毫升配2克（一小勺花）", "1~2泡", "95度盖盖泡5分钟。", "埃及尼罗河三角洲与德国为栽培产地；只采花的收获方式决定品质。", "苹果、蜂蜜、干草香柔和扩散，几乎没有涩感。", "夜里、配甜点、加一勺蜂蜜。", "沸水5分钟，盖盖留香；菊科过敏者请注意。", "柔和、苹果般的花香与玛德琳、司康饼、饼干等烘焙点心很搭配。与蜂蜜吐司气质也相合。避免蒜味食物，会掩埋细腻的花香。", null, "花头遇光潮失香易碎，应密封置于暗处，不要压实。"],
-      "zh-TW": ["洋甘菊", "德國洋甘菊花曬乾的花茶，特征是蘋果、蜂蜜、乾草香與柔和甜味。", "不發酵 · 無咖啡因", "200毫升配2公克（一小勺花）", "1~2泡", "95度蓋蓋泡5分鐘。", "埃及尼羅河三角洲與德國為栽培產地；只採花的收穫方式決定品質。", "蘋果、蜂蜜、乾草香柔和擴散，幾乎沒有澀感。", "夜裡、配甜點、加一勺蜂蜜。", "沸水5分鐘，蓋蓋留香；菊科過敏者請注意。", "柔和、近似蘋果的花香，與瑪德蓮、司康、餅乾等烘焙點心很搭。與蜂蜜吐司的風格也很合。避免大蒜味重的食物，會掩蓋細緻的花香。", null, "花頭遇光潮失香易碎，應密封置於暗處，不要壓實。"]
+      ko: ["캐모마일", "저먼 캐모마일 꽃을 말린 꽃차 — 사과·꿀·건초 향과 부드러운 단맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g (꽃 1작은술)", "1~2회", "95도에서 5분, 뚜껑을 덮어.", "이집트 나일강 델타와 독일 등이 재배 산지입니다. 꽃만 골라 말리는 수확 방식이 품질을 가릅니다.", "사과·꿀·건초 향이 부드럽게 퍼지고 떫음은 거의 없습니다.", "밤, 디저트, 꿀 한 스푼.", "끓는 물에 5분, 뚜껑을 덮어 향을 잡으십시오. 국화과 알레르기가 있으시면 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "사과를 닮은 부드러운 꽃향이 마들렌·스콘·비스킷 같은 구운 과자와 잘 어울립니다. 꿀을 곁들인 토스트와도 향의 결이 맞습니다. 마늘 향이 강한 음식과는 섬세한 꽃향이 묻혀 피하는 게 좋습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃송이는 빛과 습기에 향이 바라고 쉽게 부서지니 밀봉해 어두운 곳에 두고 눌러 담지 마십시오."],
+      en: ["Chamomile", "A flower tea of dried German chamomile — marked by apple, honey and hay aroma and soft sweetness.", "None · caffeine-free", "2 g (a teaspoon of flowers) to 200 ml", "1–2 infusions", "95 °C for 5 minutes with the lid on.", "Egypt's Nile Delta and Germany are growing origins; picking only flowers divides quality.", "Apple, honey and hay aroma spreading softly, with almost no astringency.", "Night, desserts, a spoon of honey.", "Five minutes in boiling water, covered to keep aroma. Take care with Asteraceae allergy.", "Its soft, apple-like floral aroma pairs well with baked goods like madeleines, scones, and biscuits. It also matches honey toast in character. Avoid garlicky food, which buries the delicate floral scent.", null, "Heads fade and crumble with light and moisture, so seal them in the dark without packing down."],
+      "zh-CN": ["洋甘菊", "德国洋甘菊花晒干的花茶——特征是苹果、蜂蜜、干草香与柔和甜味。", "不发酵 · 无咖啡因", "200毫升配2克（一小勺花）", "1~2泡", "95度盖盖泡5分钟。", "埃及尼罗河三角洲与德国为栽培产地；只采花的收获方式决定品质。", "苹果、蜂蜜、干草香柔和扩散，几乎没有涩感。", "夜里、配甜点、加一勺蜂蜜。", "沸水5分钟，盖盖留香；菊科过敏者请注意。", "柔和、苹果般的花香与玛德琳、司康饼、饼干等烘焙点心很搭配。与蜂蜜吐司气质也相合。避免蒜味食物，会掩埋细腻的花香。", null, "花头遇光潮失香易碎，应密封置于暗处，不要压实。"],
+      "zh-TW": ["洋甘菊", "德國洋甘菊花曬乾的花茶——特征是蘋果、蜂蜜、乾草香與柔和甜味。", "不發酵 · 無咖啡因", "200毫升配2公克（一小勺花）", "1~2泡", "95度蓋蓋泡5分鐘。", "埃及尼羅河三角洲與德國為栽培產地；只採花的收穫方式決定品質。", "蘋果、蜂蜜、乾草香柔和擴散，幾乎沒有澀感。", "夜裡、配甜點、加一勺蜂蜜。", "沸水5分鐘，蓋蓋留香；菊科過敏者請注意。", "柔和、近似蘋果的花香，與瑪德蓮、司康、餅乾等烘焙點心很搭。與蜂蜜吐司的風格也很合。避免大蒜味重的食物，會掩蓋細緻的花香。", null, "花頭遇光潮失香易碎，應密封置於暗處，不要壓實。"]
     },
     {
       id: "herb-peppermint",
@@ -6583,10 +6583,10 @@ window.TEAFaiData = (function () {
       sub: "Peppermint",
       ox: 0,
       x: {"en": ["Leaves are picked before flowering and dried uncrushed; drying state governs menthol preservation.", "A different species from Moroccan mint tea's spearmint, its standing was made by flavour industry and beverage culture."], "ko": ["꽃 피기 전 잎을 따서 부수지 않고 말립니다. 건조 상태가 멘톨 향의 보존을 정합니다.", "모로코 민트티의 스피아민트와는 종이 다르며, 향료 산업과 음료 문화가 함께 위상을 만들었습니다."], "zh-CN": ["开花前采叶不压碎干燥；干燥状态决定薄荷醇香气保存。", "与摩洛哥薄荷茶的留兰香是不同种，其地位由香料产业与饮品文化共同造就。"], "zh-TW": ["開花前採葉不壓碎乾燥；乾燥狀態決定薄荷醇香氣保存。", "與摩洛哥薄荷茶的留蘭香是不同種，其地位由香料產業與飲品文化共同造就。"]},
-      ko: ["페퍼민트", "페퍼민트 잎을 말린 허브차로, 멘톨의 청량한 서늘함과 깔끔한 뒷맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "1~2회", "95도에서 5분.", "영국 미첨 재배에서 이름이 거론되는 교잡 박하로, 지금은 미국 오리건 등에서 대량 재배합니다.", "청량한 멘톨 향이 입안을 서늘하게 씻어 주고 떫음은 없습니다.", "식후, 기름진 음식 뒤.", "95℃에서 5분 안팎이 적당합니다. 오래 우리면 쓴맛이 무거워집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "강한 청량감이 초콜릿·초코케이크와 잘 어울리고, 기름진 음식을 먹은 뒤 마시면 입안이 시원하게 정리됩니다. 바닐라 아이스크림과도 상쾌한 조합입니다. 향이 섬세한 떡이나 다과와는 민트 향이 앞설 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 멘톨 향은 빨리 날아가고 다른 차에 옮기니 단단히 밀봉해 따로 보관하십시오."],
-      en: ["Peppermint", "A herbal tea of dried peppermint leaves, marked by menthol coolness and a clean finish.", "None · caffeine-free", "2 g to 200 ml", "1–2 infusions", "95 °C for 5 minutes.", "A hybrid mint whose naming cites Mitcham cultivation in England, now grown at scale in Oregon and elsewhere.", "Cool menthol aroma washing the mouth, with no astringency.", "After meals, after rich food.", "About five minutes at 95 °C suits; long steeping heavies bitterness.", "Its strong coolness pairs well with chocolate and chocolate cake, and after rich food it refreshes the palate. It also makes a brisk match with vanilla ice cream. With delicately scented rice cakes or tea sweets, the mint can take over.", null, "Menthol scent escapes fast and transfers to other teas, so seal it tightly and store apart."],
-      "zh-CN": ["薄荷", "椒样薄荷叶晒干的花草茶，特征是薄荷醇的清凉与干净余味。", "不发酵 · 无咖啡因", "200毫升配2克", "1~2泡", "95度泡5分钟。", "名称提及英国米彻姆栽培的杂交薄荷，如今在美国俄勒冈等地大量栽培。", "清凉薄荷醇香气使口腔凉爽，无涩感。", "饭后、油腻食物之后。", "95℃约5分钟适宜；久泡苦味变重。", "强烈的清凉感与巧克力、巧克力蛋糕很搭配，丰盛食物之后能让口腔清爽。与香草冰淇淋也是利落的组合。配香气精致的米糕或茶点时，薄荷味可能占据主导。", null, "薄荷醇香散失快且易转移到其他茶，应严密密封单独保存。"],
-      "zh-TW": ["薄荷", "椒樣薄荷葉曬乾的花草茶，特征是薄荷醇的清涼與乾淨餘味。", "不發酵 · 無咖啡因", "200毫升配2公克", "1~2泡", "95度泡5分鐘。", "名稱提及英國米徹姆栽培的雜交薄荷，如今在美國俄勒岡等地大量栽培。", "清涼薄荷醇香氣使口腔涼爽，無澀感。", "飯後、油膩食物之後。", "95℃約5分鐘適宜；久泡苦味變重。", "強烈的清涼感與巧克力和巧克力蛋糕很搭，豐盛餐食之後能讓味蕾清爽。與香草冰淇淋也是清爽的組合。配香氣細緻的年糕或茶點時，薄荷味可能喧賓奪主。", null, "薄荷醇香散失快且易轉移到其他茶，應嚴密密封單獨保存。"]
+      ko: ["페퍼민트", "페퍼민트 잎을 말린 허브차 — 멘톨의 청량한 서늘함과 깔끔한 뒷맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "1~2회", "95도에서 5분.", "영국 미첨 재배에서 이름이 거론되는 교잡 박하로, 지금은 미국 오리건 등에서 대량 재배합니다.", "청량한 멘톨 향이 입안을 서늘하게 씻어 주고 떫음은 없습니다.", "식후, 기름진 음식 뒤.", "95℃에서 5분 안팎이 적당합니다. 오래 우리면 쓴맛이 무거워집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "강한 청량감이 초콜릿·초코케이크와 잘 어울리고, 기름진 음식을 먹은 뒤 마시면 입안이 시원하게 정리됩니다. 바닐라 아이스크림과도 상쾌한 조합입니다. 향이 섬세한 떡이나 다과와는 민트 향이 앞설 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 멘톨 향은 빨리 날아가고 다른 차에 옮기니 단단히 밀봉해 따로 보관하십시오."],
+      en: ["Peppermint", "A herbal tea of dried peppermint leaves — marked by menthol coolness and a clean finish.", "None · caffeine-free", "2 g to 200 ml", "1–2 infusions", "95 °C for 5 minutes.", "A hybrid mint whose naming cites Mitcham cultivation in England, now grown at scale in Oregon and elsewhere.", "Cool menthol aroma washing the mouth, with no astringency.", "After meals, after rich food.", "About five minutes at 95 °C suits; long steeping heavies bitterness.", "Its strong coolness pairs well with chocolate and chocolate cake, and after rich food it refreshes the palate. It also makes a brisk match with vanilla ice cream. With delicately scented rice cakes or tea sweets, the mint can take over.", null, "Menthol scent escapes fast and transfers to other teas, so seal it tightly and store apart."],
+      "zh-CN": ["薄荷", "椒样薄荷叶晒干的花草茶——特征是薄荷醇的清凉与干净余味。", "不发酵 · 无咖啡因", "200毫升配2克", "1~2泡", "95度泡5分钟。", "名称提及英国米彻姆栽培的杂交薄荷，如今在美国俄勒冈等地大量栽培。", "清凉薄荷醇香气使口腔凉爽，无涩感。", "饭后、油腻食物之后。", "95℃约5分钟适宜；久泡苦味变重。", "强烈的清凉感与巧克力、巧克力蛋糕很搭配，丰盛食物之后能让口腔清爽。与香草冰淇淋也是利落的组合。配香气精致的米糕或茶点时，薄荷味可能占据主导。", null, "薄荷醇香散失快且易转移到其他茶，应严密密封单独保存。"],
+      "zh-TW": ["薄荷", "椒樣薄荷葉曬乾的花草茶——特征是薄荷醇的清涼與乾淨餘味。", "不發酵 · 無咖啡因", "200毫升配2公克", "1~2泡", "95度泡5分鐘。", "名稱提及英國米徹姆栽培的雜交薄荷，如今在美國俄勒岡等地大量栽培。", "清涼薄荷醇香氣使口腔涼爽，無澀感。", "飯後、油膩食物之後。", "95℃約5分鐘適宜；久泡苦味變重。", "強烈的清涼感與巧克力和巧克力蛋糕很搭，豐盛餐食之後能讓味蕾清爽。與香草冰淇淋也是清爽的組合。配香氣細緻的年糕或茶點時，薄荷味可能喧賓奪主。", null, "薄荷醇香散失快且易轉移到其他茶，應嚴密密封單獨保存。"]
     },
     {
       id: "herb-hibiscus",
@@ -6599,10 +6599,10 @@ window.TEAFaiData = (function () {
       sub: "Hibiscus",
       ox: 0,
       x: {"en": ["The swollen calyx after flowering is picked and dried; the calyx, not petals, is the material.", "It travels under regional names such as Egypt's karkade and Mexico's agua de Jamaica."], "ko": ["꽃이 진 뒤 비대해진 꽃받침을 따서 말립니다. 꽃잎이 아닌 꽃받침이 재료라는 점이 핵심입니다.", "이집트 카르카데와 멕시코 아구아 데 하마이카처럼 지역마다 다른 이름으로 전해집니다."], "zh-CN": ["采摘花后膨大的花萼晒干；原料是花萼而非花瓣是关键。", "以埃及卡尔卡代、墨西哥牙买加水等各地名称流传。"], "zh-TW": ["採摘花後膨大的花萼曬乾；原料是花萼而非花瓣是關鍵。", "以埃及卡爾卡代、墨西哥牙買加水等各地名稱流傳。"]},
-      ko: ["히비스커스", "로젤 꽃받침을 말린 붉은 음료로, 새콤한 산미와 진한 붉은 수색이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "1~2회", "95도에서 5분. 오래 우리면 시큼해집니다.", "이집트 나일강 유역과 수단, 태국 등이 산지입니다. 건조 상태와 보관 기간이 색과 산미를 좌우합니다.", "새콤한 산미와 베리 향이 먼저 오고 수색은 진한 붉은색입니다.", "아이스티, 디저트, 식후.", "95℃에서 5분 안팎이 적당합니다. 차갑게 마시면 산미가 또렷해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "크랜베리를 닮은 또렷한 신맛이 치즈케이크 같은 진한 디저트의 느끼함을 씻어 주고, 요거트와도 새콤하게 어울립니다. 매운 음식 곁에 차갑게 마셔도 좋습니다. 레몬타르트와는 신맛이 겹쳐 피하세요.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃받침은 습기에 뭉치고 빛에 붉은빛이 바래니 밀봉해 어둡고 건조한 곳에 두십시오."],
-      en: ["Hibiscus", "A red drink of dried roselle calyces, marked by tart acidity and deep red liquor.", "None · caffeine-free", "3 g to 200 ml", "1–2 infusions", "95 °C for 5 minutes; longer turns it sharply sour.", "Egypt's Nile basin, Sudan and Thailand are origins; drying state and storage govern colour and acidity.", "Tart acidity and berry aroma first, the liquor deep red.", "Iced tea, desserts, after meals.", "About five minutes at 95 °C suits; chilling sharpens the acidity.", "Its clear, cranberry-like tartness washes down rich desserts like cheesecake and goes tartly with yogurt. Served cold, it also suits spicy food. Avoid lemon tart, where the sourness overlaps.", null, "Calyces clump with moisture and fade in light, so seal them somewhere dark and dry."],
-      "zh-CN": ["洛神花", "玫瑰茄花萼晒干的红色饮品，特征是酸爽酸味与深红汤色。", "不发酵 · 无咖啡因", "200毫升配3克", "1~2泡", "95度泡5分钟，久了会过酸。", "埃及尼罗河流域、苏丹、泰国为产地；干燥状态与保存决定颜色与酸味。", "酸爽酸味与莓果香先至，汤色深红。", "冰茶、甜点、饭后。", "95℃约5分钟适宜；冷饮酸味更清晰。", "清亮、类似蔓越莓的酸味能洗去芝士蛋糕等浓郁甜点的厚重感，与酸奶搭配酸甜可口。冰镇饮用时也适合辛辣食物。避免柠檬塔，酸味会重叠。", null, "花萼受潮结块、遇光褪红，应密封置于阴暗干燥处。"],
-      "zh-TW": ["洛神花", "玫瑰茄花萼曬乾的紅色飲品，特征是酸爽酸味與深紅湯色。", "不發酵 · 無咖啡因", "200毫升配3公克", "1~2泡", "95度泡5分鐘，久了會過酸。", "埃及尼羅河流域、蘇丹、泰國為產地；乾燥狀態與保存決定顏色與酸味。", "酸爽酸味與莓果香先至，湯色深紅。", "冰茶、甜點、飯後。", "95℃約5分鐘適宜；冷飲酸味更清晰。", "清澈、近似蔓越莓的酸味，能洗去起司蛋糕等濃郁甜點的厚重，與優格也酸爽相配。冷飲時也適合辛辣食物。避免檸檬塔，酸味會重疊。", null, "花萼受潮結塊、遇光褪紅，應密封置於陰暗乾燥處。"]
+      ko: ["히비스커스", "로젤 꽃받침을 말린 붉은 음료 — 새콤한 산미와 진한 붉은 수색이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "1~2회", "95도에서 5분. 오래 우리면 시큼해집니다.", "이집트 나일강 유역과 수단, 태국 등이 산지입니다. 건조 상태와 보관 기간이 색과 산미를 좌우합니다.", "새콤한 산미와 베리 향이 먼저 오고 수색은 진한 붉은색입니다.", "아이스티, 디저트, 식후.", "95℃에서 5분 안팎이 적당합니다. 차갑게 마시면 산미가 또렷해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "크랜베리를 닮은 또렷한 신맛이 치즈케이크 같은 진한 디저트의 느끼함을 씻어 주고, 요거트와도 새콤하게 어울립니다. 매운 음식 곁에 차갑게 마셔도 좋습니다. 레몬타르트와는 신맛이 겹쳐 피하세요.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃받침은 습기에 뭉치고 빛에 붉은빛이 바래니 밀봉해 어둡고 건조한 곳에 두십시오."],
+      en: ["Hibiscus", "A red drink of dried roselle calyces — marked by tart acidity and deep red liquor.", "None · caffeine-free", "3 g to 200 ml", "1–2 infusions", "95 °C for 5 minutes; longer turns it sharply sour.", "Egypt's Nile basin, Sudan and Thailand are origins; drying state and storage govern colour and acidity.", "Tart acidity and berry aroma first, the liquor deep red.", "Iced tea, desserts, after meals.", "About five minutes at 95 °C suits; chilling sharpens the acidity.", "Its clear, cranberry-like tartness washes down rich desserts like cheesecake and goes tartly with yogurt. Served cold, it also suits spicy food. Avoid lemon tart, where the sourness overlaps.", null, "Calyces clump with moisture and fade in light, so seal them somewhere dark and dry."],
+      "zh-CN": ["洛神花", "玫瑰茄花萼晒干的红色饮品——特征是酸爽酸味与深红汤色。", "不发酵 · 无咖啡因", "200毫升配3克", "1~2泡", "95度泡5分钟，久了会过酸。", "埃及尼罗河流域、苏丹、泰国为产地；干燥状态与保存决定颜色与酸味。", "酸爽酸味与莓果香先至，汤色深红。", "冰茶、甜点、饭后。", "95℃约5分钟适宜；冷饮酸味更清晰。", "清亮、类似蔓越莓的酸味能洗去芝士蛋糕等浓郁甜点的厚重感，与酸奶搭配酸甜可口。冰镇饮用时也适合辛辣食物。避免柠檬塔，酸味会重叠。", null, "花萼受潮结块、遇光褪红，应密封置于阴暗干燥处。"],
+      "zh-TW": ["洛神花", "玫瑰茄花萼曬乾的紅色飲品——特征是酸爽酸味與深紅湯色。", "不發酵 · 無咖啡因", "200毫升配3公克", "1~2泡", "95度泡5分鐘，久了會過酸。", "埃及尼羅河流域、蘇丹、泰國為產地；乾燥狀態與保存決定顏色與酸味。", "酸爽酸味與莓果香先至，湯色深紅。", "冰茶、甜點、飯後。", "95℃約5分鐘適宜；冷飲酸味更清晰。", "清澈、近似蔓越莓的酸味，能洗去起司蛋糕等濃郁甜點的厚重，與優格也酸爽相配。冷飲時也適合辛辣食物。避免檸檬塔，酸味會重疊。", null, "花萼受潮結塊、遇光褪紅，應密封置於陰暗乾燥處。"]
     },
     {
       id: "herb-rooibos",
@@ -6615,10 +6615,10 @@ window.TEAFaiData = (function () {
       sub: "Rooibos",
       ox: 0,
       x: {"ko": ["잎을 잘게 자르고 멍들게 한 뒤 산화시켜 붉은색과 단 향을 냅니다. 산화시키지 않은 그린 루이보스도 있습니다.", "2021년 유럽연합 원산지 명칭 보호를 받아 이름과 산지가 제도로 묶였습니다."], "en": ["Leaves are cut, bruised and oxidised to red colour and sweet aroma; unoxidised green rooibos also exists.", "Protected designation of origin in the EU in 2021 tied name and place by institution."], "zh-CN": ["叶子切碎揉捻氧化，产生红色与甜香；也有未氧化的绿路易波士。", "2021年获欧盟原产地名称保护，名称与产地由制度相连。"], "zh-TW": ["葉子切碎揉捻氧化，產生紅色與甜香；也有未氧化的綠路易波士。", "2021年獲歐盟原產地名稱保護，名稱與產地由制度相連。"]},
-      ko: ["루이보스", "남아공 세데르버흐 관목 잎을 산화시켜 만든 음료로, 부드러운 단맛과 적은 떫음이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "95도에서 5분. 오래 우리도 쓰지 않습니다.", "남아프리카 세데르버흐 산지가 본고장이며 2021년 유럽연합 원산지 명칭 보호를 받았습니다.", "바닐라·무화과·꿀을 닮은 부드러운 단맛이 퍼지고 떫음은 적습니다.", "우유를 넣은 차, 아이스티, 디저트.", "95℃에서 5분 이상 우려도 떫어지지 않습니다. 우유를 넣으면 밀크티가 됩니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "은은한 단맛과 부드러운 나무 향이 쿠키·파운드케이크 같은 구운 과자와 잘 어울리고, 우유를 넣은 밀크티로는 초콜릿 디저트와도 맞습니다. 신맛이 강한 음식과는 단맛의 결이 어긋날 수 있습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 가느다란 잎은 주변 냄새를 흡수하니 밀봉해 건조하고 서늘한 곳에 두십시오."],
-      en: ["Rooibos", "A drink of oxidised Cederberg shrub leaves from South Africa, marked by soft sweetness and low astringency.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes; it never turns bitter.", "The Cederberg in South Africa is its home, with EU protected designation of origin since 2021.", "Vanilla, fig and honey-like soft sweetness with little astringency.", "Milk tea, iced tea, desserts.", "Steeping beyond five minutes at 95 °C does not turn it astringent; milk makes a milk tea.", "Its gentle sweetness and soft woody aroma pair well with baked goods like cookies and pound cake, and as a milk tea it matches chocolate desserts too. Strongly sour food can sit at odds with its sweetness.", null, "Fine leaves absorb surrounding smells, so seal them somewhere dry and cool."],
-      "zh-CN": ["路易波士", "南非塞德伯格灌木叶氧化制成的饮品，特征是柔和甜味与少涩感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟，泡久了也不苦。", "南非塞德伯格山地为故乡，2021年获欧盟原产地名称保护。", "香草、无花果、蜂蜜般的柔和甜味扩散，涩感少。", "奶茶、冰茶、甜点。", "95℃浸泡5分钟以上也不涩；加奶成奶茶。", "温和的甘甜与柔和的木质香气与饼干、磅蛋糕等烘焙点心很搭配，做成奶茶时也配巧克力甜点。酸味强烈的食物可能与它的甘甜不协调。", null, "细叶易吸收周围气味，应密封置于干燥阴凉处。"],
-      "zh-TW": ["路易波士", "南非塞德伯格灌木葉氧化製成的飲品，特征是柔和甜味與少澀感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘，泡久了也不苦。", "南非塞德伯格山地為故鄉，2021年獲歐盟原產地名稱保護。", "香草、無花果、蜂蜜般的柔和甜味擴散，澀感少。", "奶茶、冰茶、甜點。", "95℃浸泡5分鐘以上也不澀；加奶成奶茶。", "溫和的甜味與柔和的木質香氣，與餅乾、磅蛋糕等烘焙點心很搭；做成奶茶時也適合巧克力甜點。酸味強的食物可能與它的甜味不合。", null, "細葉易吸收周圍氣味，應密封置於乾燥陰涼處。"]
+      ko: ["루이보스", "남아공 세데르버흐 관목 잎을 산화시켜 만든 음료 — 부드러운 단맛과 적은 떫음이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g", "2회", "95도에서 5분. 오래 우리도 쓰지 않습니다.", "남아프리카 세데르버흐 산지가 본고장이며 2021년 유럽연합 원산지 명칭 보호를 받았습니다.", "바닐라·무화과·꿀을 닮은 부드러운 단맛이 퍼지고 떫음은 적습니다.", "우유를 넣은 차, 아이스티, 디저트.", "95℃에서 5분 이상 우려도 떫어지지 않습니다. 우유를 넣으면 밀크티가 됩니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "은은한 단맛과 부드러운 나무 향이 쿠키·파운드케이크 같은 구운 과자와 잘 어울리고, 우유를 넣은 밀크티로는 초콜릿 디저트와도 맞습니다. 신맛이 강한 음식과는 단맛의 결이 어긋날 수 있습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 가느다란 잎은 주변 냄새를 흡수하니 밀봉해 건조하고 서늘한 곳에 두십시오."],
+      en: ["Rooibos", "A drink of oxidised Cederberg shrub leaves from South Africa — marked by soft sweetness and low astringency.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes; it never turns bitter.", "The Cederberg in South Africa is its home, with EU protected designation of origin since 2021.", "Vanilla, fig and honey-like soft sweetness with little astringency.", "Milk tea, iced tea, desserts.", "Steeping beyond five minutes at 95 °C does not turn it astringent; milk makes a milk tea.", "Its gentle sweetness and soft woody aroma pair well with baked goods like cookies and pound cake, and as a milk tea it matches chocolate desserts too. Strongly sour food can sit at odds with its sweetness.", null, "Fine leaves absorb surrounding smells, so seal them somewhere dry and cool."],
+      "zh-CN": ["路易波士", "南非塞德伯格灌木叶氧化制成的饮品——特征是柔和甜味与少涩感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟，泡久了也不苦。", "南非塞德伯格山地为故乡，2021年获欧盟原产地名称保护。", "香草、无花果、蜂蜜般的柔和甜味扩散，涩感少。", "奶茶、冰茶、甜点。", "95℃浸泡5分钟以上也不涩；加奶成奶茶。", "温和的甘甜与柔和的木质香气与饼干、磅蛋糕等烘焙点心很搭配，做成奶茶时也配巧克力甜点。酸味强烈的食物可能与它的甘甜不协调。", null, "细叶易吸收周围气味，应密封置于干燥阴凉处。"],
+      "zh-TW": ["路易波士", "南非塞德伯格灌木葉氧化製成的飲品——特征是柔和甜味與少澀感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘，泡久了也不苦。", "南非塞德伯格山地為故鄉，2021年獲歐盟原產地名稱保護。", "香草、無花果、蜂蜜般的柔和甜味擴散，澀感少。", "奶茶、冰茶、甜點。", "95℃浸泡5分鐘以上也不澀；加奶成奶茶。", "溫和的甜味與柔和的木質香氣，與餅乾、磅蛋糕等烘焙點心很搭；做成奶茶時也適合巧克力甜點。酸味強的食物可能與它的甜味不合。", null, "細葉易吸收周圍氣味，應密封置於乾燥陰涼處。"]
     },
     {
       id: "herb-mate",
@@ -6632,7 +6632,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "마테",
-        "감탕나무과 잎을 건조해 호리병과 금속 빨대로 나눠 마시는 남미의 카페인 음료입니다.",
+        "감탕나무과 잎을 건조한 남미의 카페인 음료 — 호리병과 금속 빨대로 나눠 마십니다.",
         "무산화 · 카페인 있음",
         "200ml에 3g",
         "2~3회",
@@ -6647,7 +6647,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yerba Mate",
-        "A caffeinated South American drink of dried holly-family leaf, shared from a gourd through a metal straw.",
+        "A caffeinated South American drink of dried holly-family leaf — shared from a gourd through a metal straw.",
         "None · contains caffeine",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -6662,7 +6662,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "马黛茶",
-        "冬青科叶干燥后以葫芦与金属吸管分享的南美含咖啡因饮品。",
+        "南美含咖啡因饮品——冬青科叶干燥后以葫芦与金属吸管分享。",
         "不发酵 · 含咖啡因",
         "200毫升配3克",
         "2~3泡",
@@ -6677,7 +6677,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "馬黛茶",
-        "冬青科葉乾燥後以葫蘆與金屬吸管分享的南美含咖啡因飲品。",
+        "南美含咖啡因飲品——冬青科葉乾燥後以葫蘆與金屬吸管分享。",
         "不發酵 · 含咖啡因",
         "200毫升配3公克",
         "2~3泡",
@@ -6702,10 +6702,10 @@ window.TEAFaiData = (function () {
       sub: "Lavender",
       ox: 0,
       x: {"ko": ["꽃 피기 직전 봉오리를 따서 말립니다. 식용 잉글리시 라벤더 계열인지 종 확인이 중요합니다.", "프로방스 라벤더 밭의 풍경과 함께 이야기되며, 향료 문화가 식품으로 확장된 재료입니다."], "en": ["Buds just before flowering are picked and dried; verifying food-grade English lavender species matters.", "Spoken of with Provence lavender-field landscape, it is perfume culture expanded into food."], "zh-CN": ["采摘开花前花苞晒干；确认食用英国薰衣草种很重要。", "与普罗旺斯薰衣草田风景一同讲述，是香料文化向食品扩张的原料。"], "zh-TW": ["採摘開花前花苞曬乾；確認食用英國薰衣草種很重要。", "與普羅旺斯薰衣草田風景一同講述，是香料文化向食品擴張的原料。"]},
-      ko: ["라벤더", "라벤더 꽃봉오리를 말린 꽃차로, 강한 꽃 향이라 소량만으로 충분한 것이 특징입니다.", "무산화 · 카페인 없음", "200ml에 1g", "1회", "90도에서 3분. 오래 우리면 비누 향이 납니다.", "프랑스 프로방스가 대표 산지입니다. 종과 수확 시기, 식용 표시가 품질을 좌우합니다.", "강한 꽃 향에 꿀과 옅은 시트러스가 겹치고 맛은 가볍습니다.", "디저트, 밤, 블렌딩.", "200ml에 1g이면 충분합니다. 오래 우리면 비누 같은 향이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "짙은 꽃향이 쇼트브레드·스콘처럼 버터 풍미의 과자와 잘 어울리고, 바닐라 아이스크림과도 향이 겹쳐 좋습니다. 소량만 우려야 향이 음식을 덮지 않습니다. 양념이 강한 음식과는 꽃향이 부딪힐 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 향이 다른 식품에 옮기 쉬우니 단단히 밀봉해 따로, 빛이 닿지 않는 곳에 두십시오."],
-      en: ["Lavender", "A flower tea of dried lavender buds, so strongly scented that a small amount suffices.", "None · caffeine-free", "1 g to 200 ml", "One infusion", "90 °C for 3 minutes; longer tastes of soap.", "Provence in France is the leading origin; species, harvest timing and food-grade labelling govern quality.", "Strong floral scent layered with honey and faint citrus, taste light.", "Desserts, night, blending.", "One gram to 200 ml suffices; long steeping strengthens a soapy scent.", "Its deep floral aroma pairs well with buttery baked goods like shortbread and scones, and layers nicely with vanilla ice cream. Steep only a little so the aroma does not cover the food. Strongly seasoned food can clash with the floral scent.", null, "The scent transfers to other foods, so seal it tightly apart from light."],
-      "zh-CN": ["薰衣草", "薰衣草花苞晒干的花茶，香气浓烈，少量足够是其特征。", "不发酵 · 无咖啡因", "200毫升配1克", "1泡", "90度泡3分钟，久了像肥皂。", "法国普罗旺斯为代表产地；种、采收时期与食用标识决定品质。", "浓烈花香叠加蜂蜜与淡淡柑橘，味道轻盈。", "甜点、夜里、调和用。", "200毫升1克足够；久泡肥皂般香气增强。", "深厚的花香与黄油酥饼、司康饼等黄油烘焙点心很搭配，与香草冰淇淋叠加也很美妙。冲泡时只取少量，让香气不盖过食物。调味强烈的食物可能与花香相冲。", null, "香气易转移到其他食品，应严密密封单独避光保存。"],
-      "zh-TW": ["薰衣草", "薰衣草花苞曬乾的花茶，香氣濃烈，少量足夠是其特征。", "不發酵 · 無咖啡因", "200毫升配1公克", "1泡", "90度泡3分鐘，久了像肥皂。", "法國普羅旺斯為代表產地；種、採收時期與食用標識決定品質。", "濃烈花香疊加蜂蜜與淡淡柑橘，味道輕盈。", "甜點、夜裡、調和用。", "200毫升1公克足夠；久泡肥皂般香氣增強。", "深沉的花香，與奶油酥餅、司康等奶油烘焙點心很搭，與香草冰淇淋疊加也很美妙。只泡一點點，免得香氣蓋過食物。重口味的食物可能與花香相衝。", null, "香氣易轉移到其他食品，應嚴密密封單獨避光保存。"]
+      ko: ["라벤더", "라벤더 꽃봉오리를 말린 꽃차 — 강한 꽃 향이라 소량만으로 충분한 것이 특징입니다.", "무산화 · 카페인 없음", "200ml에 1g", "1회", "90도에서 3분. 오래 우리면 비누 향이 납니다.", "프랑스 프로방스가 대표 산지입니다. 종과 수확 시기, 식용 표시가 품질을 좌우합니다.", "강한 꽃 향에 꿀과 옅은 시트러스가 겹치고 맛은 가볍습니다.", "디저트, 밤, 블렌딩.", "200ml에 1g이면 충분합니다. 오래 우리면 비누 같은 향이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "짙은 꽃향이 쇼트브레드·스콘처럼 버터 풍미의 과자와 잘 어울리고, 바닐라 아이스크림과도 향이 겹쳐 좋습니다. 소량만 우려야 향이 음식을 덮지 않습니다. 양념이 강한 음식과는 꽃향이 부딪힐 수 있습니다.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 향이 다른 식품에 옮기 쉬우니 단단히 밀봉해 따로, 빛이 닿지 않는 곳에 두십시오."],
+      en: ["Lavender", "A flower tea of dried lavender buds — so strongly scented that a small amount suffices.", "None · caffeine-free", "1 g to 200 ml", "One infusion", "90 °C for 3 minutes; longer tastes of soap.", "Provence in France is the leading origin; species, harvest timing and food-grade labelling govern quality.", "Strong floral scent layered with honey and faint citrus, taste light.", "Desserts, night, blending.", "One gram to 200 ml suffices; long steeping strengthens a soapy scent.", "Its deep floral aroma pairs well with buttery baked goods like shortbread and scones, and layers nicely with vanilla ice cream. Steep only a little so the aroma does not cover the food. Strongly seasoned food can clash with the floral scent.", null, "The scent transfers to other foods, so seal it tightly apart from light."],
+      "zh-CN": ["薰衣草", "薰衣草花苞晒干的花茶——香气浓烈，少量足够是其特征。", "不发酵 · 无咖啡因", "200毫升配1克", "1泡", "90度泡3分钟，久了像肥皂。", "法国普罗旺斯为代表产地；种、采收时期与食用标识决定品质。", "浓烈花香叠加蜂蜜与淡淡柑橘，味道轻盈。", "甜点、夜里、调和用。", "200毫升1克足够；久泡肥皂般香气增强。", "深厚的花香与黄油酥饼、司康饼等黄油烘焙点心很搭配，与香草冰淇淋叠加也很美妙。冲泡时只取少量，让香气不盖过食物。调味强烈的食物可能与花香相冲。", null, "香气易转移到其他食品，应严密密封单独避光保存。"],
+      "zh-TW": ["薰衣草", "薰衣草花苞曬乾的花茶——香氣濃烈，少量足夠是其特征。", "不發酵 · 無咖啡因", "200毫升配1公克", "1泡", "90度泡3分鐘，久了像肥皂。", "法國普羅旺斯為代表產地；種、採收時期與食用標識決定品質。", "濃烈花香疊加蜂蜜與淡淡柑橘，味道輕盈。", "甜點、夜裡、調和用。", "200毫升1公克足夠；久泡肥皂般香氣增強。", "深沉的花香，與奶油酥餅、司康等奶油烘焙點心很搭，與香草冰淇淋疊加也很美妙。只泡一點點，免得香氣蓋過食物。重口味的食物可能與花香相衝。", null, "香氣易轉移到其他食品，應嚴密密封單獨避光保存。"]
     },
     {
       id: "herb-lemongrass",
@@ -6718,10 +6718,10 @@ window.TEAFaiData = (function () {
       sub: "Lemongrass",
       ox: 0,
       x: {"ko": ["줄기 밑동을 중심으로 잘게 썰어 말립니다. 부위 구성이 시트러스 향의 선명도를 정합니다.", "똠얌꿍의 향을 책임지던 요리 향신료가 음료 재료가 된 사례로 전해집니다."], "en": ["Stem bases are sliced fine and dried; part composition sets citrus clarity.", "A cooking spice carrying tom yum's aroma becoming beverage material is its story."], "zh-CN": ["以茎基部为主切细晒干；部位构成决定柑橘香清晰度。", "负责冬阴功香气的料理香料成为饮品原料，是其故事。"], "zh-TW": ["以莖基部為主切細曬乾；部位構成決定柑橘香清晰度。", "負責冬陰功香氣的料理香料成為飲品原料，是其故事。"]},
-      ko: ["레몬그라스", "레몬그라스 줄기와 잎을 말린 풀차로, 레몬을 넣지 않은 시트러스 향이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "2회", "95도에서 5분.", "태국·베트남 등 동남아가 대표 산지입니다. 줄기 밑동의 비율과 건조 상태가 품질을 좌우합니다.", "레몬·시트러스 향에 옅은 생강 뉘앙스가 겹치고 뒷맛은 깔끔합니다.", "동남아 요리, 식후, 아이스티.", "줄기를 잘게 썰어 95℃에서 5분 우리면 향이 잘 우러납니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "레몬을 닮은 상큼한 향이 똠얌·팟타이·그린커리 같은 동남아 요리와 자연스럽게 어울립니다. 매운맛과 기름기를 산뜻하게 정리해 줍니다. 진한 크림 디저트와는 향의 결이 달라 따로 즐기는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 자른 줄기의 향은 공기 중에 빠지니 밀봉해 건조하고 어두운 곳에 두십시오."],
-      en: ["Lemongrass", "A grass tea of dried lemongrass stems and leaves, marked by citrus scent without lemon.", "None · caffeine-free", "2 g to 200 ml", "2 infusions", "95 °C for 5 minutes.", "Thailand and Vietnam in Southeast Asia are leading origins; stem-base ratio and drying govern quality.", "Lemon-citrus aroma layered with faint ginger nuance, finishing clean.", "South-East Asian food, after meals, iced tea.", "Slice stems fine and steep five minutes at 95 °C for aroma to draw well.", "Its fresh, lemon-like aroma goes naturally with Southeast Asian dishes like tom yum, pad thai, and green curry. It neatly tidies up spice and grease. Rich cream desserts run on a different track, so enjoy it separately.", null, "Cut-stem aroma escapes in air, so seal it somewhere dry and dark."],
-      "zh-CN": ["香茅", "香茅茎叶晒干的草茶，特征是不放柠檬的柑橘香。", "不发酵 · 无咖啡因", "200毫升配2克", "2泡", "95度泡5分钟。", "泰国、越南等东南亚为代表产地；茎基部比例与干燥状态决定品质。", "柠檬柑橘香叠加淡淡姜气息，余味干净。", "东南亚料理、饭后、冰茶。", "茎切细95℃浸泡5分钟，香气溶出好。", "清新的柠檬般香气自然地配冬阴功、泰式炒河粉、绿咖喱等东南亚菜肴。能利落地收拾辣味与油脂。浓郁的奶油甜点走的是另一条路线，请分开享用。", null, "切茎香气在空气中散失，应密封置于干燥暗处。"],
-      "zh-TW": ["香茅", "香茅莖葉曬乾的草茶，特征是不放檸檬的柑橘香。", "不發酵 · 無咖啡因", "200毫升配2公克", "2泡", "95度泡5分鐘。", "泰國、越南等東南亞為代表產地；莖基部比例與乾燥狀態決定品質。", "檸檬柑橘香疊加淡淡薑氣息，餘味乾淨。", "東南亞料理、飯後、冰茶。", "莖切細95℃浸泡5分鐘，香氣溶出好。", "清新的檸檬般香氣，與冬蔭功、泰式炒河粉、綠咖哩等東南亞料理自然相配。能俐落地收拾辛香與油膩。濃郁的奶油甜點路線不同，建議分開享用。", null, "切莖香氣在空氣中散失，應密封置於乾燥暗處。"]
+      ko: ["레몬그라스", "레몬그라스 줄기와 잎을 말린 풀차 — 레몬을 넣지 않은 시트러스 향이 특징입니다.", "무산화 · 카페인 없음", "200ml에 2g", "2회", "95도에서 5분.", "태국·베트남 등 동남아가 대표 산지입니다. 줄기 밑동의 비율과 건조 상태가 품질을 좌우합니다.", "레몬·시트러스 향에 옅은 생강 뉘앙스가 겹치고 뒷맛은 깔끔합니다.", "동남아 요리, 식후, 아이스티.", "줄기를 잘게 썰어 95℃에서 5분 우리면 향이 잘 우러납니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "레몬을 닮은 상큼한 향이 똠얌·팟타이·그린커리 같은 동남아 요리와 자연스럽게 어울립니다. 매운맛과 기름기를 산뜻하게 정리해 줍니다. 진한 크림 디저트와는 향의 결이 달라 따로 즐기는 게 좋습니다.", null, "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 자른 줄기의 향은 공기 중에 빠지니 밀봉해 건조하고 어두운 곳에 두십시오."],
+      en: ["Lemongrass", "A grass tea of dried lemongrass stems and leaves — marked by citrus scent without lemon.", "None · caffeine-free", "2 g to 200 ml", "2 infusions", "95 °C for 5 minutes.", "Thailand and Vietnam in Southeast Asia are leading origins; stem-base ratio and drying govern quality.", "Lemon-citrus aroma layered with faint ginger nuance, finishing clean.", "South-East Asian food, after meals, iced tea.", "Slice stems fine and steep five minutes at 95 °C for aroma to draw well.", "Its fresh, lemon-like aroma goes naturally with Southeast Asian dishes like tom yum, pad thai, and green curry. It neatly tidies up spice and grease. Rich cream desserts run on a different track, so enjoy it separately.", null, "Cut-stem aroma escapes in air, so seal it somewhere dry and dark."],
+      "zh-CN": ["香茅", "香茅茎叶晒干的草茶——特征是不放柠檬的柑橘香。", "不发酵 · 无咖啡因", "200毫升配2克", "2泡", "95度泡5分钟。", "泰国、越南等东南亚为代表产地；茎基部比例与干燥状态决定品质。", "柠檬柑橘香叠加淡淡姜气息，余味干净。", "东南亚料理、饭后、冰茶。", "茎切细95℃浸泡5分钟，香气溶出好。", "清新的柠檬般香气自然地配冬阴功、泰式炒河粉、绿咖喱等东南亚菜肴。能利落地收拾辣味与油脂。浓郁的奶油甜点走的是另一条路线，请分开享用。", null, "切茎香气在空气中散失，应密封置于干燥暗处。"],
+      "zh-TW": ["香茅", "香茅莖葉曬乾的草茶——特征是不放檸檬的柑橘香。", "不發酵 · 無咖啡因", "200毫升配2公克", "2泡", "95度泡5分鐘。", "泰國、越南等東南亞為代表產地；莖基部比例與乾燥狀態決定品質。", "檸檬柑橘香疊加淡淡薑氣息，餘味乾淨。", "東南亞料理、飯後、冰茶。", "莖切細95℃浸泡5分鐘，香氣溶出好。", "清新的檸檬般香氣，與冬蔭功、泰式炒河粉、綠咖哩等東南亞料理自然相配。能俐落地收拾辛香與油膩。濃郁的奶油甜點路線不同，建議分開享用。", null, "切莖香氣在空氣中散失，應密封置於乾燥暗處。"]
     },
     {
       id: "herb-chrysanthemum",
@@ -6739,10 +6739,10 @@ window.TEAFaiData = (function () {
       s: [240, 180],
       ox: 0,
       x: {"ko": ["가을 꽃이나 꽃봉오리를 말려 우려 마시며, 빙당을 더하는 홍콩식이 널리 쓰입니다. 오래 끓이면 향이 날아갑니다.", "보이차와 섞은 국보로도 즐기며, 딤섬 찻집 주전자의 꽃이 익숙한 풍경으로 전해집니다."], "en": ["Autumn flowers or buds are dried and infused, Hong Kong style with rock sugar widely used; long boiling drives aroma off.", "Also enjoyed mixed with pu-erh as guk-bo, flowers in the dim-sum teapot a familiar scene."], "zh-CN": ["秋花或花苞晒干冲泡，加冰糖的港式广为使用；久煮香气散失。", "也与普洱茶混合为菊普享用，点心茶壶中的花是熟悉景象。"], "zh-TW": ["秋花或花苞曬乾沖泡，加冰糖的港式廣為使用；久煮香氣散失。", "也與普洱茶混合為菊普享用，點心茶壺中的花是熟悉景象。"]},
-      ko: ["국화", "말린 국화꽃을 우려 마시는 꽃차로, 맑은 꽃 향과 옅은 단맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g(꽃 6~8송이)", "2회", "90도에서 4분.", "절강성 항주 일대 항국과 꽃봉오리인 태국이 대표적입니다. 식용 국화인지 확인이 중요합니다.", "맑고 청량한 꽃 향과 옅은 단맛이 부드럽게 퍼집니다.", "딤섬, 달콤한 디저트와 함께.", "90℃에서 4분 안팎 우리고 빙당을 조금 더하면 홍콩식입니다. 국화과 알레르기에 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "기름진 딤섬의 느끼함을 맑은 꽃향이 씻어 줘, 음차 자리에서는 보이차와 섞은 '국보(菊普)'로도 즐깁니다. 달콤한 에그타르트나 망고 디저트와도 결이 맞습니다. 향신료가 강한 음식과는 섬세한 꽃향이 묻히니 피하세요.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃송이는 습기와 빛에 향과 색이 바래니 밀봉해 어두운 곳에 두고 눌러 담지 마십시오."],
-      en: ["Chrysanthemum Tea", "A flower tea of dried chrysanthemum, marked by clear floral aroma and faint sweetness.", "None · caffeine-free", "3 g (6–8 flowers) to 200 ml", "2 infusions", "90 °C for 4 minutes.", "Hangju around Hangzhou in Zhejiang and its bud form taiju lead; verifying edible chrysanthemum matters.", "Clear, refreshing floral aroma and faint sweetness spreading softly.", "With dim sum and sweet desserts.", "Infuse about four minutes at 90 °C with a little rock sugar, Hong Kong style; mind Asteraceae allergy.", "Its clean floral scent washes away the richness of dim sum, and at yum cha it is also blended with pu-erh as 'guk pou' (菊普). It matches sweet egg tarts and mango desserts too. Avoid strongly spiced food, which buries the delicate scent.", null, "Heads fade in moisture and light, so seal them in the dark without packing down."],
-      "zh-CN": ["菊花茶", "干菊花冲泡的花茶，特征是清澈花香与淡淡甜味。", "不发酵 · 无咖啡因", "200毫升配3克（6~8朵）", "2泡", "90度泡4分钟。", "浙江杭州一带杭菊与花苞胎菊为代表；确认食用菊很重要。", "清澈清爽花香与淡淡甜味柔和扩散。", "配点心与甜品。", "90℃约4分钟，加少许冰糖为港式；注意菊科过敏。", "清澈的花香能洗去点心的油腻，饮茶时也常与普洱混泡成'菊普'。与蛋挞、芒果甜品也很搭。避免香料味强的食物，会掩盖细腻花香。", null, "花头怕潮怕光香气颜色褪去，应密封置于暗处，不要压实。"],
-      "zh-TW": ["菊花茶", "乾菊花沖泡的花茶，特征是清澈花香與淡淡甜味。", "不發酵 · 無咖啡因", "200毫升配3公克（6~8朵）", "2泡", "90度泡4分鐘。", "浙江杭州一帶杭菊與花苞胎菊為代表；確認食用菊很重要。", "清澈清爽花香與淡淡甜味柔和擴散。", "配點心與甜品。", "90℃約4分鐘，加少許冰糖為港式；注意菊科過敏。", "清澈的花香能洗去點心的油膩，飲茶時也常與普洱混泡成'菊普'。與蛋塔、芒果甜品也很搭。避免香料味強的食物，會掩蓋細緻花香。", null, "花頭怕潮怕光香氣顏色褪去，應密封置於暗處，不要壓實。"],
+      ko: ["국화", "말린 국화꽃을 우려 마시는 꽃차 — 맑은 꽃 향과 옅은 단맛이 특징입니다.", "무산화 · 카페인 없음", "200ml에 3g(꽃 6~8송이)", "2회", "90도에서 4분.", "절강성 항주 일대 항국과 꽃봉오리인 태국이 대표적입니다. 식용 국화인지 확인이 중요합니다.", "맑고 청량한 꽃 향과 옅은 단맛이 부드럽게 퍼집니다.", "딤섬, 달콤한 디저트와 함께.", "90℃에서 4분 안팎 우리고 빙당을 조금 더하면 홍콩식입니다. 국화과 알레르기에 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "기름진 딤섬의 느끼함을 맑은 꽃향이 씻어 줘, 음차 자리에서는 보이차와 섞은 '국보(菊普)'로도 즐깁니다. 달콤한 에그타르트나 망고 디저트와도 결이 맞습니다. 향신료가 강한 음식과는 섬세한 꽃향이 묻히니 피하세요.", null, "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃송이는 습기와 빛에 향과 색이 바래니 밀봉해 어두운 곳에 두고 눌러 담지 마십시오."],
+      en: ["Chrysanthemum Tea", "A flower tea of dried chrysanthemum — marked by clear floral aroma and faint sweetness.", "None · caffeine-free", "3 g (6–8 flowers) to 200 ml", "2 infusions", "90 °C for 4 minutes.", "Hangju around Hangzhou in Zhejiang and its bud form taiju lead; verifying edible chrysanthemum matters.", "Clear, refreshing floral aroma and faint sweetness spreading softly.", "With dim sum and sweet desserts.", "Infuse about four minutes at 90 °C with a little rock sugar, Hong Kong style; mind Asteraceae allergy.", "Its clean floral scent washes away the richness of dim sum, and at yum cha it is also blended with pu-erh as 'guk pou' (菊普). It matches sweet egg tarts and mango desserts too. Avoid strongly spiced food, which buries the delicate scent.", null, "Heads fade in moisture and light, so seal them in the dark without packing down."],
+      "zh-CN": ["菊花茶", "干菊花冲泡的花茶——特征是清澈花香与淡淡甜味。", "不发酵 · 无咖啡因", "200毫升配3克（6~8朵）", "2泡", "90度泡4分钟。", "浙江杭州一带杭菊与花苞胎菊为代表；确认食用菊很重要。", "清澈清爽花香与淡淡甜味柔和扩散。", "配点心与甜品。", "90℃约4分钟，加少许冰糖为港式；注意菊科过敏。", "清澈的花香能洗去点心的油腻，饮茶时也常与普洱混泡成'菊普'。与蛋挞、芒果甜品也很搭。避免香料味强的食物，会掩盖细腻花香。", null, "花头怕潮怕光香气颜色褪去，应密封置于暗处，不要压实。"],
+      "zh-TW": ["菊花茶", "乾菊花沖泡的花茶——特征是清澈花香與淡淡甜味。", "不發酵 · 無咖啡因", "200毫升配3公克（6~8朵）", "2泡", "90度泡4分鐘。", "浙江杭州一帶杭菊與花苞胎菊為代表；確認食用菊很重要。", "清澈清爽花香與淡淡甜味柔和擴散。", "配點心與甜品。", "90℃約4分鐘，加少許冰糖為港式；注意菊科過敏。", "清澈的花香能洗去點心的油膩，飲茶時也常與普洱混泡成'菊普'。與蛋塔、芒果甜品也很搭。避免香料味強的食物，會掩蓋細緻花香。", null, "花頭怕潮怕光香氣顏色褪去，應密封置於暗處，不要壓實。"],
     },
     /* ── 과일차 (블렌드 포함) ── */
     {
@@ -6762,7 +6762,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "타이 응우옌",
-        "솥에서 덖어 갈고리 모양으로 꼬아 말린 베트남 타이 응우옌의 녹차로, 고소한 향과 떫다가 단맛으로 돌아오는 여운이 특징입니다.",
+        "솥에서 덖어 갈고리 모양으로 꼬아 말린 베트남 타이 응우옌의 녹차 — 고소한 향과 떫다가 단맛으로 돌아오는 여운이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3회",
@@ -6778,7 +6778,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Thai Nguyen",
-        "A Vietnamese green tea from Thai Nguyen, pan-fired and twisted into hooks, with a roasted aroma and a finish turning from astringent to sweet.",
+        "A Vietnamese green tea from Thai Nguyen, pan-fired and twisted into hooks — with a roasted aroma and a finish turning from astringent to sweet.",
         "0%",
         "3 g to 150 ml",
         "3 infusions",
@@ -6794,7 +6794,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "太原",
-        "越南太原的绿茶，锅炒后揉成钩状，带炒香，入口微涩随即回甘。",
+        "越南太原的绿茶，锅炒后揉成钩状——带炒香，入口微涩随即回甘。",
         "0%",
         "150毫升配3克",
         "3泡",
@@ -6810,7 +6810,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "太原",
-        "越南太原的綠茶，鍋炒後揉成鉤狀，帶炒香，入口微澀隨即回甘。",
+        "越南太原的綠茶，鍋炒後揉成鉤狀——帶炒香，入口微澀隨即回甘。",
         "0%",
         "150毫升配3公克",
         "3泡",
@@ -6842,7 +6842,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "다마료쿠차",
-        "잎을 곧게 펴지 않고 둥글게 말린 일본 증제 녹차로, 천천히 풀리며 단맛과 감칠맛이 이어집니다.",
+        "잎을 곧게 펴지 않고 둥글게 말린 일본 증제 녹차 — 천천히 풀리며 단맛과 감칠맛이 이어집니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -6858,7 +6858,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tamaryokucha (Ureshino)",
-        "A Japanese steamed green tea curled round instead of straightened, opening slowly with lasting sweetness and umami.",
+        "A Japanese steamed green tea curled round instead of straightened — opening slowly with lasting sweetness and umami.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -6874,7 +6874,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "嬉野玉绿茶",
-        "不把叶片揉直、卷成圆形的日本蒸制绿茶，展开缓慢，甜味与鲜味延续。",
+        "不把叶片揉直、卷成圆形的日本蒸制绿茶——展开缓慢，甜味与鲜味延续。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -6890,7 +6890,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "嬉野玉綠茶",
-        "不把葉片揉直、卷成圓形的日本蒸製綠茶，展開緩慢，甜味與鮮味延續。",
+        "不把葉片揉直、卷成圓形的日本蒸製綠茶——展開緩慢，甜味與鮮味延續。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -6922,7 +6922,7 @@ window.TEAFaiData = (function () {
       ox: 18,
       ko: [
         "취옥",
-        "1981년 타이차 13호로 명명된 대만 품종차로, 빈랑꽃·치자꽃 같은 강한 꽃향과 가볍고 맑은 단맛이 특징입니다.",
+        "1981년 타이차 13호로 명명된 대만 품종차 — 빈랑꽃·치자꽃 같은 강한 꽃향과 가볍고 맑은 단맛이 특징입니다.",
         "약 18%",
         "150ml에 4g",
         "4회",
@@ -6938,7 +6938,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Cui Yu Oolong (Taiwan)",
-        "A Taiwanese cultivar tea named TTES No. 13 in 1981, marked by strong betel-nut flower and gardenia scent over a light, clean sweetness.",
+        "A Taiwanese cultivar tea named TTES No. 13 in 1981 — marked by strong betel-nut flower and gardenia scent over a light, clean sweetness.",
         "about 18%",
         "4 g to 150 ml",
         "4 infusions",
@@ -6954,7 +6954,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "翠玉乌龙（台湾）",
-        "1981年命名为台茶13号的台湾品种茶，以槟榔花、栀子花般的浓烈花香与轻盈干净的甜味为特点。",
+        "1981年命名为台茶13号的台湾品种茶——以槟榔花、栀子花般的浓烈花香与轻盈干净的甜味为特点。",
         "约18%",
         "150毫升配4克",
         "4泡",
@@ -6970,7 +6970,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "翠玉烏龍（台灣）",
-        "1981年命名為台茶13號的台灣品種茶，以檳榔花、梔子花般的濃烈花香與輕盈乾淨的甜味為特點。",
+        "1981年命名為台茶13號的台灣品種茶——以檳榔花、梔子花般的濃烈花香與輕盈乾淨的甜味為特點。",
         "約18%",
         "150毫升配4公克",
         "4泡",
@@ -7002,7 +7002,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "금모후",
-        "금빛 솜털 싹의 비율을 높인 복건 공부 홍차로, 코코아·꿀·군고구마 같은 단맛이 부드럽게 깔립니다.",
+        "금빛 솜털 싹의 비율을 높인 복건 공부 홍차 — 코코아·꿀·군고구마 같은 단맛이 부드럽게 깔립니다.",
         "95%",
         "200ml에 3g",
         "2~3회",
@@ -7034,7 +7034,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金毛猴",
-        "提高金色多毫芽头比例的福建工夫红茶，可可、蜂蜜与烤红薯般的甜味柔和铺开。",
+        "提高金色多毫芽头比例的福建工夫红茶——可可、蜂蜜与烤红薯般的甜味柔和铺开。",
         "95%",
         "200毫升配3克",
         "2~3泡",
@@ -7050,7 +7050,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金毛猴",
-        "提高金色多毫芽頭比例的福建工夫紅茶，可可、蜂蜜與烤紅薯般的甜味柔和鋪開。",
+        "提高金色多毫芽頭比例的福建工夫紅茶——可可、蜂蜜與烤紅薯般的甜味柔和鋪開。",
         "95%",
         "200毫升配3克",
         "2~3泡",
@@ -7082,7 +7082,7 @@ window.TEAFaiData = (function () {
       ox: 20,
       ko: [
         "모해",
-        "안계 4대 명차로 꼽히는 품종차로, 흰 털 많은 어린잎과 게 발처럼 굽은 톱니, 자스민 같은 꽃향이 특징입니다.",
+        "안계 4대 명차로 꼽히는 품종차 — 흰 털 많은 어린잎과 게 발처럼 굽은 톱니, 자스민 같은 꽃향이 특징입니다.",
         "약 20%",
         "150ml에 4g",
         "6~7회",
@@ -7098,7 +7098,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Maoxie",
-        "A cultivar tea counted among Anxi's four famous teas, marked by downy young leaves, crab-claw serrations and a jasmine-like scent.",
+        "A cultivar tea counted among Anxi's four famous teas — marked by downy young leaves, crab-claw serrations and a jasmine-like scent.",
         "about 20%",
         "4 g to 150 ml",
         "6–7 infusions",
@@ -7114,7 +7114,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安溪毛蟹",
-        "安溪四大名茶之一的品种茶，以白毫多的嫩叶、如蟹爪下钩的锯齿与茉莉般的花香为特点。",
+        "安溪四大名茶之一的品种茶——以白毫多的嫩叶、如蟹爪下钩的锯齿与茉莉般的花香为特点。",
         "约20%",
         "150毫升配4克",
         "6~7泡",
@@ -7130,7 +7130,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安溪毛蟹",
-        "安溪四大名茶之一的品種茶，以白毫多的嫩葉、如蟹爪下鉤的鋸齒與茉莉般的花香為特點。",
+        "安溪四大名茶之一的品種茶——以白毫多的嫩葉、如蟹爪下鉤的鋸齒與茉莉般的花香為特點。",
         "約20%",
         "150毫升配4公克",
         "6~7泡",
@@ -7162,7 +7162,7 @@ window.TEAFaiData = (function () {
       ox: 20,
       ko: [
         "옥란",
-        "백옥란꽃 향을 가볍게 산화한 우롱에 입힌 대만의 가향차로, 달큰한 꽃향과 맑은 단맛이 겹쳐집니다.",
+        "백옥란꽃 향을 가볍게 산화한 우롱에 입힌 대만의 가향차 — 달큰한 꽃향과 맑은 단맛이 겹쳐집니다.",
         "약 20%",
         "150ml에 4g",
         "4회",
@@ -7178,7 +7178,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yulan",
-        "A Taiwanese scented tea: white Michelia fragrance layered into lightly oxidised oolong, sweet flower over clean sweetness.",
+        "A Taiwanese scented tea — white Michelia fragrance layered into lightly oxidised oolong, sweet flower over clean sweetness.",
         "about 20%",
         "4 g to 150 ml",
         "4 infusions",
@@ -7194,7 +7194,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "玉兰乌龙",
-        "台湾调香茶：将白玉兰花香窨入轻氧化乌龙，甜润花香叠加清甜茶味。",
+        "台湾调香茶——将白玉兰花香窨入轻氧化乌龙，甜润花香叠加清甜茶味。",
         "约20%",
         "150毫升配4克",
         "4泡",
@@ -7210,7 +7210,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "玉蘭烏龍",
-        "台灣調香茶：將白玉蘭花香窨入輕氧化烏龍，甜潤花香疊加清甜茶味。",
+        "台灣調香茶——將白玉蘭花香窨入輕氧化烏龍，甜潤花香疊加清甜茶味。",
         "約20%",
         "150毫升配4克",
         "4泡",
@@ -7242,7 +7242,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "뉴 비싸나칸데",
-        "라트나푸라 저지대 명원의 실론 홍차로, 초콜릿·캐러멜·꿀의 단맛이 둥글고 진하게 깔립니다.",
+        "라트나푸라 저지대 명원의 실론 홍차 — 초콜릿·캐러멜·꿀의 단맛이 둥글고 진하게 깔립니다.",
         "90%",
         "200ml에 3g",
         "1~2회",
@@ -7274,7 +7274,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "纽维萨纳坎德",
-        "拉特纳普拉低地名园的锡兰红茶，巧克力、焦糖与蜂蜜的甜味圆润深沉。",
+        "拉特纳普拉低地名园的锡兰红茶——巧克力、焦糖与蜂蜜的甜味圆润深沉。",
         "90%",
         "200毫升配3克",
         "1~2泡",
@@ -7290,7 +7290,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "紐維薩納坎德",
-        "拉特納普拉低地名園的錫蘭紅茶，巧克力、焦糖與蜂蜜的甜味圓潤深沉。",
+        "拉特納普拉低地名園的錫蘭紅茶——巧克力、焦糖與蜂蜜的甜味圓潤深沉。",
         "90%",
         "200毫升配3公克",
         "1~2泡",
@@ -7322,7 +7322,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "백림공부",
-        "백차의 고장 복정에서 온 공부 홍차로, 황금빛 싹에서 군고구마·캐러멜·꿀의 단맛이 부드럽게 번집니다.",
+        "백차의 고장 복정에서 온 공부 홍차 — 황금빛 싹에서 군고구마·캐러멜·꿀의 단맛이 부드럽게 번집니다.",
         "95%",
         "200ml에 3g",
         "2~3회",
@@ -7354,7 +7354,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白琳工夫",
-        "来自白茶之乡福鼎的工夫红茶，金色芽头带来烤红薯、焦糖与蜂蜜的柔和甜味。",
+        "来自白茶之乡福鼎的工夫红茶——金色芽头带来烤红薯、焦糖与蜂蜜的柔和甜味。",
         "95%",
         "200毫升配3克",
         "2~3泡",
@@ -7370,7 +7370,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白琳工夫",
-        "來自白茶之鄉福鼎的工夫紅茶，金色芽頭帶來烤紅薯、焦糖與蜂蜜的柔和甜味。",
+        "來自白茶之鄉福鼎的工夫紅茶——金色芽頭帶來烤紅薯、焦糖與蜂蜜的柔和甜味。",
         "95%",
         "200毫升配3克",
         "2~3泡",
@@ -7402,7 +7402,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "황관음",
-        "철관음과 황단을 교배한 품종차로, 또렷한 난꽃 향과 진한 단맛을 함께 지녀 무이암차로도 안계식 우롱으로도 만듭니다.",
+        "철관음과 황단을 교배한 품종차 — 또렷한 난꽃 향과 진한 단맛을 함께 지녀 무이암차로도 안계식 우롱으로도 만듭니다.",
         "약 50%",
         "개완 110ml에 7g",
         "8회 이상",
@@ -7418,7 +7418,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Huang Guanyin",
-        "A cultivar tea crossed from Tieguanyin and Huangdan, joining clear orchid scent with rich sweetness, made as Wuyi rock tea or Anxi-style oolong.",
+        "A cultivar tea crossed from Tieguanyin and Huangdan — joining clear orchid scent with rich sweetness, made as Wuyi rock tea or Anxi-style oolong.",
         "about 50%",
         "7 g in a 110 ml gaiwan",
         "8+ infusions",
@@ -7434,7 +7434,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "黄观音",
-        "铁观音与黄棪杂交的品种茶，兼有清朗兰花香与浓郁甘甜，既可做武夷岩茶，也可按安溪做法制成乌龙。",
+        "铁观音与黄棪杂交的品种茶，兼有清朗兰花香与浓郁甘甜——既可做武夷岩茶，也可按安溪做法制成乌龙。",
         "约50%",
         "110毫升盖碗配7克",
         "8泡以上",
@@ -7450,7 +7450,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "黃觀音",
-        "鐵觀音與黃棪雜交的品種茶，兼有清朗蘭花香與濃郁甘甜，既可做武夷岩茶，也可按安溪做法製成烏龍。",
+        "鐵觀音與黃棪雜交的品種茶，兼有清朗蘭花香與濃郁甘甜——既可做武夷岩茶，也可按安溪做法製成烏龍。",
         "約50%",
         "110毫升蓋碗配7克",
         "8泡以上",
@@ -7482,7 +7482,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "남경우화",
-        "남경의 침형 녹차로, 솔잎처럼 곧은 잎에서 맑은 풀 향과 부드러운 단맛이 납니다.",
+        "남경의 침형 녹차 — 솔잎처럼 곧은 잎에서 맑은 풀 향과 부드러운 단맛이 납니다.",
         "0%",
         "150ml에 3g, 낮은 온도가 핵심",
         "3~4회",
@@ -7498,7 +7498,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Nanjing Yuhua",
-        "Nanjing's needle-shaped green tea, with clear grassy aroma and soft sweetness from straight pine-needle leaves.",
+        "Nanjing's needle-shaped green tea — with clear grassy aroma and soft sweetness from straight pine-needle leaves.",
         "0%",
         "3 g to 150 ml; low temperature is the whole trick",
         "3–4 infusions",
@@ -7514,7 +7514,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "南京雨花茶",
-        "南京针形绿茶，松针般挺直的叶片带来清亮草香与柔和甘甜。",
+        "南京针形绿茶——松针般挺直的叶片带来清亮草香与柔和甘甜。",
         "0%",
         "150毫升配3克，低温是关键",
         "3~4泡",
@@ -7530,7 +7530,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "南京雨花茶",
-        "南京針形綠茶，松針般挺直的葉片帶來清亮草香與柔和甘甜。",
+        "南京針形綠茶——松針般挺直的葉片帶來清亮草香與柔和甘甜。",
         "0%",
         "150毫升配3公克，低溫是關鍵",
         "3~4泡",
@@ -7562,7 +7562,7 @@ window.TEAFaiData = (function () {
       ox: 85,
       ko: [
         "은준미",
-        "2005년 금준미와 함께 태어난 무이산 홍차로, 싹에 어린잎 하나를 더해 훈연 없이 살린 꿀·과일 단맛이 특징입니다.",
+        "2005년 금준미와 함께 태어난 무이산 홍차 — 싹에 어린잎 하나를 더해 훈연 없이 살린 꿀·과일 단맛이 특징입니다.",
         "85%",
         "150ml에 3g",
         "2회",
@@ -7594,7 +7594,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "银骏眉",
-        "2005年与金骏眉一同诞生的武夷山红茶，一芽一叶、无烟熏，蜜香与果甜是其特征。",
+        "2005年与金骏眉一同诞生的武夷山红茶——一芽一叶、无烟熏，蜜香与果甜是其特征。",
         "85%",
         "150毫升配3克",
         "2泡",
@@ -7610,7 +7610,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "銀駿眉",
-        "2005年與金駿眉一同誕生的武夷山紅茶，一芽一葉、無煙燻，蜜香與果甜是其特徵。",
+        "2005年與金駿眉一同誕生的武夷山紅茶——一芽一葉、無煙燻，蜜香與果甜是其特徵。",
         "85%",
         "150毫升配3公克",
         "2泡",
@@ -7642,7 +7642,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "벽담표설",
-        "아미산 봄 녹차에 자스민 향을 입히고 꽃잎을 남긴 사천 가향차로, 비취빛 찻물 위에 흰 꽃잎이 떠오릅니다.",
+        "아미산 봄 녹차에 자스민 향을 입히고 꽃잎을 남긴 사천 가향차 — 비취빛 찻물 위에 흰 꽃잎이 떠오릅니다.",
         "0%",
         "200ml에 3g",
         "3회",
@@ -7658,7 +7658,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bitan Piaoxue (Jasmine)",
-        "A Sichuan scented tea of Emei spring green tea scented with jasmine, petals left in to float over the jade-green liquor.",
+        "A Sichuan scented tea of Emei spring green tea scented with jasmine — petals left in to float over the jade-green liquor.",
         "0%",
         "3 g to 200 ml",
         "3 infusions",
@@ -7674,7 +7674,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "碧潭飘雪",
-        "峨眉山春绿茶窨茉莉香并留花瓣的四川花茶，白色花瓣漂浮于碧绿茶汤之上。",
+        "峨眉山春绿茶窨茉莉香并留花瓣的四川花茶——白色花瓣漂浮于碧绿茶汤之上。",
         "0%",
         "200毫升配3克",
         "3泡",
@@ -7690,7 +7690,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "碧潭飄雪",
-        "峨眉山春綠茶窨茉莉香並留花瓣的四川花茶，白色花瓣漂浮於碧綠茶湯之上。",
+        "峨眉山春綠茶窨茉莉香並留花瓣的四川花茶——白色花瓣漂浮於碧綠茶湯之上。",
         "0%",
         "200毫升配3克",
         "3泡",
@@ -7722,7 +7722,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "실렛 CTC",
-        "수르마 계곡 실렛의 홍차로, 몰트 향과 두터운 바디, 또렷한 떫은맛을 지녀 우유와 설탕을 넣은 두드 차에 맞습니다.",
+        "수르마 계곡 실렛의 홍차 — 몰트 향과 두터운 바디, 또렷한 떫은맛을 지녀 우유와 설탕을 넣은 두드 차에 맞습니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -7738,7 +7738,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Sylhet Tea CTC",
-        "Black tea from Sylhet in the Surma valley, with malt aroma, thick body and firm astringency suited to milky, sweet doodh cha.",
+        "Black tea from Sylhet in the Surma valley, with malt aroma — thick body and firm astringency suited to milky, sweet doodh cha.",
         "100%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -7754,7 +7754,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "锡尔赫特红茶",
-        "苏尔马河谷锡尔赫特的红茶，麦芽香、汤体厚、涩感分明，适合加奶加糖的奶茶。",
+        "苏尔马河谷锡尔赫特的红茶——麦芽香、汤体厚、涩感分明，适合加奶加糖的奶茶。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -7770,7 +7770,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "錫爾赫特紅茶",
-        "蘇爾馬河谷錫爾赫特的紅茶，麥芽香、湯體厚、澀感分明，適合加奶加糖的奶茶。",
+        "蘇爾馬河谷錫爾赫特的紅茶——麥芽香、湯體厚、澀感分明，適合加奶加糖的奶茶。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -7802,7 +7802,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "라히잔",
-        "카스피 해 남안 라히잔의 이란 홍차로, 부드러운 몰트 향과 가벼운 떫은맛, 끝에 은은한 단맛이 남습니다.",
+        "카스피 해 남안 라히잔의 이란 홍차 — 부드러운 몰트 향과 가벼운 떫은맛, 끝에 은은한 단맛이 남습니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -7818,7 +7818,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lahijan Tea",
-        "Iranian black tea from Lahijan on the Caspian coast, with soft malt, light astringency and a quiet sweetness at the finish.",
+        "Iranian black tea from Lahijan on the Caspian coast — with soft malt, light astringency and a quiet sweetness at the finish.",
         "100%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -7834,7 +7834,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "拉希詹红茶",
-        "里海南岸拉希詹的伊朗红茶，麦芽香柔和、涩感轻，尾段有淡淡的甜。",
+        "里海南岸拉希詹的伊朗红茶——麦芽香柔和、涩感轻，尾段有淡淡的甜。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -7850,7 +7850,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "拉希詹紅茶",
-        "裡海南岸拉希詹的伊朗紅茶，麥芽香柔和、澀感輕，尾段有淡淡的甜。",
+        "裡海南岸拉希詹的伊朗紅茶——麥芽香柔和、澀感輕，尾段有淡淡的甜。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -7883,7 +7883,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "가바 우롱",
-        "산소를 차단한 처리로 가바 함량을 끌어올린 대만 우롱으로, 잘 익은 과일 같은 단맛과 부드러운 목넘김이 특징입니다.",
+        "산소를 차단한 처리로 가바 함량을 끌어올린 대만 우롱 — 잘 익은 과일 같은 단맛과 부드러운 목넘김이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "6~8회",
@@ -7899,7 +7899,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "GABA Oolong",
-        "A Taiwan oolong whose GABA content is raised by anaerobic treatment, marked by ripe-fruit sweetness and a soft, round swallow.",
+        "A Taiwan oolong whose GABA content is raised by anaerobic treatment — marked by ripe-fruit sweetness and a soft, round swallow.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -7915,7 +7915,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "加巴乌龙",
-        "以无氧处理提升加巴含量的台湾乌龙，以熟果般甜味与柔顺口感为特点。",
+        "以无氧处理提升加巴含量的台湾乌龙——以熟果般甜味与柔顺口感为特点。",
         "40%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -7931,7 +7931,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "加巴烏龍",
-        "以無氧處理提升加巴含量的台灣烏龍，以熟果般甜味與柔順口感為特點。",
+        "以無氧處理提升加巴含量的台灣烏龍——以熟果般甜味與柔順口感為特點。",
         "40%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -7963,7 +7963,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "황매괴",
-        "장미를 닮은 꽃향을 지닌 현대 육종 무이암차입니다. 꽃을 섞은 가향차가 아니라 품종과 요청·배화가 향을 만듭니다.",
+        "장미를 닮은 꽃향을 지닌 현대 육종 무이암차 — 꽃을 섞은 가향차가 아니라 품종과 요청·배화가 향을 만듭니다.",
         "50%",
         "개완 110ml에 7g",
         "8~10회",
@@ -7979,7 +7979,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Huang Mei Gui",
-        "A modern bred Wuyi rock tea with rose-like flowers, created by cultivar, shaking and roast rather than by scenting.",
+        "A modern bred Wuyi rock tea with rose-like flowers — created by cultivar, shaking and roast rather than by scenting.",
         "50%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -7995,7 +7995,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "黄玫瑰",
-        "具玫瑰般花香的现代选育武夷岩茶，香气来自品种、摇青与焙火，并非窨花。",
+        "具玫瑰般花香的现代选育武夷岩茶——香气来自品种、摇青与焙火，并非窨花。",
         "50%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8011,7 +8011,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "黃玫瑰",
-        "具玫瑰般花香的現代選育武夷岩茶，香氣來自品種、搖菁與焙火，並非窨花。",
+        "具玫瑰般花香的現代選育武夷岩茶——香氣來自品種、搖菁與焙火，並非窨花。",
         "50%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -8043,7 +8043,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "금목단 (금모란)",
-        "철관음과 황단의 교배로 태어난 고향 육종 품종을 무이암차 제법으로 만든 차입니다. 모란 같은 꽃향과 둥근 단맛이 특징입니다.",
+        "철관음과 황단의 교배로 태어난 고향 육종 품종을 무이암차 제법으로 만든 차 — 모란 같은 꽃향과 둥근 단맛이 특징입니다.",
         "50%",
         "개완 110ml에 7g",
         "8~10회",
@@ -8059,7 +8059,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jin Mu Dan",
-        "A high-aroma cultivar bred from Tie Guan Yin and Huang Dan, made by Wuyi rock-tea methods, with peony-like flowers and round sweetness.",
+        "A high-aroma cultivar bred from Tie Guan Yin and Huang Dan — made by Wuyi rock-tea methods, with peony-like flowers and round sweetness.",
         "50%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8075,7 +8075,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金牡丹",
-        "铁观音与黄旦杂交的高香品种，以武夷岩茶工艺制作，具牡丹般花香与圆润甜味。",
+        "铁观音与黄旦杂交的高香品种——以武夷岩茶工艺制作，具牡丹般花香与圆润甜味。",
         "50%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8091,7 +8091,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金牡丹",
-        "鐵觀音與黃旦雜交的高香品種，以武夷岩茶工藝製作，具牡丹般花香與圓潤甜味。",
+        "鐵觀音與黃旦雜交的高香品種——以武夷岩茶工藝製作，具牡丹般花香與圓潤甜味。",
         "50%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -8123,7 +8123,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "무이암차 (북두)",
-        "대홍포 모수 계통을 이은 것으로 알려진 무이암차입니다. 두터운 바디와 깊은 바위 기운, 긴 배화 여운이 중심입니다.",
+        "대홍포 모수 계통을 이은 것으로 알려진 무이암차 — 두터운 바디와 깊은 바위 기운, 긴 배화 여운이 중심입니다.",
         "55%",
         "개완 110ml에 7g",
         "8~10회",
@@ -8139,7 +8139,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bei Dou",
-        "A Wuyi rock tea known as a line from the Da Hong Pao mother-bush group, centred on thick body, deep rock rhyme and long roast finish.",
+        "A Wuyi rock tea known as a line from the Da Hong Pao mother-bush group — centred on thick body, deep rock rhyme and long roast finish.",
         "55%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8155,7 +8155,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "北斗",
-        "据称为大红袍母树系统延续品系的武夷岩茶，以厚汤体、深岩韵与长焙香余韵为中心。",
+        "据称为大红袍母树系统延续品系的武夷岩茶——以厚汤体、深岩韵与长焙香余韵为中心。",
         "55%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8171,7 +8171,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "北斗",
-        "據稱為大紅袍母樹系統延續品系的武夷岩茶，以厚湯體、深岩韻與長焙香餘韻為中心。",
+        "據稱為大紅袍母樹系統延續品系的武夷岩茶——以厚湯體、深岩韻與長焙香餘韻為中心。",
         "55%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -8203,7 +8203,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "무이암차 (기단)",
-        "대홍포 모수 계통의 단일 계통으로 거론되는 무이암차입니다. 꽃향과 바위 기운, 두터운 단맛의 균형이 중심입니다.",
+        "대홍포 모수 계통의 단일 계통으로 거론되는 무이암차 — 꽃향과 바위 기운, 두터운 단맛의 균형이 중심입니다.",
         "55%",
         "개완 110ml에 7g",
         "8~10회",
@@ -8219,7 +8219,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Qi Dan",
-        "A Wuyi rock tea discussed as a single line from the Da Hong Pao mother-bush group, centred on balance of flowers, rock mineral and thick sweetness.",
+        "A Wuyi rock tea discussed as a single line from the Da Hong Pao mother-bush group — centred on balance of flowers, rock mineral and thick sweetness.",
         "55%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8235,7 +8235,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "奇丹",
-        "被视为大红袍母树群体单品系的武夷岩茶，以花香、岩韵与厚甜平衡为中心。",
+        "被视为大红袍母树群体单品系的武夷岩茶——以花香、岩韵与厚甜平衡为中心。",
         "55%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8251,7 +8251,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "奇丹",
-        "被視為大紅袍母樹群體單品系的武夷岩茶，以花香、岩韻與厚甜平衡為中心。",
+        "被視為大紅袍母樹群體單品系的武夷岩茶——以花香、岩韻與厚甜平衡為中心。",
         "55%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -8283,7 +8283,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "무이암차 (작설)",
-        "작고 뾰족한 잎과 늦은 싹틈이 특징인 전통 명총 무이암차입니다. 한국 녹차 작설과는 전혀 다른 배화 우롱입니다.",
+        "작고 뾰족한 잎과 늦은 싹틈이 특징인 전통 명총 무이암차 — 한국 녹차 작설과는 전혀 다른 배화 우롱입니다.",
         "50%",
         "개완 110ml에 7g",
         "8~10회",
@@ -8299,7 +8299,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Que She (Wuyi)",
-        "A traditional named-bush Wuyi rock tea of small pointed leaves and very late sprouting, a roasted oolong unlike Korean jakseol green tea.",
+        "A traditional named-bush Wuyi rock tea of small pointed leaves and very late sprouting — a roasted oolong unlike Korean jakseol green tea.",
         "50%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8315,7 +8315,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "雀舌（武夷岩茶）",
-        "小而尖叶、发芽极晚的传统名丛武夷岩茶，是与韩国绿茶作舌不同的焙火乌龙。",
+        "小而尖叶、发芽极晚的传统名丛武夷岩茶——是与韩国绿茶作舌不同的焙火乌龙。",
         "50%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8331,7 +8331,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "雀舌（武夷岩茶）",
-        "小而尖葉、發芽極晚的傳統名叢武夷岩茶，是與韓國綠茶作舌不同的焙火烏龍。",
+        "小而尖葉、發芽極晚的傳統名叢武夷岩茶——是與韓國綠茶作舌不同的焙火烏龍。",
         "50%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -8363,7 +8363,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "무이암차 (서향)",
-        "황금계 후대에서 선발한 육종번호 305 품종으로 만든 무이암차로, 달콤한 꽃과일향과 부드러운 암운이 특징입니다.",
+        "황금계 후대에서 선발한 육종번호 305 품종으로 만든 무이암차 — 달콤한 꽃과일향과 부드러운 암운이 특징입니다.",
         "50%",
         "개완 110ml에 7g",
         "8~10회",
@@ -8379,7 +8379,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Rui Xiang",
-        "A Wuyi rock tea from cultivar 305, selected from Huang Jin Gui offspring, with sweet floral-fruity fragrance over a soft rock note.",
+        "A Wuyi rock tea from cultivar 305, selected from Huang Jin Gui offspring — with sweet floral-fruity fragrance over a soft rock note.",
         "50%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8395,7 +8395,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "瑞香",
-        "以黄金桂后代选育的305品种制成的武夷岩茶，甜润花果香与柔和岩韵为其特点。",
+        "以黄金桂后代选育的305品种制成的武夷岩茶——甜润花果香与柔和岩韵为其特点。",
         "50%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8411,7 +8411,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "瑞香",
-        "以黃金桂後代選育的305品種製成的武夷岩茶，甜潤花果香與柔和岩韻為其特點。",
+        "以黃金桂後代選育的305品種製成的武夷岩茶——甜潤花果香與柔和岩韻為其特點。",
         "50%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -8443,7 +8443,7 @@ window.TEAFaiData = (function () {
       ox: 45,
       ko: [
         "단총 (강화향)",
-        "생강꽃을 닮은 맑은 꽃향과 옅은 알싸함이 특징인 봉황단총의 향형입니다.",
+        "봉황단총의 향형 — 생강꽃을 닮은 맑은 꽃향과 옅은 알싸함이 특징입니다.",
         "45%",
         "개완 110ml에 6g",
         "8~10회",
@@ -8459,7 +8459,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jiang Hua Xiang Dan Cong",
-        "A Phoenix dan cong aroma type marked by clear ginger-flower fragrance with a faint warm edge.",
+        "Phoenix dan cong aroma type — marked by clear ginger-flower fragrance with a faint warm edge.",
         "45%",
         "6 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8475,7 +8475,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "姜花香单丛",
-        "凤凰单丛香型之一，以似姜花的清澈花香与淡淡辛感为特点。",
+        "凤凰单丛香型之一——以似姜花的清澈花香与淡淡辛感为特点。",
         "45%",
         "盖碗110毫升配6克",
         "8~10泡",
@@ -8491,7 +8491,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "薑花香單叢",
-        "鳳凰單叢香型之一，以似薑花的清澈花香與淡淡辛感為特點。",
+        "鳳凰單叢香型之一——以似薑花的清澈花香與淡淡辛感為特點。",
         "45%",
         "蓋碗110毫升配6公克",
         "8~10泡",
@@ -8523,7 +8523,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "설편 단총",
-        "입동 뒤 겨울 잎으로 만든 봉황단총의 계절 이름으로, 높은 향과 가벼운 맛이 특징입니다.",
+        "입동 뒤 겨울 잎으로 만든 봉황단총의 계절 이름 — 높은 향과 가벼운 맛이 특징입니다.",
         "40%",
         "개완 110ml에 6g",
         "6~8회",
@@ -8539,7 +8539,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xue Pian Dan Cong",
-        "The seasonal name for Phoenix dan cong made from winter leaf after the Start of Winter, marked by high fragrance and a light taste.",
+        "The seasonal name for Phoenix dan cong made from winter leaf after the Start of Winter — marked by high fragrance and a light taste.",
         "40%",
         "6 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -8555,7 +8555,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "雪片单丛",
-        "立冬后用冬叶制作的凤凰单丛的季节名称，以高香与轻盈滋味为特点。",
+        "立冬后用冬叶制作的凤凰单丛的季节名称——以高香与轻盈滋味为特点。",
         "40%",
         "盖碗110毫升配6克",
         "6~8泡",
@@ -8571,7 +8571,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "雪片單叢",
-        "立冬後用冬葉製作的鳳凰單叢的季節名稱，以高香與輕盈滋味為特點。",
+        "立冬後用冬葉製作的鳳凰單叢的季節名稱——以高香與輕盈滋味為特點。",
         "40%",
         "蓋碗110毫升配6公克",
         "6~8泡",
@@ -8603,7 +8603,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "앰버",
-        "조지아 서부 잎으로 만드는 현대의 부분 산화차로, 호박색 수색과 꿀 같은 단맛이 특징입니다.",
+        "조지아 서부 잎으로 만드는 현대의 부분 산화차 — 호박색 수색과 꿀 같은 단맛이 특징입니다.",
         "55%",
         "200ml에 3g",
         "3~4회",
@@ -8619,7 +8619,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Georgian Amber Tea",
-        "A modern partly oxidized tea from western Georgian leaf, marked by amber liquor and honeyed sweetness.",
+        "A modern partly oxidized tea from western Georgian leaf — marked by amber liquor and honeyed sweetness.",
         "55%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -8635,7 +8635,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "格鲁吉亚琥珀茶",
-        "以格鲁吉亚西部叶子制作的现代部分氧化茶，以琥珀色汤与蜂蜜般甜味为特点。",
+        "以格鲁吉亚西部叶子制作的现代部分氧化茶——以琥珀色汤与蜂蜜般甜味为特点。",
         "55%",
         "200毫升配3克",
         "3~4泡",
@@ -8651,7 +8651,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "格魯吉亞琥珀茶",
-        "以格魯吉亞西部葉子製作的現代部分氧化茶，以琥珀色湯與蜂蜜般甜味為特點。",
+        "以格魯吉亞西部葉子製作的現代部分氧化茶——以琥珀色湯與蜂蜜般甜味為特點。",
         "55%",
         "200毫升配3公克",
         "3~4泡",
@@ -8683,7 +8683,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "항구 우롱",
-        "대만 최남단 항구촌의 저해발 우롱으로, 쓴맛 뒤의 회감과 구수한 배화 향이 특징입니다.",
+        "대만 최남단 항구촌의 저해발 우롱 — 쓴맛 뒤의 회감과 구수한 배화 향이 특징입니다.",
         "50%",
         "개완 110ml에 5g",
         "6~8회",
@@ -8699,7 +8699,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Gang Kou Cha",
-        "A low-elevation oolong from Gangkou village at Taiwan's southern tip, marked by returning sweetness after bitterness and a toasty roast.",
+        "A low-elevation oolong from Gangkou village at Taiwan's southern tip — marked by returning sweetness after bitterness and a toasty roast.",
         "50%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -8715,7 +8715,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "港口茶",
-        "台湾最南端港口村的低海拔乌龙，以苦后回甘与烘烤香为特点。",
+        "台湾最南端港口村的低海拔乌龙——以苦后回甘与烘烤香为特点。",
         "50%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -8731,7 +8731,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "港口茶",
-        "台灣最南端港口村的低海拔烏龍，以苦後回甘與烘烤香為特點。",
+        "台灣最南端港口村的低海拔烏龍——以苦後回甘與烘烤香為特點。",
         "50%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -8763,7 +8763,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "구란세",
-        "네팔 단쿠타 구란세 다원의 부분 산화 잎차로, 꽃향과 머스캣 같은 과일 기운에 꿀 같은 단맛이 맑게 이어집니다.",
+        "네팔 단쿠타 구란세 다원의 부분 산화 잎차 — 꽃향과 머스캣 같은 과일 기운에 꿀 같은 단맛이 맑게 이어집니다.",
         "40%",
         "200ml에 3g",
         "3~4회",
@@ -8779,7 +8779,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Guranse Nepal Oolong",
-        "A partly oxidised leaf tea from the Guranse estate in Dhankuta, Nepal, with flowers, muscat-like fruit and honeyed sweetness in a clear line.",
+        "A partly oxidised leaf tea from the Guranse estate in Dhankuta — Nepal, with flowers, muscat-like fruit and honeyed sweetness in a clear line.",
         "40%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -8795,7 +8795,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "古兰塞尼泊尔乌龙",
-        "尼泊尔丹库塔古兰塞茶园的部分氧化叶茶，花香、麝香葡萄般的果气与蜂蜜般的甜味清澈绵长。",
+        "尼泊尔丹库塔古兰塞茶园的部分氧化叶茶——花香、麝香葡萄般的果气与蜂蜜般的甜味清澈绵长。",
         "40%",
         "200毫升配3克",
         "3~4泡",
@@ -8811,7 +8811,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "古蘭塞尼泊爾烏龍",
-        "尼泊爾丹庫塔古蘭塞茶園的部分氧化葉茶，花香、麝香葡萄般的果氣與蜂蜜般的甜味清澈綿長。",
+        "尼泊爾丹庫塔古蘭塞茶園的部分氧化葉茶——花香、麝香葡萄般的果氣與蜂蜜般的甜味清澈綿長。",
         "40%",
         "200毫升配3公克",
         "3~4泡",
@@ -8843,7 +8843,7 @@ window.TEAFaiData = (function () {
       ox: 35,
       ko: [
         "백아기란",
-        "복건 평화현의 품종 우롱으로, 희녹색 싹과 난꽃 향에서 이름이 온 맑고 달큰한 차입니다.",
+        "복건 평화현의 품종 우롱 — 희녹색 싹과 난꽃 향에서 이름이 온 맑고 달큰한 차입니다.",
         "35%",
         "개완 110ml에 5g",
         "6~8회",
@@ -8859,7 +8859,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bai Ya Qi Lan",
-        "A cultivar oolong from Pinghe in Fujian, named for its whitish-green buds and orchid fragrance, clear and sweet.",
+        "A cultivar oolong from Pinghe in Fujian — named for its whitish-green buds and orchid fragrance, clear and sweet.",
         "35%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -8875,7 +8875,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白芽奇兰",
-        "福建平和县的品种乌龙，因白绿色嫩芽与兰花香得名，清澈而甜润。",
+        "福建平和县的品种乌龙——因白绿色嫩芽与兰花香得名，清澈而甜润。",
         "35%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -8891,7 +8891,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白芽奇蘭",
-        "福建平和縣的品種烏龍，因白綠色嫩芽與蘭花香得名，清澈而甜潤。",
+        "福建平和縣的品種烏龍——因白綠色嫩芽與蘭花香得名，清澈而甜潤。",
         "35%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -8923,7 +8923,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "건구 우롱",
-        "복건 북부 건구의 지역 우롱으로, 덖은 곡물 같은 구수함과 꽃·과일 기운, 두터운 바디가 특징입니다.",
+        "복건 북부 건구의 지역 우롱 — 덖은 곡물 같은 구수함과 꽃·과일 기운, 두터운 바디가 특징입니다.",
         "55%",
         "개완 110ml에 7g",
         "8~10회",
@@ -8939,7 +8939,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jian'ou Oolong",
-        "A regional oolong from Jian'ou in northern Fujian, with roasted-grain toastiness, floral and fruity notes, and a thick body.",
+        "A regional oolong from Jian'ou in northern Fujian — with roasted-grain toastiness, floral and fruity notes, and a thick body.",
         "55%",
         "7 g to 110 ml in a gaiwan",
         "8–10 infusions",
@@ -8955,7 +8955,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "建瓯乌龙",
-        "福建北部建瓯的地方乌龙，以烤谷物般的烘烤香、花果气息与厚实汤体为特点。",
+        "福建北部建瓯的地方乌龙——以烤谷物般的烘烤香、花果气息与厚实汤体为特点。",
         "55%",
         "盖碗110毫升配7克",
         "8~10泡",
@@ -8971,7 +8971,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "建甌烏龍",
-        "福建北部建甌的地方烏龍，以烤穀物般的烘烤香、花果氣息與厚實湯體為特點。",
+        "福建北部建甌的地方烏龍——以烤穀物般的烘烤香、花果氣息與厚實湯體為特點。",
         "55%",
         "蓋碗110毫升配7公克",
         "8~10泡",
@@ -9003,7 +9003,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "가바 녹차",
-        "질소 혐기 처리로 가바를 늘린 녹차로, 풀 향에 은은한 산미와 둥근 단맛이 겹칩니다.",
+        "질소 혐기 처리로 가바를 늘린 녹차 — 풀 향에 은은한 산미와 둥근 단맛이 겹칩니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9019,7 +9019,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "GABA Green Tea",
-        "Green tea whose GABA is raised by nitrogen anaerobic treatment, with grassy aroma, gentle acidity and rounded sweetness.",
+        "Green tea whose GABA is raised by nitrogen anaerobic treatment — with grassy aroma, gentle acidity and rounded sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9035,7 +9035,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "加巴绿茶",
-        "以充氮厌氧处理提高加巴的绿茶，草香叠着淡淡酸感与圆润甘甜。",
+        "以充氮厌氧处理提高加巴的绿茶——草香叠着淡淡酸感与圆润甘甜。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9051,7 +9051,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "加巴綠茶",
-        "以充氮厭氧處理提高加巴的綠茶，草香疊著淡淡酸感與圓潤甘甜。",
+        "以充氮厭氧處理提高加巴的綠茶——草香疊著淡淡酸感與圓潤甘甜。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9083,7 +9083,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "반차",
-        "늦게 딴 큰 잎으로 만드는 일본의 일상 녹차로, 가볍고 구수해 식사 곁에 좋습니다.",
+        "늦게 딴 큰 잎으로 만드는 일본의 일상 녹차 — 가볍고 구수해 식사 곁에 좋습니다.",
         "0%",
         "200ml에 4g",
         "2~3회",
@@ -9099,7 +9099,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bancha",
-        "Japan's everyday green tea from large late-picked leaves, light and toasty beside a meal.",
+        "Japan's everyday green tea from large late-picked leaves — light and toasty beside a meal.",
         "0%",
         "4 g to 200 ml",
         "2–3 infusions",
@@ -9115,7 +9115,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "番茶",
-        "以晚采大叶制作的日本日常绿茶，轻盈带谷香，适合佐餐。",
+        "以晚采大叶制作的日本日常绿茶——轻盈带谷香，适合佐餐。",
         "0%",
         "200毫升配4克",
         "2~3泡",
@@ -9131,7 +9131,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "番茶",
-        "以晚採大葉製作的日本日常綠茶，輕盈帶穀香，適合佐餐。",
+        "以晚採大葉製作的日本日常綠茶——輕盈帶穀香，適合佐餐。",
         "0%",
         "200毫升配4公克",
         "2~3泡",
@@ -9163,7 +9163,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "쿠키차",
-        "잎이 아닌 줄기로 만드는 일본 녹차로, 떫음은 약하고 크림 같은 단맛이 은은합니다.",
+        "잎이 아닌 줄기로 만드는 일본 녹차 — 떫음은 약하고 크림 같은 단맛이 은은합니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9179,7 +9179,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Kukicha",
-        "Japanese green tea made from stems, not leaves, with little astringency and a soft creamy sweetness.",
+        "Japanese green tea made from stems, not leaves — with little astringency and a soft creamy sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9195,7 +9195,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "茎茶",
-        "以茎而非叶制作的日本绿茶，涩味弱，奶油般甘甜淡淡展开。",
+        "以茎而非叶制作的日本绿茶——涩味弱，奶油般甘甜淡淡展开。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9211,7 +9211,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "莖茶",
-        "以莖而非葉製作的日本綠茶，澀味弱，奶油般甘甜淡淡展開。",
+        "以莖而非葉製作的日本綠茶——澀味弱，奶油般甘甜淡淡展開。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9243,7 +9243,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "전록",
-        "운남 대엽종으로 만드는 녹차 총칭으로, 두툼한 바디와 진한 풀·꽃 향이 특징입니다.",
+        "운남 대엽종으로 만드는 녹차 총칭 — 두툼한 바디와 진한 풀·꽃 향이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9259,7 +9259,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dian Lv",
-        "The general name for green tea from Yunnan large-leaf material, with thick body and deep grassy-floral aroma.",
+        "The general name for green tea from Yunnan large-leaf material — with thick body and deep grassy-floral aroma.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9275,7 +9275,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "滇绿",
-        "以云南大叶种制作的绿茶总称，汤体厚重，草香与花香浓郁。",
+        "以云南大叶种制作的绿茶总称——汤体厚重，草香与花香浓郁。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9291,7 +9291,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "滇綠",
-        "以雲南大葉種製作的綠茶總稱，湯體厚重，草香與花香濃郁。",
+        "以雲南大葉種製作的綠茶總稱——湯體厚重，草香與花香濃郁。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9323,7 +9323,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "자권 녹차 (대만)",
-        "운남 자권 품종을 대만에서 재배해 만든 녹차로, 자줏빛 잎과 꽃향, 과일 느낌이 특징입니다.",
+        "운남 자권 품종을 대만에서 재배해 만든 녹차 — 자줏빛 잎과 꽃향, 과일 느낌이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9339,7 +9339,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Taiwan Zi Juan Green",
-        "Green tea grown in Taiwan from the Yunnan-bred Zi Juan cultivar, with purple leaf, floral aroma and a hint of fruit.",
+        "Green tea grown in Taiwan from the Yunnan-bred Zi Juan cultivar — with purple leaf, floral aroma and a hint of fruit.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9355,7 +9355,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "台湾紫娟绿茶",
-        "在台湾栽培云南育成的紫娟品种所制的绿茶，紫叶、花香与果感是其特征。",
+        "在台湾栽培云南育成的紫娟品种所制的绿茶——紫叶、花香与果感是其特征。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9371,7 +9371,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "台灣紫娟綠茶",
-        "在台灣栽培雲南育成的紫娟品種所製的綠茶，紫葉、花香與果感是其特徵。",
+        "在台灣栽培雲南育成的紫娟品種所製的綠茶——紫葉、花香與果感是其特徵。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9403,7 +9403,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "자권 녹차 (운남)",
-        "자권 품종의 고향 운남에서 만든 녹차로, 자줏빛 잎의 꽃향에 대엽종다운 두툼함이 겹칩니다.",
+        "자권 품종의 고향 운남에서 만든 녹차 — 자줏빛 잎의 꽃향에 대엽종다운 두툼함이 겹칩니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9483,7 +9483,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "아라차",
-        "선별과 마무리를 거치기 전의 조제차로, 잎 크기가 제각각인 대신 갓 만든 신선함이 그대로 살아 있습니다.",
+        "선별과 마무리를 거치기 전의 조제차 — 잎 크기가 제각각인 대신 갓 만든 신선함이 그대로 살아 있습니다.",
         "0%",
         "150ml에 3g",
         "3회",
@@ -9563,7 +9563,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "후카무시 센차",
-        "보통보다 오래 깊이 찐 센차로, 잎이 잘게 부서져 탁한 수색과 진한 감칠맛, 약한 떫음이 특징입니다.",
+        "보통보다 오래 깊이 찐 센차 — 잎이 잘게 부서져 탁한 수색과 진한 감칠맛, 약한 떫음이 특징입니다.",
         "0%",
         "150ml에 4g",
         "3회",
@@ -9643,7 +9643,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "신차",
-        "그해 봄 처음 딴 잎으로 만든 일본의 햇차로, 갓 딴 잎의 밝은 향과 감칠맛을 계절 한정으로 즐깁니다.",
+        "그해 봄 처음 딴 잎으로 만든 일본의 햇차 — 갓 딴 잎의 밝은 향과 감칠맛을 계절 한정으로 즐깁니다.",
         "0%",
         "150ml에 3g",
         "3회",
@@ -9723,7 +9723,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "카가보우차",
-        "잎이 아닌 줄기를 덖은 이시카와현의 지역차로, 구수한 향과 부드러운 단맛이 특징입니다.",
+        "잎이 아닌 줄기를 덖은 이시카와현의 지역차 — 구수한 향과 부드러운 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9739,7 +9739,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Kaga Boucha",
-        "A regional tea of Ishikawa made by roasting stems rather than leaf, with toasty aroma and soft sweetness.",
+        "A regional tea of Ishikawa made by roasting stems rather than leaf — with toasty aroma and soft sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9755,7 +9755,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "加贺棒茶",
-        "石川县地方茶，炒制茶茎而非叶片，以谷香与柔和甜味为特征。",
+        "石川县地方茶，炒制茶茎而非叶片——以谷香与柔和甜味为特征。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9771,7 +9771,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "加賀棒茶",
-        "石川縣地方茶，炒製茶莖而非葉片，以穀香與柔和甜味為特徵。",
+        "石川縣地方茶，炒製茶莖而非葉片——以穀香與柔和甜味為特徵。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9803,7 +9803,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "경산 선차",
-        "항주 경산사의 선차 전통을 지닌 녹차로, 맑은 풀잎 향과 부드러운 단맛이 특징입니다.",
+        "항주 경산사의 선차 전통을 지닌 녹차 — 맑은 풀잎 향과 부드러운 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9819,7 +9819,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jingshan Chan Cha",
-        "Green tea carrying the Chan tradition of Jingshan Temple near Hangzhou, with clear grassy aroma and soft sweetness.",
+        "Green tea carrying the Chan tradition of Jingshan Temple near Hangzhou — with clear grassy aroma and soft sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9835,7 +9835,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "径山禅茶",
-        "承载杭州径山寺禅茶传统的绿茶，以清澈青草香与柔和甜味为特征。",
+        "承载杭州径山寺禅茶传统的绿茶——以清澈青草香与柔和甜味为特征。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9851,7 +9851,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "徑山禪茶",
-        "承載杭州徑山寺禪茶傳統的綠茶，以清澈青草香與柔和甜味為特徵。",
+        "承載杭州徑山寺禪茶傳統的綠茶——以清澈青草香與柔和甜味為特徵。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9883,7 +9883,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "천존공아",
-        "절강 동려 천존암의 어린 싹 녹차로, 맑고 높은 향과 부드러운 단맛이 특징입니다.",
+        "절강 동려 천존암의 어린 싹 녹차 — 맑고 높은 향과 부드러운 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -9899,7 +9899,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tianzun Gongya",
-        "Young-bud green tea from Tianzun Rock in Tonglu, Zhejiang, with a clean high aroma and soft sweetness.",
+        "Young-bud green tea from Tianzun Rock in Tonglu — Zhejiang, with a clean high aroma and soft sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -9915,7 +9915,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "天尊贡芽",
-        "浙江桐庐天尊岩的嫩芽绿茶，以清高香气与柔和甜味为特征。",
+        "浙江桐庐天尊岩的嫩芽绿茶——以清高香气与柔和甜味为特征。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -9931,7 +9931,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "天尊貢芽",
-        "浙江桐廬天尊岩的嫩芽綠茶，以清高香氣與柔和甜味為特徵。",
+        "浙江桐廬天尊岩的嫩芽綠茶——以清高香氣與柔和甜味為特徵。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -9963,7 +9963,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "콜히다",
-        "흑해 연안 콜키스 평원의 조지아 녹차로, 부드러운 풀향과 감귤 같은 산뜻함이 특징입니다.",
+        "흑해 연안 콜키스 평원의 조지아 녹차 — 부드러운 풀향과 감귤 같은 산뜻함이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -9979,7 +9979,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Kolkhida Georgian Green",
-        "Georgian green tea from the Kolkheti plain on the Black Sea, with soft grass and citrus-like brightness.",
+        "Georgian green tea from the Kolkheti plain on the Black Sea — with soft grass and citrus-like brightness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -9995,7 +9995,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "科尔基斯绿茶",
-        "黑海沿岸科尔基斯平原的格鲁吉亚绿茶，以柔和草香与柑橘般明亮为特征。",
+        "黑海沿岸科尔基斯平原的格鲁吉亚绿茶——以柔和草香与柑橘般明亮为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10011,7 +10011,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "科爾基斯綠茶",
-        "黑海沿岸科爾基斯平原的格魯吉亞綠茶，以柔和草香與柑橘般明亮為特徵。",
+        "黑海沿岸科爾基斯平原的格魯吉亞綠茶——以柔和草香與柑橘般明亮為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10043,7 +10043,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "떠이호 연꽃차",
-        "하노이 떠이호 백엽 연꽃의 수술 향을 녹차에 입힌 베트남 가향차로, 연꽃 향이 은은하게 번집니다.",
+        "하노이 떠이호 백엽 연꽃의 수술 향을 녹차에 입힌 베트남 가향차 — 연꽃 향이 은은하게 번집니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10059,7 +10059,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "West Lake Lotus Tea",
-        "A Vietnamese scented tea: green tea scented with the stamens of West Lake's Bach Diep lotus in Hanoi, softly fragrant.",
+        "A Vietnamese scented tea — green tea scented with the stamens of West Lake's Bach Diep lotus in Hanoi, softly fragrant.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10075,7 +10075,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "西湖莲花茶",
-        "用河内西湖百叶莲花蕊为绿茶窨香的越南花茶，莲香幽幽。",
+        "用河内西湖百叶莲花蕊为绿茶窨香的越南花茶——莲香幽幽。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10091,7 +10091,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "西湖蓮花茶",
-        "用河內西湖百葉蓮花蕊為綠茶窨香的越南花茶，蓮香幽幽。",
+        "用河內西湖百葉蓮花蕊為綠茶窨香的越南花茶——蓮香幽幽。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10123,7 +10123,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "안강 셀레늄 녹차",
-        "섬서성 안강의 셀레늄이 풍부한 토양에서 자란 녹차로, 맑은 향과 부드러운 단맛이 특징입니다. 셀레늄은 제다 과정에서 넣는 것이 아니라 차나무가 흙에서 자연히 흡수한 미량원소입니다.",
+        "섬서성 안강의 셀레늄이 풍부한 토양에서 자란 녹차 — 맑은 향과 부드러운 단맛이 특징입니다. 셀레늄은 제다 과정에서 넣는 것이 아니라 차나무가 흙에서 자연히 흡수한 미량원소입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10139,7 +10139,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ankang Selenium-Rich Green Tea",
-        "Green tea from the selenium-rich soils of Ankang in Shaanxi, with clear aroma and soft sweetness.",
+        "Green tea from the selenium-rich soils of Ankang in Shaanxi — with clear aroma and soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10155,7 +10155,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安康富硒茶",
-        "产于陕西安康富硒土壤的绿茶，以香气清新、滋味甘醇为特征。",
+        "产于陕西安康富硒土壤的绿茶——以香气清新、滋味甘醇为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10171,7 +10171,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安康富硒茶",
-        "產於陝西安康富硒土壤的綠茶，以香氣清新、滋味甘醇為特徵。",
+        "產於陝西安康富硒土壤的綠茶——以香氣清新、滋味甘醇為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10203,7 +10203,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "보정황금",
-        "호남 보정현 황금차 품종으로 만든 녹차로, 이른 봄 싹의 감칠맛과 단맛이 두드러집니다.",
+        "호남 보정현 황금차 품종으로 만든 녹차 — 이른 봄 싹의 감칠맛과 단맛이 두드러집니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10219,7 +10219,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bao Jing Huang Jin Cha",
-        "Green tea from the Huangjin cultivar of Baojing, Hunan, with standout umami and sweetness in early spring buds.",
+        "Green tea from the Huangjin cultivar of Baojing — Hunan, with standout umami and sweetness in early spring buds.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10235,7 +10235,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "保靖黄金茶",
-        "以湖南保靖黄金茶品种制成的绿茶，早春嫩芽的鲜味与甜味突出。",
+        "以湖南保靖黄金茶品种制成的绿茶——早春嫩芽的鲜味与甜味突出。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10251,7 +10251,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "保靖黃金茶",
-        "以湖南保靖黃金茶品種製成的綠茶，早春嫩芽的鮮味與甜味突出。",
+        "以湖南保靖黃金茶品種製成的綠茶——早春嫩芽的鮮味與甜味突出。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10283,7 +10283,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "봉강 아연셀레늄 녹차",
-        "귀주 봉강현의 아연·셀레늄이 풍부한 토양에서 자란 잎으로 만드는 녹차로, 맑고 부드러운 고원 잎의 맛이 특징입니다. 아연과 셀레늄은 제다 과정에서 넣는 것이 아니라 차나무가 흙에서 자연히 흡수한 미량원소입니다.",
+        "귀주 봉강현의 아연·셀레늄이 풍부한 토양에서 자란 잎으로 만드는 녹차 — 맑고 부드러운 고원 잎의 맛이 특징입니다. 아연과 셀레늄은 제다 과정에서 넣는 것이 아니라 차나무가 흙에서 자연히 흡수한 미량원소입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10299,7 +10299,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Fenggang Zinc-Selenium Green Tea",
-        "Green tea from Fenggang, Guizhou, named for its zinc- and selenium-rich soil, with a clear and soft highland taste. The zinc and selenium are not added in processing; the tea plant absorbs them naturally from the soil.",
+        "Green tea from Fenggang, Guizhou, named for its zinc- and selenium-rich soil, with a clear and soft highland taste. The zinc and selenium are not added in processing — the tea plant absorbs them naturally from the soil.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10315,7 +10315,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "凤冈锌硒茶",
-        "以贵州凤冈富锌硒土壤为名的绿茶，清爽柔和的高原叶滋味是其特征。锌和硒并非加工时添加，而是茶树从土壤中自然吸收的微量元素。",
+        "以贵州凤冈富锌硒土壤为名的绿茶，清爽柔和的高原叶滋味是其特征——锌和硒并非加工时添加，而是茶树从土壤中自然吸收的微量元素。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10331,7 +10331,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "鳳岡鋅硒茶",
-        "以貴州鳳岡富鋅硒土壤為名的綠茶，清爽柔和的高原葉滋味是其特徵。鋅和硒並非加工時添加，而是茶樹從土壤中自然吸收的微量元素。",
+        "以貴州鳳岡富鋅硒土壤為名的綠茶，清爽柔和的高原葉滋味是其特徵——鋅和硒並非加工時添加，而是茶樹從土壤中自然吸收的微量元素。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10363,7 +10363,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "고장모첨",
-        "호남 고장현 무릉산맥의 모첨 녹차로, 솜털 있는 어린 싹의 맑은 향과 감칠맛이 특징입니다.",
+        "호남 고장현 무릉산맥의 모첨 녹차 — 솜털 있는 어린 싹의 맑은 향과 감칠맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10379,7 +10379,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Gu Zhang Mao Jian",
-        "Maojian green tea from Guzhang in Hunan's Wuling Mountains, with downy buds, clear aroma and umami.",
+        "Maojian green tea from Guzhang in Hunan's Wuling Mountains — with downy buds, clear aroma and umami.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10395,7 +10395,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "古丈毛尖",
-        "湖南古丈武陵山区的毛尖绿茶，带毫嫩芽的清香与鲜味是其特征。",
+        "湖南古丈武陵山区的毛尖绿茶——带毫嫩芽的清香与鲜味是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10411,7 +10411,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "古丈毛尖",
-        "湖南古丈武陵山區的毛尖綠茶，帶毫嫩芽的清香與鮮味是其特徵。",
+        "湖南古丈武陵山區的毛尖綠茶——帶毫嫩芽的清香與鮮味是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10443,7 +10443,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "귀정운무",
-        "귀주 귀정현 운무산의 녹차로, 공차 기록이 남은 산지에서 자란 잎의 맑은 향과 부드러운 단맛이 특징입니다.",
+        "귀주 귀정현 운무산의 녹차 — 공차 기록이 남은 산지에서 자란 잎의 맑은 향과 부드러운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10459,7 +10459,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Guiding Yun Wu",
-        "Green tea from Yunwu Shan, Guiding, Guizhou, a tribute-recorded origin with clear aroma and soft sweetness.",
+        "Green tea from Yunwu Shan, Guiding, Guizhou — a tribute-recorded origin with clear aroma and soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10475,7 +10475,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "贵定云雾茶",
-        "贵州贵定云雾山的绿茶，贡茶记录产地的清香与柔和甜味是其特征。",
+        "贵州贵定云雾山的绿茶——贡茶记录产地的清香与柔和甜味是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10491,7 +10491,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "貴定雲霧茶",
-        "貴州貴定雲霧山的綠茶，貢茶記錄產地的清香與柔和甜味是其特徵。",
+        "貴州貴定雲霧山的綠茶——貢茶記錄產地的清香與柔和甜味是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10523,7 +10523,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "해남 녹차",
-        "열대 섬 해남 오지산 일대의 녹차로, 대엽종의 진한 풀향과 또렷한 맛이 특징입니다.",
+        "열대 섬 해남 오지산 일대의 녹차 — 대엽종의 진한 풀향과 또렷한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10539,7 +10539,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hainan Green Tea",
-        "Green tea from around Wuzhishan on tropical Hainan, with bold large-leaf grass and a firm taste.",
+        "Green tea from around Wuzhishan on tropical Hainan — with bold large-leaf grass and a firm taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10555,7 +10555,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "海南绿茶",
-        "热带岛屿海南五指山一带的绿茶，大叶种浓郁草香与明快滋味是其特征。",
+        "热带岛屿海南五指山一带的绿茶——大叶种浓郁草香与明快滋味是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10571,7 +10571,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "海南綠茶",
-        "熱帶島嶼海南五指山一帶的綠茶，大葉種濃郁草香與明快滋味是其特徵。",
+        "熱帶島嶼海南五指山一帶的綠茶——大葉種濃郁草香與明快滋味是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10603,7 +10603,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "몽정석화",
-        "사천 몽정산의 납작한 싹 녹차로, 은빛 솜털과 맑은 향, 부드러운 단맛이 특징입니다.",
+        "사천 몽정산의 납작한 싹 녹차 — 은빛 솜털과 맑은 향, 부드러운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10619,7 +10619,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Meng Ding Shi Hua",
-        "A flat bud green tea from Mount Mengding, Sichuan, with silvery down, clear aroma and soft sweetness.",
+        "A flat bud green tea from Mount Mengding — Sichuan, with silvery down, clear aroma and soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -10635,7 +10635,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "蒙顶石花",
-        "四川蒙顶山的扁形芽茶，白毫隐现，清香柔甜。",
+        "四川蒙顶山的扁形芽茶——白毫隐现，清香柔甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10651,7 +10651,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "蒙頂石花",
-        "四川蒙頂山的扁形芽茶，白毫隱現，清香柔甜。",
+        "四川蒙頂山的扁形芽茶——白毫隱現，清香柔甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10683,7 +10683,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "휴녕송라",
-        "안휘 휴녕 송라산의 덖음 녹차로, 둥글게 말린 잎의 덖은 향과 진한 맛이 특징입니다.",
+        "안휘 휴녕 송라산의 덖음 녹차 — 둥글게 말린 잎의 덖은 향과 진한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -10715,7 +10715,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "松萝茶",
-        "安徽休宁松萝山的炒青绿茶，卷曲叶形，炒香浓味。",
+        "安徽休宁松萝山的炒青绿茶——卷曲叶形，炒香浓味。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -10731,7 +10731,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "松蘿茶",
-        "安徽休寧松蘿山的炒菁綠茶，捲曲葉形，炒香濃味。",
+        "安徽休寧松蘿山的炒菁綠茶——捲曲葉形，炒香濃味。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -10763,7 +10763,7 @@ window.TEAFaiData = (function () {
       ox: 5,
       ko: [
         "아포",
-        "운남 차나무의 겨울 휴면 싹눈을 말린 재료로, 소나무·수지와 꿀 같은 향이 나고 떫음이 약합니다.",
+        "운남 차나무의 겨울 휴면 싹눈을 말린 재료 — 소나무·수지와 꿀 같은 향이 나고 떫음이 약합니다.",
         "5%",
         "200ml에 3g",
         "4~6회",
@@ -10779,7 +10779,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ya Bao",
-        "Dried winter dormant buds of Yunnan tea trees, with pine, resin and honey notes and very little astringency.",
+        "Dried winter dormant buds of Yunnan tea trees — with pine, resin and honey notes and very little astringency.",
         "5%",
         "3 g to 200 ml",
         "4–6 infusions",
@@ -10795,7 +10795,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "芽苞",
-        "云南茶树冬季休眠芽苞干燥而成，有松木、树脂与蜂蜜香，涩感很弱。",
+        "云南茶树冬季休眠芽苞干燥而成——有松木、树脂与蜂蜜香，涩感很弱。",
         "5%",
         "200毫升配3克",
         "4~6泡",
@@ -10811,7 +10811,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "芽苞",
-        "雲南茶樹冬季休眠芽苞乾燥而成，有松木、樹脂與蜂蜜香，澀感很弱。",
+        "雲南茶樹冬季休眠芽苞乾燥而成——有松木、樹脂與蜂蜜香，澀感很弱。",
         "5%",
         "200毫升配3公克",
         "4~6泡",
@@ -10843,7 +10843,7 @@ window.TEAFaiData = (function () {
       ox: 8,
       ko: [
         "자권 백차",
-        "자줏빛 싹과 잎을 가진 운남 육성 품종 자권으로 만든 백차로, 꽃향과 포도 같은 과일향이 납니다.",
+        "자줏빛 싹과 잎을 가진 운남 육성 품종 자권으로 만든 백차 — 꽃향과 포도 같은 과일향이 납니다.",
         "8%",
         "200ml에 3g",
         "3~5회",
@@ -10859,7 +10859,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zi Juan White Tea",
-        "A white tea from Zi Juan, a Yunnan-bred cultivar with purple buds and leaves, showing florals and grape-like fruit.",
+        "A white tea from Zi Juan — a Yunnan-bred cultivar with purple buds and leaves, showing florals and grape-like fruit.",
         "8%",
         "3 g to 200 ml",
         "3–5 infusions",
@@ -10875,7 +10875,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "紫娟白茶",
-        "以芽叶呈紫色的云南育成品种紫娟制成的白茶，有花香与葡萄般果香。",
+        "以芽叶呈紫色的云南育成品种紫娟制成的白茶——有花香与葡萄般果香。",
         "8%",
         "200毫升配3克",
         "3~5泡",
@@ -10891,7 +10891,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "紫娟白茶",
-        "以芽葉呈紫色的雲南育成品種紫娟製成的白茶，有花香與葡萄般果香。",
+        "以芽葉呈紫色的雲南育成品種紫娟製成的白茶——有花香與葡萄般果香。",
         "8%",
         "200毫升配3公克",
         "3~5泡",
@@ -10923,7 +10923,7 @@ window.TEAFaiData = (function () {
       ox: 5,
       ko: [
         "실론 실버팁스",
-        "스리랑카에서 싹만 골라 말린 백차로, 꿀과 꽃 같은 향이 맑게 나고 떫음이 거의 없습니다.",
+        "스리랑카에서 싹만 골라 말린 백차 — 꿀과 꽃 같은 향이 맑게 나고 떫음이 거의 없습니다.",
         "5%",
         "200ml에 3g",
         "3~4회",
@@ -10939,7 +10939,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ceylon Silver Tips",
-        "A Sri Lankan white tea of buds alone, with clear honey and floral notes and almost no astringency.",
+        "A Sri Lankan white tea of buds alone — with clear honey and floral notes and almost no astringency.",
         "5%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -10955,7 +10955,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "锡兰银尖",
-        "斯里兰卡只用芽头干燥的白茶，蜂蜜与花香清澈，几乎没有涩感。",
+        "斯里兰卡只用芽头干燥的白茶——蜂蜜与花香清澈，几乎没有涩感。",
         "5%",
         "200毫升配3克",
         "3~4泡",
@@ -10971,7 +10971,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "錫蘭銀尖",
-        "斯里蘭卡只用芽頭乾燥的白茶，蜂蜜與花香清澈，幾乎沒有澀感。",
+        "斯里蘭卡只用芽頭乾燥的白茶——蜂蜜與花香清澈，幾乎沒有澀感。",
         "5%",
         "200毫升配3公克",
         "3~4泡",
@@ -11003,7 +11003,7 @@ window.TEAFaiData = (function () {
       ox: 8,
       ko: [
         "사템와 백차",
-        "말라위 사템와 다원의 어린 줄기와 싹으로 만든 백차로, 꿀·바닐라 같은 단맛과 목질 향이 납니다.",
+        "말라위 사템와 다원의 어린 줄기와 싹으로 만든 백차 — 꿀·바닐라 같은 단맛과 목질 향이 납니다.",
         "8%",
         "200ml에 3g",
         "3~5회",
@@ -11019,7 +11019,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Malawi Satemwa Antlers White",
-        "A white tea of young stems and buds from Satemwa Estate in Malawi, with honey, vanilla-like sweetness and woody aroma.",
+        "A white tea of young stems and buds from Satemwa Estate in Malawi — with honey, vanilla-like sweetness and woody aroma.",
         "8%",
         "3 g to 200 ml",
         "3–5 infusions",
@@ -11035,7 +11035,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "马拉维鹿角白茶",
-        "以马拉维萨泰姆瓦茶园的嫩茎与芽制成的白茶，有蜂蜜、香草般甜味与木质香。",
+        "以马拉维萨泰姆瓦茶园的嫩茎与芽制成的白茶——有蜂蜜、香草般甜味与木质香。",
         "8%",
         "200毫升配3克",
         "3~5泡",
@@ -11051,7 +11051,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "馬拉威鹿角白茶",
-        "以馬拉維薩泰姆瓦茶園的嫩莖與芽製成的白茶，有蜂蜜、香草般甜味與木質香。",
+        "以馬拉維薩泰姆瓦茶園的嫩莖與芽製成的白茶——有蜂蜜、香草般甜味與木質香。",
         "8%",
         "200毫升配3公克",
         "3~5泡",
@@ -11083,7 +11083,7 @@ window.TEAFaiData = (function () {
       ox: 5,
       ko: [
         "수오이장 실버팁스",
-        "베트남 수오이장 고산의 오래된 산투엣 차나무 싹으로 만든 백차로, 들꽃 향과 천천히 차오르는 단맛이 특징입니다.",
+        "베트남 수오이장 고산의 오래된 산투엣 차나무 싹으로 만든 백차 — 들꽃 향과 천천히 차오르는 단맛이 특징입니다.",
         "5%",
         "200ml에 3g",
         "3~5회",
@@ -11099,7 +11099,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Suoi Giang Wild Silver Tips",
-        "A white tea from the buds of old Shan Tuyet trees in Vietnam's Suoi Giang highlands, with wildflower aroma and slowly building sweetness.",
+        "A white tea from the buds of old Shan Tuyet trees in Vietnam's Suoi Giang highlands — with wildflower aroma and slowly building sweetness.",
         "5%",
         "3 g to 200 ml",
         "3–5 infusions",
@@ -11115,7 +11115,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "绥江野生银尖白茶",
-        "越南绥江高山老雪茶树芽制成的白茶，具野花香与缓慢涌起的甜味。",
+        "越南绥江高山老雪茶树芽制成的白茶——具野花香与缓慢涌起的甜味。",
         "5%",
         "200毫升配3克",
         "3~5泡",
@@ -11131,7 +11131,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "綏江野生銀尖白茶",
-        "越南綏江高山老雪茶樹芽製成的白茶，具野花香與緩慢湧起的甜味。",
+        "越南綏江高山老雪茶樹芽製成的白茶——具野花香與緩慢湧起的甜味。",
         "5%",
         "200毫升配3公克",
         "3~5泡",
@@ -11163,7 +11163,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "진피 백차",
-        "숙성한 귤껍질 진피와 백차를 함께 우리는 블렌딩차로, 껍질의 상큼한 향과 백차의 단맛이 겹칩니다. 사진은 작은 긴압 병차 스타일이며, 긴압 없이 산차로도 만들지만 일부러 긴압 사진을 넣었습니다.",
+        "숙성한 귤껍질 진피와 백차를 함께 우리는 블렌딩차 — 껍질의 상큼한 향과 백차의 단맛이 겹칩니다. 사진은 작은 긴압 병차 스타일이며, 긴압 없이 산차로도 만들지만 일부러 긴압 사진을 넣었습니다.",
         "10%",
         "200ml에 4g",
         "3~5회",
@@ -11179,7 +11179,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Chen Pi White Tea",
-        "A blend of aged mandarin peel and white tea, brewed together so bright peel scent overlaps white-tea sweetness. The photo shows a small compressed mini-cake style; it is also made loose without compression, but a compressed-cake photo was deliberately used here.",
+        "A blend of aged mandarin peel and white tea, brewed together so bright peel scent overlaps white-tea sweetness. The photo shows a small compressed mini-cake style — it is also made loose without compression, but a compressed-cake photo was deliberately used here.",
         "10%",
         "4 g to 200 ml",
         "3–5 infusions",
@@ -11195,7 +11195,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "陈皮白茶",
-        "陈化橘皮与白茶同泡的拼配茶，柑皮的清新香与白茶的甜相叠。照片为小紧压饼茶样式；也可不紧压做成散茶，这里特意选用紧压照片。",
+        "陈化橘皮与白茶同泡的拼配茶，柑皮的清新香与白茶的甜相叠。照片为小紧压饼茶样式——也可不紧压做成散茶，这里特意选用紧压照片。",
         "10%",
         "200毫升配4克",
         "3~5泡",
@@ -11211,7 +11211,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "陳皮白茶",
-        "陳化橘皮與白茶同泡的拼配茶，柑皮的清新香與白茶的甜相疊。照片為小緊壓餅茶樣式；也可不緊壓做成散茶，這裡特意選用緊壓照片。",
+        "陳化橘皮與白茶同泡的拼配茶，柑皮的清新香與白茶的甜相疊。照片為小緊壓餅茶樣式——也可不緊壓做成散茶，這裡特意選用緊壓照片。",
         "10%",
         "200毫升配4公克",
         "3~5泡",
@@ -11243,7 +11243,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "동편",
-        "겨울에 딴 복건 백차 잎을 위조해 말린 차로, 굵은 잎에서 둥글고 깊은 단맛이 납니다.",
+        "겨울에 딴 복건 백차 잎을 위조해 말린 차 — 굵은 잎에서 둥글고 깊은 단맛이 납니다.",
         "10%",
         "200ml에 4g",
         "3~5회",
@@ -11259,7 +11259,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dong Pian",
-        "A Fujian white tea of winter-picked leaves, withered and dried, giving rounded, deep sweetness from coarse leaf.",
+        "A Fujian white tea of winter-picked leaves — withered and dried, giving rounded, deep sweetness from coarse leaf.",
         "10%",
         "4 g to 200 ml",
         "3–5 infusions",
@@ -11275,7 +11275,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "冬片",
-        "冬季采摘的福建白茶叶萎凋干燥而成，粗叶带来圆润深甜。",
+        "冬季采摘的福建白茶叶萎凋干燥而成——粗叶带来圆润深甜。",
         "10%",
         "200毫升配4克",
         "3~5泡",
@@ -11291,7 +11291,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "冬片",
-        "冬季採摘的福建白茶葉萎凋乾燥而成，粗葉帶來圓潤深甜。",
+        "冬季採摘的福建白茶葉萎凋乾燥而成——粗葉帶來圓潤深甜。",
         "10%",
         "200毫升配4公克",
         "3~5泡",
@@ -11323,7 +11323,7 @@ window.TEAFaiData = (function () {
       ox: 15,
       ko: [
         "하동 황차",
-        "지리산 자락 하동에서 산화시켜 만든 한국 황차로, 구수한 곡물향과 둥근 단맛, 적은 떫음이 특징입니다.",
+        "지리산 자락 하동에서 산화시켜 만든 한국 황차 — 구수한 곡물향과 둥근 단맛, 적은 떫음이 특징입니다.",
         "15%",
         "200ml에 3g",
         "3~4회",
@@ -11339,7 +11339,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hadong Hwangcha",
-        "A Korean oxidised yellow tea from Hadong below Jirisan, with toasted grain, rounded sweetness and low astringency.",
+        "A Korean oxidised yellow tea from Hadong below Jirisan — with toasted grain, rounded sweetness and low astringency.",
         "15%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -11355,7 +11355,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "河东黄茶",
-        "智异山脚河东氧化制成的韩国黄茶，以炒谷香、圆润甜味与少涩为特点。",
+        "智异山脚河东氧化制成的韩国黄茶——以炒谷香、圆润甜味与少涩为特点。",
         "15%",
         "200毫升配3克",
         "3~4泡",
@@ -11371,7 +11371,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "河東黃茶",
-        "智異山腳河東氧化製成的韓國黃茶，以炒穀香、圓潤甜味與少澀為特點。",
+        "智異山腳河東氧化製成的韓國黃茶——以炒穀香、圓潤甜味與少澀為特點。",
         "15%",
         "200毫升配3公克",
         "3~4泡",
@@ -11403,7 +11403,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "막간황아",
-        "절강 막간산 일대 싹을 민황한 황차로, 노란 수색에 밤·옥수수 같은 단맛과 은은한 꽃향이 돕니다.",
+        "절강 막간산 일대 싹을 민황한 황차 — 노란 수색에 밤·옥수수 같은 단맛과 은은한 꽃향이 돕니다.",
         "10%",
         "200ml에 3g",
         "3~4회",
@@ -11419,7 +11419,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Mo Gan Huang Ya",
-        "A yellow tea of buds from around Mount Mogan, Zhejiang, yellowed to a golden liquor with chestnut-and-corn sweetness and quiet florals.",
+        "A yellow tea of buds from around Mount Mogan, Zhejiang — yellowed to a golden liquor with chestnut-and-corn sweetness and quiet florals.",
         "10%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -11435,7 +11435,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "莫干黄芽",
-        "浙江莫干山一带芽叶经闷黄的黄茶，汤黄，带栗子玉米般甜香与淡淡花香。",
+        "浙江莫干山一带芽叶经闷黄的黄茶——汤黄，带栗子玉米般甜香与淡淡花香。",
         "10%",
         "200毫升配3克",
         "3~4泡",
@@ -11451,7 +11451,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "莫干黃芽",
-        "浙江莫干山一帶芽葉經悶黃的黃茶，湯黃，帶栗子玉米般甜香與淡淡花香。",
+        "浙江莫干山一帶芽葉經悶黃的黃茶——湯黃，帶栗子玉米般甜香與淡淡花香。",
         "10%",
         "200毫升配3公克",
         "3~4泡",
@@ -11483,7 +11483,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "자권 홍차",
-        "운남 자권 품종의 자줏빛 잎으로 만든 홍차로, 포도 껍질과 꽃향, 가벼운 산미가 도는 단맛이 특징입니다.",
+        "운남 자권 품종의 자줏빛 잎으로 만든 홍차 — 포도 껍질과 꽃향, 가벼운 산미가 도는 단맛이 특징입니다.",
         "90%",
         "100ml에 5g",
         "5~7회",
@@ -11499,7 +11499,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zi Juan Black Tea",
-        "Black tea from the purple leaf of Yunnan's Zijuan cultivar, with grape skin, flowers and a gently tart sweetness.",
+        "Black tea from the purple leaf of Yunnan's Zijuan cultivar — with grape skin, flowers and a gently tart sweetness.",
         "90%",
         "5 g to 100 ml",
         "5–7 infusions",
@@ -11515,7 +11515,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "紫娟红茶",
-        "用云南紫娟品种紫叶做的红茶，葡萄皮与花香交织，带轻微果酸的甜润。",
+        "用云南紫娟品种紫叶做的红茶——葡萄皮与花香交织，带轻微果酸的甜润。",
         "90%",
         "100毫升配5克",
         "5~7泡",
@@ -11531,7 +11531,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "紫娟紅茶",
-        "用雲南紫娟品種紫葉做的紅茶，葡萄皮與花香交織，帶輕微果酸的甜潤。",
+        "用雲南紫娟品種紫葉做的紅茶——葡萄皮與花香交織，帶輕微果酸的甜潤。",
         "90%",
         "100毫升配5公克",
         "5~7泡",
@@ -11563,7 +11563,7 @@ window.TEAFaiData = (function () {
       ox: 95,
       ko: [
         "동목 야차",
-        "무이산 동목관의 야생 싹으로 만든 홍차로, 훈연 없이 꽃향과 꿀, 용안 같은 단맛을 살린 차입니다.",
+        "무이산 동목관의 야생 싹으로 만든 홍차 — 훈연 없이 꽃향과 꿀, 용안 같은 단맛을 살린 차입니다.",
         "95%",
         "100ml에 5g",
         "5~7회",
@@ -11595,7 +11595,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "桐木野茶",
-        "武夷山桐木关野茶芽做的红茶，不熏烟，留住花香、蜂蜜与桂圆般的甜。",
+        "武夷山桐木关野茶芽做的红茶——不熏烟，留住花香、蜂蜜与桂圆般的甜。",
         "95%",
         "100毫升配5克",
         "5~7泡",
@@ -11611,7 +11611,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "桐木野茶",
-        "武夷山桐木關野茶芽做的紅茶，不熏煙，留住花香、蜂蜜與桂圓般的甜。",
+        "武夷山桐木關野茶芽做的紅茶——不熏煙，留住花香、蜂蜜與桂圓般的甜。",
         "95%",
         "100毫升配5公克",
         "5~7泡",
@@ -11643,7 +11643,7 @@ window.TEAFaiData = (function () {
       ox: 90,
       ko: [
         "쇄홍",
-        "운남 대엽종 홍차를 고온 건조 대신 햇볕에 말린 차로, 꿀과 말린 과일 향이 부드럽고 보관 중 변화의 여지가 있습니다.",
+        "운남 대엽종 홍차를 고온 건조 대신 햇볕에 말린 차 — 꿀과 말린 과일 향이 부드럽고 보관 중 변화의 여지가 있습니다.",
         "90%",
         "100ml에 5g",
         "6~8회",
@@ -11675,7 +11675,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "晒红",
-        "云南大叶种红茶以日晒代替高温烘干，蜂蜜与干果香柔和，存放中有变化的余地。",
+        "云南大叶种红茶以日晒代替高温烘干——蜂蜜与干果香柔和，存放中有变化的余地。",
         "90%",
         "100毫升配5克",
         "6~8泡",
@@ -11691,7 +11691,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "曬紅",
-        "雲南大葉種紅茶以日曬代替高溫烘乾，蜂蜜與乾果香柔和，存放中有變化的餘地。",
+        "雲南大葉種紅茶以日曬代替高溫烘乾——蜂蜜與乾果香柔和，存放中有變化的餘地。",
         "90%",
         "100毫升配5公克",
         "6~8泡",
@@ -11723,7 +11723,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "샨주 고수 홍차",
-        "미얀마 샨주의 오래된 차나무 잎을 산화시킨 홍차로, 몰트와 말린 무화과, 꿀 같은 단맛과 두툼한 바디가 특징입니다.",
+        "미얀마 샨주의 오래된 차나무 잎을 산화시킨 홍차 — 몰트와 말린 무화과, 꿀 같은 단맛과 두툼한 바디가 특징입니다.",
         "100%",
         "100ml에 5g",
         "5~7회",
@@ -11755,7 +11755,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "掸邦古树红茶",
-        "缅甸掸邦古茶树叶氧化的红茶，麦芽、干无花果与蜂蜜甜，汤体厚实。",
+        "缅甸掸邦古茶树叶氧化的红茶——麦芽、干无花果与蜂蜜甜，汤体厚实。",
         "100%",
         "100毫升配5克",
         "5~7泡",
@@ -11771,7 +11771,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "撣邦古樹紅茶",
-        "緬甸撣邦古茶樹葉氧化的紅茶，麥芽、乾無花果與蜂蜜甜，湯體厚實。",
+        "緬甸撣邦古茶樹葉氧化的紅茶——麥芽、乾無花果與蜂蜜甜，湯體厚實。",
         "100%",
         "100毫升配5公克",
         "5~7泡",
@@ -11803,7 +11803,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "와코차 (베니후우키)",
-        "일본 국산 홍차 와코차 중 베니후우키 품종으로 만든 차로, 꿀과 꽃향, 핵과류 향에 단맛이 부드럽습니다.",
+        "일본 국산 홍차 와코차 중 베니후우키 품종으로 만든 차 — 꿀과 꽃향, 핵과류 향에 단맛이 부드럽습니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -11835,7 +11835,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "和红茶",
-        "日本国产红茶和红茶中的红富贵品种，蜂蜜、花香与核果香，甜味柔和。",
+        "日本国产红茶和红茶中的红富贵品种——蜂蜜、花香与核果香，甜味柔和。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -11851,7 +11851,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "和紅茶",
-        "日本國產紅茶和紅茶中的紅富貴品種，蜂蜜、花香與核果香，甜味柔和。",
+        "日本國產紅茶和紅茶中的紅富貴品種——蜂蜜、花香與核果香，甜味柔和。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -11883,7 +11883,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "호홍공부",
-        "호남성의 공부홍차로, 몰트와 캐러멜 향에 또렷한 힘과 단맛의 여운이 있는 중국 전통 홍차입니다.",
+        "호남성의 공부홍차 — 몰트와 캐러멜 향에 또렷한 힘과 단맛의 여운이 있는 중국 전통 홍차입니다.",
         "100%",
         "100ml에 5g",
         "5~7회",
@@ -11915,7 +11915,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "湖红工夫",
-        "湖南工夫红茶，麦芽与焦糖香，滋味明快有力，尾段回甜。",
+        "湖南工夫红茶，麦芽与焦糖香——滋味明快有力，尾段回甜。",
         "100%",
         "100毫升配5克",
         "5~7泡",
@@ -11931,7 +11931,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "湖紅工夫",
-        "湖南工夫紅茶，麥芽與焦糖香，滋味明快有力，尾段回甜。",
+        "湖南工夫紅茶，麥芽與焦糖香——滋味明快有力，尾段回甜。",
         "100%",
         "100毫升配5公克",
         "5~7泡",
@@ -11963,7 +11963,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "섬서 홍차",
-        "섬서성 남부 진령 산지의 홍차로, 밤과 꿀 같은 단맛과 은은한 꽃향이 부드럽게 도는 북쪽 산지의 홍차입니다.",
+        "섬서성 남부 진령 산지의 홍차 — 밤과 꿀 같은 단맛과 은은한 꽃향이 부드럽게 도는 북쪽 산지의 홍차입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -11995,7 +11995,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "陕西红茶",
-        "陕西南部秦岭山区的红茶，栗子与蜂蜜般的甜和淡淡花香，柔和的北方山地红茶。",
+        "陕西南部秦岭山区的红茶——栗子与蜂蜜般的甜和淡淡花香，柔和的北方山地红茶。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -12011,7 +12011,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "陝西紅茶",
-        "陝西南部秦嶺山區的紅茶，栗子與蜂蜜般的甜和淡淡花香，柔和的北方山地紅茶。",
+        "陝西南部秦嶺山區的紅茶——栗子與蜂蜜般的甜和淡淡花香，柔和的北方山地紅茶。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -12043,7 +12043,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "의홍공부",
-        "호북 의창·은시의 공부홍차로, 꿀과 난초 향, 붉고 맑은 수색과 온순한 떫음이 특징입니다.",
+        "호북 의창·은시의 공부홍차 — 꿀과 난초 향, 붉고 맑은 수색과 온순한 떫음이 특징입니다.",
         "100%",
         "100ml에 5g",
         "5~7회",
@@ -12075,7 +12075,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "宜红工夫",
-        "湖北宜昌、恩施的工夫红茶，具蜜香与兰花香，汤色红艳透亮，涩感温和。",
+        "湖北宜昌、恩施的工夫红茶——具蜜香与兰花香，汤色红艳透亮，涩感温和。",
         "100%",
         "100毫升配5克",
         "5~7泡",
@@ -12091,7 +12091,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "宜紅工夫",
-        "湖北宜昌、恩施的工夫紅茶，具蜜香與蘭花香，湯色紅艷透亮，澀感溫和。",
+        "湖北宜昌、恩施的工夫紅茶——具蜜香與蘭花香，湯色紅艷透亮，澀感溫和。",
         "100%",
         "100毫升配5公克",
         "5~7泡",
@@ -12123,7 +12123,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "찹쌀향 보이차",
-        "나미향 잎의 향을 더한 운남 숙보이로, 찹쌀밥 같은 고소한 향과 숙차의 부드러운 단맛이 겹칩니다.",
+        "나미향 잎의 향을 더한 운남 숙보이 — 찹쌀밥 같은 고소한 향과 숙차의 부드러운 단맛이 겹칩니다.",
         "후발효 · 숙차",
         "100ml에 7g, 세차 1회",
         "6~8회",
@@ -12139,7 +12139,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Nuo Mi Xiang Pu'er",
-        "Yunnan ripe pu'er with nuo mi xiang leaf scent added; sticky-rice aroma over the ripe tea's soft sweetness.",
+        "Yunnan ripe pu'er with nuo mi xiang leaf scent added — sticky-rice aroma over the ripe tea's soft sweetness.",
         "Post-fermented · ripe",
         "7 g to 100 ml, one rinse",
         "6–8 infusions",
@@ -12155,7 +12155,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "糯米香普洱",
-        "加入糯米香叶香气的云南熟普，糯米饭般的香与熟茶的柔和甜相叠。",
+        "加入糯米香叶香气的云南熟普——糯米饭般的香与熟茶的柔和甜相叠。",
         "后发酵 · 熟茶",
         "100毫升配7克，洗茶1次",
         "6~8泡",
@@ -12171,7 +12171,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "糯米香普洱",
-        "加入糯米香葉香氣的雲南熟普，糯米飯般的香與熟茶的柔和甜相疊。",
+        "加入糯米香葉香氣的雲南熟普——糯米飯般的香與熟茶的柔和甜相疊。",
         "後發酵 · 熟茶",
         "100毫升配7公克，洗茶1次",
         "6~8泡",
@@ -12203,7 +12203,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "노차두",
-        "숙보이 악퇴 중 자연히 뭉친 덩어리로, 천천히 풀리며 진한 단맛을 오래 냅니다.",
+        "숙보이 악퇴 중 자연히 뭉친 덩어리 — 천천히 풀리며 진한 단맛을 오래 냅니다.",
         "후발효 · 숙차",
         "100ml에 7g, 세차 1회",
         "8~10회",
@@ -12219,7 +12219,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lao Cha Tou",
-        "Naturally clumped lumps from ripe pu'er pile fermentation, opening slowly with deep, lasting sweetness.",
+        "Naturally clumped lumps from ripe pu'er pile fermentation — opening slowly with deep, lasting sweetness.",
         "Post-fermented · ripe",
         "7 g to 100 ml, one rinse",
         "8–10 infusions",
@@ -12235,7 +12235,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "老茶头",
-        "熟普渥堆中自然结成的团块，化开缓慢，甜味浓而持久。",
+        "熟普渥堆中自然结成的团块——化开缓慢，甜味浓而持久。",
         "后发酵 · 熟茶",
         "100毫升配7克，洗茶1次",
         "8~10泡",
@@ -12251,7 +12251,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "老茶頭",
-        "熟普渥堆中自然結成的團塊，化開緩慢，甜味濃而持久。",
+        "熟普渥堆中自然結成的團塊——化開緩慢，甜味濃而持久。",
         "後發酵 · 熟茶",
         "100毫升配7公克，洗茶1次",
         "8~10泡",
@@ -12283,7 +12283,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "황편",
-        "보이차 선별에서 나온 큰 성숙 잎으로, 쓴맛이 적고 단맛과 바디가 두툼합니다.",
+        "보이차 선별에서 나온 큰 성숙 잎 — 쓴맛이 적고 단맛과 바디가 두툼합니다.",
         "후발효 · 생차",
         "100ml에 7g, 세차 1회",
         "8~10회",
@@ -12299,7 +12299,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Huang Pian",
-        "Large mature leaves from pu'er sorting, with low bitterness and full, lasting sweetness.",
+        "Large mature leaves from pu'er sorting — with low bitterness and full, lasting sweetness.",
         "Post-fermented · raw",
         "7 g to 100 ml, one rinse",
         "8–10 infusions",
@@ -12315,7 +12315,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "黄片",
-        "普洱茶分拣出的大而成熟的叶片，苦味低，甜味与汤体饱满。",
+        "普洱茶分拣出的大而成熟的叶片——苦味低，甜味与汤体饱满。",
         "后发酵 · 生茶",
         "100毫升配7克，洗茶1次",
         "8~10泡",
@@ -12331,7 +12331,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "黃片",
-        "普洱茶分揀出的大而成熟的葉片，苦味低，甜味與湯體飽滿。",
+        "普洱茶分揀出的大而成熟的葉片——苦味低，甜味與湯體飽滿。",
         "後發酵 · 生茶",
         "100毫升配7公克，洗茶1次",
         "8~10泡",
@@ -12363,7 +12363,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "소청감",
-        "신회의 작은 청귤에 운남 숙보이를 채워 말린 차로, 청귤 껍질의 상큼한 향과 숙차의 단맛이 겹칩니다.",
+        "신회의 작은 청귤에 운남 숙보이를 채워 말린 차 — 청귤 껍질의 상큼한 향과 숙차의 단맛이 겹칩니다.",
         "후발효 · 숙차",
         "200ml에 1개(약 7g), 세차 1회",
         "6~8회",
@@ -12379,7 +12379,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xiao Qing Gan",
-        "Yunnan ripe pu'er stuffed into a small green Xinhui mandarin and dried; bright peel scent over ripe-tea sweetness.",
+        "Yunnan ripe pu'er stuffed into a small green Xinhui mandarin and dried — bright peel scent over ripe-tea sweetness.",
         "Post-fermented · ripe",
         "One piece (about 7 g) to 200 ml, one rinse",
         "6–8 infusions",
@@ -12395,7 +12395,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "小青柑",
-        "把云南熟普填入新会小青柑干燥而成的茶，青柑皮的清新香与熟茶的甜相叠。",
+        "把云南熟普填入新会小青柑干燥而成的茶——青柑皮的清新香与熟茶的甜相叠。",
         "后发酵 · 熟茶",
         "200毫升配1个（约7克），洗茶1次",
         "6~8泡",
@@ -12411,7 +12411,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "小青柑",
-        "把雲南熟普填入新會小青柑乾燥而成的茶，青柑皮的清新香與熟茶的甜相疊。",
+        "把雲南熟普填入新會小青柑乾燥而成的茶——青柑皮的清新香與熟茶的甜相疊。",
         "後發酵 · 熟茶",
         "200毫升配1個（約7公克），洗茶1次",
         "6~8泡",
@@ -12443,7 +12443,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "고이시차",
-        "고치현 오토요의 후발효차로, 곰팡이 발효와 유산균 발효를 거쳐 새콤하고 부드럽습니다.",
+        "고치현 오토요의 후발효차 — 곰팡이 발효와 유산균 발효를 거쳐 새콤하고 부드럽습니다.",
         "후발효",
         "300ml에 5g",
         "2~3회",
@@ -12459,7 +12459,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Goishicha",
-        "A post-fermented tea from Otoyo, Kochi, made by mold then lactic acid fermentation, gently sour and soft.",
+        "A post-fermented tea from Otoyo, Kochi — made by mold then lactic acid fermentation, gently sour and soft.",
         "Post-fermented",
         "5 g to 300 ml",
         "2–3 infusions",
@@ -12475,7 +12475,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "碁石茶",
-        "高知县大丰的后发酵茶，经霉菌与乳酸发酵，酸味柔和。",
+        "高知县大丰的后发酵茶——经霉菌与乳酸发酵，酸味柔和。",
         "后发酵",
         "300毫升配5克",
         "2~3泡",
@@ -12491,7 +12491,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "碁石茶",
-        "高知縣大豐的後發酵茶，經黴菌與乳酸發酵，酸味柔和。",
+        "高知縣大豐的後發酵茶——經黴菌與乳酸發酵，酸味柔和。",
         "後發酵",
         "300毫升配5公克",
         "2~3泡",
@@ -12523,7 +12523,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "육안 흑차",
-        "대나무 광주리에 담아 숙성시키는 안휘 흑차로, 묵직하고 부드러우며 이름의 내력을 함께 살펴야 합니다.",
+        "대나무 광주리에 담아 숙성시키는 안휘 흑차 — 묵직하고 부드러우며 이름의 내력을 함께 살펴야 합니다.",
         "후발효",
         "150ml에 5g",
         "6회 이상",
@@ -12539,7 +12539,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Liu An Hei Cha",
-        "An Anhui dark tea aged in bamboo baskets, deep and soft, whose trade name requires careful origin checking.",
+        "An Anhui dark tea aged in bamboo baskets — deep and soft, whose trade name requires careful origin checking.",
         "Post-fermented",
         "5 g to 150 ml",
         "6 or more infusions",
@@ -12555,7 +12555,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "六安黑茶",
-        "安徽黑茶，装入竹篮陈化，滋味沉稳柔和，购买时须核对名称与实际产地。",
+        "安徽黑茶，装入竹篮陈化——滋味沉稳柔和，购买时须核对名称与实际产地。",
         "后发酵",
         "150毫升配5克",
         "6泡以上",
@@ -12571,7 +12571,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "六安黑茶",
-        "安徽黑茶，裝入竹籃陳化，滋味沉穩柔和，購買時須核對名稱與實際產地。",
+        "安徽黑茶，裝入竹籃陳化——滋味沉穩柔和，購買時須核對名稱與實際產地。",
         "後發酵",
         "150毫升配5公克",
         "6泡以上",
@@ -12603,7 +12603,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "기문 안차",
-        "기문 노계 일대의 흑차로, 약죽 잎을 댄 광주리에 숙성시켜 빈랑 같은 향과 부드러운 단맛이 납니다.",
+        "기문 노계 일대의 흑차 — 약죽 잎을 댄 광주리에 숙성시켜 빈랑 같은 향과 부드러운 단맛이 납니다.",
         "후발효",
         "150ml에 5g",
         "6회 이상",
@@ -12619,7 +12619,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "An Cha",
-        "A dark tea from the Luxi area of Qimen, aged in bamboo-sedge-lined baskets with betel-nut-like aroma and soft sweetness.",
+        "A dark tea from the Luxi area of Qimen — aged in bamboo-sedge-lined baskets with betel-nut-like aroma and soft sweetness.",
         "Post-fermented",
         "5 g to 150 ml",
         "6 or more infusions",
@@ -12635,7 +12635,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安茶",
-        "祁门芦溪一带的黑茶，在衬箬叶的竹篮中陈化，带槟榔般香气与柔和甜味。",
+        "祁门芦溪一带的黑茶——在衬箬叶的竹篮中陈化，带槟榔般香气与柔和甜味。",
         "后发酵",
         "150毫升配5克",
         "6泡以上",
@@ -12651,7 +12651,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安茶",
-        "祁門蘆溪一帶的黑茶，在襯箬葉的竹籃中陳化，帶檳榔般香氣與柔和甜味。",
+        "祁門蘆溪一帶的黑茶——在襯箬葉的竹籃中陳化，帶檳榔般香氣與柔和甜味。",
         "後發酵",
         "150毫升配5公克",
         "6泡以上",
@@ -12683,7 +12683,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "덕앙 발효차",
-        "운남 덕앙족의 젖산 발효차로, 대나무 통에 묻어 발효시켜 우려 마시기도 하고 반찬처럼 먹기도 합니다.",
+        "운남 덕앙족의 젖산 발효차 — 대나무 통에 묻어 발효시켜 우려 마시기도 하고 반찬처럼 먹기도 합니다.",
         "후발효",
         "300ml에 5g",
         "2~3회",
@@ -12699,7 +12699,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "De'ang Suan Cha",
-        "The lactic-fermented tea of Yunnan's De'ang people, fermented buried in bamboo tubes, both brewed to drink and eaten as a dish.",
+        "The lactic-fermented tea of Yunnan's De'ang people — fermented buried in bamboo tubes, both brewed to drink and eaten as a dish.",
         "Post-fermented",
         "5 g to 300 ml",
         "2–3 infusions",
@@ -12715,7 +12715,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "德昂酸茶",
-        "云南德昂族的乳酸发酵茶，装入竹筒埋土发酵，既可冲泡饮用，也可当菜食用。",
+        "云南德昂族的乳酸发酵茶——装入竹筒埋土发酵，既可冲泡饮用，也可当菜食用。",
         "后发酵",
         "300毫升配5克",
         "2~3泡",
@@ -12731,7 +12731,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "德昂酸茶",
-        "雲南德昂族的乳酸發酵茶，裝入竹筒埋土發酵，既可沖泡飲用，也可當菜食用。",
+        "雲南德昂族的乳酸發酵茶——裝入竹筒埋土發酵，既可沖泡飲用，也可當菜食用。",
         "後發酵",
         "300毫升配5公克",
         "2~3泡",
@@ -12763,7 +12763,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "흑전차",
-        "호남 안화 흑차를 벽돌 모양으로 눌러 만든 차로, 소나무 연기 향과 대추 같은 단맛, 묵직한 바디가 특징입니다.",
+        "호남 안화 흑차를 벽돌 모양으로 눌러 만든 차 — 소나무 연기 향과 대추 같은 단맛, 묵직한 바디가 특징입니다.",
         "후발효",
         "150ml에 5g",
         "6회 이상",
@@ -12779,7 +12779,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hei Zhuan",
-        "Anhua dark tea from Hunan pressed into a brick, with pine smoke, date-like sweetness and a heavy body.",
+        "Anhua dark tea from Hunan pressed into a brick — with pine smoke, date-like sweetness and a heavy body.",
         "Post-fermented",
         "5 g to 150 ml",
         "6 or more infusions",
@@ -12795,7 +12795,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "黑砖茶",
-        "湖南安化黑茶压成的砖形茶，松烟香、枣子般的甜味与厚重汤体是其特点。",
+        "湖南安化黑茶压成的砖形茶——松烟香、枣子般的甜味与厚重汤体是其特点。",
         "后发酵",
         "150毫升配5克",
         "6泡以上",
@@ -12811,7 +12811,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "黑磚茶",
-        "湖南安化黑茶壓成的磚形茶，松煙香、棗子般的甜味與厚重湯體是其特點。",
+        "湖南安化黑茶壓成的磚形茶——松煙香、棗子般的甜味與厚重湯體是其特點。",
         "後發酵",
         "150毫升配5公克",
         "6泡以上",
@@ -12843,7 +12843,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "거강박편",
-        "호남 거강 일대의 얇은 판 모양 흑차로, 당·오대 기록에 이름이 보이며 옅은 연기 향에 부드러운 단맛이 납니다.",
+        "호남 거강 일대의 얇은 판 모양 흑차 — 당·오대 기록에 이름이 보이며 옅은 연기 향에 부드러운 단맛이 납니다.",
         "후발효",
         "150ml에 5g",
         "6회 이상",
@@ -12859,7 +12859,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Qu Jiang Bao Pian",
-        "Thin-sheet dark tea from Qujiang in Hunan, named in Tang and Five Dynasties records, with light pine smoke and soft sweetness.",
+        "Thin-sheet dark tea from Qujiang in Hunan — named in Tang and Five Dynasties records, with light pine smoke and soft sweetness.",
         "Post-fermented",
         "5 g to 150 ml",
         "6 or more infusions",
@@ -12875,7 +12875,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "渠江薄片",
-        "湖南渠江一带的薄片形黑茶，唐、五代记载中已有其名，松烟香清淡，甜味柔和。",
+        "湖南渠江一带的薄片形黑茶——唐、五代记载中已有其名，松烟香清淡，甜味柔和。",
         "后发酵",
         "150毫升配5克",
         "6泡以上",
@@ -12891,7 +12891,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "渠江薄片",
-        "湖南渠江一帶的薄片形黑茶，唐、五代記載中已有其名，松煙香清淡，甜味柔和。",
+        "湖南渠江一帶的薄片形黑茶——唐、五代記載中已有其名，松煙香清淡，甜味柔和。",
         "後發酵",
         "150毫升配5公克",
         "6泡以上",
@@ -12921,10 +12921,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["메밀", "덖은 메밀 씨앗을 우려내는 대용차로, 고소한 곡물 향과 옅은 쓴맛 뒤의 단맛이 특징입니다.", "무산화 · 카페인 없음", "300ml에 5g", "3~4회", "90~100도에서 3분, 두 번째는 4분.", "타타리메밀은 사천성 양산 등 서남부 고산지대, 단메밀은 한국·일본 재배가 중심입니다.", "씨앗을 골라 껍질을 벗기고 덖어 말립니다. 타타리메밀과 단메밀의 구분이 맛의 윤곽을 가릅니다.", "고산 마을의 주식이던 곡물이 일상 음료가 된 사례로, 한국·일본에서는 소바 문화와 겹쳐 전해집니다.", "맑은 황금빛 수색에 고소한 향, 옅은 쓴맛 뒤 부드러운 단맛이 남습니다.", "기름진 고기 요리와 매콤한 음식, 구수한 한식·일식 식사와 두루 잘 맞습니다. 고소하고 깔끔한 맛이 기름기를 정리해 주고 카페인 없이 저녁에도 마실 수 있습니다. 향이 섬세한 꽃 디저트와는 곡물 향이 앞설 수 있어 따로 즐기는 편이 좋습니다.", "90~100℃ 물에 3분 안팎이 적당합니다. 오래 두면 쓴맛이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조한 곳에 두십시오. 덖은 향은 시간이 지나면 옅어지니 개봉 후 빨리 드십시오.", "메밀차 타타리메밀 고메밀 대용차 카페인 없음 양산 소바차"],
-      en: ["Buckwheat Tea", "An infusion of roasted buckwheat seeds, marked by savoury grain aroma and sweetness behind light bitterness.", "None · caffeine-free", "5 g to 300 ml", "3–4 infusions", "90–100 °C for 3 minutes, then 4.", "Tartary buckwheat centres on Liangshan and southwest highlands; common buckwheat on Korean and Japanese fields.", "Seeds are sorted, hulled, roasted and dried; tartary versus common buckwheat divides the taste outline.", "A highland staple grain becoming everyday drink, overlapping soba culture in Korea and Japan.", "Clear golden liquor, savoury aroma, soft sweetness behind light bitterness.", "Rich meat dishes, spicy food and savoury Korean or Japanese meals all suit it. The toasty, clean taste tidies up fat, and with no caffeine it can be drunk in the evening. With delicately floral desserts the grain aroma can step forward, so enjoy those apart.", "About three minutes in 90-100 °C water suits; long steeping strengthens bitterness.", "Seal and keep dry; roast aroma fades with time, so drink soon after opening.", "buckwheat tea tartary buckwheat caffeine-free liangshan sobacha"],
-      "zh-CN": ["苦荞茶", "烘焙荞麦种子冲泡的代用茶，特征是香醇谷物香与淡淡苦味后的甜味。", "不发酵 · 无咖啡因", "300毫升配5克", "3~4泡", "90~100度泡3分钟，第二泡4分钟。", "苦荞以四川凉山等西南高山为中心，甜荞以韩国、日本栽培为主。", "种子挑选去壳烘焙晒干；苦荞与甜荞区分决定味道轮廓。", "高山主食谷物成为日常饮品，在韩国、日本与荞麦面文化相叠。", "清澈金色汤色，香醇气息，淡淡苦味后柔和甜味。", "与丰盛肉菜、辛辣食物、韩式日式家常餐都搭。香浓干净的滋味收拾油脂，又无咖啡因，晚上也能喝。细腻花香甜点前，谷物香可能显得突出，最好分开享用。", "90~100℃水约3分钟适宜；久置苦味增强。", "密封置于干燥处；烘焙香随时间变淡，开封后尽快饮用。", "苦荞茶 荞麦茶 代用茶 无咖啡因 凉山"],
-      "zh-TW": ["苦蕎茶", "烘焙蕎麥種子沖泡的代用茶，特征是香醇穀物香與淡淡苦味後的甜味。", "不發酵 · 無咖啡因", "300毫升配5公克", "3~4泡", "90~100度泡3分鐘，第二泡4分鐘。", "苦蕎以四川涼山等西南高山為中心，甜蕎以韓國、日本栽培為主。", "種子挑選去殼烘焙曬乾；苦蕎與甜蕎區分決定味道輪廓。", "高山主食穀物成為日常飲品，在韓國、日本與蕎麥麵文化相疊。", "清澈金色湯色，香醇氣息，淡淡苦味後柔和甜味。", "與豐盛肉菜、辛辣食物、韓式日式家常餐都搭。香濃乾淨的滋味收拾油脂，又無咖啡因，晚上也能喝。細膩花香甜點前，穀物香可能顯得突出，最好分開享用。", "90~100℃水約3分鐘適宜；久置苦味增強。", "密封置於乾燥處；烘焙香隨時間變淡，開封後盡快飲用。", "苦蕎茶 蕎麥茶 代用茶 無咖啡因 涼山"],
+      ko: ["메밀", "덖은 메밀 씨앗을 우려내는 대용차 — 고소한 곡물 향과 옅은 쓴맛 뒤의 단맛이 특징입니다.", "무산화 · 카페인 없음", "300ml에 5g", "3~4회", "90~100도에서 3분, 두 번째는 4분.", "타타리메밀은 사천성 양산 등 서남부 고산지대, 단메밀은 한국·일본 재배가 중심입니다.", "씨앗을 골라 껍질을 벗기고 덖어 말립니다. 타타리메밀과 단메밀의 구분이 맛의 윤곽을 가릅니다.", "고산 마을의 주식이던 곡물이 일상 음료가 된 사례로, 한국·일본에서는 소바 문화와 겹쳐 전해집니다.", "맑은 황금빛 수색에 고소한 향, 옅은 쓴맛 뒤 부드러운 단맛이 남습니다.", "기름진 고기 요리와 매콤한 음식, 구수한 한식·일식 식사와 두루 잘 맞습니다. 고소하고 깔끔한 맛이 기름기를 정리해 주고 카페인 없이 저녁에도 마실 수 있습니다. 향이 섬세한 꽃 디저트와는 곡물 향이 앞설 수 있어 따로 즐기는 편이 좋습니다.", "90~100℃ 물에 3분 안팎이 적당합니다. 오래 두면 쓴맛이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조한 곳에 두십시오. 덖은 향은 시간이 지나면 옅어지니 개봉 후 빨리 드십시오.", "메밀차 타타리메밀 고메밀 대용차 카페인 없음 양산 소바차"],
+      en: ["Buckwheat Tea", "An infusion of roasted buckwheat seeds — marked by savoury grain aroma and sweetness behind light bitterness.", "None · caffeine-free", "5 g to 300 ml", "3–4 infusions", "90–100 °C for 3 minutes, then 4.", "Tartary buckwheat centres on Liangshan and southwest highlands; common buckwheat on Korean and Japanese fields.", "Seeds are sorted, hulled, roasted and dried; tartary versus common buckwheat divides the taste outline.", "A highland staple grain becoming everyday drink, overlapping soba culture in Korea and Japan.", "Clear golden liquor, savoury aroma, soft sweetness behind light bitterness.", "Rich meat dishes, spicy food and savoury Korean or Japanese meals all suit it. The toasty, clean taste tidies up fat, and with no caffeine it can be drunk in the evening. With delicately floral desserts the grain aroma can step forward, so enjoy those apart.", "About three minutes in 90-100 °C water suits; long steeping strengthens bitterness.", "Seal and keep dry; roast aroma fades with time, so drink soon after opening.", "buckwheat tea tartary buckwheat caffeine-free liangshan sobacha"],
+      "zh-CN": ["苦荞茶", "烘焙荞麦种子冲泡的代用茶——特征是香醇谷物香与淡淡苦味后的甜味。", "不发酵 · 无咖啡因", "300毫升配5克", "3~4泡", "90~100度泡3分钟，第二泡4分钟。", "苦荞以四川凉山等西南高山为中心，甜荞以韩国、日本栽培为主。", "种子挑选去壳烘焙晒干；苦荞与甜荞区分决定味道轮廓。", "高山主食谷物成为日常饮品，在韩国、日本与荞麦面文化相叠。", "清澈金色汤色，香醇气息，淡淡苦味后柔和甜味。", "与丰盛肉菜、辛辣食物、韩式日式家常餐都搭。香浓干净的滋味收拾油脂，又无咖啡因，晚上也能喝。细腻花香甜点前，谷物香可能显得突出，最好分开享用。", "90~100℃水约3分钟适宜；久置苦味增强。", "密封置于干燥处；烘焙香随时间变淡，开封后尽快饮用。", "苦荞茶 荞麦茶 代用茶 无咖啡因 凉山"],
+      "zh-TW": ["苦蕎茶", "烘焙蕎麥種子沖泡的代用茶——特征是香醇穀物香與淡淡苦味後的甜味。", "不發酵 · 無咖啡因", "300毫升配5公克", "3~4泡", "90~100度泡3分鐘，第二泡4分鐘。", "苦蕎以四川涼山等西南高山為中心，甜蕎以韓國、日本栽培為主。", "種子挑選去殼烘焙曬乾；苦蕎與甜蕎區分決定味道輪廓。", "高山主食穀物成為日常飲品，在韓國、日本與蕎麥麵文化相疊。", "清澈金色湯色，香醇氣息，淡淡苦味後柔和甜味。", "與豐盛肉菜、辛辣食物、韓式日式家常餐都搭。香濃乾淨的滋味收拾油脂，又無咖啡因，晚上也能喝。細膩花香甜點前，穀物香可能顯得突出，最好分開享用。", "90~100℃水約3分鐘適宜；久置苦味增強。", "密封置於乾燥處；烘焙香隨時間變淡，開封後盡快飲用。", "苦蕎茶 蕎麥茶 代用茶 無咖啡因 涼山"],
     },
     {
       id: "herb-laoyingcha",
@@ -12941,10 +12941,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["노응", "녹나무과 목강자속 잎으로 만드는 서남부 대용차로, 시원한 향과 긴 단맛이 특징입니다.", "무산화 · 카페인 없음", "300ml에 3g", "3~4회", "90~100도에서 3분, 두 번째는 4분.", "중국 사천·중경·귀주·호북 등 서남부 산지가 산지입니다. 재료 종의 확인이 중요합니다.", "잎을 위조·살청하고 유념하거나 생략한 뒤 건조합니다. 녹차와 비슷한 제법이지만 찻잎이 아닙니다.", "매의 이름 유래는 여러 설명이 전해지나 기록으로 확정된 것은 아닙니다.", "황금빛 붉은 수색에 시원한 향과 옅은 장뇌 뉘앙스, 오래 남는 단맛이 겹칩니다.", "매콤하고 기름진 사천식 요리와 여름철 식사에 잘 맞습니다. 시원한 향과 단맛이 매운맛과 기름기를 눌러 주고 카페인 없이 저녁에도 마실 수 있습니다. 향이 강한 향신료 디저트와는 시원한 향이 부딪힐 수 있습니다.", "녹차처럼 짧게 우리면 시원한 향과 단맛의 균형이 좋습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 정유 향이 빠지기 쉬우니 밀봉해 건조하고 어두운 곳에 두십시오.", "노응차 대용차 녹나무과 사천 귀주 카페인 없음"],
-      en: ["Lao Ying Cha", "A southwest-China substitute tea of Litsea leaves, marked by cool aroma and long sweetness.", "None · caffeine-free", "3 g to 300 ml", "3–4 infusions", "90–100 °C for 3 minutes, then 4.", "Southwest mountains of Sichuan, Chongqing, Guizhou and Hubei; verifying species matters.", "Leaves are withered, fixed, rolled or not, then dried; green-tea-like method, but not tea leaf.", "Several explanations for the eagle name are told, none documented.", "Golden-red liquor, cool aroma with faint camphor nuance, sweetness lingering long.", "Spicy, rich Sichuan dishes and summer meals suit it well. The cool aroma and sweetness settle heat and fat, and with no caffeine it can be drunk in the evening. Strongly spiced desserts can clash with the cool scent.", "Steep briefly as with green tea for balance of cool scent and sweetness.", "Essential-oil scent escapes easily, so seal it somewhere dry and dark.", "lao ying cha substitute tea laurel sichuan guizhou caffeine-free"],
-      "zh-CN": ["老鹰茶", "樟科木姜子属叶制作的西南代用茶，特征是清凉香气与长甜味。", "不发酵 · 无咖啡因", "300毫升配3克", "3~4泡", "90~100度泡3分钟，第二泡4分钟。", "中国四川、重庆、贵州、湖北等西南山地为产地；确认原料种重要。", "叶子萎凋、杀青、揉捻或省略后干燥；制法似绿茶却不是茶叶。", "鹰之名由来有多种说法，并非文献确定。", "金红汤色，清凉香气与淡淡樟脑气息，甜味久留。", "与辛辣丰盛的川菜和夏季餐食很搭。清凉香与甜味压住辣意与油脂，又无咖啡因，晚上也能喝。香料味重的甜点可能与清凉香相冲。", "如绿茶短泡，清凉香与甜味平衡好。", "精油香气易散失，应密封置于干燥暗处。", "老鹰茶 代用茶 樟科 四川 贵州 无咖啡因"],
-      "zh-TW": ["老鷹茶", "樟科木薑子屬葉製作的西南代用茶，特征是清涼香氣與長甜味。", "不發酵 · 無咖啡因", "300毫升配3公克", "3~4泡", "90~100度泡3分鐘，第二泡4分鐘。", "中國四川、重慶、貴州、湖北等西南山地為產地；確認原料種重要。", "葉子萎凋、殺青、揉捻或省略後乾燥；製法似綠茶卻不是茶葉。", "鷹之名由來有多種說法，並非文獻確定。", "金紅湯色，清涼香氣與淡淡樟腦氣息，甜味久留。", "與辛辣豐盛的川菜和夏季餐食很搭。清涼香與甜味壓住辣意與油脂，又無咖啡因，晚上也能喝。香料味重的甜點可能與清涼香相衝。", "如綠茶短泡，清涼香與甜味平衡好。", "精油香氣易散失，應密封置於乾燥暗處。", "老鷹茶 代用茶 樟科 四川 貴州 無咖啡因"],
+      ko: ["노응", "녹나무과 목강자속 잎으로 만드는 서남부 대용차 — 시원한 향과 긴 단맛이 특징입니다.", "무산화 · 카페인 없음", "300ml에 3g", "3~4회", "90~100도에서 3분, 두 번째는 4분.", "중국 사천·중경·귀주·호북 등 서남부 산지가 산지입니다. 재료 종의 확인이 중요합니다.", "잎을 위조·살청하고 유념하거나 생략한 뒤 건조합니다. 녹차와 비슷한 제법이지만 찻잎이 아닙니다.", "매의 이름 유래는 여러 설명이 전해지나 기록으로 확정된 것은 아닙니다.", "황금빛 붉은 수색에 시원한 향과 옅은 장뇌 뉘앙스, 오래 남는 단맛이 겹칩니다.", "매콤하고 기름진 사천식 요리와 여름철 식사에 잘 맞습니다. 시원한 향과 단맛이 매운맛과 기름기를 눌러 주고 카페인 없이 저녁에도 마실 수 있습니다. 향이 강한 향신료 디저트와는 시원한 향이 부딪힐 수 있습니다.", "녹차처럼 짧게 우리면 시원한 향과 단맛의 균형이 좋습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 정유 향이 빠지기 쉬우니 밀봉해 건조하고 어두운 곳에 두십시오.", "노응차 대용차 녹나무과 사천 귀주 카페인 없음"],
+      en: ["Lao Ying Cha", "A southwest-China substitute tea of Litsea leaves — marked by cool aroma and long sweetness.", "None · caffeine-free", "3 g to 300 ml", "3–4 infusions", "90–100 °C for 3 minutes, then 4.", "Southwest mountains of Sichuan, Chongqing, Guizhou and Hubei; verifying species matters.", "Leaves are withered, fixed, rolled or not, then dried; green-tea-like method, but not tea leaf.", "Several explanations for the eagle name are told, none documented.", "Golden-red liquor, cool aroma with faint camphor nuance, sweetness lingering long.", "Spicy, rich Sichuan dishes and summer meals suit it well. The cool aroma and sweetness settle heat and fat, and with no caffeine it can be drunk in the evening. Strongly spiced desserts can clash with the cool scent.", "Steep briefly as with green tea for balance of cool scent and sweetness.", "Essential-oil scent escapes easily, so seal it somewhere dry and dark.", "lao ying cha substitute tea laurel sichuan guizhou caffeine-free"],
+      "zh-CN": ["老鹰茶", "樟科木姜子属叶制作的西南代用茶——特征是清凉香气与长甜味。", "不发酵 · 无咖啡因", "300毫升配3克", "3~4泡", "90~100度泡3分钟，第二泡4分钟。", "中国四川、重庆、贵州、湖北等西南山地为产地；确认原料种重要。", "叶子萎凋、杀青、揉捻或省略后干燥；制法似绿茶却不是茶叶。", "鹰之名由来有多种说法，并非文献确定。", "金红汤色，清凉香气与淡淡樟脑气息，甜味久留。", "与辛辣丰盛的川菜和夏季餐食很搭。清凉香与甜味压住辣意与油脂，又无咖啡因，晚上也能喝。香料味重的甜点可能与清凉香相冲。", "如绿茶短泡，清凉香与甜味平衡好。", "精油香气易散失，应密封置于干燥暗处。", "老鹰茶 代用茶 樟科 四川 贵州 无咖啡因"],
+      "zh-TW": ["老鷹茶", "樟科木薑子屬葉製作的西南代用茶——特征是清涼香氣與長甜味。", "不發酵 · 無咖啡因", "300毫升配3公克", "3~4泡", "90~100度泡3分鐘，第二泡4分鐘。", "中國四川、重慶、貴州、湖北等西南山地為產地；確認原料種重要。", "葉子萎凋、殺青、揉捻或省略後乾燥；製法似綠茶卻不是茶葉。", "鷹之名由來有多種說法，並非文獻確定。", "金紅湯色，清涼香氣與淡淡樟腦氣息，甜味久留。", "與辛辣豐盛的川菜和夏季餐食很搭。清涼香與甜味壓住辣意與油脂，又無咖啡因，晚上也能喝。香料味重的甜點可能與清涼香相衝。", "如綠茶短泡，清涼香與甜味平衡好。", "精油香氣易散失，應密封置於乾燥暗處。", "老鷹茶 代用茶 樟科 四川 貴州 無咖啡因"],
     },
     /* ── 2026-12-10 신규 48종 (thetea.app 대조 추가, 묶음 g1+g2+g3) ── */
     {
@@ -12964,7 +12964,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "백모후",
-        "백차로 이름난 정화에서 만드는 녹차로, 하얀 솜털을 두른 말린 잎이 인상적입니다.",
+        "백차로 이름난 정화에서 만드는 녹차 — 하얀 솜털을 두른 말린 잎이 인상적입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -12996,7 +12996,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白毛猴",
-        "白茶之乡政和所制的绿茶，卷曲叶披白毫，形印象深刻。",
+        "白茶之乡政和所制的绿茶——卷曲叶披白毫，形印象深刻。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13012,7 +13012,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白毛猴",
-        "白茶之鄉政和所製的綠茶，捲曲葉披白毫，形印象深刻。",
+        "白茶之鄉政和所製的綠茶——捲曲葉披白毫，形印象深刻。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13044,7 +13044,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "백사 녹차",
-        "열대 해남의 햇살을 받은 녹차로, 맛이 진하고 회감이 또렷한 편입니다.",
+        "열대 해남의 햇살을 받은 녹차 — 맛이 진하고 회감이 또렷한 편입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13060,7 +13060,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Baisha Green Tea",
-        "A green tea grown under the tropical sun of Hainan, with a bold taste and a clear returning sweetness.",
+        "A green tea grown under the tropical sun of Hainan — with a bold taste and a clear returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13076,7 +13076,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白沙绿茶",
-        "热带海南阳光下生长的绿茶，滋味浓厚，回甘分明。",
+        "热带海南阳光下生长的绿茶——滋味浓厚，回甘分明。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13092,7 +13092,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白沙綠茶",
-        "熱帶海南陽光下生長的綠茶，滋味濃厚，回甘分明。",
+        "熱帶海南陽光下生長的綠茶——滋味濃厚，回甘分明。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13124,7 +13124,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "파산작설",
-        "참새 혀처럼 작고 납작한 어린 싹으로 만드는 사천의 명차입니다.",
+        "사천의 명차 — 참새 혀처럼 작고 납작한 어린 싹으로 만듭니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13140,7 +13140,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bashan Queshe",
-        "A Sichuan famous tea made from small, flat young buds shaped like a sparrow's tongue.",
+        "A Sichuan famous tea made from small — flat young buds shaped like a sparrow's tongue.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13156,7 +13156,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "巴山雀舌",
-        "以形似雀舌的小而扁嫩芽制成的四川名茶。",
+        "四川名茶——以形似雀舌的小而扁嫩芽制成。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13172,7 +13172,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "巴山雀舌",
-        "以形似雀舌的小而扁嫩芽製成的四川名茶。",
+        "四川名茶——以形似雀舌的小而扁嫩芽製成。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13204,7 +13204,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "파남은침",
-        "솜털로 은빛이 도는 바늘형 싹으로 만드는 중경 파남의 녹차입니다.",
+        "중경 파남의 녹차 — 솜털로 은빛이 도는 바늘형 싹으로 만듭니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13220,7 +13220,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Banan Yinzhen",
-        "A Chongqing green tea from Banan, made as silver-downed needle-shaped shoots.",
+        "A Chongqing green tea from Banan — made as silver-downed needle-shaped shoots.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13236,7 +13236,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "巴南银针",
-        "用带银色白毫的针形芽叶制成的重庆巴南绿茶。",
+        "重庆巴南绿茶——用带银色白毫的针形芽叶制成。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13252,7 +13252,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "巴南銀針",
-        "用帶銀色白毫的針形芽葉製成的重慶巴南綠茶。",
+        "重慶巴南綠茶——用帶銀色白毫的針形芽葉製成。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13284,7 +13284,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "의량보홍",
-        "운남 의량 보홍산의 중소엽종 녹차로, 명청 시대 공차의 기록을 가진 역사 명차입니다.",
+        "운남 의량 보홍산의 중소엽종 녹차 — 명청 시대 공차의 기록을 가진 역사 명차입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13300,7 +13300,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Baohong Tea",
-        "A small-to-medium-leaf green tea from Baohong Mountain, Yiliang, Yunnan, with a Ming-Qing tribute record.",
+        "A small-to-medium-leaf green tea from Baohong Mountain — Yiliang, Yunnan, with a Ming-Qing tribute record.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13316,7 +13316,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "宝洪茶",
-        "云南宜良宝洪山的中小叶种绿茶，有明清贡茶的记录。",
+        "云南宜良宝洪山的中小叶种绿茶——有明清贡茶的记录。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13332,7 +13332,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "寶洪茶",
-        "雲南宜良寶洪山的中小葉種綠茶，有明清貢茶的記錄。",
+        "雲南宜良寶洪山的中小葉種綠茶——有明清貢茶的記錄。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13364,7 +13364,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "상산은호",
-        "은빛 솜털이 또렷한 절강 상산의 녹차로, 맑고 신선한 맛이 특징입니다.",
+        "은빛 솜털이 또렷한 절강 상산의 녹차 — 맑고 신선한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13380,7 +13380,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Changshan Yinhao",
-        "A Zhejiang green tea from Changshan with conspicuous silver down and a clear, fresh taste.",
+        "A Zhejiang green tea from Changshan with conspicuous silver down and a clear — fresh taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13396,7 +13396,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "常山银毫",
-        "浙江常山的绿茶，银色白毫明显，滋味清新。",
+        "浙江常山的绿茶——银色白毫明显，滋味清新。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13412,7 +13412,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "常山銀毫",
-        "浙江常山的綠茶，銀色白毫明顯，滋味清新。",
+        "浙江常山的綠茶——銀色白毫明顯，滋味清新。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13444,7 +13444,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "창산설록",
-        "대리 창산 기슭의 대엽종 홍청 녹차로, 눈 같은 솜털과 풍부한 향이 특징입니다.",
+        "대리 창산 기슭의 대엽종 홍청 녹차 — 눈 같은 솜털과 풍부한 향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13460,7 +13460,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Cangshan Xuelv",
-        "A large-leaf hongqing green tea from the Cangshan foothills in Dali, with snow-like down and rich aroma.",
+        "A large-leaf hongqing green tea from the Cangshan foothills in Dali — with snow-like down and rich aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13476,7 +13476,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "苍山雪绿",
-        "大理苍山山麓的大叶种烘青绿茶，白毫如雪，香气馥郁。",
+        "大理苍山山麓的大叶种烘青绿茶——白毫如雪，香气馥郁。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13492,7 +13492,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "蒼山雪綠",
-        "大理蒼山山麓的大葉種烘菁綠茶，白毫如雪，香氣馥郁。",
+        "大理蒼山山麓的大葉種烘菁綠茶——白毫如雪，香氣馥郁。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13524,7 +13524,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "채화모첨",
-        "호북 오봉 채화의 모첨형 녹차로, 맑은 향과 회감이 특징입니다.",
+        "호북 오봉 채화의 모첨형 녹차 — 맑은 향과 회감이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13540,7 +13540,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Caihua Maojian",
-        "A Maojian-style green tea from Caihua in Wufeng, Hubei, with clear aroma and returning sweetness.",
+        "A Maojian-style green tea from Caihua in Wufeng — Hubei, with clear aroma and returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13556,7 +13556,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "采花毛尖",
-        "湖北五峰采花的毛尖型绿茶，香气清澈，回甘绵长。",
+        "湖北五峰采花的毛尖型绿茶——香气清澈，回甘绵长。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13572,7 +13572,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "採花毛尖",
-        "湖北五峰採花的毛尖型綠茶，香氣清澈，回甘綿長。",
+        "湖北五峰採花的毛尖型綠茶——香氣清澈，回甘綿長。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13604,7 +13604,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "보정타패",
-        "귀주 보정의 고원 녹차로, 진한 풀 향과 또렷한 떫음 뒤에 단맛이 돌아옵니다.",
+        "귀주 보정의 고원 녹차 — 진한 풀 향과 또렷한 떫음 뒤에 단맛이 돌아옵니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13620,7 +13620,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Duobei Tea",
-        "A Guizhou highland green tea: deep grassy aroma, clear astringency, then returning sweetness.",
+        "A Guizhou highland green tea — deep grassy aroma, clear astringency, then returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13636,7 +13636,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "朵贝茶",
-        "贵州高原绿茶，青草香浓，涩感清晰，随后回甘。",
+        "贵州高原绿茶，青草香浓——涩感清晰，随后回甘。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13652,7 +13652,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "朵貝茶",
-        "貴州高原綠茶，青草香濃，澀感清晰，隨後回甘。",
+        "貴州高原綠茶，青草香濃——澀感清晰，隨後回甘。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13684,7 +13684,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "대리감통",
-        "운남 대리 감통사 일대의 녹차로, 꽃향과 긴 회감이 특징입니다.",
+        "운남 대리 감통사 일대의 녹차 — 꽃향과 긴 회감이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13700,7 +13700,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dali Gantong Tea",
-        "A green tea from around Gantong Temple in Dali, Yunnan, with floral notes and a long aftertaste.",
+        "A green tea from around Gantong Temple in Dali — Yunnan, with floral notes and a long aftertaste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13716,7 +13716,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "大理感通茶",
-        "云南大理感通寺一带的绿茶，花香与回甘悠长。",
+        "云南大理感通寺一带的绿茶——花香与回甘悠长。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13732,7 +13732,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "大理感通茶",
-        "雲南大理感通寺一帶的綠茶，花香與回甘悠長。",
+        "雲南大理感通寺一帶的綠茶——花香與回甘悠長。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13764,7 +13764,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "정군명미",
-        "섬서 한중의 녹차로, 눈썹처럼 굽은 잎과 밤 향이 특징입니다.",
+        "섬서 한중의 녹차 — 눈썹처럼 굽은 잎과 밤 향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13780,7 +13780,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dingjun Mingmei",
-        "A Hanzhong, Shaanxi green tea with eyebrow-curved leaf and chestnut aroma.",
+        "A Hanzhong — Shaanxi green tea with eyebrow-curved leaf and chestnut aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13796,7 +13796,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "定军茗眉",
-        "陕西汉中绿茶，叶形弯曲如眉，栗香为特征。",
+        "陕西汉中绿茶——叶形弯曲如眉，栗香为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13812,7 +13812,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "定軍茗眉",
-        "陝西漢中綠茶，葉形彎曲如眉，栗香為特徵。",
+        "陝西漢中綠茶——葉形彎曲如眉，栗香為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13844,7 +13844,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "정곡대방",
-        "납작하게 눌러 덖는 안휘 대방차 계열의 최고 등급 녹차입니다.",
+        "안휘 대방차 계열의 최고 등급 녹차 — 납작하게 눌러 덖습니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13860,7 +13860,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dinggu Dafang",
-        "The highest grade of Anhui's Dafang family, pressed flat and pan-fired.",
+        "The highest grade of Anhui's Dafang family — pressed flat and pan-fired.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13876,7 +13876,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "顶谷大方",
-        "安徽大方茶一系的最高等级，压扁炒制的绿茶。",
+        "安徽大方茶一系的最高等级——压扁炒制的绿茶。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13892,7 +13892,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "頂谷大方",
-        "安徽大方茶一系的最高等級，壓扁炒製的綠茶。",
+        "安徽大方茶一系的最高等級——壓扁炒製的綠茶。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -13924,7 +13924,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "부래청",
-        "북쪽 산동의 녹차로, 두꺼운 잎의 고소함과 내포성이 특징입니다.",
+        "북쪽 산동의 녹차 — 두꺼운 잎의 고소함과 내포성이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -13940,7 +13940,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Fulaiqing",
-        "A northern Shandong green tea: thick leaf, toasty aroma and staying power.",
+        "A northern Shandong green tea — thick leaf, toasty aroma and staying power.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -13956,7 +13956,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "浮来青",
-        "北方山东绿茶，厚叶、熟香与耐泡为特征。",
+        "北方山东绿茶——厚叶、熟香与耐泡为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -13972,7 +13972,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "浮來青",
-        "北方山東綠茶，厚葉、熟香與耐泡為特徵。",
+        "北方山東綠茶——厚葉、熟香與耐泡為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14004,7 +14004,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "부요선지",
-        "강서 부량 요리 산지의 녹차로, 맑은 꽃향과 부드러운 단맛, 깔끔한 마무리가 특징입니다.",
+        "강서 부량 요리 산지의 녹차 — 맑은 꽃향과 부드러운 단맛, 깔끔한 마무리가 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14020,7 +14020,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Fuyao Xianzhi",
-        "A green tea from the Yaoli mountains of Fuliang, Jiangxi, with clear floral aroma, soft sweetness and a clean finish.",
+        "A green tea from the Yaoli mountains of Fuliang — Jiangxi, with clear floral aroma, soft sweetness and a clean finish.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14036,7 +14036,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "浮瑶仙芝",
-        "江西浮梁瑶里山区的绿茶，清澈花香、柔和甜味与干净收尾是其特征。",
+        "江西浮梁瑶里山区的绿茶——清澈花香、柔和甜味与干净收尾是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14052,7 +14052,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "浮瑤仙芝",
-        "江西浮梁瑤里山區的綠茶，清澈花香、柔和甜味與乾淨收尾是其特徵。",
+        "江西浮梁瑤里山區的綠茶——清澈花香、柔和甜味與乾淨收尾是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14084,7 +14084,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "귀정설아",
-        "귀주 귀정 운무산의 솜털 많은 어린 싹으로 만드는 녹차로, 맑은 단맛과 매끄러운 질감이 특징입니다.",
+        "귀주 귀정 운무산의 솜털 많은 어린 싹으로 만드는 녹차 — 맑은 단맛과 매끄러운 질감이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14100,7 +14100,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Guiding Xueya",
-        "A green tea from downy young buds on Mount Yunwu, Guiding, Guizhou, with clear sweetness and a smooth texture.",
+        "A green tea from downy young buds on Mount Yunwu — Guiding, Guizhou, with clear sweetness and a smooth texture.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14116,7 +14116,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "贵定雪芽",
-        "贵州贵定云雾山多毫嫩芽所制的绿茶，清甜与顺滑口感是其特征。",
+        "贵州贵定云雾山多毫嫩芽所制的绿茶——清甜与顺滑口感是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14132,7 +14132,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "貴定雪芽",
-        "貴州貴定雲霧山多毫嫩芽所製的綠茶，清甜與順滑口感是其特徵。",
+        "貴州貴定雲霧山多毫嫩芽所製的綠茶——清甜與順滑口感是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14164,7 +14164,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "고저자순",
-        "절강 장흥 고저산의 녹차로, 보랏빛 어린 싹과 난향을 닮은 맑은 향, 긴 단맛 여운이 특징입니다.",
+        "절강 장흥 고저산의 녹차 — 보랏빛 어린 싹과 난향을 닮은 맑은 향, 긴 단맛 여운이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14180,7 +14180,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Guzhu Zisun",
-        "A green tea from Mount Guzhu, Changxing, Zhejiang, with purplish young shoots, clear orchid-like aroma and a long sweet aftertaste.",
+        "A green tea from Mount Guzhu, Changxing, Zhejiang — with purplish young shoots, clear orchid-like aroma and a long sweet aftertaste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14196,7 +14196,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "顾渚紫笋",
-        "浙江长兴顾渚山的绿茶，带紫嫩芽、如兰清香与悠长甜韵是其特征。",
+        "浙江长兴顾渚山的绿茶——带紫嫩芽、如兰清香与悠长甜韵是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14212,7 +14212,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "顧渚紫筍",
-        "浙江長興顧渚山的綠茶，帶紫嫩芽、如蘭清香與悠長甜韻是其特徵。",
+        "浙江長興顧渚山的綠茶——帶紫嫩芽、如蘭清香與悠長甜韻是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14244,7 +14244,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "고교은봉",
-        "호남 고교의 녹차로, 은빛 솜털이 선 바늘 모양 싹과 맑고 높은 향, 부드러운 단맛이 특징입니다.",
+        "호남 고교의 녹차 — 은빛 솜털이 선 바늘 모양 싹과 맑고 높은 향, 부드러운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14260,7 +14260,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Silver Peak of Gaoqiao",
-        "A Hunan green tea from Gaoqiao, with needle-like shoots in standing silver down, clear high aroma and soft sweetness.",
+        "A Hunan green tea from Gaoqiao — with needle-like shoots in standing silver down, clear high aroma and soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14276,7 +14276,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "高桥银峰",
-        "湖南高桥的绿茶，银毫竖立的针形芽梢、清高香气与柔和甜味是其特征。",
+        "湖南高桥的绿茶——银毫竖立的针形芽梢、清高香气与柔和甜味是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14292,7 +14292,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "高橋銀峰",
-        "湖南高橋的綠茶，銀毫豎立的針形芽梢、清高香氣與柔和甜味是其特徵。",
+        "湖南高橋的綠茶——銀毫豎立的針形芽梢、清高香氣與柔和甜味是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14324,7 +14324,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "흘로옥취",
-        "귀주 도진 흘로족 산지의 편형 녹차로, 옥빛 잎과 산지 풀 향, 부드러운 단맛이 특징입니다.",
+        "귀주 도진 흘로족 산지의 편형 녹차 — 옥빛 잎과 산지 풀 향, 부드러운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14340,7 +14340,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Gelao Yucui",
-        "A flat green tea from the Gelao mountain district of Daozhen, Guizhou, with jade-coloured leaf, mountain grassiness and soft sweetness.",
+        "A flat green tea from the Gelao mountain district of Daozhen — Guizhou, with jade-coloured leaf, mountain grassiness and soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14356,7 +14356,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "仡佬玉翠",
-        "贵州道真仡佬族山区的扁形绿茶，玉色叶、山野草香与柔和甜味是其特征。",
+        "贵州道真仡佬族山区的扁形绿茶——玉色叶、山野草香与柔和甜味是其特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14372,7 +14372,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "仡佬玉翠",
-        "貴州道真仡佬族山區的扁形綠茶，玉色葉、山野草香與柔和甜味是其特徵。",
+        "貴州道真仡佬族山區的扁形綠茶——玉色葉、山野草香與柔和甜味是其特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14404,7 +14404,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "황강산옥록",
-        "강서 황강산 자락의 고산 녹차로, 옥빛 수색과 맑고 오래 이어지는 청향이 특징입니다.",
+        "강서 황강산 자락의 고산 녹차 — 옥빛 수색과 맑고 오래 이어지는 청향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14420,7 +14420,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Huanggangshan Yulv",
-        "A high-mountain green tea from the slopes of Mount Huanggang in Jiangxi, with jade liquor and a clear, lasting green aroma.",
+        "A high-mountain green tea from the slopes of Mount Huanggang in Jiangxi — with jade liquor and a clear, lasting green aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14436,7 +14436,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "黄岗山玉绿",
-        "江西黄岗山麓的高山绿茶，汤色如玉，清香持久。",
+        "江西黄岗山麓的高山绿茶——汤色如玉，清香持久。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14452,7 +14452,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "黃崗山玉綠",
-        "江西黃崗山麓的高山綠茶，湯色如玉，清香持久。",
+        "江西黃崗山麓的高山綠茶——湯色如玉，清香持久。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14484,7 +14484,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "홍안노군미",
-        "호북 홍안 대별산 자락의 녹차로, 바늘처럼 가늘고 곧은 잎과 맑은 청향, 두터운 단맛이 특징입니다.",
+        "호북 홍안 대별산 자락의 녹차 — 바늘처럼 가늘고 곧은 잎과 맑은 청향, 두터운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14500,7 +14500,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hong'an Laojunmei",
-        "A green tea from the Dabie foothills of Hong'an, Hubei, with slim needle-like leaf, clear green aroma and full sweetness.",
+        "A green tea from the Dabie foothills of Hong'an, Hubei — with slim needle-like leaf, clear green aroma and full sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14516,7 +14516,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "红安老君眉",
-        "湖北红安大别山麓的绿茶，条索细直如针，清香清纯，甜味醇厚。",
+        "湖北红安大别山麓的绿茶——条索细直如针，清香清纯，甜味醇厚。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14532,7 +14532,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "紅安老君眉",
-        "湖北紅安大別山麓的綠茶，條索細直如針，清香清純，甜味醇厚。",
+        "湖北紅安大別山麓的綠茶——條索細直如針，清香清純，甜味醇厚。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14564,7 +14564,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "갈탄 녹차",
-        "호남 원릉 갈탄산의 역사적 명차로, 밤 향의 고소함과 길게 이어지는 회감이 특징입니다.",
+        "호남 원릉 갈탄산의 역사적 명차 — 밤 향의 고소함과 길게 이어지는 회감이 특징입니다.",
         "0%",
         "200ml에 3g",
         "3~4회",
@@ -14580,7 +14580,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jietan Green Tea",
-        "A historic famous tea from Mount Jietan in Yuanling, Hunan, with chestnut nuttiness and a long returning sweetness.",
+        "A historic famous tea from Mount Jietan in Yuanling — Hunan, with chestnut nuttiness and a long returning sweetness.",
         "0%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -14596,7 +14596,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "碣滩绿茶",
-        "湖南沅陵碣滩山的历史名茶，栗香明显，回甘悠长。",
+        "湖南沅陵碣滩山的历史名茶——栗香明显，回甘悠长。",
         "0%",
         "200毫升配3克",
         "3~4泡",
@@ -14612,7 +14612,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "碣灘綠茶",
-        "湖南沅陵碣灘山的歷史名茶，栗香明顯，回甘悠長。",
+        "湖南沅陵碣灘山的歷史名茶——栗香明顯，回甘悠長。",
         "0%",
         "200毫升配3公克",
         "3~4泡",
@@ -14644,7 +14644,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "강산록목단 (강산록모란)",
-        "절강 강산 선하령의 녹차로, 싹잎이 물속에서 모란처럼 펼쳐지는 모습과 맑은 향이 특징입니다.",
+        "절강 강산 선하령의 녹차 — 싹잎이 물속에서 모란처럼 펼쳐지는 모습과 맑은 향이 특징입니다.",
         "0%",
         "200ml에 3g",
         "3~4회",
@@ -14660,7 +14660,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jiangshan Green Peony",
-        "A green tea from the Xianxia range in Jiangshan, Zhejiang, whose shoots open like peonies in water, with a clear aroma.",
+        "A green tea from the Xianxia range in Jiangshan — Zhejiang, whose shoots open like peonies in water, with a clear aroma.",
         "0%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -14676,7 +14676,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "江山绿牡丹",
-        "浙江江山仙霞岭的绿茶，芽叶在水中如牡丹舒展，香气清纯。",
+        "浙江江山仙霞岭的绿茶——芽叶在水中如牡丹舒展，香气清纯。",
         "0%",
         "200毫升配3克",
         "3~4泡",
@@ -14692,7 +14692,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "江山綠牡丹",
-        "浙江江山仙霞嶺的綠茶，芽葉在水中如牡丹舒展，香氣清純。",
+        "浙江江山仙霞嶺的綠茶——芽葉在水中如牡丹舒展，香氣清純。",
         "0%",
         "200毫升配3公克",
         "3~4泡",
@@ -14724,7 +14724,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "순안구갱",
-        "절강 순안 구갱의 역사적 명차로, 단정한 청향과 부드러운 단맛, 구갱종의 고향이라는 점이 특징입니다.",
+        "절강 순안 구갱의 역사적 명차 — 단정한 청향과 부드러운 단맛, 구갱종의 고향이라는 점이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14740,7 +14740,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jiukeng Tea",
-        "A historic famous tea from Jiukeng in Chun'an, Zhejiang, with tidy green aroma, soft sweetness, and its status as home of the Jiukeng cultivar.",
+        "A historic famous tea from Jiukeng in Chun'an, Zhejiang — with tidy green aroma, soft sweetness, and its status as home of the Jiukeng cultivar.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14756,7 +14756,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "鸠坑茶",
-        "浙江淳安鸠坑的历史名茶，清香整齐，甜味柔和，且是鸠坑种的故乡。",
+        "浙江淳安鸠坑的历史名茶——清香整齐，甜味柔和，且是鸠坑种的故乡。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14772,7 +14772,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "鳩坑茶",
-        "浙江淳安鳩坑的歷史名茶，清香整齊，甜味柔和，且是鳩坑種的故鄉。",
+        "浙江淳安鳩坑的歷史名茶——清香整齊，甜味柔和，且是鳩坑種的故鄉。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14804,7 +14804,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "구화 불차",
-        "안휘 구화산의 녹차로, 편직형과 조형 두 갈래가 있으며 꽃향·청향·밤향과 맑은 단맛이 특징입니다.",
+        "안휘 구화산의 녹차 — 편직형과 조형 두 갈래가 있으며 꽃향·청향·밤향과 맑은 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14820,7 +14820,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jiuhua Buddhist Tea",
-        "A green tea from Mount Jiuhua, Anhui, made in flat-straight and strip forms, with floral, clear or chestnut aroma and clean sweetness.",
+        "A green tea from Mount Jiuhua, Anhui, made in flat-straight and strip forms — with floral, clear or chestnut aroma and clean sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14836,7 +14836,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "九华佛茶",
-        "安徽九华山的绿茶，分扁直型与条型，花香、清香或栗香与清甜滋味是其特点。",
+        "安徽九华山的绿茶，分扁直型与条型——花香、清香或栗香与清甜滋味是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14852,7 +14852,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "九華佛茶",
-        "安徽九華山的綠茶，分扁直型與條型，花香、清香或栗香與清甜滋味是其特點。",
+        "安徽九華山的綠茶，分扁直型與條型——花香、清香或栗香與清甜滋味是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14884,7 +14884,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "경정록설",
-        "안휘 선성 경정산의 홍청 녹차로, 솜털 입은 싹이 물속에서 눈처럼 흩날리는 모습이 이름의 유래입니다.",
+        "안휘 선성 경정산의 홍청 녹차 — 솜털 입은 싹이 물속에서 눈처럼 흩날리는 모습이 이름의 유래입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14900,7 +14900,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jingting Green Snow",
-        "A baked green tea from Mount Jingting, Xuancheng, Anhui, named for downy buds drifting in the cup like snow.",
+        "A baked green tea from Mount Jingting, Xuancheng — Anhui, named for downy buds drifting in the cup like snow.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14916,7 +14916,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "敬亭绿雪",
-        "安徽宣城敬亭山的烘青绿茶，披毫芽叶在杯中如雪飘浮，因而得名。",
+        "安徽宣城敬亭山的烘青绿茶——披毫芽叶在杯中如雪飘浮，因而得名。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -14932,7 +14932,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "敬亭綠雪",
-        "安徽宣城敬亭山的烘青綠茶，披毫芽葉在杯中如雪飄浮，因而得名。",
+        "安徽宣城敬亭山的烘青綠茶——披毫芽葉在杯中如雪飄浮，因而得名。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -14964,7 +14964,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "정안 백차 (강서)",
-        "강서 정안의 백엽 녹차로, 이름은 백차지만 제법은 녹차이며 봄 잎이 희게 돋는 백화 현상이 특징입니다.",
+        "강서 정안의 백엽 녹차 — 이름은 백차지만 제법은 녹차이며 봄 잎이 희게 돋는 백화 현상이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -14980,7 +14980,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jing'an White-Leaf Green Tea",
-        "A white-leaf green tea from Jing'an, Jiangxi: called 'white tea' for its pale spring leaves, but made as a green tea.",
+        "A white-leaf green tea from Jing'an, Jiangxi — called 'white tea' for its pale spring leaves, but made as a green tea.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -14996,7 +14996,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "靖安白茶",
-        "江西靖安的白叶绿茶，名叫白茶，制法却是绿茶，春叶发白的白化现象是其特点。",
+        "江西靖安的白叶绿茶，名叫白茶——制法却是绿茶，春叶发白的白化现象是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -15012,7 +15012,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "靖安白茶",
-        "江西靖安的白葉綠茶，名叫白茶，製法卻是綠茶，春葉發白的白化現象是其特點。",
+        "江西靖安的白葉綠茶，名叫白茶——製法卻是綠茶，春葉發白的白化現象是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -15044,7 +15044,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "경현난향",
-        "안휘 경현의 녹차로, 자수 가위 날 같은 외형과 잎 자체의 난초 향이 이름이 된 차입니다.",
+        "안휘 경현의 녹차 — 자수 가위 날 같은 외형과 잎 자체의 난초 향이 이름이 된 차입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -15060,7 +15060,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jingxian Orchid-Fragrance Tea",
-        "A green tea from Jing County, Anhui, named for the leaf's own orchid fragrance and shaped like embroidery-scissor blades.",
+        "A green tea from Jing County, Anhui — named for the leaf's own orchid fragrance and shaped like embroidery-scissor blades.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -15076,7 +15076,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "泾县兰香茶",
-        "安徽泾县的绿茶，绣剪形外形与茶叶自身的兰花香是其名称由来。",
+        "安徽泾县的绿茶——绣剪形外形与茶叶自身的兰花香是其名称由来。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -15092,7 +15092,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "涇縣蘭香茶",
-        "安徽涇縣的綠茶，繡剪形外形與茶葉自身的蘭花香是其名稱由來。",
+        "安徽涇縣的綠茶——繡剪形外形與茶葉自身的蘭花香是其名稱由來。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -15124,7 +15124,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "금산취아",
-        "강소 진강에서 1980년대에 창제한 편형 녹차로, 납작하고 곧은 싹과 맑고 높은 향이 특징입니다.",
+        "강소 진강에서 1980년대에 창제한 편형 녹차 — 납작하고 곧은 싹과 맑고 높은 향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -15140,7 +15140,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jinshan Cuiya",
-        "A flat green tea created in Zhenjiang, Jiangsu, in the 1980s, with flat straight buds and clear, high aroma.",
+        "A flat green tea created in Zhenjiang, Jiangsu — in the 1980s, with flat straight buds and clear, high aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -15156,7 +15156,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金山翠芽",
-        "江苏镇江在二十世纪八十年代创制的扁形绿茶，扁平挺直的芽叶与清高香气是其特点。",
+        "江苏镇江在二十世纪八十年代创制的扁形绿茶——扁平挺直的芽叶与清高香气是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -15172,7 +15172,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金山翠芽",
-        "江蘇鎮江在二十世紀八十年代創制的扁形綠茶，扁平挺直的芽葉與清高香氣是其特點。",
+        "江蘇鎮江在二十世紀八十年代創制的扁形綠茶——扁平挺直的芽葉與清高香氣是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -15204,7 +15204,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "금단작설",
-        "강소 금단의 편형 덖음 녹차로, 작고 납작한 싹에서 맑은 청향과 부드러운 단맛이 납니다.",
+        "강소 금단의 편형 덖음 녹차 — 작고 납작한 싹에서 맑은 청향과 부드러운 단맛이 납니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -15220,7 +15220,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jintan Sparrow Tongue",
-        "A flat pan-fired green tea from Jintan, Jiangsu, whose small flat buds give a clear green aroma and soft sweetness.",
+        "A flat pan-fired green tea from Jintan, Jiangsu — whose small flat buds give a clear green aroma and soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -15236,7 +15236,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金坛雀舌",
-        "江苏金坛的扁形炒青绿茶，小而扁的芽叶带来清香与柔和的甘甜。",
+        "江苏金坛的扁形炒青绿茶——小而扁的芽叶带来清香与柔和的甘甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -15252,7 +15252,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金壇雀舌",
-        "江蘇金壇的扁形炒青綠茶，小而扁的芽葉帶來清香與柔和的甘甜。",
+        "江蘇金壇的扁形炒青綠茶——小而扁的芽葉帶來清香與柔和的甘甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -15284,7 +15284,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "정강취록",
-        "강서 정강산의 덖음 녹차로, 갈고리처럼 굽은 가닥과 솜털, 맑은 청향과 달고 순한 맛이 특징입니다.",
+        "강서 정강산의 덖음 녹차 — 갈고리처럼 굽은 가닥과 솜털, 맑은 청향과 달고 순한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -15300,7 +15300,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jinggang Cuilv",
-        "A pan-fired green tea from Jinggangshan, Jiangxi, with hook-curved strands, visible down, clear aroma and a sweet, mellow taste.",
+        "A pan-fired green tea from Jinggangshan, Jiangxi — with hook-curved strands, visible down, clear aroma and a sweet, mellow taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -15316,7 +15316,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "井冈翠绿",
-        "江西井冈山的炒青绿茶，条索弯曲如钩、白毫显露，清香与甘醇滋味是其特点。",
+        "江西井冈山的炒青绿茶——条索弯曲如钩、白毫显露，清香与甘醇滋味是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -15332,7 +15332,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "井岡翠綠",
-        "江西井岡山的炒青綠茶，條索彎曲如鉤、白毫顯露，清香與甘醇滋味是其特點。",
+        "江西井岡山的炒青綠茶——條索彎曲如鉤、白毫顯露，清香與甘醇滋味是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -15364,7 +15364,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "개화용정",
-        "절강 개화의 바늘형 녹차로, 곧게 선 싹과 삼록의 색, 맑고 높은 꽃향이 특징입니다.",
+        "절강 개화의 바늘형 녹차 — 곧게 선 싹과 삼록의 색, 맑고 높은 꽃향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -15380,7 +15380,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Kaihua Longding",
-        "A needle-shaped green tea from Kaihua, Zhejiang, with upright buds, three-green colour and clear, high floral aroma.",
+        "A needle-shaped green tea from Kaihua, Zhejiang — with upright buds, three-green colour and clear, high floral aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -15396,7 +15396,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "开化龙顶",
-        "浙江开化的针形绿茶，芽头挺直、三绿色泽与清高花香是其特点。",
+        "浙江开化的针形绿茶——芽头挺直、三绿色泽与清高花香是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -15412,7 +15412,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "開化龍頂",
-        "浙江開化的針形綠茶，芽頭挺直、三綠色澤與清高花香是其特點。",
+        "浙江開化的針形綠茶——芽頭挺直、三綠色澤與清高花香是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -15444,7 +15444,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "하원강화",
-        "광동 하원 강화의 녹차로, 청향에 덖음향이 겹치고 맑고 순한 맛과 회감이 특징입니다.",
+        "광동 하원 강화의 녹차 — 청향에 덖음향이 겹치고 맑고 순한 맛과 회감이 특징입니다.",
         "0%",
         "200ml에 3g",
         "3~4회",
@@ -15460,7 +15460,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Kanghe Tea",
-        "A green tea from Kanghe, Heyuan, Guangdong, with clear aroma layered by firing, and a clean, mellow taste with returning sweetness.",
+        "A green tea from Kanghe, Heyuan, Guangdong — with clear aroma layered by firing, and a clean, mellow taste with returning sweetness.",
         "0%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -15476,7 +15476,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "康禾茶",
-        "广东河源康禾的绿茶，清香叠炒香，清醇滋味与回甘是其特点。",
+        "广东河源康禾的绿茶——清香叠炒香，清醇滋味与回甘是其特点。",
         "0%",
         "200毫升配3克",
         "3~4泡",
@@ -15492,7 +15492,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "康禾茶",
-        "廣東河源康禾的綠茶，清香疊炒香，清醇滋味與回甘是其特點。",
+        "廣東河源康禾的綠茶——清香疊炒香，清醇滋味與回甘是其特點。",
         "0%",
         "200毫升配3公克",
         "3~4泡",
@@ -15524,7 +15524,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "난계모봉",
-        "절강 난계의 모봉형 녹차로, 난꽃 같은 모양과 달콤한 난향, 달고 신선한 맛이 특징입니다.",
+        "절강 난계의 모봉형 녹차 — 난꽃 같은 모양과 달콤한 난향, 달고 신선한 맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -15540,7 +15540,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lanxi Maofeng",
-        "A Maofeng-style green tea from Lanxi, Zhejiang, with orchid-like shape, sweet orchid aroma and sweet-fresh taste.",
+        "A Maofeng-style green tea from Lanxi, Zhejiang — with orchid-like shape, sweet orchid aroma and sweet-fresh taste.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -15556,7 +15556,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "兰溪毛峰",
-        "浙江兰溪的毛峰型绿茶，兰花形、甜兰香与甘鲜味是其特点。",
+        "浙江兰溪的毛峰型绿茶——兰花形、甜兰香与甘鲜味是其特点。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -15572,7 +15572,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "蘭溪毛峰",
-        "浙江蘭溪的毛峰型綠茶，蘭花形、甜蘭香與甘鮮味是其特點。",
+        "浙江蘭溪的毛峰型綠茶——蘭花形、甜蘭香與甘鮮味是其特點。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -15604,7 +15604,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "뇌산은구",
-        "귀주 뇌산의 공 모양 녹차로, 솜털 덮인 공이 천천히 풀리며 청향과 회감이 이어집니다.",
+        "귀주 뇌산의 공 모양 녹차 — 솜털 덮인 공이 천천히 풀리며 청향과 회감이 이어집니다.",
         "0%",
         "200ml에 3g",
         "2~4회",
@@ -15620,7 +15620,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Leishan Silver Ball Tea",
-        "A ball-shaped green tea from Leishan, Guizhou; the down-covered ball opens slowly with clear aroma and returning sweetness.",
+        "A ball-shaped green tea from Leishan, Guizhou — the down-covered ball opens slowly with clear aroma and returning sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–4 infusions",
@@ -15636,7 +15636,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "雷山银球茶",
-        "贵州雷山的球形绿茶，覆毫茶球缓缓舒展，清香与回甘延续。",
+        "贵州雷山的球形绿茶——覆毫茶球缓缓舒展，清香与回甘延续。",
         "0%",
         "200毫升配3克",
         "2~4泡",
@@ -15652,7 +15652,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "雷山銀球茶",
-        "貴州雷山的球形綠茶，覆毫茶球緩緩舒展，清香與回甘延續。",
+        "貴州雷山的球形綠茶——覆毫茶球緩緩舒展，清香與回甘延續。",
         "0%",
         "200毫升配3公克",
         "2~4泡",
@@ -15684,7 +15684,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "여평작설",
-        "귀주 여평의 단아를 납작하게 눌러 만든 편형 녹차로, 맑은 청향과 은은한 꽃향, 가벼운 단맛이 특징입니다.",
+        "귀주 여평의 단아를 납작하게 눌러 만든 편형 녹차 — 맑은 청향과 은은한 꽃향, 가벼운 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -15700,7 +15700,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Liping Sparrow Tongue",
-        "A flat green tea of single buds from Liping, Guizhou, with clear grassy freshness, faint florals and light sweetness.",
+        "A flat green tea of single buds from Liping, Guizhou — with clear grassy freshness, faint florals and light sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -15716,7 +15716,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "黎平雀舌",
-        "贵州黎平单芽压扁制成的扁形绿茶，清香清爽，带淡淡花香与轻盈甘甜。",
+        "贵州黎平单芽压扁制成的扁形绿茶——清香清爽，带淡淡花香与轻盈甘甜。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -15732,7 +15732,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "黎平雀舌",
-        "貴州黎平單芽壓扁製成的扁形綠茶，清香清爽，帶淡淡花香與輕盈甘甜。",
+        "貴州黎平單芽壓扁製成的扁形綠茶——清香清爽，帶淡淡花香與輕盈甘甜。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -15764,7 +15764,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "녹양춘",
-        "강소 양주 의징의 봄 녹차로, 새 버들순 같은 가늘고 굽은 잎에서 청향과 밤향, 순한 단맛이 납니다.",
+        "강소 양주 의징의 봄 녹차 — 새 버들순 같은 가늘고 굽은 잎에서 청향과 밤향, 순한 단맛이 납니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -15780,7 +15780,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Lvyangchun",
-        "A spring green tea from Yizheng, Yangzhou, Jiangsu, whose thin curved willow-shoot leaves give clear and chestnut aroma with mellow sweetness.",
+        "A spring green tea from Yizheng, Yangzhou, Jiangsu — whose thin curved willow-shoot leaves give clear and chestnut aroma with mellow sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -15796,7 +15796,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "绿杨春",
-        "江苏扬州仪征的春绿茶，细而微弯的新柳形芽叶带来清香、栗香与醇和甘甜。",
+        "江苏扬州仪征的春绿茶——细而微弯的新柳形芽叶带来清香、栗香与醇和甘甜。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -15812,7 +15812,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "綠楊春",
-        "江蘇揚州儀征的春綠茶，細而微彎的新柳形芽葉帶來清香、栗香與醇和甘甜。",
+        "江蘇揚州儀征的春綠茶——細而微彎的新柳形芽葉帶來清香、栗香與醇和甘甜。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -15844,7 +15844,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "마고",
-        "강서 남성 마고산 일대의 녹차로, 단단한 가닥과 솜털, 신선하고 깨끗한 향과 두텁고 순한 맛이 특징입니다.",
+        "강서 남성 마고산 일대의 녹차 — 단단한 가닥과 솜털, 신선하고 깨끗한 향과 두텁고 순한 맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~4회",
@@ -15860,7 +15860,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Magu Tea",
-        "A green tea from around Mount Magu, Nancheng, Jiangxi, with tight downy strands, fresh clean aroma and full mellow taste.",
+        "A green tea from around Mount Magu, Nancheng, Jiangxi — with tight downy strands, fresh clean aroma and full mellow taste.",
         "0%",
         "3 g to 200 ml",
         "2–4 infusions",
@@ -15876,7 +15876,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "麻姑茶",
-        "江西南城麻姑山一带的绿茶，条索紧结多毫，香气鲜爽干净，滋味醇厚甘爽。",
+        "江西南城麻姑山一带的绿茶——条索紧结多毫，香气鲜爽干净，滋味醇厚甘爽。",
         "0%",
         "200毫升配3克",
         "2~4泡",
@@ -15892,7 +15892,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "麻姑茶",
-        "江西南城麻姑山一帶的綠茶，條索緊結多毫，香氣鮮爽乾淨，滋味醇厚甘爽。",
+        "江西南城麻姑山一帶的綠茶——條索緊結多毫，香氣鮮爽乾淨，滋味醇厚甘爽。",
         "0%",
         "200毫升配3公克",
         "2~4泡",
@@ -15924,7 +15924,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "모산장청",
-        "강소 구용 모산 기슭의 편형 녹차로, 납작하고 곧은 잎에서 청향과 은은한 꽃향, 맑은 단맛이 납니다.",
+        "강소 구용 모산 기슭의 편형 녹차 — 납작하고 곧은 잎에서 청향과 은은한 꽃향, 맑은 단맛이 납니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -15940,7 +15940,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Maoshan Changqing",
-        "A flat green tea from the foot of Mount Mao, Jurong, Jiangsu, whose flat straight leaves give clear and faint floral aroma with clean sweetness.",
+        "A flat green tea from the foot of Mount Mao, Jurong, Jiangsu — whose flat straight leaves give clear and faint floral aroma with clean sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -15956,7 +15956,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "茅山长青",
-        "江苏句容茅山脚下的扁形绿茶，扁直芽叶带来清香、淡淡花香与清爽甘甜。",
+        "江苏句容茅山脚下的扁形绿茶——扁直芽叶带来清香、淡淡花香与清爽甘甜。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -15972,7 +15972,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "茅山長青",
-        "江蘇句容茅山腳下的扁形綠茶，扁直芽葉帶來清香、淡淡花香與清爽甘甜。",
+        "江蘇句容茅山腳下的扁形綠茶——扁直芽葉帶來清香、淡淡花香與清爽甘甜。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16004,7 +16004,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "미담취아",
-        "귀주 미담의 납작하고 곧은 싹으로 만든 편형 녹차로, 밤향과 진한 감칠맛, 순한 단맛이 특징입니다.",
+        "귀주 미담의 납작하고 곧은 싹으로 만든 편형 녹차 — 밤향과 진한 감칠맛, 순한 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16020,7 +16020,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Meitan Cuiya",
-        "A flat green tea of flat straight buds from Meitan, Guizhou, with chestnut aroma, rich savoury depth and mellow sweetness.",
+        "A flat green tea of flat straight buds from Meitan — Guizhou, with chestnut aroma, rich savoury depth and mellow sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16036,7 +16036,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "湄潭翠芽",
-        "贵州湄潭扁直芽叶制成的扁形绿茶，栗香鲜明，鲜味浓郁，甘甜醇和。",
+        "贵州湄潭扁直芽叶制成的扁形绿茶——栗香鲜明，鲜味浓郁，甘甜醇和。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16052,7 +16052,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "湄潭翠芽",
-        "貴州湄潭扁直芽葉製成的扁形綠茶，栗香鮮明，鮮味濃郁，甘甜醇和。",
+        "貴州湄潭扁直芽葉製成的扁形綠茶——栗香鮮明，鮮味濃郁，甘甜醇和。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16084,7 +16084,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "남악운무",
-        "호남 형산의 덖음 녹차로, 밤향에 난향이 겹치고 맑은 수색과 긴 회감이 특징입니다.",
+        "호남 형산의 덖음 녹차 — 밤향에 난향이 겹치고 맑은 수색과 긴 회감이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~4회",
@@ -16100,7 +16100,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Nanyue Cloud-Mist Tea",
-        "A pan-fired green tea from Mount Heng, Hunan, with chestnut aroma layered with orchid, a clear liquor and long returning sweetness.",
+        "A pan-fired green tea from Mount Heng, Hunan — with chestnut aroma layered with orchid, a clear liquor and long returning sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–4 infusions",
@@ -16116,7 +16116,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "南岳云雾茶",
-        "湖南衡山的炒青绿茶，栗香叠加兰花香，汤色清澈，回甘悠长。",
+        "湖南衡山的炒青绿茶——栗香叠加兰花香，汤色清澈，回甘悠长。",
         "0%",
         "200毫升配3克",
         "2~4泡",
@@ -16132,7 +16132,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "南嶽雲霧茶",
-        "湖南衡山的炒青綠茶，栗香疊加蘭花香，湯色清澈，回甘悠長。",
+        "湖南衡山的炒青綠茶——栗香疊加蘭花香，湯色清澈，回甘悠長。",
         "0%",
         "200毫升配3公克",
         "2~4泡",
@@ -16164,7 +16164,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "녕강작설",
-        "섬서 녕강의 작설형 덖음 녹차로, 높은 향과 순하고 단 맛이 특징입니다.",
+        "섬서 녕강의 작설형 덖음 녹차 — 높은 향과 순하고 단 맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16180,7 +16180,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ningqiang Sparrow Tongue",
-        "A sparrow-tongue pan-fired green tea from Ningqiang, Shaanxi, with high aroma and a mellow, sweet taste.",
+        "A sparrow-tongue pan-fired green tea from Ningqiang — Shaanxi, with high aroma and a mellow, sweet taste.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16196,7 +16196,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "宁强雀舌",
-        "陕西宁强的雀舌形炒青绿茶，香气高长，滋味醇爽甘甜。",
+        "陕西宁强的雀舌形炒青绿茶——香气高长，滋味醇爽甘甜。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16212,7 +16212,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "寧強雀舌",
-        "陝西寧強的雀舌形炒青綠茶，香氣高長，滋味醇爽甘甜。",
+        "陝西寧強的雀舌形炒青綠茶——香氣高長，滋味醇爽甘甜。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16244,7 +16244,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "평리여와",
-        "섬서 평리의 녹차 브랜드로, 은봉·운무·모첨 세 갈래와 높고 긴 향이 특징입니다.",
+        "섬서 평리의 녹차 브랜드 — 은봉·운무·모첨 세 갈래와 높고 긴 향이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16260,7 +16260,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Pingli Nuwa Tea",
-        "A green-tea brand from Pingli, Shaanxi, in Yinfeng, Yunwu and Maojian lines, with high, lasting aroma.",
+        "A green-tea brand from Pingli, Shaanxi — in Yinfeng, Yunwu and Maojian lines, with high, lasting aroma.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16276,7 +16276,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "平利女娲茶",
-        "陕西平利的绿茶品牌，分银峰、云雾、毛尖三类，香气高长。",
+        "陕西平利的绿茶品牌——分银峰、云雾、毛尖三类，香气高长。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16292,7 +16292,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "平利女媧茶",
-        "陝西平利的綠茶品牌，分銀峰、雲霧、毛尖三類，香氣高長。",
+        "陝西平利的綠茶品牌——分銀峰、雲霧、毛尖三類，香氣高長。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16324,7 +16324,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "평수일주",
-        "절강 소흥 평수의 역사 명차로, 꽃봉오리처럼 말린 잎과 밤향·긴 단맛이 특징입니다.",
+        "절강 소흥 평수의 역사 명차 — 꽃봉오리처럼 말린 잎과 밤향·긴 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~4회",
@@ -16340,7 +16340,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Pingshui Rizhu Tea",
-        "A historic famous tea from Pingshui, Shaoxing, Zhejiang, bud-rolled with chestnut aroma and long sweetness.",
+        "A historic famous tea from Pingshui, Shaoxing — Zhejiang, bud-rolled with chestnut aroma and long sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–4 infusions",
@@ -16356,7 +16356,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "平水日铸茶",
-        "浙江绍兴平水的历史名茶，花蕾形卷曲，栗香与悠长甘甜是其特点。",
+        "浙江绍兴平水的历史名茶——花蕾形卷曲，栗香与悠长甘甜是其特点。",
         "0%",
         "200毫升配3克",
         "2~4泡",
@@ -16372,7 +16372,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "平水日鑄茶",
-        "浙江紹興平水的歷史名茶，花蕾形捲曲，栗香與悠長甘甜是其特點。",
+        "浙江紹興平水的歷史名茶——花蕾形捲曲，栗香與悠長甘甜是其特點。",
         "0%",
         "200毫升配3公克",
         "2~4泡",
@@ -16404,7 +16404,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "포강작설",
-        "사천 포강의 작설형 덖음 녹차로, 취록빛과 높은 향, 순하고 상쾌한 맛이 특징입니다.",
+        "사천 포강의 작설형 덖음 녹차 — 취록빛과 높은 향, 순하고 상쾌한 맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16420,7 +16420,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Pujiang Sparrow Tongue",
-        "A sparrow-tongue pan-fired green tea from Pujiang, Sichuan, with emerald colour, high aroma and a mellow, brisk taste.",
+        "A sparrow-tongue pan-fired green tea from Pujiang — Sichuan, with emerald colour, high aroma and a mellow, brisk taste.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16436,7 +16436,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "蒲江雀舌",
-        "四川蒲江的雀舌形炒青绿茶，色翠香高，滋味醇和鲜爽。",
+        "四川蒲江的雀舌形炒青绿茶——色翠香高，滋味醇和鲜爽。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16452,7 +16452,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "蒲江雀舌",
-        "四川蒲江的雀舌形炒青綠茶，色翠香高，滋味醇和鮮爽。",
+        "四川蒲江的雀舌形炒青綠茶——色翠香高，滋味醇和鮮爽。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16484,7 +16484,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "보타 불차",
-        "절강 주산 보타산의 녹차로, 소라와 눈썹을 닮은 굽은 모양과 솜털, 맑고 신선한 맛이 특징입니다.",
+        "절강 주산 보타산의 녹차 — 소라와 눈썹을 닮은 굽은 모양과 솜털, 맑고 신선한 맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16500,7 +16500,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Putuo Buddha Tea",
-        "A green tea from Mount Putuo, Zhoushan, Zhejiang, with a curved spiral-eyebrow form, visible down and a clean fresh taste.",
+        "A green tea from Mount Putuo, Zhoushan, Zhejiang — with a curved spiral-eyebrow form, visible down and a clean fresh taste.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16516,7 +16516,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "普陀佛茶",
-        "浙江舟山普陀山的绿茶，外形似螺似眉、白毫显露，滋味清爽鲜醇。",
+        "浙江舟山普陀山的绿茶——外形似螺似眉、白毫显露，滋味清爽鲜醇。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16532,7 +16532,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "普陀佛茶",
-        "浙江舟山普陀山的綠茶，外形似螺似眉、白毫顯露，滋味清爽鮮醇。",
+        "浙江舟山普陀山的綠茶——外形似螺似眉、白毫顯露，滋味清爽鮮醇。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16564,7 +16564,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "천도옥엽",
-        "절강 순안 천도호 일대의 납작한 녹차로, 굵은 싹과 솜털, 진하고 순한 감칠맛이 특징입니다.",
+        "절강 순안 천도호 일대의 납작한 녹차 — 굵은 싹과 솜털, 진하고 순한 감칠맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16580,7 +16580,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Qiandao Jade Leaf",
-        "A flat green tea from around Qiandao Lake, Chun'an, Zhejiang, with stout downy buds and a full, mellow savoury taste.",
+        "A flat green tea from around Qiandao Lake, Chun'an — Zhejiang, with stout downy buds and a full, mellow savoury taste.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16596,7 +16596,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "千岛玉叶",
-        "浙江淳安千岛湖一带的扁形绿茶，芽壮多毫，滋味浓醇鲜爽。",
+        "浙江淳安千岛湖一带的扁形绿茶——芽壮多毫，滋味浓醇鲜爽。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16612,7 +16612,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "千島玉葉",
-        "浙江淳安千島湖一帶的扁形綠茶，芽壯多毫，滋味濃醇鮮爽。",
+        "浙江淳安千島湖一帶的扁形綠茶——芽壯多毫，滋味濃醇鮮爽。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16644,7 +16644,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "청성설아",
-        "사천 청성산의 솜털 덮인 싹으로 만든 녹차로, 맑은 수색과 높은 향, 단맛이 특징입니다.",
+        "사천 청성산의 솜털 덮인 싹으로 만든 녹차 — 맑은 수색과 높은 향, 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16660,7 +16660,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Qingcheng Snow Bud",
-        "A green tea of downy buds from Mount Qingcheng, Sichuan, with a clear liquor, high aroma and lingering sweetness.",
+        "A green tea of downy buds from Mount Qingcheng — Sichuan, with a clear liquor, high aroma and lingering sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16676,7 +16676,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "青城雪芽",
-        "四川青城山多毫芽叶制成的绿茶，汤色清澈、香气高长、回甘明显。",
+        "四川青城山多毫芽叶制成的绿茶——汤色清澈、香气高长、回甘明显。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16692,7 +16692,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "青城雪芽",
-        "四川青城山多毫芽葉製成的綠茶，湯色清澈、香氣高長、回甘明顯。",
+        "四川青城山多毫芽葉製成的綠茶——湯色清澈、香氣高長、回甘明顯。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16724,7 +16724,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "굴향사면",
-        "호북 자귀의 녹차로, 단단하고 수려한 가닥과 솜털, 맑은 꽃향과 단맛이 특징입니다.",
+        "호북 자귀의 녹차 — 단단하고 수려한 가닥과 솜털, 맑은 꽃향과 단맛이 특징입니다.",
         "0%",
         "200ml에 3g",
         "2~3회",
@@ -16740,7 +16740,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Quxiang Silk-Floss Tea",
-        "A green tea from Zigui, Hubei, with tight elegant downy strands, clean floral aroma and sweetness.",
+        "A green tea from Zigui, Hubei — with tight elegant downy strands, clean floral aroma and sweetness.",
         "0%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -16756,7 +16756,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "屈乡丝绵茶",
-        "湖北秭归的绿茶，条索紧秀披毫，清花香与甘甜是其特点。",
+        "湖北秭归的绿茶，条索紧秀披毫——清花香与甘甜是其特点。",
         "0%",
         "200毫升配3克",
         "2~3泡",
@@ -16772,7 +16772,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "屈鄉絲綿茶",
-        "湖北秭歸的綠茶，條索緊秀披毫，清花香與甘甜是其特點。",
+        "湖北秭歸的綠茶，條索緊秀披毫——清花香與甘甜是其特點。",
         "0%",
         "200毫升配3公克",
         "2~3泡",
@@ -16805,7 +16805,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "약양용진",
-        "절강 금화 무성구의 납작한 산지 녹차로, 대나무 잎 모양과 대나무 잎 향, 진하고 단 맛이 특징입니다.",
+        "절강 금화 무성구의 납작한 산지 녹차 — 대나무 잎 모양과 대나무 잎 향, 진하고 단 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -16821,7 +16821,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ruoyang Longzhen",
-        "A flat mountain green tea from Wucheng, Jinhua, Zhejiang, with bamboo-leaf form and aroma and a full sweet taste.",
+        "A flat mountain green tea from Wucheng, Jinhua — Zhejiang, with bamboo-leaf form and aroma and a full sweet taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -16837,7 +16837,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "箬阳龙珍",
-        "浙江金华婺城区的扁形高山绿茶，箬叶形、箬叶香，滋味醇厚甘爽。",
+        "浙江金华婺城区的扁形高山绿茶——箬叶形、箬叶香，滋味醇厚甘爽。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -16853,7 +16853,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "箬陽龍珍",
-        "浙江金華婺城區的扁形高山綠茶，箬葉形、箬葉香，滋味醇厚甘爽。",
+        "浙江金華婺城區的扁形高山綠茶——箬葉形、箬葉香，滋味醇厚甘爽。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -16885,7 +16885,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "일조 녹차",
-        "산동 해안의 북방 녹차로, 두꺼운 잎에서 밤향과 진한 감칠맛이 우러나고 여러 번 우려도 맛이 남습니다.",
+        "산동 해안의 북방 녹차 — 두꺼운 잎에서 밤향과 진한 감칠맛이 우러나고 여러 번 우려도 맛이 남습니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -16901,7 +16901,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Rizhao Green Tea",
-        "A northern green tea from the Shandong coast; thick leaves give chestnut aroma and deep savouriness that hold over repeated infusions.",
+        "A northern green tea from the Shandong coast — thick leaves give chestnut aroma and deep savouriness that hold over repeated infusions.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -16917,7 +16917,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "日照绿茶",
-        "山东海边的北方绿茶，厚实叶片泡出栗香与浓郁鲜味，多次冲泡滋味仍存。",
+        "山东海边的北方绿茶——厚实叶片泡出栗香与浓郁鲜味，多次冲泡滋味仍存。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -16933,7 +16933,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "日照綠茶",
-        "山東海邊的北方綠茶，厚實葉片泡出栗香與濃郁鮮味，多次沖泡滋味仍存。",
+        "山東海邊的北方綠茶——厚實葉片泡出栗香與濃郁鮮味，多次沖泡滋味仍存。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -16965,7 +16965,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "쌍정록",
-        "송대 문헌에 남은 강서의 역사 명차로, 둥글게 말린 잎과 흰 솜털, 맑고 단정한 맛이 특징입니다.",
+        "송대 문헌에 남은 강서의 역사 명차 — 둥글게 말린 잎과 흰 솜털, 맑고 단정한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -16981,7 +16981,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shuangjing Green",
-        "A historic Jiangxi tea recorded in Song literature, with curled downy leaves and a clear, composed flavour.",
+        "A historic Jiangxi tea recorded in Song literature — with curled downy leaves and a clear, composed flavour.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -16997,7 +16997,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "双井绿",
-        "见于宋代文献的江西历史名茶，卷曲显毫，滋味清正端庄。",
+        "见于宋代文献的江西历史名茶——卷曲显毫，滋味清正端庄。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17013,7 +17013,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "雙井綠",
-        "見於宋代文獻的江西歷史名茶，捲曲顯毫，滋味清正端莊。",
+        "見於宋代文獻的江西歷史名茶——捲曲顯毫，滋味清正端莊。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17045,7 +17045,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "수만 녹차",
-        "해남 오지산 열대 고산의 대엽종 녹차로, 싱그러운 향과 또렷한 단맛, 시원한 뒷맛이 살아 있습니다.",
+        "해남 오지산 열대 고산의 대엽종 녹차 — 싱그러운 향과 또렷한 단맛, 시원한 뒷맛이 살아 있습니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17061,7 +17061,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shuiman Green Tea",
-        "A large-leaf green tea from the tropical highlands of Wuzhishan, Hainan, with fresh aroma, clear sweetness and a cooling finish.",
+        "A large-leaf green tea from the tropical highlands of Wuzhishan — Hainan, with fresh aroma, clear sweetness and a cooling finish.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17077,7 +17077,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "水满茶",
-        "海南五指山热带高山的大叶种绿茶，清香鲜活，甜味明朗，回味清凉。",
+        "海南五指山热带高山的大叶种绿茶——清香鲜活，甜味明朗，回味清凉。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17093,7 +17093,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "水滿茶",
-        "海南五指山熱帶高山的大葉種綠茶，清香鮮活，甜味明朗，回味清涼。",
+        "海南五指山熱帶高山的大葉種綠茶——清香鮮活，甜味明朗，回味清涼。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17125,7 +17125,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "상요백미",
-        "강서 상요의 눈썹 모양 명차로, 솜털 덮인 굽은 싹이 맑고 부드러운 단맛을 냅니다.",
+        "강서 상요의 눈썹 모양 명차 — 솜털 덮인 굽은 싹이 맑고 부드러운 단맛을 냅니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17141,7 +17141,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shangrao Baimei",
-        "An eyebrow-shaped famous tea from Shangrao, Jiangxi; downy curved shoots give a clear, soft sweetness.",
+        "An eyebrow-shaped famous tea from Shangrao, Jiangxi — downy curved shoots give a clear, soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17157,7 +17157,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "上饶白眉",
-        "江西上饶的眉形名茶，披毫的弯曲芽叶带来清澈柔和的甜味。",
+        "江西上饶的眉形名茶——披毫的弯曲芽叶带来清澈柔和的甜味。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17173,7 +17173,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "上饒白眉",
-        "江西上饒的眉形名茶，披毫的彎曲芽葉帶來清澈柔和的甜味。",
+        "江西上饒的眉形名茶——披毫的彎曲芽葉帶來清澈柔和的甜味。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17205,7 +17205,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "소무쇄동",
-        "복건 소무의 녹차로, 가늘고 단정한 녹색 잎에서 맑은 향과 진하면서 부드러운 맛이 납니다.",
+        "복건 소무의 녹차 — 가늘고 단정한 녹색 잎에서 맑은 향과 진하면서 부드러운 맛이 납니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17221,7 +17221,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shaowu Suitong Tea",
-        "A green tea from Shaowu, Fujian; fine neat green leaves give a clear aroma and a full yet mellow taste.",
+        "A green tea from Shaowu, Fujian — fine neat green leaves give a clear aroma and a full yet mellow taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17237,7 +17237,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "邵武碎铜茶",
-        "福建邵武的绿茶，细秀绿润的叶片带来清香与浓醇滋味。",
+        "福建邵武的绿茶——细秀绿润的叶片带来清香与浓醇滋味。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17253,7 +17253,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "邵武碎銅茶",
-        "福建邵武的綠茶，細秀綠潤的葉片帶來清香與濃醇滋味。",
+        "福建邵武的綠茶——細秀綠潤的葉片帶來清香與濃醇滋味。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17285,7 +17285,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "승주휘백",
-        "절강 승주의 원형 녹차로, 둥근 듯 말린 잎에 흰 서리 같은 윤기가 돌고 진하고 순한 맛이 특징입니다.",
+        "절강 승주의 원형 녹차 — 둥근 듯 말린 잎에 흰 서리 같은 윤기가 돌고 진하고 순한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17301,7 +17301,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shengzhou Huibai",
-        "A round-rolled green tea from Shengzhou, Zhejiang, with a frost-like sheen and a rich, mellow taste.",
+        "A round-rolled green tea from Shengzhou — Zhejiang, with a frost-like sheen and a rich, mellow taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17317,7 +17317,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "嵊州辉白",
-        "浙江嵊州的圆形绿茶，叶片卷曲带霜光，滋味浓醇。",
+        "浙江嵊州的圆形绿茶——叶片卷曲带霜光，滋味浓醇。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17333,7 +17333,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "嵊州輝白",
-        "浙江嵊州的圓形綠茶，葉片捲曲帶霜光，滋味濃醇。",
+        "浙江嵊州的圓形綠茶——葉片捲曲帶霜光，滋味濃醇。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17365,7 +17365,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "석천 태차",
-        "귀주 석천의 재래 품종 태차로 만드는 납작한 녹차로, 어린 밤향과 또렷한 단맛이 특징입니다.",
+        "귀주 석천의 재래 품종 태차로 만드는 납작한 녹차 — 어린 밤향과 또렷한 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17381,7 +17381,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shiqian Tai Tea",
-        "A flat green tea from the local Tai cultivar of Shiqian, Guizhou, with young-chestnut aroma and clear sweetness.",
+        "A flat green tea from the local Tai cultivar of Shiqian — Guizhou, with young-chestnut aroma and clear sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17397,7 +17397,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "石阡苔茶",
-        "以贵州石阡本地苔茶品种制成的扁形绿茶，具嫩栗香与分明的甜味。",
+        "以贵州石阡本地苔茶品种制成的扁形绿茶——具嫩栗香与分明的甜味。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17413,7 +17413,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "石阡苔茶",
-        "以貴州石阡本地苔茶品種製成的扁形綠茶，具嫩栗香與分明的甜味。",
+        "以貴州石阡本地苔茶品種製成的扁形綠茶——具嫩栗香與分明的甜味。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17445,7 +17445,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "서성소란화",
-        "안휘 서성의 난초향 녹차로, 싹과 잎이 작은 난초처럼 이어지고 맑은 꽃향이 특징입니다.",
+        "안휘 서성의 난초향 녹차 — 싹과 잎이 작은 난초처럼 이어지고 맑은 꽃향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17461,7 +17461,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shucheng Xiaolanhua",
-        "An orchid-scented green tea from Shucheng, Anhui, whose joined bud and leaves resemble a small orchid.",
+        "An orchid-scented green tea from Shucheng — Anhui, whose joined bud and leaves resemble a small orchid.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17477,7 +17477,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "舒城小兰花",
-        "安徽舒城的兰香绿茶，芽叶相连如小兰花，清幽花香为其特色。",
+        "安徽舒城的兰香绿茶——芽叶相连如小兰花，清幽花香为其特色。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17493,7 +17493,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "舒城小蘭花",
-        "安徽舒城的蘭香綠茶，芽葉相連如小蘭花，清幽花香為其特色。",
+        "安徽舒城的蘭香綠茶——芽葉相連如小蘭花，清幽花香為其特色。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17525,7 +17525,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "송양은후",
-        "절강 송양의 녹차로, 은빛 솜털 덮인 굽은 가닥과 진한 밤향이 특징입니다.",
+        "절강 송양의 녹차 — 은빛 솜털 덮인 굽은 가닥과 진한 밤향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17541,7 +17541,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Songyang Yinhou",
-        "A green tea from Songyang, Zhejiang, with hooked silver-downed strands and rich chestnut aroma.",
+        "A green tea from Songyang, Zhejiang — with hooked silver-downed strands and rich chestnut aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17557,7 +17557,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "松阳银猴",
-        "浙江松阳的绿茶，条索弯曲披银毫，栗香浓郁。",
+        "浙江松阳的绿茶——条索弯曲披银毫，栗香浓郁。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17573,7 +17573,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "松陽銀猴",
-        "浙江松陽的綠茶，條索彎曲披銀毫，栗香濃郁。",
+        "浙江松陽的綠茶——條索彎曲披銀毫，栗香濃郁。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17605,7 +17605,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "천목청정",
-        "천목산 고산 녹차로, 곧은 가닥과 맑은 향 또는 꽃향, 신선하고 순한 단맛이 특징입니다.",
+        "천목산 고산 녹차 — 곧은 가닥과 맑은 향 또는 꽃향, 신선하고 순한 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17621,7 +17621,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tianmu Qingding",
-        "A high-mountain green tea from Mount Tianmu, with straight strands, clear or floral aroma and fresh, mellow sweetness.",
+        "A high-mountain green tea from Mount Tianmu — with straight strands, clear or floral aroma and fresh, mellow sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17637,7 +17637,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "天目青顶",
-        "天目山高山绿茶，条索挺直，清香或花香显，滋味鲜醇带甜。",
+        "天目山高山绿茶，条索挺直——清香或花香显，滋味鲜醇带甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17653,7 +17653,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "天目青頂",
-        "天目山高山綠茶，條索挺直，清香或花香顯，滋味鮮醇帶甜。",
+        "天目山高山綠茶，條索挺直——清香或花香顯，滋味鮮醇帶甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17685,7 +17685,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "천목호 백차",
-        "강소 율양의 백엽 녹차로, 감칠맛과 밤향, 거위황색 수색이 특징입니다.",
+        "강소 율양의 백엽 녹차 — 감칠맛과 밤향, 거위황색 수색이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17701,7 +17701,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tianmuhu White-Leaf Tea",
-        "A white-leaf green tea from Liyang, Jiangsu, marked by savouriness, chestnut aroma and goose-yellow liquor.",
+        "A white-leaf green tea from Liyang, Jiangsu — marked by savouriness, chestnut aroma and goose-yellow liquor.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17717,7 +17717,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "天目湖白茶",
-        "江苏溧阳的白叶绿茶，以鲜味、栗香与鹅黄汤色为特征。",
+        "江苏溧阳的白叶绿茶——以鲜味、栗香与鹅黄汤色为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17733,7 +17733,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "天目湖白茶",
-        "江蘇溧陽的白葉綠茶，以鮮味、栗香與鵝黃湯色為特徵。",
+        "江蘇溧陽的白葉綠茶——以鮮味、栗香與鵝黃湯色為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17765,7 +17765,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "천주검호",
-        "안휘 천주산의 검 모양 싹 녹차로, 흰 솜털과 난향이 특징입니다.",
+        "안휘 천주산의 검 모양 싹 녹차 — 흰 솜털과 난향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17781,7 +17781,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tianzhu Jianhao",
-        "A sword-bud green tea from Mount Tianzhu, Anhui, marked by white down and orchid aroma.",
+        "A sword-bud green tea from Mount Tianzhu — Anhui, marked by white down and orchid aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17797,7 +17797,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "天柱剑毫",
-        "安徽天柱山的剑形芽绿茶，以白毫与兰香为特征。",
+        "安徽天柱山的剑形芽绿茶——以白毫与兰香为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17813,7 +17813,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "天柱劍毫",
-        "安徽天柱山的劍形芽綠茶，以白毫與蘭香為特徵。",
+        "安徽天柱山的劍形芽綠茶——以白毫與蘭香為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17845,7 +17845,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "태순삼배향",
-        "절강 태순의 덖음 녹차로, 여러 포에 걸쳐 이어지는 청향이 특징입니다.",
+        "절강 태순의 덖음 녹차 — 여러 포에 걸쳐 이어지는 청향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17861,7 +17861,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Taishun Sanbeixiang",
-        "A pan-fired green tea from Taishun, Zhejiang, marked by clean aroma lasting through several infusions.",
+        "A pan-fired green tea from Taishun, Zhejiang — marked by clean aroma lasting through several infusions.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17877,7 +17877,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "泰顺三杯香",
-        "浙江泰顺的炒青绿茶，以数泡延续的清香为特征。",
+        "浙江泰顺的炒青绿茶——以数泡延续的清香为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17893,7 +17893,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "泰順三杯香",
-        "浙江泰順的炒菁綠茶，以數泡延續的清香為特徵。",
+        "浙江泰順的炒菁綠茶——以數泡延續的清香為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -17925,7 +17925,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "태산여아",
-        "산동 태산 자락의 북방 녹차로, 밤향과 진한 맛이 특징입니다.",
+        "산동 태산 자락의 북방 녹차 — 밤향과 진한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -17941,7 +17941,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Taishan Nver",
-        "A northern green tea from the foot of Mount Tai, Shandong, marked by chestnut aroma and full taste.",
+        "A northern green tea from the foot of Mount Tai — Shandong, marked by chestnut aroma and full taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -17957,7 +17957,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "泰山女儿茶",
-        "山东泰山脚下的北方绿茶，以栗香与浓厚滋味为特征。",
+        "山东泰山脚下的北方绿茶——以栗香与浓厚滋味为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -17973,7 +17973,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "泰山女兒茶",
-        "山東泰山腳下的北方綠茶，以栗香與濃厚滋味為特徵。",
+        "山東泰山腳下的北方綠茶——以栗香與濃厚滋味為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18005,7 +18005,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "동백옥엽",
-        "하남 동백산의 납작한 녹차로, 매끄러운 옥엽 모양과 밤향·난향이 특징입니다.",
+        "하남 동백산의 납작한 녹차 — 매끄러운 옥엽 모양과 밤향·난향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18021,7 +18021,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tongbai Yuye",
-        "A flat green tea from Mount Tongbai, Henan, marked by its smooth jade-leaf shape and chestnut-orchid aroma.",
+        "A flat green tea from Mount Tongbai, Henan — marked by its smooth jade-leaf shape and chestnut-orchid aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18037,7 +18037,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "桐柏玉叶",
-        "河南桐柏山的扁形绿茶，以光滑玉叶形与栗香兰香为特征。",
+        "河南桐柏山的扁形绿茶——以光滑玉叶形与栗香兰香为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18053,7 +18053,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "桐柏玉葉",
-        "河南桐柏山的扁形綠茶，以光滑玉葉形與栗香蘭香為特徵。",
+        "河南桐柏山的扁形綠茶——以光滑玉葉形與栗香蘭香為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18085,7 +18085,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "동성소화",
-        "안휘 동성 용면산의 홍청 녹차로, 꽃을 섞지 않은 난초 향과 회감이 특징입니다.",
+        "안휘 동성 용면산의 홍청 녹차 — 꽃을 섞지 않은 난초 향과 회감이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18101,7 +18101,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tongcheng Xiaohua",
-        "A baked green tea from Mount Longmian, Tongcheng, Anhui, with orchid aroma achieved without added flowers and a returning sweetness.",
+        "A baked green tea from Mount Longmian, Tongcheng, Anhui — with orchid aroma achieved without added flowers and a returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18117,7 +18117,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "桐城小花",
-        "安徽桐城龙眠山的烘青绿茶，不加花而有兰香，回甘明显。",
+        "安徽桐城龙眠山的烘青绿茶——不加花而有兰香，回甘明显。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18133,7 +18133,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "桐城小花",
-        "安徽桐城龍眠山的烘青綠茶，不加花而有蘭香，回甘明顯。",
+        "安徽桐城龍眠山的烘青綠茶——不加花而有蘭香，回甘明顯。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18165,7 +18165,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "둔록",
-        "둔계에서 정제해 내보내던 휘주 덖음 녹차의 이름으로, 두터운 맛과 밤향, 내포성이 특징입니다.",
+        "둔계에서 정제해 내보내던 휘주 덖음 녹차의 이름 — 두터운 맛과 밤향, 내포성이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18181,7 +18181,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tun Green Tea",
-        "The name for Huizhou pan-fired green teas refined and shipped through Tunxi, marked by thick taste, chestnut aroma and endurance.",
+        "The name for Huizhou pan-fired green teas refined and shipped through Tunxi — marked by thick taste, chestnut aroma and endurance.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18197,7 +18197,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "屯绿",
-        "徽州炒青绿茶在屯溪精制外销之名，以滋味厚实、栗香与耐泡为特点。",
+        "徽州炒青绿茶在屯溪精制外销之名——以滋味厚实、栗香与耐泡为特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18213,7 +18213,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "屯綠",
-        "徽州炒青綠茶在屯溪精製外銷之名，以滋味厚實、栗香與耐泡為特點。",
+        "徽州炒青綠茶在屯溪精製外銷之名——以滋味厚實、栗香與耐泡為特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18245,7 +18245,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "망해 산차",
-        "절강 영해의 현대 명차로, 삼록의 녹색과 어린 밤 향이 기준입니다.",
+        "절강 영해의 현대 명차 — 삼록의 녹색과 어린 밤 향이 기준입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18261,7 +18261,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wanghai Mountain Tea",
-        "A modern famous tea of Ninghai, Zhejiang, judged by its three greens and young chestnut aroma.",
+        "A modern famous tea of Ninghai, Zhejiang — judged by its three greens and young chestnut aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18277,7 +18277,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "望海茶",
-        "浙江宁海的现代名茶，以三绿与嫩栗香为标准。",
+        "浙江宁海的现代名茶——以三绿与嫩栗香为标准。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18293,7 +18293,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "望海茶",
-        "浙江寧海的現代名茶，以三綠與嫩栗香為標準。",
+        "浙江寧海的現代名茶——以三綠與嫩栗香為標準。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18325,7 +18325,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "문군 녹차",
-        "사천 공래의 굽은 형태 녹차로, 흰 솜털과 어린 향, 순한 회감이 특징입니다.",
+        "사천 공래의 굽은 형태 녹차 — 흰 솜털과 어린 향, 순한 회감이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18341,7 +18341,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wenjun Green Tea",
-        "A curled green tea from Qionglai, Sichuan, with white down, tender aroma and mellow returning sweetness.",
+        "A curled green tea from Qionglai, Sichuan — with white down, tender aroma and mellow returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18357,7 +18357,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "文君绿茶",
-        "四川邛崃的卷曲形绿茶，白毫、嫩香与醇和回甘是其特点。",
+        "四川邛崃的卷曲形绿茶——白毫、嫩香与醇和回甘是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18373,7 +18373,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "文君綠茶",
-        "四川邛崍的卷曲形綠茶，白毫、嫩香與醇和回甘是其特點。",
+        "四川邛崍的卷曲形綠茶——白毫、嫩香與醇和回甘是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18405,7 +18405,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "무원선지",
-        "강서 무원의 덖음 녹차로, 곧게 선 가닥과 맑은 밤향, 깨끗한 단맛이 특징입니다.",
+        "강서 무원의 덖음 녹차 — 곧게 선 가닥과 맑은 밤향, 깨끗한 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18421,7 +18421,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wuyuan Xianzhi",
-        "A pan-fired green tea of Wuyuan, Jiangxi, with upright strips, clear chestnut aroma and clean sweetness.",
+        "A pan-fired green tea of Wuyuan, Jiangxi — with upright strips, clear chestnut aroma and clean sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18437,7 +18437,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "婺源仙枝",
-        "江西婺源的炒青绿茶，条索挺直，清栗香与干净甘甜是其特点。",
+        "江西婺源的炒青绿茶，条索挺直——清栗香与干净甘甜是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18453,7 +18453,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "婺源仙枝",
-        "江西婺源的炒青綠茶，條索挺直，清栗香與乾淨甘甜是其特點。",
+        "江西婺源的炒青綠茶，條索挺直——清栗香與乾淨甘甜是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18485,7 +18485,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "오우조",
-        "절강 영가 오우의 특조생 품종으로 만든 편형 녹차로, 청명 전 이른 봄의 신선한 단맛이 특징입니다.",
+        "절강 영가 오우의 특조생 품종으로 만든 편형 녹차 — 청명 전 이른 봄의 신선한 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18501,7 +18501,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wuniu Zao",
-        "A flat green tea made from the extra-early Wuniu cultivar of Yongjia, Zhejiang, with the fresh sweetness of a pre-Qingming picking.",
+        "A flat green tea made from the extra-early Wuniu cultivar of Yongjia — Zhejiang, with the fresh sweetness of a pre-Qingming picking.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18517,7 +18517,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "乌牛早",
-        "用浙江永嘉乌牛特早生品种制成的扁形绿茶，带着清明前初春的新鲜甘甜。",
+        "用浙江永嘉乌牛特早生品种制成的扁形绿茶——带着清明前初春的新鲜甘甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18533,7 +18533,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "烏牛早",
-        "用浙江永嘉烏牛特早生品種製成的扁形綠茶，帶著清明前初春的新鮮甘甜。",
+        "用浙江永嘉烏牛特早生品種製成的扁形綠茶——帶著清明前初春的新鮮甘甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18565,7 +18565,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "무당 도차",
-        "호북 십언 무당산 일대의 지역 브랜드 녹차로, 높은 향과 산지차의 단단한 맛이 특징입니다.",
+        "호북 십언 무당산 일대의 지역 브랜드 녹차 — 높은 향과 산지차의 단단한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18581,7 +18581,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wudang Dao Tea",
-        "A regional-brand green tea from the Wudang Mountains area of Shiyan, Hubei, with high aroma and a firm mountain taste.",
+        "A regional-brand green tea from the Wudang Mountains area of Shiyan — Hubei, with high aroma and a firm mountain taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18597,7 +18597,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "武当道茶",
-        "湖北十堰武当山一带的区域品牌绿茶，以高香与山茶的厚实滋味为特点。",
+        "湖北十堰武当山一带的区域品牌绿茶——以高香与山茶的厚实滋味为特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18613,7 +18613,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "武當道茶",
-        "湖北十堰武當山一帶的區域品牌綠茶，以高香與山茶的厚實滋味為特點。",
+        "湖北十堰武當山一帶的區域品牌綠茶——以高香與山茶的厚實滋味為特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18645,7 +18645,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "오봉모첨",
-        "호북 오봉의 모첨형 녹차로, 솜털 드러난 뾰족한 싹에서 밤 향과 맑은 단맛이 납니다.",
+        "호북 오봉의 모첨형 녹차 — 솜털 드러난 뾰족한 싹에서 밤 향과 맑은 단맛이 납니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18661,7 +18661,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wufeng Maojian",
-        "A maojian-style green tea from Wufeng, Hubei, whose downy pointed buds give chestnut aroma and clear sweetness.",
+        "A maojian-style green tea from Wufeng, Hubei — whose downy pointed buds give chestnut aroma and clear sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18677,7 +18677,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "五峰毛尖",
-        "湖北五峰的毛尖型绿茶，白毫显露的尖芽带来栗香与清甜。",
+        "湖北五峰的毛尖型绿茶——白毫显露的尖芽带来栗香与清甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18693,7 +18693,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "五峰毛尖",
-        "湖北五峰的毛尖型綠茶，白毫顯露的尖芽帶來栗香與清甜。",
+        "湖北五峰的毛尖型綠茶——白毫顯露的尖芽帶來栗香與清甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18725,7 +18725,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "오가대 녹차",
-        "호북 선은 오가대의 공차 계열 녹차로, 단정한 가닥에서 익은 밤 향과 긴 단맛이 납니다.",
+        "호북 선은 오가대의 공차 계열 녹차 — 단정한 가닥에서 익은 밤 향과 긴 단맛이 납니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18741,7 +18741,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wujiatai Green Tea",
-        "A tribute-lineage green tea from Wujiatai, Xuan'en, Hubei, whose neat strands give ripe chestnut aroma and long sweetness.",
+        "A tribute-lineage green tea from Wujiatai, Xuan'en — Hubei, whose neat strands give ripe chestnut aroma and long sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18757,7 +18757,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "伍家台贡茶",
-        "湖北宣恩伍家台的贡茶类绿茶，端正条索带来熟栗香与绵长甘甜。",
+        "湖北宣恩伍家台的贡茶类绿茶——端正条索带来熟栗香与绵长甘甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18773,7 +18773,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "伍家台貢茶",
-        "湖北宣恩伍家台的貢茶類綠茶，端正條索帶來熟栗香與綿長甘甜。",
+        "湖北宣恩伍家台的貢茶類綠茶——端正條索帶來熟栗香與綿長甘甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18805,7 +18805,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "무양춘우",
-        "1994년 개발된 절강 무의의 바늘형 녹차로, 난향과 은은한 밤향이 특징입니다.",
+        "1994년 개발된 절강 무의의 바늘형 녹차 — 난향과 은은한 밤향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18821,7 +18821,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Wuyang Chunyu",
-        "A needle-shaped green tea created in 1994 in Wuyi, Zhejiang, with orchid and gentle chestnut notes.",
+        "A needle-shaped green tea created in 1994 in Wuyi — Zhejiang, with orchid and gentle chestnut notes.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18837,7 +18837,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "武阳春雨",
-        "1994年研制的浙江武义针形绿茶，具兰香与淡淡栗香。",
+        "1994年研制的浙江武义针形绿茶——具兰香与淡淡栗香。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18853,7 +18853,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "武陽春雨",
-        "1994年研製的浙江武義針形綠茶，具蘭香與淡淡栗香。",
+        "1994年研製的浙江武義針形綠茶——具蘭香與淡淡栗香。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18885,7 +18885,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "협주벽봉",
-        "호북 의창 이릉구의 반덖음·반건조 조형 녹차로, 취록색 잎과 회감이 특징입니다.",
+        "호북 의창 이릉구의 반덖음·반건조 조형 녹차 — 취록색 잎과 회감이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18901,7 +18901,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xiazhou Bifeng",
-        "A half-fired, half-baked strip green tea from Yiling, Yichang in Hubei, with emerald leaf and returning sweetness.",
+        "A half-fired, half-baked strip green tea from Yiling — Yichang in Hubei, with emerald leaf and returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18917,7 +18917,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "峡州碧峰",
-        "湖北宜昌夷陵区的半烘炒条形绿茶，叶色翠绿、回甘明显。",
+        "湖北宜昌夷陵区的半烘炒条形绿茶——叶色翠绿、回甘明显。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -18933,7 +18933,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "峽州碧峰",
-        "湖北宜昌夷陵區的半烘炒條形綠茶，葉色翠綠、回甘明顯。",
+        "湖北宜昌夷陵區的半烘炒條形綠茶——葉色翠綠、回甘明顯。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -18965,7 +18965,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "선인장",
-        "호북 당양 옥천산의 증청 녹차로, 손바닥처럼 납작한 잎과 맑은 단맛이 특징입니다.",
+        "호북 당양 옥천산의 증청 녹차 — 손바닥처럼 납작한 잎과 맑은 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -18981,7 +18981,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xianrenzhang",
-        "A steamed green tea from Mount Yuquan, Dangyang in Hubei, with palm-flat leaves and clear sweetness.",
+        "A steamed green tea from Mount Yuquan — Dangyang in Hubei, with palm-flat leaves and clear sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -18997,7 +18997,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "仙人掌茶",
-        "湖北当阳玉泉山的蒸青绿茶，叶片扁平如掌，滋味清甜。",
+        "湖北当阳玉泉山的蒸青绿茶——叶片扁平如掌，滋味清甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19013,7 +19013,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "仙人掌茶",
-        "湖北當陽玉泉山的蒸菁綠茶，葉片扁平如掌，滋味清甜。",
+        "湖北當陽玉泉山的蒸菁綠茶——葉片扁平如掌，滋味清甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19045,7 +19045,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "소갱 녹차",
-        "안휘 귀지 소갱촌의 마을 단위 지리표지 녹차로, 밤향이 핵심입니다.",
+        "안휘 귀지 소갱촌의 마을 단위 지리표지 녹차 — 밤향이 핵심입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19061,7 +19061,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xiaokeng Green Tea",
-        "A village-level geographical-indication green tea from Xiaokeng, Guichi in Anhui, centred on chestnut aroma.",
+        "A village-level geographical-indication green tea from Xiaokeng — Guichi in Anhui, centred on chestnut aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19077,7 +19077,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "霄坑绿茶",
-        "安徽贵池霄坑村的村级地理标志绿茶，以栗香为核心。",
+        "安徽贵池霄坑村的村级地理标志绿茶——以栗香为核心。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19093,7 +19093,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "霄坑綠茶",
-        "安徽貴池霄坑村的村級地理標誌綠茶，以栗香為核心。",
+        "安徽貴池霄坑村的村級地理標誌綠茶——以栗香為核心。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19125,7 +19125,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "서간춘설",
-        "안휘 저주 시집진의 납작한 녹차로, 흰 솜털과 맑은 꽃향이 특징입니다.",
+        "안휘 저주 시집진의 납작한 녹차 — 흰 솜털과 맑은 꽃향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19141,7 +19141,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xijian Chunxue",
-        "A flat green tea from Shiji Town, Chuzhou in Anhui, with white down and clean floral aroma.",
+        "A flat green tea from Shiji Town — Chuzhou in Anhui, with white down and clean floral aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19157,7 +19157,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "西涧春雪",
-        "安徽滁州施集镇的扁形绿茶，白毫显露、花香清雅。",
+        "安徽滁州施集镇的扁形绿茶——白毫显露、花香清雅。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19173,7 +19173,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "西澗春雪",
-        "安徽滁州施集鎮的扁形綠茶，白毫顯露、花香清雅。",
+        "安徽滁州施集鎮的扁形綠茶——白毫顯露、花香清雅。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19205,7 +19205,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "악서취란",
-        "안휘 악서의 녹차로, 싹과 잎이 붙어 난초처럼 펼쳐지는 형태와 맑은 꽃향이 특징입니다.",
+        "안휘 악서의 녹차 — 싹과 잎이 붙어 난초처럼 펼쳐지는 형태와 맑은 꽃향이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19221,7 +19221,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yuexi Cuilan",
-        "A green tea from Yuexi, Anhui, marked by a joined bud and leaves opening like an orchid and a clear floral scent.",
+        "A green tea from Yuexi, Anhui — marked by a joined bud and leaves opening like an orchid and a clear floral scent.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19237,7 +19237,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "岳西翠兰",
-        "安徽岳西绿茶，芽叶相连舒展如兰花，清雅花香是其标志。",
+        "安徽岳西绿茶——芽叶相连舒展如兰花，清雅花香是其标志。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19253,7 +19253,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "岳西翠蘭",
-        "安徽岳西綠茶，芽葉相連舒展如蘭花，清雅花香是其標誌。",
+        "安徽岳西綠茶——芽葉相連舒展如蘭花，清雅花香是其標誌。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19285,7 +19285,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "안탕모봉",
-        "절강 안탕산의 모봉형 녹차로, 화산암 지형에서 자란 솜털 싹의 맑은 향과 단맛이 특징입니다.",
+        "절강 안탕산의 모봉형 녹차 — 화산암 지형에서 자란 솜털 싹의 맑은 향과 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19301,7 +19301,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yandang Maofeng",
-        "A Maofeng-style green tea from Mount Yandang, Zhejiang, marked by the clear aroma and sweetness of downy buds grown on volcanic rock.",
+        "A Maofeng-style green tea from Mount Yandang, Zhejiang — marked by the clear aroma and sweetness of downy buds grown on volcanic rock.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19317,7 +19317,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "雁荡毛峰",
-        "浙江雁荡山的毛峰型绿茶，火山岩地形上生长的白毫芽清香甘甜。",
+        "浙江雁荡山的毛峰型绿茶——火山岩地形上生长的白毫芽清香甘甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19333,7 +19333,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "雁蕩毛峰",
-        "浙江雁蕩山的毛峰型綠茶，火山岩地形上生長的白毫芽清香甘甜。",
+        "浙江雁蕩山的毛峰型綠茶——火山岩地形上生長的白毫芽清香甘甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19365,7 +19365,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "양선설아",
-        "의흥의 옛 이름 양선에서 딴 싹차로, 은백색 솜털과 맑고 우아한 향이 특징인 현대 창제 명차입니다.",
+        "의흥의 옛 이름 양선에서 딴 싹차 — 은백색 솜털과 맑고 우아한 향이 특징인 현대 창제 명차입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19381,7 +19381,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yangxian Snow Bud",
-        "A bud tea named for Yangxian, the old name of Yixing; a modern-created famous tea marked by silvery down and a clear, elegant aroma.",
+        "A bud tea named for Yangxian, the old name of Yixing — a modern-created famous tea marked by silvery down and a clear, elegant aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19397,7 +19397,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "阳羡雪芽",
-        "以宜兴古称阳羡为名的芽茶，是现代新创名茶，银白毫毛与清雅香气为其标志。",
+        "以宜兴古称阳羡为名的芽茶——是现代新创名茶，银白毫毛与清雅香气为其标志。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19413,7 +19413,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "陽羨雪芽",
-        "以宜興古稱陽羨為名的芽茶，是現代新創名茶，銀白毫毛與清雅香氣為其標誌。",
+        "以宜興古稱陽羨為名的芽茶——是現代新創名茶，銀白毫毛與清雅香氣為其標誌。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19445,7 +19445,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "양암구청",
-        "절강 임해 양암산의 녹차로, 갈고리처럼 굽은 잎 형태와 높고 오래가는 어린 향이 표식입니다.",
+        "절강 임해 양암산의 녹차 — 갈고리처럼 굽은 잎 형태와 높고 오래가는 어린 향이 표식입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19461,7 +19461,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yangyan Gouqing",
-        "A green tea from Mount Yangyan in Linhai, Zhejiang, marked by hooked leaves and a high, lasting young-leaf aroma.",
+        "A green tea from Mount Yangyan in Linhai, Zhejiang — marked by hooked leaves and a high, lasting young-leaf aroma.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19477,7 +19477,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "羊岩勾青",
-        "浙江临海羊岩山绿茶，如钩弯曲的叶形与高而持久的嫩香是其标志。",
+        "浙江临海羊岩山绿茶——如钩弯曲的叶形与高而持久的嫩香是其标志。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19493,7 +19493,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "羊岩勾青",
-        "浙江臨海羊岩山綠茶，如鉤彎曲的葉形與高而持久的嫩香是其標誌。",
+        "浙江臨海羊岩山綠茶——如鉤彎曲的葉形與高而持久的嫩香是其標誌。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19525,7 +19525,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "의빈조춘",
-        "사천 의빈의 이른 봄 녹차로, 다른 산지보다 앞선 채취와 여린 싹의 신선함이 특징입니다.",
+        "사천 의빈의 이른 봄 녹차 — 다른 산지보다 앞선 채취와 여린 싹의 신선함이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19541,7 +19541,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yibin Early Spring Tea",
-        "An early-spring green tea from Yibin, Sichuan, marked by picking ahead of other districts and the freshness of tender buds.",
+        "An early-spring green tea from Yibin, Sichuan — marked by picking ahead of other districts and the freshness of tender buds.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19557,7 +19557,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "宜宾早茶",
-        "四川宜宾的早春绿茶，采摘早于其他产区，嫩芽的新鲜是其特色。",
+        "四川宜宾的早春绿茶——采摘早于其他产区，嫩芽的新鲜是其特色。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19573,7 +19573,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "宜賓早茶",
-        "四川宜賓的早春綠茶，採摘早於其他產區，嫩芽的新鮮是其特色。",
+        "四川宜賓的早春綠茶——採摘早於其他產區，嫩芽的新鮮是其特色。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19605,7 +19605,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "서초괴",
-        "안휘 낭계의 곧고 약간 납작한 녹차로, 맑은 청향과 신선하고 부드러운 단맛이 특징입니다.",
+        "안휘 낭계의 곧고 약간 납작한 녹차 — 맑은 청향과 신선하고 부드러운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19621,7 +19621,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yashan Ruicaokui",
-        "A straight, slightly flattened green tea from Langxi, Anhui, with clean fresh aroma and mellow returning sweetness.",
+        "A straight, slightly flattened green tea from Langxi — Anhui, with clean fresh aroma and mellow returning sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19637,7 +19637,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "鸦山瑞草魁",
-        "安徽郎溪挺直略扁的绿茶，清香鲜醇，回甘明显。",
+        "安徽郎溪挺直略扁的绿茶——清香鲜醇，回甘明显。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19653,7 +19653,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "鴉山瑞草魁",
-        "安徽郎溪挺直略扁的綠茶，清香鮮醇，回甘明顯。",
+        "安徽郎溪挺直略扁的綠茶——清香鮮醇，回甘明顯。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19685,7 +19685,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "영산운무",
-        "대별산 남쪽 기슭 영산의 녹차로, 등급에 따라 곧은 싹형과 가늘게 말린 형으로 나뉩니다.",
+        "대별산 남쪽 기슭 영산의 녹차 — 등급에 따라 곧은 싹형과 가늘게 말린 형으로 나뉩니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19701,7 +19701,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yingshan Cloud Mist Tea",
-        "A green tea from Yingshan on the southern Dabie slopes, made as straight buds or slender curls according to grade.",
+        "A green tea from Yingshan on the southern Dabie slopes — made as straight buds or slender curls according to grade.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19717,7 +19717,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "英山云雾茶",
-        "大别山南麓英山的绿茶，按等级分为挺直芽形与细秀蜷曲形。",
+        "大别山南麓英山的绿茶——按等级分为挺直芽形与细秀蜷曲形。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19733,7 +19733,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "英山雲霧茶",
-        "大別山南麓英山的綠茶，按等級分為挺直芽形與細秀蜷曲形。",
+        "大別山南麓英山的綠茶——按等級分為挺直芽形與細秀蜷曲形。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19765,7 +19765,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "영천수아",
-        "중경 영천의 침형 녹차로, 곧은 바늘 모양과 맑고 단맛이 특징입니다.",
+        "중경 영천의 침형 녹차 — 곧은 바늘 모양과 맑고 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19781,7 +19781,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yongchuan Xiuya",
-        "A needle-shaped green tea from Yongchuan, Chongqing, with straight slender buds and clear sweetness.",
+        "A needle-shaped green tea from Yongchuan — Chongqing, with straight slender buds and clear sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19797,7 +19797,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "永川秀芽",
-        "重庆永川的针形绿茶，芽形挺直如针，清甜明显。",
+        "重庆永川的针形绿茶——芽形挺直如针，清甜明显。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19813,7 +19813,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "永川秀芽",
-        "重慶永川的針形綠茶，芽形挺直如針，清甜明顯。",
+        "重慶永川的針形綠茶——芽形挺直如針，清甜明顯。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19845,7 +19845,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "용계화청",
-        "안휘 경현 용계의 구슬형 녹차로, 단단히 말린 알갱이와 진하고 상쾌한 맛이 특징입니다.",
+        "안휘 경현 용계의 구슬형 녹차 — 단단히 말린 알갱이와 진하고 상쾌한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19861,7 +19861,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yongxi Huoqing",
-        "A pellet-shaped green tea from Yongxi, Jingxian, Anhui, tightly rolled with a full refreshing taste.",
+        "A pellet-shaped green tea from Yongxi — Jingxian, Anhui, tightly rolled with a full refreshing taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19877,7 +19877,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "涌溪火青",
-        "安徽泾县涌溪的颗粒形绿茶，颗粒紧结，滋味浓爽。",
+        "安徽泾县涌溪的颗粒形绿茶——颗粒紧结，滋味浓爽。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19893,7 +19893,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "湧溪火青",
-        "安徽涇縣湧溪的顆粒形綠茶，顆粒緊結，滋味濃爽。",
+        "安徽涇縣湧溪的顆粒形綠茶——顆粒緊結，滋味濃爽。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -19925,7 +19925,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "정안 백차 (귀주)",
-        "귀주 정안의 백엽 녹차로, 이름은 백차지만 제법은 녹차이며 부드러운 단맛이 특징입니다.",
+        "귀주 정안의 백엽 녹차 — 이름은 백차지만 제법은 녹차이며 부드러운 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -19941,7 +19941,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zheng'an White-Leaf Green (Guizhou)",
-        "A white-leaf green tea from Zheng'an, Guizhou: called baicha but made as green tea, with soft sweetness.",
+        "A white-leaf green tea from Zheng'an, Guizhou — called baicha but made as green tea, with soft sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -19957,7 +19957,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "正安白茶",
-        "贵州正安的白叶绿茶，名叫白茶，工艺却是绿茶，滋味柔和清甜。",
+        "贵州正安的白叶绿茶，名叫白茶——工艺却是绿茶，滋味柔和清甜。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -19973,7 +19973,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "正安白茶",
-        "貴州正安的白葉綠茶，名叫白茶，工藝卻是綠茶，滋味柔和清甜。",
+        "貴州正安的白葉綠茶，名叫白茶——工藝卻是綠茶，滋味柔和清甜。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20005,7 +20005,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "소평은삼",
-        "광서 소평의 편형 녹차로, 흰 솜털 사이로 연둣빛이 비치고 맑은 향과 긴 단맛이 이어집니다.",
+        "광서 소평의 편형 녹차 — 흰 솜털 사이로 연둣빛이 비치고 맑은 향과 긴 단맛이 이어집니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20021,7 +20021,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhaoping Silver Fir Tea",
-        "A flat-shaped green tea from Zhaoping, Guangxi, tender green showing through white down, with clean aroma and long sweetness.",
+        "A flat-shaped green tea from Zhaoping, Guangxi — tender green showing through white down, with clean aroma and long sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20037,7 +20037,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "昭平银杉茶",
-        "广西昭平的扁形绿茶，白毫间透嫩绿，香气清纯、回甘悠长。",
+        "广西昭平的扁形绿茶——白毫间透嫩绿，香气清纯、回甘悠长。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20053,7 +20053,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "昭平銀杉茶",
-        "廣西昭平的扁形綠茶，白毫間透嫩綠，香氣清純、回甘悠長。",
+        "廣西昭平的扁形綠茶——白毫間透嫩綠，香氣清純、回甘悠長。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20085,7 +20085,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "제기마검",
-        "1990년대에 만든 절강 제기의 검형 녹차로, 밤향과 신선한 단맛, 유리잔 속 해저삼림이 특징입니다.",
+        "1990년대에 만든 절강 제기의 검형 녹차 — 밤향과 신선한 단맛, 유리잔 속 해저삼림이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20101,7 +20101,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhuji Majian Tea",
-        "A sword-shaped Zhejiang green tea created in the 1990s, with chestnut aroma, fresh sweetness and the underwater-forest effect in glass.",
+        "A sword-shaped Zhejiang green tea created in the 1990s — with chestnut aroma, fresh sweetness and the underwater-forest effect in glass.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20117,7 +20117,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "诸暨马剑",
-        "20世纪90年代创制的浙江诸暨剑形绿茶，栗香、鲜甜与杯中海底森林是其特点。",
+        "20世纪90年代创制的浙江诸暨剑形绿茶——栗香、鲜甜与杯中海底森林是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20133,7 +20133,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "諸暨馬劍",
-        "20世紀90年代創製的浙江諸暨劍形綠茶，栗香、鮮甜與杯中海底森林是其特點。",
+        "20世紀90年代創製的浙江諸暨劍形綠茶——栗香、鮮甜與杯中海底森林是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20165,7 +20165,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "준의모봉",
-        "1974년 귀주 미담에서 개발한 모봉형 녹차로, 은빛 솜털과 곧은 싹, 맑고 신선한 단맛이 특징입니다.",
+        "1974년 귀주 미담에서 개발한 모봉형 녹차 — 은빛 솜털과 곧은 싹, 맑고 신선한 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20181,7 +20181,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zunyi Maofeng",
-        "A maofeng green tea developed in Meitan, Guizhou in 1974, with silver down, straight buds and clean fresh sweetness.",
+        "A maofeng green tea developed in Meitan, Guizhou in 1974 — with silver down, straight buds and clean fresh sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20197,7 +20197,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "遵义毛峰茶",
-        "1974年在贵州湄潭研制的毛峰型绿茶，银毫、挺直芽头与清鲜甘甜是其特点。",
+        "1974年在贵州湄潭研制的毛峰型绿茶——银毫、挺直芽头与清鲜甘甜是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20213,7 +20213,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "遵義毛峰茶",
-        "1974年在貴州湄潭研製的毛峰型綠茶，銀毫、挺直芽頭與清鮮甘甜是其特點。",
+        "1974年在貴州湄潭研製的毛峰型綠茶——銀毫、挺直芽頭與清鮮甘甜是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20245,7 +20245,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "자양모첨",
-        "섬서 자양의 모첨형 녹차로, 셀레늄 풍부한 토양과 진한 밤향, 진하되 떫지 않은 맛이 특징입니다.",
+        "섬서 자양의 모첨형 녹차 — 셀레늄 풍부한 토양과 진한 밤향, 진하되 떫지 않은 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20261,7 +20261,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Ziyang Maojian",
-        "A maojian green tea from Ziyang, Shaanxi, defined by selenium-rich soils, deep chestnut aroma and a concentrated yet unastringent taste.",
+        "A maojian green tea from Ziyang, Shaanxi, defined by selenium-rich soils — deep chestnut aroma and a concentrated yet unastringent taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20277,7 +20277,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "紫阳毛尖",
-        "陕西紫阳的毛尖型绿茶，以富硒土壤、浓郁栗香与浓而不涩的滋味为特点。",
+        "陕西紫阳的毛尖型绿茶——以富硒土壤、浓郁栗香与浓而不涩的滋味为特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20293,7 +20293,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "紫陽毛尖",
-        "陝西紫陽的毛尖型綠茶，以富硒土壤、濃郁栗香與濃而不澀的滋味為特點。",
+        "陝西紫陽的毛尖型綠茶——以富硒土壤、濃郁栗香與濃而不澀的滋味為特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20325,7 +20325,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "아미모봉",
-        "사천 아안 봉명에서 만드는 모봉형 녹차로, 은빛 싹과 어린 밤향, 신선하고 상쾌한 맛이 특징입니다.",
+        "사천 아안 봉명에서 만드는 모봉형 녹차 — 은빛 싹과 어린 밤향, 신선하고 상쾌한 맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20341,7 +20341,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Emei Maofeng",
-        "A maofeng green tea from Fengming, Ya'an, Sichuan, with silver buds, young chestnut aroma and a fresh brisk taste.",
+        "A maofeng green tea from Fengming, Ya'an, Sichuan — with silver buds, young chestnut aroma and a fresh brisk taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20357,7 +20357,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "峨眉毛峰",
-        "四川雅安凤鸣的毛峰型绿茶，银芽、嫩栗香与鲜爽滋味是其特点。",
+        "四川雅安凤鸣的毛峰型绿茶——银芽、嫩栗香与鲜爽滋味是其特点。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20373,7 +20373,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "峨眉毛峰",
-        "四川雅安鳳鳴的毛峰型綠茶，銀芽、嫩栗香與鮮爽滋味是其特點。",
+        "四川雅安鳳鳴的毛峰型綠茶——銀芽、嫩栗香與鮮爽滋味是其特點。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20405,7 +20405,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "아미설아",
-        "아미산 고산 싹으로 만드는 설아형 녹차로, 은백색 솜털과 맑은 단맛이 특징입니다.",
+        "아미산 고산 싹으로 만드는 설아형 녹차 — 은백색 솜털과 맑은 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20421,7 +20421,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Emei Snow Bud",
-        "A snow-bud green tea from high-mountain buds of Mount Emei, marked by silvery down and clear sweetness.",
+        "A snow-bud green tea from high-mountain buds of Mount Emei — marked by silvery down and clear sweetness.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20437,7 +20437,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "峨眉雪芽",
-        "以峨眉山高山嫩芽制成的雪芽型绿茶，银白茸毛与清甜是其标志。",
+        "以峨眉山高山嫩芽制成的雪芽型绿茶——银白茸毛与清甜是其标志。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20453,7 +20453,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "峨眉雪芽",
-        "以峨眉山高山嫩芽製成的雪芽型綠茶，銀白茸毛與清甜是其標誌。",
+        "以峨眉山高山嫩芽製成的雪芽型綠茶——銀白茸毛與清甜是其標誌。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20485,7 +20485,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "안화송침",
-        "흑차 산지 안화에서 1959년에 창제된 침형 녹차로, 곧은 잎과 진하고 단맛이 특징입니다.",
+        "흑차 산지 안화에서 1959년에 창제된 침형 녹차 — 곧은 잎과 진하고 단맛이 특징입니다.",
         "0%",
         "150ml에 3g",
         "3~4회",
@@ -20501,7 +20501,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Anhua Pine Needle",
-        "A needle-shaped green tea created in 1959 in Anhua, a dark-tea district, marked by straight leaves and a full, sweet taste.",
+        "A needle-shaped green tea created in 1959 in Anhua — a dark-tea district, marked by straight leaves and a full, sweet taste.",
         "0%",
         "3 g to 150 ml",
         "3–4 infusions",
@@ -20517,7 +20517,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安化松针",
-        "1959年在黑茶产区安化创制的针形绿茶，以挺直叶片与浓厚甜味为特征。",
+        "1959年在黑茶产区安化创制的针形绿茶——以挺直叶片与浓厚甜味为特征。",
         "0%",
         "150毫升配3克",
         "3~4泡",
@@ -20533,7 +20533,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安化松針",
-        "1959年在黑茶產區安化創製的針形綠茶，以挺直葉片與濃厚甜味為特徵。",
+        "1959年在黑茶產區安化創製的針形綠茶——以挺直葉片與濃厚甜味為特徵。",
         "0%",
         "150毫升配3公克",
         "3~4泡",
@@ -20566,7 +20566,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "북원 우롱",
-        "복건 건구의 지리표지 우롱으로, 송대 북원 공차의 산지명을 이어받은 차분한 배화 향과 둥근 단맛의 차입니다.",
+        "복건 건구의 지리표지 우롱 — 송대 북원 공차의 산지명을 이어받은 차분한 배화 향과 둥근 단맛의 차입니다.",
         "55%",
         "개완 110ml에 5g",
         "6~8회",
@@ -20582,7 +20582,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Beiyuan Oolong",
-        "A geographical-indication oolong from Jian'ou, Fujian, inheriting the place name of Song Beiyuan tribute tea, with calm roast and rounded sweetness.",
+        "A geographical-indication oolong from Jian'ou, Fujian — inheriting the place name of Song Beiyuan tribute tea, with calm roast and rounded sweetness.",
         "55%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -20598,7 +20598,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "北苑贡茶",
-        "福建建瓯的地理标志乌龙，承袭宋代北苑贡茶的产地名，焙火香沉稳、甜味圆润。",
+        "福建建瓯的地理标志乌龙——承袭宋代北苑贡茶的产地名，焙火香沉稳、甜味圆润。",
         "55%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -20614,7 +20614,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "北苑貢茶",
-        "福建建甌的地理標誌烏龍，承襲宋代北苑貢茶的產地名，焙火香沉穩、甜味圓潤。",
+        "福建建甌的地理標誌烏龍——承襲宋代北苑貢茶的產地名，焙火香沉穩、甜味圓潤。",
         "55%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -20646,7 +20646,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "장태 천축암차",
-        "복건 장태구의 지리표지 우롱으로, 천축암 지명에서 이름이 온 맑은 꽃향부터 덖은 향까지 형이 나뉘는 차입니다.",
+        "복건 장태구의 지리표지 우롱 — 천축암 지명에서 이름이 온 맑은 꽃향부터 덖은 향까지 형이 나뉘는 차입니다.",
         "50%",
         "개완 110ml에 5g",
         "6~8회",
@@ -20662,7 +20662,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Changtai Tianzhuyan Cha",
-        "A geographical-indication oolong from Changtai, Fujian, named after the Tianzhuyan place name, made in forms from clear flowers to toasted depth.",
+        "A geographical-indication oolong from Changtai, Fujian — named after the Tianzhuyan place name, made in forms from clear flowers to toasted depth.",
         "50%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -20678,7 +20678,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "长泰天竺岩茶",
-        "福建长泰区的地理标志乌龙，名称来自天竺岩地名，分清澈花香到烘烤深韵等类型。",
+        "福建长泰区的地理标志乌龙——名称来自天竺岩地名，分清澈花香到烘烤深韵等类型。",
         "50%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -20694,7 +20694,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "長泰天竺岩茶",
-        "福建長泰區的地理標誌烏龍，名稱來自天竺岩地名，分清澈花香到烘烤深韻等類型。",
+        "福建長泰區的地理標誌烏龍——名稱來自天竺岩地名，分清澈花香到烘烤深韻等類型。",
         "50%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -20726,7 +20726,7 @@ window.TEAFaiData = (function () {
       ox: 20,
       ko: [
         "취란",
-        "대만 리산 권역 취란 산지의 청심우롱 고산차로, 맑은 난초 향과 둥근 단맛이 특징입니다.",
+        "대만 리산 권역 취란 산지의 청심우롱 고산차 — 맑은 난초 향과 둥근 단맛이 특징입니다.",
         "20%",
         "개완 110ml에 5g",
         "6~8회",
@@ -20742,7 +20742,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Cuilan Oolong",
-        "A Qingxin high-mountain oolong from Cuilan in Taiwan's greater Lishan region, with clear orchid scent and rounded sweetness.",
+        "A Qingxin high-mountain oolong from Cuilan in Taiwan's greater Lishan region — with clear orchid scent and rounded sweetness.",
         "20%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -20758,7 +20758,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "翠峦乌龙",
-        "台湾大梨山茶区翠峦产地的青心乌龙高山茶，以清澈兰香与圆润甜感为特点。",
+        "台湾大梨山茶区翠峦产地的青心乌龙高山茶——以清澈兰香与圆润甜感为特点。",
         "20%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -20774,7 +20774,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "翠巒烏龍",
-        "台灣大梨山茶區翠巒產地的青心烏龍高山茶，以清澈蘭香與圓潤甜感為特點。",
+        "台灣大梨山茶區翠巒產地的青心烏龍高山茶——以清澈蘭香與圓潤甜感為特點。",
         "20%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -20806,7 +20806,7 @@ window.TEAFaiData = (function () {
       ox: 45,
       ko: [
         "대포 우롱",
-        "광동 매주 대포현의 지리표지 우롱으로, 단단한 바디와 익은 과일 향, 뒤에 남는 단맛이 특징입니다.",
+        "광동 매주 대포현의 지리표지 우롱 — 단단한 바디와 익은 과일 향, 뒤에 남는 단맛이 특징입니다.",
         "45%",
         "개완 110ml에 5g",
         "5~7회",
@@ -20822,7 +20822,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dabu Oolong",
-        "A geographical-indication oolong from Dabu County, Meizhou, Guangdong, with a firm body, ripe-fruit scent and lingering sweetness.",
+        "A geographical-indication oolong from Dabu County, Meizhou — Guangdong, with a firm body, ripe-fruit scent and lingering sweetness.",
         "45%",
         "5 g to 110 ml in a gaiwan",
         "5–7 infusions",
@@ -20838,7 +20838,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "大埔乌龙茶",
-        "广东梅州大埔县的地理标志乌龙，以扎实茶体、熟果香与尾段甜味为特点。",
+        "广东梅州大埔县的地理标志乌龙——以扎实茶体、熟果香与尾段甜味为特点。",
         "45%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -20854,7 +20854,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "大埔烏龍茶",
-        "廣東梅州大埔縣的地理標誌烏龍，以紮實茶體、熟果香與尾段甜味為特點。",
+        "廣東梅州大埔縣的地理標誌烏龍——以紮實茶體、熟果香與尾段甜味為特點。",
         "45%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -20886,7 +20886,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "봉황단총 (백서향)",
-        "봉황단총의 드문 향형으로, 서향꽃을 닮은 달콤한 흰 꽃 향과 맑은 단맛이 특징입니다.",
+        "봉황단총의 드문 향형 — 서향꽃을 닮은 달콤한 흰 꽃 향과 맑은 단맛이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "6~8회",
@@ -20902,7 +20902,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bairuixiang Dancong",
-        "A rare Phoenix dancong aroma type, marked by sweet white-flower scent likened to daphne and clear sweetness.",
+        "A rare Phoenix dancong aroma type — marked by sweet white-flower scent likened to daphne and clear sweetness.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -20918,7 +20918,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "单丛 (白瑞香)",
-        "凤凰单丛中较少见的香型，以近似瑞香花的甜润白花香与干净甜感为特点。",
+        "凤凰单丛中较少见的香型——以近似瑞香花的甜润白花香与干净甜感为特点。",
         "40%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -20934,7 +20934,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "單叢 (白瑞香)",
-        "鳳凰單叢中較少見的香型，以近似瑞香花的甜潤白花香與乾淨甜感為特點。",
+        "鳳凰單叢中較少見的香型——以近似瑞香花的甜潤白花香與乾淨甜感為特點。",
         "40%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -20966,7 +20966,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "혜주 암차",
-        "광동 혜동에서 무이 품종으로 만드는 암차식 우롱으로, 배전향과 단단한 골격이 특징입니다.",
+        "광동 혜동에서 무이 품종으로 만드는 암차식 우롱 — 배전향과 단단한 골격이 특징입니다.",
         "50%",
         "개완 110ml에 5g",
         "6~8회",
@@ -20982,7 +20982,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Huizhou Yan Cha",
-        "A rock-tea-style oolong made from Wuyi cultivars in Huidong, Guangdong, with roast fragrance and a firm frame.",
+        "A rock-tea-style oolong made from Wuyi cultivars in Huidong — Guangdong, with roast fragrance and a firm frame.",
         "50%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -20998,7 +20998,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "惠州岩茶",
-        "广东惠东以武夷品种制作的岩茶式乌龙，以焙火香与扎实骨架为特点。",
+        "广东惠东以武夷品种制作的岩茶式乌龙——以焙火香与扎实骨架为特点。",
         "50%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21014,7 +21014,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "惠州岩茶",
-        "廣東惠東以武夷品種製作的岩茶式烏龍，以焙火香與扎實骨架為特點。",
+        "廣東惠東以武夷品種製作的岩茶式烏龍——以焙火香與扎實骨架為特點。",
         "50%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21046,7 +21046,7 @@ window.TEAFaiData = (function () {
       ox: 30,
       ko: [
         "금관음",
-        "철관음과 황단을 교배한 복건 품종차로, 화사한 꽃향과 황금빛 수색이 특징입니다.",
+        "철관음과 황단을 교배한 복건 품종차 — 화사한 꽃향과 황금빛 수색이 특징입니다.",
         "30%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21062,7 +21062,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jin Guanyin",
-        "A Fujian cultivar tea crossed from Tieguanyin and Huangdan, marked by bright florals and a golden liquor.",
+        "A Fujian cultivar tea crossed from Tieguanyin and Huangdan — marked by bright florals and a golden liquor.",
         "30%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21078,7 +21078,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金观音",
-        "铁观音与黄旦杂交的福建品种茶，以明艳花香与金黄汤色为特点。",
+        "铁观音与黄旦杂交的福建品种茶——以明艳花香与金黄汤色为特点。",
         "30%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21094,7 +21094,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金觀音",
-        "鐵觀音與黃旦雜交的福建品種茶，以明艷花香與金黃湯色為特點。",
+        "鐵觀音與黃旦雜交的福建品種茶——以明艷花香與金黃湯色為特點。",
         "30%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21126,7 +21126,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "용주 우롱",
-        "광서 용주의 금훤으로 만든 현대 지역 우롱으로, 부드러운 꽃향과 둥근 단맛이 특징입니다.",
+        "광서 용주의 금훤으로 만든 현대 지역 우롱 — 부드러운 꽃향과 둥근 단맛이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "5~7회",
@@ -21142,7 +21142,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Longzhou Oolong",
-        "A modern regional oolong made from Jin Xuan in Longzhou, Guangxi, with soft florals and round sweetness.",
+        "A modern regional oolong made from Jin Xuan in Longzhou — Guangxi, with soft florals and round sweetness.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "5–7 infusions",
@@ -21158,7 +21158,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "龙州乌龙茶",
-        "以广西龙州金萱制成的现代地方乌龙，花香柔和，甜味圆润。",
+        "以广西龙州金萱制成的现代地方乌龙——花香柔和，甜味圆润。",
         "40%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -21174,7 +21174,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "龍州烏龍茶",
-        "以廣西龍州金萱製成的現代地方烏龍，花香柔和，甜味圓潤。",
+        "以廣西龍州金萱製成的現代地方烏龍——花香柔和，甜味圓潤。",
         "40%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -21206,7 +21206,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "남정토루",
-        "복건 남정 토루 경관의 공공 브랜드 우롱으로, 중심 품종 단계의 짙은 꽃향이 특징입니다.",
+        "복건 남정 토루 경관의 공공 브랜드 우롱 — 중심 품종 단계의 짙은 꽃향이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "5~7회",
@@ -21222,7 +21222,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Nanjing Tulou",
-        "A public-brand oolong from the tulou landscape of Nanjing, Fujian, centred on the fragrant Dangui cultivar.",
+        "A public-brand oolong from the tulou landscape of Nanjing — Fujian, centred on the fragrant Dangui cultivar.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "5–7 infusions",
@@ -21238,7 +21238,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "南靖土楼茶",
-        "福建南靖土楼景观的公共品牌乌龙，以高香品种丹桂为核心。",
+        "福建南靖土楼景观的公共品牌乌龙——以高香品种丹桂为核心。",
         "40%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -21254,7 +21254,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "南靖土樓茶",
-        "福建南靖土樓景觀的公共品牌烏龍，以高香品種丹桂為核心。",
+        "福建南靖土樓景觀的公共品牌烏龍——以高香品種丹桂為核心。",
         "40%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -21286,7 +21286,7 @@ window.TEAFaiData = (function () {
       ox: 55,
       ko: [
         "무이암차 (석유)",
-        "무이 명총 석유로, 배화의 골격 위에 부드럽고 둥근 질감과 긴 회감이 특징입니다.",
+        "무이 명총 석유 — 배화의 골격 위에 부드럽고 둥근 질감과 긴 회감이 특징입니다.",
         "55%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21302,7 +21302,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shiru (Wuyi Rock Oolong)",
-        "Shi Ru, a Wuyi named bush with a soft, rounded texture and long returning sweetness over a roasted frame.",
+        "Shi Ru, a Wuyi named bush with a soft — rounded texture and long returning sweetness over a roasted frame.",
         "55%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21318,7 +21318,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "石乳",
-        "武夷名丛石乳，焙火骨架之上质感柔滑圆润，回甘悠长。",
+        "武夷名丛石乳——焙火骨架之上质感柔滑圆润，回甘悠长。",
         "55%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21334,7 +21334,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "石乳",
-        "武夷名叢石乳，焙火骨架之上質感柔滑圓潤，回甘悠長。",
+        "武夷名叢石乳——焙火骨架之上質感柔滑圓潤，回甘悠長。",
         "55%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21366,7 +21366,7 @@ window.TEAFaiData = (function () {
       ox: 35,
       ko: [
         "사현홍변",
-        "복건 사현의 역사적 우롱으로, 붉은 잎 테와 꽃·과일·꿀을 닮은 향이 특징입니다.",
+        "복건 사현의 역사적 우롱 — 붉은 잎 테와 꽃·과일·꿀을 닮은 향이 특징입니다.",
         "35%",
         "개완 110ml에 5g",
         "5~7회",
@@ -21382,7 +21382,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Shaxian Hongbian Cha",
-        "A historic oolong from Shaxian, Fujian, known for its red leaf rim and floral, fruity, honeyed aroma.",
+        "A historic oolong from Shaxian, Fujian — known for its red leaf rim and floral, fruity, honeyed aroma.",
         "35%",
         "5 g to 110 ml in a gaiwan",
         "5–7 infusions",
@@ -21398,7 +21398,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "沙县红边茶",
-        "福建沙县的历史乌龙，以红边叶底与花果蜜香为特征。",
+        "福建沙县的历史乌龙——以红边叶底与花果蜜香为特征。",
         "35%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -21414,7 +21414,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "沙縣紅邊茶",
-        "福建沙縣的歷史烏龍，以紅邊葉底與花果蜜香為特徵。",
+        "福建沙縣的歷史烏龍——以紅邊葉底與花果蜜香為特徵。",
         "35%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -21446,7 +21446,7 @@ window.TEAFaiData = (function () {
       ox: 45,
       ko: [
         "등충 우롱",
-        "운남 등충 화산 고원의 우롱으로, 청심우롱의 꽃향에 풍부한 단맛과 바디가 겹칩니다.",
+        "운남 등충 화산 고원의 우롱 — 청심우롱의 꽃향에 풍부한 단맛과 바디가 겹칩니다.",
         "45%",
         "개완 110ml에 5g",
         "5~7회",
@@ -21462,7 +21462,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Tengchong Oolong",
-        "An oolong from the volcanic highland of Tengchong, Yunnan, layering Qingxin florals over rich sweetness and body.",
+        "An oolong from the volcanic highland of Tengchong — Yunnan, layering Qingxin florals over rich sweetness and body.",
         "45%",
         "5 g to 110 ml in a gaiwan",
         "5–7 infusions",
@@ -21478,7 +21478,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "腾冲乌龙茶",
-        "云南腾冲火山高原乌龙，青心乌龙花香叠加丰厚甜味与茶体。",
+        "云南腾冲火山高原乌龙——青心乌龙花香叠加丰厚甜味与茶体。",
         "45%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -21494,7 +21494,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "騰衝烏龍茶",
-        "雲南騰沖火山高原烏龍，青心烏龍花香疊加豐厚甜味與茶體。",
+        "雲南騰沖火山高原烏龍——青心烏龍花香疊加豐厚甜味與茶體。",
         "45%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -21526,7 +21526,7 @@ window.TEAFaiData = (function () {
       ox: 45,
       ko: [
         "서암 우롱",
-        "광동 대포 풍랑진 서암산의 지역 우롱으로, 꽃향과 꿀향, 부드러운 단맛과 회감이 특징입니다.",
+        "광동 대포 풍랑진 서암산의 지역 우롱 — 꽃향과 꿀향, 부드러운 단맛과 회감이 특징입니다.",
         "45%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21542,7 +21542,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xiyan Oolong",
-        "A regional oolong from Mount Xiyan, Fenglang, Dabu, Guangdong, marked by floral-honey aroma, mellow sweetness and returning sweetness.",
+        "A regional oolong from Mount Xiyan, Fenglang, Dabu, Guangdong — marked by floral-honey aroma, mellow sweetness and returning sweetness.",
         "45%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21558,7 +21558,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "西岩乌龙茶",
-        "产于广东大埔枫朗西岩山的地方乌龙，以花蜜香、甘润滋味与回甘为特点。",
+        "产于广东大埔枫朗西岩山的地方乌龙——以花蜜香、甘润滋味与回甘为特点。",
         "45%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21574,7 +21574,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "西岩烏龍茶",
-        "產於廣東大埔楓朗西岩山的地方烏龍，以花蜜香、甘潤滋味與回甘為特點。",
+        "產於廣東大埔楓朗西岩山的地方烏龍——以花蜜香、甘潤滋味與回甘為特點。",
         "45%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21606,7 +21606,7 @@ window.TEAFaiData = (function () {
       ox: 50,
       ko: [
         "연평 우롱",
-        "복건 남평 연평의 우롱으로, 공차 전통의 이름을 잇고 두텁고 단맛과 내포성이 특징입니다.",
+        "복건 남평 연평의 우롱 — 공차 전통의 이름을 잇고 두텁고 단맛과 내포성이 특징입니다.",
         "50%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21622,7 +21622,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yanping Oolong",
-        "An oolong from Yanping, Nanping, Fujian, carrying the tribute-tea name, with rich sweetness and endurance over infusions.",
+        "An oolong from Yanping, Nanping, Fujian — carrying the tribute-tea name, with rich sweetness and endurance over infusions.",
         "50%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21638,7 +21638,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "延平贡茶",
-        "福建南平延平的乌龙，承袭贡茶之名，以醇厚甘甜与耐泡为特点。",
+        "福建南平延平的乌龙——承袭贡茶之名，以醇厚甘甜与耐泡为特点。",
         "50%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21654,7 +21654,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "延平貢茶",
-        "福建南平延平的烏龍，承襲貢茶之名，以醇厚甘甜與耐泡為特點。",
+        "福建南平延平的烏龍——承襲貢茶之名，以醇厚甘甜與耐泡為特點。",
         "50%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21686,7 +21686,7 @@ window.TEAFaiData = (function () {
       ox: 35,
       ko: [
         "단총 (옥란향)",
-        "목련꽃을 닮은 맑은 꽃향의 봉황단총 향형으로, 꿀 같은 단맛과 긴 여운이 특징입니다.",
+        "목련꽃을 닮은 맑은 꽃향의 봉황단총 향형 — 꿀 같은 단맛과 긴 여운이 특징입니다.",
         "35%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21702,7 +21702,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yulanxiang Dancong",
-        "A Fenghuang Dancong fragrance type with clear magnolia-like floral scent, honeyed sweetness and a long finish.",
+        "A Fenghuang Dancong fragrance type with clear magnolia-like floral scent — honeyed sweetness and a long finish.",
         "35%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21718,7 +21718,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "玉兰香单丛",
-        "带清澈玉兰般花香的凤凰单丛香型，以蜜甜与长余韵为特点。",
+        "带清澈玉兰般花香的凤凰单丛香型——以蜜甜与长余韵为特点。",
         "35%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21734,7 +21734,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "玉蘭香單叢",
-        "帶清澈玉蘭般花香的鳳凰單叢香型，以蜜甜與長餘韻為特點。",
+        "帶清澈玉蘭般花香的鳳凰單叢香型——以蜜甜與長餘韻為特點。",
         "35%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21766,7 +21766,7 @@ window.TEAFaiData = (function () {
       ox: 25,
       ko: [
         "영복 우롱",
-        "복건 장평 영복의 높은 산지에서 대만 고산차 방식으로 만드는 맑은 꽃향 우롱입니다.",
+        "복건 장평 영복의 높은 산지에서 대만 고산차 방식으로 만드는 우롱 — 맑은 꽃향이 특징입니다.",
         "25%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21782,7 +21782,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yongfu Oolong",
-        "A clear, floral oolong made in the Taiwan high-mountain style in the high gardens of Yongfu, Zhangping, Fujian.",
+        "A clear, floral oolong made in the Taiwan high-mountain style in the high gardens of Yongfu — Zhangping, Fujian.",
         "25%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21798,7 +21798,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "永福高山茶",
-        "在福建漳平永福高地以台湾高山茶方式制成的清澈花香乌龙。",
+        "清澈花香乌龙——在福建漳平永福高地以台湾高山茶方式制成。",
         "25%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21814,7 +21814,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "永福高山茶",
-        "在福建漳平永福高地以台灣高山茶方式製成的清澈花香烏龍。",
+        "清澈花香烏龍——在福建漳平永福高地以臺灣高山茶方式製成。",
         "25%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21846,7 +21846,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "조안팔선",
-        "조안에서 육성된 팔선 품종으로 만드는 민남 우롱으로, 높고 맑은 품종향과 빠른 회감이 특징입니다.",
+        "조안에서 육성된 팔선 품종으로 만드는 민남 우롱 — 높고 맑은 품종향과 빠른 회감이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21862,7 +21862,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhao'an Baxian",
-        "A Minnan oolong from the Baxian cultivar bred in Zhao'an, marked by high, clear cultivar aroma and quick returning sweetness.",
+        "A Minnan oolong from the Baxian cultivar bred in Zhao'an — marked by high, clear cultivar aroma and quick returning sweetness.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21878,7 +21878,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "诏安八仙",
-        "以诏安选育的八仙品种制成的闽南乌龙，品种香高而清，回甘快。",
+        "以诏安选育的八仙品种制成的闽南乌龙——品种香高而清，回甘快。",
         "40%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21894,7 +21894,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "詔安八仙",
-        "以詔安選育的八仙品種製成的閩南烏龍，品種香高而清，回甘快。",
+        "以詔安選育的八仙品種製成的閩南烏龍——品種香高而清，回甘快。",
         "40%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -21926,7 +21926,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "정택 우롱",
-        "복건 선유에서 정씨 가문의 이름으로 전해지는 지역 우롱으로, 맑은 수색과 은은히 퍼지는 향이 특징입니다.",
+        "복건 선유에서 정씨 가문의 이름으로 전해지는 지역 우롱 — 맑은 수색과 은은히 퍼지는 향이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "6~8회",
@@ -21942,7 +21942,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhengzhai Tea",
-        "A regional oolong from Xianyou, Fujian, handed down under the Zheng clan's name, marked by clear liquor and gently spreading aroma.",
+        "A regional oolong from Xianyou, Fujian — handed down under the Zheng clan's name, marked by clear liquor and gently spreading aroma.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -21958,7 +21958,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "郑宅茶",
-        "出自福建仙游、以郑氏之名流传的地方乌龙，汤色清澈，香气缓缓扩散。",
+        "出自福建仙游、以郑氏之名流传的地方乌龙——汤色清澈，香气缓缓扩散。",
         "40%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -21974,7 +21974,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "鄭宅茶",
-        "出自福建仙遊、以鄭氏之名流傳的地方烏龍，湯色清澈，香氣緩緩擴散。",
+        "出自福建仙遊、以鄭氏之名流傳的地方烏龍——湯色清澈，香氣緩緩擴散。",
         "40%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -22006,7 +22006,7 @@ window.TEAFaiData = (function () {
       ox: 35,
       ko: [
         "장주유향",
-        "장주다창의 배합·정제로 완성되는 전통 민남 우롱으로, 덖음향 아래 꽃향이 길게 이어집니다.",
+        "장주다창의 배합·정제로 완성되는 전통 민남 우롱 — 덖음향 아래 꽃향이 길게 이어집니다.",
         "35%",
         "개완 110ml에 5g",
         "6~8회",
@@ -22022,7 +22022,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhangzhou Liuxiang",
-        "A traditional Minnan oolong completed by blending and refining at the Zhangzhou Tea Factory, with floral scent flowing long beneath the roast.",
+        "A traditional Minnan oolong completed by blending and refining at the Zhangzhou Tea Factory — with floral scent flowing long beneath the roast.",
         "35%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -22038,7 +22038,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "漳州流香",
-        "由漳州茶厂拼配精制完成的传统闽南乌龙，焙火香下花香绵长。",
+        "由漳州茶厂拼配精制完成的传统闽南乌龙——焙火香下花香绵长。",
         "35%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -22054,7 +22054,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "漳州流香",
-        "由漳州茶廠拼配精製完成的傳統閩南烏龍，焙火香下花香綿長。",
+        "由漳州茶廠拼配精製完成的傳統閩南烏龍——焙火香下花香綿長。",
         "35%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -22086,7 +22086,7 @@ window.TEAFaiData = (function () {
       ox: 45,
       ko: [
         "장주색종",
-        "여러 품종을 배합해 균형과 재현성을 추구하는 민남 우롱입니다. 꽃향과 덖음향 위에 둥근 단맛이 겹칩니다.",
+        "여러 품종을 배합해 균형과 재현성을 추구하는 민남 우롱 — 꽃향과 덖음향 위에 둥근 단맛이 겹칩니다.",
         "45%",
         "개완 110ml에 5g",
         "6~8회",
@@ -22102,7 +22102,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhangzhou Sezhong",
-        "A southern Fujian oolong blended from several cultivars for balance and consistency, with flowers and roast over round sweetness.",
+        "A southern Fujian oolong blended from several cultivars for balance and consistency — with flowers and roast over round sweetness.",
         "45%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -22118,7 +22118,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "漳州色种",
-        "以多个品种拼配、追求均衡与稳定性的闽南乌龙，花香与焙火香叠于圆润甜味之上。",
+        "以多个品种拼配、追求均衡与稳定性的闽南乌龙——花香与焙火香叠于圆润甜味之上。",
         "45%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -22134,7 +22134,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "漳州色種",
-        "以多個品種拼配、追求均衡與穩定性的閩南烏龍，花香與焙火香疊於圓潤甜味之上。",
+        "以多個品種拼配、追求均衡與穩定性的閩南烏龍——花香與焙火香疊於圓潤甜味之上。",
         "45%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -22166,7 +22166,7 @@ window.TEAFaiData = (function () {
       ox: 30,
       ko: [
         "장주일지춘",
-        "장주다창의 배합으로 완성되는 민남 우롱으로, 맑은 꽃향과 봄차다운 신선함이 특징입니다.",
+        "장주다창의 배합으로 완성되는 민남 우롱 — 맑은 꽃향과 봄차다운 신선함이 특징입니다.",
         "30%",
         "개완 110ml에 5g",
         "6~8회",
@@ -22182,7 +22182,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhangzhou Yizhichun",
-        "A Minnan oolong completed by blending at the Zhangzhou Tea Factory, marked by clear floral scent and spring-tea freshness.",
+        "A Minnan oolong completed by blending at the Zhangzhou Tea Factory — marked by clear floral scent and spring-tea freshness.",
         "30%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -22198,7 +22198,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "漳州一枝春",
-        "由漳州茶厂拼配完成的闽南乌龙，花香清澈，带春茶新鲜感。",
+        "由漳州茶厂拼配完成的闽南乌龙——花香清澈，带春茶新鲜感。",
         "30%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -22214,7 +22214,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "漳州一枝春",
-        "由漳州茶廠拼配完成的閩南烏龍，花香清澈，帶春茶新鮮感。",
+        "由漳州茶廠拼配完成的閩南烏龍——花香清澈，帶春茶新鮮感。",
         "30%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -22246,7 +22246,7 @@ window.TEAFaiData = (function () {
       ox: 40,
       ko: [
         "애각 우롱",
-        "낮게 자라는 복건 민북의 오랜 품종으로 만드는 우롱으로, 꽃과일 향과 두터운 단맛이 특징입니다.",
+        "낮게 자라는 복건 민북의 오랜 품종으로 만드는 우롱 — 꽃과일 향과 두터운 단맛이 특징입니다.",
         "40%",
         "개완 110ml에 5g",
         "6~8회",
@@ -22262,7 +22262,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Aijiao Oolong",
-        "An oolong from an old, low-growing northern Fujian cultivar, marked by floral-fruit aroma and thick sweetness.",
+        "An oolong from an old, low-growing northern Fujian cultivar — marked by floral-fruit aroma and thick sweetness.",
         "40%",
         "5 g to 110 ml in a gaiwan",
         "6–8 infusions",
@@ -22278,7 +22278,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "矮脚乌龙",
-        "以低矮生长的闽北古老品种制成的乌龙，花果香与厚重甜味为其特征。",
+        "以低矮生长的闽北古老品种制成的乌龙——花果香与厚重甜味为其特征。",
         "40%",
         "盖碗110毫升配5克",
         "6~8泡",
@@ -22294,7 +22294,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "矮腳烏龍",
-        "以低矮生長的閩北古老品種製成的烏龍，花果香與厚重甜味為其特徵。",
+        "以低矮生長的閩北古老品種製成的烏龍——花果香與厚重甜味為其特徵。",
         "40%",
         "蓋碗110毫升配5公克",
         "6~8泡",
@@ -22326,7 +22326,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "백마준홍",
-        "해남 백마령의 열대 산지 홍차로, 화과향과 또렷한 단맛, 붉고 밝은 수색이 특징입니다.",
+        "해남 백마령의 열대 산지 홍차 — 화과향과 또렷한 단맛, 붉고 밝은 수색이 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -22358,7 +22358,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白马骏红",
-        "海南白马岭热带山地红茶，具花果香与清晰甜味，汤色红亮。",
+        "海南白马岭热带山地红茶——具花果香与清晰甜味，汤色红亮。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -22374,7 +22374,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白馬駿紅",
-        "海南白馬嶺熱帶山地紅茶，具花果香與清晰甜味，湯色紅亮。",
+        "海南白馬嶺熱帶山地紅茶——具花果香與清晰甜味，湯色紅亮。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -22406,7 +22406,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "적감소종",
-        "무이산 동목의 무훈연 소종홍차로, 꿀과 용안 같은 단향과 주홍빛 수색이 특징입니다.",
+        "무이산 동목의 무훈연 소종홍차 — 꿀과 용안 같은 단향과 주홍빛 수색이 특징입니다.",
         "100%",
         "개완 110ml에 5g",
         "5~7회",
@@ -22438,7 +22438,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "赤甘小种",
-        "武夷山桐木的无烟小种红茶，具蜜香与桂圆般的甜香，汤色橙红。",
+        "武夷山桐木的无烟小种红茶——具蜜香与桂圆般的甜香，汤色橙红。",
         "100%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -22454,7 +22454,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "赤甘小種",
-        "武夷山桐木的無煙小種紅茶，具蜜香與桂圓般的甜香，湯色橙紅。",
+        "武夷山桐木的無煙小種紅茶——具蜜香與桂圓般的甜香，湯色橙紅。",
         "100%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -22486,7 +22486,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "고저홍",
-        "고저자순의 산지 고저산에서 만드는 홍차로, 꿀 단맛과 맑은 꽃향, 가벼운 바디가 특징입니다.",
+        "고저자순의 산지 고저산에서 만드는 홍차 — 꿀 단맛과 맑은 꽃향, 가벼운 바디가 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -22518,7 +22518,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "顾渚红",
-        "顾渚紫笋产地顾渚山制作的红茶，具蜜甜与清透花香，汤体轻盈。",
+        "顾渚紫笋产地顾渚山制作的红茶——具蜜甜与清透花香，汤体轻盈。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -22534,7 +22534,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "顧渚紅",
-        "顧渚紫笋產地顧渚山製作的紅茶，具蜜甜與清透花香，湯體輕盈。",
+        "顧渚紫笋產地顧渚山製作的紅茶——具蜜甜與清透花香，湯體輕盈。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -22566,7 +22566,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "하홍공부",
-        "강서 연산 하구의 역사적 공부홍차로, 맑은 화과향과 달고 부드러운 탕이 특징입니다.",
+        "강서 연산 하구의 역사적 공부홍차 — 맑은 화과향과 달고 부드러운 탕이 특징입니다.",
         "100%",
         "개완 110ml에 5g",
         "5~7회",
@@ -22598,7 +22598,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "河红茶",
-        "江西铅山河口的历史工夫红茶，具清透花果香与甜润茶汤。",
+        "江西铅山河口的历史工夫红茶——具清透花果香与甜润茶汤。",
         "100%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -22614,7 +22614,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "河紅茶",
-        "江西鉛山河口的歷史工夫紅茶，具清透花果香與甜潤茶湯。",
+        "江西鉛山河口的歷史工夫紅茶——具清透花果香與甜潤茶湯。",
         "100%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -22646,7 +22646,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "이천홍",
-        "호북 이천 고산 산지의 공부홍차로, 꽃향과 꿀의 단향에 식으면 탁해지는 냉후혼이 겹칩니다.",
+        "호북 이천 고산 산지의 공부홍차 — 꽃향과 꿀의 단향에 식으면 탁해지는 냉후혼이 겹칩니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -22678,7 +22678,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "利川红",
-        "湖北利川高山产区的工夫红茶，花蜜香之上叠着放凉变浑的冷后浑。",
+        "湖北利川高山产区的工夫红茶——花蜜香之上叠着放凉变浑的冷后浑。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -22694,7 +22694,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "利川紅",
-        "湖北利川高山產區的工夫紅茶，花蜜香之上疊著放涼變渾的冷後渾。",
+        "湖北利川高山產區的工夫紅茶——花蜜香之上疊著放涼變渾的冷後渾。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -22726,7 +22726,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "목자아파",
-        "광서 귀항 목자의 민간 홍차로, 진한 화과향과 부드러운 단맛이 특징입니다.",
+        "광서 귀항 목자의 민간 홍차 — 진한 화과향과 부드러운 단맛이 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -22758,7 +22758,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "木梓阿婆茶",
-        "广西贵港木梓的民间红茶，花果香浓郁、甜味柔和是其特点。",
+        "广西贵港木梓的民间红茶——花果香浓郁、甜味柔和是其特点。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -22774,7 +22774,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "木梓阿婆茶",
-        "廣西貴港木梓的民間紅茶，花果香濃郁、甜味柔和是其特點。",
+        "廣西貴港木梓的民間紅茶——花果香濃郁、甜味柔和是其特點。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -22806,7 +22806,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "녕홍공부",
-        "강서 수수의 역사적 공부홍차로, 가느다란 조형과 맑은 단향, 붉고 밝은 탕색이 특징입니다.",
+        "강서 수수의 역사적 공부홍차 — 가느다란 조형과 맑은 단향, 붉고 밝은 탕색이 특징입니다.",
         "100%",
         "개완 110ml에 5g",
         "5~7회",
@@ -22838,7 +22838,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "宁红工夫",
-        "江西修水的历史工夫红茶，条索细紧、甜香清澈、汤色红亮是其特点。",
+        "江西修水的历史工夫红茶——条索细紧、甜香清澈、汤色红亮是其特点。",
         "100%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -22854,7 +22854,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "寧紅工夫",
-        "江西修水的歷史工夫紅茶，條索細緊、甜香清澈、湯色紅亮是其特點。",
+        "江西修水的歷史工夫紅茶——條索細緊、甜香清澈、湯色紅亮是其特點。",
         "100%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -22886,7 +22886,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "사현공부",
-        "복건 사현의 소엽종 공부홍차로, 맑은 화과향과 꿀 같은 단맛, 금빛 테의 붉은 탕색이 특징입니다.",
+        "복건 사현의 소엽종 공부홍차 — 맑은 화과향과 꿀 같은 단맛, 금빛 테의 붉은 탕색이 특징입니다.",
         "100%",
         "개완 110ml에 5g",
         "5~7회",
@@ -22918,7 +22918,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "沙县工夫茶",
-        "福建沙县的小叶种工夫红茶，清澈花果香、蜜甜与金边红汤是其特点。",
+        "福建沙县的小叶种工夫红茶——清澈花果香、蜜甜与金边红汤是其特点。",
         "100%",
         "盖碗110毫升配5克",
         "5~7泡",
@@ -22934,7 +22934,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "沙縣工夫茶",
-        "福建沙縣的小葉種工夫紅茶，清澈花果香、蜜甜與金邊紅湯是其特點。",
+        "福建沙縣的小葉種工夫紅茶——清澈花果香、蜜甜與金邊紅湯是其特點。",
         "100%",
         "蓋碗110毫升配5公克",
         "5~7泡",
@@ -22966,7 +22966,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "태평괴홍",
-        "태평후괴의 산지 황산에서 시다차 잎으로 만드는 홍차로, 화밀향과 두터운 단맛이 특징입니다.",
+        "태평후괴의 산지 황산에서 시다차 잎으로 만드는 홍차 — 화밀향과 두터운 단맛이 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -22998,7 +22998,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "太平魁红",
-        "在太平猴魁产地黄山以柿大茶叶制成的红茶，花蜜香与醇厚甜味是其特点。",
+        "在太平猴魁产地黄山以柿大茶叶制成的红茶——花蜜香与醇厚甜味是其特点。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -23014,7 +23014,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "太平魁紅",
-        "在太平猴魁產地黃山以柿大茶葉製成的紅茶，花蜜香與醇厚甜味是其特點。",
+        "在太平猴魁產地黃山以柿大茶葉製成的紅茶——花蜜香與醇厚甜味是其特點。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -23046,7 +23046,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "기운",
-        "기문계 씨앗에서 대만이 길러낸 소엽종 홍차 품종으로, 화과향과 주홍빛 수색이 특징입니다.",
+        "기문계 씨앗에서 대만이 길러낸 소엽종 홍차 품종 — 화과향과 주홍빛 수색이 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -23062,7 +23062,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Qiyun (TTES No.23)",
-        "A small-leaf black tea cultivar raised in Taiwan from Qimen seed, with floral-fruit aroma and bright orange-red liquor.",
+        "A small-leaf black tea cultivar raised in Taiwan from Qimen seed — with floral-fruit aroma and bright orange-red liquor.",
         "100%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -23078,7 +23078,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "祁韵（台茶23号）",
-        "由祁门系种子在台湾培育的小叶种红茶品种，花果香与橙红汤色为其特点。",
+        "由祁门系种子在台湾培育的小叶种红茶品种——花果香与橙红汤色为其特点。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -23094,7 +23094,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "祁韻（臺茶23號）",
-        "由祁門系種子在臺灣培育的小葉種紅茶品種，花果香與橙紅湯色為其特點。",
+        "由祁門系種子在臺灣培育的小葉種紅茶品種——花果香與橙紅湯色為其特點。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -23126,7 +23126,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "신양홍",
-        "녹차 모첨의 산지 신양에서 만드는 홍차로, 맑은 화향과 부드러운 단맛이 특징입니다.",
+        "녹차 모첨의 산지 신양에서 만드는 홍차 — 맑은 화향과 부드러운 단맛이 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -23142,7 +23142,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Xinyang Hong",
-        "Black tea from Xinyang, home of Maojian green tea, with clear floral aroma and smooth sweetness.",
+        "Black tea from Xinyang, home of Maojian green tea — with clear floral aroma and smooth sweetness.",
         "100%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -23158,7 +23158,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "信阳红",
-        "毛尖绿茶产地信阳出产的红茶，清澈花香与柔和甜味为其特点。",
+        "毛尖绿茶产地信阳出产的红茶——清澈花香与柔和甜味为其特点。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -23174,7 +23174,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "信陽紅",
-        "毛尖綠茶產地信陽出產的紅茶，清澈花香與柔和甜味為其特點。",
+        "毛尖綠茶產地信陽出產的紅茶——清澈花香與柔和甜味為其特點。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -23206,7 +23206,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "영홍 1호",
-        "광동 영덕의 아삼계 대엽종 품종 홍차로, 진한 탕에 꽃향이 겹치는 힘 있는 차입니다.",
+        "광동 영덕의 아삼계 대엽종 품종 홍차 — 진한 탕에 꽃향이 겹치는 힘 있는 차입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -23222,7 +23222,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yinghong No.1",
-        "A black tea cultivar of Assam lineage from Yingde, Guangdong, a firm full cup with a floral lift.",
+        "A black tea cultivar of Assam lineage from Yingde — Guangdong, a firm full cup with a floral lift.",
         "100%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -23238,7 +23238,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "英红1号",
-        "广东英德的阿萨姆系大叶种品种红茶，茶汤浓厚，花香叠加其中。",
+        "广东英德的阿萨姆系大叶种品种红茶——茶汤浓厚，花香叠加其中。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -23254,7 +23254,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "英紅1號",
-        "廣東英德的阿薩姆系大葉種品種紅茶，茶湯濃厚，花香疊加其中。",
+        "廣東英德的阿薩姆系大葉種品種紅茶——茶湯濃厚，花香疊加其中。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -23286,7 +23286,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "영홍 9호",
-        "영덕 홍차의 얼굴인 대엽종 품종으로, 금빛 싹과 꿀·고구마 같은 단향이 특징입니다.",
+        "영덕 홍차의 얼굴인 대엽종 품종 — 금빛 싹과 꿀·고구마 같은 단향이 특징입니다.",
         "100%",
         "200ml에 3g",
         "2~3회",
@@ -23302,7 +23302,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Yinghong No.9",
-        "The signature large-leaf cultivar of Yingde black tea, with golden buds and honeyed sweetness.",
+        "The signature large-leaf cultivar of Yingde black tea — with golden buds and honeyed sweetness.",
         "100%",
         "3 g to 200 ml",
         "2–3 infusions",
@@ -23318,7 +23318,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "英红9号",
-        "英德红茶的代表大叶种品种，金芽与蜂蜜、红薯般甜香为其特点。",
+        "英德红茶的代表大叶种品种——金芽与蜂蜜、红薯般甜香为其特点。",
         "100%",
         "200毫升配3克",
         "2~3泡",
@@ -23334,7 +23334,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "英紅9號",
-        "英德紅茶的代表大葉種品種，金芽與蜂蜜、地瓜般甜香為其特點。",
+        "英德紅茶的代表大葉種品種——金芽與蜂蜜、地瓜般甜香為其特點。",
         "100%",
         "200毫升配3公克",
         "2~3泡",
@@ -23367,7 +23367,7 @@ window.TEAFaiData = (function () {
       ox: 5,
       ko: [
         "백첨",
-        "운남 경곡대백차의 굵은 단일 싹으로 만든 백차로, 흰 솜털의 뾰족한 끝과 맑은 단맛이 특징입니다.",
+        "운남 경곡대백차의 굵은 단일 싹으로 만든 백차 — 흰 솜털의 뾰족한 끝과 맑은 단맛이 특징입니다.",
         "5%",
         "200ml에 3g",
         "3~4회",
@@ -23383,7 +23383,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Baijian White Tea",
-        "A white tea from the large single buds of Yunnan Jinggu Dabai, marked by pointed white-downed tips and clear sweetness.",
+        "A white tea from the large single buds of Yunnan Jinggu Dabai — marked by pointed white-downed tips and clear sweetness.",
         "5%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -23399,7 +23399,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白尖",
-        "用云南景谷大白茶粗壮单芽制成的白茶，以覆毫的白色尖端与清澈甜味为特征。",
+        "用云南景谷大白茶粗壮单芽制成的白茶——以覆毫的白色尖端与清澈甜味为特征。",
         "5%",
         "200毫升水配3克",
         "3~4泡",
@@ -23415,7 +23415,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白尖",
-        "用雲南景谷大白茶粗壯單芽製成的白茶，以覆毫的白色尖端與清澈甜味為特徵。",
+        "用雲南景谷大白茶粗壯單芽製成的白茶——以覆毫的白色尖端與清澈甜味為特徵。",
         "5%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23447,7 +23447,7 @@ window.TEAFaiData = (function () {
       ox: 15,
       ko: [
         "대엽청",
-        "광동의 큰 잎을 민황한 황대차로, 노란 수색에 익힌 곡물 같은 구수함과 부드러운 단맛이 납니다.",
+        "광동의 큰 잎을 민황한 황대차 — 노란 수색에 익힌 곡물 같은 구수함과 부드러운 단맛이 납니다.",
         "15%",
         "200ml에 3g",
         "3~4회",
@@ -23463,7 +23463,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dayeqing Yellow Tea",
-        "A Guangdong large-leaf yellow tea, yellowed to a golden liquor with cooked-grain toastiness and soft sweetness.",
+        "A Guangdong large-leaf yellow tea — yellowed to a golden liquor with cooked-grain toastiness and soft sweetness.",
         "15%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -23479,7 +23479,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "大叶青",
-        "广东大叶经闷黄的黄大茶，汤黄，带熟谷物炒香与柔和甜味。",
+        "广东大叶经闷黄的黄大茶——汤黄，带熟谷物炒香与柔和甜味。",
         "15%",
         "200毫升水配3克",
         "3~4泡",
@@ -23495,7 +23495,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "大葉青",
-        "廣東大葉經悶黃的黃大茶，湯黃，帶熟穀物炒香與柔和甜味。",
+        "廣東大葉經悶黃的黃大茶——湯黃，帶熟穀物炒香與柔和甜味。",
         "15%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23527,7 +23527,7 @@ window.TEAFaiData = (function () {
       ox: 15,
       ko: [
         "조경 황차",
-        "광동성 조경의 따뜻하고 습한 산기슭에서 난 잎을 민황한 황차로, 노란 수색에 부드러운 단맛과 익힌 곡물 같은 구수함이 납니다.",
+        "광동성 조경의 따뜻하고 습한 산기슭에서 난 잎을 민황한 황차 — 노란 수색에 부드러운 단맛과 익힌 곡물 같은 구수함이 납니다.",
         "15%",
         "200ml에 3g",
         "3~4회",
@@ -23543,7 +23543,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhaoqing Yellow Tea",
-        "A yellow tea from the warm, humid foothills of Zhaoqing in Guangdong, yellowed by menhuang to a golden liquor with soft sweetness and cooked-grain warmth.",
+        "A yellow tea from the warm, humid foothills of Zhaoqing in Guangdong — yellowed by menhuang to a golden liquor with soft sweetness and cooked-grain warmth.",
         "15%",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -23559,7 +23559,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "肇庆黄茶",
-        "广东肇庆温暖湿润山麓所产、经闷黄制成的黄茶，汤色金黄，甜味柔和，带熟谷物香。",
+        "广东肇庆温暖湿润山麓所产、经闷黄制成的黄茶——汤色金黄，甜味柔和，带熟谷物香。",
         "15%",
         "200毫升水配3克",
         "3~4泡",
@@ -23575,7 +23575,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "肇慶黃茶",
-        "廣東肇慶溫暖濕潤山麓所產、經悶黃製成的黃茶，湯色金黃，甜味柔和，帶熟穀物香。",
+        "廣東肇慶溫暖濕潤山麓所產、經悶黃製成的黃茶——湯色金黃，甜味柔和，帶熟穀物香。",
         "15%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23607,7 +23607,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "해마궁",
-        "귀주 대방 해마궁의 황차입니다. 민황을 거친 어린잎에서 맑은 꽃향과 둥근 단맛이 피어납니다.",
+        "귀주 대방 해마궁의 황차 — 민황을 거친 어린잎에서 맑은 꽃향과 둥근 단맛이 피어납니다.",
         "10%",
         "200ml에 3g",
         "3~4회",
@@ -23639,7 +23639,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "海马宫茶",
-        "贵州大方海马宫的黄茶，嫩叶经闷黄，花香清新，甜味圆润。",
+        "贵州大方海马宫的黄茶——嫩叶经闷黄，花香清新，甜味圆润。",
         "10%",
         "200毫升水配3克",
         "3~4泡",
@@ -23655,7 +23655,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "海馬宮茶",
-        "貴州大方海馬宮的黃茶，嫩葉經悶黃，花香清新，甜味圓潤。",
+        "貴州大方海馬宮的黃茶——嫩葉經悶黃，花香清新，甜味圓潤。",
         "10%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23687,7 +23687,7 @@ window.TEAFaiData = (function () {
       ox: 15,
       ko: [
         "평강 연차",
-        "호남 평강의 훈연 황차입니다. 민황의 둥근 단맛 위에 소나무 연기 향이 겹칩니다.",
+        "호남 평강의 훈연 황차 — 민황의 둥근 단맛 위에 소나무 연기 향이 겹칩니다.",
         "15%",
         "200ml에 3g",
         "3~4회",
@@ -23719,7 +23719,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "平江烟茶",
-        "湖南平江的烟熏黄茶，闷黄的圆润甜味上叠加松烟香。",
+        "湖南平江的烟熏黄茶——闷黄的圆润甜味上叠加松烟香。",
         "15%",
         "200毫升水配3克",
         "3~4泡",
@@ -23735,7 +23735,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "平江煙茶",
-        "湖南平江的煙燻黃茶，悶黃的圓潤甜味上疊加松煙香。",
+        "湖南平江的煙燻黃茶——悶黃的圓潤甜味上疊加松煙香。",
         "15%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23767,7 +23767,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "악양황아",
-        "동정호 곁 악양의 황아차입니다. 어린 싹을 민황해 밝은 노란 수색과 맑은 단맛을 냅니다.",
+        "동정호 곁 악양의 황아차 — 어린 싹을 민황해 밝은 노란 수색과 맑은 단맛을 냅니다.",
         "10%",
         "200ml에 3g",
         "3~4회",
@@ -23799,7 +23799,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "岳阳黄芽",
-        "洞庭湖畔岳阳的黄芽茶，嫩芽闷黄，汤色明黄，甜味清爽。",
+        "洞庭湖畔岳阳的黄芽茶——嫩芽闷黄，汤色明黄，甜味清爽。",
         "10%",
         "200毫升水配3克",
         "3~4泡",
@@ -23815,7 +23815,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "岳陽黃芽",
-        "洞庭湖畔岳陽的黃芽茶，嫩芽悶黃，湯色明黃，甜味清爽。",
+        "洞庭湖畔岳陽的黃芽茶——嫩芽悶黃，湯色明黃，甜味清爽。",
         "10%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23847,7 +23847,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "아미황아",
-        "사천 아미산의 황아차입니다. 구름 많은 고산의 싹을 민황해 맑고 부드러운 단맛을 냅니다.",
+        "사천 아미산의 황아차 — 구름 많은 고산의 싹을 민황해 맑고 부드러운 단맛을 냅니다.",
         "10%",
         "200ml에 3g",
         "3~4회",
@@ -23879,7 +23879,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "峨眉黄芽",
-        "四川峨眉山的黄芽茶，云雾高山的芽经闷黄，甜味清润柔和。",
+        "四川峨眉山的黄芽茶——云雾高山的芽经闷黄，甜味清润柔和。",
         "10%",
         "200毫升水配3克",
         "3~4泡",
@@ -23895,7 +23895,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "峨眉黃芽",
-        "四川峨眉山的黃芽茶，雲霧高山的芽經悶黃，甜味清潤柔和。",
+        "四川峨眉山的黃芽茶——雲霧高山的芽經悶黃，甜味清潤柔和。",
         "10%",
         "200毫升水配3公克",
         "3~4泡",
@@ -23927,7 +23927,7 @@ window.TEAFaiData = (function () {
       ox: 10,
       ko: [
         "중황 1호",
-        "잎 자체가 노란 황엽 품종 중황 1호로 만든 황차입니다. 단맛이 많고 떫음이 적은 것이 특징입니다.",
+        "잎 자체가 노란 황엽 품종 중황 1호로 만든 황차 — 단맛이 많고 떫음이 적은 것이 특징입니다.",
         "10%",
         "200ml에 3g",
         "3~4회",
@@ -23959,7 +23959,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "中黄一号",
-        "以叶片本身发黄的黄叶品种中黄一号制成的黄茶，甜味足、涩感弱。",
+        "以叶片本身发黄的黄叶品种中黄一号制成的黄茶——甜味足、涩感弱。",
         "10%",
         "200毫升水配3克",
         "3~4泡",
@@ -23975,7 +23975,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "中黃一號",
-        "以葉片本身發黃的黃葉品種中黃一號製成的黃茶，甜味足、澀感弱。",
+        "以葉片本身發黃的黃葉品種中黃一號製成的黃茶——甜味足、澀感弱。",
         "10%",
         "200毫升水配3公克",
         "3~4泡",
@@ -24007,7 +24007,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "호북청전",
-        "호북에서 노청차를 벽돌 모양으로 굳힌 청전차로, 구수한 향과 무거운 바디, 은은한 단맛이 특징입니다.",
+        "호북에서 노청차를 벽돌 모양으로 굳힌 청전차 — 구수한 향과 무거운 바디, 은은한 단맛이 특징입니다.",
         "후발효",
         "200ml에 5g",
         "5~7회",
@@ -24023,7 +24023,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Hubei Qingzhuan Brick Tea",
-        "Qingzhuan brick tea from Hubei, pressed from lao qing cha, with toasty aroma, heavy body and quiet sweetness.",
+        "Qingzhuan brick tea from Hubei, pressed from lao qing cha — with toasty aroma, heavy body and quiet sweetness.",
         "Post-fermented",
         "5 g to 200 ml",
         "5–7 infusions",
@@ -24039,7 +24039,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "湖北青砖",
-        "湖北以老青茶压成的青砖茶，醇香、汤体厚重，甜味含蓄。",
+        "湖北以老青茶压成的青砖茶——醇香、汤体厚重，甜味含蓄。",
         "后发酵",
         "200毫升水配5克",
         "5~7泡",
@@ -24055,7 +24055,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "湖北青磚",
-        "湖北以老青茶壓成的青磚茶，醇香、湯體厚重，甜味含蓄。",
+        "湖北以老青茶壓成的青磚茶——醇香、湯體厚重，甜味含蓄。",
         "後發酵",
         "200毫升水配5公克",
         "5~7泡",
@@ -24087,7 +24087,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "안화화전",
-        "호남 안화의 무늬 벽돌차로, 벽면 무늬와 대추 같은 단맛, 두터운 바디가 특징인 흑차입니다.",
+        "호남 안화의 무늬 벽돌차 — 벽면 무늬와 대추 같은 단맛, 두터운 바디가 특징인 흑차입니다.",
         "후발효",
         "200ml에 5g",
         "5~7회",
@@ -24119,7 +24119,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "安化花砖",
-        "湖南安化的花纹砖茶，砖面花纹、红枣般的甜味与厚重汤体是其特点。",
+        "湖南安化的花纹砖茶——砖面花纹、红枣般的甜味与厚重汤体是其特点。",
         "后发酵",
         "200毫升水配5克",
         "5~7泡",
@@ -24135,7 +24135,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "安化花磚",
-        "湖南安化的花紋磚茶，磚面花紋、紅棗般的甜味與厚重湯體是其特點。",
+        "湖南安化的花紋磚茶——磚面花紋、紅棗般的甜味與厚重湯體是其特點。",
         "後發酵",
         "200毫升水配5公克",
         "5~7泡",
@@ -24167,7 +24167,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "갈탄 흑차",
-        "호남 원릉 갈탄 일대 잎을 악퇴해 만드는 흑차로, 진향과 나무·대추 같은 단맛, 두터운 바디가 중심입니다.",
+        "호남 원릉 갈탄 일대 잎을 악퇴해 만드는 흑차 — 진향과 나무·대추 같은 단맛, 두터운 바디가 중심입니다.",
         "후발효",
         "200ml에 5g",
         "5~7회",
@@ -24183,7 +24183,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jietan Dark Tea",
-        "A dark tea pile-fermented from leaf around Jietan in Yuanling, Hunan, centred on aged aroma, woody jujube-like sweetness and a thick body.",
+        "A dark tea pile-fermented from leaf around Jietan in Yuanling — Hunan, centred on aged aroma, woody jujube-like sweetness and a thick body.",
         "Post-fermented",
         "5 g to 200 ml",
         "5–7 infusions",
@@ -24199,7 +24199,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "碣滩黑茶",
-        "以湖南沅陵碣滩一带茶叶渥堆制成的黑茶，以陈香、木香红枣般的甜味和厚重茶体为中心。",
+        "以湖南沅陵碣滩一带茶叶渥堆制成的黑茶——以陈香、木香红枣般的甜味和厚重茶体为中心。",
         "后发酵",
         "200毫升水配5克",
         "5~7泡",
@@ -24215,7 +24215,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "碣灘黑茶",
-        "以湖南沅陵碣灘一帶茶葉渥堆製成的黑茶，以陳香、木香紅棗般的甜味和厚重茶體為中心。",
+        "以湖南沅陵碣灘一帶茶葉渥堆製成的黑茶——以陳香、木香紅棗般的甜味和厚重茶體為中心。",
         "後發酵",
         "200毫升水配5公克",
         "5~7泡",
@@ -24247,7 +24247,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "포갱차",
-        "광동 청원 석담진 포갱촌 일대의 흑차로, 다시 찌고 악퇴하는 제법에서 맑은 단맛과 진향이 나옵니다.",
+        "광동 청원 석담진 포갱촌 일대의 흑차 — 다시 찌고 악퇴하는 제법에서 맑은 단맛과 진향이 나옵니다.",
         "후발효",
         "200ml에 5g",
         "5~7회",
@@ -24263,7 +24263,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Pukeng Dark Tea",
-        "A dark tea from around Pukeng Village, Shitan Town, Qingyuan, Guangdong, whose re-steaming and pile fermentation give clear sweetness and aged aroma.",
+        "A dark tea from around Pukeng Village, Shitan Town, Qingyuan — Guangdong, whose re-steaming and pile fermentation give clear sweetness and aged aroma.",
         "Post-fermented",
         "5 g to 200 ml",
         "5–7 infusions",
@@ -24279,7 +24279,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "蒲坑茶",
-        "广东清远石潭镇蒲坑村一带的黑茶，复蒸与渥堆的制法带来清爽甜味与陈香。",
+        "广东清远石潭镇蒲坑村一带的黑茶——复蒸与渥堆的制法带来清爽甜味与陈香。",
         "后发酵",
         "200毫升水配5克",
         "5~7泡",
@@ -24295,7 +24295,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "蒲坑茶",
-        "廣東清遠石潭鎮蒲坑村一帶的黑茶，復蒸與渥堆的製法帶來清爽甜味與陳香。",
+        "廣東清遠石潭鎮蒲坑村一帶的黑茶——復蒸與渥堆的製法帶來清爽甜味與陳香。",
         "後發酵",
         "200毫升水配5公克",
         "5~7泡",
@@ -24327,7 +24327,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "사전차",
-        "춘사일 전에 딴 이른 봄 잎을 흑차 제법으로 만든 차로, 발효의 부드러움 아래 어린 잎의 맑음이 남습니다.",
+        "춘사일 전에 딴 이른 봄 잎을 흑차 제법으로 만든 차 — 발효의 부드러움 아래 어린 잎의 맑음이 남습니다.",
         "후발효",
         "200ml에 5g",
         "5~7회",
@@ -24343,7 +24343,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Sheqian Early-Spring Dark Tea",
-        "Early-spring leaf picked before the spring she day and made by dark-tea method, keeping young-leaf clarity beneath fermentation softness.",
+        "Early-spring leaf picked before the spring she day and made by dark-tea method — keeping young-leaf clarity beneath fermentation softness.",
         "Post-fermented",
         "5 g to 200 ml",
         "5–7 infusions",
@@ -24359,7 +24359,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "社前茶",
-        "春社日之前采摘的早春叶按黑茶工艺制成，发酵的柔和之下留有嫩叶的清亮。",
+        "春社日之前采摘的早春叶按黑茶工艺制成——发酵的柔和之下留有嫩叶的清亮。",
         "后发酵",
         "200毫升水配5克",
         "5~7泡",
@@ -24375,7 +24375,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "社前茶",
-        "春社日之前採摘的早春葉按黑茶工藝製成，發酵的柔和之下留有嫩葉的清亮。",
+        "春社日之前採摘的早春葉按黑茶工藝製成——發酵的柔和之下留有嫩葉的清亮。",
         "後發酵",
         "200毫升水配5公克",
         "5~7泡",
@@ -24407,7 +24407,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "변자차",
-        "보이 찻잎을 땋아 엮은 형태의 차로, 맛은 모양이 아니라 바탕 잎이 생차인지 숙차인지에 따라 갈립니다.",
+        "보이 찻잎을 땋아 엮은 형태의 차 — 맛은 모양이 아니라 바탕 잎이 생차인지 숙차인지에 따라 갈립니다.",
         "후발효",
         "110ml에 5g",
         "6~8회",
@@ -24423,7 +24423,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Braided Pu'er Tea",
-        "Pu'er leaf plaited into a braid; the taste depends not on the shape but on whether the base leaf is raw or ripe.",
+        "Pu'er leaf plaited into a braid — the taste depends not on the shape but on whether the base leaf is raw or ripe.",
         "Post-fermented",
         "5 g to 110 ml",
         "6–8 infusions",
@@ -24439,7 +24439,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "辫子茶",
-        "把普洱茶叶编成辫子的茶，滋味不取决于造型，而取决于原料是生茶还是熟茶。",
+        "把普洱茶叶编成辫子的茶——滋味不取决于造型，而取决于原料是生茶还是熟茶。",
         "后发酵",
         "110毫升水配5克",
         "6~8泡",
@@ -24455,7 +24455,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "辮子茶",
-        "把普洱茶葉編成辮子的茶，滋味不取決於造型，而取決於原料是生茶還是熟茶。",
+        "把普洱茶葉編成辮子的茶——滋味不取決於造型，而取決於原料是生茶還是熟茶。",
         "後發酵",
         "110毫升水配5公克",
         "6~8泡",
@@ -24487,7 +24487,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "파자차",
-        "보이 찻잎을 한 묶음씩 묶은 형태의 차로, 맛은 모양이 아니라 바탕 잎이 생차인지 숙차인지에 따라 갈립니다.",
+        "보이 찻잎을 한 묶음씩 묶은 형태의 차 — 맛은 모양이 아니라 바탕 잎이 생차인지 숙차인지에 따라 갈립니다.",
         "후발효",
         "110ml에 5g",
         "6~8회",
@@ -24503,7 +24503,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bundled Pu'er Tea",
-        "Pu'er leaf tied into bundles; the taste depends not on the shape but on whether the base leaf is raw or ripe.",
+        "Pu'er leaf tied into bundles — the taste depends not on the shape but on whether the base leaf is raw or ripe.",
         "Post-fermented",
         "5 g to 110 ml",
         "6–8 infusions",
@@ -24519,7 +24519,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "把子茶",
-        "把普洱茶叶扎成一把把的茶，滋味不取决于造型，而取决于原料是生茶还是熟茶。",
+        "把普洱茶叶扎成一把把的茶——滋味不取决于造型，而取决于原料是生茶还是熟茶。",
         "后发酵",
         "110毫升水配5克",
         "6~8泡",
@@ -24535,7 +24535,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "把子茶",
-        "把普洱茶葉紮成一把把的茶，滋味不取決於造型，而取決於原料是生茶還是熟茶。",
+        "把普洱茶葉紮成一把把的茶——滋味不取決於造型，而取決於原料是生茶還是熟茶。",
         "後發酵",
         "110毫升水配5公克",
         "6~8泡",
@@ -24567,7 +24567,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "대홍감",
-        "익은 홍귤 껍질에 숙보이를 채운 감보차입니다. 귤피의 달콤한 향과 숙차의 둥근 단맛이 겹칩니다.",
+        "익은 홍귤 껍질에 숙보이를 채운 감보차 — 귤피의 달콤한 향과 숙차의 둥근 단맛이 겹칩니다.",
         "후발효",
         "200ml에 8g",
         "5~7회",
@@ -24583,7 +24583,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Dahonggan Citrus Pu'er",
-        "Citrus pu'er packed in ripe red mandarin peel, layering sweet peel aroma over the round sweetness of ripe pu'er.",
+        "Citrus pu'er packed in ripe red mandarin peel — layering sweet peel aroma over the round sweetness of ripe pu'er.",
         "Post-fermented",
         "8 g to 200 ml",
         "5–7 infusions",
@@ -24599,7 +24599,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "大红柑",
-        "将熟普洱装入成熟红柑皮的柑普茶，柑皮甜香与熟茶圆润甜味交叠。",
+        "将熟普洱装入成熟红柑皮的柑普茶——柑皮甜香与熟茶圆润甜味交叠。",
         "后发酵",
         "200毫升水配8克",
         "5~7泡",
@@ -24615,7 +24615,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "大紅柑",
-        "將熟普洱裝入成熟紅柑皮的柑普茶，柑皮甜香與熟茶圓潤甜味交疊。",
+        "將熟普洱裝入成熟紅柑皮的柑普茶——柑皮甜香與熟茶圓潤甜味交疊。",
         "後發酵",
         "200毫升水配8公克",
         "5~7泡",
@@ -24647,7 +24647,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "금과",
-        "호박 모양으로 긴압한 운남 보이차입니다. 생차형과 숙차형이 모두 있어 수색과 떫음의 결이 크게 다릅니다.",
+        "호박 모양으로 긴압한 운남 보이차 — 생차형과 숙차형이 모두 있어 수색과 떫음의 결이 크게 다릅니다.",
         "후발효",
         "100ml에 7g",
         "6~8회",
@@ -24663,7 +24663,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Jingua Gong Melon-Shaped Pu'er",
-        "Yunnan pu'er compressed into a melon shape, made in both raw and ripe versions with very different liquor and astringency.",
+        "Yunnan pu'er compressed into a melon shape — made in both raw and ripe versions with very different liquor and astringency.",
         "Post-fermented",
         "7 g to 100 ml",
         "6–8 infusions",
@@ -24679,7 +24679,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "金瓜贡茶",
-        "压成瓜形的云南普洱茶，有生茶型与熟茶型，汤色与涩感差异明显。",
+        "压成瓜形的云南普洱茶——有生茶型与熟茶型，汤色与涩感差异明显。",
         "后发酵",
         "100毫升水配7克",
         "6~8泡",
@@ -24695,7 +24695,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "金瓜貢茶",
-        "壓成瓜形的雲南普洱茶，有生茶型與熟茶型，湯色與澀感差異明顯。",
+        "壓成瓜形的雲南普洱茶——有生茶型與熟茶型，湯色與澀感差異明顯。",
         "後發酵",
         "100毫升水配7公克",
         "6~8泡",
@@ -24727,7 +24727,7 @@ window.TEAFaiData = (function () {
       ox: 100,
       ko: [
         "쇄은자",
-        "숙보이 악퇴 중 뭉친 덩어리를 작게 다듬은 차입니다. 짙은 수색과 대추 같은 단맛이 천천히 풀려 나옵니다.",
+        "숙보이 악퇴 중 뭉친 덩어리를 작게 다듬은 차 — 짙은 수색과 대추 같은 단맛이 천천히 풀려 나옵니다.",
         "후발효",
         "100ml에 7g",
         "6~8회",
@@ -24743,7 +24743,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Suiyinzi Ripe Pu'er Nuggets",
-        "Small trimmed lumps formed during ripe pu'er pile fermentation, giving a dark liquor and jujube-like sweetness that opens slowly.",
+        "Small trimmed lumps formed during ripe pu'er pile fermentation — giving a dark liquor and jujube-like sweetness that opens slowly.",
         "Post-fermented",
         "7 g to 100 ml",
         "6–8 infusions",
@@ -24759,7 +24759,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "碎银子",
-        "熟普洱渥堆中结成的茶块经修整而成，汤色深，红枣般甜味缓慢释放。",
+        "熟普洱渥堆中结成的茶块经修整而成——汤色深，红枣般甜味缓慢释放。",
         "后发酵",
         "100毫升水配7克",
         "6~8泡",
@@ -24775,7 +24775,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "碎銀子",
-        "熟普洱渥堆中結成的茶塊經修整而成，湯色深，紅棗般甜味緩慢釋放。",
+        "熟普洱渥堆中結成的茶塊經修整而成——湯色深，紅棗般甜味緩慢釋放。",
         "後發酵",
         "100毫升水配7公克",
         "6~8泡",
@@ -24807,7 +24807,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "백옥란화차",
-        "백란꽃의 진한 향을 녹차에 옮긴 화차입니다. 크림처럼 부드럽고 달콤한 꽃향이 겹칩니다.",
+        "백란꽃의 진한 향을 녹차에 옮긴 화차 — 크림처럼 부드럽고 달콤한 꽃향이 겹칩니다.",
         "0% (녹차 바탕)",
         "200ml에 3g",
         "3회",
@@ -24823,7 +24823,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Baiyulan Hua Cha",
-        "A scented tea carrying rich white champaca perfume into green tea, with creamy sweet florals over a clear liquor.",
+        "A scented tea carrying rich white champaca perfume into green tea — with creamy sweet florals over a clear liquor.",
         "0% (green tea base)",
         "3 g to 200 ml",
         "3 infusions",
@@ -24839,7 +24839,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "白玉兰花茶",
-        "将白兰花浓香窨入绿茶的花茶，奶油般柔甜的花香叠于清澈茶汤。",
+        "将白兰花浓香窨入绿茶的花茶——奶油般柔甜的花香叠于清澈茶汤。",
         "0%（绿茶茶坯）",
         "200毫升配3克",
         "3泡",
@@ -24855,7 +24855,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "白玉蘭花茶",
-        "將白蘭花濃香窨入綠茶的花茶，奶油般柔甜的花香疊於清澈茶湯。",
+        "將白蘭花濃香窨入綠茶的花茶——奶油般柔甜的花香疊於清澈茶湯。",
         "0%（綠茶茶坯）",
         "200毫升配3公克",
         "3泡",
@@ -24885,10 +24885,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["백합꽃", "말린 백합꽃잎을 우려 마시는 대용차로, 은은한 꽃향과 부드러운 단맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 각지 백합 재배지의 식용 꽃잎을 씁니다. 관상용 백합은 차 재료로 적합하지 않을 수 있습니다.", "활짝 핀 꽃의 꽃잎을 골라 수술을 떼고 낮은 온도에서 천천히 건조합니다. 식용 가공 확인이 전제입니다.", "백년호합의 상징으로 전해지는 백합의 꽃잎차는 향을 조용히 즐기는 방식으로 이야기됩니다.", "연한 황금빛 수색에 우아한 꽃향, 가벼운 단맛과 매끄러운 질감이 전개됩니다.", "꿀을 살짝 넣은 따뜻한 우유 음료 곁, 담백한 스펀지케이크, 배숙 같은 연한 디저트와 잘 맞습니다. 향이 섬세해 단맛을 방해하지 않고 입안을 부드럽게 감쌉니다. 커피나 진한 향신료 음식과는 향이 묻히니 따로 드세요.", "식용으로 가공된 말린 꽃잎만 사용하십시오. 85~95℃에서 3분 안팎이 적당합니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃잎은 습기를 쉽게 먹으니 밀봉해 건조하고 서늘한 곳에 두십시오.", "백합꽃차 백합 대용차 꽃차 무카페인 중국"],
-      en: ["Lily Flower Tea", "An infusion of dried lily petals, marked by gentle floral scent and soft sweetness.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Food-use petals from lily-growing areas across China; ornamental lilies may be unsuitable tea material.", "Petals from fully opened flowers are dried slowly at low temperature, stamens removed; food processing is the premise.", "Petal tea of the lily told as 'hundred years of harmony' symbol is a quiet way to enjoy its scent.", "Pale golden liquor, elegant perfume, light sweetness and smooth texture.", "It suits lightly honeyed warm milk drinks, plain sponge cake and gentle desserts such as poached pear. The delicate scent does not fight sweetness and wraps the palate softly. Coffee or heavily spiced food will bury the aroma, so keep those separate.", "Use only petals processed for food; about three minutes at 85-95 °C suits.", "Petals absorb moisture easily, so seal them somewhere dry and cool.", "lily flower tea herbal caffeine free china petals"],
-      "zh-CN": ["百合花茶", "干百合花瓣冲泡的代用茶，特征是含蓄花香与柔和甜味。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "使用中国各地百合栽培地食用花瓣；观赏百合可能不适合茶材。", "挑选盛开花瓣去雄蕊低温缓慢干燥；食用加工是前提。", "“百年好合”象征百合的花瓣茶，是安静享用香气的方式。", "淡金汤色，优雅花香，轻甜与顺滑质感。", "配加少许蜂蜜的温牛奶饮品、清淡的海绵蛋糕、炖梨等柔和甜点都合适。香气细腻，不抢甜味，温柔地包裹口腔。咖啡或香料重的食物会盖住香气，最好分开。", "只使用食用加工的干花瓣；85~95℃约3分钟适宜。", "花瓣易吸潮，应密封置于干燥阴凉处。", "百合花茶 百合 代用茶 花茶 无咖啡因 中国"],
-      "zh-TW": ["百合花茶", "乾百合花瓣沖泡的代用茶，特征是含蓄花香與柔和甜味。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "使用中國各地百合栽培地食用花瓣；觀賞百合可能不適合茶材。", "挑選盛開花瓣去雄蕊低溫緩慢乾燥；食用加工是前提。", "「百年好合」象徵百合的花瓣茶，是安靜享用香氣的方式。", "淡金湯色，優雅花香，輕甜與順滑質感。", "配加少許蜂蜜的溫牛奶飲品、清淡的海綿蛋糕、燉梨等柔和甜點都合適。香氣細膩，不搶甜味，溫柔地包裹口腔。咖啡或香料重的食物會蓋住香氣，最好分開。", "只使用食用加工的乾花瓣；85~95℃約3分鐘適宜。", "花瓣易吸潮，應密封置於乾燥陰涼處。", "百合花茶 百合 代用茶 花茶 無咖啡因 中國"],
+      ko: ["백합꽃", "말린 백합꽃잎을 우려 마시는 대용차 — 은은한 꽃향과 부드러운 단맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 각지 백합 재배지의 식용 꽃잎을 씁니다. 관상용 백합은 차 재료로 적합하지 않을 수 있습니다.", "활짝 핀 꽃의 꽃잎을 골라 수술을 떼고 낮은 온도에서 천천히 건조합니다. 식용 가공 확인이 전제입니다.", "백년호합의 상징으로 전해지는 백합의 꽃잎차는 향을 조용히 즐기는 방식으로 이야기됩니다.", "연한 황금빛 수색에 우아한 꽃향, 가벼운 단맛과 매끄러운 질감이 전개됩니다.", "꿀을 살짝 넣은 따뜻한 우유 음료 곁, 담백한 스펀지케이크, 배숙 같은 연한 디저트와 잘 맞습니다. 향이 섬세해 단맛을 방해하지 않고 입안을 부드럽게 감쌉니다. 커피나 진한 향신료 음식과는 향이 묻히니 따로 드세요.", "식용으로 가공된 말린 꽃잎만 사용하십시오. 85~95℃에서 3분 안팎이 적당합니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 꽃잎은 습기를 쉽게 먹으니 밀봉해 건조하고 서늘한 곳에 두십시오.", "백합꽃차 백합 대용차 꽃차 무카페인 중국"],
+      en: ["Lily Flower Tea", "An infusion of dried lily petals — marked by gentle floral scent and soft sweetness.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Food-use petals from lily-growing areas across China; ornamental lilies may be unsuitable tea material.", "Petals from fully opened flowers are dried slowly at low temperature, stamens removed; food processing is the premise.", "Petal tea of the lily told as 'hundred years of harmony' symbol is a quiet way to enjoy its scent.", "Pale golden liquor, elegant perfume, light sweetness and smooth texture.", "It suits lightly honeyed warm milk drinks, plain sponge cake and gentle desserts such as poached pear. The delicate scent does not fight sweetness and wraps the palate softly. Coffee or heavily spiced food will bury the aroma, so keep those separate.", "Use only petals processed for food; about three minutes at 85-95 °C suits.", "Petals absorb moisture easily, so seal them somewhere dry and cool.", "lily flower tea herbal caffeine free china petals"],
+      "zh-CN": ["百合花茶", "干百合花瓣冲泡的代用茶——特征是含蓄花香与柔和甜味。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "使用中国各地百合栽培地食用花瓣；观赏百合可能不适合茶材。", "挑选盛开花瓣去雄蕊低温缓慢干燥；食用加工是前提。", "“百年好合”象征百合的花瓣茶，是安静享用香气的方式。", "淡金汤色，优雅花香，轻甜与顺滑质感。", "配加少许蜂蜜的温牛奶饮品、清淡的海绵蛋糕、炖梨等柔和甜点都合适。香气细腻，不抢甜味，温柔地包裹口腔。咖啡或香料重的食物会盖住香气，最好分开。", "只使用食用加工的干花瓣；85~95℃约3分钟适宜。", "花瓣易吸潮，应密封置于干燥阴凉处。", "百合花茶 百合 代用茶 花茶 无咖啡因 中国"],
+      "zh-TW": ["百合花茶", "乾百合花瓣沖泡的代用茶——特征是含蓄花香與柔和甜味。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "使用中國各地百合栽培地食用花瓣；觀賞百合可能不適合茶材。", "挑選盛開花瓣去雄蕊低溫緩慢乾燥；食用加工是前提。", "「百年好合」象徵百合的花瓣茶，是安靜享用香氣的方式。", "淡金湯色，優雅花香，輕甜與順滑質感。", "配加少許蜂蜜的溫牛奶飲品、清淡的海綿蛋糕、燉梨等柔和甜點都合適。香氣細膩，不搶甜味，溫柔地包裹口腔。咖啡或香料重的食物會蓋住香氣，最好分開。", "只使用食用加工的乾花瓣；85~95℃約3分鐘適宜。", "花瓣易吸潮，應密封置於乾燥陰涼處。", "百合花茶 百合 代用茶 花茶 無咖啡因 中國"],
     },
     {
       id: "blend-daidaihua",
@@ -24907,7 +24907,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "비터오렌지꽃",
-        "말린 비터오렌지꽃을 그대로 우려 마시는 허브차입니다. 감귤꽃의 상큼하고 맑은 향에 은은한 쓴맛과 단맛이 겹칩니다.",
+        "말린 비터오렌지꽃을 그대로 우려 마시는 허브차 — 감귤꽃의 상큼하고 맑은 향에 은은한 쓴맛과 단맛이 겹칩니다.",
         "해당 없음 (대용차)",
         "200ml에 3g",
         "3회",
@@ -24923,7 +24923,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Daidaihua Cha",
-        "A caffeine-free herbal infusion of dried bitter orange blossoms, bright and clear with gentle bitterness turning sweet.",
+        "A caffeine-free herbal infusion of dried bitter orange blossoms — bright and clear with gentle bitterness turning sweet.",
         "Not applicable (herbal)",
         "3 g to 200 ml",
         "3 infusions",
@@ -24939,7 +24939,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "玳玳花茶",
-        "以干燥的玳玳花直接冲泡的花草茶，柑橘花清新明亮，叠着淡淡苦味转甜。",
+        "以干燥的玳玳花直接冲泡的花草茶——柑橘花清新明亮，叠着淡淡苦味转甜。",
         "不适用（代用茶）",
         "200毫升配3克",
         "3泡",
@@ -24955,7 +24955,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "玳玳花茶",
-        "以乾燥的玳玳花直接沖泡的花草茶，柑橘花清新明亮，疊著淡淡苦味轉甜。",
+        "以乾燥的玳玳花直接沖泡的花草茶——柑橘花清新明亮，疊著淡淡苦味轉甜。",
         "不適用（代用茶）",
         "200毫升配3公克",
         "3泡",
@@ -24985,10 +24985,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["진달래꽃", "식용 진달래꽃을 말려 우려 마시는 봄 꽃차로, 연분홍 수색과 은은한 꽃향이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "75~85도에서 3분, 2포 3분, 3포 4분.", "봄 진달래 자생지와 재배지에서 식용으로 가공한 꽃을 씁니다. 관상용 철쭉·아잘레아와는 종이 다릅니다.", "꽃받침과 수술을 정리한 꽃잎을 그늘에서 천천히 말립니다. 식용 종 확인이 안전의 전제입니다.", "봄 화전 재료로 전해지는 진달래꽃을 저장해 차로 즐기는 방식입니다.", "연한 분홍빛 수색에 은은한 꽃향과 가벼운 단맛이 전개됩니다.", "화전, 담백한 떡, 연한 과일 디저트와 잘 맞습니다. 봄꽃의 색과 향이 서로 이어지고 가벼운 바디가 떡의 단맛을 눌러 주지 않습니다. 진한 커피나 향신료 음식과는 향이 묻히니 따로 즐기세요.", "식용으로 표시된 제품만 사용하십시오. 종을 확인하지 않은 야생 꽃은 드시지 마십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 색이 바래기 쉬우니 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오.", "진달래꽃차 두견화 대용차 꽃차 봄 무카페인"],
-      en: ["Azalea Flower Tea", "A spring flower tea of dried edible azalea, marked by pale pink liquor and gentle floral scent.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "75–85 °C for 3 minutes, then 3, then 4.", "Food-processed spring flowers from wild and cultivated sites; a different species from ornamental azaleas.", "Petals with calyx and stamens tidied are shade-dried slowly; edible-species verification is the safety premise.", "Storing the spring hwajeon flower for tea is its remembered form.", "Pale pink liquor, gentle floral scent and light sweetness.", "Hwajeon, plain rice cakes and gentle fruit desserts suit it well. The spring colour and scent echo each other, and the light body does not press down the cakes' sweetness. Strong coffee or spiced food will bury the aroma, so enjoy those apart.", "Use only products labelled for food; do not eat wild flowers of unverified species.", "Colour fades easily, so seal it somewhere dry away from light.", "azalea flower tea dujuan herbal spring caffeine free"],
-      "zh-CN": ["杜鹃花茶", "食用杜鹃花晒干冲泡的春季花茶，特征是淡粉汤色与含蓄花香。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "75~85度泡3分钟，第二泡3分钟，第三泡4分钟。", "使用春季野生与栽培地食用加工花；与观赏杜鹃是不同种。", "整理花萼与雄蕊的花瓣阴干；食用种确认是安全前提。", "保存春季花煎原料杜鹃花泡茶享用是其形式。", "淡粉汤色，含蓄花香与轻甜。", "配花煎饼、清淡的年糕、柔和的水果甜点都合适。春花的颜色与香气彼此呼应，轻盈的汤体不压年糕的甜。浓咖啡或香料食物会盖住香气，最好分开。", "只使用标明食用的产品；勿食未确认种的野花。", "颜色易褪，应密封置于避光干燥处。", "杜鹃花茶 杜鹃花 代用茶 花茶 春天 无咖啡因"],
-      "zh-TW": ["杜鵑花茶", "食用杜鵑花曬乾沖泡的春季花茶，特征是淡粉湯色與含蓄花香。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "75~85度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "使用春季野生與栽培地食用加工花；與觀賞杜鵑是不同種。", "整理花萼與雄蕊的花瓣陰乾；食用種確認是安全前提。", "保存春季花煎原料杜鵑花泡茶享用是其形式。", "淡粉湯色，含蓄花香與輕甜。", "配花煎餅、清淡的年糕、柔和的水果甜點都合適。春花的顏色與香氣彼此呼應，輕盈的湯體不壓年糕的甜。濃咖啡或香料食物會蓋住香氣，最好分開。", "只使用標明食用的產品；勿食未確認種的野花。", "顏色易褪，應密封置於避光乾燥處。", "杜鵑花茶 杜鵑花 代用茶 花茶 春天 無咖啡因"],
+      ko: ["진달래꽃", "식용 진달래꽃을 말려 우려 마시는 봄 꽃차 — 연분홍 수색과 은은한 꽃향이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "75~85도에서 3분, 2포 3분, 3포 4분.", "봄 진달래 자생지와 재배지에서 식용으로 가공한 꽃을 씁니다. 관상용 철쭉·아잘레아와는 종이 다릅니다.", "꽃받침과 수술을 정리한 꽃잎을 그늘에서 천천히 말립니다. 식용 종 확인이 안전의 전제입니다.", "봄 화전 재료로 전해지는 진달래꽃을 저장해 차로 즐기는 방식입니다.", "연한 분홍빛 수색에 은은한 꽃향과 가벼운 단맛이 전개됩니다.", "화전, 담백한 떡, 연한 과일 디저트와 잘 맞습니다. 봄꽃의 색과 향이 서로 이어지고 가벼운 바디가 떡의 단맛을 눌러 주지 않습니다. 진한 커피나 향신료 음식과는 향이 묻히니 따로 즐기세요.", "식용으로 표시된 제품만 사용하십시오. 종을 확인하지 않은 야생 꽃은 드시지 마십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 색이 바래기 쉬우니 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오.", "진달래꽃차 두견화 대용차 꽃차 봄 무카페인"],
+      en: ["Azalea Flower Tea", "A spring flower tea of dried edible azalea — marked by pale pink liquor and gentle floral scent.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "75–85 °C for 3 minutes, then 3, then 4.", "Food-processed spring flowers from wild and cultivated sites; a different species from ornamental azaleas.", "Petals with calyx and stamens tidied are shade-dried slowly; edible-species verification is the safety premise.", "Storing the spring hwajeon flower for tea is its remembered form.", "Pale pink liquor, gentle floral scent and light sweetness.", "Hwajeon, plain rice cakes and gentle fruit desserts suit it well. The spring colour and scent echo each other, and the light body does not press down the cakes' sweetness. Strong coffee or spiced food will bury the aroma, so enjoy those apart.", "Use only products labelled for food; do not eat wild flowers of unverified species.", "Colour fades easily, so seal it somewhere dry away from light.", "azalea flower tea dujuan herbal spring caffeine free"],
+      "zh-CN": ["杜鹃花茶", "食用杜鹃花晒干冲泡的春季花茶——特征是淡粉汤色与含蓄花香。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "75~85度泡3分钟，第二泡3分钟，第三泡4分钟。", "使用春季野生与栽培地食用加工花；与观赏杜鹃是不同种。", "整理花萼与雄蕊的花瓣阴干；食用种确认是安全前提。", "保存春季花煎原料杜鹃花泡茶享用是其形式。", "淡粉汤色，含蓄花香与轻甜。", "配花煎饼、清淡的年糕、柔和的水果甜点都合适。春花的颜色与香气彼此呼应，轻盈的汤体不压年糕的甜。浓咖啡或香料食物会盖住香气，最好分开。", "只使用标明食用的产品；勿食未确认种的野花。", "颜色易褪，应密封置于避光干燥处。", "杜鹃花茶 杜鹃花 代用茶 花茶 春天 无咖啡因"],
+      "zh-TW": ["杜鵑花茶", "食用杜鵑花曬乾沖泡的春季花茶——特征是淡粉湯色與含蓄花香。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "75~85度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "使用春季野生與栽培地食用加工花；與觀賞杜鵑是不同種。", "整理花萼與雄蕊的花瓣陰乾；食用種確認是安全前提。", "保存春季花煎原料杜鵑花泡茶享用是其形式。", "淡粉湯色，含蓄花香與輕甜。", "配花煎餅、清淡的年糕、柔和的水果甜點都合適。春花的顏色與香氣彼此呼應，輕盈的湯體不壓年糕的甜。濃咖啡或香料食物會蓋住香氣，最好分開。", "只使用標明食用的產品；勿食未確認種的野花。", "顏色易褪，應密封置於避光乾燥處。", "杜鵑花茶 杜鵑花 代用茶 花茶 春天 無咖啡因"],
     },
     {
       id: "herb-senna",
@@ -25005,10 +25005,10 @@ window.TEAFaiData = (function () {
       w: "250ml",
       s: [600, 600, 600],
       ox: 0,
-      ko: ["번사엽", "센나 잎을 말린 약용 재료로, 일상 음료처럼 마시지 말고 표시된 주의사항을 먼저 확인하십시오.", "해당 없음 (대용차)", "250ml에 2g", "1회 (필요할 때만)", "85~95도에서 10분 우려 한 번만 마십니다.", "인도 남부 티네벨리 센나가 유명한 산지입니다. 성분 표준화와 출처 확인이 중요합니다.", "작은 잎 조각을 그늘에서 말려 선별합니다. 의약품 원료로 관리되는 약용 재료입니다.", "차 이름으로 유통되지만 본질은 약용 재료에 가까워 분류의 경계를 보여 줍니다.", "연한 황갈색 수색에 마른 풀 향과 가벼운 쓴맛이 나지만, 작용은 가볍지 않습니다.", "음식과 곁들이기보다 단독으로 마시는 것이 맞습니다. 맛이 담담해 다른 음식의 맛을 방해하지는 않지만, 작용이 강한 음료라 식사 자리 음료로 두지 않는 편이 좋습니다. 술이나 다른 완하제와 함께 쓰는 것은 피하세요.", "과다 섭취와 장기 사용을 피하십시오. 임신·장 질환·약 복용 중에는 전문가와 상담하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조한 곳에 두고, 어린이 손이 닿지 않게 보관하십시오.", "번사엽 센나 약용 대용차 주의 무카페인"],
-      en: ["Senna Leaf Tea", "A medicinal material of dried senna leaflets; do not drink it as an everyday beverage and check cautions first.", "Not applicable (herbal)", "2 g to 250 ml", "1 infusion (only when needed)", "Steep at 85–95 °C for 10 minutes and drink once.", "Tinnevelly senna from southern India is the named origin; standardisation and source verification matter.", "Leaflets are shade-dried and sorted; a medicinal material managed as pharmaceutical raw material.", "Circulating under a tea name yet essentially medicinal, it shows the classification boundary.", "Pale yellow-brown liquor, dried-grass aroma and light bitterness, but action is not light.", "It is best drunk on its own rather than paired with food. The plain taste would not disturb a meal, but a drink with this strength does not belong on the table as a beverage. Avoid combining it with alcohol or other laxatives.", "Avoid excess and long use; consult a professional if pregnant, with bowel conditions, or medicated.", "Seal and keep dry, out of children's reach.", "senna leaf fanxie medicinal herbal caution caffeine free"],
-      "zh-CN": ["番泻叶", "番泻叶晒干的药用原料，请勿作日常饮品，先确认注意事项。", "不适用（代用茶）", "250毫升配2克", "1泡（仅在需要时）", "85~95度泡10分钟，只喝一次。", "印度南部蒂内韦利番泻为知名产地；标准化与来源确认重要。", "小叶阴干筛选；是作为药品原料管理的药用原料。", "以茶名流通但本质接近药用原料，显示分类边界。", "淡黄褐汤色，干草香与淡淡苦味，但作用不轻。", "宜单独饮用，不必配食物。味道平淡不会干扰餐食，但作用较强的饮品不适合放在餐桌上当饮料。避免与酒或其他泻药同用。", "避免过量与长期使用；怀孕、肠道疾病、服药者请咨询专业人士。", "密封置于干燥处，放在儿童接触不到处。", "番泻叶 泻叶 药用 代用茶 注意 无咖啡因"],
-      "zh-TW": ["番瀉葉", "番瀉葉曬乾的藥用原料，請勿作日常飲品，先確認注意事項。", "不適用（代用茶）", "250毫升配2公克", "1泡（僅在需要時）", "85~95度泡10分鐘，只喝一次。", "印度南部蒂內韋利番瀉為知名產地；標準化與來源確認重要。", "小葉陰乾篩選；是作為藥品原料管理的藥用原料。", "以茶名流通但本質接近藥用原料，顯示分類邊界。", "淡黃褐湯色，乾草香與淡淡苦味，但作用不輕。", "宜單獨飲用，不必配食物。味道平淡不會干擾餐食，但作用較強的飲品不適合放在餐桌上當飲料。避免與酒或其他瀉藥同用。", "避免過量與長期使用；懷孕、腸道疾病、服藥者請諮詢專業人士。", "密封置於乾燥處，放在兒童接觸不到處。", "番瀉葉 瀉葉 藥用 代用茶 注意 無咖啡因"],
+      ko: ["번사엽", "센나 잎을 말린 약용 재료 — 일상 음료처럼 마시지 말고 표시된 주의사항을 먼저 확인하십시오.", "해당 없음 (대용차)", "250ml에 2g", "1회 (필요할 때만)", "85~95도에서 10분 우려 한 번만 마십니다.", "인도 남부 티네벨리 센나가 유명한 산지입니다. 성분 표준화와 출처 확인이 중요합니다.", "작은 잎 조각을 그늘에서 말려 선별합니다. 의약품 원료로 관리되는 약용 재료입니다.", "차 이름으로 유통되지만 본질은 약용 재료에 가까워 분류의 경계를 보여 줍니다.", "연한 황갈색 수색에 마른 풀 향과 가벼운 쓴맛이 나지만, 작용은 가볍지 않습니다.", "음식과 곁들이기보다 단독으로 마시는 것이 맞습니다. 맛이 담담해 다른 음식의 맛을 방해하지는 않지만, 작용이 강한 음료라 식사 자리 음료로 두지 않는 편이 좋습니다. 술이나 다른 완하제와 함께 쓰는 것은 피하세요.", "과다 섭취와 장기 사용을 피하십시오. 임신·장 질환·약 복용 중에는 전문가와 상담하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조한 곳에 두고, 어린이 손이 닿지 않게 보관하십시오.", "번사엽 센나 약용 대용차 주의 무카페인"],
+      en: ["Senna Leaf Tea", "A medicinal material of dried senna leaflets — do not drink it as an everyday beverage and check cautions first.", "Not applicable (herbal)", "2 g to 250 ml", "1 infusion (only when needed)", "Steep at 85–95 °C for 10 minutes and drink once.", "Tinnevelly senna from southern India is the named origin; standardisation and source verification matter.", "Leaflets are shade-dried and sorted; a medicinal material managed as pharmaceutical raw material.", "Circulating under a tea name yet essentially medicinal, it shows the classification boundary.", "Pale yellow-brown liquor, dried-grass aroma and light bitterness, but action is not light.", "It is best drunk on its own rather than paired with food. The plain taste would not disturb a meal, but a drink with this strength does not belong on the table as a beverage. Avoid combining it with alcohol or other laxatives.", "Avoid excess and long use; consult a professional if pregnant, with bowel conditions, or medicated.", "Seal and keep dry, out of children's reach.", "senna leaf fanxie medicinal herbal caution caffeine free"],
+      "zh-CN": ["番泻叶", "番泻叶晒干的药用原料——请勿作日常饮品，先确认注意事项。", "不适用（代用茶）", "250毫升配2克", "1泡（仅在需要时）", "85~95度泡10分钟，只喝一次。", "印度南部蒂内韦利番泻为知名产地；标准化与来源确认重要。", "小叶阴干筛选；是作为药品原料管理的药用原料。", "以茶名流通但本质接近药用原料，显示分类边界。", "淡黄褐汤色，干草香与淡淡苦味，但作用不轻。", "宜单独饮用，不必配食物。味道平淡不会干扰餐食，但作用较强的饮品不适合放在餐桌上当饮料。避免与酒或其他泻药同用。", "避免过量与长期使用；怀孕、肠道疾病、服药者请咨询专业人士。", "密封置于干燥处，放在儿童接触不到处。", "番泻叶 泻叶 药用 代用茶 注意 无咖啡因"],
+      "zh-TW": ["番瀉葉", "番瀉葉曬乾的藥用原料——請勿作日常飲品，先確認注意事項。", "不適用（代用茶）", "250毫升配2公克", "1泡（僅在需要時）", "85~95度泡10分鐘，只喝一次。", "印度南部蒂內韋利番瀉為知名產地；標準化與來源確認重要。", "小葉陰乾篩選；是作為藥品原料管理的藥用原料。", "以茶名流通但本質接近藥用原料，顯示分類邊界。", "淡黃褐湯色，乾草香與淡淡苦味，但作用不輕。", "宜單獨飲用，不必配食物。味道平淡不會干擾餐食，但作用較強的飲品不適合放在餐桌上當飲料。避免與酒或其他瀉藥同用。", "避免過量與長期使用；懷孕、腸道疾病、服藥者請諮詢專業人士。", "密封置於乾燥處，放在兒童接觸不到處。", "番瀉葉 瀉葉 藥用 代用茶 注意 無咖啡因"],
     },
     {
       id: "herb-hongqiaomei",
@@ -25025,10 +25025,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [300, 300, 360],
       ox: 0,
-      ko: ["홍교매", "작은 분홍 꽃송이를 말린 꽃차 재료로, 색과 모양을 즐기는 것이 특징입니다. 학명은 확인이 엇갈립니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 5분, 2포 5분, 3포 6분.", "중국 운남 등 따뜻한 지역이 산지로 거론되나 종이 확정되지 않아 유통 정보 수준입니다.", "꽃송이를 낮은 온도에서 건조해 색과 모양을 지킵니다. 학명 확인이 엇갈려 종을 확정해 서술하지 않습니다.", "시장 명명과 학술 동정 사이의 간격을 밝히는 항목입니다.", "연한 분홍빛 수색에 옅은 꽃향과 담담한 단맛이 전개됩니다.", "꿀을 조금 넣은 레몬 음료 곁, 담백한 쌀과자, 연한 과일 디저트와 잘 맞습니다. 맛이 가벼워 디저트의 단맛을 방해하지 않고 잔의 색이 상차림을 밝게 합니다. 진한 초콜릿이나 커피와는 색과 향이 모두 묻히니 따로 즐기세요.", "식용 표시와 원재료명을 확인한 제품만 사용하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 색이 바래기 쉬우니 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오.", "홍교매차 홍교매 꽃차 대용차 분홍 무카페인"],
-      en: ["Hongqiaomei Flower Tea", "Dried small pink flower heads enjoyed for colour and form; scientific-name confirmation is inconsistent.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 5 minutes, then 5, then 6.", "Warm regions such as Yunnan are cited, but with species unsettled this stays trade information.", "Heads are dried at low temperature to keep colour and form; scientific-name confirmation is inconsistent, so species is not asserted.", "An entry stating the gap between market naming and academic identification.", "Pale pink liquor, faint floral scent and plain sweetness.", "It suits lightly honeyed lemon drinks, plain rice cakes and gentle fruit desserts. The light taste does not disturb a dessert's sweetness, and the colour brightens the table. Dark chocolate or coffee will bury both colour and scent, so enjoy those apart.", "Use only products with food labelling and ingredient name verified.", "Colour fades easily, so seal it somewhere dry away from light.", "hongqiaomei flower tea herbal pink caffeine free"],
-      "zh-CN": ["红巧梅茶", "小粉色花头晒干的花茶原料，欣赏颜色形态是特征；学名确认不一。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡5分钟，第二泡5分钟，第三泡6分钟。", "云南等温暖地区被提及为产地，但种未确定，停留在流通信息层面。", "花头低温干燥保色保形；学名确认不一，不确定种来叙述。", "说明市场命名与学术鉴定差距的条目。", "淡粉汤色，淡淡花香与平淡甜味。", "配加少许蜂蜜的柠檬饮品、清淡的米糕、柔和的水果甜点都合适。味道轻，不抢甜点的甜，杯中颜色又能点亮餐桌。浓巧克力或咖啡会盖住颜色与香气，最好分开。", "只使用确认食用标识与原料名的产品。", "颜色易褪，应密封置于避光干燥处。", "红巧梅茶 红巧梅 花茶 代用茶 粉色 无咖啡因"],
-      "zh-TW": ["紅巧梅茶", "小粉色花頭曬乾的花茶原料，欣賞顏色形態是特征；學名確認不一。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡5分鐘，第二泡5分鐘，第三泡6分鐘。", "雲南等溫暖地區被提及為產地，但種未確定，停留在流通資訊層面。", "花頭低溫乾燥保色保形；學名確認不一，不確定種來敘述。", "說明市場命名與學術鑑定差距的條目。", "淡粉湯色，淡淡花香與平淡甜味。", "配加少許蜂蜜的檸檬飲品、清淡的米糕、柔和的水果甜點都合適。味道輕，不搶甜點的甜，杯中顏色又能點亮餐桌。濃巧克力或咖啡會蓋住顏色與香氣，最好分開。", "只使用確認食用標識與原料名的產品。", "顏色易褪，應密封置於避光乾燥處。", "紅巧梅茶 紅巧梅 花茶 代用茶 粉色 無咖啡因"],
+      ko: ["홍교매", "작은 분홍 꽃송이를 말린 꽃차 재료 — 색과 모양을 즐기는 것이 특징입니다. 학명은 확인이 엇갈립니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 5분, 2포 5분, 3포 6분.", "중국 운남 등 따뜻한 지역이 산지로 거론되나 종이 확정되지 않아 유통 정보 수준입니다.", "꽃송이를 낮은 온도에서 건조해 색과 모양을 지킵니다. 학명 확인이 엇갈려 종을 확정해 서술하지 않습니다.", "시장 명명과 학술 동정 사이의 간격을 밝히는 항목입니다.", "연한 분홍빛 수색에 옅은 꽃향과 담담한 단맛이 전개됩니다.", "꿀을 조금 넣은 레몬 음료 곁, 담백한 쌀과자, 연한 과일 디저트와 잘 맞습니다. 맛이 가벼워 디저트의 단맛을 방해하지 않고 잔의 색이 상차림을 밝게 합니다. 진한 초콜릿이나 커피와는 색과 향이 모두 묻히니 따로 즐기세요.", "식용 표시와 원재료명을 확인한 제품만 사용하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 색이 바래기 쉬우니 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오.", "홍교매차 홍교매 꽃차 대용차 분홍 무카페인"],
+      en: ["Hongqiaomei Flower Tea", "Dried small pink flower heads enjoyed for colour and form — scientific-name confirmation is inconsistent.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 5 minutes, then 5, then 6.", "Warm regions such as Yunnan are cited, but with species unsettled this stays trade information.", "Heads are dried at low temperature to keep colour and form; scientific-name confirmation is inconsistent, so species is not asserted.", "An entry stating the gap between market naming and academic identification.", "Pale pink liquor, faint floral scent and plain sweetness.", "It suits lightly honeyed lemon drinks, plain rice cakes and gentle fruit desserts. The light taste does not disturb a dessert's sweetness, and the colour brightens the table. Dark chocolate or coffee will bury both colour and scent, so enjoy those apart.", "Use only products with food labelling and ingredient name verified.", "Colour fades easily, so seal it somewhere dry away from light.", "hongqiaomei flower tea herbal pink caffeine free"],
+      "zh-CN": ["红巧梅茶", "小粉色花头晒干的花茶原料，欣赏颜色形态是特征——学名确认不一。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡5分钟，第二泡5分钟，第三泡6分钟。", "云南等温暖地区被提及为产地，但种未确定，停留在流通信息层面。", "花头低温干燥保色保形；学名确认不一，不确定种来叙述。", "说明市场命名与学术鉴定差距的条目。", "淡粉汤色，淡淡花香与平淡甜味。", "配加少许蜂蜜的柠檬饮品、清淡的米糕、柔和的水果甜点都合适。味道轻，不抢甜点的甜，杯中颜色又能点亮餐桌。浓巧克力或咖啡会盖住颜色与香气，最好分开。", "只使用确认食用标识与原料名的产品。", "颜色易褪，应密封置于避光干燥处。", "红巧梅茶 红巧梅 花茶 代用茶 粉色 无咖啡因"],
+      "zh-TW": ["紅巧梅茶", "小粉色花頭曬乾的花茶原料，欣賞顏色形態是特征——學名確認不一。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡5分鐘，第二泡5分鐘，第三泡6分鐘。", "雲南等溫暖地區被提及為產地，但種未確定，停留在流通資訊層面。", "花頭低溫乾燥保色保形；學名確認不一，不確定種來敘述。", "說明市場命名與學術鑑定差距的條目。", "淡粉湯色，淡淡花香與平淡甜味。", "配加少許蜂蜜的檸檬飲品、清淡的米糕、柔和的水果甜點都合適。味道輕，不搶甜點的甜，杯中顏色又能點亮餐桌。濃巧克力或咖啡會蓋住顏色與香氣，最好分開。", "只使用確認食用標識與原料名的產品。", "顏色易褪，應密封置於避光乾燥處。", "紅巧梅茶 紅巧梅 花茶 代用茶 粉色 無咖啡因"],
     },
     {
       id: "herb-jiaogulan",
@@ -25045,10 +25045,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["교고람", "돌외 잎과 줄기를 말린 대용차로, 은은한 쓴맛 뒤 단맛이 도는 흐름이 특징입니다.", "해당 없음 (대용차)", "200ml에 3g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 남방 산간 지역이 중심 산지입니다. 가공 상태가 산지명보다 중요합니다.", "잎과 줄기를 살청해 비벼 말리거나 건조해 자릅니다. 살청 여부가 풋향과 단맛의 균형을 정합니다.", "민간 음료에서 성분 연구와 함께 상품으로 퍼진 궤적이 전해집니다.", "풀 향과 은은한 쓴맛 뒤에 단맛이 돌고 뒷맛은 개운합니다.", "담백한 한식 반찬, 구운 생선, 기름지지 않은 식사와 잘 맞습니다. 쓴맛과 단맛의 흐름이 입안을 정리해 식사 중 음료로 무리가 없습니다. 아주 단 디저트와는 쓴맛이 도드라질 수 있어 따로 즐기세요.", "짧게 우리면 쓴맛과 단맛의 균형이 좋습니다. 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 향이 빠지면 맛의 흐름이 평평해집니다.", "교고람차 돌외 대용차 잎차 무카페인 중국"],
-      en: ["Jiaogulan Tea", "A substitute tea of dried jiaogulan leaves and stems, marked by sweetness circling behind faint bitterness.", "Not applicable (herbal)", "3 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Southern Chinese mountain country is the centre; processing state matters more than origin name.", "Leaves and stems are fixed, rolled and dried, or dried and cut; fixation divides green aroma from sweetness.", "A folk drink spreading as commodity alongside constituent research is its path.", "Green aroma and faint bitterness, sweetness behind, finish refreshing.", "Plain Korean side dishes, grilled fish and non-greasy meals suit it well. The bitter-to-sweet flow tidies the palate, so it works as a mealtime drink. With very sweet desserts the bitterness can stand out, so enjoy those apart.", "Brief steeping balances bitterness and sweetness; take care if medicated.", "Seal it somewhere dry and dark; lost aroma flattens the taste flow.", "jiaogulan gynostemma herbal leaf tea caffeine free china"],
-      "zh-CN": ["绞股蓝茶", "绞股蓝叶茎晒干的代用茶，特征是淡淡苦味后甜味回转。", "不适用（代用茶）", "200毫升配3克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "中国南方山间为中心产地；加工状态比产地名重要。", "叶茎杀青揉捻晒干或干燥切碎；杀青与否决定青香与甜味平衡。", "民间饮品随成分研究传播为商品是其轨迹。", "青草香与淡淡苦味后甜味回转，余味清爽。", "配清淡的家常小菜、烤鱼、不油腻的餐食都合适。苦转甜的流程能清口，作佐餐饮品很自然。很甜的甜点会衬得苦味突出，最好分开。", "短泡苦甜平衡好；服药者请注意。", "密封置于干燥暗处；香气散失使味道流动平淡。", "绞股蓝茶 绞股蓝 代用茶 叶茶 无咖啡因 中国"],
-      "zh-TW": ["絞股藍茶", "絞股藍葉莖曬乾的代用茶，特征是淡淡苦味後甜味回轉。", "不適用（代用茶）", "200毫升配3公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "中國南方山間為中心產地；加工狀態比產地名重要。", "葉莖殺青揉捻曬乾或乾燥切碎；殺青與否決定青香與甜味平衡。", "民間飲品隨成分研究傳播為商品是其軌跡。", "青草香與淡淡苦味後甜味回轉，餘味清爽。", "配清淡的家常小菜、烤魚、不油膩的餐食都合適。苦轉甜的流程能清口，作佐餐飲品很自然。很甜的甜點會襯得苦味突出，最好分開。", "短泡苦甜平衡好；服藥者請注意。", "密封置於乾燥暗處；香氣散失使味道流動平淡。", "絞股藍茶 絞股藍 代用茶 葉茶 無咖啡因 中國"],
+      ko: ["교고람", "돌외 잎과 줄기를 말린 대용차 — 은은한 쓴맛 뒤 단맛이 도는 흐름이 특징입니다.", "해당 없음 (대용차)", "200ml에 3g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 남방 산간 지역이 중심 산지입니다. 가공 상태가 산지명보다 중요합니다.", "잎과 줄기를 살청해 비벼 말리거나 건조해 자릅니다. 살청 여부가 풋향과 단맛의 균형을 정합니다.", "민간 음료에서 성분 연구와 함께 상품으로 퍼진 궤적이 전해집니다.", "풀 향과 은은한 쓴맛 뒤에 단맛이 돌고 뒷맛은 개운합니다.", "담백한 한식 반찬, 구운 생선, 기름지지 않은 식사와 잘 맞습니다. 쓴맛과 단맛의 흐름이 입안을 정리해 식사 중 음료로 무리가 없습니다. 아주 단 디저트와는 쓴맛이 도드라질 수 있어 따로 즐기세요.", "짧게 우리면 쓴맛과 단맛의 균형이 좋습니다. 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 향이 빠지면 맛의 흐름이 평평해집니다.", "교고람차 돌외 대용차 잎차 무카페인 중국"],
+      en: ["Jiaogulan Tea", "A substitute tea of dried jiaogulan leaves and stems — marked by sweetness circling behind faint bitterness.", "Not applicable (herbal)", "3 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Southern Chinese mountain country is the centre; processing state matters more than origin name.", "Leaves and stems are fixed, rolled and dried, or dried and cut; fixation divides green aroma from sweetness.", "A folk drink spreading as commodity alongside constituent research is its path.", "Green aroma and faint bitterness, sweetness behind, finish refreshing.", "Plain Korean side dishes, grilled fish and non-greasy meals suit it well. The bitter-to-sweet flow tidies the palate, so it works as a mealtime drink. With very sweet desserts the bitterness can stand out, so enjoy those apart.", "Brief steeping balances bitterness and sweetness; take care if medicated.", "Seal it somewhere dry and dark; lost aroma flattens the taste flow.", "jiaogulan gynostemma herbal leaf tea caffeine free china"],
+      "zh-CN": ["绞股蓝茶", "绞股蓝叶茎晒干的代用茶——特征是淡淡苦味后甜味回转。", "不适用（代用茶）", "200毫升配3克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "中国南方山间为中心产地；加工状态比产地名重要。", "叶茎杀青揉捻晒干或干燥切碎；杀青与否决定青香与甜味平衡。", "民间饮品随成分研究传播为商品是其轨迹。", "青草香与淡淡苦味后甜味回转，余味清爽。", "配清淡的家常小菜、烤鱼、不油腻的餐食都合适。苦转甜的流程能清口，作佐餐饮品很自然。很甜的甜点会衬得苦味突出，最好分开。", "短泡苦甜平衡好；服药者请注意。", "密封置于干燥暗处；香气散失使味道流动平淡。", "绞股蓝茶 绞股蓝 代用茶 叶茶 无咖啡因 中国"],
+      "zh-TW": ["絞股藍茶", "絞股藍葉莖曬乾的代用茶——特征是淡淡苦味後甜味回轉。", "不適用（代用茶）", "200毫升配3公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "中國南方山間為中心產地；加工狀態比產地名重要。", "葉莖殺青揉捻曬乾或乾燥切碎；殺青與否決定青香與甜味平衡。", "民間飲品隨成分研究傳播為商品是其軌跡。", "青草香與淡淡苦味後甜味回轉，餘味清爽。", "配清淡的家常小菜、烤魚、不油膩的餐食都合適。苦轉甜的流程能清口，作佐餐飲品很自然。很甜的甜點會襯得苦味突出，最好分開。", "短泡苦甜平衡好；服藥者請注意。", "密封置於乾燥暗處；香氣散失使味道流動平淡。", "絞股藍茶 絞股藍 代用茶 葉茶 無咖啡因 中國"],
     },
     {
       id: "herb-honeysuckle",
@@ -25065,10 +25065,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["금은화", "인동꽃 봉오리를 말린 재료로, 꿀 같은 꽃향과 가벼운 쓴맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 산동성·하남성 등 재배지가 산지입니다. 수확 시기와 건조 속도가 품질을 좌우합니다.", "피기 직전 봉오리를 따서 빠르게 건조합니다. 건조 속도가 색과 향을 지킵니다.", "흰 꽃이 노랗게 바뀌는 모습에서 이름이 왔다고 전해집니다.", "꿀 같은 꽃향과 가벼운 쓴맛 뒤에 은은한 단맛이 돕니다.", "꿀떡, 담백한 쌀과자, 배 같은 연한 과일과 잘 맞습니다. 꽃향이 단맛과 자연스럽게 이어지고 가벼운 쓴맛이 입안을 정리합니다. 진한 향신료 음식이나 커피와는 향이 묻히니 따로 즐기세요.", "짧게 우리면 꽃향이 살아 있습니다. 임신 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 습기에 색과 향이 바랩니다.", "금은화차 인동꽃 대용차 꽃차 무카페인 중국"],
-      en: ["Honeysuckle Flower Tea", "Dried honeysuckle buds, marked by honey-like floral scent and light bitterness.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Growing areas such as Shandong and Henan in China; harvest timing and drying speed govern quality.", "Buds just before opening are picked and dried quickly; drying speed keeps colour and scent.", "White flowers turning yellow are told as the name's origin.", "Honey-like floral scent and light bitterness, faint sweetness behind.", "Honey rice cakes, plain rice snacks and gentle fruits such as pear suit it well. The floral scent flows naturally into sweetness while the light bitterness tidies the palate. Strong spices or coffee will bury the aroma, so enjoy those apart.", "Brief steeping keeps floral scent alive; take care in pregnancy.", "Seal it somewhere dry and dark; moisture fades colour and scent.", "honeysuckle jinyin hua herbal flower tea caffeine free"],
-      "zh-CN": ["金银花茶", "忍冬花苞晒干的原料，特征是蜂蜜般花香与淡淡苦味。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "中国山东、河南等栽培地为产地；采收时期与干燥速度决定品质。", "采摘开花前花苞快速干燥；干燥速度保色保香。", "白花变黄被讲述为名称由来。", "蜂蜜般花香与淡淡苦味后含蓄甜味回转。", "配蜂蜜年糕、清淡的米糕、梨等柔和水果都合适。花香与甜味自然相连，淡淡苦味又能清口。香料重的食物或咖啡会盖住香气，最好分开。", "短泡花香鲜活；怀孕者请注意。", "密封置于干燥暗处；受潮颜色香气褪去。", "金银花茶 金银花 代用茶 花茶 无咖啡因 中国"],
-      "zh-TW": ["金銀花茶", "忍冬花苞曬乾的原料，特征是蜂蜜般花香與淡淡苦味。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "中國山東、河南等栽培地為產地；採收時期與乾燥速度決定品質。", "採摘開花前花苞快速乾燥；乾燥速度保色保香。", "白花變黃被講述為名稱由來。", "蜂蜜般花香與淡淡苦味後含蓄甜味回轉。", "配蜂蜜年糕、清淡的米糕、梨等柔和水果都合適。花香與甜味自然相連，淡淡苦味又能清口。香料重的食物或咖啡會蓋住香氣，最好分開。", "短泡花香鮮活；懷孕者請注意。", "密封置於乾燥暗處；受潮顏色香氣褪去。", "金銀花茶 金銀花 代用茶 花茶 無咖啡因 中國"],
+      ko: ["금은화", "인동꽃 봉오리를 말린 재료 — 꿀 같은 꽃향과 가벼운 쓴맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 산동성·하남성 등 재배지가 산지입니다. 수확 시기와 건조 속도가 품질을 좌우합니다.", "피기 직전 봉오리를 따서 빠르게 건조합니다. 건조 속도가 색과 향을 지킵니다.", "흰 꽃이 노랗게 바뀌는 모습에서 이름이 왔다고 전해집니다.", "꿀 같은 꽃향과 가벼운 쓴맛 뒤에 은은한 단맛이 돕니다.", "꿀떡, 담백한 쌀과자, 배 같은 연한 과일과 잘 맞습니다. 꽃향이 단맛과 자연스럽게 이어지고 가벼운 쓴맛이 입안을 정리합니다. 진한 향신료 음식이나 커피와는 향이 묻히니 따로 즐기세요.", "짧게 우리면 꽃향이 살아 있습니다. 임신 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 습기에 색과 향이 바랩니다.", "금은화차 인동꽃 대용차 꽃차 무카페인 중국"],
+      en: ["Honeysuckle Flower Tea", "Dried honeysuckle buds — marked by honey-like floral scent and light bitterness.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Growing areas such as Shandong and Henan in China; harvest timing and drying speed govern quality.", "Buds just before opening are picked and dried quickly; drying speed keeps colour and scent.", "White flowers turning yellow are told as the name's origin.", "Honey-like floral scent and light bitterness, faint sweetness behind.", "Honey rice cakes, plain rice snacks and gentle fruits such as pear suit it well. The floral scent flows naturally into sweetness while the light bitterness tidies the palate. Strong spices or coffee will bury the aroma, so enjoy those apart.", "Brief steeping keeps floral scent alive; take care in pregnancy.", "Seal it somewhere dry and dark; moisture fades colour and scent.", "honeysuckle jinyin hua herbal flower tea caffeine free"],
+      "zh-CN": ["金银花茶", "忍冬花苞晒干的原料——特征是蜂蜜般花香与淡淡苦味。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "中国山东、河南等栽培地为产地；采收时期与干燥速度决定品质。", "采摘开花前花苞快速干燥；干燥速度保色保香。", "白花变黄被讲述为名称由来。", "蜂蜜般花香与淡淡苦味后含蓄甜味回转。", "配蜂蜜年糕、清淡的米糕、梨等柔和水果都合适。花香与甜味自然相连，淡淡苦味又能清口。香料重的食物或咖啡会盖住香气，最好分开。", "短泡花香鲜活；怀孕者请注意。", "密封置于干燥暗处；受潮颜色香气褪去。", "金银花茶 金银花 代用茶 花茶 无咖啡因 中国"],
+      "zh-TW": ["金銀花茶", "忍冬花苞曬乾的原料——特征是蜂蜜般花香與淡淡苦味。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "中國山東、河南等栽培地為產地；採收時期與乾燥速度決定品質。", "採摘開花前花苞快速乾燥；乾燥速度保色保香。", "白花變黃被講述為名稱由來。", "蜂蜜般花香與淡淡苦味後含蓄甜味回轉。", "配蜂蜜年糕、清淡的米糕、梨等柔和水果都合適。花香與甜味自然相連，淡淡苦味又能清口。香料重的食物或咖啡會蓋住香氣，最好分開。", "短泡花香鮮活；懷孕者請注意。", "密封置於乾燥暗處；受潮顏色香氣褪去。", "金銀花茶 金銀花 代用茶 花茶 無咖啡因 中國"],
     },
     {
       id: "herb-calendula",
@@ -25085,10 +25085,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["금잔화", "금잔화 꽃잎을 말린 꽃차로, 황금빛 수색과 가벼운 쓴맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "지중해 연안 원산이며 이집트가 재배 산지로 거론됩니다. 건조 상태가 색을 좌우합니다.", "활짝 핀 꽃잎을 낮은 온도로 건조해 주황빛을 지킵니다.", "정원 꽃이 식품과 음료로 확장되고 블렌딩 색 재료가 된 궤적이 전해집니다.", "황금빛 수색에 풀과 꽃 향, 가벼운 쓴맛과 은은한 단맛이 겹칩니다.", "레몬 과자, 담백한 스콘, 연한 과일 샐러드와 잘 맞습니다. 가벼운 쓴맛이 단맛을 정리해 주고 황금빛 수색이 상차림에 색을 더합니다. 진한 초콜릿이나 향신료 음식과는 향이 부딪히니 따로 즐기세요.", "짧게 우리면 색과 향의 균형이 좋습니다. 국화과 알레르기에 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 빛과 산소에 색이 바래니 밀봉해 어두운 곳에 두십시오.", "금잔화차 칼렌듈라 대용차 꽃차 무카페인 중국"],
-      en: ["Calendula Flower Tea", "A flower tea of dried calendula petals, marked by golden liquor and light bitterness.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Native to the Mediterranean with Egypt a cited origin; drying state governs colour.", "Open-flower petals are dried at low temperature to keep orange colour.", "A garden flower expanding into food and drink and blend colour material is its path.", "Golden liquor, grass-and-flower aroma, light bitterness and faint sweetness.", "Lemon sweets, plain scones and gentle fruit salads suit it well. The light bitterness tidies sweetness, and the golden colour adds brightness to the table. Dark chocolate or spiced food clashes with the scent, so enjoy those apart.", "Brief steeping balances colour and aroma; mind Asteraceae allergy.", "Colour fades in light and oxygen, so seal it in the dark.", "calendula jinzhan hua herbal flower tea caffeine free"],
-      "zh-CN": ["金盏花茶", "金盏花瓣晒干的花茶，特征是金色汤色与淡淡苦味。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "原产地中海，埃及为栽培产地；干燥状态决定颜色。", "盛开花瓣低温干燥保橙色。", "园艺花向食品饮品扩张并成为拼配颜色原料是其轨迹。", "金色汤色，草与花香气，淡淡苦味与含蓄甜味。", "配柠檬点心、清淡的司康、柔和的水果沙拉都合适。淡淡苦味能整理甜味，金黄汤色又为餐桌添色。浓巧克力或香料食物会与香气相冲，最好分开。", "短泡颜色香气平衡好；注意菊科过敏。", "颜色遇光氧褪去，应密封置于暗处。", "金盏花茶 金盏花 代用茶 花茶 无咖啡因 中国"],
-      "zh-TW": ["金盞花茶", "金盞花瓣曬乾的花茶，特征是金色湯色與淡淡苦味。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "原產地中海，埃及為栽培產地；乾燥狀態決定顏色。", "盛開花瓣低溫乾燥保橙色。", "園藝花向食品飲品擴張並成為拼配顏色原料是其軌跡。", "金色湯色，草與花香氣，淡淡苦味與含蓄甜味。", "配檸檬點心、清淡的司康、柔和的水果沙拉都合適。淡淡苦味能整理甜味，金黃湯色又為餐桌添色。濃巧克力或香料食物會與香氣相衝，最好分開。", "短泡顏色香氣平衡好；注意菊科過敏。", "顏色遇光氧褪去，應密封置於暗處。", "金盞花茶 金盞花 代用茶 花茶 無咖啡因 中國"],
+      ko: ["금잔화", "금잔화 꽃잎을 말린 꽃차 — 황금빛 수색과 가벼운 쓴맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "지중해 연안 원산이며 이집트가 재배 산지로 거론됩니다. 건조 상태가 색을 좌우합니다.", "활짝 핀 꽃잎을 낮은 온도로 건조해 주황빛을 지킵니다.", "정원 꽃이 식품과 음료로 확장되고 블렌딩 색 재료가 된 궤적이 전해집니다.", "황금빛 수색에 풀과 꽃 향, 가벼운 쓴맛과 은은한 단맛이 겹칩니다.", "레몬 과자, 담백한 스콘, 연한 과일 샐러드와 잘 맞습니다. 가벼운 쓴맛이 단맛을 정리해 주고 황금빛 수색이 상차림에 색을 더합니다. 진한 초콜릿이나 향신료 음식과는 향이 부딪히니 따로 즐기세요.", "짧게 우리면 색과 향의 균형이 좋습니다. 국화과 알레르기에 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 빛과 산소에 색이 바래니 밀봉해 어두운 곳에 두십시오.", "금잔화차 칼렌듈라 대용차 꽃차 무카페인 중국"],
+      en: ["Calendula Flower Tea", "A flower tea of dried calendula petals — marked by golden liquor and light bitterness.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Native to the Mediterranean with Egypt a cited origin; drying state governs colour.", "Open-flower petals are dried at low temperature to keep orange colour.", "A garden flower expanding into food and drink and blend colour material is its path.", "Golden liquor, grass-and-flower aroma, light bitterness and faint sweetness.", "Lemon sweets, plain scones and gentle fruit salads suit it well. The light bitterness tidies sweetness, and the golden colour adds brightness to the table. Dark chocolate or spiced food clashes with the scent, so enjoy those apart.", "Brief steeping balances colour and aroma; mind Asteraceae allergy.", "Colour fades in light and oxygen, so seal it in the dark.", "calendula jinzhan hua herbal flower tea caffeine free"],
+      "zh-CN": ["金盏花茶", "金盏花瓣晒干的花茶——特征是金色汤色与淡淡苦味。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "原产地中海，埃及为栽培产地；干燥状态决定颜色。", "盛开花瓣低温干燥保橙色。", "园艺花向食品饮品扩张并成为拼配颜色原料是其轨迹。", "金色汤色，草与花香气，淡淡苦味与含蓄甜味。", "配柠檬点心、清淡的司康、柔和的水果沙拉都合适。淡淡苦味能整理甜味，金黄汤色又为餐桌添色。浓巧克力或香料食物会与香气相冲，最好分开。", "短泡颜色香气平衡好；注意菊科过敏。", "颜色遇光氧褪去，应密封置于暗处。", "金盏花茶 金盏花 代用茶 花茶 无咖啡因 中国"],
+      "zh-TW": ["金盞花茶", "金盞花瓣曬乾的花茶——特征是金色湯色與淡淡苦味。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "原產地中海，埃及為栽培產地；乾燥狀態決定顏色。", "盛開花瓣低溫乾燥保橙色。", "園藝花向食品飲品擴張並成為拼配顏色原料是其軌跡。", "金色湯色，草與花香氣，淡淡苦味與含蓄甜味。", "配檸檬點心、清淡的司康、柔和的水果沙拉都合適。淡淡苦味能整理甜味，金黃湯色又為餐桌添色。濃巧克力或香料食物會與香氣相衝，最好分開。", "短泡顏色香氣平衡好；注意菊科過敏。", "顏色遇光氧褪去，應密封置於暗處。", "金盞花茶 金盞花 代用茶 花茶 無咖啡因 中國"],
     },
     {
       id: "herb-carnation",
@@ -25105,10 +25105,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["카네이션", "식용 카네이션 꽃잎을 말린 꽃차로, 연분홍 수색과 은은한 꽃향이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "80~90도에서 3분, 2포 3분, 3포 4분.", "식용으로 가공한 꽃잎을 씁니다. 꽃받침 제거와 건조 상태가 품질을 좌우합니다.", "꽃잎에서 쓴 꽃받침을 제거하고 낮은 온도로 건조합니다. 식용 가공 확인이 전제입니다.", "관상 문화가 식품으로 확장된 꽃차로 전해집니다.", "연한 분홍빛 수색에 은은한 꽃향과 가벼운 단맛이 전개됩니다.", "담백한 쌀과자, 연한 과일 디저트, 꿀을 조금 넣은 따뜻한 음료 곁에 잘 맞습니다. 향이 섬세해 단맛을 방해하지 않고 색이 상차림을 부드럽게 합니다. 커피나 진한 향신료 음식과는 향이 묻히니 따로 즐기세요.", "식용으로 표시된 제품만 사용하십시오. 짧게 우리면 색이 맑습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 색이 바래기 쉬우니 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오.", "카네이션차 카네이션꽃 대용차 꽃차 무카페인"],
-      en: ["Carnation Flower Tea", "A flower tea of dried edible carnation petals, marked by pale pink liquor and gentle scent.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "80–90 °C for 3 minutes, then 3, then 4.", "Food-processed petals are used; calyx removal and drying govern quality.", "Bitter calyx is removed from petals and dried at low temperature; food processing is the premise.", "Ornamental culture expanding into food is its flower-tea path.", "Pale pink liquor, gentle floral scent and light sweetness.", "Plain rice cakes, gentle fruit desserts and lightly honeyed warm drinks suit it well. The delicate scent does not disturb sweetness, and the colour softens the table. Coffee or heavily spiced food will bury the aroma, so enjoy those apart.", "Use only food-labelled products; brief steeping keeps colour clear.", "Colour fades easily, so seal it somewhere dry away from light.", "carnation flower tea clavel herbal caffeine free"],
-      "zh-CN": ["康乃馨茶", "食用康乃馨花瓣晒干的花茶，特征是淡粉汤色与含蓄花香。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "80~90度泡3分钟，第二泡3分钟，第三泡4分钟。", "使用食用加工花瓣；花萼去除与干燥决定品质。", "花瓣去除苦花萼低温干燥；食用加工是前提。", "观赏文化向食品扩张是其花茶轨迹。", "淡粉汤色，含蓄花香与轻甜。", "配清淡的米糕、柔和的水果甜点、加少许蜂蜜的温饮都合适。香气细腻，不抢甜味，颜色又让餐桌柔和。咖啡或香料重的食物会盖住香气，最好分开。", "只使用食用标识产品；短泡颜色清澈。", "颜色易褪，应密封置于避光干燥处。", "康乃馨茶 康乃馨 代用茶 花茶 无咖啡因"],
-      "zh-TW": ["康乃馨茶", "食用康乃馨花瓣曬乾的花茶，特征是淡粉湯色與含蓄花香。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "80~90度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "使用食用加工花瓣；花萼去除與乾燥決定品質。", "花瓣去除苦花萼低溫乾燥；食用加工是前提。", "觀賞文化向食品擴張是其花茶軌跡。", "淡粉湯色，含蓄花香與輕甜。", "配清淡的米糕、柔和的水果甜點、加少許蜂蜜的溫飲都合適。香氣細膩，不搶甜味，顏色又讓餐桌柔和。咖啡或香料重的食物會蓋住香氣，最好分開。", "只使用食用標識產品；短泡顏色清澈。", "顏色易褪，應密封置於避光乾燥處。", "康乃馨茶 康乃馨 代用茶 花茶 無咖啡因"],
+      ko: ["카네이션", "식용 카네이션 꽃잎을 말린 꽃차 — 연분홍 수색과 은은한 꽃향이 특징입니다.", "해당 없음 (대용차)", "200ml에 2g", "2~3회", "80~90도에서 3분, 2포 3분, 3포 4분.", "식용으로 가공한 꽃잎을 씁니다. 꽃받침 제거와 건조 상태가 품질을 좌우합니다.", "꽃잎에서 쓴 꽃받침을 제거하고 낮은 온도로 건조합니다. 식용 가공 확인이 전제입니다.", "관상 문화가 식품으로 확장된 꽃차로 전해집니다.", "연한 분홍빛 수색에 은은한 꽃향과 가벼운 단맛이 전개됩니다.", "담백한 쌀과자, 연한 과일 디저트, 꿀을 조금 넣은 따뜻한 음료 곁에 잘 맞습니다. 향이 섬세해 단맛을 방해하지 않고 색이 상차림을 부드럽게 합니다. 커피나 진한 향신료 음식과는 향이 묻히니 따로 즐기세요.", "식용으로 표시된 제품만 사용하십시오. 짧게 우리면 색이 맑습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 색이 바래기 쉬우니 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오.", "카네이션차 카네이션꽃 대용차 꽃차 무카페인"],
+      en: ["Carnation Flower Tea", "A flower tea of dried edible carnation petals — marked by pale pink liquor and gentle scent.", "Not applicable (herbal)", "2 g to 200 ml", "2–3 infusions", "80–90 °C for 3 minutes, then 3, then 4.", "Food-processed petals are used; calyx removal and drying govern quality.", "Bitter calyx is removed from petals and dried at low temperature; food processing is the premise.", "Ornamental culture expanding into food is its flower-tea path.", "Pale pink liquor, gentle floral scent and light sweetness.", "Plain rice cakes, gentle fruit desserts and lightly honeyed warm drinks suit it well. The delicate scent does not disturb sweetness, and the colour softens the table. Coffee or heavily spiced food will bury the aroma, so enjoy those apart.", "Use only food-labelled products; brief steeping keeps colour clear.", "Colour fades easily, so seal it somewhere dry away from light.", "carnation flower tea clavel herbal caffeine free"],
+      "zh-CN": ["康乃馨茶", "食用康乃馨花瓣晒干的花茶——特征是淡粉汤色与含蓄花香。", "不适用（代用茶）", "200毫升配2克", "2~3泡", "80~90度泡3分钟，第二泡3分钟，第三泡4分钟。", "使用食用加工花瓣；花萼去除与干燥决定品质。", "花瓣去除苦花萼低温干燥；食用加工是前提。", "观赏文化向食品扩张是其花茶轨迹。", "淡粉汤色，含蓄花香与轻甜。", "配清淡的米糕、柔和的水果甜点、加少许蜂蜜的温饮都合适。香气细腻，不抢甜味，颜色又让餐桌柔和。咖啡或香料重的食物会盖住香气，最好分开。", "只使用食用标识产品；短泡颜色清澈。", "颜色易褪，应密封置于避光干燥处。", "康乃馨茶 康乃馨 代用茶 花茶 无咖啡因"],
+      "zh-TW": ["康乃馨茶", "食用康乃馨花瓣曬乾的花茶——特征是淡粉湯色與含蓄花香。", "不適用（代用茶）", "200毫升配2公克", "2~3泡", "80~90度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "使用食用加工花瓣；花萼去除與乾燥決定品質。", "花瓣去除苦花萼低溫乾燥；食用加工是前提。", "觀賞文化向食品擴張是其花茶軌跡。", "淡粉湯色，含蓄花香與輕甜。", "配清淡的米糕、柔和的水果甜點、加少許蜂蜜的溫飲都合適。香氣細膩，不搶甜味，顏色又讓餐桌柔和。咖啡或香料重的食物會蓋住香氣，最好分開。", "只使用食用標識產品；短泡顏色清澈。", "顏色易褪，應密封置於避光乾燥處。", "康乃馨茶 康乃馨 代用茶 花茶 無咖啡因"],
     },
     {
       id: "herb-kuding",
@@ -25125,10 +25125,10 @@ window.TEAFaiData = (function () {
       w: "250ml",
       s: [60, 90, 120],
       ox: 0,
-      ko: ["고정", "쓴맛이 강하고 뒤에 단맛이 도는 잎 대용차로, 적은 양으로 짧게 우리는 것이 특징입니다.", "해당 없음 (대용차)", "250ml에 2g", "3회", "90~100도에서 1분, 2포 1분 30초, 3포 2분.", "해남 큰잎 고정과 사천 작은잎 고정이 대표적입니다. 재료 종 확인이 중요합니다.", "잎을 살청해 바늘처럼 말거나 돌돌 말아 건조합니다. 재료 종이 쓴맛을 가릅니다.", "같은 이름 아래 재료가 갈리는 지역 대용차 명명의 사례로 전해집니다.", "또렷한 쓴맛이 먼저 오고 삼킨 뒤 단맛이 길게 돕니다.", "기름진 고기 요리, 매운 음식, 짠 반찬과 잘 맞습니다. 쓴맛이 기름기와 매운맛을 끊어 주고 뒤의 단맛이 입안을 정리합니다. 섬세한 디저트와는 쓴맛이 앞설 수 있어 따로 즐기세요.", "적은 양으로 짧게 우리십시오. 많이 넣으면 쓴맛이 과해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 습기에 향과 맛이 변합니다.", "고정 고딩 고딩차 고정차 쓴맛 대용차 잎차 무카페인"],
-      en: ["Kuding Tea", "A leaf substitute of strong bitterness and sweetness behind, steeped small and brief.", "Not applicable (herbal)", "2 g to 250 ml", "3 infusions", "90–100 °C for 1 minute, then 1.5, then 2.", "Hainan large-leaf and Sichuan small-leaf lead; species verification matters.", "Leaves are fixed and rolled needle-thin or curled and dried; material species divides bitterness.", "Materials dividing under one name show regional substitute-tea naming.", "Clear bitterness first, sweetness circling long after swallowing.", "Fatty meat dishes, spicy food and salty side dishes suit it well. The bitterness cuts through fat and heat, and the returning sweetness tidies the palate. With delicate desserts the bitterness can step forward, so enjoy those apart.", "Steep small amounts briefly; much leaf makes bitterness excessive.", "Seal it somewhere dry and dark; moisture changes aroma and taste.", "kuding bitter leaf tea herbal caffeine free china"],
-      "zh-CN": ["苦丁茶", "苦味强、后甜味回转的叶代用茶，少量短泡是特征。", "不适用（代用茶）", "250毫升配2克", "3泡", "90~100度泡1分钟，第二泡1分30秒，第三泡2分钟。", "海南大叶苦丁与四川小叶苦丁为代表；确认原料种重要。", "叶子杀青揉成针细或卷曲干燥；原料种决定苦味。", "同一名称下原料分化显示地区代用茶命名。", "鲜明苦味先至，吞咽后甜味久转。", "配油腻的肉菜、辣味食物、咸味小菜都合适。苦味切断油腻与辣，之后的甜又能清口。细腻的甜点会被苦味盖过，最好分开。", "少量短泡；叶多苦味过强。", "密封置于干燥暗处；受潮香气味道改变。", "苦丁茶 苦丁 苦味 代用茶 叶茶 无咖啡因"],
-      "zh-TW": ["苦丁茶", "苦味強、後甜味回轉的葉代用茶，少量短泡是特征。", "不適用（代用茶）", "250毫升配2公克", "3泡", "90~100度泡1分鐘，第二泡1分30秒，第三泡2分鐘。", "海南大葉苦丁與四川小葉苦丁為代表；確認原料種重要。", "葉子殺青揉成針細或捲曲乾燥；原料種決定苦味。", "同一名稱下原料分化顯示地區代用茶命名。", "鮮明苦味先至，吞咽後甜味久轉。", "配油膩的肉菜、辣味食物、鹹味小菜都合適。苦味切斷油膩與辣，之後的甜又能清口。細膩的甜點會被苦味蓋過，最好分開。", "少量短泡；葉多苦味過強。", "密封置於乾燥暗處；受潮香氣味道改變。", "苦丁茶 苦丁 苦味 代用茶 葉茶 無咖啡因"],
+      ko: ["고정", "쓴맛이 강하고 뒤에 단맛이 도는 잎 대용차 — 적은 양으로 짧게 우리는 것이 특징입니다.", "해당 없음 (대용차)", "250ml에 2g", "3회", "90~100도에서 1분, 2포 1분 30초, 3포 2분.", "해남 큰잎 고정과 사천 작은잎 고정이 대표적입니다. 재료 종 확인이 중요합니다.", "잎을 살청해 바늘처럼 말거나 돌돌 말아 건조합니다. 재료 종이 쓴맛을 가릅니다.", "같은 이름 아래 재료가 갈리는 지역 대용차 명명의 사례로 전해집니다.", "또렷한 쓴맛이 먼저 오고 삼킨 뒤 단맛이 길게 돕니다.", "기름진 고기 요리, 매운 음식, 짠 반찬과 잘 맞습니다. 쓴맛이 기름기와 매운맛을 끊어 주고 뒤의 단맛이 입안을 정리합니다. 섬세한 디저트와는 쓴맛이 앞설 수 있어 따로 즐기세요.", "적은 양으로 짧게 우리십시오. 많이 넣으면 쓴맛이 과해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 습기에 향과 맛이 변합니다.", "고정 고딩 고딩차 고정차 쓴맛 대용차 잎차 무카페인"],
+      en: ["Kuding Tea", "A leaf substitute of strong bitterness and sweetness behind — steeped small and brief.", "Not applicable (herbal)", "2 g to 250 ml", "3 infusions", "90–100 °C for 1 minute, then 1.5, then 2.", "Hainan large-leaf and Sichuan small-leaf lead; species verification matters.", "Leaves are fixed and rolled needle-thin or curled and dried; material species divides bitterness.", "Materials dividing under one name show regional substitute-tea naming.", "Clear bitterness first, sweetness circling long after swallowing.", "Fatty meat dishes, spicy food and salty side dishes suit it well. The bitterness cuts through fat and heat, and the returning sweetness tidies the palate. With delicate desserts the bitterness can step forward, so enjoy those apart.", "Steep small amounts briefly; much leaf makes bitterness excessive.", "Seal it somewhere dry and dark; moisture changes aroma and taste.", "kuding bitter leaf tea herbal caffeine free china"],
+      "zh-CN": ["苦丁茶", "苦味强、后甜味回转的叶代用茶——少量短泡是特征。", "不适用（代用茶）", "250毫升配2克", "3泡", "90~100度泡1分钟，第二泡1分30秒，第三泡2分钟。", "海南大叶苦丁与四川小叶苦丁为代表；确认原料种重要。", "叶子杀青揉成针细或卷曲干燥；原料种决定苦味。", "同一名称下原料分化显示地区代用茶命名。", "鲜明苦味先至，吞咽后甜味久转。", "配油腻的肉菜、辣味食物、咸味小菜都合适。苦味切断油腻与辣，之后的甜又能清口。细腻的甜点会被苦味盖过，最好分开。", "少量短泡；叶多苦味过强。", "密封置于干燥暗处；受潮香气味道改变。", "苦丁茶 苦丁 苦味 代用茶 叶茶 无咖啡因"],
+      "zh-TW": ["苦丁茶", "苦味強、後甜味回轉的葉代用茶——少量短泡是特征。", "不適用（代用茶）", "250毫升配2公克", "3泡", "90~100度泡1分鐘，第二泡1分30秒，第三泡2分鐘。", "海南大葉苦丁與四川小葉苦丁為代表；確認原料種重要。", "葉子殺青揉成針細或捲曲乾燥；原料種決定苦味。", "同一名稱下原料分化顯示地區代用茶命名。", "鮮明苦味先至，吞咽後甜味久轉。", "配油膩的肉菜、辣味食物、鹹味小菜都合適。苦味切斷油膩與辣，之後的甜又能清口。細膩的甜點會被苦味蓋過，最好分開。", "少量短泡；葉多苦味過強。", "密封置於乾燥暗處；受潮香氣味道改變。", "苦丁茶 苦丁 苦味 代用茶 葉茶 無咖啡因"],
     },
     {
       id: "herb-lotus-seed-heart",
@@ -25145,10 +25145,10 @@ window.TEAFaiData = (function () {
       w: "200ml",
       s: [180, 180, 240],
       ox: 0,
-      ko: ["연자심", "연꽃 씨앗 속 푸른 심을 말린 대용차로, 또렷한 쓴맛 뒤 단맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 1g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 호남성·강서성 등 연꽃 재배지가 산지입니다. 신선도와 건조 상태가 중요합니다.", "연자를 쪼개 푸른 심을 꺼내어 건조합니다. 신선도와 건조가 쓴맛을 가릅니다.", "씨앗 속 심까지 쓰는 연 문화 부산물 활용의 사례로 전해집니다.", "또렷한 쓴맛과 풀 향 뒤에 은은한 단맛이 돕니다.", "음식과 곁들이기보다 저녁에 단독으로 마시는 것이 잘 맞습니다. 쓴맛이 입안을 정리해 주어 식사 뒤 한 잔으로도 좋습니다. 아주 단 디저트와는 쓴맛이 도드라지니 따로 즐기세요.", "짧게 우리면 쓴맛과 단맛의 균형이 좋습니다. 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 녹색이 바래면 신선도가 떨어진 신호입니다.", "연자심차 연자심 대용차 쓴맛 무카페인 중국"],
-      en: ["Lotus Plumule Tea", "A substitute tea of dried green lotus plumules, marked by clear bitterness and sweetness behind.", "Not applicable (herbal)", "1 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Lotus-growing areas such as Hunan and Jiangxi in China; freshness and drying matter.", "Seeds are split and green plumules dried; freshness and drying divide bitterness.", "Using even the seed heart shows lotus-culture by-product use.", "Clear bitterness and green aroma, faint sweetness behind.", "It suits drinking on its own in the evening rather than pairing with food. The bitterness tidies the palate, so a cup after a meal also works. With very sweet desserts the bitterness stands out, so enjoy those apart.", "Brief steeping balances bitterness and sweetness; take care if medicated.", "Seal it somewhere dry and dark; faded green signals lost freshness.", "lotus plumule lianzi xin herbal bitter caffeine free"],
-      "zh-CN": ["莲子芯茶", "莲子内绿心晒干的代用茶，特征是鲜明苦味后甜味。", "不适用（代用茶）", "200毫升配1克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "中国湖南、江西等莲花栽培地为产地；新鲜度与干燥重要。", "剖开莲子取出绿心干燥；新鲜度与干燥决定苦味。", "连种子心都使用显示莲文化副产品利用。", "鲜明苦味与青草香后含蓄甜味回转。", "宜在晚上单独饮用，不必配食物。苦味能清口，饭后一杯也合适。很甜的甜点会衬得苦味突出，最好分开。", "短泡苦甜平衡好；服药者请注意。", "密封置于干燥暗处；绿色褪去是新鲜度下降信号。", "莲子芯茶 莲子芯 代用茶 苦味 无咖啡因 中国"],
-      "zh-TW": ["蓮子芯茶", "蓮子內綠心曬乾的代用茶，特征是鮮明苦味後甜味。", "不適用（代用茶）", "200毫升配1公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "中國湖南、江西等蓮花栽培地為產地；新鮮度與乾燥重要。", "剖開蓮子取出綠心乾燥；新鮮度與乾燥決定苦味。", "連種子心都使用顯示蓮文化副產品利用。", "鮮明苦味與青草香後含蓄甜味回轉。", "宜在晚上單獨飲用，不必配食物。苦味能清口，飯後一杯也合適。很甜的甜點會襯得苦味突出，最好分開。", "短泡苦甜平衡好；服藥者請注意。", "密封置於乾燥暗處；綠色褪去是新鮮度下降信號。", "蓮子芯茶 蓮子芯 代用茶 苦味 無咖啡因 中國"],
+      ko: ["연자심", "연꽃 씨앗 속 푸른 심을 말린 대용차 — 또렷한 쓴맛 뒤 단맛이 특징입니다.", "해당 없음 (대용차)", "200ml에 1g", "2~3회", "85~95도에서 3분, 2포 3분, 3포 4분.", "중국 호남성·강서성 등 연꽃 재배지가 산지입니다. 신선도와 건조 상태가 중요합니다.", "연자를 쪼개 푸른 심을 꺼내어 건조합니다. 신선도와 건조가 쓴맛을 가릅니다.", "씨앗 속 심까지 쓰는 연 문화 부산물 활용의 사례로 전해집니다.", "또렷한 쓴맛과 풀 향 뒤에 은은한 단맛이 돕니다.", "음식과 곁들이기보다 저녁에 단독으로 마시는 것이 잘 맞습니다. 쓴맛이 입안을 정리해 주어 식사 뒤 한 잔으로도 좋습니다. 아주 단 디저트와는 쓴맛이 도드라지니 따로 즐기세요.", "짧게 우리면 쓴맛과 단맛의 균형이 좋습니다. 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 녹색이 바래면 신선도가 떨어진 신호입니다.", "연자심차 연자심 대용차 쓴맛 무카페인 중국"],
+      en: ["Lotus Plumule Tea", "A substitute tea of dried green lotus plumules — marked by clear bitterness and sweetness behind.", "Not applicable (herbal)", "1 g to 200 ml", "2–3 infusions", "85–95 °C for 3 minutes, then 3, then 4.", "Lotus-growing areas such as Hunan and Jiangxi in China; freshness and drying matter.", "Seeds are split and green plumules dried; freshness and drying divide bitterness.", "Using even the seed heart shows lotus-culture by-product use.", "Clear bitterness and green aroma, faint sweetness behind.", "It suits drinking on its own in the evening rather than pairing with food. The bitterness tidies the palate, so a cup after a meal also works. With very sweet desserts the bitterness stands out, so enjoy those apart.", "Brief steeping balances bitterness and sweetness; take care if medicated.", "Seal it somewhere dry and dark; faded green signals lost freshness.", "lotus plumule lianzi xin herbal bitter caffeine free"],
+      "zh-CN": ["莲子芯茶", "莲子内绿心晒干的代用茶——特征是鲜明苦味后甜味。", "不适用（代用茶）", "200毫升配1克", "2~3泡", "85~95度泡3分钟，第二泡3分钟，第三泡4分钟。", "中国湖南、江西等莲花栽培地为产地；新鲜度与干燥重要。", "剖开莲子取出绿心干燥；新鲜度与干燥决定苦味。", "连种子心都使用显示莲文化副产品利用。", "鲜明苦味与青草香后含蓄甜味回转。", "宜在晚上单独饮用，不必配食物。苦味能清口，饭后一杯也合适。很甜的甜点会衬得苦味突出，最好分开。", "短泡苦甜平衡好；服药者请注意。", "密封置于干燥暗处；绿色褪去是新鲜度下降信号。", "莲子芯茶 莲子芯 代用茶 苦味 无咖啡因 中国"],
+      "zh-TW": ["蓮子芯茶", "蓮子內綠心曬乾的代用茶——特征是鮮明苦味後甜味。", "不適用（代用茶）", "200毫升配1公克", "2~3泡", "85~95度泡3分鐘，第二泡3分鐘，第三泡4分鐘。", "中國湖南、江西等蓮花栽培地為產地；新鮮度與乾燥重要。", "剖開蓮子取出綠心乾燥；新鮮度與乾燥決定苦味。", "連種子心都使用顯示蓮文化副產品利用。", "鮮明苦味與青草香後含蓄甜味回轉。", "宜在晚上單獨飲用，不必配食物。苦味能清口，飯後一杯也合適。很甜的甜點會襯得苦味突出，最好分開。", "短泡苦甜平衡好；服藥者請注意。", "密封置於乾燥暗處；綠色褪去是新鮮度下降信號。", "蓮子芯茶 蓮子芯 代用茶 苦味 無咖啡因 中國"],
     },
     {
       id: "herb-luobuma",
@@ -25165,10 +25165,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["나포마", "신강 일대 나포마 잎 대용차로, 풀 향과 은은한 단맛의 담백함이 특징입니다.", "해당 없음 (대용차)", "300ml에 3g", "2~3회", "95도에서 3분, 이후 조금씩 늘립니다.", "중국 신강을 중심으로 감숙성·내몽골 등 건조한 북서부가 산지입니다. 재료 종 확인이 중요합니다.", "어린잎을 살청하거나 쪄서 풋내를 누른 뒤 비비고 말립니다.", "건조한 북서부 자생 식물이 지역 음료가 된 사례로 전해집니다.", "마른 풀 향에 살짝 쌉싸름하고 뒤에 단맛이 남습니다.", "담백한 면 요리나 찐만두처럼 기름기가 적은 식사와 잘 맞습니다. 쌉싸름한 맛이 입안을 정리해 줍니다. 향이 강한 디저트나 매운 음식은 섬세한 풀 향을 가리니 피하세요.", "짧게 우리면 담백함이 살아 있습니다. 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "나포마 로부마 신강 대용차 카페인없음 약초"],
-      en: ["Luobuma Tea", "A Xinjiang-region luobuma leaf substitute, marked by green aroma and plain faint sweetness.", "Not applicable (herbal infusion)", "3 g to 300 ml", "2–3 infusions", "95 °C for 3 minutes, lengthening a little each time.", "Dry northwest China centred on Xinjiang, including Gansu and Inner Mongolia; species verification matters.", "Young leaves are fixed or steamed to press green smell, rolled and dried.", "Native dry-northwest plants becoming regional drink is its path.", "Dried-grass aroma, slightly bitter, sweetness behind.", "Plain noodle dishes and steamed dumplings suit it; the gentle bitterness clears the palate between bites. Strongly scented desserts or spicy food cover its delicate grassy note, so avoid them.", "Brief steeping keeps plainness alive; take care if medicated.", "Seal it somewhere dry and dark.", "luobuma xinjiang herbal caffeine-free apocynum"],
-      "zh-CN": ["罗布麻茶", "新疆一带罗布麻叶代用茶，特征是青草香与清淡含蓄甜味。", "不适用（代用茶）", "300毫升配3克", "2~3泡", "95度泡3分钟，之后逐渐延长。", "以中国新疆为中心、甘肃内蒙古等干燥西北为产地；确认种重要。", "嫩叶杀青或蒸制压青味后揉捻晒干。", "干燥西北野生植物成为地区饮品是其轨迹。", "干草香微苦，甜味在后。", "与清淡的面食、蒸饺很搭，微苦能清理口腔。香气浓的甜点或辛辣食物会盖住细腻的草香，最好避开。", "短泡清淡鲜活；服药者请注意。", "密封置于干燥暗处。", "罗布麻 新疆 代用茶 无咖啡因 草本"],
-      "zh-TW": ["羅布麻茶", "新疆一帶羅布麻葉代用茶，特征是青草香與清淡含蓄甜味。", "不適用（代用茶）", "300毫升配3公克", "2~3泡", "95度泡3分鐘，之後逐漸延長。", "以中國新疆為中心、甘肅內蒙古等乾燥西北為產地；確認種重要。", "嫩葉殺青或蒸製壓青味後揉捻曬乾。", "乾燥西北野生植物成為地區飲品是其軌跡。", "乾草香微苦，甜味在後。", "與清淡的麵食、蒸餃很搭，微苦能清理口腔。香氣濃的甜點或辛辣食物會蓋住細膩的草香，最好避開。", "短泡清淡鮮活；服藥者請注意。", "密封置於乾燥暗處。", "羅布麻 新疆 代用茶 無咖啡因 草本"],
+      ko: ["나포마", "신강 일대 나포마 잎 대용차 — 풀 향과 은은한 단맛의 담백함이 특징입니다.", "해당 없음 (대용차)", "300ml에 3g", "2~3회", "95도에서 3분, 이후 조금씩 늘립니다.", "중국 신강을 중심으로 감숙성·내몽골 등 건조한 북서부가 산지입니다. 재료 종 확인이 중요합니다.", "어린잎을 살청하거나 쪄서 풋내를 누른 뒤 비비고 말립니다.", "건조한 북서부 자생 식물이 지역 음료가 된 사례로 전해집니다.", "마른 풀 향에 살짝 쌉싸름하고 뒤에 단맛이 남습니다.", "담백한 면 요리나 찐만두처럼 기름기가 적은 식사와 잘 맞습니다. 쌉싸름한 맛이 입안을 정리해 줍니다. 향이 강한 디저트나 매운 음식은 섬세한 풀 향을 가리니 피하세요.", "짧게 우리면 담백함이 살아 있습니다. 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "나포마 로부마 신강 대용차 카페인없음 약초"],
+      en: ["Luobuma Tea", "A Xinjiang-region luobuma leaf substitute — marked by green aroma and plain faint sweetness.", "Not applicable (herbal infusion)", "3 g to 300 ml", "2–3 infusions", "95 °C for 3 minutes, lengthening a little each time.", "Dry northwest China centred on Xinjiang, including Gansu and Inner Mongolia; species verification matters.", "Young leaves are fixed or steamed to press green smell, rolled and dried.", "Native dry-northwest plants becoming regional drink is its path.", "Dried-grass aroma, slightly bitter, sweetness behind.", "Plain noodle dishes and steamed dumplings suit it; the gentle bitterness clears the palate between bites. Strongly scented desserts or spicy food cover its delicate grassy note, so avoid them.", "Brief steeping keeps plainness alive; take care if medicated.", "Seal it somewhere dry and dark.", "luobuma xinjiang herbal caffeine-free apocynum"],
+      "zh-CN": ["罗布麻茶", "新疆一带罗布麻叶代用茶——特征是青草香与清淡含蓄甜味。", "不适用（代用茶）", "300毫升配3克", "2~3泡", "95度泡3分钟，之后逐渐延长。", "以中国新疆为中心、甘肃内蒙古等干燥西北为产地；确认种重要。", "嫩叶杀青或蒸制压青味后揉捻晒干。", "干燥西北野生植物成为地区饮品是其轨迹。", "干草香微苦，甜味在后。", "与清淡的面食、蒸饺很搭，微苦能清理口腔。香气浓的甜点或辛辣食物会盖住细腻的草香，最好避开。", "短泡清淡鲜活；服药者请注意。", "密封置于干燥暗处。", "罗布麻 新疆 代用茶 无咖啡因 草本"],
+      "zh-TW": ["羅布麻茶", "新疆一帶羅布麻葉代用茶——特征是青草香與清淡含蓄甜味。", "不適用（代用茶）", "300毫升配3公克", "2~3泡", "95度泡3分鐘，之後逐漸延長。", "以中國新疆為中心、甘肅內蒙古等乾燥西北為產地；確認種重要。", "嫩葉殺青或蒸製壓青味後揉捻曬乾。", "乾燥西北野生植物成為地區飲品是其軌跡。", "乾草香微苦，甜味在後。", "與清淡的麵食、蒸餃很搭，微苦能清理口腔。香氣濃的甜點或辛辣食物會蓋住細膩的草香，最好避開。", "短泡清淡鮮活；服藥者請注意。", "密封置於乾燥暗處。", "羅布麻 新疆 代用茶 無咖啡因 草本"],
     },
     {
       id: "herb-peony-flower",
@@ -25185,10 +25185,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["모란꽃", "모란꽃을 통째로 말린 꽃차로, 꿀 같은 꽃향과 맑은 단맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "85도에서 3분, 꽃이 열리면 마십니다.", "하남성 낙양과 산동성 하택이 대표 산지입니다. 식용으로 재배한 꽃을 씁니다.", "봄 꽃봉오리나 갓 핀 꽃을 그늘·저온으로 건조합니다. 식용 재배 확인이 전제입니다.", "부귀의 상징 모란 문화가 식품으로 확장된 꽃차로 전해집니다.", "꿀과 장미를 섞은 듯한 꽃향, 맑고 은은한 단맛이 전개됩니다.", "꿀떡이나 백설기처럼 담백하게 단 떡, 연한 치즈케이크와 잘 맞습니다. 꽃향이 단맛과 겹쳐 서로를 살립니다. 커피 향이 강한 디저트나 신맛이 센 과일은 꽃향을 가리니 피하세요.", "식용으로 표시된 제품만 사용하십시오. 유리잔에서 꽃이 펴지는 모습을 즐기십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두고 눌러 담지 마십시오.", "모란꽃 목단화 낙양 꽃차 대용차 카페인없음"],
-      en: ["Peony Flower Tea", "A flower tea of whole dried peony, marked by honey-like scent and clear sweetness.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "85 °C for 3 minutes, drinking once the flower opens.", "Luoyang in Henan and Heze in Shandong lead; food-grown flowers are used.", "Spring buds or fresh flowers are shade or low-temperature dried; food cultivation is the premise.", "Wealth-symbol peony culture expanding into food is its flower-tea path.", "Honey-and-rose floral scent, clear faint sweetness.", "Lightly sweet rice cakes and mild cheesecake pair well, their sweetness echoing the flowers. Coffee-heavy desserts or sharply sour fruit mask the scent, so avoid them.", "Use only food-labelled products; enjoy the flower opening in a glass.", "Seal it somewhere dry and dark without packing down.", "peony flower luoyang floral caffeine-free"],
-      "zh-CN": ["牡丹花茶", "牡丹整花晒干的花茶，特征是蜂蜜般花香与清澈甜味。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "85度泡3分钟，花开后饮用。", "河南洛阳与山东菏泽为代表产地；使用食用栽培花。", "春季花苞或新开花阴干低温干燥；食用栽培是前提。", "富贵象征牡丹文化向食品扩张是其花茶轨迹。", "蜂蜜玫瑰般花香，清澈含蓄甜味。", "与微甜的米糕、清淡的芝士蛋糕很搭，甜味与花香相互衬托。咖啡味重的甜点或酸味强的水果会盖住花香，最好避开。", "只使用食用标识产品；欣赏花在玻璃杯中展开。", "密封置于干燥暗处，不要压实。", "牡丹花 洛阳 花茶 代用茶 无咖啡因"],
-      "zh-TW": ["牡丹花茶", "牡丹整花曬乾的花茶，特征是蜂蜜般花香與清澈甜味。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "85度泡3分鐘，花開後飲用。", "河南洛陽與山東菏澤為代表產地；使用食用栽培花。", "春季花苞或新開花陰乾低溫乾燥；食用栽培是前提。", "富貴象徵牡丹文化向食品擴張是其花茶軌跡。", "蜂蜜玫瑰般花香，清澈含蓄甜味。", "與微甜的米糕、清淡的起司蛋糕很搭，甜味與花香相互襯托。咖啡味重的甜點或酸味強的水果會蓋住花香，最好避開。", "只使用食用標識產品；欣賞花在玻璃杯中展開。", "密封置於乾燥暗處，不要壓實。", "牡丹花 洛陽 花茶 代用茶 無咖啡因"],
+      ko: ["모란꽃", "모란꽃을 통째로 말린 꽃차 — 꿀 같은 꽃향과 맑은 단맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "85도에서 3분, 꽃이 열리면 마십니다.", "하남성 낙양과 산동성 하택이 대표 산지입니다. 식용으로 재배한 꽃을 씁니다.", "봄 꽃봉오리나 갓 핀 꽃을 그늘·저온으로 건조합니다. 식용 재배 확인이 전제입니다.", "부귀의 상징 모란 문화가 식품으로 확장된 꽃차로 전해집니다.", "꿀과 장미를 섞은 듯한 꽃향, 맑고 은은한 단맛이 전개됩니다.", "꿀떡이나 백설기처럼 담백하게 단 떡, 연한 치즈케이크와 잘 맞습니다. 꽃향이 단맛과 겹쳐 서로를 살립니다. 커피 향이 강한 디저트나 신맛이 센 과일은 꽃향을 가리니 피하세요.", "식용으로 표시된 제품만 사용하십시오. 유리잔에서 꽃이 펴지는 모습을 즐기십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두고 눌러 담지 마십시오.", "모란꽃 목단화 낙양 꽃차 대용차 카페인없음"],
+      en: ["Peony Flower Tea", "A flower tea of whole dried peony — marked by honey-like scent and clear sweetness.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "85 °C for 3 minutes, drinking once the flower opens.", "Luoyang in Henan and Heze in Shandong lead; food-grown flowers are used.", "Spring buds or fresh flowers are shade or low-temperature dried; food cultivation is the premise.", "Wealth-symbol peony culture expanding into food is its flower-tea path.", "Honey-and-rose floral scent, clear faint sweetness.", "Lightly sweet rice cakes and mild cheesecake pair well, their sweetness echoing the flowers. Coffee-heavy desserts or sharply sour fruit mask the scent, so avoid them.", "Use only food-labelled products; enjoy the flower opening in a glass.", "Seal it somewhere dry and dark without packing down.", "peony flower luoyang floral caffeine-free"],
+      "zh-CN": ["牡丹花茶", "牡丹整花晒干的花茶——特征是蜂蜜般花香与清澈甜味。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "85度泡3分钟，花开后饮用。", "河南洛阳与山东菏泽为代表产地；使用食用栽培花。", "春季花苞或新开花阴干低温干燥；食用栽培是前提。", "富贵象征牡丹文化向食品扩张是其花茶轨迹。", "蜂蜜玫瑰般花香，清澈含蓄甜味。", "与微甜的米糕、清淡的芝士蛋糕很搭，甜味与花香相互衬托。咖啡味重的甜点或酸味强的水果会盖住花香，最好避开。", "只使用食用标识产品；欣赏花在玻璃杯中展开。", "密封置于干燥暗处，不要压实。", "牡丹花 洛阳 花茶 代用茶 无咖啡因"],
+      "zh-TW": ["牡丹花茶", "牡丹整花曬乾的花茶——特征是蜂蜜般花香與清澈甜味。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "85度泡3分鐘，花開後飲用。", "河南洛陽與山東菏澤為代表產地；使用食用栽培花。", "春季花苞或新開花陰乾低溫乾燥；食用栽培是前提。", "富貴象徵牡丹文化向食品擴張是其花茶軌跡。", "蜂蜜玫瑰般花香，清澈含蓄甜味。", "與微甜的米糕、清淡的起司蛋糕很搭，甜味與花香相互襯托。咖啡味重的甜點或酸味強的水果會蓋住花香，最好避開。", "只使用食用標識產品；欣賞花在玻璃杯中展開。", "密封置於乾燥暗處，不要壓實。", "牡丹花 洛陽 花茶 代用茶 無咖啡因"],
     },
     {
       id: "herb-lemon-slice",
@@ -25205,10 +25205,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["건조 레몬", "레몬을 얇게 썰어 말린 편을 우려 마시는 대용차로, 신맛과 껍질 향이 특징입니다.", "해당 없음 (대용차)", "300ml에 5g(약 2조각)", "2~3회", "85도에서 3분, 꿀을 넣으면 신맛이 부드러워집니다.", "시칠리아·아말피 등이 레몬 산지로 거론되나 건조 편 산지는 가공 업체에 따라 다릅니다.", "레몬을 얇게 썰어 저온에서 천천히 말립니다. 건조 온도가 갈변과 쓴맛을 가릅니다.", "과일을 저장해 음료 재료로 쓰는 가공 기술의 사례로 전해집니다.", "껍질의 상큼한 향과 또렷한 신맛, 뒤에 가벼운 쌉싸름함이 남습니다.", "꿀을 탄 따뜻한 레몬차는 버터 쿠키나 마들렌 같은 구운 과자와 잘 맞습니다. 신맛이 버터의 느끼함을 정리합니다. 우유 음료와 섞으면 응고될 수 있고, 신맛이 센 음식과 겹치면 지나치게 시니 피하세요.", "오래 우리면 쓴맛이 강해집니다. 차갑게 마시면 신맛이 산뜻합니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 습기에 곰팡이 우려가 있으니 밀봉해 건조한 곳에 두십시오.", "레몬 건조레몬 레몬편 신맛 대용차 카페인없음"],
-      en: ["Dried Lemon Tea", "An infusion of thin dried lemon slices, marked by sourness and peel aroma.", "Not applicable (herbal infusion)", "5 g (about 2 slices) to 300 ml", "2–3 infusions", "85 °C for 3 minutes; a little honey softens the acidity.", "Sicily and Amalfi are cited lemon origins, though dried-slice origin varies by processor.", "Lemons are sliced thin and dried slowly at low temperature; drying temperature divides browning and bitterness.", "Storing fruit as beverage material is its processing-technology story.", "Fresh peel aroma, clear sourness, light bitterness behind.", "Warm lemon tea with honey suits butter cookies and madeleines; the acidity cuts through the butter. Mixed into milky drinks it can curdle them, and beside very sour food it becomes too much, so avoid both.", "Long steeping strengthens bitterness; chilling freshens sourness.", "Moisture risks mould, so seal it somewhere dry.", "lemon dried lemon slice sour caffeine-free"],
-      "zh-CN": ["柠檬片茶", "柠檬切薄片晒干冲泡的代用茶，特征是酸味与果皮香。", "不适用（代用茶）", "300毫升配5克（约2片）", "2~3泡", "85度泡3分钟，加蜂蜜可柔和酸味。", "西西里、阿马尔菲为柠檬产地，但干片产地随加工商而异。", "柠檬切薄片低温缓慢干燥；干燥温度决定褐变苦味。", "保存果实作饮品原料是其加工技术故事。", "果皮清新香气、鲜明酸味，随后淡淡苦味。", "加蜂蜜的热柠檬茶与黄油饼干、玛德琳等烘烤点心很搭，酸味能化解油腻。混入奶类饮品可能凝结，与酸味强的食物同食则过酸，最好避开。", "久泡苦味增强；冷饮酸味清新。", "受潮有霉变之虞，应密封置于干燥处。", "柠檬 干柠檬片 酸味 代用茶 无咖啡因"],
-      "zh-TW": ["檸檬片茶", "檸檬切薄片曬乾沖泡的代用茶，特征是酸味與果皮香。", "不適用（代用茶）", "300毫升配5公克（約2片）", "2~3泡", "85度泡3分鐘，加蜂蜜可柔和酸味。", "西西里、阿馬爾菲為檸檬產地，但乾片產地隨加工商而異。", "檸檬切薄片低溫緩慢乾燥；乾燥溫度決定褐變苦味。", "保存果實作飲品原料是其加工技術故事。", "果皮清新香氣、鮮明酸味，隨後淡淡苦味。", "加蜂蜜的熱檸檬茶與奶油餅乾、瑪德蓮等烘烤點心很搭，酸味能化解油膩。混入奶類飲品可能凝結，與酸味強的食物同食則過酸，最好避開。", "久泡苦味增強；冷飲酸味清新。", "受潮有霉變之虞，應密封置於乾燥處。", "檸檬 乾檸檬片 酸味 代用茶 無咖啡因"],
+      ko: ["건조 레몬", "레몬을 얇게 썰어 말린 편을 우려 마시는 대용차 — 신맛과 껍질 향이 특징입니다.", "해당 없음 (대용차)", "300ml에 5g(약 2조각)", "2~3회", "85도에서 3분, 꿀을 넣으면 신맛이 부드러워집니다.", "시칠리아·아말피 등이 레몬 산지로 거론되나 건조 편 산지는 가공 업체에 따라 다릅니다.", "레몬을 얇게 썰어 저온에서 천천히 말립니다. 건조 온도가 갈변과 쓴맛을 가릅니다.", "과일을 저장해 음료 재료로 쓰는 가공 기술의 사례로 전해집니다.", "껍질의 상큼한 향과 또렷한 신맛, 뒤에 가벼운 쌉싸름함이 남습니다.", "꿀을 탄 따뜻한 레몬차는 버터 쿠키나 마들렌 같은 구운 과자와 잘 맞습니다. 신맛이 버터의 느끼함을 정리합니다. 우유 음료와 섞으면 응고될 수 있고, 신맛이 센 음식과 겹치면 지나치게 시니 피하세요.", "오래 우리면 쓴맛이 강해집니다. 차갑게 마시면 신맛이 산뜻합니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 습기에 곰팡이 우려가 있으니 밀봉해 건조한 곳에 두십시오.", "레몬 건조레몬 레몬편 신맛 대용차 카페인없음"],
+      en: ["Dried Lemon Tea", "An infusion of thin dried lemon slices — marked by sourness and peel aroma.", "Not applicable (herbal infusion)", "5 g (about 2 slices) to 300 ml", "2–3 infusions", "85 °C for 3 minutes; a little honey softens the acidity.", "Sicily and Amalfi are cited lemon origins, though dried-slice origin varies by processor.", "Lemons are sliced thin and dried slowly at low temperature; drying temperature divides browning and bitterness.", "Storing fruit as beverage material is its processing-technology story.", "Fresh peel aroma, clear sourness, light bitterness behind.", "Warm lemon tea with honey suits butter cookies and madeleines; the acidity cuts through the butter. Mixed into milky drinks it can curdle them, and beside very sour food it becomes too much, so avoid both.", "Long steeping strengthens bitterness; chilling freshens sourness.", "Moisture risks mould, so seal it somewhere dry.", "lemon dried lemon slice sour caffeine-free"],
+      "zh-CN": ["柠檬片茶", "柠檬切薄片晒干冲泡的代用茶——特征是酸味与果皮香。", "不适用（代用茶）", "300毫升配5克（约2片）", "2~3泡", "85度泡3分钟，加蜂蜜可柔和酸味。", "西西里、阿马尔菲为柠檬产地，但干片产地随加工商而异。", "柠檬切薄片低温缓慢干燥；干燥温度决定褐变苦味。", "保存果实作饮品原料是其加工技术故事。", "果皮清新香气、鲜明酸味，随后淡淡苦味。", "加蜂蜜的热柠檬茶与黄油饼干、玛德琳等烘烤点心很搭，酸味能化解油腻。混入奶类饮品可能凝结，与酸味强的食物同食则过酸，最好避开。", "久泡苦味增强；冷饮酸味清新。", "受潮有霉变之虞，应密封置于干燥处。", "柠檬 干柠檬片 酸味 代用茶 无咖啡因"],
+      "zh-TW": ["檸檬片茶", "檸檬切薄片曬乾沖泡的代用茶——特征是酸味與果皮香。", "不適用（代用茶）", "300毫升配5公克（約2片）", "2~3泡", "85度泡3分鐘，加蜂蜜可柔和酸味。", "西西里、阿馬爾菲為檸檬產地，但乾片產地隨加工商而異。", "檸檬切薄片低溫緩慢乾燥；乾燥溫度決定褐變苦味。", "保存果實作飲品原料是其加工技術故事。", "果皮清新香氣、鮮明酸味，隨後淡淡苦味。", "加蜂蜜的熱檸檬茶與奶油餅乾、瑪德蓮等烘烤點心很搭，酸味能化解油膩。混入奶類飲品可能凝結，與酸味強的食物同食則過酸，最好避開。", "久泡苦味增強；冷飲酸味清新。", "受潮有霉變之虞，應密封置於乾燥處。", "檸檬 乾檸檬片 酸味 代用茶 無咖啡因"],
     },
     {
       id: "herb-apple-blossom",
@@ -25225,10 +25225,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["사과꽃", "봄 사과꽃 봉오리를 말린 꽃차로, 연한 꽃향과 사과 닮은 단맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "85도에서 3분, 꽃봉오리가 열리면 마십니다.", "섬서성·산동성 등 사과 재배지에서 만듭니다. 식용 가공 확인이 중요합니다.", "봄 꽃봉오리를 그늘·저온으로 건조해 분홍빛과 향을 지킵니다.", "과수 솎기 꽃을 활용하는 부산물 음료로 전해집니다.", "연하고 달큰한 꽃향에 사과 껍질 닮은 과일 느낌이 겹칩니다.", "담백한 스펀지케이크나 꿀을 바른 토스트와 잘 맞습니다. 약한 향이라 강한 맛의 음식 옆에서는 묻히니, 간이 센 음식이나 향신료가 많은 요리는 피하세요.", "식용으로 표시된 제품만 사용하십시오. 짧게 우리면 색이 맑습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "사과꽃 꽃차 봄 대용차 카페인없음"],
-      en: ["Apple Blossom Tea", "A flower tea of dried spring apple buds, marked by gentle scent and apple-like sweetness.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "85 °C for 3 minutes, drinking once the buds open.", "Made in apple regions such as Shaanxi and Shandong; food-processing verification matters.", "Spring buds are shade or low-temperature dried to keep pink colour and scent.", "Orchard-thinning flowers becoming beverage is its by-product story.", "Gentle sweet floral scent layered with apple-peel fruit feeling.", "Plain sponge cake or honeyed toast suits it. The aroma is faint and disappears beside strongly seasoned or spiced food, so keep those away.", "Use only food-labelled products; brief steeping keeps colour clear.", "Seal it somewhere dry away from light.", "apple blossom flower tea spring caffeine-free"],
-      "zh-CN": ["苹果花茶", "春季苹果花苞晒干的花茶，特征是含蓄花香与苹果般甜味。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "85度泡3分钟，花蕾展开后饮用。", "在陕西、山东等苹果栽培地制作；食用加工确认重要。", "春季花苞阴干低温干燥保粉色香气。", "果园疏花成为饮品是其副产品故事。", "含蓄甜花香叠加苹果皮般果感。", "与清淡的海绵蛋糕、蜂蜜吐司很搭。香气弱，遇到重口味或香料多的食物会被盖住，最好避开。", "只使用食用标识产品；短泡颜色清澈。", "密封置于避光干燥处。", "苹果花 花茶 春天 代用茶 无咖啡因"],
-      "zh-TW": ["蘋果花茶", "春季蘋果花苞曬乾的花茶，特征是含蓄花香與蘋果般甜味。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "85度泡3分鐘，花蕾展開後飲用。", "在陝西、山東等蘋果栽培地製作；食用加工確認重要。", "春季花苞陰乾低溫乾燥保粉色香氣。", "果園疏花成為飲品是其副產品故事。", "含蓄甜花香疊加蘋果皮般果感。", "與清淡的海綿蛋糕、蜂蜜吐司很搭。香氣弱，遇到重口味或香料多的食物會被蓋住，最好避開。", "只使用食用標識產品；短泡顏色清澈。", "密封置於避光乾燥處。", "蘋果花 花茶 春天 代用茶 無咖啡因"],
+      ko: ["사과꽃", "봄 사과꽃 봉오리를 말린 꽃차 — 연한 꽃향과 사과 닮은 단맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "85도에서 3분, 꽃봉오리가 열리면 마십니다.", "섬서성·산동성 등 사과 재배지에서 만듭니다. 식용 가공 확인이 중요합니다.", "봄 꽃봉오리를 그늘·저온으로 건조해 분홍빛과 향을 지킵니다.", "과수 솎기 꽃을 활용하는 부산물 음료로 전해집니다.", "연하고 달큰한 꽃향에 사과 껍질 닮은 과일 느낌이 겹칩니다.", "담백한 스펀지케이크나 꿀을 바른 토스트와 잘 맞습니다. 약한 향이라 강한 맛의 음식 옆에서는 묻히니, 간이 센 음식이나 향신료가 많은 요리는 피하세요.", "식용으로 표시된 제품만 사용하십시오. 짧게 우리면 색이 맑습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "사과꽃 꽃차 봄 대용차 카페인없음"],
+      en: ["Apple Blossom Tea", "A flower tea of dried spring apple buds — marked by gentle scent and apple-like sweetness.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "85 °C for 3 minutes, drinking once the buds open.", "Made in apple regions such as Shaanxi and Shandong; food-processing verification matters.", "Spring buds are shade or low-temperature dried to keep pink colour and scent.", "Orchard-thinning flowers becoming beverage is its by-product story.", "Gentle sweet floral scent layered with apple-peel fruit feeling.", "Plain sponge cake or honeyed toast suits it. The aroma is faint and disappears beside strongly seasoned or spiced food, so keep those away.", "Use only food-labelled products; brief steeping keeps colour clear.", "Seal it somewhere dry away from light.", "apple blossom flower tea spring caffeine-free"],
+      "zh-CN": ["苹果花茶", "春季苹果花苞晒干的花茶——特征是含蓄花香与苹果般甜味。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "85度泡3分钟，花蕾展开后饮用。", "在陕西、山东等苹果栽培地制作；食用加工确认重要。", "春季花苞阴干低温干燥保粉色香气。", "果园疏花成为饮品是其副产品故事。", "含蓄甜花香叠加苹果皮般果感。", "与清淡的海绵蛋糕、蜂蜜吐司很搭。香气弱，遇到重口味或香料多的食物会被盖住，最好避开。", "只使用食用标识产品；短泡颜色清澈。", "密封置于避光干燥处。", "苹果花 花茶 春天 代用茶 无咖啡因"],
+      "zh-TW": ["蘋果花茶", "春季蘋果花苞曬乾的花茶——特征是含蓄花香與蘋果般甜味。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "85度泡3分鐘，花蕾展開後飲用。", "在陝西、山東等蘋果栽培地製作；食用加工確認重要。", "春季花苞陰乾低溫乾燥保粉色香氣。", "果園疏花成為飲品是其副產品故事。", "含蓄甜花香疊加蘋果皮般果感。", "與清淡的海綿蛋糕、蜂蜜吐司很搭。香氣弱，遇到重口味或香料多的食物會被蓋住，最好避開。", "只使用食用標識產品；短泡顏色清澈。", "密封置於避光乾燥處。", "蘋果花 花茶 春天 代用茶 無咖啡因"],
     },
     {
       id: "herb-hawthorn",
@@ -25245,10 +25245,10 @@ window.TEAFaiData = (function () {
       w: "500ml",
       s: [600, 600, 600],
       ox: 0,
-      ko: ["산사", "말린 산사 열매를 끓여 마시는 대용차로, 새콤달콤한 붉은 맛이 특징입니다.", "해당 없음 (대용차)", "500ml에 10g", "2회", "100도에서 10분 끓이거나 뜨거운 물에 오래 우립니다.", "산동성·하북성·하남성 등 중국 북부가 주요 산지입니다. 건조 상태가 품질을 좌우합니다.", "가을 열매를 씨 빼고 썰어 말립니다. 건조 상태가 맛의 깔끔함을 가릅니다.", "탕후루의 붉은 열매로 이야기되며 식품과 음료가 겹칩니다.", "붉은 수색에 또렷한 신맛 뒤 과일 단맛이 옵니다.", "고기 요리나 튀김처럼 기름진 식사 뒤에 마시면 신맛이 입안을 개운하게 정리합니다. 꿀이나 대추를 넣으면 신맛이 부드러워져 디저트와도 어울립니다. 이미 신맛이 강한 음식과 겹치면 지나치니 피하세요.", "끓이면 맛이 둥글어집니다. 혈압·심장 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 습기에 색과 향이 바랩니다.", "산사 산자 탕후루 신맛 대용차 카페인없음"],
-      en: ["Hawthorn Tea", "A substitute tea of dried hawthorn fruit boiled, marked by sweet-sour red taste.", "Not applicable (herbal infusion)", "10 g to 500 ml", "2 infusions", "Simmer at 100 °C for 10 minutes, or steep long in hot water.", "Northern China including Shandong, Hebei and Henan leads; drying state governs quality.", "Autumn fruit is seeded, sliced and dried; drying state divides taste cleanliness.", "Tanghulu's red fruit, food and beverage overlapping, is its story.", "Red liquor, clear sourness then fruit sweetness.", "After fatty meals such as grilled meat or fried food, its acidity refreshes the palate. Honey or jujube softens the tartness so it also suits dessert. Beside already sour food it becomes too much, so avoid that.", "Boiling rounds taste; take care with blood-pressure or heart medication.", "Seal it somewhere dry and dark; moisture fades colour and aroma.", "hawthorn shanzha tanghulu tart caffeine-free"],
-      "zh-CN": ["山楂干茶", "干山楂果实煮饮的代用茶，特征是酸甜红色味道。", "不适用（代用茶）", "500毫升配10克", "2泡", "100度煮10分钟，或用热水久泡。", "山东、河北、河南等中国北方为主要产地；干燥状态决定品质。", "秋季果实去籽切片晒干；干燥状态决定味道干净度。", "糖葫芦红色果实，食品与饮品相叠是其故事。", "红色汤色，鲜明酸味后水果甜味。", "烤肉、油炸等油腻餐后饮用，酸味能清爽口腔。加蜂蜜或红枣可柔和酸味，也配甜点。与酸味强的食物同食则过酸，最好避开。", "煮饮味道圆润；服用血压心脏药物者请注意。", "密封置于干燥暗处；受潮颜色香气褪去。", "山楂 糖葫芦 酸味 代用茶 无咖啡因"],
-      "zh-TW": ["山楂乾茶", "乾山楂果實煮飲的代用茶，特征是酸甜紅色味道。", "不適用（代用茶）", "500毫升配10公克", "2泡", "100度煮10分鐘，或用熱水久泡。", "山東、河北、河南等中國北方為主要產地；乾燥狀態決定品質。", "秋季果實去籽切片曬乾；乾燥狀態決定味道乾淨度。", "糖葫蘆紅色果實，食品與飲品相疊是其故事。", "紅色湯色，鮮明酸味後水果甜味。", "烤肉、油炸等油膩餐後飲用，酸味能清爽口腔。加蜂蜜或紅棗可柔和酸味，也配甜點。與酸味強的食物同食則過酸，最好避開。", "煮飲味道圓潤；服用血壓心臟藥物者請注意。", "密封置於乾燥暗處；受潮顏色香氣褪去。", "山楂 糖葫蘆 酸味 代用茶 無咖啡因"],
+      ko: ["산사", "말린 산사 열매를 끓여 마시는 대용차 — 새콤달콤한 붉은 맛이 특징입니다.", "해당 없음 (대용차)", "500ml에 10g", "2회", "100도에서 10분 끓이거나 뜨거운 물에 오래 우립니다.", "산동성·하북성·하남성 등 중국 북부가 주요 산지입니다. 건조 상태가 품질을 좌우합니다.", "가을 열매를 씨 빼고 썰어 말립니다. 건조 상태가 맛의 깔끔함을 가릅니다.", "탕후루의 붉은 열매로 이야기되며 식품과 음료가 겹칩니다.", "붉은 수색에 또렷한 신맛 뒤 과일 단맛이 옵니다.", "고기 요리나 튀김처럼 기름진 식사 뒤에 마시면 신맛이 입안을 개운하게 정리합니다. 꿀이나 대추를 넣으면 신맛이 부드러워져 디저트와도 어울립니다. 이미 신맛이 강한 음식과 겹치면 지나치니 피하세요.", "끓이면 맛이 둥글어집니다. 혈압·심장 약 복용 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 습기에 색과 향이 바랩니다.", "산사 산자 탕후루 신맛 대용차 카페인없음"],
+      en: ["Hawthorn Tea", "A substitute tea of dried hawthorn fruit boiled — marked by sweet-sour red taste.", "Not applicable (herbal infusion)", "10 g to 500 ml", "2 infusions", "Simmer at 100 °C for 10 minutes, or steep long in hot water.", "Northern China including Shandong, Hebei and Henan leads; drying state governs quality.", "Autumn fruit is seeded, sliced and dried; drying state divides taste cleanliness.", "Tanghulu's red fruit, food and beverage overlapping, is its story.", "Red liquor, clear sourness then fruit sweetness.", "After fatty meals such as grilled meat or fried food, its acidity refreshes the palate. Honey or jujube softens the tartness so it also suits dessert. Beside already sour food it becomes too much, so avoid that.", "Boiling rounds taste; take care with blood-pressure or heart medication.", "Seal it somewhere dry and dark; moisture fades colour and aroma.", "hawthorn shanzha tanghulu tart caffeine-free"],
+      "zh-CN": ["山楂干茶", "干山楂果实煮饮的代用茶——特征是酸甜红色味道。", "不适用（代用茶）", "500毫升配10克", "2泡", "100度煮10分钟，或用热水久泡。", "山东、河北、河南等中国北方为主要产地；干燥状态决定品质。", "秋季果实去籽切片晒干；干燥状态决定味道干净度。", "糖葫芦红色果实，食品与饮品相叠是其故事。", "红色汤色，鲜明酸味后水果甜味。", "烤肉、油炸等油腻餐后饮用，酸味能清爽口腔。加蜂蜜或红枣可柔和酸味，也配甜点。与酸味强的食物同食则过酸，最好避开。", "煮饮味道圆润；服用血压心脏药物者请注意。", "密封置于干燥暗处；受潮颜色香气褪去。", "山楂 糖葫芦 酸味 代用茶 无咖啡因"],
+      "zh-TW": ["山楂乾茶", "乾山楂果實煮飲的代用茶——特征是酸甜紅色味道。", "不適用（代用茶）", "500毫升配10公克", "2泡", "100度煮10分鐘，或用熱水久泡。", "山東、河北、河南等中國北方為主要產地；乾燥狀態決定品質。", "秋季果實去籽切片曬乾；乾燥狀態決定味道乾淨度。", "糖葫蘆紅色果實，食品與飲品相疊是其故事。", "紅色湯色，鮮明酸味後水果甜味。", "烤肉、油炸等油膩餐後飲用，酸味能清爽口腔。加蜂蜜或紅棗可柔和酸味，也配甜點。與酸味強的食物同食則過酸，最好避開。", "煮飲味道圓潤；服用血壓心臟藥物者請注意。", "密封置於乾燥暗處；受潮顏色香氣褪去。", "山楂 糖葫蘆 酸味 代用茶 無咖啡因"],
     },
     {
       id: "herb-sanbaozha",
@@ -25265,10 +25265,10 @@ window.TEAFaiData = (function () {
       w: "800ml",
       s: [900, 900, 900],
       ox: 0,
-      ko: ["삼보찰", "신회 진피로 절인 올리브를 감싸 숙성한 가공품으로, 짭조름하고 새콤한 감귤 향이 특징입니다.", "해당 없음 (대용차)", "800ml에 1개(약 8g)", "2회", "100도에서 15분 끓여 마십니다.", "광동성 강문 신회가 본고장입니다. 숙성 기간과 진피 품질이 향을 좌우합니다.", "진피로 절인 올리브를 감싸 볏짚으로 묶어 숙성합니다. 숙성 기간이 향의 깊이를 정합니다.", "삼보가 세 재료를 가리키는 신회 진피 문화의 가공품으로 전해집니다.", "짭조름한 맛과 새콤함, 진피 감귤 향과 쌉싸름함이 겹칩니다.", "맛 자체가 짭조름하고 진해 음식과 곁들이기보다 단독으로 천천히 마시는 편이 좋습니다. 굳이 곁들인다면 담백한 죽이나 찐빵 정도가 무난합니다. 단 디저트와는 맛이 부딪히니 피하세요.", "끓여 마시되 염분이 높으니 양을 조절하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조하고 서늘한 곳에 두십시오. 습기에 곰팡이 우려가 있습니다.", "삼보찰 신회 진피 절인올리브 광동 대용차"],
-      en: ["Sanbao Zha", "Salted olive wrapped in Xinhui chenpi and aged, marked by salty-sour citrus scent.", "Not applicable (herbal infusion)", "1 piece (about 8 g) to 800 ml", "2 infusions", "Simmer at 100 °C for 15 minutes.", "Xinhui, Jiangmen, Guangdong is its home; aging and chenpi quality govern scent.", "Chenpi wraps salted olive, bound with straw and aged; aging length sets aroma depth.", "Sanbao naming three materials, a Xinhui chenpi-culture product, is its story.", "Salty taste and sourness layered with chenpi citrus and bitterness.", "Its salty, intense flavour is best drunk slowly on its own. If anything, plain congee or steamed buns are safe company. Sweet desserts clash with it, so avoid them.", "Boil and drink, controlling amount for high salt.", "Seal it somewhere dry and cool; moisture risks mould.", "sanbao zha xinhui chenpi salted olive cantonese"],
-      "zh-CN": ["三宝扎", "新会陈皮包裹腌橄榄陈化的加工品，特征是咸酸柑橘香。", "不适用（代用茶）", "800毫升配1个（约8克）", "2泡", "100度煮15分钟饮用。", "广东江门新会为故乡；陈化与陈皮品质决定香气。", "陈皮包裹腌橄榄稻草捆绑陈化；陈化时长决定香气深度。", "三宝指三原料的新会陈皮文化加工品是其故事。", "咸味酸味叠加陈皮柑橘香与苦味。", "味道咸而浓，宜单独慢慢喝。若要搭配，清淡的粥或馒头较稳妥。甜点与之相冲，最好避开。", "煮饮，盐分高请调节用量。", "密封置于干燥阴凉处；受潮有霉变之虞。", "三宝扎 新会 陈皮 咸榄 广东 代用茶"],
-      "zh-TW": ["三寶扎", "新會陳皮包裹腌橄欖陳化的加工品，特征是鹹酸柑橘香。", "不適用（代用茶）", "800毫升配1個（約8公克）", "2泡", "100度煮15分鐘飲用。", "廣東江門新會為故鄉；陳化與陳皮品質決定香氣。", "陳皮包裹腌橄欖稻草捆綁陳化；陳化時長決定香氣深度。", "三寶指三原料的新會陳皮文化加工品是其故事。", "鹹味酸味疊加陳皮柑橘香與苦味。", "味道鹹而濃，宜單獨慢慢喝。若要搭配，清淡的粥或饅頭較穩妥。甜點與之相衝，最好避開。", "煮飲，鹽分高請調節用量。", "密封置於乾燥陰涼處；受潮有霉變之虞。", "三寶扎 新會 陳皮 鹹欖 廣東 代用茶"],
+      ko: ["삼보찰", "신회 진피로 절인 올리브를 감싸 숙성한 가공품 — 짭조름하고 새콤한 감귤 향이 특징입니다.", "해당 없음 (대용차)", "800ml에 1개(약 8g)", "2회", "100도에서 15분 끓여 마십니다.", "광동성 강문 신회가 본고장입니다. 숙성 기간과 진피 품질이 향을 좌우합니다.", "진피로 절인 올리브를 감싸 볏짚으로 묶어 숙성합니다. 숙성 기간이 향의 깊이를 정합니다.", "삼보가 세 재료를 가리키는 신회 진피 문화의 가공품으로 전해집니다.", "짭조름한 맛과 새콤함, 진피 감귤 향과 쌉싸름함이 겹칩니다.", "맛 자체가 짭조름하고 진해 음식과 곁들이기보다 단독으로 천천히 마시는 편이 좋습니다. 굳이 곁들인다면 담백한 죽이나 찐빵 정도가 무난합니다. 단 디저트와는 맛이 부딪히니 피하세요.", "끓여 마시되 염분이 높으니 양을 조절하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 식용 원료와 원산지, 제조일 표기를 확인하고, 바짝 마른 상태로 색과 향이 살아 있으며 곰팡이와 이물이 없는 제품을 고르세요. 처음에는 소량씩 사세요. 보관 방법: 밀봉해 건조하고 서늘한 곳에 두십시오. 습기에 곰팡이 우려가 있습니다.", "삼보찰 신회 진피 절인올리브 광동 대용차"],
+      en: ["Sanbao Zha", "Salted olive wrapped in Xinhui chenpi and aged — marked by salty-sour citrus scent.", "Not applicable (herbal infusion)", "1 piece (about 8 g) to 800 ml", "2 infusions", "Simmer at 100 °C for 15 minutes.", "Xinhui, Jiangmen, Guangdong is its home; aging and chenpi quality govern scent.", "Chenpi wraps salted olive, bound with straw and aged; aging length sets aroma depth.", "Sanbao naming three materials, a Xinhui chenpi-culture product, is its story.", "Salty taste and sourness layered with chenpi citrus and bitterness.", "Its salty, intense flavour is best drunk slowly on its own. If anything, plain congee or steamed buns are safe company. Sweet desserts clash with it, so avoid them.", "Boil and drink, controlling amount for high salt.", "Seal it somewhere dry and cool; moisture risks mould.", "sanbao zha xinhui chenpi salted olive cantonese"],
+      "zh-CN": ["三宝扎", "新会陈皮包裹腌橄榄陈化的加工品——特征是咸酸柑橘香。", "不适用（代用茶）", "800毫升配1个（约8克）", "2泡", "100度煮15分钟饮用。", "广东江门新会为故乡；陈化与陈皮品质决定香气。", "陈皮包裹腌橄榄稻草捆绑陈化；陈化时长决定香气深度。", "三宝指三原料的新会陈皮文化加工品是其故事。", "咸味酸味叠加陈皮柑橘香与苦味。", "味道咸而浓，宜单独慢慢喝。若要搭配，清淡的粥或馒头较稳妥。甜点与之相冲，最好避开。", "煮饮，盐分高请调节用量。", "密封置于干燥阴凉处；受潮有霉变之虞。", "三宝扎 新会 陈皮 咸榄 广东 代用茶"],
+      "zh-TW": ["三寶扎", "新會陳皮包裹腌橄欖陳化的加工品——特征是鹹酸柑橘香。", "不適用（代用茶）", "800毫升配1個（約8公克）", "2泡", "100度煮15分鐘飲用。", "廣東江門新會為故鄉；陳化與陳皮品質決定香氣。", "陳皮包裹腌橄欖稻草捆綁陳化；陳化時長決定香氣深度。", "三寶指三原料的新會陳皮文化加工品是其故事。", "鹹味酸味疊加陳皮柑橘香與苦味。", "味道鹹而濃，宜單獨慢慢喝。若要搭配，清淡的粥或饅頭較穩妥。甜點與之相衝，最好避開。", "煮飲，鹽分高請調節用量。", "密封置於乾燥陰涼處；受潮有霉變之虞。", "三寶扎 新會 陳皮 鹹欖 廣東 代用茶"],
     },
     {
       id: "herb-sanqi-flower",
@@ -25285,10 +25285,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["삼칠화", "운남 삼칠 꽃봉오리를 말린 대용차로, 인삼 닮은 향과 쌉싸름한 뒤 단맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "95도에서 3분, 쓴맛이 강하면 시간을 줄입니다.", "운남성 문산 일대가 대표 산지입니다. 봉오리 상태와 건조가 품질을 좌우합니다.", "여름 꽃봉오리를 그늘·저온으로 건조해 형태를 살립니다.", "뿌리 약재 식물의 꽃까지 쓰는 활용 확장으로 전해집니다.", "인삼 닮은 약초 향, 쌉싸름함 뒤에 단맛이 돌아옵니다.", "맛이 또렷한 약초차라 음식과 곁들이기보다 단독으로 마시는 편이 좋습니다. 굳이 곁들인다면 담백한 견과류 정도가 무난합니다. 단 디저트와는 쓴맛이 부딪히니 피하세요.", "짧게 우리면 균형이 좋습니다. 약 복용·임신 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "삼칠화 전칠 운남 약초 대용차 카페인없음"],
-      en: ["Sanqi Flower Tea", "A substitute tea of dried Yunnan sanqi buds, marked by ginseng-like scent and sweetness behind bitterness.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "95 °C for 3 minutes; shorten if the bitterness is strong.", "Wenshan in Yunnan leads; bud state and drying govern quality.", "Summer buds are shade or low-temperature dried keeping form.", "Use expanding to flowers of a medicinal-root plant is its path.", "Ginseng-like herbal scent, sweetness returning behind bitterness.", "Its assertive herbal flavour is best on its own. Plain nuts are the safest company if any. Sweet desserts clash with the bitterness, so avoid them.", "Brief steeping balances; take care if medicated or pregnant.", "Seal it somewhere dry and dark.", "sanqi flower yunnan wenshan herbal caffeine-free"],
-      "zh-CN": ["三七花茶", "云南三七花苞晒干的代用茶，特征是人参般香气与苦后甜味。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "95度泡3分钟，苦味强则缩短时间。", "云南文山为代表产地；花苞状态与干燥决定品质。", "夏季花苞阴干低温干燥保持形态。", "用途扩张到根药材植物的花是其轨迹。", "人参般药草香，苦味后甜味回转。", "药草味鲜明，宜单独饮用。若要搭配，清淡坚果较稳妥。甜点与苦味相冲，最好避开。", "短泡平衡好；服药怀孕者请注意。", "密封置于干燥暗处。", "三七花 文山 云南 药草 代用茶 无咖啡因"],
-      "zh-TW": ["三七花茶", "雲南三七花苞曬乾的代用茶，特征是人參般香氣與苦後甜味。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "95度泡3分鐘，苦味強則縮短時間。", "雲南文山為代表產地；花苞狀態與乾燥決定品質。", "夏季花苞陰乾低溫乾燥保持形態。", "用途擴張到根藥材植物的花是其軌跡。", "人參般藥草香，苦味後甜味回轉。", "藥草味鮮明，宜單獨飲用。若要搭配，清淡堅果較穩妥。甜點與苦味相衝，最好避開。", "短泡平衡好；服藥懷孕者請注意。", "密封置於乾燥暗處。", "三七花 文山 雲南 藥草 代用茶 無咖啡因"],
+      ko: ["삼칠화", "운남 삼칠 꽃봉오리를 말린 대용차 — 인삼 닮은 향과 쌉싸름한 뒤 단맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "95도에서 3분, 쓴맛이 강하면 시간을 줄입니다.", "운남성 문산 일대가 대표 산지입니다. 봉오리 상태와 건조가 품질을 좌우합니다.", "여름 꽃봉오리를 그늘·저온으로 건조해 형태를 살립니다.", "뿌리 약재 식물의 꽃까지 쓰는 활용 확장으로 전해집니다.", "인삼 닮은 약초 향, 쌉싸름함 뒤에 단맛이 돌아옵니다.", "맛이 또렷한 약초차라 음식과 곁들이기보다 단독으로 마시는 편이 좋습니다. 굳이 곁들인다면 담백한 견과류 정도가 무난합니다. 단 디저트와는 쓴맛이 부딪히니 피하세요.", "짧게 우리면 균형이 좋습니다. 약 복용·임신 중에는 주의하십시오. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 건조하고 어두운 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "삼칠화 전칠 운남 약초 대용차 카페인없음"],
+      en: ["Sanqi Flower Tea", "A substitute tea of dried Yunnan sanqi buds — marked by ginseng-like scent and sweetness behind bitterness.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "95 °C for 3 minutes; shorten if the bitterness is strong.", "Wenshan in Yunnan leads; bud state and drying govern quality.", "Summer buds are shade or low-temperature dried keeping form.", "Use expanding to flowers of a medicinal-root plant is its path.", "Ginseng-like herbal scent, sweetness returning behind bitterness.", "Its assertive herbal flavour is best on its own. Plain nuts are the safest company if any. Sweet desserts clash with the bitterness, so avoid them.", "Brief steeping balances; take care if medicated or pregnant.", "Seal it somewhere dry and dark.", "sanqi flower yunnan wenshan herbal caffeine-free"],
+      "zh-CN": ["三七花茶", "云南三七花苞晒干的代用茶——特征是人参般香气与苦后甜味。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "95度泡3分钟，苦味强则缩短时间。", "云南文山为代表产地；花苞状态与干燥决定品质。", "夏季花苞阴干低温干燥保持形态。", "用途扩张到根药材植物的花是其轨迹。", "人参般药草香，苦味后甜味回转。", "药草味鲜明，宜单独饮用。若要搭配，清淡坚果较稳妥。甜点与苦味相冲，最好避开。", "短泡平衡好；服药怀孕者请注意。", "密封置于干燥暗处。", "三七花 文山 云南 药草 代用茶 无咖啡因"],
+      "zh-TW": ["三七花茶", "雲南三七花苞曬乾的代用茶——特征是人參般香氣與苦後甜味。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "95度泡3分鐘，苦味強則縮短時間。", "雲南文山為代表產地；花苞狀態與乾燥決定品質。", "夏季花苞陰乾低溫乾燥保持形態。", "用途擴張到根藥材植物的花是其軌跡。", "人參般藥草香，苦味後甜味回轉。", "藥草味鮮明，宜單獨飲用。若要搭配，清淡堅果較穩妥。甜點與苦味相衝，最好避開。", "短泡平衡好；服藥懷孕者請注意。", "密封置於乾燥暗處。", "三七花 文山 雲南 藥草 代用茶 無咖啡因"],
     },
     {
       id: "herb-peach-blossom",
@@ -25305,10 +25305,10 @@ window.TEAFaiData = (function () {
       w: "300ml",
       s: [180, 240, 300],
       ox: 0,
-      ko: ["복숭아꽃", "연분홍 복숭아꽃을 말린 꽃차로, 은은한 봄꽃 향과 담백한 맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "85도에서 3분, 꽃이 열리면 마십니다.", "화북·화동 복숭아 재배지에서 만듭니다. 식용 가공 확인이 중요합니다.", "봄 꽃을 그늘에서 말려 연분홍 색을 지킵니다. 식용 가공 확인이 전제입니다.", "과수 솎기 꽃을 활용하는 계절 재료 저장으로 전해집니다.", "연한 봄꽃 향과 담백한 맛, 가벼운 쌉싸름함이 전개됩니다.", "꿀을 조금 넣으면 꽃향이 살아나 담백한 떡이나 연한 케이크와 잘 맞습니다. 향이 약해 강한 맛의 음식 옆에서는 묻히니 간이 센 요리는 피하세요.", "식용으로 표시된 제품만 사용하십시오. 짧게 우리면 색이 맑습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "복숭아꽃 도화 봄 꽃차 대용차 카페인없음"],
-      en: ["Peach Blossom Tea", "A flower tea of dried pale-pink peach blossom, marked by gentle spring scent and plain taste.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "85 °C for 3 minutes, drinking once the flowers open.", "Made in North and East China peach regions; food-processing verification matters.", "Spring flowers are shade-dried keeping pale pink; food processing is premise.", "Orchard-thinning flowers storing seasonal material is its story.", "Gentle spring scent, plain taste, light bitterness.", "A little honey lifts the scent and pairs it with plain rice cakes or mild cake. The aroma is faint and vanishes beside strongly seasoned food, so keep that away.", "Use only food-labelled products; brief steeping keeps colour clear.", "Seal it somewhere dry away from light.", "peach blossom spring flower tea caffeine-free"],
-      "zh-CN": ["桃花茶", "淡粉桃花晒干的花茶，特征是含蓄春花香与清淡味道。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "85度泡3分钟，花开后饮用。", "在华北华东桃栽培地制作；食用加工确认重要。", "春季花阴干保淡粉；食用加工是前提。", "果园疏花保存季节材料是其故事。", "含蓄春花香、清淡味道、淡淡苦味。", "加一点蜂蜜更显花香，与清淡米糕、淡味蛋糕很搭。香气弱，遇到重口味食物会被盖住，最好避开。", "只使用食用标识产品；短泡颜色清澈。", "密封置于避光干燥处。", "桃花 春天 花茶 代用茶 无咖啡因"],
-      "zh-TW": ["桃花茶", "淡粉桃花曬乾的花茶，特征是含蓄春花香與清淡味道。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "85度泡3分鐘，花開後飲用。", "在華北華東桃栽培地製作；食用加工確認重要。", "春季花陰乾保淡粉；食用加工是前提。", "果園疏花保存季節材料是其故事。", "含蓄春花香、清淡味道、淡淡苦味。", "加一點蜂蜜更顯花香，與清淡米糕、淡味蛋糕很搭。香氣弱，遇到重口味食物會被蓋住，最好避開。", "只使用食用標識產品；短泡顏色清澈。", "密封置於避光乾燥處。", "桃花 春天 花茶 代用茶 無咖啡因"],
+      ko: ["복숭아꽃", "연분홍 복숭아꽃을 말린 꽃차 — 은은한 봄꽃 향과 담백한 맛이 특징입니다.", "해당 없음 (대용차)", "300ml에 2g", "2~3회", "85도에서 3분, 꽃이 열리면 마십니다.", "화북·화동 복숭아 재배지에서 만듭니다. 식용 가공 확인이 중요합니다.", "봄 꽃을 그늘에서 말려 연분홍 색을 지킵니다. 식용 가공 확인이 전제입니다.", "과수 솎기 꽃을 활용하는 계절 재료 저장으로 전해집니다.", "연한 봄꽃 향과 담백한 맛, 가벼운 쌉싸름함이 전개됩니다.", "꿀을 조금 넣으면 꽃향이 살아나 담백한 떡이나 연한 케이크와 잘 맞습니다. 향이 약해 강한 맛의 음식 옆에서는 묻히니 간이 센 요리는 피하세요.", "식용으로 표시된 제품만 사용하십시오. 짧게 우리면 색이 맑습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 빛이 닿지 않는 건조한 곳에 두십시오. 개봉 후에는 밀봉을 유지하고 향이 빠지기 전에 드세요.", "복숭아꽃 도화 봄 꽃차 대용차 카페인없음"],
+      en: ["Peach Blossom Tea", "A flower tea of dried pale-pink peach blossom — marked by gentle spring scent and plain taste.", "Not applicable (herbal infusion)", "2 g to 300 ml", "2–3 infusions", "85 °C for 3 minutes, drinking once the flowers open.", "Made in North and East China peach regions; food-processing verification matters.", "Spring flowers are shade-dried keeping pale pink; food processing is premise.", "Orchard-thinning flowers storing seasonal material is its story.", "Gentle spring scent, plain taste, light bitterness.", "A little honey lifts the scent and pairs it with plain rice cakes or mild cake. The aroma is faint and vanishes beside strongly seasoned food, so keep that away.", "Use only food-labelled products; brief steeping keeps colour clear.", "Seal it somewhere dry away from light.", "peach blossom spring flower tea caffeine-free"],
+      "zh-CN": ["桃花茶", "淡粉桃花晒干的花茶——特征是含蓄春花香与清淡味道。", "不适用（代用茶）", "300毫升配2克", "2~3泡", "85度泡3分钟，花开后饮用。", "在华北华东桃栽培地制作；食用加工确认重要。", "春季花阴干保淡粉；食用加工是前提。", "果园疏花保存季节材料是其故事。", "含蓄春花香、清淡味道、淡淡苦味。", "加一点蜂蜜更显花香，与清淡米糕、淡味蛋糕很搭。香气弱，遇到重口味食物会被盖住，最好避开。", "只使用食用标识产品；短泡颜色清澈。", "密封置于避光干燥处。", "桃花 春天 花茶 代用茶 无咖啡因"],
+      "zh-TW": ["桃花茶", "淡粉桃花曬乾的花茶——特征是含蓄春花香與清淡味道。", "不適用（代用茶）", "300毫升配2公克", "2~3泡", "85度泡3分鐘，花開後飲用。", "在華北華東桃栽培地製作；食用加工確認重要。", "春季花陰乾保淡粉；食用加工是前提。", "果園疏花保存季節材料是其故事。", "含蓄春花香、清淡味道、淡淡苦味。", "加一點蜂蜜更顯花香，與清淡米糕、淡味蛋糕很搭。香氣弱，遇到重口味食物會被蓋住，最好避開。", "只使用食用標識產品；短泡顏色清澈。", "密封置於避光乾燥處。", "桃花 春天 花茶 代用茶 無咖啡因"],
     },
     {
       id: "herb-xinhui-chenpi",
@@ -25325,10 +25325,10 @@ window.TEAFaiData = (function () {
       w: "500ml",
       s: [600, 600, 600],
       ox: 0,
-      ko: ["진피", "귤껍질을 말려 오래 묵힌 원료로, 신회 차지금 껍질의 농축된 감귤 향이 특징입니다.", "해당 없음 (원료·대용차)", "500ml에 3g(한 조각)", "2회", "100도에서 10분 끓이거나 뜨거운 물에 오래 우립니다.", "광동성 강문 신회가 산지이며 차지금 껍질로 만든 것만 신회진피로 칩니다.", "차지금 껍질을 말려 통풍되는 곳에서 3년 이상 묵힙니다. 묵힌 기간이 향의 깊이를 정합니다.", "묵힐수록 가치가 오른다는 이야기로 전해지는 신회 산지 재료입니다.", "농축된 감귤 껍질 향과 쌉싸름함 뒤 단맛, 묵힌 깊이가 전개됩니다.", "단독으로 끓여 마시면 식사 뒤 입안을 개운하게 정리합니다. 보이차나 백차와 함께 우리면 차의 단맛에 감귤 향이 겹쳐 풍미가 깊어집니다. 향이 강한 디저트와는 부딪히니 피하세요.", "끓여 마시면 향이 깊게 우러납니다. 오래 끓이면 쌉싸름함이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 통풍과 습기 관리가 핵심입니다. 곰팡이 냄새가 나면 드시지 마십시오.", "진피 신회진피 차지금 광동 진피백차 소청감"],
-      en: ["Xinhui Chenpi", "Tangerine peel dried and aged long, marked by concentrated citrus scent of Xinhui chazhi-gan peel.", "Not applicable (ingredient / herbal infusion)", "3 g (one piece) to 500 ml", "2 infusions", "Simmer at 100 °C for 10 minutes, or steep long in hot water.", "Xinhui, Jiangmen, Guangdong is origin; only chazhi-gan peel is Xinhui chenpi.", "Chazhi-gan peel is dried and aged ventilated at least three years; aging sets scent depth.", "Told as rising in value with aging, a Xinhui origin material.", "Concentrated peel scent, sweetness behind bitterness, aged depth.", "Simmered alone it refreshes the palate after a meal. Brewed with pu-erh or white tea, its citrus layers over the tea's sweetness. Strongly scented desserts clash with it, so avoid them.", "Boiling draws scent deep; long boiling strengthens bitterness.", "Ventilation and moisture control are core; do not drink if mouldy-smelling.", "xinhui chenpi aged tangerine peel guangdong xiaoqinggan"],
-      "zh-CN": ["新会陈皮", "柑橘皮晒干久陈的原料，特征是新会茶枝柑皮浓缩柑橘香。", "不适用（原料·代用茶）", "500毫升配3克（一片）", "2泡", "100度煮10分钟，或用热水久泡。", "广东江门新会为产地，只有茶枝柑皮称新会陈皮。", "茶枝柑皮晒干通风陈化3年以上；陈化决定香气深度。", "被讲述为越陈价值越高的新会产地原料。", "浓缩果皮香、苦味后甜味、陈化深度。", "单独煮水可在餐后清爽口腔。与普洱或白茶同泡，柑香叠加茶甜，风味更深。香气浓的甜点与之相冲，最好避开。", "煮饮香气深溶；久煮苦味增强。", "通风湿度管理核心；有霉味请勿饮用。", "新会陈皮 茶枝柑 广东 陈皮白茶 小青柑"],
-      "zh-TW": ["新會陳皮", "柑橘皮曬乾久陳的原料，特征是新會茶枝柑皮濃縮柑橘香。", "不適用（原料·代用茶）", "500毫升配3公克（一片）", "2泡", "100度煮10分鐘，或用熱水久泡。", "廣東江門新會為產地，只有茶枝柑皮稱新會陳皮。", "茶枝柑皮曬乾通風陳化3年以上；陳化決定香氣深度。", "被講述為越陳價值越高的新會產地原料。", "濃縮果皮香、苦味後甜味、陳化深度。", "單獨煮水可在餐後清爽口腔。與普洱或白茶同泡，柑香疊加茶甜，風味更深。香氣濃的甜點與之相衝，最好避開。", "煮飲香氣深溶；久煮苦味增強。", "通風濕度管理核心；有霉味請勿飲用。", "新會陳皮 茶枝柑 廣東 陳皮白茶 小青柑"],
+      ko: ["진피", "귤껍질을 말려 오래 묵힌 원료 — 신회 차지금 껍질의 농축된 감귤 향이 특징입니다.", "해당 없음 (원료·대용차)", "500ml에 3g(한 조각)", "2회", "100도에서 10분 끓이거나 뜨거운 물에 오래 우립니다.", "광동성 강문 신회가 산지이며 차지금 껍질로 만든 것만 신회진피로 칩니다.", "차지금 껍질을 말려 통풍되는 곳에서 3년 이상 묵힙니다. 묵힌 기간이 향의 깊이를 정합니다.", "묵힐수록 가치가 오른다는 이야기로 전해지는 신회 산지 재료입니다.", "농축된 감귤 껍질 향과 쌉싸름함 뒤 단맛, 묵힌 깊이가 전개됩니다.", "단독으로 끓여 마시면 식사 뒤 입안을 개운하게 정리합니다. 보이차나 백차와 함께 우리면 차의 단맛에 감귤 향이 겹쳐 풍미가 깊어집니다. 향이 강한 디저트와는 부딪히니 피하세요.", "끓여 마시면 향이 깊게 우러납니다. 오래 끓이면 쌉싸름함이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.", "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 통풍과 습기 관리가 핵심입니다. 곰팡이 냄새가 나면 드시지 마십시오.", "진피 신회진피 차지금 광동 진피백차 소청감"],
+      en: ["Xinhui Chenpi", "Tangerine peel dried and aged long — marked by concentrated citrus scent of Xinhui chazhi-gan peel.", "Not applicable (ingredient / herbal infusion)", "3 g (one piece) to 500 ml", "2 infusions", "Simmer at 100 °C for 10 minutes, or steep long in hot water.", "Xinhui, Jiangmen, Guangdong is origin; only chazhi-gan peel is Xinhui chenpi.", "Chazhi-gan peel is dried and aged ventilated at least three years; aging sets scent depth.", "Told as rising in value with aging, a Xinhui origin material.", "Concentrated peel scent, sweetness behind bitterness, aged depth.", "Simmered alone it refreshes the palate after a meal. Brewed with pu-erh or white tea, its citrus layers over the tea's sweetness. Strongly scented desserts clash with it, so avoid them.", "Boiling draws scent deep; long boiling strengthens bitterness.", "Ventilation and moisture control are core; do not drink if mouldy-smelling.", "xinhui chenpi aged tangerine peel guangdong xiaoqinggan"],
+      "zh-CN": ["新会陈皮", "柑橘皮晒干久陈的原料——特征是新会茶枝柑皮浓缩柑橘香。", "不适用（原料·代用茶）", "500毫升配3克（一片）", "2泡", "100度煮10分钟，或用热水久泡。", "广东江门新会为产地，只有茶枝柑皮称新会陈皮。", "茶枝柑皮晒干通风陈化3年以上；陈化决定香气深度。", "被讲述为越陈价值越高的新会产地原料。", "浓缩果皮香、苦味后甜味、陈化深度。", "单独煮水可在餐后清爽口腔。与普洱或白茶同泡，柑香叠加茶甜，风味更深。香气浓的甜点与之相冲，最好避开。", "煮饮香气深溶；久煮苦味增强。", "通风湿度管理核心；有霉味请勿饮用。", "新会陈皮 茶枝柑 广东 陈皮白茶 小青柑"],
+      "zh-TW": ["新會陳皮", "柑橘皮曬乾久陳的原料——特征是新會茶枝柑皮濃縮柑橘香。", "不適用（原料·代用茶）", "500毫升配3公克（一片）", "2泡", "100度煮10分鐘，或用熱水久泡。", "廣東江門新會為產地，只有茶枝柑皮稱新會陳皮。", "茶枝柑皮曬乾通風陳化3年以上；陳化決定香氣深度。", "被講述為越陳價值越高的新會產地原料。", "濃縮果皮香、苦味後甜味、陳化深度。", "單獨煮水可在餐後清爽口腔。與普洱或白茶同泡，柑香疊加茶甜，風味更深。香氣濃的甜點與之相衝，最好避開。", "煮飲香氣深溶；久煮苦味增強。", "通風濕度管理核心；有霉味請勿飲用。", "新會陳皮 茶枝柑 廣東 陳皮白茶 小青柑"],
     },
     {
       id: "herb-china-rose",
@@ -25347,7 +25347,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "월계화",
-        "사계절 피는 중국장미 월계화(Rosa chinensis)의 꽃봉오리를 말린 대용차로, 또렷한 장미 향과 은은한 단맛·쌉싸름함이 특징입니다.",
+        "사계절 피는 중국장미 월계화(Rosa chinensis)의 꽃봉오리를 말린 대용차 — 또렷한 장미 향과 은은한 단맛·쌉싸름함이 특징입니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
         "2~3회",
@@ -25363,7 +25363,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "China Rose Tea",
-        "Dried buds of the China rose (Rosa chinensis), a repeat-flowering rose, giving a clear rose aroma with gentle sweetness and light bitterness.",
+        "Dried buds of the China rose (Rosa chinensis), a repeat-flowering rose — giving a clear rose aroma with gentle sweetness and light bitterness.",
         "Not applicable (herbal infusion)",
         "3 g to 300 ml",
         "2–3 infusions",
@@ -25379,7 +25379,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "月季花茶",
-        "以四季开花的中国月季（Rosa chinensis）花苞干制而成的代用茶，玫瑰香清晰，带淡淡甜味与微苦。",
+        "以四季开花的中国月季（Rosa chinensis）花苞干制而成的代用茶——玫瑰香清晰，带淡淡甜味与微苦。",
         "不适用（代用茶）",
         "300毫升配3克",
         "2~3泡",
@@ -25395,7 +25395,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "月季花茶",
-        "以四季開花的中國月季（Rosa chinensis）花苞乾制而成的代用茶，玫瑰香清晰，帶淡淡甜味與微苦。",
+        "以四季開花的中國月季（Rosa chinensis）花苞乾制而成的代用茶——玫瑰香清晰，帶淡淡甜味與微苦。",
         "不適用（代用茶）",
         "300毫升配3公克",
         "2~3泡",
@@ -25427,7 +25427,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "죽엽",
-        "어린 대나무잎을 말린 대용차로, 푸른 풀 향과 맑고 담백한 단맛이 특징입니다. 약재 담죽엽과는 다른 식물입니다.",
+        "어린 대나무잎을 말린 대용차 — 푸른 풀 향과 맑고 담백한 단맛이 특징입니다. 약재 담죽엽과는 다른 식물입니다.",
         "해당 없음 (대용차)",
         "300ml에 3g",
         "2~3회",
@@ -25443,7 +25443,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Bamboo Leaf Tea",
-        "Dried young bamboo leaves, a caffeine-free infusion of green, grassy fragrance and clear, mild sweetness. It is a different plant from medicinal danzhuye (Lophatherum).",
+        "Dried young bamboo leaves, a caffeine-free infusion of green, grassy fragrance and clear, mild sweetness — It is a different plant from medicinal danzhuye (Lophatherum).",
         "Not applicable (herbal infusion)",
         "3 g to 300 ml",
         "2–3 infusions",
@@ -25459,7 +25459,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "竹叶茶",
-        "以嫩竹叶干制而成的代用茶，青草香清新，甜味清淡。与药材淡竹叶并非同一种植物。",
+        "以嫩竹叶干制而成的代用茶，青草香清新，甜味清淡——与药材淡竹叶并非同一种植物。",
         "不适用（代用茶）",
         "300毫升配3克",
         "2~3泡",
@@ -25475,7 +25475,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "竹葉茶",
-        "以嫩竹葉乾制而成的代用茶，青草香清新，甜味清淡。與藥材淡竹葉並非同一種植物。",
+        "以嫩竹葉乾制而成的代用茶，青草香清新，甜味清淡——與藥材淡竹葉並非同一種植物。",
         "不適用（代用茶）",
         "300毫升配3公克",
         "2~3泡",
@@ -25507,7 +25507,7 @@ window.TEAFaiData = (function () {
       ox: 0,
       ko: [
         "주란화차",
-        "안휘 흠현 녹차에 주란꽃 향을 입힌 화차입니다. 작고 노란 꽃의 우아한 향이 맑은 녹차 맛 위에 얹힙니다.",
+        "안휘 흠현 녹차에 주란꽃 향을 입힌 화차 — 작고 노란 꽃의 우아한 향이 맑은 녹차 맛 위에 얹힙니다.",
         "0% (녹차 베이스)",
         "200ml에 3g",
         "3~4회",
@@ -25523,7 +25523,7 @@ window.TEAFaiData = (function () {
       ],
       en: [
         "Zhulan Flower Tea",
-        "Shexian green tea scented with zhulan flowers, elegant tiny yellow blossoms over a clear green taste.",
+        "Shexian green tea scented with zhulan flowers — elegant tiny yellow blossoms over a clear green taste.",
         "0% (green tea base)",
         "3 g to 200 ml",
         "3–4 infusions",
@@ -25539,7 +25539,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-CN": [
         "珠兰花茶",
-        "安徽歙县绿茶窨入珠兰花香的花茶，小黄花的优雅香气叠在清爽绿茶味上。",
+        "安徽歙县绿茶窨入珠兰花香的花茶——小黄花的优雅香气叠在清爽绿茶味上。",
         "0%（绿茶底）",
         "200毫升配3克",
         "3~4泡",
@@ -25555,7 +25555,7 @@ window.TEAFaiData = (function () {
       ],
       "zh-TW": [
         "珠蘭花茶",
-        "安徽歙縣綠茶窨入珠蘭花香的花茶，小黃花的優雅香氣疊在清爽綠茶味上。",
+        "安徽歙縣綠茶窨入珠蘭花香的花茶——小黃花的優雅香氣疊在清爽綠茶味上。",
         "0%（綠茶底）",
         "200毫升配3公克",
         "3~4泡",
@@ -26725,7 +26725,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "말라위 홍차",
-      "oneLine": "아프리카에서 오래 이어진 상업 차 산업을 가진 나라의 홍차로, 진한 수색과 또렷한 힘이 특징입니다.",
+      "oneLine": "아프리카에서 오래 이어진 상업 차 산업을 가진 나라의 홍차 — 진한 수색과 또렷한 힘이 특징입니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "1~2회",
@@ -26741,7 +26741,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Malawi Black Tea",
-      "oneLine": "Black tea from Africa's oldest continuously operating commercial tea industry, deep in liquor and brisk in strength.",
+      "oneLine": "Black tea from Africa's oldest continuously operating commercial tea industry — deep in liquor and brisk in strength.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "1–2 infusions",
@@ -26757,7 +26757,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "马拉维红茶",
-      "oneLine": "来自非洲最悠久持续商业茶产业国家的红茶，汤色浓、力量清晰。",
+      "oneLine": "来自非洲最悠久持续商业茶产业国家的红茶——汤色浓、力量清晰。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "1~2泡",
@@ -26773,7 +26773,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "馬拉威紅茶",
-      "oneLine": "來自非洲最悠久持續商業茶產業國家的紅茶，湯色濃、力量清晰。",
+      "oneLine": "來自非洲最悠久持續商業茶產業國家的紅茶——湯色濃、力量清晰。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "1~2泡",
@@ -26844,7 +26844,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "자바 홍차",
-      "oneLine": "서자바 프리앙안 고원의 정통 홍차로, 맥아와 마른 과일 향에 맑은 수렴감이 겹칩니다.",
+      "oneLine": "서자바 프리앙안 고원의 정통 홍차 — 맥아와 마른 과일 향에 맑은 수렴감이 겹칩니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
@@ -26860,7 +26860,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Java Black Tea",
-      "oneLine": "Orthodox black tea from the Priangan highlands of West Java, with malt and dried fruit over a clean briskness.",
+      "oneLine": "Orthodox black tea from the Priangan highlands of West Java — with malt and dried fruit over a clean briskness.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
@@ -26876,7 +26876,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "爪哇红茶",
-      "oneLine": "西爪哇普里昂安高地的正统红茶，麦芽与干果香叠着清爽的收敛感。",
+      "oneLine": "西爪哇普里昂安高地的正统红茶——麦芽与干果香叠着清爽的收敛感。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
@@ -26892,7 +26892,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "爪哇紅茶",
-      "oneLine": "西爪哇普里昂安高地的正統紅茶，麥芽與乾果香疊著清爽的收斂感。",
+      "oneLine": "西爪哇普里昂安高地的正統紅茶——麥芽與乾果香疊著清爽的收斂感。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
@@ -26960,7 +26960,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "죽엽청",
-      "oneLine": "아미산의 여린 싹을 덖어 대나무 잎처럼 납작하고 곧게 만든 녹차로, 밤의 고소함과 맑은 회감이 특징입니다.",
+      "oneLine": "아미산의 여린 싹을 덖어 대나무 잎처럼 납작하고 곧게 만든 녹차 — 밤의 고소함과 맑은 회감이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -26976,7 +26976,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Zhu Ye Qing",
-      "oneLine": "A green tea from Mount Emei, fired flat and straight like bamboo leaves, with chestnut nuttiness and a clean returning sweetness.",
+      "oneLine": "A green tea from Mount Emei, fired flat and straight like bamboo leaves — with chestnut nuttiness and a clean returning sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -26992,7 +26992,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "竹叶青",
-      "oneLine": "峨眉山嫩芽炒成竹叶般扁平直条的绿茶，具栗香与清净回甘。",
+      "oneLine": "峨眉山嫩芽炒成竹叶般扁平直条的绿茶——具栗香与清净回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27008,7 +27008,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "竹葉青",
-      "oneLine": "峨眉山嫩芽炒成竹葉般扁平直條的綠茶，具栗香與清淨回甘。",
+      "oneLine": "峨眉山嫩芽炒成竹葉般扁平直條的綠茶——具栗香與清淨回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27075,7 +27075,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "은시옥로",
-      "oneLine": "호북 은시의 증청 녹차로, 바늘형 잎에서 해조류를 닮은 향과 감칠맛이 납니다.",
+      "oneLine": "호북 은시의 증청 녹차 — 바늘형 잎에서 해조류를 닮은 향과 감칠맛이 납니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27091,7 +27091,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Enshi Yulu",
-      "oneLine": "A steam-fixed green tea from Enshi, Hubei, whose needle-shaped leaf gives a seaweed-like aroma and savoury depth.",
+      "oneLine": "A steam-fixed green tea from Enshi, Hubei — whose needle-shaped leaf gives a seaweed-like aroma and savoury depth.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27107,7 +27107,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "恩施玉露",
-      "oneLine": "湖北恩施的蒸青绿茶，针形叶带来海藻般香气与鲜味。",
+      "oneLine": "湖北恩施的蒸青绿茶——针形叶带来海藻般香气与鲜味。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27123,7 +27123,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "恩施玉露",
-      "oneLine": "湖北恩施的蒸青綠茶，針形葉帶來海藻般香氣與鮮味。",
+      "oneLine": "湖北恩施的蒸青綠茶——針形葉帶來海藻般香氣與鮮味。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27192,7 +27192,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "안길 백차",
-      "oneLine": "1981년에 창제된 안길의 반덖음·반건조 녹차로, 흰 솜털과 약간 납작한 잎이 특징입니다.",
+      "oneLine": "1981년에 창제된 안길의 반덖음·반건조 녹차 — 흰 솜털과 약간 납작한 잎이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27208,7 +27208,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Anji Bai Cha",
-      "oneLine": "A half pan-fired, half baked Anji green tea created in 1981, marked by white down and slightly flat leaves.",
+      "oneLine": "A half pan-fired, half baked Anji green tea created in 1981 — marked by white down and slightly flat leaves.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27224,7 +27224,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "安吉白茶",
-      "oneLine": "1981年创制的安吉半炒半烘绿茶，以白毫与略扁叶片为特征。",
+      "oneLine": "1981年创制的安吉半炒半烘绿茶——以白毫与略扁叶片为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27240,7 +27240,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "安吉白茶",
-      "oneLine": "1981年創製的安吉半炒半烘綠茶，以白毫與略扁葉片為特徵。",
+      "oneLine": "1981年創製的安吉半炒半烘綠茶——以白毫與略扁葉片為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27307,7 +27307,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "구고뇌",
-      "oneLine": "강서 수천 구고뇌산의 녹차로, 난초를 닮은 꽃향과 부드러운 단맛이 특징입니다.",
+      "oneLine": "강서 수천 구고뇌산의 녹차 — 난초를 닮은 꽃향과 부드러운 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27323,7 +27323,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Gougunao",
-      "oneLine": "A green tea from Gougunao Mountain, Suichuan, Jiangxi, marked by orchid-like floral aroma and soft sweetness.",
+      "oneLine": "A green tea from Gougunao Mountain, Suichuan — Jiangxi, marked by orchid-like floral aroma and soft sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27339,7 +27339,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "狗牯脑",
-      "oneLine": "江西遂川狗牯脑山的绿茶，以兰花般花香与柔和甜味为特征。",
+      "oneLine": "江西遂川狗牯脑山的绿茶——以兰花般花香与柔和甜味为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27355,7 +27355,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "狗牯腦",
-      "oneLine": "江西遂川狗牯腦山的綠茶，以蘭花般花香與柔和甜味為特徵。",
+      "oneLine": "江西遂川狗牯腦山的綠茶——以蘭花般花香與柔和甜味為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27422,7 +27422,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "무원명미",
-      "oneLine": "1958년 무원에서 만들어진 눈썹 모양 덖음 녹차로, 여린 풀 향과 부드러운 단맛이 특징입니다.",
+      "oneLine": "1958년 무원에서 만들어진 눈썹 모양 덖음 녹차 — 여린 풀 향과 부드러운 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27438,7 +27438,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Wuyuan Mingmei",
-      "oneLine": "An eyebrow-shaped pan-fired green tea created in Wuyuan in 1958, with delicate green aroma and soft sweetness.",
+      "oneLine": "An eyebrow-shaped pan-fired green tea created in Wuyuan in 1958 — with delicate green aroma and soft sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27454,7 +27454,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "婺源茗眉",
-      "oneLine": "1958年创制于婺源的眉形炒青绿茶，具嫩香与柔和甘甜。",
+      "oneLine": "1958年创制于婺源的眉形炒青绿茶——具嫩香与柔和甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27470,7 +27470,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "婺源茗眉",
-      "oneLine": "1958年創製於婺源的眉形炒青綠茶，具嫩香與柔和甘甜。",
+      "oneLine": "1958年創製於婺源的眉形炒青綠茶——具嫩香與柔和甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27537,7 +27537,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "몽정감로",
-      "oneLine": "몽정산의 봄 싹을 세 번 덖고 세 번 비벼 말린 덖음 녹차로, 밤·콩의 고소함과 맑은 회감이 특징입니다.",
+      "oneLine": "몽정산의 봄 싹을 세 번 덖고 세 번 비벼 말린 덖음 녹차 — 밤·콩의 고소함과 맑은 회감이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27553,7 +27553,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Mengding Ganlu",
-      "oneLine": "A pan-fired green tea from Mount Mengding, fired and rolled three times, with chestnut-and-bean nuttiness and a clean returning sweetness.",
+      "oneLine": "A pan-fired green tea from Mount Mengding, fired and rolled three times — with chestnut-and-bean nuttiness and a clean returning sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27569,7 +27569,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "蒙顶甘露",
-      "oneLine": "蒙顶山春芽经三炒三揉制成的炒青绿茶，具栗豆香与清净回甘。",
+      "oneLine": "蒙顶山春芽经三炒三揉制成的炒青绿茶——具栗豆香与清净回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27585,7 +27585,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蒙頂甘露",
-      "oneLine": "蒙頂山春芽經三炒三揉製成的炒青綠茶，具栗豆香與清淨回甘。",
+      "oneLine": "蒙頂山春芽經三炒三揉製成的炒青綠茶——具栗豆香與清淨回甘。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27652,7 +27652,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "한중선호",
-      "oneLine": "섬서 한중의 녹차로, 긴 겨울을 견딘 두꺼운 봄잎에서 풀·꽃 향과 오래 남는 단맛이 납니다.",
+      "oneLine": "섬서 한중의 녹차 — 긴 겨울을 견딘 두꺼운 봄잎에서 풀·꽃 향과 오래 남는 단맛이 납니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27668,7 +27668,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Hanzhong Xianhao",
-      "oneLine": "A green tea from Hanzhong, Shaanxi, whose thick spring leaf after a long winter gives grass, flowers and lasting sweetness.",
+      "oneLine": "A green tea from Hanzhong, Shaanxi — whose thick spring leaf after a long winter gives grass, flowers and lasting sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27684,7 +27684,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "汉中仙毫",
-      "oneLine": "陕西汉中的绿茶，熬过长冬的厚实春叶带来草香花香与持久甜味。",
+      "oneLine": "陕西汉中的绿茶——熬过长冬的厚实春叶带来草香花香与持久甜味。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27700,7 +27700,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "漢中仙毫",
-      "oneLine": "陝西漢中的綠茶，熬過長冬的厚實春葉帶來草香花香與持久甜味。",
+      "oneLine": "陝西漢中的綠茶——熬過長冬的厚實春葉帶來草香花香與持久甜味。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27767,7 +27767,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "혜명",
-      "oneLine": "경녕 적목산의 덖음 녹차로, 난초를 닮은 꽃향과 맑은 감칠맛·단맛이 특징입니다.",
+      "oneLine": "경녕 적목산의 덖음 녹차 — 난초를 닮은 꽃향과 맑은 감칠맛·단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -27783,7 +27783,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Huiming Tea",
-      "oneLine": "A pan-fired green tea from Chimu Mountain, Jingning, marked by orchid-like florals and clear umami sweetness.",
+      "oneLine": "A pan-fired green tea from Chimu Mountain — Jingning, marked by orchid-like florals and clear umami sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -27799,7 +27799,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "惠明茶",
-      "oneLine": "景宁敕木山的炒青绿茶，以兰花香与清鲜甘甜为特征。",
+      "oneLine": "景宁敕木山的炒青绿茶——以兰花香与清鲜甘甜为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27815,7 +27815,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "惠明茶",
-      "oneLine": "景寧敕木山的炒青綠茶，以蘭花香與清鮮甘甜為特徵。",
+      "oneLine": "景寧敕木山的炒青綠茶——以蘭花香與清鮮甘甜為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -27884,7 +27884,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "보성 녹차",
-      "oneLine": "지리적표시 제1호로 등록된 보성의 녹차로, 채취 시기 등급에 따라 감칠맛과 바디가 달라집니다.",
+      "oneLine": "지리적표시 제1호로 등록된 보성의 녹차 — 채취 시기 등급에 따라 감칠맛과 바디가 달라집니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3~4회",
@@ -27900,7 +27900,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Boseong Green Tea",
-      "oneLine": "Boseong green tea, registered as Korea's first geographical indication, varying in savour and body by plucking-date grade.",
+      "oneLine": "Boseong green tea, registered as Korea's first geographical indication — varying in savour and body by plucking-date grade.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3–4 infusions",
@@ -27916,7 +27916,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "宝城绿茶",
-      "oneLine": "登记为韩国地理标志第一号的宝城绿茶，鲜味与茶体随采摘时期等级而变。",
+      "oneLine": "登记为韩国地理标志第一号的宝城绿茶——鲜味与茶体随采摘时期等级而变。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3~4泡",
@@ -27932,7 +27932,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "寶城綠茶",
-      "oneLine": "登記為韓國地理標誌第一號的寶城綠茶，鮮味與茶體隨採摘時期等級而變。",
+      "oneLine": "登記為韓國地理標誌第一號的寶城綠茶——鮮味與茶體隨採摘時期等級而變。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3~4泡",
@@ -27999,7 +27999,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "벽라춘 (삼협)",
-      "oneLine": "대만 삼협의 청심간자이 품종으로 만든 나선형 덖음 녹차로, 맑은 풀 향과 녹두 같은 단맛이 특징입니다.",
+      "oneLine": "대만 삼협의 청심간자이 품종으로 만든 나선형 덖음 녹차 — 맑은 풀 향과 녹두 같은 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28015,7 +28015,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Biluochun (Sanxia)",
-      "oneLine": "A spiral-rolled pan-fired green tea from Taiwan's Sanxia, made from Qingxin Ganzai, with clear green aroma and mung-bean sweetness.",
+      "oneLine": "A spiral-rolled pan-fired green tea from Taiwan's Sanxia — made from Qingxin Ganzai, with clear green aroma and mung-bean sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28031,7 +28031,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "三峡碧螺春",
-      "oneLine": "以台湾三峡青心柑仔制成的螺形炒青绿茶，具清鲜青草香与绿豆般甘甜。",
+      "oneLine": "以台湾三峡青心柑仔制成的螺形炒青绿茶——具清鲜青草香与绿豆般甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28047,7 +28047,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "三峽碧螺春",
-      "oneLine": "以台灣三峽青心柑仔製成的螺形炒青綠茶，具清鮮青草香與綠豆般甘甜。",
+      "oneLine": "以台灣三峽青心柑仔製成的螺形炒青綠茶——具清鮮青草香與綠豆般甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28115,7 +28115,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "카부세차",
-      "oneLine": "센차와 옥로 사이, 수확 전 1~2주 차광한 일본 녹차로 감칠맛과 단맛이 앞에 섭니다.",
+      "oneLine": "센차와 옥로 사이, 수확 전 1~2주 차광한 일본 녹차 — 감칠맛과 단맛이 앞에 섭니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28131,7 +28131,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Kabusecha",
-      "oneLine": "A Japanese green tea shaded one to two weeks before harvest, between sencha and gyokuro, with umami and sweetness in front.",
+      "oneLine": "A Japanese green tea shaded one to two weeks before harvest — between sencha and gyokuro, with umami and sweetness in front.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28147,7 +28147,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "冠茶",
-      "oneLine": "介于煎茶与玉露之间、采前遮光一两周的日本绿茶，鲜味与甜味在前。",
+      "oneLine": "介于煎茶与玉露之间、采前遮光一两周的日本绿茶——鲜味与甜味在前。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28163,7 +28163,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "冠茶",
-      "oneLine": "介於煎茶與玉露之間、採前遮光一兩週的日本綠茶，鮮味與甜味在前。",
+      "oneLine": "介於煎茶與玉露之間、採前遮光一兩週的日本綠茶——鮮味與甜味在前。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28231,7 +28231,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "카마이리차",
-      "oneLine": "증청이 주류인 일본에서 규슈에 남은 솥 덖음 녹차로, 고소한 가마카와 가벼운 단맛이 특징입니다.",
+      "oneLine": "증청이 주류인 일본에서 규슈에 남은 솥 덖음 녹차 — 고소한 가마카와 가벼운 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28247,7 +28247,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Kamairicha",
-      "oneLine": "Kyushu's surviving pan-fired green tea in steamed-tea Japan, marked by toasty pan scent and light sweetness.",
+      "oneLine": "Kyushu's surviving pan-fired green tea in steamed-tea Japan — marked by toasty pan scent and light sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28263,7 +28263,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "釜炒茶",
-      "oneLine": "在蒸青为主的日本留存于九州的锅炒绿茶，以醇香釜香与轻甜为特征。",
+      "oneLine": "在蒸青为主的日本留存于九州的锅炒绿茶——以醇香釜香与轻甜为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28279,7 +28279,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "釜炒茶",
-      "oneLine": "在蒸青為主的日本留存於九州的鍋炒綠茶，以醇香釜香與輕甜為特徵。",
+      "oneLine": "在蒸青為主的日本留存於九州的鍋炒綠茶——以醇香釜香與輕甜為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28346,7 +28346,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "대불용정",
-      "oneLine": "절강 신창의 납작한 덖음 녹차로, 콩·밤 같은 고소함과 가벼운 단맛이 특징입니다.",
+      "oneLine": "절강 신창의 납작한 덖음 녹차 — 콩·밤 같은 고소함과 가벼운 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28362,7 +28362,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Dafo Longjing",
-      "oneLine": "A flat pan-fired green tea from Xinchang, Zhejiang, marked by bean- and chestnut-like toastiness and light sweetness.",
+      "oneLine": "A flat pan-fired green tea from Xinchang, Zhejiang — marked by bean- and chestnut-like toastiness and light sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28378,7 +28378,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "大佛龙井",
-      "oneLine": "浙江新昌的扁形炒青绿茶，以豆栗般的烘炒香与轻甜为特征。",
+      "oneLine": "浙江新昌的扁形炒青绿茶——以豆栗般的烘炒香与轻甜为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28394,7 +28394,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "大佛龍井",
-      "oneLine": "浙江新昌的扁形炒青綠茶，以豆栗般的烘炒香與輕甜為特徵。",
+      "oneLine": "浙江新昌的扁形炒青綠茶——以豆栗般的烘炒香與輕甜為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28462,7 +28462,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "노산 녹차",
-      "oneLine": "청도 노산의 덖음 녹차로, 두꺼운 잎에서 나오는 완두향과 진한 단맛, 긴 내포성이 특징입니다.",
+      "oneLine": "청도 노산의 덖음 녹차 — 두꺼운 잎에서 나오는 완두향과 진한 단맛, 긴 내포성이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28478,7 +28478,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Laoshan Green Tea",
-      "oneLine": "A pan-fired green tea from Laoshan, Qingdao, marked by pea-like toastiness, dense sweetness and long durability.",
+      "oneLine": "A pan-fired green tea from Laoshan, Qingdao — marked by pea-like toastiness, dense sweetness and long durability.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28494,7 +28494,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "崂山绿茶",
-      "oneLine": "青岛崂山的炒青绿茶，以豌豆香、浓甜与耐泡为特征。",
+      "oneLine": "青岛崂山的炒青绿茶——以豌豆香、浓甜与耐泡为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28510,7 +28510,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "嶗山綠茶",
-      "oneLine": "青島嶗山的炒青綠茶，以豌豆香、濃甜與耐泡為特徵。",
+      "oneLine": "青島嶗山的炒青綠茶——以豌豆香、濃甜與耐泡為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28577,7 +28577,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "신공예 백차",
-      "oneLine": "1968년 복정에서 위조 뒤 가벼운 유념을 더해 만든 백차로, 부드러운 단맛에 꽃향과 옅은 구운 향이 겹칩니다.",
+      "oneLine": "1968년 복정에서 위조 뒤 가벼운 유념을 더해 만든 백차 — 부드러운 단맛에 꽃향과 옅은 구운 향이 겹칩니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28593,7 +28593,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "New Craft White Tea",
-      "oneLine": "A white tea created in Fuding in 1968 by adding light rolling after withering, layering flowers and faint toast over gentle sweetness.",
+      "oneLine": "A white tea created in Fuding in 1968 by adding light rolling after withering — layering flowers and faint toast over gentle sweetness.",
       "oxidation": "about 20%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28609,7 +28609,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "新工艺白茶",
-      "oneLine": "1968年在福鼎于萎凋后加入轻揉制成的白茶，柔甜之上叠着花香与淡淡烘烤香。",
+      "oneLine": "1968年在福鼎于萎凋后加入轻揉制成的白茶——柔甜之上叠着花香与淡淡烘烤香。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28625,7 +28625,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "新工藝白茶",
-      "oneLine": "1968年在福鼎於萎凋後加入輕揉製成的白茶，柔甜之上疊著花香與淡淡烘烤香。",
+      "oneLine": "1968年在福鼎於萎凋後加入輕揉製成的白茶——柔甜之上疊著花香與淡淡烘烤香。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28692,7 +28692,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "월광백",
-      "oneLine": "잎의 한 면은 희고 다른 면은 검게 마르는 운남 대엽종 백차로, 말린 과일과 꿀 같은 단맛이 특징입니다.",
+      "oneLine": "잎의 한 면은 희고 다른 면은 검게 마르는 운남 대엽종 백차 — 말린 과일과 꿀 같은 단맛이 특징입니다.",
       "oxidation": "약 15%",
       "ratioNote": "150ml에 4g",
       "rounds": "4회",
@@ -28708,7 +28708,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Moonlight White",
-      "oneLine": "A Yunnan large-leaf white tea whose leaf dries pale on one face and dark on the other, with dried-fruit and honey sweetness.",
+      "oneLine": "A Yunnan large-leaf white tea whose leaf dries pale on one face and dark on the other — with dried-fruit and honey sweetness.",
       "oxidation": "about 15%",
       "ratioNote": "4 g to 150 ml",
       "rounds": "4 infusions",
@@ -28724,7 +28724,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "月光白",
-      "oneLine": "叶一面白、一面黑干成的云南大叶种白茶，以干果与蜂蜜般的甜味为特征。",
+      "oneLine": "叶一面白、一面黑干成的云南大叶种白茶——以干果与蜂蜜般的甜味为特征。",
       "oxidation": "约15%",
       "ratioNote": "150毫升配4克",
       "rounds": "4泡",
@@ -28740,7 +28740,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "月光白",
-      "oneLine": "葉一面白、一面黑乾成的雲南大葉種白茶，以乾果與蜂蜜般的甜味為特徵。",
+      "oneLine": "葉一面白、一面黑乾成的雲南大葉種白茶——以乾果與蜂蜜般的甜味為特徵。",
       "oxidation": "約15%",
       "ratioNote": "150毫升配4克",
       "rounds": "4泡",
@@ -28807,7 +28807,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "능운백호",
-      "oneLine": "흰 솜털이 두터운 광서 능운 대엽종 싹으로 만든 백차로, 흰 꽃향과 가벼운 단맛이 맑게 이어집니다.",
+      "oneLine": "흰 솜털이 두터운 광서 능운 대엽종 싹으로 만든 백차 — 흰 꽃향과 가벼운 단맛이 맑게 이어집니다.",
       "oxidation": "약 10%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28823,7 +28823,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Lingyun Baihao",
-      "oneLine": "A white tea from downy large-leaf buds in Lingyun, Guangxi, with white florals and light, clean sweetness.",
+      "oneLine": "A white tea from downy large-leaf buds in Lingyun — Guangxi, with white florals and light, clean sweetness.",
       "oxidation": "about 10%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28839,7 +28839,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "凌云白毫",
-      "oneLine": "以白毫厚密的广西凌云大叶种芽叶制成的白茶，白花香与轻甜清净绵长。",
+      "oneLine": "以白毫厚密的广西凌云大叶种芽叶制成的白茶——白花香与轻甜清净绵长。",
       "oxidation": "约10%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28855,7 +28855,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "凌雲白毫",
-      "oneLine": "以白毫厚密的廣西凌雲大葉種芽葉製成的白茶，白花香與輕甜清淨綿長。",
+      "oneLine": "以白毫厚密的廣西凌雲大葉種芽葉製成的白茶——白花香與輕甜清淨綿長。",
       "oxidation": "約10%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28922,7 +28922,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "북항모첨",
-      "oneLine": "악양 북항의 줄기형 황소차로, 맑은 향과 금황색 수색, 두텁고 둥근 단맛이 특징입니다.",
+      "oneLine": "악양 북항의 줄기형 황소차 — 맑은 향과 금황색 수색, 두텁고 둥근 단맛이 특징입니다.",
       "oxidation": "약 12%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -28938,7 +28938,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Beigang Maojian",
-      "oneLine": "A strip-style small yellow tea from Beigang, Yueyang, with a clear aroma, golden liquor and full, rounded sweetness.",
+      "oneLine": "A strip-style small yellow tea from Beigang, Yueyang — with a clear aroma, golden liquor and full, rounded sweetness.",
       "oxidation": "about 12%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -28954,7 +28954,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "北港毛尖",
-      "oneLine": "岳阳北港的条形黄小茶，清香明显、汤色金黄，滋味醇厚圆润。",
+      "oneLine": "岳阳北港的条形黄小茶——清香明显、汤色金黄，滋味醇厚圆润。",
       "oxidation": "约12%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -28970,7 +28970,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "北港毛尖",
-      "oneLine": "岳陽北港的條形黃小茶，清香明顯、湯色金黃，滋味醇厚圓潤。",
+      "oneLine": "岳陽北港的條形黃小茶——清香明顯、湯色金黃，滋味醇厚圓潤。",
       "oxidation": "約12%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29037,7 +29037,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "위산모첨",
-      "oneLine": "민황 뒤 연기 향을 입힌 영향 위산의 황소차로, 녹색 속 황색과 곡물의 단맛이 함께 남습니다.",
+      "oneLine": "민황 뒤 연기 향을 입힌 영향 위산의 황소차 — 녹색 속 황색과 곡물의 단맛이 함께 남습니다.",
       "oxidation": "약 15%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -29053,7 +29053,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Weishan Maojian",
-      "oneLine": "A small yellow tea from Weishan, Ningxiang, smoke-cured after yellowing, with green showing through yellow and grain sweetness beneath.",
+      "oneLine": "A small yellow tea from Weishan, Ningxiang, smoke-cured after yellowing — with green showing through yellow and grain sweetness beneath.",
       "oxidation": "about 15%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -29069,7 +29069,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "沩山毛尖",
-      "oneLine": "宁乡沩山闷黄后熏烟的黄小茶，绿中透黄，烟香之下有谷物甘甜。",
+      "oneLine": "宁乡沩山闷黄后熏烟的黄小茶——绿中透黄，烟香之下有谷物甘甜。",
       "oxidation": "约15%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29085,7 +29085,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "溈山毛尖",
-      "oneLine": "寧鄉溈山悶黃後燻煙的黃小茶，綠中透黃，煙香之下有穀物甘甜。",
+      "oneLine": "寧鄉溈山悶黃後燻煙的黃小茶——綠中透黃，煙香之下有穀物甘甜。",
       "oxidation": "約15%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29152,7 +29152,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "평양황탕",
-      "oneLine": "구민구홍으로 만드는 평양의 황소차로, 살구빛 황색 수색과 옥수수를 닮은 곡물 단향이 특징입니다.",
+      "oneLine": "구민구홍으로 만드는 평양의 황소차 — 살구빛 황색 수색과 옥수수를 닮은 곡물 단향이 특징입니다.",
       "oxidation": "약 12%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -29168,7 +29168,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Pingyang Huangtang",
-      "oneLine": "A Pingyang small yellow tea made by nine yellowings and nine bakings, with apricot-yellow liquor and sweet-corn grain aroma.",
+      "oneLine": "A Pingyang small yellow tea made by nine yellowings and nine bakings — with apricot-yellow liquor and sweet-corn grain aroma.",
       "oxidation": "about 12%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -29184,7 +29184,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "平阳黄汤",
-      "oneLine": "以“九闷九烘”制成的平阳黄小茶，汤色杏黄，带玉米般的谷物甜香。",
+      "oneLine": "以“九闷九烘”制成的平阳黄小茶——汤色杏黄，带玉米般的谷物甜香。",
       "oxidation": "约12%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29200,7 +29200,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "平陽黃湯",
-      "oneLine": "以「九悶九烘」製成的平陽黃小茶，湯色杏黃，帶玉米般的穀物甜香。",
+      "oneLine": "以「九悶九烘」製成的平陽黃小茶——湯色杏黃，帶玉米般的穀物甜香。",
       "oxidation": "約12%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29267,7 +29267,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "환서황대",
-      "oneLine": "성숙한 잎과 긴 줄기로 만드는 안휘 서부의 황대차로, 과파향 같은 덖음 향과 두터운 단맛이 특징입니다.",
+      "oneLine": "성숙한 잎과 긴 줄기로 만드는 안휘 서부의 황대차 — 과파향 같은 덖음 향과 두터운 단맛이 특징입니다.",
       "oxidation": "약 20%",
       "ratioNote": "200ml에 5g",
       "rounds": "3회",
@@ -29283,7 +29283,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Wanxi Huangda Tea",
-      "oneLine": "A western Anhui large-leaf yellow tea made from mature leaves and long stems, with crisped-grain fired aroma and thick sweetness.",
+      "oneLine": "A western Anhui large-leaf yellow tea made from mature leaves and long stems — with crisped-grain fired aroma and thick sweetness.",
       "oxidation": "about 20%",
       "ratioNote": "5 g to 200 ml",
       "rounds": "3 infusions",
@@ -29299,7 +29299,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "皖西黄大茶",
-      "oneLine": "以成熟叶与长梗制成的皖西黄大茶，具锅巴般的炒香与厚实甘甜。",
+      "oneLine": "以成熟叶与长梗制成的皖西黄大茶——具锅巴般的炒香与厚实甘甜。",
       "oxidation": "约20%",
       "ratioNote": "200毫升配5克",
       "rounds": "3泡",
@@ -29315,7 +29315,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "皖西黃大茶",
-      "oneLine": "以成熟葉與長梗製成的皖西黃大茶，具鍋巴般的炒香與厚實甘甜。",
+      "oneLine": "以成熟葉與長梗製成的皖西黃大茶——具鍋巴般的炒香與厚實甘甜。",
       "oxidation": "約20%",
       "ratioNote": "200毫升配5克",
       "rounds": "3泡",
@@ -29383,7 +29383,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "원안녹원",
-      "oneLine": "녹원사 일대의 황차로, 고리처럼 굽은 잎과 살구빛 황색 수색, 곡물·밤 같은 단향이 특징입니다.",
+      "oneLine": "녹원사 일대의 황차 — 고리처럼 굽은 잎과 살구빛 황색 수색, 곡물·밤 같은 단향이 특징입니다.",
       "oxidation": "약 15%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -29399,7 +29399,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Yu'an Luyuan Tea",
-      "oneLine": "A yellow tea from around Luyuan Temple, with ring-curled leaf, apricot-yellow liquor and grain-chestnut sweetness.",
+      "oneLine": "A yellow tea from around Luyuan Temple — with ring-curled leaf, apricot-yellow liquor and grain-chestnut sweetness.",
       "oxidation": "about 15%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -29415,7 +29415,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "远安鹿苑茶",
-      "oneLine": "鹿苑寺一带的黄茶，条索环曲、汤色杏黄，带谷物与熟栗般的甜香。",
+      "oneLine": "鹿苑寺一带的黄茶——条索环曲、汤色杏黄，带谷物与熟栗般的甜香。",
       "oxidation": "约15%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29431,7 +29431,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "遠安鹿苑茶",
-      "oneLine": "鹿苑寺一帶的黃茶，條索環曲、湯色杏黃，帶穀物與熟栗般的甜香。",
+      "oneLine": "鹿苑寺一帶的黃茶——條索環曲、湯色杏黃，帶穀物與熟栗般的甜香。",
       "oxidation": "約15%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -29498,7 +29498,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "무이암차 (육계)",
-      "oneLine": "계피를 닮은 향신료 향과 숯불 배화의 단맛, 암운의 여운을 지닌 무이암차입니다.",
+      "oneLine": "무이암차 — 계피를 닮은 향신료 향과 숯불 배화의 단맛, 암운의 여운을 지닙니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "8회 이상",
@@ -29514,7 +29514,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Wuyi Rougui",
-      "oneLine": "A Wuyi rock tea with cinnamon-like spice, charcoal-baked sweetness and the weighty finish of rock rhyme.",
+      "oneLine": "A Wuyi rock tea with cinnamon-like spice — charcoal-baked sweetness and the weighty finish of rock rhyme.",
       "oxidation": "about 50%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "8+ infusions",
@@ -29530,7 +29530,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "武夷肉桂",
-      "oneLine": "带桂皮般辛香、炭焙甜香与岩韵余韵的武夷岩茶。",
+      "oneLine": "武夷岩茶——带桂皮般辛香、炭焙甜香与岩韵余韵。",
       "oxidation": "约50%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "8泡以上",
@@ -29546,7 +29546,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "武夷肉桂",
-      "oneLine": "帶桂皮般辛香、炭焙甜香與岩韻餘韻的武夷巖茶。",
+      "oneLine": "武夷巖茶——帶桂皮般辛香、炭焙甜香與岩韻餘韻。",
       "oxidation": "約50%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "8泡以上",
@@ -29616,7 +29616,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "노총수선",
-      "oneLine": "오래된 수선 나무의 잎으로 만드는 무이암차로, 난초향 아래 이끼·목질의 총미가 깔리고 두터운 수감이 이어집니다.",
+      "oneLine": "오래된 수선 나무의 잎으로 만드는 무이암차 — 난초향 아래 이끼·목질의 총미가 깔리고 두터운 수감이 이어집니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "10회 이상",
@@ -29648,7 +29648,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "老枞水仙",
-      "oneLine": "以老水仙茶树鲜叶制成的武夷岩茶，兰香之下是苔藓与木质的丛味，水感厚而耐泡。",
+      "oneLine": "以老水仙茶树鲜叶制成的武夷岩茶——兰香之下是苔藓与木质的丛味，水感厚而耐泡。",
       "oxidation": "约50%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "10泡以上",
@@ -29664,7 +29664,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "老枞水仙",
-      "oneLine": "以老水仙茶樹鮮葉製成的武夷巖茶，蘭香之下是苔蘚與木質的叢味，水感厚而耐泡。",
+      "oneLine": "以老水仙茶樹鮮葉製成的武夷巖茶——蘭香之下是苔蘚與木質的叢味，水感厚而耐泡。",
       "oxidation": "約50%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "10泡以上",
@@ -29731,7 +29731,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "무이암차 (수선)",
-      "oneLine": "무이산의 큰잎 품종으로 만드는 암차로, 난초향 아래 배화의 단맛과 두터운 수감이 길게 이어집니다.",
+      "oneLine": "무이산의 큰잎 품종으로 만드는 암차 — 난초향 아래 배화의 단맛과 두터운 수감이 길게 이어집니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "9회 이상",
@@ -29763,7 +29763,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "武夷水仙",
-      "oneLine": "以武夷大叶品种制成的岩茶，兰香之下是焙火的甘甜与厚重水感，余韵绵长。",
+      "oneLine": "以武夷大叶品种制成的岩茶——兰香之下是焙火的甘甜与厚重水感，余韵绵长。",
       "oxidation": "约50%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "9泡以上",
@@ -29779,7 +29779,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "武夷水仙",
-      "oneLine": "以武夷大葉品種製成的巖茶，蘭香之下是焙火的甘甜與厚重水感，餘韻綿長。",
+      "oneLine": "以武夷大葉品種製成的巖茶——蘭香之下是焙火的甘甜與厚重水感，餘韻綿長。",
       "oxidation": "約50%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "9泡以上",
@@ -29847,7 +29847,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "고산 우롱 (대우령)",
-      "oneLine": "해발 2,200m를 넘는 고냉지에서 청심우롱으로 만드는 구형 우롱으로, 맑은 꽃향과 청량한 단맛이 특징입니다.",
+      "oneLine": "해발 2,200m를 넘는 고냉지에서 청심우롱으로 만드는 구형 우롱 — 맑은 꽃향과 청량한 단맛이 특징입니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 6g",
       "rounds": "8회",
@@ -29863,7 +29863,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "High Mountain Oolong (Dayuling)",
-      "oneLine": "Ball-rolled Qingxin oolong from cold highlands above 2,200 m, marked by clear florals and cool sweetness.",
+      "oneLine": "Ball-rolled Qingxin oolong from cold highlands above 2,200 m — marked by clear florals and cool sweetness.",
       "oxidation": "about 20%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "8 infusions",
@@ -29879,7 +29879,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "大禹岭高山乌龙",
-      "oneLine": "以海拔2200米以上高冷地的青心乌龙制成的球形乌龙，清澈花香与清凉甘甜为其特征。",
+      "oneLine": "以海拔2200米以上高冷地的青心乌龙制成的球形乌龙——清澈花香与清凉甘甜为其特征。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
       "rounds": "8泡",
@@ -29895,7 +29895,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "大禹嶺高山烏龍",
-      "oneLine": "以海拔2200米以上高冷地的青心烏龍製成的球形烏龍，清澈花香與清涼甘甜為其特徵。",
+      "oneLine": "以海拔2200米以上高冷地的青心烏龍製成的球形烏龍——清澈花香與清涼甘甜為其特徵。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
       "rounds": "8泡",
@@ -29963,7 +29963,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "고산 우롱 (삼림계)",
-      "oneLine": "삼나무 숲과 안개 사이의 고산 산지에서 청심우롱으로 만드는 구형 우롱으로, 맑은 꽃향과 깨끗한 단맛이 특징입니다.",
+      "oneLine": "삼나무 숲과 안개 사이의 고산 산지에서 청심우롱으로 만드는 구형 우롱 — 맑은 꽃향과 깨끗한 단맛이 특징입니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 6g",
       "rounds": "7회",
@@ -29979,7 +29979,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "High Mountain Oolong (Shanlinxi)",
-      "oneLine": "Ball-rolled Qingxin oolong from a high-mountain district of cedar forest and fog, marked by clear flowers and clean sweetness.",
+      "oneLine": "Ball-rolled Qingxin oolong from a high-mountain district of cedar forest and fog — marked by clear flowers and clean sweetness.",
       "oxidation": "about 20%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "7 infusions",
@@ -29995,7 +29995,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "杉林溪高山乌龙",
-      "oneLine": "以柳杉林与云雾之间高山产区的青心乌龙制成的球形乌龙，清澈花香与干净甘甜为其特征。",
+      "oneLine": "以柳杉林与云雾之间高山产区的青心乌龙制成的球形乌龙——清澈花香与干净甘甜为其特征。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
       "rounds": "7泡",
@@ -30011,7 +30011,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "杉林溪高山烏龍",
-      "oneLine": "以柳杉林與雲霧之間高山產區的青心烏龍製成的球形烏龍，清澈花香與乾淨甘甜為其特徵。",
+      "oneLine": "以柳杉林與雲霧之間高山產區的青心烏龍製成的球形烏龍——清澈花香與乾淨甘甜為其特徵。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
       "rounds": "7泡",
@@ -30080,7 +30080,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "봉황고산",
-      "oneLine": "대만 녹곡 봉황산 일대의 고산 우롱으로, 동정우롱의 고장 봉황촌에서 맑은 꽃향과 부드러운 단맛을 살린 차입니다.",
+      "oneLine": "대만 녹곡 봉황산 일대의 고산 우롱 — 동정우롱의 고장 봉황촌에서 맑은 꽃향과 부드러운 단맛을 살린 차입니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
@@ -30112,7 +30112,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "凤凰高山乌龙",
-      "oneLine": "台湾鹿谷凤凰山一带的高山乌龙，在冻顶乌龙故乡凤凰村以清澈花香与柔和甘甜见长。",
+      "oneLine": "台湾鹿谷凤凰山一带的高山乌龙——在冻顶乌龙故乡凤凰村以清澈花香与柔和甘甜见长。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
@@ -30128,7 +30128,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "鳳凰高山烏龍",
-      "oneLine": "台灣鹿谷鳳凰山一帶的高山烏龍，在凍頂烏龍故鄉鳳凰村以清澈花香與柔和甘甜見長。",
+      "oneLine": "台灣鹿谷鳳凰山一帶的高山烏龍——在凍頂烏龍故鄉鳳凰村以清澈花香與柔和甘甜見長。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
@@ -30196,7 +30196,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "고산 우롱 (리산)",
-      "oneLine": "타이중 허핑 리산의 청심우롱 고산차로, 가벼운 산화에서 꽃향과 과일향, 맑은 단맛이 납니다.",
+      "oneLine": "타이중 허핑 리산의 청심우롱 고산차 — 가벼운 산화에서 꽃향과 과일향, 맑은 단맛이 납니다.",
       "oxidation": "약 20%",
       "ratioNote": "150ml에 6g",
       "rounds": "8회",
@@ -30212,7 +30212,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "High Mountain Oolong (Lishan)",
-      "oneLine": "A Qingxin Oolong high-mountain tea from Lishan, Heping, Taichung, with floral and fruity aroma and clear sweetness from light oxidation.",
+      "oneLine": "A Qingxin Oolong high-mountain tea from Lishan, Heping — Taichung, with floral and fruity aroma and clear sweetness from light oxidation.",
       "oxidation": "about 20%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "8 infusions",
@@ -30228,7 +30228,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "梨山高山乌龙",
-      "oneLine": "台中和平梨山的青心乌龙高山茶，轻氧化带来花香、果香与清甜。",
+      "oneLine": "台中和平梨山的青心乌龙高山茶——轻氧化带来花香、果香与清甜。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
       "rounds": "8泡",
@@ -30244,7 +30244,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "梨山高山烏龍",
-      "oneLine": "臺中和平梨山的青心烏龍高山茶，輕氧化帶來花香、果香與清甜。",
+      "oneLine": "臺中和平梨山的青心烏龍高山茶——輕氧化帶來花香、果香與清甜。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
       "rounds": "8泡",
@@ -30313,7 +30313,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "황금계",
-      "oneLine": "안계 황단 품종으로 만든 우롱으로, 황금빛 수색과 계화를 닮은 강한 꽃향이 특징입니다.",
+      "oneLine": "안계 황단 품종으로 만든 우롱 — 황금빛 수색과 계화를 닮은 강한 꽃향이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "6회",
@@ -30329,7 +30329,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Huang Jin Gui",
-      "oneLine": "An Anxi oolong made from the Huangdan cultivar, marked by golden liquor and strong osmanthus-like florals.",
+      "oneLine": "An Anxi oolong made from the Huangdan cultivar — marked by golden liquor and strong osmanthus-like florals.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "6 infusions",
@@ -30345,7 +30345,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "黄金桂",
-      "oneLine": "以安溪黄旦品种制成的乌龙，金黄汤色与浓郁桂花般花香为特征。",
+      "oneLine": "以安溪黄旦品种制成的乌龙——金黄汤色与浓郁桂花般花香为特征。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "6泡",
@@ -30361,7 +30361,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "黃金桂",
-      "oneLine": "以安溪黃旦品種製成的烏龍，金黃湯色與濃郁桂花般花香為特徵。",
+      "oneLine": "以安溪黃旦品種製成的烏龍——金黃湯色與濃郁桂花般花香為特徵。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "6泡",
@@ -30414,7 +30414,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "황단",
-      "oneLine": "안계 나암 원산의 우롱 품종으로, 이 품종으로 만든 대표 차가 황금계입니다.",
+      "oneLine": "안계 나암 원산의 우롱 품종 — 이 품종으로 만든 대표 차가 황금계입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "6회",
@@ -30430,7 +30430,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Huang Dan",
-      "oneLine": "An oolong cultivar from Luoyan, Anxi; the representative tea made from it is Huang Jin Gui.",
+      "oneLine": "An oolong cultivar from Luoyan, Anxi — the representative tea made from it is Huang Jin Gui.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "6 infusions",
@@ -30446,7 +30446,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "黄旦",
-      "oneLine": "安溪罗岩原产乌龙品种，以它制成的代表茶是黄金桂。",
+      "oneLine": "安溪罗岩原产乌龙品种——以它制成的代表茶是黄金桂。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "6泡",
@@ -30462,7 +30462,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "黃旦",
-      "oneLine": "安溪羅岩原產烏龍品種，以它製成的代表茶是黃金桂。",
+      "oneLine": "安溪羅岩原產烏龍品種——以它製成的代表茶是黃金桂。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "6泡",
@@ -30531,7 +30531,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "경지홍심",
-      "oneLine": "대만 지방 품종으로 금훤의 부본, 취옥의 모본이 된 대만 우롱 육종의 뿌리입니다.",
+      "oneLine": "대만 지방 품종이자 대만 우롱 육종의 뿌리 — 금훤의 부본, 취옥의 모본입니다.",
       "oxidation": "약 25%",
       "ratioNote": "150ml에 5g",
       "rounds": "5회",
@@ -30547,7 +30547,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Yingzhi Hongxin",
-      "oneLine": "A Taiwanese landrace cultivar, pollen parent of Jin Xuan and seed parent of Cuiyu, at the root of Taiwan oolong breeding.",
+      "oneLine": "A Taiwanese landrace cultivar — pollen parent of Jin Xuan and seed parent of Cuiyu, at the root of Taiwan oolong breeding.",
       "oxidation": "about 25%",
       "ratioNote": "5 g in 150 ml",
       "rounds": "5 infusions",
@@ -30563,7 +30563,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "硬枝红心",
-      "oneLine": "台湾地方品种，金萱父本、翠玉母本，是台湾乌龙育种的根。",
+      "oneLine": "台湾地方品种，金萱父本、翠玉母本——是台湾乌龙育种的根。",
       "oxidation": "约25%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
@@ -30579,7 +30579,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "硬枝紅心",
-      "oneLine": "臺灣地方品種，金萱父本、翠玉母本，是臺灣烏龍育種的根。",
+      "oneLine": "臺灣地方品種，金萱父本、翠玉母本——是臺灣烏龍育種的根。",
       "oxidation": "約25%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
@@ -30665,7 +30665,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "본산",
-      "oneLine": "안계 본산 품종으로 만든 가벼운 우롱으로, 옅은 난꽃 향과 맑은 단맛이 특징입니다.",
+      "oneLine": "안계 본산 품종으로 만든 가벼운 우롱 — 옅은 난꽃 향과 맑은 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "7회",
@@ -30681,7 +30681,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Benshan Oolong",
-      "oneLine": "A light Anxi oolong from the Benshan cultivar, with faint orchid aroma and clear sweetness.",
+      "oneLine": "A light Anxi oolong from the Benshan cultivar — with faint orchid aroma and clear sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "7 g in a 110 ml gaiwan",
       "rounds": "7 infusions",
@@ -30697,7 +30697,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "本山",
-      "oneLine": "安溪本山品种制成的清淡乌龙，淡兰香与清甜为特征。",
+      "oneLine": "安溪本山品种制成的清淡乌龙——淡兰香与清甜为特征。",
       "oxidation": "约35%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "7泡",
@@ -30713,7 +30713,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "本山",
-      "oneLine": "安溪本山品種製成的清淡烏龍，淡蘭香與清甜為特徵。",
+      "oneLine": "安溪本山品種製成的清淡烏龍——淡蘭香與清甜為特徵。",
       "oxidation": "約35%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "7泡",
@@ -30780,7 +30780,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "영춘불수",
-      "oneLine": "손바닥만 한 큰 잎으로 만드는 복건 영춘의 우롱으로, 불수감을 닮은 감귤 향에 배와 감의 달콤한 과일 향이 겹칩니다.",
+      "oneLine": "손바닥만 한 큰 잎으로 만드는 복건 영춘의 우롱 — 불수감을 닮은 감귤 향에 배와 감의 달콤한 과일 향이 겹칩니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "7회",
@@ -30812,7 +30812,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "永春佛手",
-      "oneLine": "以掌大叶片制成的福建永春乌龙，佛手柑般的柑橘香叠着梨与柿子的甜果香。",
+      "oneLine": "以掌大叶片制成的福建永春乌龙——佛手柑般的柑橘香叠着梨与柿子的甜果香。",
       "oxidation": "约40%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "7泡",
@@ -30828,7 +30828,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "永春佛手",
-      "oneLine": "以掌大葉片製成的福建永春烏龍，佛手柑般的柑橘香疊著梨與柿子的甜果香。",
+      "oneLine": "以掌大葉片製成的福建永春烏龍——佛手柑般的柑橘香疊著梨與柿子的甜果香。",
       "oxidation": "約40%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "7泡",
@@ -30895,7 +30895,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "철관음 (목책)",
-      "oneLine": "타이베이 무자에서 숯불 배화를 반복해 만드는 철관음으로, 구운 과일과 캐러멜의 진한 단맛에 후운이 길게 남습니다.",
+      "oneLine": "타이베이 무자에서 숯불 배화를 반복해 만드는 철관음 — 구운 과일과 캐러멜의 진한 단맛에 후운이 길게 남습니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "8회",
@@ -30927,7 +30927,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "木栅铁观音",
-      "oneLine": "台北木栅反复炭焙的铁观音，烤果与焦糖的浓甜之后喉韵悠长。",
+      "oneLine": "台北木栅反复炭焙的铁观音——烤果与焦糖的浓甜之后喉韵悠长。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "8泡",
@@ -30943,7 +30943,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "木柵鐵觀音",
-      "oneLine": "臺北木柵反覆炭焙的鐵觀音，烤果與焦糖的濃甜之後喉韻悠長。",
+      "oneLine": "臺北木柵反覆炭焙的鐵觀音——烤果與焦糖的濃甜之後喉韻悠長。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "8泡",
@@ -31010,7 +31010,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (밀란향)",
-      "oneLine": "봉황단총에서 가장 널리 심어진 향형으로, 꿀 같은 단맛 위로 난초 향이 겹쳐 회감이 길게 이어집니다.",
+      "oneLine": "봉황단총에서 가장 널리 심어진 향형 — 꿀 같은 단맛 위로 난초 향이 겹쳐 회감이 길게 이어집니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "10회 이상",
@@ -31042,7 +31042,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "蜜兰香单丛",
-      "oneLine": "凤凰单丛种植最广的香型，兰香叠于蜜般甘甜之上，回甘悠长。",
+      "oneLine": "凤凰单丛种植最广的香型——兰香叠于蜜般甘甜之上，回甘悠长。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "10泡以上",
@@ -31058,7 +31058,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蜜蘭香單叢",
-      "oneLine": "鳳凰單叢種植最廣的香型，蘭香疊於蜜般甘甜之上，回甘悠長。",
+      "oneLine": "鳳凰單叢種植最廣的香型——蘭香疊於蜜般甘甜之上，回甘悠長。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "10泡以上",
@@ -31127,7 +31127,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (압시향)",
-      "oneLine": "거친 이름과 달리 은화향이라 불리는 봉황단총으로, 인동꽃 같은 청량한 꽃향과 산뜻한 단맛이 길게 이어집니다.",
+      "oneLine": "거친 이름과 달리 은화향이라 불리는 봉황단총 — 인동꽃 같은 청량한 꽃향과 산뜻한 단맛이 길게 이어집니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 110ml에 7g",
       "rounds": "10회 이상",
@@ -31159,7 +31159,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "鸭屎香",
-      "oneLine": "名字粗俗却别称银花香的凤凰单丛，金银花般清凉花香与明快甘甜绵长相续。",
+      "oneLine": "名字粗俗却别称银花香的凤凰单丛——金银花般清凉花香与明快甘甜绵长相续。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
       "rounds": "10泡以上",
@@ -31175,7 +31175,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "鴨屎香",
-      "oneLine": "名字粗俗卻別稱銀花香的鳳凰單叢，金銀花般清涼花香與明快甘甜綿長相續。",
+      "oneLine": "名字粗俗卻別稱銀花香的鳳凰單叢——金銀花般清涼花香與明快甘甜綿長相續。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
       "rounds": "10泡以上",
@@ -31242,7 +31242,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "홍수 우롱",
-      "oneLine": "산화를 깊이 올리고 숯불 배화한 대만 동정의 전통 양식으로, 붉은 기 도는 수색에 익은 과일과 꿀 향이 진합니다.",
+      "oneLine": "산화를 깊이 올리고 숯불 배화한 대만 동정의 전통 양식 — 붉은 기 도는 수색에 익은 과일과 꿀 향이 진합니다.",
       "oxidation": "약 60%",
       "ratioNote": "150ml에 6g",
       "rounds": "7회",
@@ -31274,7 +31274,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "红水乌龙",
-      "oneLine": "深氧化并炭焙的台湾冻顶传统式样，汤色带红，熟果与蜂蜜香浓厚。",
+      "oneLine": "深氧化并炭焙的台湾冻顶传统式样——汤色带红，熟果与蜂蜜香浓厚。",
       "oxidation": "约60%",
       "ratioNote": "150毫升配6克",
       "rounds": "7泡",
@@ -31290,7 +31290,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紅水烏龍",
-      "oneLine": "深氧化並炭焙的臺灣凍頂傳統式樣，湯色帶紅，熟果與蜂蜜香濃厚。",
+      "oneLine": "深氧化並炭焙的臺灣凍頂傳統式樣——湯色帶紅，熟果與蜂蜜香濃厚。",
       "oxidation": "約60%",
       "ratioNote": "150毫升配6克",
       "rounds": "7泡",
@@ -31359,7 +31359,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "도이매살롱 우롱",
-      "oneLine": "대만의 품종과 제법이 태국 북부 고지에 자리 잡은 우롱으로, 가벼운 꽃향과 부드러운 단맛이 특징입니다.",
+      "oneLine": "대만의 품종과 제법이 태국 북부 고지에 자리 잡은 우롱 — 가벼운 꽃향과 부드러운 단맛이 특징입니다.",
       "oxidation": "약 25%",
       "ratioNote": "150ml에 6g",
       "rounds": "6회",
@@ -31375,7 +31375,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Doi Mae Salong Oolong",
-      "oneLine": "An oolong of Taiwanese cultivars and methods rooted in the northern Thai highlands, with light florals and soft sweetness.",
+      "oneLine": "An oolong of Taiwanese cultivars and methods rooted in the northern Thai highlands — with light florals and soft sweetness.",
       "oxidation": "about 25%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6 infusions",
@@ -31391,7 +31391,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "美斯乐乌龙",
-      "oneLine": "台湾品种与工艺在泰北高地扎根的乌龙，轻盈花香与柔和甘甜为其特点。",
+      "oneLine": "台湾品种与工艺在泰北高地扎根的乌龙——轻盈花香与柔和甘甜为其特点。",
       "oxidation": "约25%",
       "ratioNote": "150毫升配6克",
       "rounds": "6泡",
@@ -31407,7 +31407,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "美斯樂烏龍",
-      "oneLine": "臺灣品種與工藝在泰北高地扎根的烏龍，輕盈花香與柔和甘甜為其特點。",
+      "oneLine": "臺灣品種與工藝在泰北高地扎根的烏龍——輕盈花香與柔和甘甜為其特點。",
       "oxidation": "約25%",
       "ratioNote": "150毫升配6克",
       "rounds": "6泡",
@@ -31477,7 +31477,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "목쩌우 우롱",
-      "oneLine": "베트남 목쩌우 고원에서 대만 품종으로 만드는 우롱으로, 풀 향과 가벼운 꽃향, 깨끗한 단맛이 특징입니다.",
+      "oneLine": "베트남 목쩌우 고원에서 대만 품종으로 만드는 우롱 — 풀 향과 가벼운 꽃향, 깨끗한 단맛이 특징입니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 6g",
       "rounds": "5회",
@@ -31493,7 +31493,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Moc Chau Oolong",
-      "oneLine": "An oolong made from Taiwanese cultivars on Vietnam's Moc Chau plateau, with grass, light florals and clean sweetness.",
+      "oneLine": "An oolong made from Taiwanese cultivars on Vietnam's Moc Chau plateau — with grass, light florals and clean sweetness.",
       "oxidation": "about 30%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "5 infusions",
@@ -31509,7 +31509,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "木州乌龙",
-      "oneLine": "在越南木州高原以台湾品种制作的乌龙，青草气、轻花香与干净甘甜为其特点。",
+      "oneLine": "在越南木州高原以台湾品种制作的乌龙——青草气、轻花香与干净甘甜为其特点。",
       "oxidation": "约30%",
       "ratioNote": "150毫升配6克",
       "rounds": "5泡",
@@ -31525,7 +31525,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "木州烏龍",
-      "oneLine": "在越南木州高原以臺灣品種製作的烏龍，青草氣、輕花香與乾淨甘甜為其特點。",
+      "oneLine": "在越南木州高原以臺灣品種製作的烏龍——青草氣、輕花香與乾淨甘甜為其特點。",
       "oxidation": "約30%",
       "ratioNote": "150毫升配6克",
       "rounds": "5泡",
@@ -31592,7 +31592,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "정산소종 (무연)",
-      "oneLine": "동목관 정산소종에서 소나무 연기를 걷어 낸 무연 홍차로, 말린 과일과 꿀·꽃향이 깨끗하게 드러납니다.",
+      "oneLine": "동목관 정산소종에서 소나무 연기를 걷어 낸 무연 홍차 — 말린 과일과 꿀·꽃향이 깨끗하게 드러납니다.",
       "oxidation": "약 90%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -31608,7 +31608,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Zhengshan Xiaozhong (unsmoked)",
-      "oneLine": "Unsmoked Zhengshan Xiaozhong from Tongmuguan with the pine smoke removed, showing dried fruit, honey and flowers cleanly.",
+      "oneLine": "Unsmoked Zhengshan Xiaozhong from Tongmuguan with the pine smoke removed — showing dried fruit, honey and flowers cleanly.",
       "oxidation": "about 90%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -31624,7 +31624,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "正山小种（无烟）",
-      "oneLine": "桐木关正山小种除去松烟的无烟红茶，干果、蜂蜜与花香干净呈现。",
+      "oneLine": "桐木关正山小种除去松烟的无烟红茶——干果、蜂蜜与花香干净呈现。",
       "oxidation": "约90%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -31640,7 +31640,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "正山小種（無煙）",
-      "oneLine": "桐木關正山小種除去松煙的無煙紅茶，乾果、蜂蜜與花香乾淨呈現。",
+      "oneLine": "桐木關正山小種除去松煙的無煙紅茶——乾果、蜂蜜與花香乾淨呈現。",
       "oxidation": "約90%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -31711,7 +31711,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "영덕",
-      "oneLine": "광동 영덕 대엽종의 홍차로, 맥아와 꿀·붉은 과일 향이 진한 수색에 또렷이 남습니다.",
+      "oneLine": "광동 영덕 대엽종의 홍차 — 맥아와 꿀·붉은 과일 향이 진한 수색에 또렷이 남습니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g, 밀크티는 150ml에 5g",
       "rounds": "3회",
@@ -31727,7 +31727,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Yingde",
-      "oneLine": "Black tea from Yingde large leaf in Guangdong, with malt, honey and red fruit vivid in a dark liquor.",
+      "oneLine": "Black tea from Yingde large leaf in Guangdong — with malt, honey and red fruit vivid in a dark liquor.",
       "oxidation": "about 95%",
       "ratioNote": "3 g to 200 ml; 5 g to 150 ml for milk tea",
       "rounds": "3 infusions",
@@ -31743,7 +31743,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "英德红茶",
-      "oneLine": "广东英德大叶种红茶，麦芽、蜂蜜与红色果香在浓汤中鲜明。",
+      "oneLine": "广东英德大叶种红茶——麦芽、蜂蜜与红色果香在浓汤中鲜明。",
       "oxidation": "约95%",
       "ratioNote": "200毫升配3克，奶茶用150毫升配5克",
       "rounds": "3泡",
@@ -31759,7 +31759,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "英德紅茶",
-      "oneLine": "廣東英德大葉種紅茶，麥芽、蜂蜜與紅色果香在濃湯中鮮明。",
+      "oneLine": "廣東英德大葉種紅茶——麥芽、蜂蜜與紅色果香在濃湯中鮮明。",
       "oxidation": "約95%",
       "ratioNote": "200毫升配3克，奶茶用150毫升配5克",
       "rounds": "3泡",
@@ -31825,7 +31825,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "리제",
-      "oneLine": "흑해 연안 리제의 홍차로, 맥아와 구운 빵 향이 깊은 붉은 수색에 담깁니다.",
+      "oneLine": "흑해 연안 리제의 홍차 — 맥아와 구운 빵 향이 깊은 붉은 수색에 담깁니다.",
       "oxidation": "약 95%",
       "ratioNote": "150ml에 4g",
       "rounds": "2회",
@@ -31841,7 +31841,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Rize Cay",
-      "oneLine": "Black tea from Rize on the Black Sea coast, with malt and baked bread held in a deep red liquor.",
+      "oneLine": "Black tea from Rize on the Black Sea coast — with malt and baked bread held in a deep red liquor.",
       "oxidation": "about 95%",
       "ratioNote": "4 g to 150 ml",
       "rounds": "2 infusions",
@@ -31857,7 +31857,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "里泽红茶",
-      "oneLine": "黑海沿岸里泽的红茶，麦芽与烤面包香盛在深红汤色中。",
+      "oneLine": "黑海沿岸里泽的红茶——麦芽与烤面包香盛在深红汤色中。",
       "oxidation": "约95%",
       "ratioNote": "150毫升配4克",
       "rounds": "2泡",
@@ -31873,7 +31873,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "裡澤紅茶",
-      "oneLine": "黑海沿岸里澤的紅茶，麥芽與烤麵包香盛在深紅湯色中。",
+      "oneLine": "黑海沿岸里澤的紅茶——麥芽與烤麵包香盛在深紅湯色中。",
       "oxidation": "約95%",
       "ratioNote": "150毫升配4克",
       "rounds": "2泡",
@@ -31941,7 +31941,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "캐머런 하이랜드 (테 히탐)",
-      "oneLine": "말레이시아 캐머런 하이랜드 고원의 홍차(테 히탐)로, 맥아와 구운 곡물 향이 짙은 수색에 우러납니다.",
+      "oneLine": "말레이시아 캐머런 하이랜드 고원의 홍차(테 히탐) — 맥아와 구운 곡물 향이 짙은 수색에 우러납니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -31957,7 +31957,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Cameron Highlands (Teh Hitam)",
-      "oneLine": "Black tea (teh hitam) from Malaysia's Cameron Highlands, with malt and roasted grain in a deep liquor.",
+      "oneLine": "Black tea (teh hitam) from Malaysia's Cameron Highlands — with malt and roasted grain in a deep liquor.",
       "oxidation": "about 95%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -31973,7 +31973,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "金马伦高原红茶",
-      "oneLine": "马来西亚金马伦高原的红茶（teh hitam），麦芽与烘烤谷物香浓汤而出。",
+      "oneLine": "马来西亚金马伦高原的红茶（teh hitam）——麦芽与烘烤谷物香浓汤而出。",
       "oxidation": "约95%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -31989,7 +31989,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "金馬倫高原紅茶",
-      "oneLine": "馬來西亞金馬倫高原的紅茶（teh hitam），麥芽與烘烤穀物香濃湯而出。",
+      "oneLine": "馬來西亞金馬倫高原的紅茶（teh hitam）——麥芽與烘烤穀物香濃湯而出。",
       "oxidation": "約95%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -32058,7 +32058,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "르완다 CTC",
-      "oneLine": "동아프리카 고지대의 홍차로, 맥아의 고소함에 밝은 산미가 겹치고 수색이 진합니다.",
+      "oneLine": "동아프리카 고지대의 홍차 — 맥아의 고소함에 밝은 산미가 겹치고 수색이 진합니다.",
       "oxidation": "약 95%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -32074,7 +32074,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Black Tea (Rwanda) CTC",
-      "oneLine": "East African highland black tea: malt with a bright edge over a deep red liquor.",
+      "oneLine": "East African highland black tea — malt with a bright edge over a deep red liquor.",
       "oxidation": "about 95%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -32090,7 +32090,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "卢旺达红茶",
-      "oneLine": "东非高地红茶，麦芽醇香叠加明亮酸感，汤色深红。",
+      "oneLine": "东非高地红茶——麦芽醇香叠加明亮酸感，汤色深红。",
       "oxidation": "约95%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -32106,7 +32106,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "盧安達紅茶",
-      "oneLine": "東非高地紅茶，麥芽醇香疊加明亮酸感，湯色深紅。",
+      "oneLine": "東非高地紅茶——麥芽醇香疊加明亮酸感，湯色深紅。",
       "oxidation": "約95%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -32174,7 +32174,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "두아르 CTC",
-      "oneLine": "다즐링 아래 평원의 CTC 홍차로, 맥아와 구운 향에 진한 수색이 우유와 잘 맞습니다.",
+      "oneLine": "다즐링 아래 평원의 CTC 홍차 — 맥아와 구운 향에 진한 수색이 우유와 잘 맞습니다.",
       "oxidation": "약 92%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -32190,7 +32190,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Dooars CTC",
-      "oneLine": "CTC black tea from the plains below Darjeeling: malt and toast in a deep liquor that takes milk well.",
+      "oneLine": "CTC black tea from the plains below Darjeeling — malt and toast in a deep liquor that takes milk well.",
       "oxidation": "about 92%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -32206,7 +32206,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "杜阿尔斯红茶",
-      "oneLine": "大吉岭山下平原的CTC红茶，麦芽与烘烤香、汤色深，适合加奶。",
+      "oneLine": "大吉岭山下平原的CTC红茶——麦芽与烘烤香、汤色深，适合加奶。",
       "oxidation": "约92%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -32222,7 +32222,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "杜阿爾斯紅茶",
-      "oneLine": "大吉嶺山下平原的CTC紅茶，麥芽與烘烤香、湯色深，適合加奶。",
+      "oneLine": "大吉嶺山下平原的CTC紅茶——麥芽與烘烤香、湯色深，適合加奶。",
       "oxidation": "約92%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -32290,7 +32290,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "복전차",
-      "oneLine": "벽돌 안에 노란 금화가 피는 후발효차로, 버섯과 곡물 향에 둥근 단맛이 특징입니다.",
+      "oneLine": "벽돌 안에 노란 금화가 피는 후발효차 — 버섯과 곡물 향에 둥근 단맛이 특징입니다.",
       "oxidation": "후발효",
       "ratioNote": "150ml에 5g, 세차 1회",
       "rounds": "8회",
@@ -32306,7 +32306,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Fu Brick Tea",
-      "oneLine": "A post-fermented brick tea with yellow golden flowers inside, marked by mushroom and grain aroma and round sweetness.",
+      "oneLine": "A post-fermented brick tea with yellow golden flowers inside — marked by mushroom and grain aroma and round sweetness.",
       "oxidation": "post-fermented",
       "ratioNote": "5 g to 150 ml; rinse once",
       "rounds": "8 infusions",
@@ -32322,7 +32322,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "茯砖茶",
-      "oneLine": "砖内开出黄色金花的后发酵茶，以菌香、谷香与圆润甜味为特征。",
+      "oneLine": "砖内开出黄色金花的后发酵茶——以菌香、谷香与圆润甜味为特征。",
       "oxidation": "后发酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "8泡",
@@ -32338,7 +32338,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "茯磚茶",
-      "oneLine": "磚內開出黃色金花的後發酵茶，以菌香、穀香與圓潤甜味為特徵。",
+      "oneLine": "磚內開出黃色金花的後發酵茶——以菌香、穀香與圓潤甜味為特徵。",
       "oxidation": "後發酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "8泡",
@@ -32405,7 +32405,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "천량차",
-      "oneLine": "대나무로 감싼 긴 통 모양의 안화 흑차입니다. 잘라 우리면 대나무·흙 향과 두터운 단맛이 이어집니다.",
+      "oneLine": "대나무로 감싼 긴 통 모양의 안화 흑차 — 잘라 우리면 대나무·흙 향과 두터운 단맛이 이어집니다.",
       "oxidation": "후발효",
       "ratioNote": "150ml에 5g, 세차 1회",
       "rounds": "8회",
@@ -32421,7 +32421,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Qianliang Tea",
-      "oneLine": "Anhua dark tea pressed as a long bamboo-wrapped log; cut and brewed, it gives bamboo, earth and thick sweetness.",
+      "oneLine": "Anhua dark tea pressed as a long bamboo-wrapped log — cut and brewed, it gives bamboo, earth and thick sweetness.",
       "oxidation": "post-fermented",
       "ratioNote": "5 g to 150 ml; rinse once",
       "rounds": "8 infusions",
@@ -32437,7 +32437,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "千两茶",
-      "oneLine": "以竹篾包裹成长柱的安化黑茶，锯下冲泡有竹香、土香与厚甜。",
+      "oneLine": "以竹篾包裹成长柱的安化黑茶——锯下冲泡有竹香、土香与厚甜。",
       "oxidation": "后发酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "8泡",
@@ -32453,7 +32453,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "千兩茶",
-      "oneLine": "以竹篾包裹成長柱的安化黑茶，鋸下沖泡有竹香、土香與厚甜。",
+      "oneLine": "以竹篾包裹成長柱的安化黑茶——鋸下沖泡有竹香、土香與厚甜。",
       "oxidation": "後發酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "8泡",
@@ -32520,7 +32520,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "강전차",
-      "oneLine": "티베트로 가던 사천 아안의 압착 흑차입니다. 흙과 곡물 향, 두터운 단맛이 버터와 만나면 부드러워집니다.",
+      "oneLine": "티베트로 가던 사천 아안의 압착 흑차 — 흙과 곡물 향, 두터운 단맛이 버터와 만나면 부드러워집니다.",
       "oxidation": "후발효",
       "ratioNote": "150ml에 5g, 세차 1회",
       "rounds": "7회",
@@ -32536,7 +32536,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Kangzhuan Tea",
-      "oneLine": "Pressed dark tea from Ya'an, Sichuan, once bound for Tibet; earth and grain with thick sweetness softened by butter.",
+      "oneLine": "Pressed dark tea from Ya'an, Sichuan, once bound for Tibet — earth and grain with thick sweetness softened by butter.",
       "oxidation": "post-fermented",
       "ratioNote": "5 g to 150 ml; rinse once",
       "rounds": "7 infusions",
@@ -32552,7 +32552,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "康砖茶",
-      "oneLine": "曾销往西藏的四川雅安紧压黑茶，土香与谷物香、厚甜，遇酥油转柔。",
+      "oneLine": "曾销往西藏的四川雅安紧压黑茶——土香与谷物香、厚甜，遇酥油转柔。",
       "oxidation": "后发酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "7泡",
@@ -32568,7 +32568,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "康磚茶",
-      "oneLine": "曾銷往西藏的四川雅安緊壓黑茶，土香與穀物香、厚甜，遇酥油轉柔。",
+      "oneLine": "曾銷往西藏的四川雅安緊壓黑茶——土香與穀物香、厚甜，遇酥油轉柔。",
       "oxidation": "後發酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "7泡",
@@ -32635,7 +32635,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "노청전",
-      "oneLine": "호북 청전차 계열의 벽돌 흑차입니다. 흙과 곡물 향, 부드러운 단맛이 차분하게 이어집니다.",
+      "oneLine": "호북 청전차 계열의 벽돌 흑차 — 흙과 곡물 향, 부드러운 단맛이 차분하게 이어집니다.",
       "oxidation": "후발효",
       "ratioNote": "150ml에 5g, 세차 1회",
       "rounds": "7회",
@@ -32651,7 +32651,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Lao Qingzhuan",
-      "oneLine": "A brick dark tea in the Hubei qingzhuan family, with calm earth and grain over soft sweetness.",
+      "oneLine": "A brick dark tea in the Hubei qingzhuan family — with calm earth and grain over soft sweetness.",
       "oxidation": "post-fermented",
       "ratioNote": "5 g to 150 ml; rinse once",
       "rounds": "7 infusions",
@@ -32667,7 +32667,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "老青砖",
-      "oneLine": "湖北青砖茶类的砖形黑茶，土香与谷物香、柔和甜味沉静而出。",
+      "oneLine": "湖北青砖茶类的砖形黑茶——土香与谷物香、柔和甜味沉静而出。",
       "oxidation": "后发酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "7泡",
@@ -32683,7 +32683,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "老青磚",
-      "oneLine": "湖北青磚茶類的磚形黑茶，土香與穀物香、柔和甜味沉靜而出。",
+      "oneLine": "湖北青磚茶類的磚形黑茶——土香與穀物香、柔和甜味沉靜而出。",
       "oxidation": "後發酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "7泡",
@@ -32750,7 +32750,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "천첨",
-      "oneLine": "압착하지 않은 산차 형태의 안화 흑차 최상급으로, 옅은 연기 향과 대추 같은 단맛이 맑게 납니다.",
+      "oneLine": "압착하지 않은 산차 형태의 안화 흑차 최상급 — 옅은 연기 향과 대추 같은 단맛이 맑게 납니다.",
       "oxidation": "후발효",
       "ratioNote": "150ml에 5g, 세차 1회",
       "rounds": "8회",
@@ -32766,7 +32766,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Tianjian Tea",
-      "oneLine": "The top loose-leaf grade of Anhua dark tea, with light pine smoke and date-like sweetness in a clear liquor.",
+      "oneLine": "The top loose-leaf grade of Anhua dark tea — with light pine smoke and date-like sweetness in a clear liquor.",
       "oxidation": "post-fermented",
       "ratioNote": "5 g to 150 ml; rinse once",
       "rounds": "8 infusions",
@@ -32782,7 +32782,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "天尖茶",
-      "oneLine": "安化黑茶散茶的最高等级，淡淡烟香与红枣般的甜，汤色清澈。",
+      "oneLine": "安化黑茶散茶的最高等级——淡淡烟香与红枣般的甜，汤色清澈。",
       "oxidation": "后发酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "8泡",
@@ -32798,7 +32798,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "天尖茶",
-      "oneLine": "安化黑茶散茶的最高等級，淡淡煙香與紅棗般的甜，湯色清澈。",
+      "oneLine": "安化黑茶散茶的最高等級——淡淡煙香與紅棗般的甜，湯色清澈。",
       "oxidation": "後發酵",
       "ratioNote": "150毫升配5克，洗茶一次",
       "rounds": "8泡",
@@ -32865,7 +32865,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "계화 우롱",
-      "oneLine": "가을 계화 꽃의 향을 인향으로 옮긴 차로, 살구와 복숭아를 닮은 달콤한 꽃향이 중심입니다.",
+      "oneLine": "가을 계화 꽃의 향을 인향으로 옮긴 차 — 살구와 복숭아를 닮은 달콤한 꽃향이 중심입니다.",
       "oxidation": "약 60% (베이스에 따름)",
       "ratioNote": "200ml에 3g",
       "rounds": "3회",
@@ -32881,7 +32881,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Osmanthus Tea",
-      "oneLine": "Tea scented with autumn osmanthus by layering, centred on a sweet floral aroma of apricot and peach.",
+      "oneLine": "Tea scented with autumn osmanthus by layering — centred on a sweet floral aroma of apricot and peach.",
       "oxidation": "about 60% (depends on base)",
       "ratioNote": "3 g to 200 ml",
       "rounds": "3 infusions",
@@ -32897,7 +32897,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "桂花茶",
-      "oneLine": "以窨制移入秋桂香气的茶，以杏、桃般的甜花香为中心。",
+      "oneLine": "以窨制移入秋桂香气的茶——以杏、桃般的甜花香为中心。",
       "oxidation": "约60%（随茶坯）",
       "ratioNote": "200毫升配3克",
       "rounds": "3泡",
@@ -32913,7 +32913,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "桂花茶",
-      "oneLine": "以窨製移入秋桂香氣的茶，以杏、桃般的甜花香為中心。",
+      "oneLine": "以窨製移入秋桂香氣的茶——以杏、桃般的甜花香為中心。",
       "oxidation": "約60%（隨茶坯）",
       "ratioNote": "200毫升配3克",
       "rounds": "3泡",
@@ -32984,7 +32984,7 @@ window.TEAFaiData = (function () {
       },
       "ko": {
           "name": "피치 우롱",
-          "oneLine": "대만 우롱에 복숭아향을 입히고 말린 복숭아를 첨가한 복숭아 우롱차로, 잘 익은 백도의 달콤한 향이 가벼운 꽃향 위에 번집니다.",
+          "oneLine": "대만 우롱에 복숭아향을 입히고 말린 복숭아를 첨가한 복숭아 우롱차 — 잘 익은 백도의 달콤한 향이 가벼운 꽃향 위에 번집니다.",
           "oxidation": "약 20~40% (베이스 우롱에 따름)",
           "ratioNote": "200ml에 3g",
           "rounds": "3~4회",
@@ -33000,7 +33000,7 @@ window.TEAFaiData = (function () {
       },
       "en": {
           "name": "Peach Oolong",
-          "oneLine": "Taiwan oolong scented with peach and blended with dried peach pieces, ripe white-peach sweetness spreading over light florals.",
+          "oneLine": "Taiwan oolong scented with peach and blended with dried peach pieces — ripe white-peach sweetness spreading over light florals.",
           "oxidation": "about 20–40% (depends on base)",
           "ratioNote": "3 g to 200 ml",
           "rounds": "3–4 infusions",
@@ -33016,7 +33016,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
           "name": "蜜桃乌龙",
-          "oneLine": "台湾乌龙加入桃香并添加桃干的花果茶，熟透白桃的甜香漫过清亮花香。",
+          "oneLine": "台湾乌龙加入桃香并添加桃干的花果茶——熟透白桃的甜香漫过清亮花香。",
           "oxidation": "约20~40%（随茶坯）",
           "ratioNote": "200毫升配3克",
           "rounds": "3~4泡",
@@ -33032,7 +33032,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
           "name": "蜜桃烏龍",
-          "oneLine": "台灣烏龍加入桃香並添加桃乾的花果茶，熟透白桃的甜香漫過清亮花香。",
+          "oneLine": "台灣烏龍加入桃香並添加桃乾的花果茶——熟透白桃的甜香漫過清亮花香。",
           "oxidation": "約20~40%（隨茶坯）",
           "ratioNote": "200毫升配3克",
           "rounds": "3~4泡",
@@ -33103,7 +33103,7 @@ window.TEAFaiData = (function () {
       },
       "ko": {
           "name": "유자 보이차",
-          "oneLine": "숙보이에 유자 껍질의 향을 더한 가향차로, 쌉싸래하고 화사한 유자 향이 숙차의 단맛 위에 겹칩니다.",
+          "oneLine": "숙보이에 유자 껍질의 향을 더한 가향차 — 쌉싸래하고 화사한 유자 향이 숙차의 단맛 위에 겹칩니다.",
           "oxidation": "후발효 · 숙차",
           "ratioNote": "200ml에 5g, 세차 1회",
           "rounds": "6~8회",
@@ -33119,7 +33119,7 @@ window.TEAFaiData = (function () {
       },
       "en": {
           "name": "Yuzu Pu'er",
-          "oneLine": "Ripe pu'er scented with yuzu peel, its bittersweet bright perfume layered over ripe tea sweetness.",
+          "oneLine": "Ripe pu'er scented with yuzu peel — its bittersweet bright perfume layered over ripe tea sweetness.",
           "oxidation": "Post-fermented · ripe",
           "ratioNote": "5 g to 200 ml, one rinse",
           "rounds": "6–8 infusions",
@@ -33135,7 +33135,7 @@ window.TEAFaiData = (function () {
       },
       "zh-CN": {
           "name": "柚子普洱",
-          "oneLine": "熟普添入柚子皮香气的赋香茶，微苦清亮的柚子香叠在熟茶甜味之上。",
+          "oneLine": "熟普添入柚子皮香气的赋香茶——微苦清亮的柚子香叠在熟茶甜味之上。",
           "oxidation": "后发酵 · 熟茶",
           "ratioNote": "200毫升配5克，洗茶1次",
           "rounds": "6~8泡",
@@ -33151,7 +33151,7 @@ window.TEAFaiData = (function () {
       },
       "zh-TW": {
           "name": "柚子普洱",
-          "oneLine": "熟普添入柚子皮香氣的賦香茶，微苦清亮的柚子香疊在熟茶甜味之上。",
+          "oneLine": "熟普添入柚子皮香氣的賦香茶——微苦清亮的柚子香疊在熟茶甜味之上。",
           "oxidation": "後發酵 · 熟茶",
           "ratioNote": "200毫升配5公克，洗茶1次",
           "rounds": "6~8泡",
@@ -33450,7 +33450,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "결명자",
-      "oneLine": "덖은 결명자 씨를 우린 카페인 없는 음료로, 덖은 곡물의 고소함과 옅은 쌉싸름함 끝에 약간의 단맛이 남습니다.",
+      "oneLine": "덖은 결명자 씨를 우린 카페인 없는 음료 — 덖은 곡물의 고소함과 옅은 쌉싸름함 끝에 약간의 단맛이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -33466,7 +33466,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Cassia Seed Tea",
-      "oneLine": "Roasted cassia seed brewed as a caffeine-free drink, with roasted-grain toastiness, faint bitterness and a little sweetness at the end.",
+      "oneLine": "Roasted cassia seed brewed as a caffeine-free drink — with roasted-grain toastiness, faint bitterness and a little sweetness at the end.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -33482,7 +33482,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "决明子茶",
-      "oneLine": "以炒决明子冲泡的无咖啡因饮品，有炒谷物的焦香与淡淡苦味，尾端回一点甜。",
+      "oneLine": "以炒决明子冲泡的无咖啡因饮品——有炒谷物的焦香与淡淡苦味，尾端回一点甜。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -33498,7 +33498,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "決明子茶",
-      "oneLine": "以炒決明子沖泡的無咖啡因飲品，有炒谷物的焦香與淡淡苦味，尾端回一點甜。",
+      "oneLine": "以炒決明子沖泡的無咖啡因飲品——有炒谷物的焦香與淡淡苦味，尾端回一點甜。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -33564,7 +33564,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "우엉",
-      "oneLine": "우엉 뿌리를 얇게 썰어 말린 뒤 덖어 우린 카페인 없는 음료로, 덖은 뿌리의 고소함과 은은한 단맛, 약한 쌉싸름함이 특징입니다.",
+      "oneLine": "우엉 뿌리를 얇게 썰어 말린 뒤 덖어 우린 카페인 없는 음료 — 덖은 뿌리의 고소함과 은은한 단맛, 약한 쌉싸름함이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -33580,7 +33580,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Burdock Tea",
-      "oneLine": "Burdock root sliced thin, dried and roasted, brewed caffeine-free with roasted earthiness, quiet sweetness and a mild bitter end.",
+      "oneLine": "Burdock root sliced thin, dried and roasted — brewed caffeine-free with roasted earthiness, quiet sweetness and a mild bitter end.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -33596,7 +33596,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "牛蒡茶",
-      "oneLine": "牛蒡根切片晾干后炒制冲泡的无咖啡因饮品，有炒根的焦香、淡淡甜味与轻微苦尾。",
+      "oneLine": "牛蒡根切片晾干后炒制冲泡的无咖啡因饮品——有炒根的焦香、淡淡甜味与轻微苦尾。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -33612,7 +33612,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "牛蒡茶",
-      "oneLine": "牛蒡根切片晾乾後炒制沖泡的無咖啡因飲品，有炒根的焦香、淡淡甜味與輕微苦尾。",
+      "oneLine": "牛蒡根切片晾乾後炒制沖泡的無咖啡因飲品——有炒根的焦香、淡淡甜味與輕微苦尾。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -33678,7 +33678,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "구기자",
-      "oneLine": "말린 구기자 열매를 우린 카페인 없는 음료로, 옅은 단맛과 말린 과일 향이 연한 노랑 수색으로 부드럽게 우러납니다.",
+      "oneLine": "말린 구기자 열매를 우린 카페인 없는 음료 — 옅은 단맛과 말린 과일 향이 연한 노랑 수색으로 부드럽게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -33694,7 +33694,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Goji Berry Tea",
-      "oneLine": "Dried goji berries steeped caffeine-free, with mild sweetness and dried-fruit aroma in a pale yellow liquor.",
+      "oneLine": "Dried goji berries steeped caffeine-free — with mild sweetness and dried-fruit aroma in a pale yellow liquor.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -33710,7 +33710,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "枸杞茶",
-      "oneLine": "以干枸杞冲泡的无咖啡因饮品，甜味清淡，带干果香，汤色淡黄柔和。",
+      "oneLine": "以干枸杞冲泡的无咖啡因饮品——甜味清淡，带干果香，汤色淡黄柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -33726,7 +33726,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "枸杞茶",
-      "oneLine": "以乾枸杞沖泡的無咖啡因飲品，甜味清淡，帶乾果香，湯色淡黃柔和。",
+      "oneLine": "以乾枸杞沖泡的無咖啡因飲品——甜味清淡，帶乾果香，湯色淡黃柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -33792,7 +33792,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "옥수수수염",
-      "oneLine": "옥수수 수염을 말려 덖어 우린 카페인 없는 여름 음료로, 옥수수 삶은 물 같은 구수한 곡물 향과 옅은 단맛이 깔끔하게 남습니다.",
+      "oneLine": "옥수수 수염을 말려 덖어 우린 카페인 없는 여름 음료 — 옥수수 삶은 물 같은 구수한 곡물 향과 옅은 단맛이 깔끔하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -33808,7 +33808,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Corn Silk Tea",
-      "oneLine": "Corn silk dried and roasted, brewed caffeine-free as a summer drink with the savoury grain aroma of corn-boiling water and mild sweetness.",
+      "oneLine": "Corn silk dried and roasted — brewed caffeine-free as a summer drink with the savoury grain aroma of corn-boiling water and mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -33824,7 +33824,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "玉米须茶",
-      "oneLine": "以玉米须晾干炒制冲泡的无咖啡因夏季饮品，有煮玉米水般的谷物香与清淡甜味，收尾干净。",
+      "oneLine": "以玉米须晾干炒制冲泡的无咖啡因夏季饮品——有煮玉米水般的谷物香与清淡甜味，收尾干净。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -33840,7 +33840,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "玉米須茶",
-      "oneLine": "以玉米須晾乾炒制沖泡的無咖啡因夏季飲品，有煮玉米水般的谷物香與清淡甜味，收尾乾淨。",
+      "oneLine": "以玉米須晾乾炒制沖泡的無咖啡因夏季飲品——有煮玉米水般的谷物香與清淡甜味，收尾乾淨。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -33909,7 +33909,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "춘설",
-      "oneLine": "무등산 삼애다원의 이른 봄 첫 순으로 만드는 덖음 녹차로, 맑은 풋향과 은은한 단맛이 특징입니다.",
+      "oneLine": "무등산 삼애다원의 이른 봄 첫 순으로 만드는 덖음 녹차 — 맑은 풋향과 은은한 단맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -33925,7 +33925,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Chunseol",
-      "oneLine": "A pan-fired green tea from first spring shoots of Samae Dawon on Mount Mudeung, marked by clear fresh scent and gentle sweetness.",
+      "oneLine": "A pan-fired green tea from first spring shoots of Samae Dawon on Mount Mudeung — marked by clear fresh scent and gentle sweetness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -33941,7 +33941,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "春雪",
-      "oneLine": "以无等山三爱茶园早春头芽制成的炒青绿茶，以清亮青香与淡淡甘甜为特征。",
+      "oneLine": "以无等山三爱茶园早春头芽制成的炒青绿茶——以清亮青香与淡淡甘甜为特征。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -33957,7 +33957,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "春雪",
-      "oneLine": "以無等山三愛茶園早春頭芽製成的炒青綠茶，以清亮青香與淡淡甘甜為特徵。",
+      "oneLine": "以無等山三愛茶園早春頭芽製成的炒青綠茶——以清亮青香與淡淡甘甜為特徵。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -34025,7 +34025,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "텐차",
-      "oneLine": "차광 재배해 증청하고 비비지 않고 말린 말차의 원료 잎으로, 짙은 녹색과 두꺼운 감칠맛이 특징입니다.",
+      "oneLine": "차광 재배해 증청하고 비비지 않고 말린 말차의 원료 잎 — 짙은 녹색과 두꺼운 감칠맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "100ml에 3g",
       "rounds": "3회",
@@ -34041,7 +34041,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Tencha",
-      "oneLine": "The unground leaf for matcha, shade-grown, steamed and dried without rolling, with deep green colour and thick umami.",
+      "oneLine": "The unground leaf for matcha, shade-grown — steamed and dried without rolling, with deep green colour and thick umami.",
       "oxidation": "0%",
       "ratioNote": "3 g to 100 ml",
       "rounds": "3 infusions",
@@ -34057,7 +34057,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "碾茶",
-      "oneLine": "遮光栽培、蒸青后不揉捻干燥的抹茶原料叶，色泽浓绿、鲜味厚重。",
+      "oneLine": "遮光栽培、蒸青后不揉捻干燥的抹茶原料叶——色泽浓绿、鲜味厚重。",
       "oxidation": "0%",
       "ratioNote": "100毫升配3克",
       "rounds": "3泡",
@@ -34073,7 +34073,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "碾茶",
-      "oneLine": "遮光栽培、蒸青後不揉捻乾燥的抹茶原料葉，色澤濃綠、鮮味厚重。",
+      "oneLine": "遮光栽培、蒸青後不揉捻乾燥的抹茶原料葉——色澤濃綠、鮮味厚重。",
       "oxidation": "0%",
       "ratioNote": "100毫升配3克",
       "rounds": "3泡",
@@ -34141,7 +34141,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "훈마츠차",
-      "oneLine": "센차를 곱게 갈아 물에 풀어 잎째 마시는 가루 녹차로, 풋향과 쌉쌀함이 진하게 전해집니다.",
+      "oneLine": "센차를 곱게 갈아 물에 풀어 잎째 마시는 가루 녹차 — 풋향과 쌉쌀함이 진하게 전해집니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 1.5g",
       "rounds": "1회",
@@ -34157,7 +34157,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Funmatsu (Powdered Sencha)",
-      "oneLine": "Sencha finely ground and suspended in water to be drunk leaf and all, giving strong green aroma and bitterness.",
+      "oneLine": "Sencha finely ground and suspended in water to be drunk leaf and all — giving strong green aroma and bitterness.",
       "oxidation": "0%",
       "ratioNote": "1.5 g to 150 ml",
       "rounds": "1 serving",
@@ -34173,7 +34173,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "粉末茶",
-      "oneLine": "将煎茶细磨调入水中连叶饮用的粉末绿茶，青香与苦涩浓烈直接。",
+      "oneLine": "将煎茶细磨调入水中连叶饮用的粉末绿茶——青香与苦涩浓烈直接。",
       "oxidation": "0%",
       "ratioNote": "150毫升配1.5克",
       "rounds": "1次",
@@ -34189,7 +34189,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "粉末茶",
-      "oneLine": "將煎茶細磨調入水中連葉飲用的粉末綠茶，青香與苦澀濃烈直接。",
+      "oneLine": "將煎茶細磨調入水中連葉飲用的粉末綠茶——青香與苦澀濃烈直接。",
       "oxidation": "0%",
       "ratioNote": "150毫升配1.5克",
       "rounds": "1次",
@@ -34257,7 +34257,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "코나차",
-      "oneLine": "센차·옥로 정제에서 걸러진 잎 조각을 모은 차로, 빠르게 진하게 우러나 쌉쌀한 여운을 냅니다.",
+      "oneLine": "센차·옥로 정제에서 걸러진 잎 조각을 모은 차 — 빠르게 진하게 우러나 쌉쌀한 여운을 냅니다.",
       "oxidation": "0%",
       "ratioNote": "150ml에 3g",
       "rounds": "3회",
@@ -34273,7 +34273,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Konacha",
-      "oneLine": "Leaf fragments sifted from refining sencha and gyokuro, brewing fast and strong with a bitter-edged finish.",
+      "oneLine": "Leaf fragments sifted from refining sencha and gyokuro — brewing fast and strong with a bitter-edged finish.",
       "oxidation": "0%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "3 infusions",
@@ -34289,7 +34289,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "粉茶",
-      "oneLine": "收集煎茶、玉露精制时筛出的叶碎，冲泡迅速浓烈，余韵微苦。",
+      "oneLine": "收集煎茶、玉露精制时筛出的叶碎——冲泡迅速浓烈，余韵微苦。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -34305,7 +34305,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "粉茶",
-      "oneLine": "收集煎茶、玉露精製時篩出的葉碎，沖泡迅速濃烈，餘韻微苦。",
+      "oneLine": "收集煎茶、玉露精製時篩出的葉碎——沖泡迅速濃烈，餘韻微苦。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
       "rounds": "3泡",
@@ -34372,7 +34372,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "다즐링 화이트",
-      "oneLine": "다즐링 고산 다원의 어린 싹을 그대로 말린 백차로, 흰 꽃향과 맑은 단맛, 옅은 머스캣 뉘앙스가 번집니다.",
+      "oneLine": "다즐링 고산 다원의 어린 싹을 그대로 말린 백차 — 흰 꽃향과 맑은 단맛, 옅은 머스캣 뉘앙스가 번집니다.",
       "oxidation": "약 8%",
       "ratioNote": "200ml에 2.5g",
       "rounds": "2회",
@@ -34388,7 +34388,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Darjeeling White Tea",
-      "oneLine": "A white tea of young buds dried as they are in high Darjeeling gardens, with white florals, clean sweetness and a faint muscatel hint.",
+      "oneLine": "A white tea of young buds dried as they are in high Darjeeling gardens — with white florals, clean sweetness and a faint muscatel hint.",
       "oxidation": "About 8%",
       "ratioNote": "2.5 g to 200 ml",
       "rounds": "2 infusions",
@@ -34404,7 +34404,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "大吉岭白茶",
-      "oneLine": "以大吉岭高山茶园嫩芽原样干燥的白茶，白花香、清甜与淡淡麝香葡萄韵徐徐展开。",
+      "oneLine": "以大吉岭高山茶园嫩芽原样干燥的白茶——白花香、清甜与淡淡麝香葡萄韵徐徐展开。",
       "oxidation": "约8%",
       "ratioNote": "200毫升配2.5克",
       "rounds": "2泡",
@@ -34420,7 +34420,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "大吉嶺白茶",
-      "oneLine": "以大吉嶺高山茶園嫩芽原樣乾燥的白茶，白花香、清甜與淡淡麝香葡萄韻徐徐展開。",
+      "oneLine": "以大吉嶺高山茶園嫩芽原樣乾燥的白茶——白花香、清甜與淡淡麝香葡萄韻徐徐展開。",
       "oxidation": "約8%",
       "ratioNote": "200毫升配2.5克",
       "rounds": "2泡",
@@ -34489,7 +34489,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "고산 우롱 (기래산)",
-      "oneLine": "해발 1,400~2,060m 기래산 일대의 대만 고산 우롱으로, 맑은 꽃향과 시원한 단맛이 특징입니다.",
+      "oneLine": "해발 1,400~2,060m 기래산 일대의 대만 고산 우롱 — 맑은 꽃향과 시원한 단맛이 특징입니다.",
       "oxidation": "20%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
@@ -34505,7 +34505,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Qilai High Mountain Oolong",
-      "oneLine": "A Taiwanese high-mountain oolong from the Mt. Qilai area at 1,400–2,060 m, with clear florals and cool sweetness.",
+      "oneLine": "A Taiwanese high-mountain oolong from the Mt — Qilai area at 1,400–2,060 m, with clear florals and cool sweetness.",
       "oxidation": "20%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6–7 infusions",
@@ -34521,7 +34521,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "奇莱山高山乌龙",
-      "oneLine": "台湾奇莱山一带海拔1400~2060米的高山乌龙，清扬花香与清凉甘甜为其特点。",
+      "oneLine": "台湾奇莱山一带海拔1400~2060米的高山乌龙——清扬花香与清凉甘甜为其特点。",
       "oxidation": "20%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
@@ -34537,7 +34537,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "奇萊山高山烏龍",
-      "oneLine": "臺灣奇萊山一帶海拔1,400~2,060公尺的高山烏龍，清揚花香與清涼甘甜為其特點。",
+      "oneLine": "臺灣奇萊山一帶海拔1,400~2——060公尺的高山烏龍，清揚花香與清涼甘甜為其特點。",
       "oxidation": "20%",
       "ratioNote": "150毫升配6公克",
       "rounds": "6~7泡",
@@ -34606,7 +34606,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "밀향 우롱",
-      "oneLine": "소록엽선이 문 잎을 구형으로 만 대만 우롱으로, 꿀과 잘 익은 복숭아를 닮은 향이 특징입니다. 품종이 아닌 제법의 이름입니다.",
+      "oneLine": "소록엽선이 문 잎을 구형으로 만 대만 우롱 — 꿀과 잘 익은 복숭아를 닮은 향이 특징입니다. 품종이 아닌 제법의 이름입니다.",
       "oxidation": "50%",
       "ratioNote": "150ml에 6g",
       "rounds": "5~6회",
@@ -34622,7 +34622,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Honey-Scented Oolong",
-      "oneLine": "A Taiwanese ball-rolled oolong from leafhopper-bitten leaves, scented of honey and ripe peach; the name denotes a method, not a cultivar.",
+      "oneLine": "A Taiwanese ball-rolled oolong from leafhopper-bitten leaves, scented of honey and ripe peach — the name denotes a method, not a cultivar.",
       "oxidation": "50%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "5–6 infusions",
@@ -34638,7 +34638,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "蜜香乌龙",
-      "oneLine": "以小绿叶蝉咬过的叶子揉成球形的台湾乌龙，蜂蜜与熟桃般香气为其特点；此名指制法而非品种。",
+      "oneLine": "以小绿叶蝉咬过的叶子揉成球形的台湾乌龙，蜂蜜与熟桃般香气为其特点——此名指制法而非品种。",
       "oxidation": "50%",
       "ratioNote": "150毫升配6克",
       "rounds": "5~6泡",
@@ -34654,7 +34654,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蜜香烏龍",
-      "oneLine": "以小綠葉蟬咬過的葉子揉成球形的臺灣烏龍，蜂蜜與熟桃般香氣為其特點；此名指製法而非品種。",
+      "oneLine": "以小綠葉蟬咬過的葉子揉成球形的臺灣烏龍，蜂蜜與熟桃般香氣為其特點——此名指製法而非品種。",
       "oxidation": "50%",
       "ratioNote": "150毫升配6公克",
       "rounds": "5~6泡",
@@ -34724,7 +34724,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "홍우롱",
-      "oneLine": "2008년 타이둥 녹야에서 개발된 고산화 우롱으로, 익은 과일과 꿀, 덖은 곡물의 단맛이 특징입니다. 품종이 아닌 제법의 이름입니다.",
+      "oneLine": "2008년 타이둥 녹야에서 개발된 고산화 우롱 — 익은 과일과 꿀, 덖은 곡물의 단맛이 특징입니다. 품종이 아닌 제법의 이름입니다.",
       "oxidation": "약 75%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
@@ -34740,7 +34740,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Red Oolong",
-      "oneLine": "A highly oxidised oolong developed in Luye, Taitung in 2008, with ripe fruit, honey and toasted grain sweetness; the name denotes a method, not a cultivar.",
+      "oneLine": "A highly oxidised oolong developed in Luye, Taitung in 2008, with ripe fruit, honey and toasted grain sweetness — the name denotes a method, not a cultivar.",
       "oxidation": "about 75%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6–7 infusions",
@@ -34756,7 +34756,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "红乌龙",
-      "oneLine": "2008年在台东鹿野开发的高氧化乌龙，熟果、蜂蜜与烘烤谷物的甘甜为其特点；此名指制法而非品种。",
+      "oneLine": "2008年在台东鹿野开发的高氧化乌龙，熟果、蜂蜜与烘烤谷物的甘甜为其特点——此名指制法而非品种。",
       "oxidation": "约75%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
@@ -34772,7 +34772,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紅烏龍",
-      "oneLine": "2008年在台東鹿野開發的高氧化烏龍，熟果、蜂蜜與烘烤穀物的甘甜為其特點；此名指製法而非品種。",
+      "oneLine": "2008年在台東鹿野開發的高氧化烏龍，熟果、蜂蜜與烘烤穀物的甘甜為其特點——此名指製法而非品種。",
       "oxidation": "約75%",
       "ratioNote": "150毫升配6公克",
       "rounds": "6~7泡",
@@ -34841,7 +34841,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "무이암차 (기란)",
-      "oneLine": "난초 향을 이름에 단 현대 선발 품종으로, 평화산 청향형과 무이산 암차형이 구분되는 우롱입니다.",
+      "oneLine": "난초 향을 이름에 단 현대 선발 품종 — 평화산 청향형과 무이산 암차형이 구분되는 우롱입니다.",
       "oxidation": "45%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
@@ -34857,7 +34857,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Qilan",
-      "oneLine": "A modern selected cultivar named for orchid fragrance, sold in distinct Pinghe clear-fragrance and Wuyi rock-tea styles.",
+      "oneLine": "A modern selected cultivar named for orchid fragrance — sold in distinct Pinghe clear-fragrance and Wuyi rock-tea styles.",
       "oxidation": "45%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
@@ -34873,7 +34873,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "奇兰",
-      "oneLine": "以兰花香得名的现代选育品种，分为平和清香型与武夷岩茶型两种风格。",
+      "oneLine": "以兰花香得名的现代选育品种——分为平和清香型与武夷岩茶型两种风格。",
       "oxidation": "45%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
@@ -34889,7 +34889,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "奇蘭",
-      "oneLine": "以蘭花香得名的現代選育品種，分為平和清香型與武夷岩茶型兩種風格。",
+      "oneLine": "以蘭花香得名的現代選育品種——分為平和清香型與武夷岩茶型兩種風格。",
       "oxidation": "45%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
@@ -34957,7 +34957,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "매점",
-      "oneLine": "안계 원산의 품종으로 우롱·홍차·녹차 등 여러 차류로 만들 수 있는, 매화 같은 꽃향의 우롱입니다.",
+      "oneLine": "안계 원산의 품종으로 만든 매화 같은 꽃향의 우롱 — 우롱·홍차·녹차 등 여러 차류로 만들 수 있습니다.",
       "oxidation": "40%",
       "ratioNote": "110ml에 7g",
       "rounds": "6~7회",
@@ -34973,7 +34973,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Meizhan",
-      "oneLine": "An Anxi-origin cultivar, usable for oolong, black and green teas, here as a plum-blossom-scented oolong.",
+      "oneLine": "An Anxi-origin cultivar, usable for oolong — black and green teas, here as a plum-blossom-scented oolong.",
       "oxidation": "40%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "6–7 infusions",
@@ -34989,7 +34989,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "梅占",
-      "oneLine": "原产安溪的品种，可制乌龙、红茶、绿茶等多种茶类，此为梅花香乌龙。",
+      "oneLine": "原产安溪的品种——可制乌龙、红茶、绿茶等多种茶类，此为梅花香乌龙。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7克",
       "rounds": "6~7泡",
@@ -35005,7 +35005,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "梅占",
-      "oneLine": "原產安溪的品種，可製烏龍、紅茶、綠茶等多種茶類，此為梅花香烏龍。",
+      "oneLine": "原產安溪的品種——可製烏龍、紅茶、綠茶等多種茶類，此為梅花香烏龍。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7公克",
       "rounds": "6~7泡",
@@ -35073,7 +35073,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "철라한",
-      "oneLine": "전통 사대명총 가운데 오래된 계통으로 꼽히는, 약향과 묵직한 단맛의 무이 암차입니다.",
+      "oneLine": "전통 사대명총 가운데 오래된 계통으로 꼽히는 무이 암차 — 약향과 묵직한 단맛이 특징입니다.",
       "oxidation": "55%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
@@ -35089,7 +35089,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Tie Luo Han",
-      "oneLine": "A Wuyi rock tea counted among the oldest of the traditional four famous bushes, with herbal aroma and weighty sweetness.",
+      "oneLine": "A Wuyi rock tea counted among the oldest of the traditional four famous bushes — with herbal aroma and weighty sweetness.",
       "oxidation": "55%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
@@ -35105,7 +35105,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "铁罗汉",
-      "oneLine": "传统四大名丛中被视为古老品系的武夷岩茶，具药香与厚重甘甜。",
+      "oneLine": "传统四大名丛中被视为古老品系的武夷岩茶——具药香与厚重甘甜。",
       "oxidation": "55%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
@@ -35121,7 +35121,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "鐵羅漢",
-      "oneLine": "傳統四大名欉中被視為古老品系的武夷岩茶，具藥香與厚重甘甜。",
+      "oneLine": "傳統四大名欉中被視為古老品系的武夷岩茶——具藥香與厚重甘甜。",
       "oxidation": "55%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
@@ -35189,7 +35189,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "백계관",
-      "oneLine": "전통 사대명총 중 하나로, 연한 황백색 새싹과 가벼운 배화가 만드는 맑은 꽃향의 암차입니다.",
+      "oneLine": "전통 사대명총 중 하나 — 연한 황백색 새싹과 가벼운 배화가 만드는 맑은 꽃향의 암차입니다.",
       "oxidation": "40%",
       "ratioNote": "110ml에 7g",
       "rounds": "6~7회",
@@ -35205,7 +35205,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Bai Ji Guan",
-      "oneLine": "One of the traditional four famous bushes, a rock tea of clear florals from pale shoots and light roasting.",
+      "oneLine": "One of the traditional four famous bushes — a rock tea of clear florals from pale shoots and light roasting.",
       "oxidation": "40%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "6–7 infusions",
@@ -35221,7 +35221,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "白鸡冠",
-      "oneLine": "传统四大名丛之一，淡黄白色新梢与轻焙火造就花香清澈的岩茶。",
+      "oneLine": "传统四大名丛之一——淡黄白色新梢与轻焙火造就花香清澈的岩茶。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7克",
       "rounds": "6~7泡",
@@ -35237,7 +35237,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "白雞冠",
-      "oneLine": "傳統四大名欉之一，淡黃白色新梢與輕焙火造就花香清澈的岩茶。",
+      "oneLine": "傳統四大名欉之一——淡黃白色新梢與輕焙火造就花香清澈的岩茶。",
       "oxidation": "40%",
       "ratioNote": "110毫升配7公克",
       "rounds": "6~7泡",
@@ -35305,7 +35305,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "수금귀",
-      "oneLine": "전통 사대명총 중 하나로, 부드러운 꽃향과 둥근 단맛이 온화하게 이어지는 무이 암차입니다.",
+      "oneLine": "전통 사대명총 중 하나 — 부드러운 꽃향과 둥근 단맛이 온화하게 이어지는 무이 암차입니다.",
       "oxidation": "50%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
@@ -35321,7 +35321,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Shui Jin Gui",
-      "oneLine": "One of the traditional four famous bushes, a Wuyi rock tea of soft florals and round, gentle sweetness.",
+      "oneLine": "One of the traditional four famous bushes — a Wuyi rock tea of soft florals and round, gentle sweetness.",
       "oxidation": "50%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
@@ -35337,7 +35337,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "水金龟",
-      "oneLine": "传统四大名丛之一，花香柔和、甘甜圆润温和的武夷岩茶。",
+      "oneLine": "传统四大名丛之一——花香柔和、甘甜圆润温和的武夷岩茶。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
@@ -35353,7 +35353,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "水金龜",
-      "oneLine": "傳統四大名欉之一，花香柔和、甘甜圓潤溫和的武夷岩茶。",
+      "oneLine": "傳統四大名欉之一——花香柔和、甘甜圓潤溫和的武夷岩茶。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
@@ -35421,7 +35421,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "반천요",
-      "oneLine": "무이산 절벽 허리에서 유래한 명총 우롱으로, 난향·꿀향과 광물감 있는 암운, 긴 여운이 특징입니다.",
+      "oneLine": "무이산 절벽 허리에서 유래한 명총 우롱 — 난향·꿀향과 광물감 있는 암운, 긴 여운이 특징입니다.",
       "oxidation": "50%",
       "ratioNote": "110ml에 7g",
       "rounds": "7~8회",
@@ -35437,7 +35437,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Ban Tian Yao",
-      "oneLine": "A mingcong oolong from the waist of a Wuyi cliff, with orchid and honey notes, a mineral rock rhyme and a long finish.",
+      "oneLine": "A mingcong oolong from the waist of a Wuyi cliff — with orchid and honey notes, a mineral rock rhyme and a long finish.",
       "oxidation": "50%",
       "ratioNote": "7 g to 110 ml",
       "rounds": "7–8 infusions",
@@ -35453,7 +35453,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "半天腰",
-      "oneLine": "源于武夷山悬崖半腰的名丛乌龙，以兰香、蜜香与矿物感岩韵、悠长余韵为特征。",
+      "oneLine": "源于武夷山悬崖半腰的名丛乌龙——以兰香、蜜香与矿物感岩韵、悠长余韵为特征。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7克",
       "rounds": "7~8泡",
@@ -35469,7 +35469,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "半天腰",
-      "oneLine": "源於武夷山懸崖半腰的名欉烏龍，以蘭香、蜜香與礦物感岩韻、悠長餘韻為特徵。",
+      "oneLine": "源於武夷山懸崖半腰的名欉烏龍——以蘭香、蜜香與礦物感岩韻、悠長餘韻為特徵。",
       "oxidation": "50%",
       "ratioNote": "110毫升配7公克",
       "rounds": "7~8泡",
@@ -35537,7 +35537,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "장평수선",
-      "oneLine": "수선 잎을 사각 떡으로 압축해 종이에 싸는 드문 압축형 우롱으로, 난향과 맑은 단맛이 특징입니다.",
+      "oneLine": "수선 잎을 사각 떡으로 압축해 종이에 싸는 드문 압축형 우롱 — 난향과 맑은 단맛이 특징입니다.",
       "oxidation": "30%",
       "ratioNote": "150ml에 6g",
       "rounds": "6~7회",
@@ -35553,7 +35553,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Zhangping Shuixian",
-      "oneLine": "A rare pressed oolong of Shuixian leaf set in square paper-wrapped cakes, with orchid aroma and clear sweetness.",
+      "oneLine": "A rare pressed oolong of Shuixian leaf set in square paper-wrapped cakes — with orchid aroma and clear sweetness.",
       "oxidation": "30%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "6–7 infusions",
@@ -35569,7 +35569,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "漳平水仙",
-      "oneLine": "将水仙叶压成方形茶饼、包纸的罕见压制乌龙，以兰香与清澈甘甜为特征。",
+      "oneLine": "将水仙叶压成方形茶饼、包纸的罕见压制乌龙——以兰香与清澈甘甜为特征。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6克",
       "rounds": "6~7泡",
@@ -35585,7 +35585,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "漳平水仙",
-      "oneLine": "將水仙葉壓成方形茶餅、包紙的罕見壓製烏龍，以蘭香與清澈甘甜為特徵。",
+      "oneLine": "將水仙葉壓成方形茶餅、包紙的罕見壓製烏龍——以蘭香與清澈甘甜為特徵。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6公克",
       "rounds": "6~7泡",
@@ -35653,7 +35653,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "운남 우롱",
-      "oneLine": "보이차의 고향 운남에서 대만식 제법으로 만드는 우롱으로, 진한 단맛과 꽃향, 두꺼운 바디가 특징입니다.",
+      "oneLine": "보이차의 고향 운남에서 대만식 제법으로 만드는 우롱 — 진한 단맛과 꽃향, 두꺼운 바디가 특징입니다.",
       "oxidation": "30%",
       "ratioNote": "150ml에 6g",
       "rounds": "5~6회",
@@ -35669,7 +35669,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Yunnan Oolong",
-      "oneLine": "Oolong made by Taiwanese methods in Yunnan, home of pu'er, with deep sweetness, florals and a thick body.",
+      "oneLine": "Oolong made by Taiwanese methods in Yunnan — home of pu'er, with deep sweetness, florals and a thick body.",
       "oxidation": "30%",
       "ratioNote": "6 g to 150 ml",
       "rounds": "5–6 infusions",
@@ -35685,7 +35685,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "云南乌龙",
-      "oneLine": "在普洱之乡云南以台湾制法制成的乌龙，以浓郁甘甜、花香与厚重汤体为特征。",
+      "oneLine": "在普洱之乡云南以台湾制法制成的乌龙——以浓郁甘甜、花香与厚重汤体为特征。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6克",
       "rounds": "5~6泡",
@@ -35701,7 +35701,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "雲南烏龍",
-      "oneLine": "在普洱之鄉雲南以台灣製法製成的烏龍，以濃郁甘甜、花香與厚重湯體為特徵。",
+      "oneLine": "在普洱之鄉雲南以台灣製法製成的烏龍——以濃郁甘甜、花香與厚重湯體為特徵。",
       "oxidation": "30%",
       "ratioNote": "150毫升配6公克",
       "rounds": "5~6泡",
@@ -35768,7 +35768,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "다즐링 우롱",
-      "oneLine": "다즐링 다원에서 산화를 중간에 멈춰 만드는 소량 우롱으로, 머스캣 향과 살구·꽃향이 특징입니다.",
+      "oneLine": "다즐링 다원에서 산화를 중간에 멈춰 만드는 소량 우롱 — 머스캣 향과 살구·꽃향이 특징입니다.",
       "oxidation": "40%",
       "ratioNote": "150ml에 5g",
       "rounds": "4~5회",
@@ -35784,7 +35784,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Darjeeling Oolong",
-      "oneLine": "A small-lot oolong from Darjeeling gardens, oxidation stopped midway, with muscatel grape, apricot and floral notes.",
+      "oneLine": "A small-lot oolong from Darjeeling gardens — oxidation stopped midway, with muscatel grape, apricot and floral notes.",
       "oxidation": "40%",
       "ratioNote": "5 g to 150 ml",
       "rounds": "4–5 infusions",
@@ -35800,7 +35800,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "大吉岭乌龙",
-      "oneLine": "大吉岭茶园将氧化停在中间少量制作的乌龙，以麝香葡萄香与杏子、花香为特征。",
+      "oneLine": "大吉岭茶园将氧化停在中间少量制作的乌龙——以麝香葡萄香与杏子、花香为特征。",
       "oxidation": "40%",
       "ratioNote": "150毫升配5克",
       "rounds": "4~5泡",
@@ -35816,7 +35816,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "大吉嶺烏龍",
-      "oneLine": "大吉嶺茶園將氧化停在中間少量製作的烏龍，以麝香葡萄香與杏子、花香為特徵。",
+      "oneLine": "大吉嶺茶園將氧化停在中間少量製作的烏龍——以麝香葡萄香與杏子、花香為特徵。",
       "oxidation": "40%",
       "ratioNote": "150毫升配5公克",
       "rounds": "4~5泡",
@@ -35891,7 +35891,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (황치향)",
-      "oneLine": "꽃을 섞지 않아도 잎에서 치자꽃 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oneLine": "꽃을 섞지 않아도 잎에서 치자꽃 향이 나는 봉황단총의 향형 — 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -35907,7 +35907,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Huangzhi Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type whose gardenia scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oneLine": "A Phoenix dancong aroma type whose gardenia scent comes from the leaf itself — with sweet florals and a clean finish.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -35923,7 +35923,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "单丛 (黄栀香)",
-      "oneLine": "不掺花、栀子香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oneLine": "不掺花、栀子香出自茶叶本身的凤凰单丛香型——以甜美花香与清澈余韵为特征。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -35939,7 +35939,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "單叢 (黃梔香)",
-      "oneLine": "不摻花、梔子香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oneLine": "不摻花、梔子香出自茶葉本身的鳳凰單叢香型——以甜美花香與清澈餘韻為特徵。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -36003,7 +36003,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (말리향)",
-      "oneLine": "꽃을 섞지 않아도 잎에서 자스민꽃 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oneLine": "꽃을 섞지 않아도 잎에서 자스민꽃 향이 나는 봉황단총의 향형 — 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -36019,7 +36019,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Moli Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type whose jasmine scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oneLine": "A Phoenix dancong aroma type whose jasmine scent comes from the leaf itself — with sweet florals and a clean finish.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -36035,7 +36035,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "单丛 (茉莉香)",
-      "oneLine": "不掺花、茉莉花香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oneLine": "不掺花、茉莉花香出自茶叶本身的凤凰单丛香型——以甜美花香与清澈余韵为特征。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -36051,7 +36051,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "單叢 (茉莉香)",
-      "oneLine": "不摻花、茉莉花香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oneLine": "不摻花、茉莉花香出自茶葉本身的鳳凰單叢香型——以甜美花香與清澈餘韻為特徵。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -36115,7 +36115,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (양매향)",
-      "oneLine": "꽃을 섞지 않아도 잎에서 양매 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oneLine": "꽃을 섞지 않아도 잎에서 양매 향이 나는 봉황단총의 향형 — 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -36131,7 +36131,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Yangmei Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type whose bayberry scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oneLine": "A Phoenix dancong aroma type whose bayberry scent comes from the leaf itself — with sweet florals and a clean finish.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -36147,7 +36147,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "单丛 (杨梅香)",
-      "oneLine": "不掺花、杨梅香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oneLine": "不掺花、杨梅香出自茶叶本身的凤凰单丛香型——以甜美花香与清澈余韵为特征。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -36163,7 +36163,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "單叢 (楊梅香)",
-      "oneLine": "不摻花、楊梅香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oneLine": "不摻花、楊梅香出自茶葉本身的鳳凰單叢香型——以甜美花香與清澈餘韻為特徵。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -36227,7 +36227,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (황차향)",
-      "oneLine": "꽃을 섞지 않아도 잎에서 황차 향이 나는 봉황단총의 향형으로, 달콤한 꽃향과 맑은 여운이 특징입니다.",
+      "oneLine": "꽃을 섞지 않아도 잎에서 황차 향이 나는 봉황단총의 향형 — 달콤한 꽃향과 맑은 여운이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -36243,7 +36243,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Huangcha Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type whose yellow tea scent comes from the leaf itself, with sweet florals and a clean finish.",
+      "oneLine": "A Phoenix dancong aroma type whose yellow tea scent comes from the leaf itself — with sweet florals and a clean finish.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -36259,7 +36259,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "单丛 (黄茶香)",
-      "oneLine": "不掺花、黄茶香出自茶叶本身的凤凰单丛香型，以甜美花香与清澈余韵为特征。",
+      "oneLine": "不掺花、黄茶香出自茶叶本身的凤凰单丛香型——以甜美花香与清澈余韵为特征。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -36275,7 +36275,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "單叢 (黃茶香)",
-      "oneLine": "不摻花、黃茶香出自茶葉本身的鳳凰單叢香型，以甜美花香與清澈餘韻為特徵。",
+      "oneLine": "不摻花、黃茶香出自茶葉本身的鳳凰單叢香型——以甜美花香與清澈餘韻為特徵。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -36345,7 +36345,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (행인향)",
-      "oneLine": "구운 행인을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 행인을 넣지 않은 찻잎 자체의 고소한 향이 특징입니다.",
+      "oneLine": "구운 행인을 닮은 향에서 이름을 얻은 봉황단총 향형 — 행인을 넣지 않은 찻잎 자체의 고소한 향이 특징입니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "8회 안팎",
@@ -36361,7 +36361,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Xingren Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type named for roasted almond, with a nutty scent from the leaf itself and no almond added.",
+      "oneLine": "A Phoenix dancong aroma type named for roasted almond — with a nutty scent from the leaf itself and no almond added.",
       "oxidation": "about 45%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 8 infusions",
@@ -36377,7 +36377,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "杏仁香单丛",
-      "oneLine": "因香似烤杏仁得名的凤凰单丛香型，不加杏仁，坚果醇香出自茶叶本身。",
+      "oneLine": "因香似烤杏仁得名的凤凰单丛香型——不加杏仁，坚果醇香出自茶叶本身。",
       "oxidation": "约45%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "8泡左右",
@@ -36393,7 +36393,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "杏仁香單叢",
-      "oneLine": "因香似烤杏仁得名的鳳凰單叢香型，不加杏仁，堅果醇香出自茶葉本身。",
+      "oneLine": "因香似烤杏仁得名的鳳凰單叢香型——不加杏仁，堅果醇香出自茶葉本身。",
       "oxidation": "約45%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "8泡左右",
@@ -36463,7 +36463,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (육계향)",
-      "oneLine": "계피를 닮은 따뜻한 향에서 이름을 얻은 봉황단총 향형으로, 계피를 넣지 않으며 무이 육계와도 다른 차입니다.",
+      "oneLine": "계피를 닮은 따뜻한 향에서 이름을 얻은 봉황단총 향형 — 계피를 넣지 않으며 무이 육계와도 다른 차입니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -36479,7 +36479,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Rougui Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type named for warm cinnamon-like spice, with no cinnamon added and unrelated to Wuyi Rougui.",
+      "oneLine": "A Phoenix dancong aroma type named for warm cinnamon-like spice — with no cinnamon added and unrelated to Wuyi Rougui.",
       "oxidation": "about 50%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -36495,7 +36495,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "肉桂香单丛",
-      "oneLine": "因香似肉桂暖香得名的凤凰单丛香型，不加桂皮，与武夷肉桂亦是两种茶。",
+      "oneLine": "因香似肉桂暖香得名的凤凰单丛香型——不加桂皮，与武夷肉桂亦是两种茶。",
       "oxidation": "约50%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -36511,7 +36511,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "肉桂香單叢",
-      "oneLine": "因香似肉桂暖香得名的鳳凰單叢香型，不加桂皮，與武夷肉桂亦是兩種茶。",
+      "oneLine": "因香似肉桂暖香得名的鳳凰單叢香型——不加桂皮，與武夷肉桂亦是兩種茶。",
       "oxidation": "約50%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -36581,7 +36581,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (계화향)",
-      "oneLine": "금목서 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 꽃을 넣지 않은 찻잎 자체의 달콤한 꽃향이 특징입니다.",
+      "oneLine": "금목서 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형 — 꽃을 넣지 않은 찻잎 자체의 달콤한 꽃향이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "8회 안팎",
@@ -36597,7 +36597,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Guihua Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type named for osmanthus blossom, its sweet floral scent coming from the leaf with no flowers added.",
+      "oneLine": "A Phoenix dancong aroma type named for osmanthus blossom — its sweet floral scent coming from the leaf with no flowers added.",
       "oxidation": "about 35%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 8 infusions",
@@ -36613,7 +36613,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "桂花香单丛",
-      "oneLine": "因香似桂花得名的凤凰单丛香型，不加花朵，甜美花香出自茶叶本身。",
+      "oneLine": "因香似桂花得名的凤凰单丛香型——不加花朵，甜美花香出自茶叶本身。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "8泡左右",
@@ -36629,7 +36629,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "桂花香單叢",
-      "oneLine": "因香似桂花得名的鳳凰單叢香型，不加花朵，甜美花香出自茶葉本身。",
+      "oneLine": "因香似桂花得名的鳳凰單叢香型——不加花朵，甜美花香出自茶葉本身。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "8泡左右",
@@ -36699,7 +36699,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (지란향)",
-      "oneLine": "지란의 향을 닮았다 하여 이름을 얻은 봉황단총 향형으로, 난초를 넣지 않은 청아한 꽃향이 특징입니다.",
+      "oneLine": "지란의 향을 닮았다 하여 이름을 얻은 봉황단총 향형 — 난초를 넣지 않은 청아한 꽃향이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "10회 안팎",
@@ -36715,7 +36715,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Zhilan Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type named for zhilan orchid fragrance, its refined floral scent coming from the leaf with no orchid added.",
+      "oneLine": "A Phoenix dancong aroma type named for zhilan orchid fragrance — its refined floral scent coming from the leaf with no orchid added.",
       "oxidation": "about 40%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
@@ -36731,7 +36731,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "芝兰香单丛",
-      "oneLine": "因香似芝兰得名的凤凰单丛香型，不掺兰花，清雅花香出自茶叶本身。",
+      "oneLine": "因香似芝兰得名的凤凰单丛香型——不掺兰花，清雅花香出自茶叶本身。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "10泡左右",
@@ -36747,7 +36747,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "芝蘭香單叢",
-      "oneLine": "因香似芝蘭得名的鳳凰單叢香型，不摻蘭花，清雅花香出自茶葉本身。",
+      "oneLine": "因香似芝蘭得名的鳳凰單叢香型——不摻蘭花，清雅花香出自茶葉本身。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "10泡左右",
@@ -36817,7 +36817,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (야래향)",
-      "oneLine": "밤에 향이 짙어지는 야래향 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형으로, 꽃을 넣지 않은 짙은 달콤함이 특징입니다.",
+      "oneLine": "밤에 향이 짙어지는 야래향 꽃을 닮은 향에서 이름을 얻은 봉황단총 향형 — 꽃을 넣지 않은 짙은 달콤함이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -36833,7 +36833,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Yelai Xiang Dancong",
-      "oneLine": "A Phoenix dancong aroma type named for the night-blooming yelai flower, its dense sweetness coming from the leaf with no flowers added.",
+      "oneLine": "A Phoenix dancong aroma type named for the night-blooming yelai flower — its dense sweetness coming from the leaf with no flowers added.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -36849,7 +36849,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "夜来香单丛",
-      "oneLine": "因甜香似入夜转浓的夜来香得名的凤凰单丛香型，不掺花朵，浓郁甜香出自茶叶本身。",
+      "oneLine": "因甜香似入夜转浓的夜来香得名的凤凰单丛香型——不掺花朵，浓郁甜香出自茶叶本身。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -36865,7 +36865,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "夜來香單叢",
-      "oneLine": "因甜香似入夜轉濃的夜來香得名的鳳凰單叢香型，不摻花朵，濃郁甜香出自茶葉本身。",
+      "oneLine": "因甜香似入夜轉濃的夜來香得名的鳳凰單叢香型——不摻花朵，濃郁甜香出自茶葉本身。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -36935,7 +36935,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (통천향)",
-      "oneLine": "생강꽃 향형으로 분류되는 봉황단총으로, 재료가 아닌 향의 비유에서 이름이 왔으며 높게 솟는 꽃향과 맑은 단맛이 특징입니다.",
+      "oneLine": "생강꽃 향형으로 분류되는 봉황단총 — 재료가 아닌 향의 비유에서 이름이 왔으며 높게 솟는 꽃향과 맑은 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "10회 안팎",
@@ -36951,7 +36951,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Tongtian Xiang Dancong",
-      "oneLine": "A Phoenix dancong of the ginger-flower aroma type, named by metaphor rather than by any added ingredient, with a high-rising floral scent and clear sweetness.",
+      "oneLine": "A Phoenix dancong of the ginger-flower aroma type — named by metaphor rather than by any added ingredient, with a high-rising floral scent and clear sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
@@ -36967,7 +36967,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "通天香单丛",
-      "oneLine": "归入姜花香型的凤凰单丛，名字来自香气比喻而非添加材料，以高扬花香与清澈甘甜为特点。",
+      "oneLine": "归入姜花香型的凤凰单丛——名字来自香气比喻而非添加材料，以高扬花香与清澈甘甜为特点。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "10泡左右",
@@ -36983,7 +36983,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "通天香單叢",
-      "oneLine": "歸入薑花香型的鳳凰單叢，名字來自香氣比喻而非添加材料，以高揚花香與清澈甘甜為特點。",
+      "oneLine": "歸入薑花香型的鳳凰單叢——名字來自香氣比喻而非添加材料，以高揚花香與清澈甘甜為特點。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "10泡左右",
@@ -37053,7 +37053,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "단총 (유화향)",
-      "oneLine": "유자꽃을 닮은 향에서 이름이 온 봉황단총으로, 꽃을 넣은 차가 아니며 밝은 감귤꽃 향과 또렷한 단맛이 특징입니다.",
+      "oneLine": "유자꽃을 닮은 향에서 이름이 온 봉황단총 — 꽃을 넣은 차가 아니며 밝은 감귤꽃 향과 또렷한 단맛이 특징입니다.",
       "oxidation": "약 35%",
       "ratioNote": "개완 120ml에 5g",
       "rounds": "8회 안팎",
@@ -37069,7 +37069,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Youhua Xiang Dancong",
-      "oneLine": "A Phoenix dancong named for a pomelo-blossom-like scent, with no flower added, marked by bright citrus-blossom aroma and distinct sweetness.",
+      "oneLine": "A Phoenix dancong named for a pomelo-blossom-like scent — with no flower added, marked by bright citrus-blossom aroma and distinct sweetness.",
       "oxidation": "about 35%",
       "ratioNote": "5 g in a 120 ml gaiwan",
       "rounds": "around 8 infusions",
@@ -37085,7 +37085,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "柚花香单丛",
-      "oneLine": "因香似柚花得名的凤凰单丛，并未加入花朵，以明亮的柑橘花香与分明甘甜为特点。",
+      "oneLine": "因香似柚花得名的凤凰单丛，并未加入花朵——以明亮的柑橘花香与分明甘甜为特点。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
       "rounds": "8泡左右",
@@ -37101,7 +37101,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "柚花香單叢",
-      "oneLine": "因香似柚花得名的鳳凰單叢，並未加入花朵，以明亮的柑橘花香與分明甘甜為特點。",
+      "oneLine": "因香似柚花得名的鳳凰單叢，並未加入花朵——以明亮的柑橘花香與分明甘甜為特點。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
       "rounds": "8泡左右",
@@ -37171,7 +37171,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "송종 단총",
-      "oneLine": "오동 고지의 노수 모수 계통으로 황지향에 속하는 단총이며, 깊은 꽃향과 강한 회감, 내포성이 평가 기준입니다.",
+      "oneLine": "오동 고지의 노수 모수 계통으로 황지향에 속하는 단총 — 깊은 꽃향과 강한 회감, 내포성이 평가 기준입니다.",
       "oxidation": "약 45%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "10회 안팎",
@@ -37187,7 +37187,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Song Zhong Dancong",
-      "oneLine": "An old mother-bush lineage from the Wudong heights, of the gardenia-like Huangzhi type, judged by deep floral aroma, strong returning sweetness and endurance.",
+      "oneLine": "An old mother-bush lineage from the Wudong heights — of the gardenia-like Huangzhi type, judged by deep floral aroma, strong returning sweetness and endurance.",
       "oxidation": "about 45%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
@@ -37203,7 +37203,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "宋种单丛",
-      "oneLine": "乌岽高地的老母树品系，属黄枝香型，以深沉花香、强劲回甘与耐泡性为评价依据。",
+      "oneLine": "乌岽高地的老母树品系，属黄枝香型——以深沉花香、强劲回甘与耐泡性为评价依据。",
       "oxidation": "约45%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "10泡左右",
@@ -37219,7 +37219,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "宋種單叢",
-      "oneLine": "烏崬高地的老母樹品系，屬黃枝香型，以深沉花香、強勁回甘與耐泡性為評價依據。",
+      "oneLine": "烏崬高地的老母樹品系，屬黃枝香型——以深沉花香、強勁回甘與耐泡性為評價依據。",
       "oxidation": "約45%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "10泡左右",
@@ -37288,7 +37288,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "팔선 단총",
-      "oneLine": "난초를 닮은 지란향 계통의 봉황단총으로, 여덟 그루의 꺾꽂이에서 이름이 왔으며 맑고 높은 향과 고른 단맛이 특징입니다.",
+      "oneLine": "난초를 닮은 지란향 계통의 봉황단총 — 여덟 그루의 꺾꽂이에서 이름이 왔으며 맑고 높은 향과 고른 단맛이 특징입니다.",
       "oxidation": "약 40%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "9회 안팎",
@@ -37304,7 +37304,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Baxian Dancong",
-      "oneLine": "A Phoenix dancong of the orchid-like Zhilan type, named from eight surviving cuttings, with a clear high aroma and even sweetness.",
+      "oneLine": "A Phoenix dancong of the orchid-like Zhilan type — named from eight surviving cuttings, with a clear high aroma and even sweetness.",
       "oxidation": "about 40%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 9 infusions",
@@ -37320,7 +37320,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "八仙单丛",
-      "oneLine": "属似兰花的芝兰香型凤凰单丛，名字源于扦插成活的八株茶树，以清高香气与均匀甘甜为特点。",
+      "oneLine": "属似兰花的芝兰香型凤凰单丛——名字源于扦插成活的八株茶树，以清高香气与均匀甘甜为特点。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "9泡左右",
@@ -37336,7 +37336,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "八仙單叢",
-      "oneLine": "屬似蘭花的芝蘭香型鳳凰單叢，名字源於扦插成活的八株茶樹，以清高香氣與均勻甘甜為特點。",
+      "oneLine": "屬似蘭花的芝蘭香型鳳凰單叢——名字源於扦插成活的八株茶樹，以清高香氣與均勻甘甜為特點。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "9泡左右",
@@ -37405,7 +37405,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "대오엽 단총",
-      "oneLine": "잎이 크고 짙은 데서 이름이 온 행인향 계통의 봉황단총으로, 진한 향과 몸통, 쓴맛 뒤의 회감이 특징입니다.",
+      "oneLine": "잎이 크고 짙은 데서 이름이 온 행인향 계통의 봉황단총 — 진한 향과 몸통, 쓴맛 뒤의 회감이 특징입니다.",
       "oxidation": "약 50%",
       "ratioNote": "개완 120ml에 6g",
       "rounds": "10회 안팎",
@@ -37421,7 +37421,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Da Wu Ye Dancong",
-      "oneLine": "A Phoenix dancong of the almond-like Xingren type, named for its large dark leaves, with rich aroma and body and sweetness returning after bitterness.",
+      "oneLine": "A Phoenix dancong of the almond-like Xingren type — named for its large dark leaves, with rich aroma and body and sweetness returning after bitterness.",
       "oxidation": "about 50%",
       "ratioNote": "6 g in a 120 ml gaiwan",
       "rounds": "around 10 infusions",
@@ -37437,7 +37437,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "大乌叶单丛",
-      "oneLine": "因叶片大而色深得名的杏仁香型凤凰单丛，以浓郁香气、饱满汤体与苦后回甘为特点。",
+      "oneLine": "因叶片大而色深得名的杏仁香型凤凰单丛——以浓郁香气、饱满汤体与苦后回甘为特点。",
       "oxidation": "约50%",
       "ratioNote": "120毫升盖碗配6克",
       "rounds": "10泡左右",
@@ -37453,7 +37453,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "大烏葉單叢",
-      "oneLine": "因葉片大而色深得名的杏仁香型鳳凰單叢，以濃郁香氣、飽滿湯體與苦後回甘為特點。",
+      "oneLine": "因葉片大而色深得名的杏仁香型鳳凰單叢——以濃郁香氣、飽滿湯體與苦後回甘為特點。",
       "oxidation": "約50%",
       "ratioNote": "120毫升蓋碗配6克",
       "rounds": "10泡左右",
@@ -37522,7 +37522,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "아쌈 우롱",
-      "oneLine": "아쌈 대엽종을 중간 산화에서 멈춘 우롱으로, 몰트와 꿀의 단맛 위에 꽃향이 겹치고 바디가 두텁습니다.",
+      "oneLine": "아쌈 대엽종을 중간 산화에서 멈춘 우롱 — 몰트와 꿀의 단맛 위에 꽃향이 겹치고 바디가 두텁습니다.",
       "oxidation": "약 40%",
       "ratioNote": "150ml에 5g",
       "rounds": "5회",
@@ -37554,7 +37554,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "阿萨姆乌龙",
-      "oneLine": "以阿萨姆大叶种停在部分氧化制成的乌龙，麦芽与蜂蜜的甜味之上叠着花香，汤体厚重。",
+      "oneLine": "以阿萨姆大叶种停在部分氧化制成的乌龙——麦芽与蜂蜜的甜味之上叠着花香，汤体厚重。",
       "oxidation": "约40%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
@@ -37570,7 +37570,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "阿薩姆烏龍",
-      "oneLine": "以阿薩姆大葉種停在部分氧化製成的烏龍，麥芽與蜂蜜的甜味之上疊著花香，湯體厚重。",
+      "oneLine": "以阿薩姆大葉種停在部分氧化製成的烏龍——麥芽與蜂蜜的甜味之上疊著花香，湯體厚重。",
       "oxidation": "約40%",
       "ratioNote": "150毫升配5公克",
       "rounds": "5泡",
@@ -37638,7 +37638,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "실론 우롱",
-      "oneLine": "스리랑카 고산 잎을 중간 산화에서 멈춘 우롱으로, 감귤·꽃의 맑은 향과 가벼운 꿀맛이 겹칩니다.",
+      "oneLine": "스리랑카 고산 잎을 중간 산화에서 멈춘 우롱 — 감귤·꽃의 맑은 향과 가벼운 꿀맛이 겹칩니다.",
       "oxidation": "약 30%",
       "ratioNote": "150ml에 5g",
       "rounds": "5회",
@@ -37670,7 +37670,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "锡兰乌龙",
-      "oneLine": "以斯里兰卡高山叶停在部分氧化制成的乌龙，柑橘与花朵的清澈香气叠着淡淡蜂蜜甜。",
+      "oneLine": "以斯里兰卡高山叶停在部分氧化制成的乌龙——柑橘与花朵的清澈香气叠着淡淡蜂蜜甜。",
       "oxidation": "约30%",
       "ratioNote": "150毫升配5克",
       "rounds": "5泡",
@@ -37686,7 +37686,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "錫蘭烏龍",
-      "oneLine": "以斯里蘭卡高山葉停在部分氧化製成的烏龍，柑橘與花朵的清澈香氣疊著淡淡蜂蜜甜。",
+      "oneLine": "以斯里蘭卡高山葉停在部分氧化製成的烏龍——柑橘與花朵的清澈香氣疊著淡淡蜂蜜甜。",
       "oxidation": "約30%",
       "ratioNote": "150毫升配5公克",
       "rounds": "5泡",
@@ -37756,7 +37756,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "천홍",
-      "oneLine": "사천 의빈의 공부홍차로, 귤당향과 꽃향 뒤에 회감의 단맛이 이어집니다.",
+      "oneLine": "사천 의빈의 공부홍차 — 귤당향과 꽃향 뒤에 회감의 단맛이 이어집니다.",
       "oxidation": "90%",
       "ratioNote": "150ml에 3g",
       "rounds": "1~2회",
@@ -37772,7 +37772,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Chuanhong",
-      "oneLine": "Sichuan gongfu black tea from Yibin: orange-caramel and floral aroma, then returning sweetness.",
+      "oneLine": "Sichuan gongfu black tea from Yibin — orange-caramel and floral aroma, then returning sweetness.",
       "oxidation": "90%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "1–2 infusions",
@@ -37788,7 +37788,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "川红",
-      "oneLine": "四川宜宾工夫红茶，橘糖香与花香之后回甘延续。",
+      "oneLine": "四川宜宾工夫红茶——橘糖香与花香之后回甘延续。",
       "oxidation": "90%",
       "ratioNote": "150毫升配3克",
       "rounds": "1~2泡",
@@ -37804,7 +37804,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "川紅",
-      "oneLine": "四川宜賓工夫紅茶，橘糖香與花香之後回甘延續。",
+      "oneLine": "四川宜賓工夫紅茶——橘糖香與花香之後回甘延續。",
       "oxidation": "90%",
       "ratioNote": "150毫升配3公克",
       "rounds": "1~2泡",
@@ -37872,7 +37872,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "구곡홍매",
-      "oneLine": "용정 계통 잎을 홍차로 만든 항주의 홍차로, 매화와 꿀, 말린 과일의 단향이 중심입니다.",
+      "oneLine": "용정 계통 잎을 홍차로 만든 항주의 홍차 — 매화와 꿀, 말린 과일의 단향이 중심입니다.",
       "oxidation": "약 85%",
       "ratioNote": "150ml에 3g",
       "rounds": "1~2회",
@@ -37888,7 +37888,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Jiuqu Hongmei",
-      "oneLine": "Hangzhou black tea from Longjing-family leaf: plum blossom, honey and dried-fruit sweetness.",
+      "oneLine": "Hangzhou black tea from Longjing-family leaf — plum blossom, honey and dried-fruit sweetness.",
       "oxidation": "About 85%",
       "ratioNote": "3 g to 150 ml",
       "rounds": "1–2 infusions",
@@ -37904,7 +37904,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "九曲红梅",
-      "oneLine": "以龙井同源叶制成的杭州红茶，梅花、蜜与干果甜香为中心。",
+      "oneLine": "以龙井同源叶制成的杭州红茶——梅花、蜜与干果甜香为中心。",
       "oxidation": "约85%",
       "ratioNote": "150毫升配3克",
       "rounds": "1~2泡",
@@ -37920,7 +37920,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "九曲紅梅",
-      "oneLine": "以龍井同源葉製成的杭州紅茶，梅花、蜜與乾果甜香為中心。",
+      "oneLine": "以龍井同源葉製成的杭州紅茶——梅花、蜜與乾果甜香為中心。",
       "oxidation": "約85%",
       "ratioNote": "150毫升配3公克",
       "rounds": "1~2泡",
@@ -37988,7 +37988,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "미전차",
-      "oneLine": "홍차 조각과 가루를 쪄 벽돌로 굳힌 호북 긴압 홍차로, 진한 수색과 구수함이 특징입니다.",
+      "oneLine": "홍차 조각과 가루를 쪄 벽돌로 굳힌 호북 긴압 홍차 — 진한 수색과 구수함이 특징입니다.",
       "oxidation": "95%",
       "ratioNote": "300ml에 5g (덩어리를 부숴서)",
       "rounds": "1~2회",
@@ -38004,7 +38004,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Mizhuan",
-      "oneLine": "Hubei compressed black tea: black-tea pieces and dust steamed into a brick, deep in liquor and savoury.",
+      "oneLine": "Hubei compressed black tea — black-tea pieces and dust steamed into a brick, deep in liquor and savoury.",
       "oxidation": "95%",
       "ratioNote": "5 g (broken from the brick) to 300 ml",
       "rounds": "1–2 infusions",
@@ -38020,7 +38020,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "米砖茶",
-      "oneLine": "红茶片末蒸压成砖的湖北紧压红茶，汤色深、滋味醇厚。",
+      "oneLine": "红茶片末蒸压成砖的湖北紧压红茶——汤色深、滋味醇厚。",
       "oxidation": "95%",
       "ratioNote": "300毫升配5克（从砖上掰下）",
       "rounds": "1~2泡",
@@ -38036,7 +38036,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "米磚茶",
-      "oneLine": "紅茶片末蒸壓成磚的湖北緊壓紅茶，湯色深、滋味醇厚。",
+      "oneLine": "紅茶片末蒸壓成磚的湖北緊壓紅茶——湯色深、滋味醇厚。",
       "oxidation": "95%",
       "ratioNote": "300毫升配5公克（從磚上掰下）",
       "rounds": "1~2泡",
@@ -38106,7 +38106,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "홍운",
-      "oneLine": "대차21호 홍운 품종으로 만든 일월담 홍차로, 감귤꽃·유자꽃 향과 새콤달콤한 과일 맛이 중심입니다.",
+      "oneLine": "대차21호 홍운 품종으로 만든 일월담 홍차 — 감귤꽃·유자꽃 향과 새콤달콤한 과일 맛이 중심입니다.",
       "oxidation": "95%",
       "ratioNote": "200ml에 5g",
       "rounds": "1~2회",
@@ -38122,7 +38122,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Hong Yun",
-      "oneLine": "Sun Moon Lake black tea from the Hong Yun cultivar (TTES No. 21), centred on citrus and pomelo blossom with a sweet-sour fruit palate.",
+      "oneLine": "Sun Moon Lake black tea from the Hong Yun cultivar (TTES No. 21) — centred on citrus and pomelo blossom with a sweet-sour fruit palate.",
       "oxidation": "95%",
       "ratioNote": "5 g to 200 ml",
       "rounds": "1–2 infusions",
@@ -38138,7 +38138,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "红韵",
-      "oneLine": "以台茶21号红韵品种制成的日月潭红茶，以柑橘花、柚花香与酸甜果感为中心。",
+      "oneLine": "以台茶21号红韵品种制成的日月潭红茶——以柑橘花、柚花香与酸甜果感为中心。",
       "oxidation": "95%",
       "ratioNote": "200毫升配5克",
       "rounds": "1~2泡",
@@ -38154,7 +38154,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紅韻",
-      "oneLine": "以台茶21號紅韻品種製成的日月潭紅茶，以柑橘花、柚花香與酸甜果感為中心。",
+      "oneLine": "以台茶21號紅韻品種製成的日月潭紅茶——以柑橘花、柚花香與酸甜果感為中心。",
       "oxidation": "95%",
       "ratioNote": "200毫升配5公克",
       "rounds": "1~2泡",
@@ -38225,7 +38225,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "자아 산차",
-      "oneLine": "대만 자생 산차의 자줏빛 싹으로 만든 홍차로, 야생 꿀과 허브, 말린 과일의 단맛과 긴 여운이 특징입니다.",
+      "oneLine": "대만 자생 산차의 자줏빛 싹으로 만든 홍차 — 야생 꿀과 허브, 말린 과일의 단맛과 긴 여운이 특징입니다.",
       "oxidation": "약 90%",
       "ratioNote": "200ml에 3g",
       "rounds": "3회",
@@ -38241,7 +38241,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Ziya Shancha",
-      "oneLine": "Black tea from the purple buds of Taiwan's native mountain tea, with wild honey, herbs, dried fruit and a long finish.",
+      "oneLine": "Black tea from the purple buds of Taiwan's native mountain tea — with wild honey, herbs, dried fruit and a long finish.",
       "oxidation": "About 90%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "3 infusions",
@@ -38257,7 +38257,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "紫芽山茶",
-      "oneLine": "以台湾原生山茶紫芽制成的红茶，具有野蜜、草本、干果甜感与长余韵。",
+      "oneLine": "以台湾原生山茶紫芽制成的红茶——具有野蜜、草本、干果甜感与长余韵。",
       "oxidation": "约90%",
       "ratioNote": "200毫升配3克",
       "rounds": "3泡",
@@ -38273,7 +38273,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紫芽山茶",
-      "oneLine": "以臺灣原生山茶紫芽製成的紅茶，具有野蜜、草本、乾果甜感與長餘韻。",
+      "oneLine": "以臺灣原生山茶紫芽製成的紅茶——具有野蜜、草本、乾果甜感與長餘韻。",
       "oxidation": "約90%",
       "ratioNote": "200毫升配3公克",
       "rounds": "3泡",
@@ -38303,7 +38303,7 @@ window.TEAFaiData = (function () {
       "keep": "Floral aroma is weak against oxygen and moisture, so keep sealed in a cool, odour-free place and drink before the scent spoils after opening.",
       "keywords": "jasmine dragon pearls oolong Taiwan scented",
       "name": "Jasmine Dragon Pearls Oolong",
-      "oneLine": "Lightly oxidised Taiwan oolong rolled into pearls and scented with fresh jasmine flowers.",
+      "oneLine": "Lightly oxidised Taiwan oolong — rolled into pearls and scented with fresh jasmine flowers.",
       "origin": "A branch using Taiwan oolong base, not fixed to one district or cultivar. Unlike common green-tea pearls, its body and finish are the point.",
       "oxidation": "About 20%",
       "pairing": "It pairs well with dim sum, light desserts and fresh fruit. The clear jasmine floral and gentle sweetness bring out the dim sum's delicacy, and its impression is as light as its pale cream liquor. The scent is delicate, so avoid heavy food, which overwhelms it.",
@@ -38325,7 +38325,7 @@ window.TEAFaiData = (function () {
       "keep": "구매 요령: 원재료와 배합 표기를 확인하고, 제조일이 가깝고 향이 자연스럽게 어우러진 제품을 고르세요. 향만 강한 제품보다 베이스 차의 맛이 살아 있는 쪽이 좋습니다. 보관 방법: 꽃향은 산소와 습기에 약하므로 밀봉해 서늘하고 냄새 없는 곳에 두세요. 개봉 후에는 향이 상하기 전에 드시는 편이 좋습니다.",
       "keywords": "자스민 용주 우롱 말리 대만 구슬차",
       "name": "자스민 용주",
-      "oneLine": "대만의 가볍게 산화시킨 우롱을 구슬로 말아 자스민 생꽃으로 향을 입힌 차입니다.",
+      "oneLine": "대만 우롱을 구슬로 말아 자스민 생꽃으로 향을 입힌 차 — 가볍게 산화시킨 잎이 바탕입니다.",
       "origin": "대만 우롱 소차를 쓰는 갈래로, 특정 산지·품종으로 고정되지 않습니다. 흔한 녹차 용주와 달리 소차의 몸통과 여운이 특징입니다.",
       "oxidation": "약 20%",
       "pairing": "딤섬과 가벼운 디저트, 신선한 과일과 잘 어울립니다. 맑은 자스민 꽃향과 부드러운 단맛이 딤섬의 담백한 맛을 살려 주고, 옅은 크림빛 수색처럼 인상도 가볍습니다. 향이 섬세해 진한 음식과는 부딪히니 피하세요.",
@@ -38380,7 +38380,7 @@ window.TEAFaiData = (function () {
       "keep": "花香怕氧气与潮气，应密封存于阴凉无异味处，开封后在香气变质前饮用。",
       "keywords": "茉莉龙珠 乌龙 台湾 窨花",
       "name": "茉莉龙珠乌龙",
-      "oneLine": "台湾轻发酵乌龙揉成龙珠，以鲜茉莉花窨香的茶。",
+      "oneLine": "台湾轻发酵乌龙揉成龙珠——以鲜茉莉花窨香的茶。",
       "origin": "使用台湾乌龙茶坯的分支，不固定于单一产地或品种。与常见的绿茶龙珠不同，其茶体与余韵是特点。",
       "oxidation": "约20%",
       "pairing": "与点心、清淡甜点和新鲜水果都很搭配。清澈的茉莉花香与温和甘甜衬托点心的精致，印象如其淡奶油色茶汤般轻盈。香气细腻，因此避免厚重食物，会压倒它。",
@@ -38396,7 +38396,7 @@ window.TEAFaiData = (function () {
       "keep": "花香怕氧氣與潮氣，應密封存於陰涼無異味處，開封後在香氣變質前飲用。",
       "keywords": "茉莉龍珠 烏龍 臺灣 窨花",
       "name": "茉莉龍珠烏龍",
-      "oneLine": "臺灣輕發酵烏龍揉成龍珠，以鮮茉莉花窨香的茶。",
+      "oneLine": "臺灣輕發酵烏龍揉成龍珠——以鮮茉莉花窨香的茶。",
       "origin": "使用臺灣烏龍茶坯的分支，不固定於單一產地或品種。與常見的綠茶龍珠不同，其茶體與餘韻是特點。",
       "oxidation": "約20%",
       "pairing": "很適合搭配點心、清淡甜點和新鮮水果。清澈的茉莉花香與溫和甜味能帶出點心的細緻,印象如同它淡奶油色的茶湯一樣輕盈。香氣細緻,因此請避免厚重的食物,以免壓過它。",
@@ -38458,7 +38458,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "감초",
-      "oneLine": "감초 뿌리와 뿌리줄기를 달여 설탕 없이도 단맛이 또렷한 카페인 없는 음료로, 자연 단맛과 은은한 흙 향이 부드럽게 남습니다.",
+      "oneLine": "감초 뿌리와 뿌리줄기를 달여 설탕 없이도 단맛이 또렷한 카페인 없는 음료 — 자연 단맛과 은은한 흙 향이 부드럽게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
       "rounds": "1회 (달임)",
@@ -38474,7 +38474,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Licorice Root Tea",
-      "oneLine": "Licorice root and rhizome simmered into a caffeine-free drink whose sweetness is clear without sugar, with natural sweetness and a faint earthy note.",
+      "oneLine": "Licorice root and rhizome simmered into a caffeine-free drink whose sweetness is clear without sugar — with natural sweetness and a faint earthy note.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 300 ml",
       "rounds": "1 decoction",
@@ -38490,7 +38490,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "甘草茶",
-      "oneLine": "以甘草根与根茎煎煮的无咖啡因饮品，无糖亦甜味鲜明，有自然甜味与淡淡土香，收尾柔和。",
+      "oneLine": "以甘草根与根茎煎煮的无咖啡因饮品——无糖亦甜味鲜明，有自然甜味与淡淡土香，收尾柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
@@ -38506,7 +38506,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "甘草茶",
-      "oneLine": "以甘草根與根莖煎煮的無咖啡因飲品，無糖亦甜味鮮明，有自然甜味與淡淡土香，收尾柔和。",
+      "oneLine": "以甘草根與根莖煎煮的無咖啡因飲品——無糖亦甜味鮮明，有自然甜味與淡淡土香，收尾柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
@@ -38574,7 +38574,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "더덕",
-      "oneLine": "산에서 나는 뿌리나물 더덕을 말려 달인 카페인 없는 음료로, 도라지를 닮은 쌉쌀한 향에 구수한 단맛과 따뜻한 바디가 겹칩니다.",
+      "oneLine": "산에서 나는 뿌리나물 더덕을 말려 달인 카페인 없는 음료 — 도라지를 닮은 쌉쌀한 향에 구수한 단맛과 따뜻한 바디가 겹칩니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
       "rounds": "1회 (달임)",
@@ -38590,7 +38590,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Deodeok Root Tea",
-      "oneLine": "Deodeok, a mountain root vegetable, dried and simmered caffeine-free, with bellflower-like bitter fragrance, savoury sweetness and a warm body.",
+      "oneLine": "Deodeok, a mountain root vegetable, dried and simmered caffeine-free — with bellflower-like bitter fragrance, savoury sweetness and a warm body.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 300 ml",
       "rounds": "1 decoction",
@@ -38606,7 +38606,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "沙参茶",
-      "oneLine": "以山野根菜沙参（更德）晾干煎煮的无咖啡因饮品，有桔梗般的苦香、醇和甜味与温暖醇厚度。",
+      "oneLine": "以山野根菜沙参（更德）晾干煎煮的无咖啡因饮品——有桔梗般的苦香、醇和甜味与温暖醇厚度。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
@@ -38622,7 +38622,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "沙參茶",
-      "oneLine": "以山野根菜沙參（更德）晾乾煎煮的無咖啡因飲品，有桔梗般的苦香、醇和甜味與溫暖醇厚度。",
+      "oneLine": "以山野根菜沙參（更德）晾乾煎煮的無咖啡因飲品——有桔梗般的苦香、醇和甜味與溫暖醇厚度。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1煎",
@@ -38689,7 +38689,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "돼지감자",
-      "oneLine": "돼지감자를 얇게 썰어 말리고 덖어 우린 카페인 없는 뿌리 음료로, 구수한 덖은 향과 옅은 단맛이 깔끔하게 남습니다.",
+      "oneLine": "돼지감자를 얇게 썰어 말리고 덖어 우린 카페인 없는 뿌리 음료 — 구수한 덖은 향과 옅은 단맛이 깔끔하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -38705,7 +38705,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Jerusalem Artichoke Tea",
-      "oneLine": "Jerusalem artichoke sliced thin, dried and roasted, brewed caffeine-free with savoury roasted aroma, mild sweetness and a clean finish.",
+      "oneLine": "Jerusalem artichoke sliced thin, dried and roasted — brewed caffeine-free with savoury roasted aroma, mild sweetness and a clean finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -38721,7 +38721,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "菊芋茶",
-      "oneLine": "以菊芋切薄片晾干炒制冲泡的无咖啡因根茎饮品，有醇和炒香、清淡甜味与干净收尾。",
+      "oneLine": "以菊芋切薄片晾干炒制冲泡的无咖啡因根茎饮品——有醇和炒香、清淡甜味与干净收尾。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -38737,7 +38737,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "菊芋茶",
-      "oneLine": "以菊芋切薄片晾乾炒制沖泡的無咖啡因根莖飲品，有醇和炒香、清淡甜味與乾淨收尾。",
+      "oneLine": "以菊芋切薄片晾乾炒制沖泡的無咖啡因根莖飲品——有醇和炒香、清淡甜味與乾淨收尾。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
@@ -38802,7 +38802,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "두충",
-      "oneLine": "두충나무 껍질을 잘게 잘라 달인 카페인 없는 약차로, 쌉싸름하고 묵직한 맛과 은은한 나무 향이 특징입니다.",
+      "oneLine": "두충나무 껍질을 잘게 잘라 달인 카페인 없는 약차 — 쌉싸름하고 묵직한 맛과 은은한 나무 향이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 5g",
       "rounds": "1회",
@@ -38818,7 +38818,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Eucommia Bark Tea",
-      "oneLine": "Eucommia bark cut small and simmered as a caffeine-free medicinal tea, with bitter, weighty taste and a faint woody aroma.",
+      "oneLine": "Eucommia bark cut small and simmered as a caffeine-free medicinal tea — with bitter, weighty taste and a faint woody aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 300 ml",
       "rounds": "1 infusion",
@@ -38834,7 +38834,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "杜仲茶",
-      "oneLine": "以杜仲树皮切碎煎煮的无咖啡因药茶，苦味醇厚，带淡淡木香。",
+      "oneLine": "以杜仲树皮切碎煎煮的无咖啡因药茶——苦味醇厚，带淡淡木香。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配5克",
       "rounds": "1泡",
@@ -38850,7 +38850,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "杜仲茶",
-      "oneLine": "以杜仲樹皮切碎煎煮的無咖啡因藥茶，苦味醇厚，帶淡淡木香。",
+      "oneLine": "以杜仲樹皮切碎煎煮的無咖啡因藥茶——苦味醇厚，帶淡淡木香。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配5公克",
       "rounds": "1泡",
@@ -38916,7 +38916,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "매실",
-      "oneLine": "초여름 청매를 설탕에 재어 만든 매실청을 물에 타는 카페인 없는 음료로, 새콤한 첫맛이 달콤한 끝맛으로 이어집니다.",
+      "oneLine": "초여름 청매를 설탕에 재어 만든 매실청을 물에 타는 카페인 없는 음료 — 새콤한 첫맛이 달콤한 끝맛으로 이어집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 20g",
       "rounds": "1회",
@@ -38932,7 +38932,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Green Plum Tea",
-      "oneLine": "Maesil-cheong, green plums preserved in sugar in early summer, dissolved in water as a caffeine-free drink where tartness leads into sweetness.",
+      "oneLine": "Maesil-cheong, green plums preserved in sugar in early summer — dissolved in water as a caffeine-free drink where tartness leads into sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "20 g cheong to 200 ml",
       "rounds": "1 infusion",
@@ -38948,7 +38948,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "青梅茶",
-      "oneLine": "以初夏青梅以糖腌制的梅子酱冲水而成的无咖啡因饮品，酸味在前，甜味收尾。",
+      "oneLine": "以初夏青梅以糖腌制的梅子酱冲水而成的无咖啡因饮品——酸味在前，甜味收尾。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配青20克",
       "rounds": "1泡",
@@ -38964,7 +38964,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "青梅茶",
-      "oneLine": "以初夏青梅以糖醃制的梅子醬沖水而成的無咖啡因飲品，酸味在前，甜味收尾。",
+      "oneLine": "以初夏青梅以糖醃制的梅子醬沖水而成的無咖啡因飲品——酸味在前，甜味收尾。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配青20公克",
       "rounds": "1泡",
@@ -39031,7 +39031,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "여주",
-      "oneLine": "여주 열매를 얇게 썰어 말려 우린 카페인 없는 음료로, 또렷한 쓴맛 뒤에 구수함이 남고 덖으면 쓴맛이 부드러워집니다.",
+      "oneLine": "여주 열매를 얇게 썰어 말려 우린 카페인 없는 음료 — 또렷한 쓴맛 뒤에 구수함이 남고 덖으면 쓴맛이 부드러워집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -39047,7 +39047,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Bitter Melon Tea",
-      "oneLine": "Bitter melon fruit sliced thin and dried, brewed caffeine-free with clear bitterness and a savoury finish; roasting softens the bitterness.",
+      "oneLine": "Bitter melon fruit sliced thin and dried, brewed caffeine-free with clear bitterness and a savoury finish — roasting softens the bitterness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -39063,7 +39063,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "苦瓜茶",
-      "oneLine": "以苦瓜果实切薄片晾干冲泡的无咖啡因饮品，苦味鲜明，收尾醇和，炒制后苦味更柔和。",
+      "oneLine": "以苦瓜果实切薄片晾干冲泡的无咖啡因饮品——苦味鲜明，收尾醇和，炒制后苦味更柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -39079,7 +39079,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "苦瓜茶",
-      "oneLine": "以苦瓜果實切薄片晾乾沖泡的無咖啡因飲品，苦味鮮明，收尾醇和，炒制後苦味更柔和。",
+      "oneLine": "以苦瓜果實切薄片晾乾沖泡的無咖啡因飲品——苦味鮮明，收尾醇和，炒制後苦味更柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -39146,7 +39146,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "영지",
-      "oneLine": "영지버섯을 얇게 썰어 말려 달인 카페인 없는 음료로, 진한 갈색 수색에 강한 쓴맛과 나무·흙 내음이 남습니다.",
+      "oneLine": "영지버섯을 얇게 썰어 말려 달인 카페인 없는 음료 — 진한 갈색 수색에 강한 쓴맛과 나무·흙 내음이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 10g",
       "rounds": "2회",
@@ -39162,7 +39162,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Reishi Mushroom Tea",
-      "oneLine": "Reishi mushroom sliced thin, dried and simmered caffeine-free, with deep brown liquor, strong bitterness and woody, earthy notes.",
+      "oneLine": "Reishi mushroom sliced thin, dried and simmered caffeine-free — with deep brown liquor, strong bitterness and woody, earthy notes.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "10 g to 500 ml",
       "rounds": "2 decoctions",
@@ -39178,7 +39178,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "灵芝茶",
-      "oneLine": "以灵芝切薄片晾干煎煮的无咖啡因饮品，汤色深褐，苦味强，带木香与土香。",
+      "oneLine": "以灵芝切薄片晾干煎煮的无咖啡因饮品——汤色深褐，苦味强，带木香与土香。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "500毫升配10克",
       "rounds": "2煎",
@@ -39194,7 +39194,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "靈芝茶",
-      "oneLine": "以靈芝切薄片晾乾煎煮的無咖啡因飲品，湯色深褐，苦味強，帶木香與土香。",
+      "oneLine": "以靈芝切薄片晾乾煎煮的無咖啡因飲品——湯色深褐，苦味強，帶木香與土香。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "500毫升配10公克",
       "rounds": "2煎",
@@ -39262,7 +39262,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "율무",
-      "oneLine": "율무를 덖어 끓이거나 덖은 율무 가루를 물에 타는 카페인 없는 곡물 음료로, 고소한 곡물 향과 옅은 단맛이 걸쭉하게 우러납니다.",
+      "oneLine": "율무를 덖어 끓이거나 덖은 율무 가루를 물에 타는 카페인 없는 곡물 음료 — 고소한 곡물 향과 옅은 단맛이 걸쭉하게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 10g",
       "rounds": "2회",
@@ -39278,7 +39278,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Job's Tears Tea",
-      "oneLine": "Job's tears roasted and boiled, or roasted powder stirred into water, a caffeine-free grain drink with toasty aroma, mild sweetness and a thick texture.",
+      "oneLine": "Job's tears roasted and boiled, or roasted powder stirred into water — a caffeine-free grain drink with toasty aroma, mild sweetness and a thick texture.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "10 g to 200 ml",
       "rounds": "2 infusions",
@@ -39294,7 +39294,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "薏苡茶",
-      "oneLine": "以薏米炒制煎煮或炒薏米粉冲水而成的无咖啡因谷物饮品，有谷物焦香、清淡甜味与浓稠质感。",
+      "oneLine": "以薏米炒制煎煮或炒薏米粉冲水而成的无咖啡因谷物饮品——有谷物焦香、清淡甜味与浓稠质感。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配10克",
       "rounds": "2泡",
@@ -39310,7 +39310,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "薏苡茶",
-      "oneLine": "以薏米炒制煎煮或炒薏米粉沖水而成的無咖啡因谷物飲品，有谷物焦香、清淡甜味與濃稠質感。",
+      "oneLine": "以薏米炒制煎煮或炒薏米粉沖水而成的無咖啡因谷物飲品——有谷物焦香、清淡甜味與濃稠質感。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配10公克",
       "rounds": "2泡",
@@ -39378,7 +39378,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "인삼",
-      "oneLine": "인삼을 얇게 썰어 말려 달인 카페인 없는 음료로, 옅은 황갈색 수색에 쌉싸름한 단맛과 흙 내음이 깊게 어우러집니다.",
+      "oneLine": "인삼을 얇게 썰어 말려 달인 카페인 없는 음료 — 옅은 황갈색 수색에 쌉싸름한 단맛과 흙 내음이 깊게 어우러집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -39394,7 +39394,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Ginseng Tea",
-      "oneLine": "Ginseng sliced thin, dried and simmered caffeine-free, with pale yellow-brown liquor, bitter sweetness and deep earthy notes.",
+      "oneLine": "Ginseng sliced thin, dried and simmered caffeine-free — with pale yellow-brown liquor, bitter sweetness and deep earthy notes.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -39410,7 +39410,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "人参茶",
-      "oneLine": "以人参切薄片晾干煎煮的无咖啡因饮品，汤色淡黄褐，苦甜与土香深相交融。",
+      "oneLine": "以人参切薄片晾干煎煮的无咖啡因饮品——汤色淡黄褐，苦甜与土香深相交融。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -39426,7 +39426,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "人參茶",
-      "oneLine": "以人參切薄片晾乾煎煮的無咖啡因飲品，湯色淡黃褐，苦甜與土香深相交融。",
+      "oneLine": "以人參切薄片晾乾煎煮的無咖啡因飲品——湯色淡黃褐，苦甜與土香深相交融。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
@@ -39492,7 +39492,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "자몽",
-      "oneLine": "자몽을 설탕에 절인 청을 물에 타는 카페인 없는 과일 음료로, 연한 분홍빛 수색에 상큼한 신맛과 쌉싸름한 끝맛이 또렷합니다.",
+      "oneLine": "자몽을 설탕에 절인 청을 물에 타는 카페인 없는 과일 음료 — 연한 분홍빛 수색에 상큼한 신맛과 쌉싸름한 끝맛이 또렷합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 2큰술",
       "rounds": "1회",
@@ -39508,7 +39508,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Grapefruit Tea",
-      "oneLine": "Grapefruit preserved in sugar as cheong and dissolved in water, a caffeine-free fruit drink with pale pink liquor, bright acidity and a bitter finish.",
+      "oneLine": "Grapefruit preserved in sugar as cheong and dissolved in water — a caffeine-free fruit drink with pale pink liquor, bright acidity and a bitter finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 tbsp syrup to 200 ml",
       "rounds": "1 serving",
@@ -39524,7 +39524,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "葡萄柚茶",
-      "oneLine": "以葡萄柚以糖腌制的果酱冲水而成的无咖啡因水果饮品，汤色淡粉，酸味清爽，尾端微苦。",
+      "oneLine": "以葡萄柚以糖腌制的果酱冲水而成的无咖啡因水果饮品——汤色淡粉，酸味清爽，尾端微苦。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配青2勺",
       "rounds": "1次",
@@ -39540,7 +39540,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "葡萄柚茶",
-      "oneLine": "以葡萄柚以糖醃制的果醬沖水而成的無咖啡因水果飲品，湯色淡粉，酸味清爽，尾端微苦。",
+      "oneLine": "以葡萄柚以糖醃制的果醬沖水而成的無咖啡因水果飲品——湯色淡粉，酸味清爽，尾端微苦。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配青2匙",
       "rounds": "1次",
@@ -39608,7 +39608,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "작두콩",
-      "oneLine": "작두콩을 썰어 덖어 끓인 카페인 없는 음료로, 맑은 수색에 구수한 콩 향과 옅은 단맛이 맑게 우러납니다.",
+      "oneLine": "작두콩을 썰어 덖어 끓인 카페인 없는 음료 — 맑은 수색에 구수한 콩 향과 옅은 단맛이 맑게 우러납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -39624,7 +39624,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Sword Bean Tea",
-      "oneLine": "Sword bean sliced, roasted and boiled caffeine-free, with clear liquor, savoury bean aroma and mild sweetness.",
+      "oneLine": "Sword bean sliced, roasted and boiled caffeine-free — with clear liquor, savoury bean aroma and mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -39640,7 +39640,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "刀豆茶",
-      "oneLine": "以刀豆切片炒制煎煮的无咖啡因饮品，汤色清透，有醇和豆香与清淡甜味。",
+      "oneLine": "以刀豆切片炒制煎煮的无咖啡因饮品——汤色清透，有醇和豆香与清淡甜味。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -39656,7 +39656,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "刀豆茶",
-      "oneLine": "以刀豆切片炒制煎煮的無咖啡因飲品，湯色清透，有醇和豆香與清淡甜味。",
+      "oneLine": "以刀豆切片炒制煎煮的無咖啡因飲品——湯色清透，有醇和豆香與清淡甜味。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
@@ -39723,7 +39723,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "청귤",
-      "oneLine": "덜 익은 제주 청귤을 설탕에 재어 만든 청을 타는 카페인 없는 음료로, 또렷한 신맛과 껍질 향 뒤에 단맛이 옵니다.",
+      "oneLine": "덜 익은 제주 청귤을 설탕에 재어 만든 청을 타는 카페인 없는 음료 — 또렷한 신맛과 껍질 향 뒤에 단맛이 옵니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 청귤청 2~3큰술",
       "rounds": "1회",
@@ -39739,7 +39739,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Green Tangerine Tea",
-      "oneLine": "Unripe Jeju green tangerines preserved in sugar as cheong and dissolved in water, a caffeine-free drink with clear acidity and peel aroma before sweetness.",
+      "oneLine": "Unripe Jeju green tangerines preserved in sugar as cheong and dissolved in water — a caffeine-free drink with clear acidity and peel aroma before sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2–3 tbsp preserve to 200 ml",
       "rounds": "1 cup",
@@ -39755,7 +39755,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "青橘茶",
-      "oneLine": "以未熟济州青橘以糖腌制的果酱冲水而成的无咖啡因饮品，酸味鲜明，橘皮香在前，甜味随后。",
+      "oneLine": "以未熟济州青橘以糖腌制的果酱冲水而成的无咖啡因饮品——酸味鲜明，橘皮香在前，甜味随后。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升水配2~3勺蜜饯",
       "rounds": "1杯",
@@ -39771,7 +39771,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "青橘茶",
-      "oneLine": "以未熟濟州青橘以糖醃制的果醬沖水而成的無咖啡因飲品，酸味鮮明，橘皮香在前，甜味隨後。",
+      "oneLine": "以未熟濟州青橘以糖醃制的果醬沖水而成的無咖啡因飲品——酸味鮮明，橘皮香在前，甜味隨後。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升水配2~3勺蜜餞",
       "rounds": "1杯",
@@ -39839,7 +39839,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "치커리",
-      "oneLine": "치커리 뿌리를 덖어 우린 카페인 없는 음료로, 덖은 쓴맛과 흙 향, 커피 같은 여운이 남습니다.",
+      "oneLine": "치커리 뿌리를 덖어 우린 카페인 없는 음료 — 덖은 쓴맛과 흙 향, 커피 같은 여운이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -39855,7 +39855,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Chicory Root Tea",
-      "oneLine": "Chicory root roasted and brewed caffeine-free, with roasted bitterness, earthy aroma and a coffee-like finish.",
+      "oneLine": "Chicory root roasted and brewed caffeine-free — with roasted bitterness, earthy aroma and a coffee-like finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -39871,7 +39871,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "菊苣茶",
-      "oneLine": "以菊苣根炒制冲泡的无咖啡因饮品，有炒制苦味、土香与咖啡般的余韵。",
+      "oneLine": "以菊苣根炒制冲泡的无咖啡因饮品——有炒制苦味、土香与咖啡般的余韵。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -39887,7 +39887,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "菊苣茶",
-      "oneLine": "以菊苣根炒制沖泡的無咖啡因飲品，有炒制苦味、土香與咖啡般的餘韻。",
+      "oneLine": "以菊苣根炒制沖泡的無咖啡因飲品——有炒制苦味、土香與咖啡般的餘韻。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -39955,7 +39955,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "팥",
-      "oneLine": "팥을 덖어 우린 카페인 없는 곡물 음료로, 덖은 곡물의 구수함과 담백함, 옅은 단맛이 차분하게 남습니다.",
+      "oneLine": "팥을 덖어 우린 카페인 없는 곡물 음료 — 덖은 곡물의 구수함과 담백함, 옅은 단맛이 차분하게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -39971,7 +39971,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Red Bean Tea",
-      "oneLine": "Adzuki beans roasted and brewed caffeine-free, with roasted-grain savouriness, plainness and mild sweetness in a calm finish.",
+      "oneLine": "Adzuki beans roasted and brewed caffeine-free — with roasted-grain savouriness, plainness and mild sweetness in a calm finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -39987,7 +39987,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "小豆茶",
-      "oneLine": "以红豆炒制冲泡的无咖啡因谷物饮品，有炒谷物的醇和、清淡与清淡甜味，收尾沉静。",
+      "oneLine": "以红豆炒制冲泡的无咖啡因谷物饮品——有炒谷物的醇和、清淡与清淡甜味，收尾沉静。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -40003,7 +40003,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "小豆茶",
-      "oneLine": "以紅豆炒制沖泡的無咖啡因谷物飲品，有炒谷物的醇和、清淡與清淡甜味，收尾沉靜。",
+      "oneLine": "以紅豆炒制沖泡的無咖啡因谷物飲品——有炒谷物的醇和、清淡與清淡甜味，收尾沉靜。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -40071,7 +40071,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "헛개나무",
-      "oneLine": "헛개나무 열매자루와 열매를 말려 달인 카페인 없는 음료로, 은은한 단맛과 나무 향이 부드럽게 남습니다.",
+      "oneLine": "헛개나무 열매자루와 열매를 말려 달인 카페인 없는 음료 — 은은한 단맛과 나무 향이 부드럽게 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 300ml에 헛개 열매 10g",
       "rounds": "1회 (달여서)",
@@ -40087,7 +40087,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Oriental Raisin Tree Tea",
-      "oneLine": "Oriental raisin tree fruit stalks and fruit dried and simmered caffeine-free, with quiet sweetness and soft woody aroma.",
+      "oneLine": "Oriental raisin tree fruit stalks and fruit dried and simmered caffeine-free — with quiet sweetness and soft woody aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "10 g fruit to 300 ml",
       "rounds": "1 decoction",
@@ -40103,7 +40103,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "枳椇茶",
-      "oneLine": "以枳椇果柄与果实晾干煎煮的无咖啡因饮品，甜味清淡，木香柔和。",
+      "oneLine": "以枳椇果柄与果实晾干煎煮的无咖啡因饮品——甜味清淡，木香柔和。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "300毫升水配枳椇果10克",
       "rounds": "1次（煎煮）",
@@ -40119,7 +40119,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "枳椇茶",
-      "oneLine": "以枳椇果柄與果實晾乾煎煮的無咖啡因飲品，甜味清淡，木香柔和。",
+      "oneLine": "以枳椇果柄與果實晾乾煎煮的無咖啡因飲品——甜味清淡，木香柔和。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "300毫升水配枳椇果10克",
       "rounds": "1次（煎煮）",
@@ -40186,7 +40186,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "홍삼",
-      "oneLine": "인삼을 증기로 찌고 말려 붉어진 홍삼을 달인 카페인 없는 음료로, 쌉싸름함 뒤에 오는 단맛과 흙 향이 진한 여운으로 남습니다.",
+      "oneLine": "인삼을 증기로 찌고 말려 붉어진 홍삼을 달인 카페인 없는 음료 — 쌉싸름함 뒤에 오는 단맛과 흙 향이 진한 여운으로 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 홍삼 절편 5g",
       "rounds": "1회 (달여서)",
@@ -40202,7 +40202,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Red Ginseng Tea",
-      "oneLine": "Red ginseng, ginseng steamed and dried until red, simmered caffeine-free with bitterness followed by sweetness and earthy aroma in a deep finish.",
+      "oneLine": "Red ginseng, ginseng steamed and dried until red — simmered caffeine-free with bitterness followed by sweetness and earthy aroma in a deep finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g slices to 200 ml",
       "rounds": "1 decoction",
@@ -40218,7 +40218,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "红参茶",
-      "oneLine": "以人参蒸制晾干变红的红参煎煮的无咖啡因饮品，苦味在前，甜味与土香以浓郁余韵收尾。",
+      "oneLine": "以人参蒸制晾干变红的红参煎煮的无咖啡因饮品——苦味在前，甜味与土香以浓郁余韵收尾。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升水配红参片5克",
       "rounds": "1次（煎煮）",
@@ -40234,7 +40234,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紅蔘茶",
-      "oneLine": "以人參蒸制晾乾變紅的紅參煎煮的無咖啡因飲品，苦味在前，甜味與土香以濃郁餘韻收尾。",
+      "oneLine": "以人參蒸制晾乾變紅的紅參煎煮的無咖啡因飲品——苦味在前，甜味與土香以濃郁餘韻收尾。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升水配紅蔘片5克",
       "rounds": "1次（煎煮）",
@@ -40301,7 +40301,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "황기",
-      "oneLine": "황기 뿌리를 말려 달인 카페인 없는 약초 음료로, 은은한 단맛과 콩 같은 구수함, 부드러운 흙 향이 차분히 돕니다.",
+      "oneLine": "황기 뿌리를 말려 달인 카페인 없는 약초 음료 — 은은한 단맛과 콩 같은 구수함, 부드러운 흙 향이 차분히 돕니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 200ml에 황기 5g",
       "rounds": "1회 (달여서)",
@@ -40317,7 +40317,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Astragalus Tea",
-      "oneLine": "Astragalus root dried and simmered caffeine-free, with quiet sweetness, bean-like savouriness and soft earthy aroma in a calm cup.",
+      "oneLine": "Astragalus root dried and simmered caffeine-free — with quiet sweetness, bean-like savouriness and soft earthy aroma in a calm cup.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5 g root to 200 ml",
       "rounds": "1 decoction",
@@ -40333,7 +40333,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "黄芪茶",
-      "oneLine": "以黄芪根晾干煎煮的无咖啡因药草饮品，甜味清淡，有豆类醇和与柔和土香，滋味沉静。",
+      "oneLine": "以黄芪根晾干煎煮的无咖啡因药草饮品——甜味清淡，有豆类醇和与柔和土香，滋味沉静。",
       "oxidation": "不发酵·无咖啡因",
       "ratioNote": "200毫升水配黄芪5克",
       "rounds": "1次（煎煮）",
@@ -40349,7 +40349,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "黃芪茶",
-      "oneLine": "以黃芪根晾乾煎煮的無咖啡因藥草飲品，甜味清淡，有豆類醇和與柔和土香，滋味沉靜。",
+      "oneLine": "以黃芪根晾乾煎煮的無咖啡因藥草飲品——甜味清淡，有豆類醇和與柔和土香，滋味沉靜。",
       "oxidation": "不發酵·無咖啡因",
       "ratioNote": "200毫升水配黃芪5克",
       "rounds": "1次（煎煮）",
@@ -40397,7 +40397,7 @@ window.TEAFaiData = (function () {
       "keep": "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 약재는 밀봉해 서늘하고 건조하게, 달인 탕은 냉장해 며칠 안에 드십시오. 임신 중이거나 약 복용 중이면 전문가와 상담하십시오.",
       "keywords": "십전대보탕 십전대보 한방차 보양탕 쌍화탕 약재 인삼 황기 당귀",
       "name": "십전대보탕",
-      "oneLine": "사군자탕과 사물탕에 황기·육계를 더한 열 가지 약재의 탕으로, 차가 아니라 처방에서 온 달임 음료입니다.",
+      "oneLine": "사군자탕과 사물탕에 황기·육계를 더한 열 가지 약재의 탕 — 차가 아니라 처방에서 온 달임 음료입니다.",
       "origin": "송대 처방에서 유래해 한국 한방에서 쓰이며, 약재 묶음·파우치로 구합니다. 각 약재의 종과 가공 표기를 확인하십시오.",
       "oxidation": "무산화 · 카페인 없음",
       "pairing": "맛이 무거워 음식과 곁들이기보다 단독으로 드시는 편이 좋습니다. 꿀을 조금 더하면 약재 향이 부드러워집니다.",
@@ -40449,7 +40449,7 @@ window.TEAFaiData = (function () {
       "keep": "药材密封阴凉干燥保存，煎好的汤冷藏数日内饮完。孕期或服药者请咨询专业人士。",
       "keywords": "十全大补汤 韩方茶 补汤 双和汤 药材 人参 黄芪 当归",
       "name": "十全大补汤",
-      "oneLine": "四君子汤与四物汤加黄芪、肉桂的十味汤剂，是源于处方的煎饮，而非茶。",
+      "oneLine": "四君子汤与四物汤加黄芪、肉桂的十味汤剂——是源于处方的煎饮，而非茶。",
       "origin": "源于宋代处方，用于韩国韩方，以药材包与汤包出售。须核对各药材的种与加工标示。",
       "oxidation": "不发酵 · 无咖啡因",
       "pairing": "滋味厚重，宜单独饮用；加少许蜂蜜可柔和药气。",
@@ -40465,7 +40465,7 @@ window.TEAFaiData = (function () {
       "keep": "藥材密封陰涼乾燥保存，煎好的湯冷藏數日內飲完。孕期或服藥者請諮詢專業人士。",
       "keywords": "十全大補湯 韓方茶 補湯 雙和湯 藥材 人參 黃芪 當歸",
       "name": "十全大補湯",
-      "oneLine": "四君子湯與四物湯加黃芪、肉桂的十味湯劑，是源於處方的煎飲，而非茶。",
+      "oneLine": "四君子湯與四物湯加黃芪、肉桂的十味湯劑——是源於處方的煎飲，而非茶。",
       "origin": "源於宋代處方，用於韓國韓方，以藥材包與湯包出售。須核對各藥材的種與加工標示。",
       "oxidation": "不發酵 · 無咖啡因",
       "pairing": "滋味厚重，宜單獨飲用；加少許蜂蜜可柔和藥氣。",
@@ -40527,7 +40527,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "레몬밤",
-      "oneLine": "지중해 연안이 고향인 꿀풀과 허브 레몬밤 잎을 말려 우린 카페인 없는 음료로, 레몬을 닮은 시트러스 향과 옅은 단맛이 번집니다.",
+      "oneLine": "지중해 연안이 고향인 꿀풀과 허브 레몬밤 잎을 말려 우린 카페인 없는 음료 — 레몬을 닮은 시트러스 향과 옅은 단맛이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -40543,7 +40543,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Lemon Balm",
-      "oneLine": "Lemon balm, a mint-family herb from the Mediterranean coast, leaves dried and brewed caffeine-free with lemon-like citrus aroma and mild sweetness.",
+      "oneLine": "Lemon balm, a mint-family herb from the Mediterranean coast — leaves dried and brewed caffeine-free with lemon-like citrus aroma and mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -40559,7 +40559,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "香蜂草",
-      "oneLine": "以地中海沿岸为故乡的唇形科香草柠檬香蜂草叶晾干冲泡的无咖啡因饮品，有柠檬般柑橘香与清淡甜味。",
+      "oneLine": "以地中海沿岸为故乡的唇形科香草柠檬香蜂草叶晾干冲泡的无咖啡因饮品——有柠檬般柑橘香与清淡甜味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -40575,7 +40575,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "香蜂草",
-      "oneLine": "以地中海沿岸為故鄉的脣形科香草檸檬香蜂草葉晾乾沖泡的無咖啡因飲品，有檸檬般柑橘香與清淡甜味。",
+      "oneLine": "以地中海沿岸為故鄉的脣形科香草檸檬香蜂草葉晾乾沖泡的無咖啡因飲品——有檸檬般柑橘香與清淡甜味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -40642,7 +40642,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "로즈마리",
-      "oneLine": "지중해 연안이 고향인 로즈마리 바늘잎을 말려 우린 카페인 없는 음료로, 솔잎을 닮은 청량한 향과 쌉싸래한 여운이 또렷합니다.",
+      "oneLine": "지중해 연안이 고향인 로즈마리 바늘잎을 말려 우린 카페인 없는 음료 — 솔잎을 닮은 청량한 향과 쌉싸래한 여운이 또렷합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -40658,7 +40658,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Rosemary",
-      "oneLine": "Rosemary needle leaves from the Mediterranean coast, dried and brewed caffeine-free with pine-like refreshing aroma and a bitter finish.",
+      "oneLine": "Rosemary needle leaves from the Mediterranean coast — dried and brewed caffeine-free with pine-like refreshing aroma and a bitter finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -40674,7 +40674,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "迷迭香",
-      "oneLine": "以地中海沿岸为故乡的迷迭香针叶晾干冲泡的无咖啡因饮品，有松针般清凉香气与微苦余韵。",
+      "oneLine": "以地中海沿岸为故乡的迷迭香针叶晾干冲泡的无咖啡因饮品——有松针般清凉香气与微苦余韵。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -40690,7 +40690,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "迷迭香",
-      "oneLine": "以地中海沿岸為故鄉的迷迭香針葉晾乾沖泡的無咖啡因飲品，有松針般清涼香氣與微苦餘韻。",
+      "oneLine": "以地中海沿岸為故鄉的迷迭香針葉晾乾沖泡的無咖啡因飲品——有松針般清涼香氣與微苦餘韻。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -40758,7 +40758,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "스위트 바질",
-      "oneLine": "스위트바질 잎을 말려 우린 카페인 없는 음료로, 정향을 닮은 달콤한 향신 향이 따뜻한 물에서 피어나고 옅은 단맛이 남습니다.",
+      "oneLine": "스위트바질 잎을 말려 우린 카페인 없는 음료 — 정향을 닮은 달콤한 향신 향이 따뜻한 물에서 피어나고 옅은 단맛이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -40774,7 +40774,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Sweet Basil",
-      "oneLine": "Sweet basil leaves dried and brewed caffeine-free, with clove-like sweet spice aroma blooming in hot water and mild sweetness remaining.",
+      "oneLine": "Sweet basil leaves dried and brewed caffeine-free — with clove-like sweet spice aroma blooming in hot water and mild sweetness remaining.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -40790,7 +40790,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "甜罗勒",
-      "oneLine": "以甜罗勒叶晾干冲泡的无咖啡因饮品，有丁香般甜香料香气在热水中绽放，留清淡甜味。",
+      "oneLine": "以甜罗勒叶晾干冲泡的无咖啡因饮品——有丁香般甜香料香气在热水中绽放，留清淡甜味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -40806,7 +40806,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "甜羅勒",
-      "oneLine": "以甜羅勒葉晾乾沖泡的無咖啡因飲品，有丁香般甜香料香氣在熱水中綻放，留清淡甜味。",
+      "oneLine": "以甜羅勒葉晾乾沖泡的無咖啡因飲品——有丁香般甜香料香氣在熱水中綻放，留清淡甜味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -40875,7 +40875,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "화약차",
-      "oneLine": "잎을 단단한 둥근 알갱이로 만 중국 덖음 녹차로, 진한 풀향과 또렷한 쓴맛이 특징입니다.",
+      "oneLine": "잎을 단단한 둥근 알갱이로 만 중국 덖음 녹차 — 진한 풀향과 또렷한 쓴맛이 특징입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
@@ -40891,7 +40891,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Gunpowder",
-      "oneLine": "A Chinese pan-fired green tea rolled into tight round pellets, with full grassy aroma and clear bitterness.",
+      "oneLine": "A Chinese pan-fired green tea rolled into tight round pellets — with full grassy aroma and clear bitterness.",
       "oxidation": "None · pan-fired",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
@@ -40907,7 +40907,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "珠茶",
-      "oneLine": "将叶片揉卷成紧实圆颗粒的中国炒青绿茶，草香浓郁，苦味清晰。",
+      "oneLine": "将叶片揉卷成紧实圆颗粒的中国炒青绿茶——草香浓郁，苦味清晰。",
       "oxidation": "不发酵 · 炒青",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
@@ -40923,7 +40923,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "珠茶",
-      "oneLine": "將葉片揉捲成緊實圓顆粒的中國炒青綠茶，草香濃郁，苦味清晰。",
+      "oneLine": "將葉片揉捲成緊實圓顆粒的中國炒青綠茶——草香濃郁，苦味清晰。",
       "oxidation": "不發酵 · 炒青",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
@@ -40993,7 +40993,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "케냐 퍼플",
-      "oneLine": "잎 자체가 보라색인 케냐 품종 TRFK 306/1로 만든 홍차로, 부드러운 떫음과 붉은 기운의 수색이 특징입니다.",
+      "oneLine": "잎 자체가 보라색인 케냐 품종 TRFK 306/1로 만든 홍차 — 부드러운 떫음과 붉은 기운의 수색이 특징입니다.",
       "oxidation": "완전 산화",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -41009,7 +41009,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Kenya Purple Tea",
-      "oneLine": "Black tea from Kenya's purple-leaf cultivar TRFK 306/1, with soft astringency and a reddish cast to the liquor.",
+      "oneLine": "Black tea from Kenya's purple-leaf cultivar TRFK 306/1 — with soft astringency and a reddish cast to the liquor.",
       "oxidation": "Fully oxidised",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -41025,7 +41025,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "肯尼亚紫茶",
-      "oneLine": "以肯尼亚紫叶品种TRFK 306/1制成的红茶，涩感柔和，汤色带红光。",
+      "oneLine": "以肯尼亚紫叶品种TRFK 306/1制成的红茶——涩感柔和，汤色带红光。",
       "oxidation": "全发酵",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -41041,7 +41041,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "肯亞紫茶",
-      "oneLine": "以肯亞紫葉品種TRFK 306/1製成的紅茶，澀感柔和，湯色帶紅光。",
+      "oneLine": "以肯亞紫葉品種TRFK 306/1製成的紅茶——澀感柔和，湯色帶紅光。",
       "oxidation": "全發酵",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -41110,7 +41110,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "산 투옛",
-      "oneLine": "베트남 북부 고산의 오래된 차나무에서 따는 덖음 녹차로, 흰 솜털과 긴 회감이 특징입니다.",
+      "oneLine": "베트남 북부 고산의 오래된 차나무에서 따는 덖음 녹차 — 흰 솜털과 긴 회감이 특징입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
@@ -41126,7 +41126,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Shan Tuyet",
-      "oneLine": "A pan-fired green tea from old trees in Vietnam's northern highlands, marked by white down and a long returning sweetness.",
+      "oneLine": "A pan-fired green tea from old trees in Vietnam's northern highlands — marked by white down and a long returning sweetness.",
       "oxidation": "None · pan-fired",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
@@ -41142,7 +41142,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "山雪茶",
-      "oneLine": "采自越南北部高山老茶树的炒制绿茶，以白毫与绵长回甘为特征。",
+      "oneLine": "采自越南北部高山老茶树的炒制绿茶——以白毫与绵长回甘为特征。",
       "oxidation": "不发酵 · 炒青",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
@@ -41158,7 +41158,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "山雪茶",
-      "oneLine": "採自越南北部高山老茶樹的炒製綠茶，以白毫與綿長回甘為特徵。",
+      "oneLine": "採自越南北部高山老茶樹的炒製綠茶——以白毫與綿長回甘為特徵。",
       "oxidation": "不發酵 · 炒青",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
@@ -41225,7 +41225,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "아와반차",
-      "oneLine": "여름 잎을 삶아 통에 재워 젖산균으로 발효시킨 도쿠시마의 후발효차로, 산뜻한 신맛이 특징입니다.",
+      "oneLine": "여름 잎을 삶아 통에 재워 젖산균으로 발효시킨 도쿠시마의 후발효차 — 산뜻한 신맛이 특징입니다.",
       "oxidation": "후발효 · 젖산 발효",
       "ratioNote": "300ml에 3g",
       "rounds": "2회",
@@ -41241,7 +41241,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Awa Bancha",
-      "oneLine": "A post-fermented tea from Tokushima, made by boiling summer leaves and fermenting them with lactic acid bacteria; fresh acidity defines it.",
+      "oneLine": "A post-fermented tea from Tokushima, made by boiling summer leaves and fermenting them with lactic acid bacteria — fresh acidity defines it.",
       "oxidation": "Post-fermented · lactic fermentation",
       "ratioNote": "3 g to 300 ml",
       "rounds": "2 infusions",
@@ -41257,7 +41257,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "阿波番茶",
-      "oneLine": "德岛后发酵茶，夏叶煮后装桶以乳酸菌发酵，清爽酸味是其特征。",
+      "oneLine": "德岛后发酵茶——夏叶煮后装桶以乳酸菌发酵，清爽酸味是其特征。",
       "oxidation": "后发酵 · 乳酸发酵",
       "ratioNote": "300毫升配3克",
       "rounds": "2泡",
@@ -41273,7 +41273,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "阿波番茶",
-      "oneLine": "德島後發酵茶，夏葉煮後裝桶以乳酸菌發酵，清爽酸味是其特徵。",
+      "oneLine": "德島後發酵茶——夏葉煮後裝桶以乳酸菌發酵，清爽酸味是其特徵。",
       "oxidation": "後發酵 · 乳酸發酵",
       "ratioNote": "300毫升配3公克",
       "rounds": "2泡",
@@ -41341,7 +41341,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "귀비 우롱",
-      "oneLine": "소록엽선이 문 잎을 동정 방식으로 구형 유념하고 배화한 우롱으로, 꿀·익은 과일 향과 두터운 바디가 겹칩니다.",
+      "oneLine": "소록엽선이 문 잎을 동정 방식으로 구형 유념하고 배화한 우롱 — 꿀·익은 과일 향과 두터운 바디가 겹칩니다.",
       "oxidation": "중발효 · 배화",
       "ratioNote": "200ml에 4g",
       "rounds": "3회",
@@ -41373,7 +41373,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "贵妃乌龙",
-      "oneLine": "以小绿叶蝉吸食过的茶叶按冻顶方式球形揉捻并烘焙的乌龙，蜂蜜与熟果香叠着厚重汤体。",
+      "oneLine": "以小绿叶蝉吸食过的茶叶按冻顶方式球形揉捻并烘焙的乌龙——蜂蜜与熟果香叠着厚重汤体。",
       "oxidation": "中重发酵 · 焙火",
       "ratioNote": "200毫升配4克",
       "rounds": "3泡",
@@ -41389,7 +41389,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "貴妃烏龍",
-      "oneLine": "以小綠葉蟬吸食過的茶葉按凍頂方式球形揉捻並烘焙的烏龍，蜂蜜與熟果香疊著厚重湯體。",
+      "oneLine": "以小綠葉蟬吸食過的茶葉按凍頂方式球形揉捻並烘焙的烏龍——蜂蜜與熟果香疊著厚重湯體。",
       "oxidation": "中重發酵 · 焙火",
       "ratioNote": "200毫升配4公克",
       "rounds": "3泡",
@@ -41456,7 +41456,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "정화공부",
-      "oneLine": "복건 정화의 대엽종 공부홍차로, 백림·탄양과 함께 민홍 3대 공부를 이루는 진하고 묵직한 홍차입니다.",
+      "oneLine": "복건 정화의 대엽종 공부홍차 — 백림·탄양과 함께 민홍 3대 공부를 이루는 진하고 묵직한 홍차입니다.",
       "oxidation": "완전 산화",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -41488,7 +41488,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "政和工夫",
-      "oneLine": "福建政和的大叶种工夫红茶，与白琳、坦洋并称闽红三大工夫，滋味浓厚。",
+      "oneLine": "福建政和的大叶种工夫红茶——与白琳、坦洋并称闽红三大工夫，滋味浓厚。",
       "oxidation": "全发酵",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -41504,7 +41504,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "政和工夫",
-      "oneLine": "福建政和的大葉種工夫紅茶，與白琳、坦洋並稱閩紅三大工夫，滋味濃厚。",
+      "oneLine": "福建政和的大葉種工夫紅茶——與白琳、坦洋並稱閩紅三大工夫，滋味濃厚。",
       "oxidation": "全發酵",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -41571,7 +41571,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "탄양공부",
-      "oneLine": "복건 복안 탄양촌의 공부홍차로, 백림·정화와 함께 민홍 3대 공부를 이루는 꿀처럼 달콤하고 부드러운 홍차입니다.",
+      "oneLine": "복건 복안 탄양촌의 공부홍차 — 백림·정화와 함께 민홍 3대 공부를 이루는 꿀처럼 달콤하고 부드러운 홍차입니다.",
       "oxidation": "완전 산화",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -41603,7 +41603,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "坦洋工夫",
-      "oneLine": "福建福安坦洋村的工夫红茶，与白琳、政和并称闽红三大工夫，甘甜柔和。",
+      "oneLine": "福建福安坦洋村的工夫红茶——与白琳、政和并称闽红三大工夫，甘甜柔和。",
       "oxidation": "全发酵",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -41619,7 +41619,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "坦洋工夫",
-      "oneLine": "福建福安坦洋村的工夫紅茶，與白琳、政和並稱閩紅三大工夫，甘甜柔和。",
+      "oneLine": "福建福安坦洋村的工夫紅茶——與白琳、政和並稱閩紅三大工夫，甘甜柔和。",
       "oxidation": "全發酵",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -41687,7 +41687,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "두균모첨",
-      "oneLine": "귀주 도균의 덖음 녹차로, 낚싯바늘처럼 말린 어린 싹과 긴 회감이 특징입니다.",
+      "oneLine": "귀주 도균의 덖음 녹차 — 낚싯바늘처럼 말린 어린 싹과 긴 회감이 특징입니다.",
       "oxidation": "무산화 · 덖음",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
@@ -41703,7 +41703,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Duyun Maojian",
-      "oneLine": "A pan-fired green tea from Duyun, Guizhou, with fishhook-curled young buds and a long returning sweetness.",
+      "oneLine": "A pan-fired green tea from Duyun, Guizhou — with fishhook-curled young buds and a long returning sweetness.",
       "oxidation": "None · pan-fired",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
@@ -41719,7 +41719,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "都匀毛尖",
-      "oneLine": "贵州都匀的炒青绿茶，以鱼钩状卷曲嫩芽与绵长回甘为特征。",
+      "oneLine": "贵州都匀的炒青绿茶——以鱼钩状卷曲嫩芽与绵长回甘为特征。",
       "oxidation": "不发酵 · 炒青",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
@@ -41735,7 +41735,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "都勻毛尖",
-      "oneLine": "貴州都勻的炒青綠茶，以魚鉤狀捲曲嫩芽與綿長回甘為特徵。",
+      "oneLine": "貴州都勻的炒青綠茶——以魚鉤狀捲曲嫩芽與綿長回甘為特徵。",
       "oxidation": "不發酵 · 炒青",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
@@ -41802,7 +41802,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "아슈와간다",
-      "oneLine": "아슈와간다 뿌리를 말려 달인 카페인 없는 음료로, 흙 내음과 쌉싸름함이 중심이며 우유와 함께 달이면 부드럽고 구수해집니다.",
+      "oneLine": "아슈와간다 뿌리를 말려 달인 카페인 없는 음료 — 흙 내음과 쌉싸름함이 중심이며 우유와 함께 달이면 부드럽고 구수해집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -41818,7 +41818,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Ashwagandha",
-      "oneLine": "Ashwagandha root dried and simmered caffeine-free, centred on earthy bitterness, turning soft and savoury when simmered with milk.",
+      "oneLine": "Ashwagandha root dried and simmered caffeine-free — centred on earthy bitterness, turning soft and savoury when simmered with milk.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -41834,7 +41834,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "南非醉茄茶",
-      "oneLine": "以南非醉茄根晾干煎煮的无咖啡因饮品，以土香苦味为中心，与牛奶同煮则柔和醇和。",
+      "oneLine": "以南非醉茄根晾干煎煮的无咖啡因饮品——以土香苦味为中心，与牛奶同煮则柔和醇和。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -41850,7 +41850,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "南非醉茄茶",
-      "oneLine": "以南非醉茄根晾乾煎煮的無咖啡因飲品，以土香苦味為中心，與牛奶同煮則柔和醇和。",
+      "oneLine": "以南非醉茄根晾乾煎煮的無咖啡因飲品——以土香苦味為中心，與牛奶同煮則柔和醇和。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -41917,7 +41917,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "모링가",
-      "oneLine": "모링가 잎을 말려 우린 카페인 없는 음료로, 녹차처럼 푸른 맛에 겨자 같은 알싸함이 살짝 돕니다.",
+      "oneLine": "모링가 잎을 말려 우린 카페인 없는 음료 — 녹차처럼 푸른 맛에 겨자 같은 알싸함이 살짝 돕니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -41933,7 +41933,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Moringa",
-      "oneLine": "Moringa leaves dried and brewed caffeine-free, with green-tea-like verdant taste and a slight mustard-like pungency.",
+      "oneLine": "Moringa leaves dried and brewed caffeine-free — with green-tea-like verdant taste and a slight mustard-like pungency.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -41949,7 +41949,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "辣木茶",
-      "oneLine": "以辣木叶晾干冲泡的无咖啡因饮品，有绿茶般青绿滋味，带芥末般微辛。",
+      "oneLine": "以辣木叶晾干冲泡的无咖啡因饮品——有绿茶般青绿滋味，带芥末般微辛。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -41965,7 +41965,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "辣木茶",
-      "oneLine": "以辣木葉晾乾沖泡的無咖啡因飲品，有綠茶般青綠滋味，帶芥末般微辛。",
+      "oneLine": "以辣木葉晾乾沖泡的無咖啡因飲品——有綠茶般青綠滋味，帶芥末般微辛。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42032,7 +42032,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "허니부쉬",
-      "oneLine": "남아프리카 핀보스 지대의 관목 허니부쉬를 발효시켜 말린 카페인 없는 음료로, 꿀처럼 달콤한 향과 부드러운 맛이 특징입니다.",
+      "oneLine": "남아프리카 핀보스 지대의 관목 허니부쉬를 발효시켜 말린 카페인 없는 음료 — 꿀처럼 달콤한 향과 부드러운 맛이 특징입니다.",
       "oxidation": "산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -42048,7 +42048,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Honeybush",
-      "oneLine": "Honeybush, a shrub of South Africa's fynbos, fermented and dried caffeine-free with honey-like sweet aroma and soft taste.",
+      "oneLine": "Honeybush, a shrub of South Africa's fynbos — fermented and dried caffeine-free with honey-like sweet aroma and soft taste.",
       "oxidation": "Oxidised · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -42064,7 +42064,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "蜜树茶",
-      "oneLine": "以南非芬博斯地带灌木蜜树茶发酵晾干的无咖啡因饮品，有蜂蜜般甜香与柔和滋味。",
+      "oneLine": "以南非芬博斯地带灌木蜜树茶发酵晾干的无咖啡因饮品——有蜂蜜般甜香与柔和滋味。",
       "oxidation": "氧化 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -42080,7 +42080,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蜜樹茶",
-      "oneLine": "以南非芬博斯地帶灌木蜜樹茶發酵晾乾的無咖啡因飲品，有蜂蜜般甜香與柔和滋味。",
+      "oneLine": "以南非芬博斯地帶灌木蜜樹茶發酵晾乾的無咖啡因飲品——有蜂蜜般甜香與柔和滋味。",
       "oxidation": "氧化 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -42147,7 +42147,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "블랙베리잎",
-      "oneLine": "블랙베리 잎을 말려 우린 카페인 없는 음료로, 은은한 단맛과 부드러운 바디, 가벼운 떫은맛이 특징입니다.",
+      "oneLine": "블랙베리 잎을 말려 우린 카페인 없는 음료 — 은은한 단맛과 부드러운 바디, 가벼운 떫은맛이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42163,7 +42163,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Blackberry Leaf",
-      "oneLine": "Blackberry leaves dried and brewed caffeine-free, with quiet sweetness, soft body and light astringency.",
+      "oneLine": "Blackberry leaves dried and brewed caffeine-free — with quiet sweetness, soft body and light astringency.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42179,7 +42179,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "黑莓叶茶",
-      "oneLine": "以黑莓叶晾干冲泡的无咖啡因饮品，有清淡甜味、柔和醇厚度与轻微涩味。",
+      "oneLine": "以黑莓叶晾干冲泡的无咖啡因饮品——有清淡甜味、柔和醇厚度与轻微涩味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42195,7 +42195,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "黑莓葉茶",
-      "oneLine": "以黑莓葉晾乾沖泡的無咖啡因飲品，有清淡甜味、柔和醇厚度與輕微澀味。",
+      "oneLine": "以黑莓葉晾乾沖泡的無咖啡因飲品——有清淡甜味、柔和醇厚度與輕微澀味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42262,7 +42262,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "레몬머틀",
-      "oneLine": "호주 열대우림 나무 레몬머틀 잎을 말려 우린 카페인 없는 음료로, 레몬 껍질처럼 맑고 진한 시트러스 향이 터집니다.",
+      "oneLine": "호주 열대우림 나무 레몬머틀 잎을 말려 우린 카페인 없는 음료 — 레몬 껍질처럼 맑고 진한 시트러스 향이 터집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42278,7 +42278,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Lemon Myrtle",
-      "oneLine": "Lemon myrtle, an Australian rainforest tree, leaves dried and brewed caffeine-free with clear, intense citrus aroma like lemon peel.",
+      "oneLine": "Lemon myrtle, an Australian rainforest tree — leaves dried and brewed caffeine-free with clear, intense citrus aroma like lemon peel.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42294,7 +42294,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "柠檬香桃茶",
-      "oneLine": "以澳大利亚雨林树木柠檬香桃木叶晾干冲泡的无咖啡因饮品，有柠檬皮般清透浓郁的柑橘香。",
+      "oneLine": "以澳大利亚雨林树木柠檬香桃木叶晾干冲泡的无咖啡因饮品——有柠檬皮般清透浓郁的柑橘香。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42310,7 +42310,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "檸檬香桃茶",
-      "oneLine": "以澳大利亞雨林樹木檸檬香桃木葉晾乾沖泡的無咖啡因飲品，有檸檬皮般清透濃郁的柑橘香。",
+      "oneLine": "以澳大利亞雨林樹木檸檬香桃木葉晾乾沖泡的無咖啡因飲品——有檸檬皮般清透濃郁的柑橘香。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42378,7 +42378,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "쐐기풀",
-      "oneLine": "쐐기풀 어린 잎을 말려 우린 카페인 없는 음료로, 말리면 찌르는 성분이 사라지고 시금치처럼 푸른 맛이 납니다.",
+      "oneLine": "쐐기풀 어린 잎을 말려 우린 카페인 없는 음료 — 말리면 찌르는 성분이 사라지고 시금치처럼 푸른 맛이 납니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42394,7 +42394,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Nettle",
-      "oneLine": "Young nettle leaves dried and brewed caffeine-free; drying removes the sting, giving a spinach-like green taste.",
+      "oneLine": "Young nettle leaves dried and brewed caffeine-free — drying removes the sting, giving a spinach-like green taste.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42410,7 +42410,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "荨麻茶",
-      "oneLine": "以荨麻嫩叶晾干冲泡的无咖啡因饮品，晾干后刺人成分消失，有菠菜般青绿滋味。",
+      "oneLine": "以荨麻嫩叶晾干冲泡的无咖啡因饮品——晾干后刺人成分消失，有菠菜般青绿滋味。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42426,7 +42426,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蕁麻茶",
-      "oneLine": "以蕁麻嫩葉晾乾沖泡的無咖啡因飲品，晾乾後刺人成分消失，有菠菜般青綠滋味。",
+      "oneLine": "以蕁麻嫩葉晾乾沖泡的無咖啡因飲品——晾乾後刺人成分消失，有菠菜般青綠滋味。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42494,7 +42494,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "에키네시아",
-      "oneLine": "북아메리카 초원의 에키네시아 꽃·잎·뿌리를 말려 달인 카페인 없는 음료로, 흙 내음 도는 풀 향과 쌉싸름함, 혀끝이 살짝 얼얼한 여운이 특징입니다.",
+      "oneLine": "북아메리카 초원의 에키네시아 꽃·잎·뿌리를 말려 달인 카페인 없는 음료 — 흙 내음 도는 풀 향과 쌉싸름함, 혀끝이 살짝 얼얼한 여운이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42510,7 +42510,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Echinacea",
-      "oneLine": "Echinacea flower, leaf and root from the North American prairie, dried and simmered caffeine-free with earthy grassiness, bitterness and a slight tingling finish.",
+      "oneLine": "Echinacea flower, leaf and root from the North American prairie — dried and simmered caffeine-free with earthy grassiness, bitterness and a slight tingling finish.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42526,7 +42526,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "紫锥花茶",
-      "oneLine": "以北美草原紫锥菊花、叶、根晾干煎煮的无咖啡因饮品，有土香青草气、苦味与舌尖微麻余韵。",
+      "oneLine": "以北美草原紫锥菊花、叶、根晾干煎煮的无咖啡因饮品——有土香青草气、苦味与舌尖微麻余韵。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42542,7 +42542,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紫錐花茶",
-      "oneLine": "以北美草原紫錐菊花、葉、根晾乾煎煮的無咖啡因飲品，有土香青草氣、苦味與舌尖微麻餘韻。",
+      "oneLine": "以北美草原紫錐菊花、葉、根晾乾煎煮的無咖啡因飲品——有土香青草氣、苦味與舌尖微麻餘韻。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42610,7 +42610,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "시계꽃",
-      "oneLine": "시계꽃 잎과 덩굴을 말려 우린 카페인 없는 음료로, 옅은 풀 향과 쌉싸름하고 흙 같은 여운이 특징입니다.",
+      "oneLine": "시계꽃 잎과 덩굴을 말려 우린 카페인 없는 음료 — 옅은 풀 향과 쌉싸름하고 흙 같은 여운이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42626,7 +42626,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Passionflower",
-      "oneLine": "Passionflower leaves and vine dried and brewed caffeine-free, with mild grassy aroma and bitter, earthy finish.",
+      "oneLine": "Passionflower leaves and vine dried and brewed caffeine-free — with mild grassy aroma and bitter, earthy finish.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42642,7 +42642,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "西番莲茶",
-      "oneLine": "以西番莲叶与藤晾干冲泡的无咖啡因饮品，有清淡青草香与苦味土香余韵。",
+      "oneLine": "以西番莲叶与藤晾干冲泡的无咖啡因饮品——有清淡青草香与苦味土香余韵。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42658,7 +42658,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "西番蓮茶",
-      "oneLine": "以西番蓮葉與藤晾乾沖泡的無咖啡因飲品，有清淡青草香與苦味土香餘韻。",
+      "oneLine": "以西番蓮葉與藤晾乾沖泡的無咖啡因飲品——有清淡青草香與苦味土香餘韻。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42726,7 +42726,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "길초근",
-      "oneLine": "길초근 뿌리를 말려 달인 카페인 없는 음료로, 흙과 나무를 닮은 진한 향과 쌉싸름한 맛이 특징이며 다른 허브와 섞어 마시는 경우가 많습니다.",
+      "oneLine": "길초근 뿌리를 말려 달인 카페인 없는 음료 — 흙과 나무를 닮은 진한 향과 쌉싸름한 맛이 특징이며 다른 허브와 섞어 마시는 경우가 많습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42742,7 +42742,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Valerian Root",
-      "oneLine": "Valerian root dried and simmered caffeine-free, with deep earthy, woody aroma and bitter taste, often blended with other herbs.",
+      "oneLine": "Valerian root dried and simmered caffeine-free — with deep earthy, woody aroma and bitter taste, often blended with other herbs.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42758,7 +42758,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "缬草根茶",
-      "oneLine": "以缬草根晾干煎煮的无咖啡因饮品，有土木般浓郁香气与苦味，常与他草拼配饮用。",
+      "oneLine": "以缬草根晾干煎煮的无咖啡因饮品——有土木般浓郁香气与苦味，常与他草拼配饮用。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42774,7 +42774,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "纈草根茶",
-      "oneLine": "以纈草根晾乾煎煮的無咖啡因飲品，有土木般濃郁香氣與苦味，常與他草拼配飲用。",
+      "oneLine": "以纈草根晾乾煎煮的無咖啡因飲品——有土木般濃郁香氣與苦味，常與他草拼配飲用。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42843,7 +42843,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "해바라기 꽃잎",
-      "oneLine": "해바라기 꽃잎을 말려 우린 카페인 없는 음료로, 맑고 가벼운 풀 향과 옅은 단맛이 특징이며 블렌드에 노란 색을 더합니다.",
+      "oneLine": "해바라기 꽃잎을 말려 우린 카페인 없는 음료 — 맑고 가벼운 풀 향과 옅은 단맛이 특징이며 블렌드에 노란 색을 더합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42859,7 +42859,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Sunflower Petals",
-      "oneLine": "Sunflower petals dried and brewed caffeine-free, with clear, light grassy aroma and mild sweetness, adding yellow colour to blends.",
+      "oneLine": "Sunflower petals dried and brewed caffeine-free, with clear — light grassy aroma and mild sweetness, adding yellow colour to blends.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42875,7 +42875,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "向日葵花瓣茶",
-      "oneLine": "以向日葵花瓣晾干冲泡的无咖啡因饮品，有清透轻盈青草香与清淡甜味，为拼配增添黄色。",
+      "oneLine": "以向日葵花瓣晾干冲泡的无咖啡因饮品——有清透轻盈青草香与清淡甜味，为拼配增添黄色。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -42891,7 +42891,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "向日葵花瓣茶",
-      "oneLine": "以向日葵花瓣晾乾沖泡的無咖啡因飲品，有清透輕盈青草香與清淡甜味，為拼配增添黃色。",
+      "oneLine": "以向日葵花瓣晾乾沖泡的無咖啡因飲品——有清透輕盈青草香與清淡甜味，為拼配增添黃色。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -42959,7 +42959,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "잇꽃",
-      "oneLine": "홍화로도 불리는 잇꽃 꽃잎을 말려 우린 카페인 없는 음료로, 맑고 은은한 풀·꽃 향과 옅은 단맛이 나며 블렌드에 노란·주황색을 더합니다.",
+      "oneLine": "홍화로도 불리는 잇꽃 꽃잎을 말려 우린 카페인 없는 음료 — 맑고 은은한 풀·꽃 향과 옅은 단맛이 나며 블렌드에 노란·주황색을 더합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -42975,7 +42975,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Safflower",
-      "oneLine": "Safflower petals, also called honghwa, dried and brewed caffeine-free with clear, mild grassy-floral aroma and mild sweetness, adding yellow-orange colour to blends.",
+      "oneLine": "Safflower petals, also called honghwa, dried and brewed caffeine-free with clear — mild grassy-floral aroma and mild sweetness, adding yellow-orange colour to blends.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -42991,7 +42991,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "红花茶",
-      "oneLine": "以又称红花的红花花瓣晾干冲泡的无咖啡因饮品，有清透柔和青草花香与清淡甜味，为拼配增添黄橙色。",
+      "oneLine": "以又称红花的红花花瓣晾干冲泡的无咖啡因饮品——有清透柔和青草花香与清淡甜味，为拼配增添黄橙色。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43007,7 +43007,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紅花茶",
-      "oneLine": "以又稱紅花的紅花花瓣晾乾沖泡的無咖啡因飲品，有清透柔和青草花香與清淡甜味，為拼配增添黃橙色。",
+      "oneLine": "以又稱紅花的紅花花瓣晾乾沖泡的無咖啡因飲品——有清透柔和青草花香與清淡甜味，為拼配增添黃橙色。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43076,7 +43076,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "당아욱",
-      "oneLine": "당아욱 꽃과 잎을 말려 우린 카페인 없는 음료로, 보랏빛 꽃잎이 수색을 물들이고 점액질이 부드러운 질감을 만듭니다.",
+      "oneLine": "당아욱 꽃과 잎을 말려 우린 카페인 없는 음료 — 보랏빛 꽃잎이 수색을 물들이고 점액질이 부드러운 질감을 만듭니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -43092,7 +43092,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Mallow",
-      "oneLine": "Mallow flowers and leaves dried and brewed caffeine-free, purple petals colouring the liquor and mucilage giving a soft texture.",
+      "oneLine": "Mallow flowers and leaves dried and brewed caffeine-free — purple petals colouring the liquor and mucilage giving a soft texture.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -43108,7 +43108,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "锦葵茶",
-      "oneLine": "以锦葵花与叶晾干冲泡的无咖啡因饮品，紫色花瓣染汤色，黏液质带来柔和质感。",
+      "oneLine": "以锦葵花与叶晾干冲泡的无咖啡因饮品——紫色花瓣染汤色，黏液质带来柔和质感。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43124,7 +43124,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "錦葵茶",
-      "oneLine": "以錦葵花與葉晾乾沖泡的無咖啡因飲品，紫色花瓣染湯色，黏液質帶來柔和質感。",
+      "oneLine": "以錦葵花與葉晾乾沖泡的無咖啡因飲品——紫色花瓣染湯色，黏液質帶來柔和質感。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43193,7 +43193,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "자스민꽃",
-      "oneLine": "자스민 꽃봉오리를 말려 우린 카페인 없는 음료로, 맑고 달콤한 흰 꽃 향이 번집니다. 녹차에 향을 입힌 자스민 녹차와는 다릅니다.",
+      "oneLine": "자스민 꽃봉오리를 말려 우린 카페인 없는 음료 — 맑고 달콤한 흰 꽃 향이 번집니다. 녹차에 향을 입힌 자스민 녹차와는 다릅니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -43209,7 +43209,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Jasmine Flower",
-      "oneLine": "Jasmine buds dried and brewed caffeine-free, with clear, sweet white-flower aroma. It differs from jasmine green tea scented with jasmine.",
+      "oneLine": "Jasmine buds dried and brewed caffeine-free, with clear, sweet white-flower aroma — It differs from jasmine green tea scented with jasmine.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -43225,7 +43225,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "茉莉花",
-      "oneLine": "以茉莉花苞晾干冲泡的无咖啡因饮品，有清透甜美的白花香。与茉莉熏香的茉莉绿茶不同。",
+      "oneLine": "以茉莉花苞晾干冲泡的无咖啡因饮品，有清透甜美的白花香——与茉莉熏香的茉莉绿茶不同。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43241,7 +43241,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "茉莉花",
-      "oneLine": "以茉莉花苞晾乾沖泡的無咖啡因飲品，有清透甜美的白花香。與茉莉燻香的茉莉綠茶不同。",
+      "oneLine": "以茉莉花苞晾乾沖泡的無咖啡因飲品，有清透甜美的白花香——與茉莉燻香的茉莉綠茶不同。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43309,7 +43309,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "오렌지꽃",
-      "oneLine": "비터 오렌지 나무의 하얀 꽃을 말려 우린 카페인 없는 음료로, 네롤리를 닮은 우아한 화이트 플로럴 향이 번집니다.",
+      "oneLine": "비터 오렌지 나무의 하얀 꽃을 말려 우린 카페인 없는 음료 — 네롤리를 닮은 우아한 화이트 플로럴 향이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -43325,7 +43325,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Orange Blossom",
-      "oneLine": "White flowers of the bitter orange tree dried and brewed caffeine-free, with elegant neroli-like white-floral aroma spreading through the cup.",
+      "oneLine": "White flowers of the bitter orange tree dried and brewed caffeine-free — with elegant neroli-like white-floral aroma spreading through the cup.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -43341,7 +43341,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "橙花茶",
-      "oneLine": "以苦橙树白花晾干冲泡的无咖啡因饮品，有橙花油般优雅白花香扩散。",
+      "oneLine": "以苦橙树白花晾干冲泡的无咖啡因饮品——有橙花油般优雅白花香扩散。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43357,7 +43357,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "橙花茶",
-      "oneLine": "以苦橙樹白花晾乾沖泡的無咖啡因飲品，有橙花油般優雅白花香擴散。",
+      "oneLine": "以苦橙樹白花晾乾沖泡的無咖啡因飲品——有橙花油般優雅白花香擴散。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43427,7 +43427,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "린든",
-      "oneLine": "피나무 꽃과 포엽을 말려 우린 유럽의 티잔으로, 꿀을 닮은 둥근 꽃향이 번집니다.",
+      "oneLine": "피나무 꽃과 포엽을 말려 우린 유럽의 티잔 — 꿀을 닮은 둥근 꽃향이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -43443,7 +43443,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Linden",
-      "oneLine": "Dried linden flowers and bracts brewed as a European tisane, with round honeyed floral aroma.",
+      "oneLine": "Dried linden flowers and bracts brewed as a European tisane — with round honeyed floral aroma.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -43459,7 +43459,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "菩提花茶",
-      "oneLine": "椴树花与苞片晾干冲泡的欧洲花草茶，蜜般圆润花香展开。",
+      "oneLine": "椴树花与苞片晾干冲泡的欧洲花草茶——蜜般圆润花香展开。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43475,7 +43475,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "菩提花茶",
-      "oneLine": "椴樹花與苞片晾乾沖泡的歐洲花草茶，蜜般圓潤花香展開。",
+      "oneLine": "椴樹花與苞片晾乾沖泡的歐洲花草茶——蜜般圓潤花香展開。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43544,7 +43544,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "수레국화",
-      "oneLine": "유럽 곡물밭의 파란 꽃잎으로, 블렌드의 색 표지로 쓰이며 단독으로는 옅은 풀 향의 가벼운 잔이 됩니다.",
+      "oneLine": "유럽 곡물밭의 파란 꽃잎 — 블렌드의 색 표지로 쓰이며 단독으로는 옅은 풀 향의 가벼운 잔이 됩니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -43560,7 +43560,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Cornflower",
-      "oneLine": "Blue petals from European cornfields, used as a colour marker in blends and light and grassy alone.",
+      "oneLine": "Blue petals from European cornfields — used as a colour marker in blends and light and grassy alone.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -43576,7 +43576,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "矢车菊",
-      "oneLine": "欧洲麦田的蓝花瓣，用作拼配色彩标记，单独冲泡则清淡带青草气。",
+      "oneLine": "欧洲麦田的蓝花瓣，用作拼配色彩标记——单独冲泡则清淡带青草气。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43592,7 +43592,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "矢車菊",
-      "oneLine": "歐洲麥田的藍花瓣，用作拼配色彩標記，單獨沖泡則清淡帶青草氣。",
+      "oneLine": "歐洲麥田的藍花瓣，用作拼配色彩標記——單獨沖泡則清淡帶青草氣。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43662,7 +43662,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "판다누스",
-      "oneLine": "동남아시아 부엌의 판단잎을 말려 우린 음료로, 바닐라·코코넛·갓 지은 밥을 닮은 달콤한 향이 중심입니다.",
+      "oneLine": "동남아시아 부엌의 판단잎을 말려 우린 음료 — 바닐라·코코넛·갓 지은 밥을 닮은 달콤한 향이 중심입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g(잎 2~3장)",
       "rounds": "2회",
@@ -43678,7 +43678,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Pandanus (Pandan Leaf)",
-      "oneLine": "Dried pandan leaf from Southeast Asian kitchens, centred on vanilla, coconut and fresh-rice sweetness.",
+      "oneLine": "Dried pandan leaf from Southeast Asian kitchens — centred on vanilla, coconut and fresh-rice sweetness.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g (2–3 leaves) to 200 ml",
       "rounds": "2 infusions",
@@ -43694,7 +43694,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "班兰叶茶",
-      "oneLine": "东南亚厨房班兰叶干品冲饮，以香草、椰子与新米饭般甜香为中心。",
+      "oneLine": "东南亚厨房班兰叶干品冲饮——以香草、椰子与新米饭般甜香为中心。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配3克（2~3片叶）",
       "rounds": "2泡",
@@ -43710,7 +43710,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "班蘭葉茶",
-      "oneLine": "東南亞廚房班蘭葉乾品沖飲，以香草、椰子與新米飯般甜香為中心。",
+      "oneLine": "東南亞廚房班蘭葉乾品沖飲——以香草、椰子與新米飯般甜香為中心。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配3公克（2~3片葉）",
       "rounds": "2泡",
@@ -43777,7 +43777,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "엘더플라워",
-      "oneLine": "유럽 딱총나무의 늦봄 꽃을 말려 우린 음료로, 머스캣 포도를 닮은 달콤한 꽃향이 맑게 번집니다.",
+      "oneLine": "유럽 딱총나무의 늦봄 꽃을 말려 우린 음료 — 머스캣 포도를 닮은 달콤한 꽃향이 맑게 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -43793,7 +43793,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Elderflower",
-      "oneLine": "Dried late-spring elder blossom, with clear muscat-grape floral sweetness.",
+      "oneLine": "Dried late-spring elder blossom — with clear muscat-grape floral sweetness.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -43809,7 +43809,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "接骨木花茶",
-      "oneLine": "欧洲接骨木晚春花晾干冲饮，麝香葡萄般甜花香清透。",
+      "oneLine": "欧洲接骨木晚春花晾干冲饮——麝香葡萄般甜花香清透。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -43825,7 +43825,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "接骨木花茶",
-      "oneLine": "歐洲接骨木晚春花晾乾沖飲，麝香葡萄般甜花香清透。",
+      "oneLine": "歐洲接骨木晚春花晾乾沖飲——麝香葡萄般甜花香清透。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -43893,7 +43893,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "로즈힙",
-      "oneLine": "장미 열매를 말린 재료로, 새콤한 산미와 붉은 오렌지빛 수색이 특징입니다.",
+      "oneLine": "장미 열매를 말린 재료 — 새콤한 산미와 붉은 오렌지빛 수색이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -43909,7 +43909,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Rosehip",
-      "oneLine": "Dried rose fruit with tart acidity and a red-orange liquor.",
+      "oneLine": "Dried rose fruit — tart acidity and a red-orange liquor.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -43925,7 +43925,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "玫瑰果茶",
-      "oneLine": "玫瑰果干品，酸味鲜明，汤色红橙。",
+      "oneLine": "玫瑰果干品——酸味鲜明，汤色红橙。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -43941,7 +43941,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "玫瑰果茶",
-      "oneLine": "玫瑰果乾品，酸味鮮明，湯色紅橙。",
+      "oneLine": "玫瑰果乾品——酸味鮮明，湯色紅橙。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -44010,7 +44010,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "스피아민트",
-      "oneLine": "카르본 향이 중심인 부드럽고 달콤한 민트 잎차로, 페퍼민트보다 냉감이 둥굽니다.",
+      "oneLine": "카르본 향이 중심인 부드럽고 달콤한 민트 잎차 — 페퍼민트보다 냉감이 둥굽니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -44026,7 +44026,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Spearmint",
-      "oneLine": "A soft, sweet mint leaf tea centred on carvone, rounder in cooling than peppermint.",
+      "oneLine": "A soft, sweet mint leaf tea centred on carvone — rounder in cooling than peppermint.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -44042,7 +44042,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "绿薄荷茶",
-      "oneLine": "以香芹酮为核心的柔和甘甜薄荷叶茶，冷感较胡椒薄荷圆润。",
+      "oneLine": "以香芹酮为核心的柔和甘甜薄荷叶茶——冷感较胡椒薄荷圆润。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -44058,7 +44058,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "綠薄荷茶",
-      "oneLine": "以香芹酮為核心的柔和甘甜薄荷葉茶，冷感較胡椒薄荷圓潤。",
+      "oneLine": "以香芹酮為核心的柔和甘甜薄荷葉茶——冷感較胡椒薄荷圓潤。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -44126,7 +44126,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "동아",
-      "oneLine": "동아와 설탕을 졸인 당전을 물에 풀어 마시는 대만 옛날 맛 음료로, 카라멜 향의 단맛이 중심입니다.",
+      "oneLine": "동아와 설탕을 졸인 당전을 물에 풀어 마시는 대만 옛날 맛 음료 — 카라멜 향의 단맛이 중심입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "물 500ml에 동아당전 60g",
       "rounds": "1회",
@@ -44142,7 +44142,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Winter Melon Tea",
-      "oneLine": "A Taiwanese old-time drink of winter-melon sugar brick dissolved in water, centred on caramel sweetness.",
+      "oneLine": "A Taiwanese old-time drink of winter-melon sugar brick dissolved in water — centred on caramel sweetness.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "60 g winter melon brick to 500 ml water",
       "rounds": "1 infusion",
@@ -44158,7 +44158,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "冬瓜茶",
-      "oneLine": "冬瓜与糖熬成糖砖冲水溶解的台湾古早味饮品，以焦糖甜香为中心。",
+      "oneLine": "冬瓜与糖熬成糖砖冲水溶解的台湾古早味饮品——以焦糖甜香为中心。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "500毫升水配60克冬瓜糖砖",
       "rounds": "1次",
@@ -44174,7 +44174,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "冬瓜茶",
-      "oneLine": "冬瓜與糖熬成糖磚沖水溶解的台灣古早味飲品，以焦糖甜香為中心。",
+      "oneLine": "冬瓜與糖熬成糖磚沖水溶解的台灣古早味飲品——以焦糖甜香為中心。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "500毫升水配60公克冬瓜糖磚",
       "rounds": "1次",
@@ -44241,7 +44241,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "백리향",
-      "oneLine": "지중해 타임(Thymus vulgaris)을 우린 음료로, 알싸하고 따뜻한 허브 향이 중심입니다. 한국 자생 백리향과는 종이 다릅니다.",
+      "oneLine": "지중해 타임(Thymus vulgaris)을 우린 음료 — 알싸하고 따뜻한 허브 향이 중심입니다. 한국 자생 백리향과는 종이 다릅니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -44257,7 +44257,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Thyme",
-      "oneLine": "Mediterranean thyme (Thymus vulgaris) infused, pungent and warm; a different species from Korean baekrihyang.",
+      "oneLine": "Mediterranean thyme (Thymus vulgaris) infused, pungent and warm — a different species from Korean baekrihyang.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -44273,7 +44273,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "百里香",
-      "oneLine": "地中海百里香（Thymus vulgaris）冲饮，辛暖草本香为中心，与韩国自生百里香异种。",
+      "oneLine": "地中海百里香（Thymus vulgaris）冲饮——辛暖草本香为中心，与韩国自生百里香异种。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -44289,7 +44289,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "百里香",
-      "oneLine": "地中海百里香（Thymus vulgaris）沖飲，辛暖草本香為中心，與韓國自生百里香異種。",
+      "oneLine": "地中海百里香（Thymus vulgaris）沖飲——辛暖草本香為中心，與韓國自生百里香異種。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -44356,7 +44356,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "툴시 (홀리 바질)",
-      "oneLine": "인도 홀리 바질 툴시의 말린 잎을 우린 음료로, 정향·후추를 닮은 알싸한 향이 중심입니다.",
+      "oneLine": "인도 홀리 바질 툴시의 말린 잎을 우린 음료 — 정향·후추를 닮은 알싸한 향이 중심입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -44372,7 +44372,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Tulsi (Holy Basil)",
-      "oneLine": "Dried tulsi (holy basil) leaf infused, centred on clove- and pepper-like pungency.",
+      "oneLine": "Dried tulsi (holy basil) leaf infused — centred on clove- and pepper-like pungency.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -44388,7 +44388,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "圣罗勒",
-      "oneLine": "印度圣罗勒图尔西干叶冲饮，以丁香、胡椒般辛香为中心。",
+      "oneLine": "印度圣罗勒图尔西干叶冲饮——以丁香、胡椒般辛香为中心。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -44404,7 +44404,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "聖羅勒",
-      "oneLine": "印度聖羅勒圖爾西乾葉沖飲，以丁香、胡椒般辛香為中心。",
+      "oneLine": "印度聖羅勒圖爾西乾葉沖飲——以丁香、胡椒般辛香為中心。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -44471,7 +44471,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "펜넬",
-      "oneLine": "펜넬 씨앗을 우린 음료로, 아니스·감초를 닮은 달콤한 향이 부드럽게 번집니다.",
+      "oneLine": "펜넬 씨앗을 우린 음료 — 아니스·감초를 닮은 달콤한 향이 부드럽게 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -44487,7 +44487,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Fennel",
-      "oneLine": "Fennel seed infused, with soft sweet anise- and liquorice-like aroma.",
+      "oneLine": "Fennel seed infused — with soft sweet anise- and liquorice-like aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -44503,7 +44503,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "小茴香",
-      "oneLine": "茴香籽冲饮，八角、甘草般甜香柔和展开。",
+      "oneLine": "茴香籽冲饮——八角、甘草般甜香柔和展开。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -44519,7 +44519,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "小茴香",
-      "oneLine": "茴香籽沖飲，八角、甘草般甜香柔和展開。",
+      "oneLine": "茴香籽沖飲——八角、甘草般甜香柔和展開。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -44586,7 +44586,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "아니스",
-      "oneLine": "아니스 씨앗을 우린 음료로, 감초처럼 달콤한 향이 부드럽게 번집니다. 팔각과는 다른 식물입니다.",
+      "oneLine": "아니스 씨앗을 우린 음료 — 감초처럼 달콤한 향이 부드럽게 번집니다. 팔각과는 다른 식물입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -44602,7 +44602,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Anise",
-      "oneLine": "Anise seed infused, liquorice-sweet and soft; a different plant from star anise.",
+      "oneLine": "Anise seed infused, liquorice-sweet and soft — a different plant from star anise.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -44618,7 +44618,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "茴芹",
-      "oneLine": "茴芹籽冲饮，甘草般甜香柔和；与八角是不同植物。",
+      "oneLine": "茴芹籽冲饮，甘草般甜香柔和——与八角是不同植物。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -44634,7 +44634,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "茴芹",
-      "oneLine": "茴芹籽沖飲，甘草般甜香柔和；與八角是不同植物。",
+      "oneLine": "茴芹籽沖飲，甘草般甜香柔和——與八角是不同植物。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -44701,7 +44701,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "마리골드",
-      "oneLine": "금빛 꽃을 우린 음료로, 천수국속과 금잔화는 다른 식물이므로 학명 확인이 필요합니다.",
+      "oneLine": "금빛 꽃을 우린 음료 — 천수국속과 금잔화는 다른 식물이므로 학명 확인이 필요합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g(꽃 2~3송이)",
       "rounds": "2회",
@@ -44717,7 +44717,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Marigold",
-      "oneLine": "Golden flowers infused; Tagetes and calendula are different plants, so check the botanical name.",
+      "oneLine": "Golden flowers infused — Tagetes and calendula are different plants, so check the botanical name.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g (2–3 flowers) to 200 ml",
       "rounds": "2 infusions",
@@ -44733,7 +44733,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "万寿菊",
-      "oneLine": "金色花冲饮；万寿菊属与金盏花是不同植物，须核对学名。",
+      "oneLine": "金色花冲饮——万寿菊属与金盏花是不同植物，须核对学名。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克(2~3朵花)",
       "rounds": "2泡",
@@ -44749,7 +44749,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "萬壽菊",
-      "oneLine": "金色花沖飲；萬壽菊屬與金盞花是不同植物，須核對學名。",
+      "oneLine": "金色花沖飲——萬壽菊屬與金盞花是不同植物，須核對學名。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克(2~3朵花)",
       "rounds": "2泡",
@@ -44816,7 +44816,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "세이지",
-      "oneLine": "지중해 세이지 잎을 우린 음료로, 흙 향과 청량감이 겹치는 드라이한 잔입니다.",
+      "oneLine": "지중해 세이지 잎을 우린 음료 — 흙 향과 청량감이 겹치는 드라이한 잔입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -44832,7 +44832,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Sage",
-      "oneLine": "Mediterranean sage leaf infused, earthy and fresh, a dry cup.",
+      "oneLine": "Mediterranean sage leaf infused — earthy and fresh, a dry cup.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -44848,7 +44848,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "鼠尾草",
-      "oneLine": "地中海鼠尾草叶冲饮，土香与清凉交叠，滋味干爽。",
+      "oneLine": "地中海鼠尾草叶冲饮——土香与清凉交叠，滋味干爽。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -44864,7 +44864,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "鼠尾草",
-      "oneLine": "地中海鼠尾草葉沖飲，土香與清涼交疊，滋味乾爽。",
+      "oneLine": "地中海鼠尾草葉沖飲——土香與清涼交疊，滋味乾爽。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -44931,7 +44931,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "레몬버베나",
-      "oneLine": "남아메리카 원산 레몬버베나 잎을 우린 음료로, 레몬 사탕 같은 시트러스 향이 진합니다.",
+      "oneLine": "남아메리카 원산 레몬버베나 잎을 우린 음료 — 레몬 사탕 같은 시트러스 향이 진합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -44947,7 +44947,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Lemon Verbena",
-      "oneLine": "South American lemon verbena leaf infused, with strong lemon-drop citrus aroma.",
+      "oneLine": "South American lemon verbena leaf infused — with strong lemon-drop citrus aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -44963,7 +44963,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "柠檬马鞭草",
-      "oneLine": "南美洲柠檬马鞭草叶冲饮，柠檬糖般柑橘香浓郁。",
+      "oneLine": "南美洲柠檬马鞭草叶冲饮——柠檬糖般柑橘香浓郁。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -44979,7 +44979,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "檸檬馬鞭草",
-      "oneLine": "南美洲檸檬馬鞭草葉沖飲，檸檬糖般柑橘香濃郁。",
+      "oneLine": "南美洲檸檬馬鞭草葉沖飲——檸檬糖般柑橘香濃郁。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -45045,7 +45045,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "사프란",
-      "oneLine": "크로커스 암술을 말린 사프란 실 몇 가닥을 우린 음료로, 황금빛 수색과 꿀·건초 향이 특징입니다.",
+      "oneLine": "크로커스 암술을 말린 사프란 실 몇 가닥을 우린 음료 — 황금빛 수색과 꿀·건초 향이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 0.1g(실 10~15올)",
       "rounds": "1회",
@@ -45061,7 +45061,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Saffron",
-      "oneLine": "A few threads of dried crocus stigma infused, golden with honey-and-hay aroma.",
+      "oneLine": "A few threads of dried crocus stigma infused — golden with honey-and-hay aroma.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "0.1 g (10–15 threads) to 200 ml",
       "rounds": "1 infusion",
@@ -45077,7 +45077,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "藏红花",
-      "oneLine": "数根藏红花丝冲饮，汤色金黄，蜂蜜干草香为特征。",
+      "oneLine": "数根藏红花丝冲饮——汤色金黄，蜂蜜干草香为特征。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配0.1克(10~15根丝)",
       "rounds": "1泡",
@@ -45093,7 +45093,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "藏紅花",
-      "oneLine": "數根藏紅花絲沖飲，湯色金黃，蜂蜜乾草香為特徵。",
+      "oneLine": "數根藏紅花絲沖飲——湯色金黃，蜂蜜乾草香為特徵。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配0.1公克(10~15根絲)",
       "rounds": "1泡",
@@ -45160,7 +45160,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "호로파",
-      "oneLine": "호로파 씨앗을 덖어 끓인 음료로, 메이플시럽 같은 향과 쓴맛 뒤의 고소함이 특징입니다.",
+      "oneLine": "호로파 씨앗을 덖어 끓인 음료 — 메이플시럽 같은 향과 쓴맛 뒤의 고소함이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -45176,7 +45176,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Fenugreek",
-      "oneLine": "Fenugreek seed roasted and boiled, maple-like aroma with bitterness and nutty finish.",
+      "oneLine": "Fenugreek seed roasted and boiled — maple-like aroma with bitterness and nutty finish.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -45192,7 +45192,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "胡芦巴",
-      "oneLine": "胡芦巴籽烘焙后煮饮，枫糖般香气与苦后坚果韵为特征。",
+      "oneLine": "胡芦巴籽烘焙后煮饮——枫糖般香气与苦后坚果韵为特征。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -45208,7 +45208,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "胡蘆巴",
-      "oneLine": "胡蘆巴籽烘焙後煮飲，楓糖般香氣與苦後堅果韻為特徵。",
+      "oneLine": "胡蘆巴籽烘焙後煮飲——楓糖般香氣與苦後堅果韻為特徵。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -45276,7 +45276,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "장미",
-      "oneLine": "장미 봉오리를 말려 우린 음료로, 맑은 장미 향과 옅은 단맛이 번집니다.",
+      "oneLine": "장미 봉오리를 말려 우린 음료 — 맑은 장미 향과 옅은 단맛이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 4g",
       "rounds": "2회",
@@ -45292,7 +45292,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Rose Bud Tea",
-      "oneLine": "Dried rose buds infused, clear rose aroma with mild sweetness.",
+      "oneLine": "Dried rose buds infused — clear rose aroma with mild sweetness.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "4 g to 200 ml",
       "rounds": "2 infusions",
@@ -45308,7 +45308,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "玫瑰花茶",
-      "oneLine": "玫瑰花蕾晾干冲饮，清透玫瑰香与淡甜展开。",
+      "oneLine": "玫瑰花蕾晾干冲饮——清透玫瑰香与淡甜展开。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配4克",
       "rounds": "2泡",
@@ -45324,7 +45324,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "玫瑰花茶",
-      "oneLine": "玫瑰花蕾晾乾沖飲，清透玫瑰香與淡甜展開。",
+      "oneLine": "玫瑰花蕾晾乾沖飲——清透玫瑰香與淡甜展開。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配4公克",
       "rounds": "2泡",
@@ -45392,7 +45392,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "버터플라이피",
-      "oneLine": "파란 꽃을 우린 음료로, 산을 더하면 보라빛으로 변하는 색이 주인공입니다.",
+      "oneLine": "파란 꽃을 우린 음료 — 산을 더하면 보라빛으로 변하는 색이 주인공입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 꽃 5~6송이",
       "rounds": "2회",
@@ -45408,7 +45408,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Butterfly Pea",
-      "oneLine": "Blue flowers infused; colour, shifting purple with acid, is the protagonist.",
+      "oneLine": "Blue flowers infused — colour, shifting purple with acid, is the protagonist.",
       "oxidation": "none · caffeine-free",
       "ratioNote": "5–6 flowers to 200 ml",
       "rounds": "2 infusions",
@@ -45424,7 +45424,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "蝶豆花茶",
-      "oneLine": "蓝花冲饮，加酸变紫，色彩是主角。",
+      "oneLine": "蓝花冲饮，加酸变紫——色彩是主角。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配5~6朵花",
       "rounds": "2泡",
@@ -45440,7 +45440,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蝶豆花茶",
-      "oneLine": "藍花沖飲，加酸變紫，色彩是主角。",
+      "oneLine": "藍花沖飲，加酸變紫——色彩是主角。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配5~6朵花",
       "rounds": "2泡",
@@ -45508,7 +45508,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "아조레스",
-      "oneLine": "대서양 화산섬 상미겔에서 이어진 홍차로, 맑은 수색과 부드러운 맥아 단맛이 특징입니다.",
+      "oneLine": "대서양 화산섬 상미겔에서 이어진 홍차 — 맑은 수색과 부드러운 맥아 단맛이 특징입니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -45524,7 +45524,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Azores Black Tea",
-      "oneLine": "Black tea from São Miguel, a volcanic Atlantic island, with a clear liquor and soft malt sweetness.",
+      "oneLine": "Black tea from São Miguel, a volcanic Atlantic island — with a clear liquor and soft malt sweetness.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -45540,7 +45540,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "亚速尔红茶",
-      "oneLine": "来自大西洋火山岛圣米格尔的红茶，茶汤清澈，麦芽甜柔和。",
+      "oneLine": "来自大西洋火山岛圣米格尔的红茶——茶汤清澈，麦芽甜柔和。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -45556,7 +45556,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "亞速爾紅茶",
-      "oneLine": "來自大西洋火山島聖米格爾的紅茶，茶湯清澈，麥芽甜柔和。",
+      "oneLine": "來自大西洋火山島聖米格爾的紅茶——茶湯清澈，麥芽甜柔和。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -45623,7 +45623,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "크라스노다르",
-      "oneLine": "흑해 연안 소치 일대의 홍차로, 진한 수색과 구수한 맥아 향, 또렷한 떫음이 특징입니다.",
+      "oneLine": "흑해 연안 소치 일대의 홍차 — 진한 수색과 구수한 맥아 향, 또렷한 떫음이 특징입니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -45639,7 +45639,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Krasnodar Black Tea",
-      "oneLine": "Black tea from the Sochi district on the Black Sea, with a deep liquor, savoury malt aroma and clear astringency.",
+      "oneLine": "Black tea from the Sochi district on the Black Sea — with a deep liquor, savoury malt aroma and clear astringency.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -45655,7 +45655,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "克拉斯诺达尔红茶",
-      "oneLine": "来自黑海沿岸索契一带的红茶，茶汤浓深，麦芽醇香，涩感清晰。",
+      "oneLine": "来自黑海沿岸索契一带的红茶——茶汤浓深，麦芽醇香，涩感清晰。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -45671,7 +45671,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "克拉斯諾達爾紅茶",
-      "oneLine": "來自黑海沿岸索契一帶的紅茶，茶湯濃深，麥芽醇香，澀感清晰。",
+      "oneLine": "來自黑海沿岸索契一帶的紅茶——茶湯濃深，麥芽醇香，澀感清晰。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -45739,7 +45739,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "랭캐란",
-      "oneLine": "카스피해 연안 랭캐란의 홍차로, 진한 수색과 맥아 단맛, 단단한 바디가 특징입니다.",
+      "oneLine": "카스피해 연안 랭캐란의 홍차 — 진한 수색과 맥아 단맛, 단단한 바디가 특징입니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -45755,7 +45755,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Lankaran Black Tea",
-      "oneLine": "Black tea from Lankaran on the Caspian coast, with a deep liquor, malt sweetness and a firm body.",
+      "oneLine": "Black tea from Lankaran on the Caspian coast — with a deep liquor, malt sweetness and a firm body.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -45771,7 +45771,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "连科兰红茶",
-      "oneLine": "来自里海沿岸连科兰的红茶，茶汤浓深，麦芽甜，茶体扎实。",
+      "oneLine": "来自里海沿岸连科兰的红茶——茶汤浓深，麦芽甜，茶体扎实。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -45787,7 +45787,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "連科蘭紅茶",
-      "oneLine": "來自裏海沿岸連科蘭的紅茶，茶湯濃深，麥芽甜，茶體扎實。",
+      "oneLine": "來自裏海沿岸連科蘭的紅茶——茶湯濃深，麥芽甜，茶體扎實。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -45854,7 +45854,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "찰스턴",
-      "oneLine": "미국 와드말로섬에서 기른 홍차로, 맑은 수색과 부드러운 맥아 단맛이 특징입니다.",
+      "oneLine": "미국 와드말로섬에서 기른 홍차 — 맑은 수색과 부드러운 맥아 단맛이 특징입니다.",
       "oxidation": "100%",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -45870,7 +45870,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Charleston Black Tea",
-      "oneLine": "Black tea grown on Wadmalaw Island in the United States, with a clear liquor and soft malt sweetness.",
+      "oneLine": "Black tea grown on Wadmalaw Island in the United States — with a clear liquor and soft malt sweetness.",
       "oxidation": "100%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -45886,7 +45886,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "查尔斯顿红茶",
-      "oneLine": "产于美国瓦德马洛岛的红茶，茶汤清澈，麦芽甜柔和。",
+      "oneLine": "产于美国瓦德马洛岛的红茶——茶汤清澈，麦芽甜柔和。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -45902,7 +45902,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "查爾斯頓紅茶",
-      "oneLine": "產於美國瓦德馬洛島的紅茶，茶湯清澈，麥芽甜柔和。",
+      "oneLine": "產於美國瓦德馬洛島的紅茶——茶湯清澈，麥芽甜柔和。",
       "oxidation": "100%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -45969,7 +45969,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "카스카라",
-      "oneLine": "커피 열매 껍질과 과육을 말려 우려 마시는, 건포도와 히비스커스를 닮은 새콤한 침출액입니다.",
+      "oneLine": "커피 열매 껍질과 과육을 말려 우려 마시는 침출액 — 건포도와 히비스커스를 닮은 새콤함이 특징입니다.",
       "oxidation": "무산화 · 카페인 적음",
       "ratioNote": "200ml에 5g",
       "rounds": "2회",
@@ -45985,7 +45985,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Cascara",
-      "oneLine": "An infusion of dried coffee-cherry skin and pulp, tart and sweet like raisins and hibiscus.",
+      "oneLine": "An infusion of dried coffee-cherry skin and pulp — tart and sweet like raisins and hibiscus.",
       "oxidation": "No oxidation · low caffeine",
       "ratioNote": "5 g to 200 ml",
       "rounds": "2 infusions",
@@ -46001,7 +46001,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "咖啡果皮茶",
-      "oneLine": "用咖啡果皮与果肉晒干冲泡，带葡萄干与洛神花般酸甜的浸出液。",
+      "oneLine": "用咖啡果皮与果肉晒干冲泡——带葡萄干与洛神花般酸甜的浸出液。",
       "oxidation": "无氧化 · 咖啡因少",
       "ratioNote": "200毫升配5克",
       "rounds": "2泡",
@@ -46017,7 +46017,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "咖啡果皮茶",
-      "oneLine": "用咖啡果皮與果肉曬乾沖泡，帶葡萄乾與洛神花般酸甜的浸出液。",
+      "oneLine": "用咖啡果皮與果肉曬乾沖泡——帶葡萄乾與洛神花般酸甜的浸出液。",
       "oxidation": "無氧化 · 咖啡因少",
       "ratioNote": "200毫升配5公克",
       "rounds": "2泡",
@@ -46084,7 +46084,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "민들레",
-      "oneLine": "민들레 뿌리를 덖거나 잎을 말려 우린 음료로, 구수한 덖음 향과 쌉쌀함이 특징입니다.",
+      "oneLine": "민들레 뿌리를 덖거나 잎을 말려 우린 음료 — 구수한 덖음 향과 쌉쌀함이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -46100,7 +46100,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Dandelion Tea",
-      "oneLine": "Roasted dandelion root or dried leaf infused, savoury roast aroma and bitterness.",
+      "oneLine": "Roasted dandelion root or dried leaf infused — savoury roast aroma and bitterness.",
       "oxidation": "No oxidation · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -46116,7 +46116,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "蒲公英茶",
-      "oneLine": "蒲公英根烘焙或叶晾干冲饮，醇香烘焙气与苦味为特征。",
+      "oneLine": "蒲公英根烘焙或叶晾干冲饮——醇香烘焙气与苦味为特征。",
       "oxidation": "无氧化 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -46132,7 +46132,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "蒲公英茶",
-      "oneLine": "蒲公英根烘焙或葉晾乾沖飲，醇香烘焙氣與苦味為特徵。",
+      "oneLine": "蒲公英根烘焙或葉晾乾沖飲——醇香烘焙氣與苦味為特徵。",
       "oxidation": "無氧化 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -46198,7 +46198,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "모과",
-      "oneLine": "모과를 꿀·설탕에 재운 청을 뜨거운 물에 푼 한국 겨울 음료로, 진한 향과 새콤달콤함이 특징입니다.",
+      "oneLine": "모과를 꿀·설탕에 재운 청을 뜨거운 물에 푼 한국 겨울 음료 — 진한 향과 새콤달콤함이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 청 2큰술",
       "rounds": "1회",
@@ -46214,7 +46214,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Quince Tea",
-      "oneLine": "Korean winter drink of quince preserved in honey or sugar, dissolved hot; strong aroma, sweet-tart.",
+      "oneLine": "Korean winter drink of quince preserved in honey or sugar, dissolved hot — strong aroma, sweet-tart.",
       "oxidation": "No oxidation · caffeine-free",
       "ratioNote": "2 tbsp syrup to 200 ml",
       "rounds": "1 serving",
@@ -46230,7 +46230,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "木瓜茶",
-      "oneLine": "木瓜以蜂蜜、糖腌渍后热水冲开的韩国冬季饮品，浓香酸甜为特征。",
+      "oneLine": "木瓜以蜂蜜、糖腌渍后热水冲开的韩国冬季饮品——浓香酸甜为特征。",
       "oxidation": "无氧化 · 无咖啡因",
       "ratioNote": "200毫升配2大勺糖浆",
       "rounds": "1次",
@@ -46246,7 +46246,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "木瓜茶",
-      "oneLine": "木瓜以蜂蜜、糖醃漬後熱水沖開的韓國冬季飲品，濃香酸甜為特徵。",
+      "oneLine": "木瓜以蜂蜜、糖醃漬後熱水沖開的韓國冬季飲品——濃香酸甜為特徵。",
       "oxidation": "無氧化 · 無咖啡因",
       "ratioNote": "200毫升配2大勺糖漿",
       "rounds": "1次",
@@ -46312,7 +46312,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "솔잎",
-      "oneLine": "소나무 새순을 말려 우린 음료로, 맑은 솔향과 담백한 맛이 특징입니다.",
+      "oneLine": "소나무 새순을 말려 우린 음료 — 맑은 솔향과 담백한 맛이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 3g",
       "rounds": "2회",
@@ -46328,7 +46328,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Pine Needle Tea",
-      "oneLine": "Dried pine shoots infused, clear pine aroma and plain taste.",
+      "oneLine": "Dried pine shoots infused — clear pine aroma and plain taste.",
       "oxidation": "No oxidation · caffeine-free",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2 infusions",
@@ -46344,7 +46344,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "松叶茶",
-      "oneLine": "松树新梢晾干冲饮，清透松香与清淡滋味为特征。",
+      "oneLine": "松树新梢晾干冲饮——清透松香与清淡滋味为特征。",
       "oxidation": "无氧化 · 无咖啡因",
       "ratioNote": "200毫升配3克",
       "rounds": "2泡",
@@ -46360,7 +46360,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "松葉茶",
-      "oneLine": "松樹新梢晾乾沖飲，清透松香與清淡滋味為特徵。",
+      "oneLine": "松樹新梢晾乾沖飲——清透松香與清淡滋味為特徵。",
       "oxidation": "無氧化 · 無咖啡因",
       "ratioNote": "200毫升配3公克",
       "rounds": "2泡",
@@ -46428,7 +46428,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "카리가네차",
-      "oneLine": "교쿠로와 고급 센차의 줄기를 모아 만든 일본 줄기차로, 쓴맛 없이 달고 감칠맛이 부드럽습니다.",
+      "oneLine": "교쿠로와 고급 센차의 줄기를 모아 만든 일본 줄기차 — 쓴맛 없이 달고 감칠맛이 부드럽습니다.",
       "oxidation": "0%",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
@@ -46444,7 +46444,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Karigane",
-      "oneLine": "A Japanese stem tea from gyokuro and fine sencha stems, sweet and softly savoury with little bitterness.",
+      "oneLine": "A Japanese stem tea from gyokuro and fine sencha stems — sweet and softly savoury with little bitterness.",
       "oxidation": "0%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
@@ -46460,7 +46460,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "雁音茶",
-      "oneLine": "收集玉露与高级煎茶茶茎制成的日本茎茶，无苦味，甘甜而鲜味柔和。",
+      "oneLine": "收集玉露与高级煎茶茶茎制成的日本茎茶——无苦味，甘甜而鲜味柔和。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
@@ -46476,7 +46476,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "雁音茶",
-      "oneLine": "收集玉露與高級煎茶茶莖製成的日本莖茶，無苦味，甘甜而鮮味柔和。",
+      "oneLine": "收集玉露與高級煎茶茶莖製成的日本莖茶——無苦味，甘甜而鮮味柔和。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
@@ -46543,7 +46543,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "바타바타차",
-      "oneLine": "여름 잎을 곰팡이로 후발효시켜 끓인 뒤 거품을 내어 마시는 도야마 아사히의 흑차입니다.",
+      "oneLine": "도야마 아사히의 흑차 — 여름 잎을 곰팡이로 후발효시켜 끓인 뒤 거품을 내어 마십니다.",
       "oxidation": "후발효",
       "ratioNote": "300ml에 5g",
       "rounds": "2회",
@@ -46559,7 +46559,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Batabatacha",
-      "oneLine": "A dark tea from Asahi, Toyama, mould-fermented from summer leaves, then boiled and whisked to a foam.",
+      "oneLine": "A dark tea from Asahi, Toyama — mould-fermented from summer leaves, then boiled and whisked to a foam.",
       "oxidation": "Post-fermented",
       "ratioNote": "5 g to 300 ml",
       "rounds": "2 servings",
@@ -46575,7 +46575,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "巴塔巴塔茶",
-      "oneLine": "富山朝日的黑茶，夏叶经霉菌后发酵，煮后打泡饮用。",
+      "oneLine": "富山朝日的黑茶——夏叶经霉菌后发酵，煮后打泡饮用。",
       "oxidation": "后发酵",
       "ratioNote": "300毫升配5克",
       "rounds": "2次",
@@ -46591,7 +46591,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "巴塔巴塔茶",
-      "oneLine": "富山朝日的黑茶，夏葉經霉菌後發酵，煮後打泡飲用。",
+      "oneLine": "富山朝日的黑茶——夏葉經霉菌後發酵，煮後打泡飲用。",
       "oxidation": "後發酵",
       "ratioNote": "300毫升配5公克",
       "rounds": "2次",
@@ -46658,7 +46658,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "사야마차",
-      "oneLine": "사이타마 서남부의 두꺼운 잎으로 만드는 센차로, 강한 화입의 구수함과 힘 있는 맛이 특징입니다.",
+      "oneLine": "사이타마 서남부의 두꺼운 잎으로 만드는 센차 — 강한 화입의 구수함과 힘 있는 맛이 특징입니다.",
       "oxidation": "0%",
       "ratioNote": "200ml에 3g",
       "rounds": "2~3회",
@@ -46674,7 +46674,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Sayama Tea",
-      "oneLine": "Sencha from thick leaves in southwestern Saitama, marked by strong final firing and a forceful taste.",
+      "oneLine": "Sencha from thick leaves in southwestern Saitama — marked by strong final firing and a forceful taste.",
       "oxidation": "0%",
       "ratioNote": "3 g to 200 ml",
       "rounds": "2–3 infusions",
@@ -46690,7 +46690,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "狭山茶",
-      "oneLine": "以埼玉西南部厚叶制作的煎茶，以强火焙香与有力滋味为特征。",
+      "oneLine": "以埼玉西南部厚叶制作的煎茶——以强火焙香与有力滋味为特征。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3克",
       "rounds": "2~3泡",
@@ -46706,7 +46706,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "狹山茶",
-      "oneLine": "以埼玉西南部厚葉製作的煎茶，以強火焙香與有力滋味為特徵。",
+      "oneLine": "以埼玉西南部厚葉製作的煎茶——以強火焙香與有力滋味為特徵。",
       "oxidation": "0%",
       "ratioNote": "200毫升配3公克",
       "rounds": "2~3泡",
@@ -48045,7 +48045,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "제라늄",
-      "oneLine": "향기 제라늄 잎을 우린 음료로, 장미·레몬·허브 향이 맑게 번집니다. 진짜 제라늄속과는 다른 식물입니다.",
+      "oneLine": "향기 제라늄 잎을 우린 음료 — 장미·레몬·허브 향이 맑게 번집니다. 진짜 제라늄속과는 다른 식물입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g (잎 2~3장)",
       "rounds": "2회",
@@ -48061,7 +48061,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Geranium",
-      "oneLine": "Scented geranium leaf infused, rose, lemon and herbal freshness; not true Geranium.",
+      "oneLine": "Scented geranium leaf infused, rose, lemon and herbal freshness — not true Geranium.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g (2–3 leaves) to 200 ml",
       "rounds": "2 infusions",
@@ -48077,7 +48077,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "香叶天竺葵茶",
-      "oneLine": "香叶天竺葵叶冲饮，玫瑰、柠檬与草本清凉展开；非真正老鹳草属。",
+      "oneLine": "香叶天竺葵叶冲饮，玫瑰、柠檬与草本清凉展开——非真正老鹳草属。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克（2~3片叶）",
       "rounds": "2泡",
@@ -48093,7 +48093,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "香葉天竺葵茶",
-      "oneLine": "香葉天竺葵葉沖飲，玫瑰、檸檬與草本清涼展開；非真正老鸛草屬。",
+      "oneLine": "香葉天竺葵葉沖飲，玫瑰、檸檬與草本清涼展開——非真正老鸛草屬。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克（2~3片葉）",
       "rounds": "2泡",
@@ -48745,7 +48745,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "누룽지",
-      "oneLine": "솥 바닥에 눌은 밥을 끓여 낸 음료로, 덖은 쌀의 구수함과 은은한 단맛이 특징입니다.",
+      "oneLine": "솥 바닥에 눌은 밥을 끓여 낸 음료 — 덖은 쌀의 구수함과 은은한 단맛이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 누룽지 30g",
       "rounds": "2회",
@@ -48761,7 +48761,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Nurungji",
-      "oneLine": "Scorched pot rice boiled into a drink, toasted-rice savouriness and mild sweetness.",
+      "oneLine": "Scorched pot rice boiled into a drink — toasted-rice savouriness and mild sweetness.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "30 g nurungji to 500 ml",
       "rounds": "2 infusions",
@@ -48777,7 +48777,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "锅巴",
-      "oneLine": "锅底焦饭煮成的饮品，烘米醇香与淡甜为特征。",
+      "oneLine": "锅底焦饭煮成的饮品——烘米醇香与淡甜为特征。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "500毫升配锅巴30克",
       "rounds": "2泡",
@@ -48793,7 +48793,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "鍋巴",
-      "oneLine": "鍋底焦飯煮成的飲品，烘米醇香與淡甜為特徵。",
+      "oneLine": "鍋底焦飯煮成的飲品——烘米醇香與淡甜為特徵。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "500毫升配鍋巴30公克",
       "rounds": "2泡",
@@ -48861,7 +48861,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "당귀",
-      "oneLine": "당귀 뿌리를 달인 음료로, 달콤하고 알싸한 약초 향이 특징입니다. 종 구분이 필요합니다.",
+      "oneLine": "당귀 뿌리를 달인 음료 — 달콤하고 알싸한 약초 향이 특징입니다. 종 구분이 필요합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 5g",
       "rounds": "2회",
@@ -48877,7 +48877,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Angelica",
-      "oneLine": "Angelica root decoction, sweet pungent herbal aroma; species distinction required.",
+      "oneLine": "Angelica root decoction, sweet pungent herbal aroma — species distinction required.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "5 g to 500 ml",
       "rounds": "2 infusions",
@@ -48893,7 +48893,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "当归",
-      "oneLine": "当归根煎饮，甜辛药草香为特征，须区分物种。",
+      "oneLine": "当归根煎饮——甜辛药草香为特征，须区分物种。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "500毫升配5克",
       "rounds": "2泡",
@@ -48909,7 +48909,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "當歸",
-      "oneLine": "當歸根煎飲，甜辛藥草香為特徵，須區分物種。",
+      "oneLine": "當歸根煎飲——甜辛藥草香為特徵，須區分物種。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "500毫升配5公克",
       "rounds": "2泡",
@@ -48978,7 +48978,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "동백",
-      "oneLine": "동백꽃을 말려 우린 음료로, 연분홍 수색과 은은한 꽃향이 특징입니다. 차나무 잎차와는 다릅니다.",
+      "oneLine": "동백꽃을 말려 우린 음료 — 연분홍 수색과 은은한 꽃향이 특징입니다. 차나무 잎차와는 다릅니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 2g (꽃 2~3송이)",
       "rounds": "2회",
@@ -48994,7 +48994,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Camellia",
-      "oneLine": "Dried camellia blossom infused, pale pink liquor and gentle floral aroma; not leaf tea.",
+      "oneLine": "Dried camellia blossom infused, pale pink liquor and gentle floral aroma — not leaf tea.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g (2–3 blossoms) to 300 ml",
       "rounds": "2 infusions",
@@ -49010,7 +49010,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "山茶花",
-      "oneLine": "山茶花晾干冲饮，淡粉汤色与淡淡花香为特征，非叶茶。",
+      "oneLine": "山茶花晾干冲饮——淡粉汤色与淡淡花香为特征，非叶茶。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配2克（2~3朵）",
       "rounds": "2泡",
@@ -49026,7 +49026,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "山茶花",
-      "oneLine": "山茶花晾乾沖飲，淡粉湯色與淡淡花香為特徵，非葉茶。",
+      "oneLine": "山茶花晾乾沖飲——淡粉湯色與淡淡花香為特徵，非葉茶。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配2公克（2~3朵）",
       "rounds": "2泡",
@@ -49096,7 +49096,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "목련",
-      "oneLine": "목련 꽃봉오리를 말려 우린 음료로, 알싸하고 시원한 꽃향이 특징입니다.",
+      "oneLine": "목련 꽃봉오리를 말려 우린 음료 — 알싸하고 시원한 꽃향이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 2g (봉오리 3~4개)",
       "rounds": "2회",
@@ -49112,7 +49112,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Magnolia",
-      "oneLine": "Dried magnolia buds infused, pungent cool floral aroma.",
+      "oneLine": "Dried magnolia buds infused — pungent cool floral aroma.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g (3–4 buds) to 300 ml",
       "rounds": "2 infusions",
@@ -49128,7 +49128,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "玉兰花",
-      "oneLine": "玉兰花蕾晾干冲饮，辛凉花香为特征。",
+      "oneLine": "玉兰花蕾晾干冲饮——辛凉花香为特征。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配2克（3~4个花蕾）",
       "rounds": "2泡",
@@ -49144,7 +49144,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "玉蘭花",
-      "oneLine": "玉蘭花蕾晾乾沖飲，辛涼花香為特徵。",
+      "oneLine": "玉蘭花蕾晾乾沖飲——辛涼花香為特徵。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配2公克（3~4個花蕾）",
       "rounds": "2泡",
@@ -49213,7 +49213,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "벚꽃",
-      "oneLine": "소금에 절인 벚꽃에 뜨거운 물을 부은 음료로, 연분홍 꽃이 열리며 은은한 짠맛이 번집니다.",
+      "oneLine": "소금에 절인 벚꽃에 뜨거운 물을 부은 음료 — 연분홍 꽃이 열리며 은은한 짠맛이 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 절인 꽃 3g (2~3송이)",
       "rounds": "2회",
@@ -49229,7 +49229,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Cherry Blossom",
-      "oneLine": "Salt-pickled cherry blossom opened with hot water, pale pink flower and gentle saltiness.",
+      "oneLine": "Salt-pickled cherry blossom opened with hot water — pale pink flower and gentle saltiness.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g pickled blossoms (2–3 flowers) to 200 ml",
       "rounds": "2 infusions",
@@ -49245,7 +49245,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "樱花",
-      "oneLine": "盐渍樱花热水冲开，淡粉花绽开，微咸展开。",
+      "oneLine": "盐渍樱花热水冲开——淡粉花绽开，微咸展开。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配盐渍花3克（2~3朵）",
       "rounds": "2泡",
@@ -49261,7 +49261,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "櫻花",
-      "oneLine": "鹽漬櫻花熱水沖開，淡粉花綻開，微咸展開。",
+      "oneLine": "鹽漬櫻花熱水沖開——淡粉花綻開，微咸展開。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配鹽漬花3公克（2~3朵）",
       "rounds": "2泡",
@@ -49330,7 +49330,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "비파",
-      "oneLine": "비파나무 잎을 말려 달인 음료로, 담백하고 맑은 맛에 옅은 쓴맛이 뒤를 받칩니다.",
+      "oneLine": "비파나무 잎을 말려 달인 음료 — 담백하고 맑은 맛에 옅은 쓴맛이 뒤를 받칩니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 3g",
       "rounds": "2회",
@@ -49346,7 +49346,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Loquat",
-      "oneLine": "Dried loquat leaf decocted, plain clear taste with slight bitterness behind.",
+      "oneLine": "Dried loquat leaf decocted — plain clear taste with slight bitterness behind.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g to 500 ml",
       "rounds": "2 infusions",
@@ -49362,7 +49362,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "枇杷叶",
-      "oneLine": "枇杷叶晾干煎饮，清淡明净滋味与微苦在后。",
+      "oneLine": "枇杷叶晾干煎饮——清淡明净滋味与微苦在后。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "500毫升配3克",
       "rounds": "2泡",
@@ -49378,7 +49378,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "枇杷葉",
-      "oneLine": "枇杷葉晾乾煎飲，清淡明淨滋味與微苦在後。",
+      "oneLine": "枇杷葉晾乾煎飲——清淡明淨滋味與微苦在後。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "500毫升配3公克",
       "rounds": "2泡",
@@ -49446,7 +49446,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "계피",
-      "oneLine": "계피 껍질을 달인 음료로, 달콤하고 알싸한 향이 중심입니다. 카시아와 실론은 종이 다릅니다.",
+      "oneLine": "계피 껍질을 달인 음료 — 달콤하고 알싸한 향이 중심입니다. 카시아와 실론은 종이 다릅니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 5g (스틱 1개)",
       "rounds": "2회",
@@ -49462,7 +49462,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Cinnamon",
-      "oneLine": "Cinnamon bark decocted, sweet pungent aroma; cassia and Ceylon are different species.",
+      "oneLine": "Cinnamon bark decocted, sweet pungent aroma — cassia and Ceylon are different species.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "5 g (one stick) to 500 ml",
       "rounds": "2 infusions",
@@ -49478,7 +49478,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "肉桂",
-      "oneLine": "肉桂皮煎饮，甜辛香气为中心；桂皮与锡兰肉桂异种。",
+      "oneLine": "肉桂皮煎饮，甜辛香气为中心——桂皮与锡兰肉桂异种。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "500毫升配5克（一根桂皮）",
       "rounds": "2泡",
@@ -49494,7 +49494,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "肉桂",
-      "oneLine": "肉桂皮煎飲，甜辛香氣為中心；桂皮與錫蘭肉桂異種。",
+      "oneLine": "肉桂皮煎飲，甜辛香氣為中心——桂皮與錫蘭肉桂異種。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "500毫升配5公克（一根桂皮）",
       "rounds": "2泡",
@@ -49561,7 +49561,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "타마린드",
-      "oneLine": "타마린드 과육을 물에 푼 음료로, 새콤함이 앞에 서고 단맛이 뒤를 받칩니다.",
+      "oneLine": "타마린드 과육을 물에 푼 음료 — 새콤함이 앞에 서고 단맛이 뒤를 받칩니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "500ml에 과육 10g",
       "rounds": "2회",
@@ -49577,7 +49577,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Tamarind",
-      "oneLine": "Tamarind pulp dissolved in water, tartness first and sweetness behind.",
+      "oneLine": "Tamarind pulp dissolved in water — tartness first and sweetness behind.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "10 g pulp to 500 ml",
       "rounds": "2 infusions",
@@ -49593,7 +49593,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "罗望子",
-      "oneLine": "罗望子果肉冲水溶解，酸味在前甜味在后。",
+      "oneLine": "罗望子果肉冲水溶解——酸味在前甜味在后。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "500毫升配果肉10克",
       "rounds": "2泡",
@@ -49609,7 +49609,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "羅望子",
-      "oneLine": "羅望子果肉沖水溶解，酸味在前甜味在後。",
+      "oneLine": "羅望子果肉沖水溶解——酸味在前甜味在後。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "500毫升配果肉10公克",
       "rounds": "2泡",
@@ -49677,7 +49677,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "마조람",
-      "oneLine": "마조람 잎을 우린 음료로, 달콤하고 따뜻한 허브 향이 은은히 번집니다. 오레가노와는 다른 종입니다.",
+      "oneLine": "마조람 잎을 우린 음료 — 달콤하고 따뜻한 허브 향이 은은히 번집니다. 오레가노와는 다른 종입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "200ml에 2g",
       "rounds": "2회",
@@ -49693,7 +49693,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Marjoram",
-      "oneLine": "Marjoram leaf infused, sweet warm herbal aroma; a different species from oregano.",
+      "oneLine": "Marjoram leaf infused, sweet warm herbal aroma — a different species from oregano.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 200 ml",
       "rounds": "2 infusions",
@@ -49709,7 +49709,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "马郁兰",
-      "oneLine": "马郁兰叶冲饮，甜暖草本香淡淡展开；与牛至异种。",
+      "oneLine": "马郁兰叶冲饮，甜暖草本香淡淡展开——与牛至异种。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "200毫升配2克",
       "rounds": "2泡",
@@ -49725,7 +49725,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "馬鬱蘭",
-      "oneLine": "馬郁蘭葉沖飲，甜暖草本香淡淡展開；與牛至異種。",
+      "oneLine": "馬郁蘭葉沖飲，甜暖草本香淡淡展開——與牛至異種。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "200毫升配2公克",
       "rounds": "2泡",
@@ -49794,7 +49794,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "아카시아",
-      "oneLine": "아까시나무 꽃을 말려 우린 음료로, 꿀 같은 달콤한 꽃향이 맑게 퍼집니다. 진짜 아카시아속과는 다릅니다.",
+      "oneLine": "아까시나무 꽃을 말려 우린 음료 — 꿀 같은 달콤한 꽃향이 맑게 퍼집니다. 진짜 아카시아속과는 다릅니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 2g",
       "rounds": "2회",
@@ -49810,7 +49810,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Acacia",
-      "oneLine": "Dried Robinia flowers infused, honey-like sweet floral aroma; not true Acacia.",
+      "oneLine": "Dried Robinia flowers infused, honey-like sweet floral aroma — not true Acacia.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 300 ml",
       "rounds": "2 infusions",
@@ -49826,7 +49826,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "刺槐花",
-      "oneLine": "刺槐花晾干冲饮，蜜样甜花香清透展开；非真金合欢属。",
+      "oneLine": "刺槐花晾干冲饮，蜜样甜花香清透展开——非真金合欢属。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配2克",
       "rounds": "2泡",
@@ -49842,7 +49842,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "刺槐花",
-      "oneLine": "刺槐花晾乾沖飲，蜜樣甜花香清透展開；非真金合歡屬。",
+      "oneLine": "刺槐花晾乾沖飲，蜜樣甜花香清透展開——非真金合歡屬。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配2公克",
       "rounds": "2泡",
@@ -49909,7 +49909,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "에델바이스",
-      "oneLine": "재배한 에델바이스 꽃을 우린 음료로, 담백하고 맑은 맛에 옅은 꽃향이 남습니다.",
+      "oneLine": "재배한 에델바이스 꽃을 우린 음료 — 담백하고 맑은 맛에 옅은 꽃향이 남습니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 2g",
       "rounds": "2회",
@@ -49925,7 +49925,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Edelweiss",
-      "oneLine": "Cultivated edelweiss flowers infused, plain clear taste with light floral notes.",
+      "oneLine": "Cultivated edelweiss flowers infused — plain clear taste with light floral notes.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g to 300 ml",
       "rounds": "2 infusions",
@@ -49941,7 +49941,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "雪绒花",
-      "oneLine": "栽培雪绒花冲饮，清淡明净滋味与淡淡花香。",
+      "oneLine": "栽培雪绒花冲饮——清淡明净滋味与淡淡花香。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配2克",
       "rounds": "2泡",
@@ -49957,7 +49957,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "雪絨花",
-      "oneLine": "栽培雪絨花沖飲，清淡明淨滋味與淡淡花香。",
+      "oneLine": "栽培雪絨花沖飲——清淡明淨滋味與淡淡花香。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配2公克",
       "rounds": "2泡",
@@ -50029,7 +50029,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "오스만투스",
-      "oneLine": "계화 꽃만 말려 우린 음료로, 살구·복숭아를 닮은 달콤한 꽃향이 가득 번집니다.",
+      "oneLine": "계화 꽃만 말려 우린 음료 — 살구·복숭아를 닮은 달콤한 꽃향이 가득 번집니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 꽃 2g (작은술 2개)",
       "rounds": "3회",
@@ -50045,7 +50045,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Osmanthus",
-      "oneLine": "Osmanthus flowers alone infused, apricot- and peach-like sweet floral aroma.",
+      "oneLine": "Osmanthus flowers alone infused — apricot- and peach-like sweet floral aroma.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g blossom (2 tsp) to 300 ml",
       "rounds": "3 infusions",
@@ -50061,7 +50061,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "桂花",
-      "oneLine": "桂花单独冲饮，杏桃般甜花香满溢。",
+      "oneLine": "桂花单独冲饮——杏桃般甜花香满溢。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配花2克（约2小勺）",
       "rounds": "3泡",
@@ -50077,7 +50077,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "桂花",
-      "oneLine": "桂花單獨沖飲，杏桃般甜花香滿溢。",
+      "oneLine": "桂花單獨沖飲——杏桃般甜花香滿溢。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配花2公克（約2小匙）",
       "rounds": "3泡",
@@ -50149,7 +50149,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "맨드라미",
-      "oneLine": "맨드라미 꽃을 말려 우린 음료로, 옅은 분홍 수색과 맑고 담백한 맛이 특징입니다.",
+      "oneLine": "맨드라미 꽃을 말려 우린 음료 — 옅은 분홍 수색과 맑고 담백한 맛이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 꽃 3g",
       "rounds": "3회",
@@ -50165,7 +50165,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Celosia",
-      "oneLine": "Dried celosia flowers infused, pale pink liquor, clear plain taste.",
+      "oneLine": "Dried celosia flowers infused — pale pink liquor, clear plain taste.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "3 g blossom to 300 ml",
       "rounds": "3 infusions",
@@ -50181,7 +50181,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "鸡冠花",
-      "oneLine": "鸡冠花晾干冲饮，淡粉汤色与清透清淡滋味为特征。",
+      "oneLine": "鸡冠花晾干冲饮——淡粉汤色与清透清淡滋味为特征。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配花3克",
       "rounds": "3泡",
@@ -50197,7 +50197,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "雞冠花",
-      "oneLine": "雞冠花晾乾沖飲，淡粉湯色與清透清淡滋味為特徵。",
+      "oneLine": "雞冠花晾乾沖飲——淡粉湯色與清透清淡滋味為特徵。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配花3公克",
       "rounds": "3泡",
@@ -50267,7 +50267,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "제비꽃",
-      "oneLine": "제비꽃을 말려 우린 음료로, 보랏빛 수색이 산에 따라 분홍빛으로 변합니다.",
+      "oneLine": "제비꽃을 말려 우린 음료 — 보랏빛 수색이 산에 따라 분홍빛으로 변합니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 꽃 2g",
       "rounds": "3회",
@@ -50283,7 +50283,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Violet",
-      "oneLine": "Dried violet flowers infused, violet liquor shifting pink with acid.",
+      "oneLine": "Dried violet flowers infused — violet liquor shifting pink with acid.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g blossom to 300 ml",
       "rounds": "3 infusions",
@@ -50299,7 +50299,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "紫花地丁",
-      "oneLine": "堇菜花晾干冲饮，紫色汤色加酸变粉。",
+      "oneLine": "堇菜花晾干冲饮——紫色汤色加酸变粉。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配花2克",
       "rounds": "3泡",
@@ -50315,7 +50315,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "紫花地丁",
-      "oneLine": "堇菜花晾乾沖飲，紫色湯色加酸變粉。",
+      "oneLine": "堇菜花晾乾沖飲——紫色湯色加酸變粉。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配花2公克",
       "rounds": "3泡",
@@ -50386,7 +50386,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "붓꽃",
-      "oneLine": "붓꽃은 차로 흔히 마시는 꽃이 아니며, 사전적 기록을 위한 항목입니다.",
+      "oneLine": "차로 흔히 마시는 꽃이 아닌 붓꽃 — 음용용이 아니며, 사전적 기록을 위한 항목입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 꽃 2g",
       "rounds": "2회",
@@ -50402,7 +50402,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Iris",
-      "oneLine": "Iris is not commonly drunk as tea; this entry is for encyclopaedic record.",
+      "oneLine": "Iris is not commonly drunk as tea — this entry is for encyclopaedic record.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g blossom to 300 ml",
       "rounds": "2 infusions",
@@ -50418,7 +50418,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "鸢尾",
-      "oneLine": "鸢尾并非通常泡茶之花，此条为百科记录。",
+      "oneLine": "鸢尾并非通常泡茶之花——此条为百科记录。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配花2克",
       "rounds": "2泡",
@@ -50434,7 +50434,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "鳶尾",
-      "oneLine": "鳶尾並非通常泡茶之花，此條為百科記錄。",
+      "oneLine": "鳶尾並非通常泡茶之花——此條為百科記錄。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配花2公克",
       "rounds": "2泡",
@@ -50504,7 +50504,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "팬지",
-      "oneLine": "식용으로 재배한 팬지 꽃을 우린 음료로, 색의 재미와 은은한 향이 특징입니다.",
+      "oneLine": "식용으로 재배한 팬지 꽃을 우린 음료 — 색의 재미와 은은한 향이 특징입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 꽃 2g",
       "rounds": "3회",
@@ -50520,7 +50520,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Pansy",
-      "oneLine": "Food-grown pansy flowers infused, colour interest and gentle aroma.",
+      "oneLine": "Food-grown pansy flowers infused — colour interest and gentle aroma.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g blossom to 300 ml",
       "rounds": "3 infusions",
@@ -50536,7 +50536,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "三色堇",
-      "oneLine": "食用栽培三色堇花冲饮，色彩趣味与淡淡香气为特征。",
+      "oneLine": "食用栽培三色堇花冲饮——色彩趣味与淡淡香气为特征。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配花2克",
       "rounds": "3泡",
@@ -50552,7 +50552,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "三色堇",
-      "oneLine": "食用栽培三色堇花沖飲，色彩趣味與淡淡香氣為特徵。",
+      "oneLine": "食用栽培三色堇花沖飲——色彩趣味與淡淡香氣為特徵。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配花2公克",
       "rounds": "3泡",
@@ -50622,7 +50622,7 @@ window.TEAFaiData = (function () {
     },
     "ko": {
       "name": "프리지아",
-      "oneLine": "프리지아는 차로 흔히 마시는 꽃이 아니며, 사전적 기록을 위한 항목입니다.",
+      "oneLine": "차로 흔히 마시는 꽃이 아닌 프리지아 — 음용용이 아니며, 사전적 기록을 위한 항목입니다.",
       "oxidation": "무산화 · 카페인 없음",
       "ratioNote": "300ml에 꽃 2g",
       "rounds": "2회",
@@ -50638,7 +50638,7 @@ window.TEAFaiData = (function () {
     },
     "en": {
       "name": "Freesia",
-      "oneLine": "Freesia is not commonly drunk as tea; this entry is for encyclopaedic record.",
+      "oneLine": "Freesia is not commonly drunk as tea — this entry is for encyclopaedic record.",
       "oxidation": "None · caffeine-free",
       "ratioNote": "2 g blossom to 300 ml",
       "rounds": "2 infusions",
@@ -50654,7 +50654,7 @@ window.TEAFaiData = (function () {
     },
     "zh-CN": {
       "name": "香雪兰",
-      "oneLine": "香雪兰并非通常泡茶之花，此条为百科记录。",
+      "oneLine": "香雪兰并非通常泡茶之花——此条为百科记录。",
       "oxidation": "不发酵 · 无咖啡因",
       "ratioNote": "300毫升配花2克",
       "rounds": "2泡",
@@ -50670,7 +50670,7 @@ window.TEAFaiData = (function () {
     },
     "zh-TW": {
       "name": "香雪蘭",
-      "oneLine": "香雪蘭並非通常泡茶之花，此條為百科記錄。",
+      "oneLine": "香雪蘭並非通常泡茶之花——此條為百科記錄。",
       "oxidation": "不發酵 · 無咖啡因",
       "ratioNote": "300毫升配花2公克",
       "rounds": "2泡",
@@ -50740,7 +50740,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "대오 황차",
-    "oneLine": "호북성 대오현에서 여름·가을 잎으로 새로 만든 황차로, 삼민삼홍의 민황이 꿀 향과 부드러운 단맛을 만듭니다.",
+    "oneLine": "호북성 대오현에서 여름·가을 잎으로 새로 만든 황차 — 삼민삼홍의 민황이 꿀 향과 부드러운 단맛을 만듭니다.",
     "oxidation": "약 20%",
     "ratioNote": "150ml에 3~4g",
     "rounds": "3~4회",
@@ -50756,7 +50756,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Dawu Yellow Tea",
-    "oneLine": "A new yellow tea from Dawu County, Hubei, made from summer and autumn leaves; triple yellowing gives honeyed aroma and soft sweetness.",
+    "oneLine": "A new yellow tea from Dawu County, Hubei, made from summer and autumn leaves — triple yellowing gives honeyed aroma and soft sweetness.",
     "oxidation": "about 20%",
     "ratioNote": "3–4 g to 150 ml",
     "rounds": "3–4 infusions",
@@ -50772,7 +50772,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "大悟黄茶",
-    "oneLine": "湖北大悟县以夏秋叶新制的黄茶，三闷三烘带来蜜香与柔和甜味。",
+    "oneLine": "湖北大悟县以夏秋叶新制的黄茶——三闷三烘带来蜜香与柔和甜味。",
     "oxidation": "约20%",
     "ratioNote": "150毫升配3~4克",
     "rounds": "3~4泡",
@@ -50788,7 +50788,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "大悟黃茶",
-    "oneLine": "湖北大悟縣以夏秋葉新製的黃茶，三悶三烘帶來蜜香與柔和甜味。",
+    "oneLine": "湖北大悟縣以夏秋葉新製的黃茶——三悶三烘帶來蜜香與柔和甜味。",
     "oxidation": "約20%",
     "ratioNote": "150毫升配3~4克",
     "rounds": "3~4泡",
@@ -50859,7 +50859,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "명전황금아",
-    "oneLine": "청명 전에 딴 황금아 품종의 황금빛 싹으로 만드는 차로, 쓴맛이 적고 단맛과 감칠맛이 또렷합니다.",
+    "oneLine": "청명 전에 딴 황금아 품종의 황금빛 싹으로 만드는 차 — 쓴맛이 적고 단맛과 감칠맛이 또렷합니다.",
     "oxidation": "약 10%",
     "ratioNote": "150ml에 3g",
     "rounds": "3~4회",
@@ -50875,7 +50875,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Golden buds of the Huangjinya cultivar picked before Qingming, with clear sweetness and umami and very little bitterness.",
+    "oneLine": "Golden buds of the Huangjinya cultivar picked before Qingming — with clear sweetness and umami and very little bitterness.",
     "oxidation": "about 10%",
     "ratioNote": "3 g to 150 ml",
     "rounds": "3–4 infusions",
@@ -50891,7 +50891,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "明前黄金芽",
-    "oneLine": "清明前采摘的黄金芽品种金黄嫩芽，苦味少，甘甜与鲜味清晰。",
+    "oneLine": "清明前采摘的黄金芽品种金黄嫩芽——苦味少，甘甜与鲜味清晰。",
     "oxidation": "约10%",
     "ratioNote": "150毫升配3克",
     "rounds": "3~4泡",
@@ -50907,7 +50907,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "明前黃金芽",
-    "oneLine": "清明前採摘的黃金芽品種金黃嫩芽，苦味少，甘甜與鮮味清晰。",
+    "oneLine": "清明前採摘的黃金芽品種金黃嫩芽——苦味少，甘甜與鮮味清晰。",
     "oxidation": "約10%",
     "ratioNote": "150毫升配3克",
     "rounds": "3~4泡",
@@ -50981,7 +50981,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "목단왕",
-    "oneLine": "백목단 가운데 가장 좋은 특급을 부르는 이름으로, 크고 살찐 싹에 막 펴지기 시작한 작은 잎 하나가 붙은 이른 봄 백차입니다.",
+    "oneLine": "백목단 가운데 가장 좋은 특급을 부르는 이름 — 크고 살찐 싹에 막 펴지기 시작한 작은 잎 하나가 붙은 이른 봄 백차입니다.",
     "oxidation": "약 5~10%",
     "ratioNote": "150ml에 4~5g",
     "rounds": "5~6회",
@@ -50997,7 +50997,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Mudan Wang",
-    "oneLine": "The name for the finest grade of White Peony: a large, plump early-spring bud with one small leaf just beginning to open.",
+    "oneLine": "The name for the finest grade of White Peony — a large, plump early-spring bud with one small leaf just beginning to open.",
     "oxidation": "about 5–10%",
     "ratioNote": "4–5 g to 150 ml",
     "rounds": "5–6 infusions",
@@ -51013,7 +51013,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "牡丹王",
-    "oneLine": "白牡丹最高等级的称呼：早春肥壮芽头配一片初展小叶的白茶。",
+    "oneLine": "白牡丹最高等级的称呼——早春肥壮芽头配一片初展小叶的白茶。",
     "oxidation": "约5~10%",
     "ratioNote": "150毫升配4~5克",
     "rounds": "5~6泡",
@@ -51029,7 +51029,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "牡丹王",
-    "oneLine": "白牡丹最高等級的稱呼：早春肥壯芽頭配一片初展小葉的白茶。",
+    "oneLine": "白牡丹最高等級的稱呼——早春肥壯芽頭配一片初展小葉的白茶。",
     "oxidation": "約5~10%",
     "ratioNote": "150毫升配4~5公克",
     "rounds": "5~6泡",
@@ -51103,7 +51103,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "송계구룡대백",
-    "oneLine": "복건성 송계현의 구룡대백 품종으로 만드는 백차로, 크고 통통한 싹의 빽빽한 솜털과 맑은 꽃향·단맛이 특징입니다.",
+    "oneLine": "복건성 송계현의 구룡대백 품종으로 만드는 백차 — 크고 통통한 싹의 빽빽한 솜털과 맑은 꽃향·단맛이 특징입니다.",
     "oxidation": "약 5~10%",
     "ratioNote": "150ml에 4~5g",
     "rounds": "4~6회",
@@ -51119,7 +51119,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "A white tea from the Jiulong Dabai cultivar of Songxi County, Fujian, known for large plump buds, dense silver down, clear floral aroma and sweetness.",
+    "oneLine": "A white tea from the Jiulong Dabai cultivar of Songxi County — Fujian, known for large plump buds, dense silver down, clear floral aroma and sweetness.",
     "oxidation": "about 5–10%",
     "ratioNote": "4–5 g to 150 ml",
     "rounds": "4–6 infusions",
@@ -51135,7 +51135,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "松溪九龙大白",
-    "oneLine": "以福建松溪县九龙大白茶品种制作的白茶，芽头肥壮、白毫密，具清雅花香与甘甜。",
+    "oneLine": "以福建松溪县九龙大白茶品种制作的白茶——芽头肥壮、白毫密，具清雅花香与甘甜。",
     "oxidation": "约5~10%",
     "ratioNote": "150毫升配4~5克",
     "rounds": "4~6泡",
@@ -51151,7 +51151,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "松溪九龍大白",
-    "oneLine": "以福建松溪縣九龍大白茶品種製作的白茶，芽頭肥壯、白毫密，具清雅花香與甘甜。",
+    "oneLine": "以福建松溪縣九龍大白茶品種製作的白茶——芽頭肥壯、白毫密，具清雅花香與甘甜。",
     "oxidation": "約5~10%",
     "ratioNote": "150毫升配4~5公克",
     "rounds": "4~6泡",
@@ -51222,7 +51222,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "수선백",
-    "oneLine": "우롱차 품종으로 잘 알려진 대엽종 수선의 싹과 어린잎을 백차 방식으로 위조하고 건조해 만든, 난초 같은 꽃향이 맑은 백차입니다.",
+    "oneLine": "우롱차 품종으로 잘 알려진 대엽종 수선으로 만든 백차 — 싹과 어린잎을 위조·건조하며 난초 같은 꽃향이 맑습니다.",
     "oxidation": "약 5~10%",
     "ratioNote": "200ml에 4g",
     "rounds": "5~6회",
@@ -51238,7 +51238,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Shuixian Bai",
-    "oneLine": "A white tea of clear orchid-like fragrance, made by withering and drying the buds and young leaves of the large-leaf Shuixian cultivar, better known as an oolong cultivar.",
+    "oneLine": "A white tea of clear orchid-like fragrance — made by withering and drying the buds and young leaves of the large-leaf Shuixian cultivar, better known as an oolong cultivar.",
     "oxidation": "about 5–10%",
     "ratioNote": "4 g to 200 ml",
     "rounds": "5–6 infusions",
@@ -51254,7 +51254,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "水仙白",
-    "oneLine": "以乌龙茶品种闻名的大叶种水仙的芽与嫩叶，按白茶工艺萎凋、干燥制成，兰花香清透的白茶。",
+    "oneLine": "以乌龙茶品种闻名的大叶种水仙的芽与嫩叶——按白茶工艺萎凋、干燥制成，兰花香清透的白茶。",
     "oxidation": "约5~10%",
     "ratioNote": "200毫升配4克",
     "rounds": "5~6泡",
@@ -51270,7 +51270,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "水仙白",
-    "oneLine": "以烏龍茶品種聞名的大葉種水仙的芽與嫩葉，按白茶工藝萎凋、乾燥製成，蘭花香清透的白茶。",
+    "oneLine": "以烏龍茶品種聞名的大葉種水仙的芽與嫩葉——按白茶工藝萎凋、乾燥製成，蘭花香清透的白茶。",
     "oxidation": "約5~10%",
     "ratioNote": "200毫升配4公克",
     "rounds": "5~6泡",
@@ -51346,7 +51346,7 @@ window.TEAFaiData = (function () {
   },
   "ko": {
     "name": "소법타",
-    "oneLine": "프랑스 수출용으로 만든 하관의 보이 숙차 타차로, 둥근 단맛과 캐러멜 같은 숙향이 특징입니다.",
+    "oneLine": "프랑스 수출용으로 만든 하관의 보이 숙차 타차 — 둥근 단맛과 캐러멜 같은 숙향이 특징입니다.",
     "oxidation": "후발효",
     "ratioNote": "150ml에 5g, 세차 1~2회",
     "rounds": "8회",
@@ -51362,7 +51362,7 @@ window.TEAFaiData = (function () {
   },
   "en": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "A Xiaguan ripe pu-erh tuo made for export to France, known for round sweetness and a caramel-like fermented aroma.",
+    "oneLine": "A Xiaguan ripe pu-erh tuo made for export to France — known for round sweetness and a caramel-like fermented aroma.",
     "oxidation": "post-fermented",
     "ratioNote": "5 g to 150 ml; rinse once or twice",
     "rounds": "8 infusions",
@@ -51378,7 +51378,7 @@ window.TEAFaiData = (function () {
   },
   "zh-CN": {
     "name": "销法沱",
-    "oneLine": "为出口法国而制的下关普洱熟茶沱茶，以圆润甜味与焦糖般陈香为特征。",
+    "oneLine": "为出口法国而制的下关普洱熟茶沱茶——以圆润甜味与焦糖般陈香为特征。",
     "oxidation": "后发酵",
     "ratioNote": "150毫升配5克，洗茶一至两次",
     "rounds": "8泡",
@@ -51394,7 +51394,7 @@ window.TEAFaiData = (function () {
   },
   "zh-TW": {
     "name": "銷法沱",
-    "oneLine": "為出口法國而製的下關普洱熟茶沱茶，以圓潤甜味與焦糖般陳香為特徵。",
+    "oneLine": "為出口法國而製的下關普洱熟茶沱茶——以圓潤甜味與焦糖般陳香為特徵。",
     "oxidation": "後發酵",
     "ratioNote": "150毫升配5公克，洗茶一至兩次",
     "rounds": "8泡",
@@ -51473,7 +51473,7 @@ window.TEAFaiData = (function () {
     "rounds": "10회",
     "steepBasis": "100도에서 세차 후 5~15초, 이후 조금씩 길게.",
     "name": "맹해",
-    "oneLine": "운남 서쌍판납 맹해현의 대엽종 보이차로, 강한 차기와 또렷한 회감이 특징입니다.",
+    "oneLine": "운남 서쌍판납 맹해현의 대엽종 보이차 — 강한 차기와 또렷한 회감이 특징입니다.",
     "origin": "운남성 서쌍판납 맹해현이 산지이며 포랑산·남나산·하개 등 여러 차산의 대엽종 모차를 씁니다. 맹해는 보이차의 핵심 산지이자 압착차 제조의 중심입니다.",
     "story": "1940년 맹해차창이 세워져 대익 브랜드의 뿌리가 됐고, 현지 미생물 환경에서 비롯된 ‘맹해미’라는 기준 개념이 생겼습니다. 다만 라벨의 맹해는 지역을 뜻할 뿐 특정 마을 원료를 보장하지는 않습니다.",
     "flavor": "젊은 생차는 황금빛 찻물에 꽃·꿀 향과 힘 있는 쓴맛·떫음이 겹치고, 뒤이어 단맛이 돌아오는 회감과 침이 고이는 생진감이 길게 이어집니다. 숙성하면 꿀·건과일·나무 향이 깊어집니다.",
@@ -51489,7 +51489,7 @@ window.TEAFaiData = (function () {
     "rounds": "10 infusions",
     "steepBasis": "100 °C: rinse, then 5–15 seconds, lengthening gradually.",
     "name": "Menghai",
-    "oneLine": "A large-leaf pu-erh from Menghai County in Xishuangbanna, Yunnan, known for strength and a clear returning sweetness.",
+    "oneLine": "A large-leaf pu-erh from Menghai County in Xishuangbanna — Yunnan, known for strength and a clear returning sweetness.",
     "origin": "From Menghai County, Xishuangbanna, Yunnan, using large-leaf maocha from mountains such as Bulang, Nannuo and Hekai. Menghai is a core pu-erh origin and pressing centre.",
     "story": "The Menghai Tea Factory was founded in 1940 and became the root of the Dayi brand; its local microbial environment gave rise to the benchmark idea of Menghai flavour. A Menghai label denotes the region, not a guaranteed village.",
     "flavor": "Young raw tea is golden, with floral-honey aroma, firm bitterness and astringency, then a long returning sweetness and salivation. With age, honey, dried fruit and wood deepen.",
@@ -51505,7 +51505,7 @@ window.TEAFaiData = (function () {
     "rounds": "10泡",
     "steepBasis": "100度洗茶后泡5~15秒，其后逐泡稍延长。",
     "name": "勐海",
-    "oneLine": "云南西双版纳勐海县的大叶种普洱茶，以茶气强、回甘清楚为特征。",
+    "oneLine": "云南西双版纳勐海县的大叶种普洱茶——以茶气强、回甘清楚为特征。",
     "origin": "产于云南西双版纳勐海县，采用布朗山、南糯山、贺开等茶山的大叶种毛茶。勐海是普洱茶核心产区与压制中心。",
     "story": "1940年勐海茶厂建立，成为大益品牌的根基，当地微生物环境也形成了“勐海味”的基准概念。但标签上的勐海只表示地区，并不保证某一村寨原料。",
     "flavor": "年轻生茶汤色金黄，有花蜜香与有力的苦涩，随后回甘与生津持久。陈化后蜂蜜、干果与木香加深。",
@@ -51521,7 +51521,7 @@ window.TEAFaiData = (function () {
     "rounds": "10泡",
     "steepBasis": "100度洗茶後泡5~15秒，其後逐泡稍延長。",
     "name": "勐海",
-    "oneLine": "雲南西雙版納勐海縣的大葉種普洱茶，以茶氣強、回甘清楚為特徵。",
+    "oneLine": "雲南西雙版納勐海縣的大葉種普洱茶——以茶氣強、回甘清楚為特徵。",
     "origin": "產於雲南西雙版納勐海縣，採用布朗山、南糯山、賀開等茶山的大葉種毛茶。勐海是普洱茶核心產區與壓製中心。",
     "story": "1940年勐海茶廠建立，成為大益品牌的根基，當地微生物環境也形成了「勐海味」的基準概念。但標籤上的勐海只表示地區，並不保證某一村寨原料。",
     "flavor": "年輕生茶湯色金黃，有花蜜香與有力的苦澀，隨後回甘與生津持久。陳化後蜂蜜、乾果與木香加深。",
