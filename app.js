@@ -9044,6 +9044,25 @@
       );
     }).join("");
 
+    var maps = shop.maps || {};
+    var mapLinks = [
+      ["naver", "NAVER"],
+      ["kakao", "Kakao"],
+      ["google", "Google"]
+    ]
+      .filter(function (m) {
+        return maps[m[0]];
+      })
+      .map(function (m) {
+        return (
+          '<a class="sc-maplink" href="' +
+          esc(maps[m[0]]) +
+          '" target="_blank" rel="noopener">' +
+          esc(m[1]) +
+          "</a>"
+        );
+      })
+      .join("");
 
     var shopPhotos = (shop.photos && shop.photos.length ? shop.photos : shop.photo ? [shop.photo] : []).slice(0, 5);
     return (
@@ -9136,6 +9155,7 @@
       "<br />" +
       esc(l10n(shop.near)) +
       "</p>" +
+      (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
       (phone ? '<p class="sc-note">' + esc(phone.display) + "</p>" : "") +
       "</div>" +
       "</article>"
