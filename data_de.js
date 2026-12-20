@@ -514,7 +514,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-darjeeling-first": {
     "name": "Darjeeling First Flush",
-    "oneLine": "Der ‚Champagner unter den Tees‘ – erste Ernte aus nebligen Gärten auf 2.000 m im Himalaya: Die geringe Oxidation lässt grüne Traube, Muskateller und weiße Blüten leicht erblühen.",
+    "oneLine": "Der ‚Champagner unter den Tees‘ — erste Ernte aus nebligen Gärten auf 2.000 m im Himalaya: Die geringe Oxidation lässt grüne Traube, Muskateller und weiße Blüten leicht erblühen.",
     "oxidation": "85%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -528,7 +528,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-assam": {
     "name": "Assam Orthodox",
-    "oneLine": "Großblättriger Tee aus der Brahmaputra-Ebene, der größten Schwarztee-Region der Welt – Malz, Honig und Rosinen in vollem Körper, das Rückgrat des Milchtees.",
+    "oneLine": "Großblättriger Tee aus der Brahmaputra-Ebene, der größten Schwarztee-Region der Welt — Malz, Honig und Rosinen in vollem Körper, das Rückgrat des Milchtees.",
     "oxidation": "95%",
     "ratioNote": "5 g auf 200 ml; 5 g auf 150 ml für Milchtee",
     "rounds": "1–2 Aufgüsse",
@@ -542,7 +542,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-assam-ctc": {
     "name": "Assam CTC",
-    "oneLine": "CTC-Schwarztee, begonnen mit der ersten Maschine 1930 in Amgoorie – Granulatblatt, das tiefrot zieht und mit kräftigem Malz Milch und Gewürzen standhält.",
+    "oneLine": "CTC-Schwarztee, begonnen mit der ersten Maschine 1930 in Amgoorie — Granulatblatt, das tiefrot zieht und mit kräftigem Malz Milch und Gewürzen standhält.",
     "oxidation": "95%",
     "ratioNote": "3 g auf 150 ml; 3 g auf 200 ml pur",
     "rounds": "1–2 Aufgüsse",
@@ -556,7 +556,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-nilgiri": {
     "name": "Nilgiri",
-    "oneLine": "Schwarztee aus den Blauen Bergen, wo 1859 die ersten kommerziellen Gärten eröffneten – Zitrus- und Minzkühle liegt klar über weichem Malz.",
+    "oneLine": "Schwarztee aus den Blauen Bergen, wo 1859 die ersten kommerziellen Gärten eröffneten — Zitrus- und Minzkühle liegt klar über weichem Malz.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -570,7 +570,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-nuwaraeliya": {
     "name": "Nuwara Eliya",
-    "oneLine": "Der ‚Champagner Ceylons‘ aus den höchsten Gärten auf 1.800 m – kühle Luft hält Zitrus, weiße Blüten und einen Hauch Minze hell und fein.",
+    "oneLine": "Der ‚Champagner Ceylons‘ aus den höchsten Gärten auf 1.800 m — kühle Luft hält Zitrus, weiße Blüten und einen Hauch Minze hell und fein.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -584,7 +584,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-udapussellawa": {
     "name": "Uda Pussellawa",
-    "oneLine": "Tee aus dem kleinsten der sieben Ceylon-Bezirke – Rose der kühlen Saison und leichte Zitrus über mittlerem Körper mit hellem Abgang.",
+    "oneLine": "Tee aus dem kleinsten der sieben Ceylon-Bezirke — Rose der kühlen Saison und leichte Zitrus über mittlerem Körper mit hellem Abgang.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -598,7 +598,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-uva": {
     "name": "Uva",
-    "oneLine": "Uva, wo beide Monsune aufeinandertreffen, am feinsten in der Trockenzeit von Juli bis September – Menthol- und Eukalyptuskühle kommt mit Adstringenz am Ende.",
+    "oneLine": "Uva, wo beide Monsune aufeinandertreffen, am feinsten in der Trockenzeit von Juli bis September — Menthol- und Eukalyptuskühle kommt mit Adstringenz am Ende.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -612,7 +612,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-dimbula": {
     "name": "Dimbula",
-    "oneLine": "Eine Säule der English-Breakfast-Mischungen aus Ceylons zentralem Hochland – Blüte, Zitrus und Malz im Gleichgewicht, mit mäßiger Adstringenz.",
+    "oneLine": "Eine Säule der English-Breakfast-Mischungen aus Ceylons zentralem Hochland — Blüte, Zitrus und Malz im Gleichgewicht, mit mäßiger Adstringenz.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -626,7 +626,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-sabaragamuwa": {
     "name": "Sabaragamuwa",
-    "oneLine": "Ein Ceylon-Tee aus dem feuchten Tiefland im Südwesten, dessen Blatt weich bleibt – reife Frucht und Honig liegen rund in weichem Körper.",
+    "oneLine": "Ein Ceylon-Tee aus dem feuchten Tiefland im Südwesten, dessen Blatt weich bleibt — reife Frucht und Honig liegen rund in weichem Körper.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -640,7 +640,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-kandy": {
     "name": "Kandy",
-    "oneLine": "Wo der Ceylon-Tee begann, mit Taylors erster kommerzieller Pflanzung 1867 – Blätter mittlerer Höhenlage geben weiches Malz und Blüten mit wenig Adstringenz.",
+    "oneLine": "Wo der Ceylon-Tee begann, mit Taylors erster kommerzieller Pflanzung 1867 — Blätter mittlerer Höhenlage geben weiches Malz und Blüten mit wenig Adstringenz.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -654,7 +654,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-ruhuna": {
     "name": "Ruhuna",
-    "oneLine": "Ein Ceylon-Tee aus dem südlichen Tiefland, in der Hitze schnell oxidiert – der dunkelste Aufguss, breites Malz und starke Adstringenz, gebaut für Milchtee.",
+    "oneLine": "Ein Ceylon-Tee aus dem südlichen Tiefland, in der Hitze schnell oxidiert — der dunkelste Aufguss, breites Malz und starke Adstringenz, gebaut für Milchtee.",
     "oxidation": "90%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -668,7 +668,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-keemun": {
     "name": "Keemun",
-    "oneLine": "Einer der drei großen Schwarztees der Welt, seit 1875 nach Fujian-Methode gemacht – fein gerollte Blätter erblühen mit Rose, Orchidee und dunkler Schokolade in langem Abgang.",
+    "oneLine": "Einer der drei großen Schwarztees der Welt, seit 1875 nach Fujian-Methode gemacht — fein gerollte Blätter erblühen mit Rose, Orchidee und dunkler Schokolade in langem Abgang.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "1–2 Aufgüsse",
@@ -682,7 +682,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-lapsang": {
     "name": "Lapsang Souchong",
-    "oneLine": "Der Schwarztee, der entstand, als das Blatt auf der Flucht vor Soldaten oxidierte und hastig über Kiefernfeuer getrocknet wurde – Kiefernrauch, Teer und Trockenfrucht, tief und schwer.",
+    "oneLine": "Der Schwarztee, der entstand, als das Blatt auf der Flucht vor Soldaten oxidierte und hastig über Kiefernfeuer getrocknet wurde — Kiefernrauch, Teer und Trockenfrucht, tief und schwer.",
     "oxidation": "95%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -696,7 +696,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-jinjunmei": {
     "name": "Jin Jun Mei",
-    "oneLine": "Ein kostbarer Schwarztee, 2005 allein aus Lapsang-Frühjahrsknospen geschaffen – ohne Rauch, sodass Honig, weiße Blüten und getrocknete Aprikose bleiben, mit weicher, langer Süße.",
+    "oneLine": "Ein kostbarer Schwarztee, 2005 allein aus Lapsang-Frühjahrsknospen geschaffen — ohne Rauch, sodass Honig, weiße Blüten und getrocknete Aprikose bleiben, mit weicher, langer Süße.",
     "oxidation": "85%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "2 Aufgüsse",
@@ -710,7 +710,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-dianhong": {
     "name": "Dianhong",
-    "oneLine": "Ein junger großblättriger Schwarztee aus Yunnan, erstmals 1939 in Fengqing gemacht – lange Oxidation bringt goldene Knospen, Honig und getrocknete Pflaume in vollem Körper.",
+    "oneLine": "Ein junger großblättriger Schwarztee aus Yunnan, erstmals 1939 in Fengqing gemacht — lange Oxidation bringt goldene Knospen, Honig und getrocknete Pflaume in vollem Körper.",
     "oxidation": "95%",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -724,7 +724,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-masala": {
     "name": "Masala Chai",
-    "oneLine": "Die Alltagstasse des Chai-Wallah, im kolonialen Indien verwurzelt – starker Assam CTC, mit Ingwer, Kardamom, Zimt und Milch gekocht, warm und rund.",
+    "oneLine": "Die Alltagstasse des Chai-Wallah, im kolonialen Indien verwurzelt — starker Assam CTC, mit Ingwer, Kardamom, Zimt und Milch gekocht, warm und rund.",
     "oxidation": "95%",
     "ratioNote": "5 g auf 150 ml, dann zur Hälfte Milch",
     "rounds": "Einmal aufkochen",
@@ -738,7 +738,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-sikkim": {
     "name": "Temi (Sikkim)",
-    "oneLine": "Aus Sikkims einzigem Garten, im ersten vollständig biologischen Bundesstaat Indiens – Himalaya-Höhen erblühen mit Blüten und leichtem Muskateller über weichem Körper.",
+    "oneLine": "Aus Sikkims einzigem Garten, im ersten vollständig biologischen Bundesstaat Indiens — Himalaya-Höhen erblühen mit Blüten und leichtem Muskateller über weichem Körper.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -752,7 +752,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-nepal": {
     "name": "Ilam (Nepal)",
-    "oneLine": "Ein hochgewachsener Schwarztee aus Nepals Ilam, direkt neben Darjeeling – Blätter kleiner Höfe erblühen leicht mit Blüten, grüner Traube und Muskateller.",
+    "oneLine": "Ein hochgewachsener Schwarztee aus Nepals Ilam, direkt neben Darjeeling — Blätter kleiner Höfe erblühen leicht mit Blüten, grüner Traube und Muskateller.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -766,7 +766,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-kenya": {
     "name": "CTC (Kenia)",
-    "oneLine": "CTC aus dem äquatorialen Kenia, einem der drei größten Schwarztee-Exporteure der Welt – zerkleinertes Blatt ergibt tiefroten Aufguss, kräftiges Malz und milchsichere Stärke.",
+    "oneLine": "CTC aus dem äquatorialen Kenia, einem der drei größten Schwarztee-Exporteure der Welt — zerkleinertes Blatt ergibt tiefroten Aufguss, kräftiges Malz und milchsichere Stärke.",
     "oxidation": "95%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -780,7 +780,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-jaksal": {
     "name": "Jaksal (Hadong)",
-    "oneLine": "Jaksal, Grüntee-Blatt aus Hadong, an den Hängen des Jiri vollständig oxidiert – sein Dialektname für junges Blatt trägt Honig, Trockenfrucht und weiches Malz.",
+    "oneLine": "Jaksal, Grüntee-Blatt aus Hadong, an den Hängen des Jiri vollständig oxidiert — sein Dialektname für junges Blatt trägt Honig, Trockenfrucht und weiches Malz.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "1–2 Aufgüsse",
@@ -794,7 +794,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-ruby18": {
     "name": "Sun Moon Lake",
-    "oneLine": "Der Rubin vom Sun-Moon-See, taiwanischer Wildtee gekreuzt mit burmesischer Assamica – lang oxidiertes Großblatt atmet Minze, Zimt und Muskat in langem Abgang.",
+    "oneLine": "Der Rubin vom Sun-Moon-See, taiwanischer Wildtee gekreuzt mit burmesischer Assamica — lang oxidiertes Großblatt atmet Minze, Zimt und Muskat in langem Abgang.",
     "oxidation": "95%",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -808,7 +808,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-kangra": {
     "name": "Kangra",
-    "oneLine": "Tee von den schneegespeisten Hängen Kangras, dem ‚Tal der Götter‘ – nur nach orthodoxer Methode gemacht, mit Blüten und trockenem Holz über süßem Abgang, sanfter als Darjeeling.",
+    "oneLine": "Tee von den schneegespeisten Hängen Kangras, dem ‚Tal der Götter‘ — nur nach orthodoxer Methode gemacht, mit Blüten und trockenem Holz über süßem Abgang, sanfter als Darjeeling.",
     "oxidation": "ca. 90%",
     "ratioNote": "2.5–3 g auf 250 ml",
     "rounds": "2–3 Aufgüsse",
@@ -824,7 +824,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-munnar": {
     "name": "Munnar",
-    "oneLine": "Schwarztee aus Munnar in den Westghats auf 950–2.600 m – eine saubere Keks-und-Malz-Nase, goldener Aufguss mit oranger Tiefe und lebhafte Stärke über rundem Körper.",
+    "oneLine": "Schwarztee aus Munnar in den Westghats auf 950–2.600 m — eine saubere Keks-und-Malz-Nase, goldener Aufguss mit oranger Tiefe und lebhafte Stärke über rundem Körper.",
     "oxidation": "ca. 95%",
     "ratioNote": "2.5 g auf 250 ml",
     "rounds": "2–3 Aufgüsse",
@@ -840,7 +840,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-sheng": {
     "name": "Sheng Pu-erh",
-    "oneLine": "Sheng Pu-erh aus Yunnan, einst Qing-Tribut – gepresst und gereift, reift er von Trockenfrucht und Honig zu Datteln, Kräutern und altem Holz.",
+    "oneLine": "Sheng Pu-erh aus Yunnan, einst Qing-Tribut — gepresst und gereift, reift er von Trockenfrucht und Honig zu Datteln, Kräutern und altem Holz.",
     "oxidation": "Nachfermentiert · roh",
     "ratioNote": "5 g auf 100 ml im Gaiwan; einmal spülen",
     "rounds": "8 oder mehr Aufgüsse",
@@ -854,7 +854,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-shou": {
     "name": "Shou Pu-erh",
-    "oneLine": "Shou Pu-erh, vorab gereift durch Wo Dui, 1973 in Kunming entwickelt – Erde, Datteln und Pilz mit weicher Süße, ohne langes Warten.",
+    "oneLine": "Shou Pu-erh, vorab gereift durch Wo Dui, 1973 in Kunming entwickelt — Erde, Datteln und Pilz mit weicher Süße, ohne langes Warten.",
     "oxidation": "Nachfermentiert · reif",
     "ratioNote": "5 g auf 100 ml; zweimal spülen",
     "rounds": "8 oder mehr Aufgüsse",
@@ -868,7 +868,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-anhua": {
     "name": "Anhua Dunkeltee",
-    "oneLine": "Dunkler Tee aus Anhua, Heimat des Grenztees der Ming- und Qing-Zeit und berühmt für seine Tausend-Liang-Stangen – über Kiefernrauch getrocknet für Rauch, Datteln und tiefe Kräuter.",
+    "oneLine": "Dunkler Tee aus Anhua, Heimat des Grenztees der Ming- und Qing-Zeit und berühmt für seine Tausend-Liang-Stangen — über Kiefernrauch getrocknet für Rauch, Datteln und tiefe Kräuter.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "6 oder mehr Aufgüsse",
@@ -882,7 +882,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-liubao": {
     "name": "Liu Bao",
-    "oneLine": "Guangxis Liu Bao, in der Qing-Zeit unter Chinas 24 berühmten Tees gelistet – in Bambuskörben gereift für Pilz, Betelnuss und weiche Süße.",
+    "oneLine": "Guangxis Liu Bao, in der Qing-Zeit unter Chinas 24 berühmten Tees gelistet — in Bambuskörben gereift für Pilz, Betelnuss und weiche Süße.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "6 oder mehr Aufgüsse",
@@ -896,7 +896,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-cheongtaejeon": {
     "name": "Cheongtaejeon",
-    "oneLine": "Cheongtaejeon, Koreas dunkler Tee, in Jangheung in Joseons Münzform wiederbelebt – gedämpft, gepresst und fermentiert für warme Erde, Kräuter und Datteln.",
+    "oneLine": "Cheongtaejeon, Koreas dunkler Tee, in Jangheung in Joseons Münzform wiederbelebt — gedämpft, gepresst und fermentiert für warme Erde, Kräuter und Datteln.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "Eine Münze (5 g) auf 200 ml",
     "rounds": "3 oder mehr Aufgüsse",
@@ -910,7 +910,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-earlgrey": {
     "name": "Earl Grey",
-    "oneLine": "Der ursprüngliche aromatisierte Schwarztee, verwoben mit der Earl-Grey-Legende der 1830er – kalabrische Bergamotte erblüht zu Zitrus und Blüten.",
+    "oneLine": "Der ursprüngliche aromatisierte Schwarztee, verwoben mit der Earl-Grey-Legende der 1830er — kalabrische Bergamotte erblüht zu Zitrus und Blüten.",
     "oxidation": "95%",
     "ratioNote": "1 Teil Blatt auf 60 Teile Wasser — 3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -924,7 +924,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-ladygrey": {
     "name": "Lady Grey",
-    "oneLine": "Die weichere Variante, benannt nach der Countess Grey – Bergamotte, begleitet von Zitronen- und Orangenschale und Blüten, mit leichter Süße.",
+    "oneLine": "Die weichere Variante, benannt nach der Countess Grey — Bergamotte, begleitet von Zitronen- und Orangenschale und Blüten, mit leichter Süße.",
     "oxidation": "95%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -938,7 +938,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-englishbreakfast": {
     "name": "English Breakfast",
-    "oneLine": "Die starke Mischung, die sich an britischen Frühstückstischen des 19. Jahrhunderts festsetzte – Assam, Ceylon und Keemun in Malz, Honig und Trockenfrucht, die Milch standhalten.",
+    "oneLine": "Die starke Mischung, die sich an britischen Frühstückstischen des 19. Jahrhunderts festsetzte — Assam, Ceylon und Keemun in Malz, Honig und Trockenfrucht, die Milch standhalten.",
     "oxidation": "95%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -966,7 +966,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-hongkong": {
     "name": "Hong Kong Blending",
-    "oneLine": "Eine Hongkonger Milchtee-Mischung, hauptsächlich auf Ceylon-Schwarztee gebaut – mit ungesüßter evaporierter Milch wird sie zum berühmten Hong Kong Milk Tea (Seidenstrumpf-Milchtee).",
+    "oneLine": "Eine Hongkonger Milchtee-Mischung, hauptsächlich auf Ceylon-Schwarztee gebaut — mit ungesüßter evaporierter Milch wird sie zum berühmten Hong Kong Milk Tea (Seidenstrumpf-Milchtee).",
     "oxidation": "95%",
     "ratioNote": "8 g auf 200 ml; Milch nach Geschmack",
     "rounds": "1 Aufguss",
@@ -1272,7 +1272,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-jinmaohou": {
     "name": "Jin Mao Hou (Golden Monkey)",
-    "oneLine": "Ein Schwarztee aus Fujian, dessen goldene, flaumige Knospen sich wie eine Affenpfote kräuseln – Kakao, Honig und geröstete Süßkartoffel über weichem, rundem Körper.",
+    "oneLine": "Ein Schwarztee aus Fujian, dessen goldene, flaumige Knospen sich wie eine Affenpfote kräuseln — Kakao, Honig und geröstete Süßkartoffel über weichem, rundem Körper.",
     "oxidation": "95%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -1304,7 +1304,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-new-vithanakande": {
     "name": "New Vithanakande",
-    "oneLine": "Ein berühmtes Tiefland-Gut bei Ratnapura, der Stadt der Edelsteine – bittersüße Schokolade, Karamell und Honig über rundem, vollem Körper.",
+    "oneLine": "Ein berühmtes Tiefland-Gut bei Ratnapura, der Stadt der Edelsteine — bittersüße Schokolade, Karamell und Honig über rundem, vollem Körper.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -1320,7 +1320,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-bailin": {
     "name": "Bailin Gongfu",
-    "oneLine": "Ein Schwarztee aus Fuding, der Heimat des weißen Tees – Blätter mit goldenen Spitzen, die geröstete Süßkartoffel, Karamell und Honig ziehen.",
+    "oneLine": "Ein Schwarztee aus Fuding, der Heimat des weißen Tees — Blätter mit goldenen Spitzen, die geröstete Süßkartoffel, Karamell und Honig ziehen.",
     "oxidation": "95%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -1368,7 +1368,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-yinjunmei": {
     "name": "Yin Jun Mei",
-    "oneLine": "2005 zusammen mit Jin Jun Mei im Wuyi-Gebirge geboren – eine Knospe mit einem Blatt und ohne Rauch, sodass eine weiche Honig- und Fruchtsüße durchkommt.",
+    "oneLine": "2005 zusammen mit Jin Jun Mei im Wuyi-Gebirge geboren — eine Knospe mit einem Blatt und ohne Rauch, sodass eine weiche Honig- und Fruchtsüße durchkommt.",
     "oxidation": "85%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "2 Aufgüsse",
@@ -1976,7 +1976,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-lapsang-unsmoked": {
     "name": "Zhengshan Xiaozhong (ungeräuchert)",
-    "oneLine": "Zhengshan Xiaozhong, nur über Holzkohle getrocknet, ohne Kiefernrauch – Trockenfrucht, Honig und Blüten zeigen sich stattdessen sauber.",
+    "oneLine": "Zhengshan Xiaozhong, nur über Holzkohle getrocknet, ohne Kiefernrauch — Trockenfrucht, Honig und Blüten zeigen sich stattdessen sauber.",
     "oxidation": "ca. 90%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3 Aufgüsse",
@@ -1992,7 +1992,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-yingde": {
     "name": "Yingde",
-    "oneLine": "Yingde-Schwarztee, gebaut auf Guangdongs großblättriger Stärke – Malz, Honig und rote Frucht in dunklem Aufguss, der mit Milch lebendig bleibt.",
+    "oneLine": "Yingde-Schwarztee, gebaut auf Guangdongs großblättriger Stärke — Malz, Honig und rote Frucht in dunklem Aufguss, der mit Milch lebendig bleibt.",
     "oxidation": "ca. 95%",
     "ratioNote": "3 g auf 200 ml; 5 g auf 150 ml für Milchtee",
     "rounds": "3 Aufgüsse",
@@ -2008,7 +2008,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-rize": {
     "name": "Rize Çay",
-    "oneLine": "Der Alltagstee der Türkiye aus Rize am Schwarzen Meer – Malz und gebackenes Brot, kräftig in ein kleines Tulpenglas mit tiefrotem Aufguss gezogen.",
+    "oneLine": "Der Alltagstee der Türkiye aus Rize am Schwarzen Meer — Malz und gebackenes Brot, kräftig in ein kleines Tulpenglas mit tiefrotem Aufguss gezogen.",
     "oxidation": "ca. 95%",
     "ratioNote": "4 g auf 150 ml",
     "rounds": "2 Aufgüsse",
@@ -2024,7 +2024,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-cameron": {
     "name": "Cameron Highlands (Teh Hitam)",
-    "oneLine": "Schwarztee aus Malaysias Cameron Highlands, wo ein Gut seit 1929 Tee anbaut – Malz und Toast in dunklem Aufguss, für Milch gemacht.",
+    "oneLine": "Schwarztee aus Malaysias Cameron Highlands, wo ein Gut seit 1929 Tee anbaut — Malz und Toast in dunklem Aufguss, für Milch gemacht.",
     "oxidation": "ca. 95%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -2040,7 +2040,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-rwanda": {
     "name": "Schwarzer Tee (Ruanda)",
-    "oneLine": "Ruandischer Schwarztee, langsam in nebligen Hügeln auf 1.600 m gewachsen – Malz mit heller Kante in tiefrotem Aufguss, weicher als kenianischer Tee.",
+    "oneLine": "Ruandischer Schwarztee, langsam in nebligen Hügeln auf 1.600 m gewachsen — Malz mit heller Kante in tiefrotem Aufguss, weicher als kenianischer Tee.",
     "oxidation": "ca. 95%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -2056,7 +2056,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-dooars": {
     "name": "Dooars",
-    "oneLine": "Der kräftige, in der Ebene gewachsene Tee zwischen Darjeeling und Assam – Malz und Toast mit ordentlichem Griff, für eine milchige Frühstückstasse gemacht.",
+    "oneLine": "Der kräftige, in der Ebene gewachsene Tee zwischen Darjeeling und Assam — Malz und Toast mit ordentlichem Griff, für eine milchige Frühstückstasse gemacht.",
     "oxidation": "ca. 92%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -2072,7 +2072,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-fuzhuan": {
     "name": "Fu-Ziegeltee",
-    "oneLine": "Der Ziegeltee mit gelben ‚goldenen Blüten‘, die in seinem Inneren erblühen – Pilz, Erde und Getreide über weicher, runder Süße, umso glatter, je mehr Blüten.",
+    "oneLine": "Der Ziegeltee mit gelben ‚goldenen Blüten‘, die in seinem Inneren erblühen — Pilz, Erde und Getreide über weicher, runder Süße, umso glatter, je mehr Blüten.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5 g auf 150 ml; einmal spülen",
     "rounds": "8 Aufgüsse",
@@ -2088,7 +2088,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-qianliang": {
     "name": "Qianliang-Tee",
-    "oneLine": "Eine lange Teestange, in Bambus gepresst, benannt nach ihrem alten Gewicht von tausend Liang – geschnitten und gezogen gibt sie Bambus, Erde und tiefe Süße, weicher mit dem Alter.",
+    "oneLine": "Eine lange Teestange, in Bambus gepresst, benannt nach ihrem alten Gewicht von tausend Liang — geschnitten und gezogen gibt sie Bambus, Erde und tiefe Süße, weicher mit dem Alter.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5 g auf 150 ml; einmal spülen",
     "rounds": "8 Aufgüsse",
@@ -2104,7 +2104,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-kangzhuan": {
     "name": "Kangzhuan-Tee",
-    "oneLine": "Ya'ans hart gepresster Ziegel, einst für Tibet bestimmt – Erde und Getreide mit kräftiger, leicht rauer Süße, die Butter oder Milch mildert.",
+    "oneLine": "Ya'ans hart gepresster Ziegel, einst für Tibet bestimmt — Erde und Getreide mit kräftiger, leicht rauer Süße, die Butter oder Milch mildert.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5 g auf 150 ml; einmal spülen",
     "rounds": "7 Aufgüsse",
@@ -2120,7 +2120,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-laoqingzhuan": {
     "name": "Lao Qingzhuan",
-    "oneLine": "Hubeis Grünziegel-Tee aus Zhaoliqiao, einst in die Mongolei und nach Russland gehandelt – gereifte Ziegel geben Erde, Getreide und eine ruhige, weiche Süße.",
+    "oneLine": "Hubeis Grünziegel-Tee aus Zhaoliqiao, einst in die Mongolei und nach Russland gehandelt — gereifte Ziegel geben Erde, Getreide und eine ruhige, weiche Süße.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5 g auf 150 ml; einmal spülen",
     "rounds": "7 Aufgüsse",
@@ -2136,7 +2136,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-tianjian": {
     "name": "Tianjian-Tee",
-    "oneLine": "Anhuas dunkler Tee der Spitzenklasse, lose belassen, sodass die Blattform überlebt – Rauch und Erde mit dattelartiger Süße, leichter und frischer als gepresster Tee.",
+    "oneLine": "Anhuas dunkler Tee der Spitzenklasse, lose belassen, sodass die Blattform überlebt — Rauch und Erde mit dattelartiger Süße, leichter und frischer als gepresster Tee.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5 g auf 150 ml; einmal spülen",
     "rounds": "8 Aufgüsse",
@@ -2184,7 +2184,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-irish-breakfast": {
     "name": "Irish Breakfast",
-    "oneLine": "Die stärkste der Frühstücksmischungen, zu Assam hin gewichtet – tiefes Malz und Farbe, die cremig werden, sobald Milch hineinkommt.",
+    "oneLine": "Die stärkste der Frühstücksmischungen, zu Assam hin gewichtet — tiefes Malz und Farbe, die cremig werden, sobald Milch hineinkommt.",
     "oxidation": "ca. 95%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "3 Aufgüsse",
@@ -2792,7 +2792,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-chuanhong": {
     "name": "Chuanhong",
-    "oneLine": "Sichuans Gongfu-Schwarztee aus Yibin, der mit Keemun und Dianhong steht, sein reiner Knospen-Jinya das Flaggschiff – Rosenaroma und voller Körper, dann rollende Süße.",
+    "oneLine": "Sichuans Gongfu-Schwarztee aus Yibin, der mit Keemun und Dianhong steht, sein reiner Knospen-Jinya das Flaggschiff — Rosenaroma und voller Körper, dann rollende Süße.",
     "oxidation": "90%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "1–2 Aufgüsse",
@@ -2808,7 +2808,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-jiuqu": {
     "name": "Jiuqu Hongmei",
-    "oneLine": "Hangzhous anderes Gesicht – Blatt der Longjing-Familie, zu Schwarztee gemacht, benannt nach seiner Rotpflaumen-Form – eine Kakaonote, Trockenfrucht-Süße und weiche Blüten.",
+    "oneLine": "Hangzhous anderes Gesicht — Blatt der Longjing-Familie, zu Schwarztee gemacht, benannt nach seiner Rotpflaumen-Form – eine Kakaonote, Trockenfrucht-Süße und weiche Blüten.",
     "oxidation": "Ca. 85%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "1–2 Aufgüsse",
@@ -2824,7 +2824,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-mizhuan": {
     "name": "Mizhuan",
-    "oneLine": "Hubei-Schwarzteestaub, gedämpft und zu einem Ziegel gepresst, um jahrelang zu halten – starkes Malz und erdige Würze, die auch Milch oder Salz annimmt.",
+    "oneLine": "Hubei-Schwarzteestaub, gedämpft und zu einem Ziegel gepresst, um jahrelang zu halten — starkes Malz und erdige Würze, die auch Milch oder Salz annimmt.",
     "oxidation": "95%",
     "ratioNote": "5 g (vom Ziegel gebrochen) auf 300 ml",
     "rounds": "1–2 Aufgüsse",
@@ -2840,7 +2840,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-hongyun": {
     "name": "Hong Yun",
-    "oneLine": "Sun-Moon-See-Schwarztee aus Hong Yun (TTES Nr. 21), einer Assamica-×-Keemun-Kreuzung – Pomelo und Blüten in einer süß-sauren Fruchtlinie, anders als Hong Yu.",
+    "oneLine": "Sun-Moon-See-Schwarztee aus Hong Yun (TTES Nr. 21), einer Assamica-×-Keemun-Kreuzung — Pomelo und Blüten in einer süß-sauren Fruchtlinie, anders als Hong Yu.",
     "oxidation": "95%",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -2856,7 +2856,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-ziya": {
     "name": "Ziya Shancha",
-    "oneLine": "Ein kostbarer Sun-Moon-See-Schwarztee mit kleiner Ausbeute, aus den violetten Knospen des einheimischen taiwanischen Bergtees – wilder Honig, Kräuter und Trockenfrucht, rau und lang.",
+    "oneLine": "Ein kostbarer Sun-Moon-See-Schwarztee mit kleiner Ausbeute, aus den violetten Knospen des einheimischen taiwanischen Bergtees — wilder Honig, Kräuter und Trockenfrucht, rau und lang.",
     "oxidation": "Ca. 90%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3 Aufgüsse",
@@ -3240,7 +3240,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-purple": {
     "name": "Kenya Purple Tea",
-    "oneLine": "Kenias neue Sorte mit violetten Blättern – reich an Anthocyanen, arm an Adstringenz, ein weich ziehender Schwarztee.",
+    "oneLine": "Kenias neue Sorte mit violetten Blättern — reich an Anthocyanen, arm an Adstringenz, ein weich ziehender Schwarztee.",
     "oxidation": "Vollständig oxidiert",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -3272,7 +3272,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-awabancha": {
     "name": "Awa Bancha",
-    "oneLine": "Japans milchsäurefermentierter, nachfermentierter Tee – Sommerblätter aus Tokushimas Awa-Region, gekocht und im Fass fermentiert, mit erfrischender Säure.",
+    "oneLine": "Japans milchsäurefermentierter, nachfermentierter Tee — Sommerblätter aus Tokushimas Awa-Region, gekocht und im Fass fermentiert, mit erfrischender Säure.",
     "oxidation": "Nachfermentiert · Milchsäuregärung",
     "ratioNote": "3 g auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -3304,7 +3304,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-zhenghe": {
     "name": "Zhenghe Gongfu",
-    "oneLine": "Der großblättrige Gongfu-Schwarztee aus Fujians Zhenghe – mit Bailin und Tanyang einer der drei großen Min-Hong-Gongfu-Tees; reich und vollmundig.",
+    "oneLine": "Der großblättrige Gongfu-Schwarztee aus Fujians Zhenghe — mit Bailin und Tanyang einer der drei großen Min-Hong-Gongfu-Tees; reich und vollmundig.",
     "oxidation": "Vollständig oxidiert",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -3320,7 +3320,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-tanyang": {
     "name": "Tanyang Gongfu",
-    "oneLine": "Der Gongfu-Schwarztee aus Fujians Dorf Tanyang – mit Bailin und Zhenghe einer der drei großen Min-Hong-Gongfu-Tees; honigsüß und weich.",
+    "oneLine": "Der Gongfu-Schwarztee aus Fujians Dorf Tanyang — mit Bailin und Zhenghe einer der drei großen Min-Hong-Gongfu-Tees; honigsüß und weich.",
     "oxidation": "Vollständig oxidiert",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -3896,7 +3896,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Ein reifer Pu-erh-Tuo aus Xiaguan, für den Export nach Frankreich geschaffen, bekannt für runde Süße und karamellartiges Fermentationsaroma.",
+    "oneLine": "Ein reifer Pu-erh-Tuo aus Xiaguan, für den Export nach Frankreich geschaffen — bekannt für runde Süße und karamellartiges Fermentationsaroma.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3912,7 +3912,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Ein großblättriger Pu-erh aus Menghai, Xishuangbanna, Yunnan, bekannt für Kraft und klare zurückkehrende Süße.",
+    "oneLine": "Ein großblättriger Pu-erh aus Menghai, Xishuangbanna — Yunnan, bekannt für Kraft und klare zurückkehrende Süße.",
     "oxidation": "nachfermentiert",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3944,7 +3944,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Taiwanesischer Baozhong aus der Sorte Qingxin Oolong, leicht oxidiert und in Streifen gerollt, mit klarem Duft nach Orchidee und Gardenie.",
+    "oneLine": "Taiwanesischer Baozhong aus der Sorte Qingxin Oolong — leicht oxidiert und in Streifen gerollt, mit klarem Duft nach Orchidee und Gardenie.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3960,7 +3960,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-mudanwang": {
     "name": "Mudan Wang",
-    "oneLine": "Der Name für die feinste Güte der Weißen Pfingstrose: eine große, pralle Knospe des frühen Frühlings mit einem kleinen Blatt, das sich gerade zu öffnen beginnt.",
+    "oneLine": "Der Name für die feinste Güte der Weißen Pfingstrose — eine große, pralle Knospe des frühen Frühlings mit einem kleinen Blatt, das sich gerade zu öffnen beginnt.",
     "oxidation": "ca. 5–10%",
     "ratioNote": "4–5 g auf 150 ml",
     "rounds": "5–6 Aufgüsse",
@@ -3976,7 +3976,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-shuixian-bai": {
     "name": "Shuixian Bai",
-    "oneLine": "Ein Weißer Tee von klarem, orchideenähnlichem Duft, gemacht durch Welken und Trocknen der Knospen und jungen Blätter der großblättrigen Sorte Shuixian, besser bekannt als Oolong-Sorte.",
+    "oneLine": "Ein Weißer Tee von klarem, orchideenähnlichem Duft — gemacht durch Welken und Trocknen der Knospen und jungen Blätter der großblättrigen Sorte Shuixian, besser bekannt als Oolong-Sorte.",
     "oxidation": "ca. 5–10%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "5–6 Aufgüsse",
@@ -3992,7 +3992,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-songxi-jiulong-dabai": {
     "name": "Songxi Jiulong Dabai",
-    "oneLine": "Ein Weißer Tee aus der Sorte Jiulong Dabai des Kreises Songxi in Fujian, bekannt für große pralle Knospen, dichten silbernen Flaum, klares Blütenaroma und Süße.",
+    "oneLine": "Ein Weißer Tee aus der Sorte Jiulong Dabai des Kreises Songxi in Fujian — bekannt für große pralle Knospen, dichten silbernen Flaum, klares Blütenaroma und Süße.",
     "oxidation": "ca. 5–10%",
     "ratioNote": "4–5 g auf 150 ml",
     "rounds": "4–6 Aufgüsse",
@@ -4008,7 +4008,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-dawu-huangcha": {
     "name": "Gelber Tee aus Dawu",
-    "oneLine": "Ein neuer Gelber Tee aus dem Kreis Dawu in Hubei, aus Sommer- und Herbstblättern gemacht; dreifaches Vergilben gibt Honigaroma und weiche Süße.",
+    "oneLine": "Ein neuer Gelber Tee aus dem Kreis Dawu in Hubei, aus Sommer- und Herbstblättern gemacht — dreifaches Vergilben gibt Honigaroma und weiche Süße.",
     "oxidation": "ca. 20%",
     "ratioNote": "3–4 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4024,7 +4024,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-mingqian-huangjinya": {
     "name": "Mingqian Huangjinya",
-    "oneLine": "Goldene Knospen der Sorte Huangjinya, vor Qingming gepflückt, mit klarer Süße und Umami und sehr wenig Bitterkeit.",
+    "oneLine": "Goldene Knospen der Sorte Huangjinya — vor Qingming gepflückt, mit klarer Süße und Umami und sehr wenig Bitterkeit.",
     "oxidation": "ca. 10%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4040,7 +4040,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-zhaoqing": {
     "name": "Gelber Tee aus Zhaoqing",
-    "oneLine": "Ein Gelber Tee aus den warmen, feuchten Ausläufern von Zhaoqing in Guangdong, durch Menhuang vergilbt zu goldenem Aufguss mit weicher Süße und der Wärme gekochten Getreides.",
+    "oneLine": "Ein Gelber Tee aus den warmen, feuchten Ausläufern von Zhaoqing in Guangdong — durch Menhuang vergilbt zu goldenem Aufguss mit weicher Süße und der Wärme gekochten Getreides.",
     "oxidation": "15%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4056,7 +4056,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-sylhet": {
     "name": "Sylhet-Tee CTC",
-    "oneLine": "Schwarztee aus Sylhet im Surma-Tal, mit Malzaroma, dickem Körper und fester Adstringenz, geeignet für milchigen, süßen Doodh Cha.",
+    "oneLine": "Schwarztee aus Sylhet im Surma-Tal, mit Malzaroma — dickem Körper und fester Adstringenz, geeignet für milchigen, süßen Doodh Cha.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4072,7 +4072,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-lahijan": {
     "name": "Lahijan-Tee",
-    "oneLine": "Iranischer Schwarztee aus Lahijan an der Kaspischen Küste, mit weichem Malz, leichter Adstringenz und stiller Süße im Abgang.",
+    "oneLine": "Iranischer Schwarztee aus Lahijan an der Kaspischen Küste — mit weichem Malz, leichter Adstringenz und stiller Süße im Abgang.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4088,7 +4088,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-gaba": {
     "name": "GABA-Oolong",
-    "oneLine": "Ein taiwanischer Oolong, dessen GABA-Gehalt durch anaerobe Behandlung erhöht wird, geprägt von reifer Fruchtsüße und weichem, rundem Schluck.",
+    "oneLine": "Ein taiwanischer Oolong, dessen GABA-Gehalt durch anaerobe Behandlung erhöht wird — geprägt von reifer Fruchtsüße und weichem, rundem Schluck.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -4104,7 +4104,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-huangmeigui": {
     "name": "Huang Mei Gui",
-    "oneLine": "Ein modern gezüchteter Wuyi-Felsentee mit rosenartigen Blüten, entstanden durch Kultivar, Schütteln und Rösten statt durch Beduften.",
+    "oneLine": "Ein modern gezüchteter Wuyi-Felsentee mit rosenartigen Blüten — entstanden durch Kultivar, Schütteln und Rösten statt durch Beduften.",
     "oxidation": "50%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4120,7 +4120,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-jinmudan": {
     "name": "Jin Mu Dan",
-    "oneLine": "Ein hoch aromatisches Kultivar, gezüchtet aus Tie Guan Yin und Huang Dan, hergestellt nach Wuyi-Felsentee-Methoden, mit pfingstrosenartigen Blüten und runder Süße.",
+    "oneLine": "Ein hoch aromatisches Kultivar, gezüchtet aus Tie Guan Yin und Huang Dan — hergestellt nach Wuyi-Felsentee-Methoden, mit pfingstrosenartigen Blüten und runder Süße.",
     "oxidation": "50%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4136,7 +4136,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-beidou": {
     "name": "Bei Dou",
-    "oneLine": "Ein Wuyi-Felsentee, bekannt als Linie aus der Da-Hong-Pao-Mutterbuschgruppe, zentriert auf dicken Körper, tiefe Felsennote und langen Röstabgang.",
+    "oneLine": "Ein Wuyi-Felsentee, bekannt als Linie aus der Da-Hong-Pao-Mutterbuschgruppe — zentriert auf dicken Körper, tiefe Felsennote und langen Röstabgang.",
     "oxidation": "55%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4152,7 +4152,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-qidan": {
     "name": "Qi Dan",
-    "oneLine": "Ein Wuyi-Felsentee, diskutiert als einzelne Linie aus der Da-Hong-Pao-Mutterbuschgruppe, zentriert auf Balance von Blüten, Felsenmineral und dicker Süße.",
+    "oneLine": "Ein Wuyi-Felsentee, diskutiert als einzelne Linie aus der Da-Hong-Pao-Mutterbuschgruppe — zentriert auf Balance von Blüten, Felsenmineral und dicker Süße.",
     "oxidation": "55%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4168,7 +4168,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-queshe": {
     "name": "Que She (Wuyi)",
-    "oneLine": "Ein traditioneller benannter Busch-Wuyi-Felsentee mit kleinen spitzen Blättern und sehr spätem Austrieb, ein gerösteter Oolong, anders als koreanischer Jakseol-Grüntee.",
+    "oneLine": "Ein traditioneller benannter Busch-Wuyi-Felsentee mit kleinen spitzen Blättern und sehr spätem Austrieb — ein gerösteter Oolong, anders als koreanischer Jakseol-Grüntee.",
     "oxidation": "50%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4184,7 +4184,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-ruixiang": {
     "name": "Rui Xiang",
-    "oneLine": "Ein Wuyi-Felsentee aus Kultivar 305, ausgewählt aus Nachkommen von Huang Jin Gui, mit süßem blumig-fruchtigem Duft über weicher Felsennote.",
+    "oneLine": "Ein Wuyi-Felsentee aus Kultivar 305, ausgewählt aus Nachkommen von Huang Jin Gui — mit süßem blumig-fruchtigem Duft über weicher Felsennote.",
     "oxidation": "50%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4200,7 +4200,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-dancong-jianghua": {
     "name": "Jiang Hua Xiang Dan Cong",
-    "oneLine": "Ein Phoenix-Dan-Cong-Aromatyp, geprägt von klarem Ingwerblütenduft mit schwachem warmem Rand.",
+    "oneLine": "Ein Phoenix-Dan-Cong-Aromatyp — geprägt von klarem Ingwerblütenduft mit schwachem warmem Rand.",
     "oxidation": "45%",
     "ratioNote": "6 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4216,7 +4216,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-dancong-xuepian": {
     "name": "Xue Pian Dan Cong",
-    "oneLine": "Der saisonale Name für Phoenix Dan Cong aus Winterblatt nach dem Winteranfang, geprägt von hohem Duft und leichtem Geschmack.",
+    "oneLine": "Der saisonale Name für Phoenix Dan Cong aus Winterblatt nach dem Winteranfang — geprägt von hohem Duft und leichtem Geschmack.",
     "oxidation": "40%",
     "ratioNote": "6 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -4232,7 +4232,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-georgian-amber": {
     "name": "Georgischer Bernsteintee",
-    "oneLine": "Ein moderner teilweise oxidierter Tee aus westgeorgischem Blatt, geprägt von bernsteinfarbenem Aufguss und honigartiger Süße.",
+    "oneLine": "Ein moderner teilweise oxidierter Tee aus westgeorgischem Blatt — geprägt von bernsteinfarbenem Aufguss und honigartiger Süße.",
     "oxidation": "55%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4248,7 +4248,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-gangkou": {
     "name": "Gang Kou Cha",
-    "oneLine": "Ein Oolong aus niedriger Höhe aus dem Dorf Gangkou an Taiwans Südspitze, geprägt von zurückkehrender Süße nach Bitterkeit und gerösteter Röstnote.",
+    "oneLine": "Ein Oolong aus niedriger Höhe aus dem Dorf Gangkou an Taiwans Südspitze — geprägt von zurückkehrender Süße nach Bitterkeit und gerösteter Röstnote.",
     "oxidation": "50%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -4264,7 +4264,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-guranse": {
     "name": "Guranse Nepal Oolong",
-    "oneLine": "Ein teilweise oxidierter Blatttee vom Gut Guranse in Dhankuta, Nepal, mit Blüten, muskatartiger Frucht und honigartiger Süße in klarer Linie.",
+    "oneLine": "Ein teilweise oxidierter Blatttee vom Gut Guranse in Dhankuta — Nepal, mit Blüten, muskatartiger Frucht und honigartiger Süße in klarer Linie.",
     "oxidation": "40%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4280,7 +4280,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-baiyaqilan": {
     "name": "Bai Ya Qi Lan",
-    "oneLine": "Ein Kultivar-Oolong aus Pinghe in Fujian, benannt nach seinen weißlich-grünen Knospen und Orchideenduft, klar und süß.",
+    "oneLine": "Ein Kultivar-Oolong aus Pinghe in Fujian — benannt nach seinen weißlich-grünen Knospen und Orchideenduft, klar und süß.",
     "oxidation": "35%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -4296,7 +4296,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-jianou": {
     "name": "Jian'ou Oolong",
-    "oneLine": "Ein regionaler Oolong aus Jian'ou im nördlichen Fujian, mit gerösteter Getreide-Geröstetheit, blumigen und fruchtigen Noten und dickem Körper.",
+    "oneLine": "Ein regionaler Oolong aus Jian'ou im nördlichen Fujian — mit gerösteter Getreide-Geröstetheit, blumigen und fruchtigen Noten und dickem Körper.",
     "oxidation": "55%",
     "ratioNote": "7 g auf 110 ml im Gaiwan",
     "rounds": "8–10 Aufgüsse",
@@ -4312,7 +4312,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-gaba": {
     "name": "GABA-Grüntee",
-    "oneLine": "Grüntee, dessen GABA durch anaerobe Stickstoffbehandlung erhöht wird, mit grasigem Aroma, sanfter Säure und gerundeter Süße.",
+    "oneLine": "Grüntee, dessen GABA durch anaerobe Stickstoffbehandlung erhöht wird — mit grasigem Aroma, sanfter Säure und gerundeter Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4328,7 +4328,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-bancha": {
     "name": "Bancha",
-    "oneLine": "Japans alltäglicher Grüntee aus großen spät gepflückten Blättern, leicht und geröstet neben einer Mahlzeit.",
+    "oneLine": "Japans alltäglicher Grüntee aus großen spät gepflückten Blättern — leicht und geröstet neben einer Mahlzeit.",
     "oxidation": "0%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4344,7 +4344,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-kukicha": {
     "name": "Kukicha",
-    "oneLine": "Japanischer Grüntee aus Stängeln, nicht Blättern, mit wenig Adstringenz und weicher cremiger Süße.",
+    "oneLine": "Japanischer Grüntee aus Stängeln, nicht Blättern — mit wenig Adstringenz und weicher cremiger Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4360,7 +4360,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-dianlv": {
     "name": "Dian Lv",
-    "oneLine": "Der allgemeine Name für Grüntee aus Yunnan-Großblattmaterial, mit dickem Körper und tiefem grasig-blumigem Aroma.",
+    "oneLine": "Der allgemeine Name für Grüntee aus Yunnan-Großblattmaterial — mit dickem Körper und tiefem grasig-blumigem Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4376,7 +4376,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-zijuan-taiwan": {
     "name": "Taiwan Zi Juan Grüntee",
-    "oneLine": "Grüntee, angebaut in Taiwan aus dem in Yunnan gezüchteten Zi-Juan-Kultivar, mit violettem Blatt, blumigem Aroma und einem Hauch Frucht.",
+    "oneLine": "Grüntee, angebaut in Taiwan aus dem in Yunnan gezüchteten Zi-Juan-Kultivar — mit violettem Blatt, blumigem Aroma und einem Hauch Frucht.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4456,7 +4456,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-kaga-boucha": {
     "name": "Kaga Boucha",
-    "oneLine": "Ein regionaler Tee aus Ishikawa, hergestellt durch Rösten von Stängeln statt Blatt, mit geröstetem Aroma und weicher Süße.",
+    "oneLine": "Ein regionaler Tee aus Ishikawa — hergestellt durch Rösten von Stängeln statt Blatt, mit geröstetem Aroma und weicher Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4472,7 +4472,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jingshan": {
     "name": "Jingshan Chan Cha",
-    "oneLine": "Grüntee, der die Chan-Tradition des Jingshan-Tempels nahe Hangzhou trägt, mit klarem grasigem Aroma und weicher Süße.",
+    "oneLine": "Grüntee, der die Chan-Tradition des Jingshan-Tempels nahe Hangzhou trägt — mit klarem grasigem Aroma und weicher Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4488,7 +4488,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tianzun-gongya": {
     "name": "Tianzun Gongya",
-    "oneLine": "Jungknospen-Grüntee vom Tianzun-Felsen in Tonglu, Zhejiang, mit sauberem hohem Aroma und weicher Süße.",
+    "oneLine": "Jungknospen-Grüntee vom Tianzun-Felsen in Tonglu — Zhejiang, mit sauberem hohem Aroma und weicher Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -4504,7 +4504,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-kolkhida": {
     "name": "Kolkhida Georgischer Grüntee",
-    "oneLine": "Georgischer Grüntee aus der Kolkheti-Ebene am Schwarzen Meer, mit weichem Gras und zitrusartiger Helligkeit.",
+    "oneLine": "Georgischer Grüntee aus der Kolkheti-Ebene am Schwarzen Meer — mit weichem Gras und zitrusartiger Helligkeit.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4520,7 +4520,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-trasen": {
     "name": "Westsee-Lotustee",
-    "oneLine": "Ein vietnamesischer bedufteter Tee: Grüntee, beduftet mit den Staubblättern der Bach-Diep-Lotusblume des Westsees in Hanoi, weich duftend.",
+    "oneLine": "Ein vietnamesischer bedufteter Tee — Grüntee, beduftet mit den Staubblättern der Bach-Diep-Lotusblume des Westsees in Hanoi, weich duftend.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4536,7 +4536,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-ankang": {
     "name": "Ankang selenreicher Grüntee",
-    "oneLine": "Grüntee aus den selenreichen Böden von Ankang in Shaanxi, mit klarem Aroma und sanfter Süße.",
+    "oneLine": "Grüntee aus den selenreichen Böden von Ankang in Shaanxi — mit klarem Aroma und sanfter Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4552,7 +4552,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-baojing-huangjin": {
     "name": "Baojing Huangjin Cha",
-    "oneLine": "Grüntee aus der Huangjin-Sorte von Baojing, Hunan, mit herausragendem Umami und Süße in frühen Frühlingsknospen.",
+    "oneLine": "Grüntee aus der Huangjin-Sorte von Baojing, Hunan — mit herausragendem Umami und Süße in frühen Frühlingsknospen.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4568,7 +4568,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-fenggang": {
     "name": "Fenggang Zink-Selen-Tee",
-    "oneLine": "Grüntee aus Fenggang, Guizhou, benannt nach seinem Zink-Selen-Boden, mit klarem und sanftem Hochlandgeschmack.",
+    "oneLine": "Grüntee aus Fenggang, Guizhou — benannt nach seinem Zink-Selen-Boden, mit klarem und sanftem Hochlandgeschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4584,7 +4584,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-guzhang-maojian": {
     "name": "Guzhang Maojian",
-    "oneLine": "Maojian-Grüntee aus Guzhang im Wuling-Gebirge in Hunan, mit flaumigen Knospen, klarem Aroma und Umami.",
+    "oneLine": "Maojian-Grüntee aus Guzhang im Wuling-Gebirge in Hunan — mit flaumigen Knospen, klarem Aroma und Umami.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4600,7 +4600,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-guiding-yunwu": {
     "name": "Guiding Yunwu",
-    "oneLine": "Grüntee vom Yunwu Shan, Guiding, Guizhou, eine als Tribut verzeichnete Herkunft mit klarem Aroma und sanfter Süße.",
+    "oneLine": "Grüntee vom Yunwu Shan, Guiding, Guizhou — eine als Tribut verzeichnete Herkunft mit klarem Aroma und sanfter Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4616,7 +4616,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-hainan": {
     "name": "Hainan Grüntee",
-    "oneLine": "Grüntee aus der Umgebung des Wuzhishan auf dem tropischen Hainan, mit kräftigem großblättrigem Gras und festem Geschmack.",
+    "oneLine": "Grüntee aus der Umgebung des Wuzhishan auf dem tropischen Hainan — mit kräftigem großblättrigem Gras und festem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4632,7 +4632,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-mengding-shihua": {
     "name": "Mengding Shihua",
-    "oneLine": "Ein flacher Knospengrüntee vom Berg Mengding, Sichuan, mit silbrigem Flaum, klarem Aroma und sanfter Süße.",
+    "oneLine": "Ein flacher Knospengrüntee vom Berg Mengding — Sichuan, mit silbrigem Flaum, klarem Aroma und sanfter Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4664,7 +4664,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-yabao": {
     "name": "Ya Bao",
-    "oneLine": "Getrocknete, im Winter ruhende Knospen von Yunnan-Teebäumen, mit Kiefer, Harz und Honignoten und sehr wenig Adstringenz.",
+    "oneLine": "Getrocknete, im Winter ruhende Knospen von Yunnan-Teebäumen — mit Kiefer, Harz und Honignoten und sehr wenig Adstringenz.",
     "oxidation": "5%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "4–6 Aufgüsse",
@@ -4680,7 +4680,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-zijuan": {
     "name": "Zijuan Weißtee",
-    "oneLine": "Ein Weißtee aus Zijuan, einer in Yunnan gezüchteten Sorte mit violetten Knospen und Blättern, der Blüten und traubenartige Frucht zeigt.",
+    "oneLine": "Ein Weißtee aus Zijuan, einer in Yunnan gezüchteten Sorte mit violetten Knospen und Blättern — der Blüten und traubenartige Frucht zeigt.",
     "oxidation": "8%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–5 Aufgüsse",
@@ -4696,7 +4696,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-ceylon-silver-tips": {
     "name": "Ceylon Silver Tips",
-    "oneLine": "Ein sri-lankischer Weißtee nur aus Knospen, mit klaren Honig- und Blumennoten und fast ohne Adstringenz.",
+    "oneLine": "Ein sri-lankischer Weißtee nur aus Knospen — mit klaren Honig- und Blumennoten und fast ohne Adstringenz.",
     "oxidation": "5%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4712,7 +4712,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-malawi-antlers": {
     "name": "Malawi Satemwa Antlers Weißtee",
-    "oneLine": "Ein Weißtee aus jungen Stängeln und Knospen vom Satemwa-Gut in Malawi, mit Honig, vanilleartiger Süße und holzigem Aroma.",
+    "oneLine": "Ein Weißtee aus jungen Stängeln und Knospen vom Satemwa-Gut in Malawi — mit Honig, vanilleartiger Süße und holzigem Aroma.",
     "oxidation": "8%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–5 Aufgüsse",
@@ -4728,7 +4728,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-suoi-giang": {
     "name": "Suoi Giang Wilde Silver Tips",
-    "oneLine": "Ein Weißtee aus den Knospen alter Shan-Tuyet-Bäume im vietnamesischen Hochland von Suoi Giang, mit Wildblumenaroma und sich langsam aufbauender Süße.",
+    "oneLine": "Ein Weißtee aus den Knospen alter Shan-Tuyet-Bäume im vietnamesischen Hochland von Suoi Giang — mit Wildblumenaroma und sich langsam aufbauender Süße.",
     "oxidation": "5%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–5 Aufgüsse",
@@ -4744,7 +4744,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-chenpi": {
     "name": "Chenpi Weißtee",
-    "oneLine": "Eine Mischung aus gereifter Mandarinenschale und Weißtee, zusammen gebrüht, sodass sich heller Schalenduft mit Weißteesüße überlagert. Das Foto zeigt einen kleinen gepressten Mini-Kuchen-Stil; er wird auch lose ohne Pressung hergestellt, aber hier wurde bewusst ein Foto eines gepressten Kuchens verwendet.",
+    "oneLine": "Eine Mischung aus gereifter Mandarinenschale und Weißtee, zusammen gebrüht, sodass sich heller Schalenduft mit Weißteesüße überlagert. Das Foto zeigt einen kleinen gepressten Mini-Kuchen-Stil — er wird auch lose ohne Pressung hergestellt, aber hier wurde bewusst ein Foto eines gepressten Kuchens verwendet.",
     "oxidation": "10%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "3–5 Aufgüsse",
@@ -4760,7 +4760,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-dongpian": {
     "name": "Dong Pian",
-    "oneLine": "Ein Fujian-Weißtee aus im Winter gepflückten Blättern, gewelkt und getrocknet, der aus grobem Blatt gerundete, tiefe Süße gibt.",
+    "oneLine": "Ein Fujian-Weißtee aus im Winter gepflückten Blättern — gewelkt und getrocknet, der aus grobem Blatt gerundete, tiefe Süße gibt.",
     "oxidation": "10%",
     "ratioNote": "4 g auf 200 ml",
     "rounds": "3–5 Aufgüsse",
@@ -4776,7 +4776,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-hadong": {
     "name": "Hadong Hwangcha",
-    "oneLine": "Ein koreanischer oxidierter Gelber Tee aus Hadong unterhalb des Jirisan, mit geröstetem Getreide, gerundeter Süße und geringer Adstringenz.",
+    "oneLine": "Ein koreanischer oxidierter Gelber Tee aus Hadong unterhalb des Jirisan — mit geröstetem Getreide, gerundeter Süße und geringer Adstringenz.",
     "oxidation": "15%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4792,7 +4792,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-mogan-huangya": {
     "name": "Mogan Huangya",
-    "oneLine": "Ein Gelber Tee aus Knospen rund um den Berg Mogan, Zhejiang, vergilbt zu einer goldenen Tasse mit Kastanien- und Maissüße und ruhigen Blüten.",
+    "oneLine": "Ein Gelber Tee aus Knospen rund um den Berg Mogan, Zhejiang — vergilbt zu einer goldenen Tasse mit Kastanien- und Maissüße und ruhigen Blüten.",
     "oxidation": "10%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -4808,7 +4808,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-zijuan": {
     "name": "Zijuan Schwarztee",
-    "oneLine": "Schwarztee aus dem violetten Blatt der Yunnan-Sorte Zijuan, mit Traubenschale, Blüten und sanft säuerlicher Süße.",
+    "oneLine": "Schwarztee aus dem violetten Blatt der Yunnan-Sorte Zijuan — mit Traubenschale, Blüten und sanft säuerlicher Süße.",
     "oxidation": "90%",
     "ratioNote": "5 g auf 100 ml",
     "rounds": "5–7 Aufgüsse",
@@ -4936,7 +4936,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-nuomixiang": {
     "name": "Nuo Mi Xiang Pu'er",
-    "oneLine": "Yunnan-Shou-Pu'er mit zugesetztem Nuo-Mi-Xiang-Blattduft; Klebreisaroma über der sanften Süße des reifen Tees.",
+    "oneLine": "Yunnan-Shou-Pu'er mit zugesetztem Nuo-Mi-Xiang-Blattduft — Klebreisaroma über der sanften Süße des reifen Tees.",
     "oxidation": "Nachfermentiert · Shou (reif)",
     "ratioNote": "7 g auf 100 ml, ein Spülaufguss",
     "rounds": "6–8 Aufgüsse",
@@ -4952,7 +4952,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-laochatou": {
     "name": "Lao Cha Tou",
-    "oneLine": "Natürlich verklumpte Brocken aus der Haufenfermentation von Shou-Pu'er, die sich langsam mit tiefer, anhaltender Süße öffnen.",
+    "oneLine": "Natürlich verklumpte Brocken aus der Haufenfermentation von Shou-Pu'er — die sich langsam mit tiefer, anhaltender Süße öffnen.",
     "oxidation": "Nachfermentiert · Shou (reif)",
     "ratioNote": "7 g auf 100 ml, ein Spülaufguss",
     "rounds": "8–10 Aufgüsse",
@@ -4968,7 +4968,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-huangpian": {
     "name": "Huang Pian",
-    "oneLine": "Große reife Blätter aus der Pu'er-Sortierung, mit geringer Bitterkeit und voller, anhaltender Süße.",
+    "oneLine": "Große reife Blätter aus der Pu'er-Sortierung — mit geringer Bitterkeit und voller, anhaltender Süße.",
     "oxidation": "Nachfermentiert · Sheng (roh)",
     "ratioNote": "7 g auf 100 ml, ein Spülaufguss",
     "rounds": "8–10 Aufgüsse",
@@ -4984,7 +4984,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-xiaoqinggan": {
     "name": "Xiao Qing Gan",
-    "oneLine": "Yunnan-Shou-Pu'er, in eine kleine grüne Xinhui-Mandarine gefüllt und getrocknet; heller Schalenduft über Shou-Tee-Süße.",
+    "oneLine": "Yunnan-Shou-Pu'er, in eine kleine grüne Xinhui-Mandarine gefüllt und getrocknet — heller Schalenduft über Shou-Tee-Süße.",
     "oxidation": "Nachfermentiert · Shou (reif)",
     "ratioNote": "Ein Stück (etwa 7 g) auf 200 ml, ein Spülaufguss",
     "rounds": "6–8 Aufgüsse",
@@ -5000,7 +5000,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-goishicha": {
     "name": "Goishicha",
-    "oneLine": "Ein nachfermentierter Tee aus Otoyo, Kochi, hergestellt durch Schimmel- dann Milchsäurefermentation, sanft sauer und weich.",
+    "oneLine": "Ein nachfermentierter Tee aus Otoyo, Kochi — hergestellt durch Schimmel- dann Milchsäurefermentation, sanft sauer und weich.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5016,7 +5016,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-liuan": {
     "name": "Liu An Hei Cha",
-    "oneLine": "Ein in Bambuskörben gereifter dunkler Tee aus Anhui, tief und weich, dessen Handelsname eine sorgfältige Herkunftsprüfung erfordert.",
+    "oneLine": "Ein in Bambuskörben gereifter dunkler Tee aus Anhui — tief und weich, dessen Handelsname eine sorgfältige Herkunftsprüfung erfordert.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "6 oder mehr Aufgüsse",
@@ -5032,7 +5032,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-ancha": {
     "name": "An Cha",
-    "oneLine": "Ein dunkler Tee aus der Gegend von Luxi in Qimen, in mit Bambussegge ausgelegten Körben gereift, mit betelnussähnlichem Aroma und weicher Süße.",
+    "oneLine": "Ein dunkler Tee aus der Gegend von Luxi in Qimen — in mit Bambussegge ausgelegten Körben gereift, mit betelnussähnlichem Aroma und weicher Süße.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "6 oder mehr Aufgüsse",
@@ -5048,7 +5048,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-deang-suancha": {
     "name": "De'ang Suan Cha",
-    "oneLine": "Der milchsäurefermentierte Tee der De'ang in Yunnan, in Bambusrohren vergraben fermentiert, der sowohl aufgegossen getrunken als auch als Gericht gegessen wird.",
+    "oneLine": "Der milchsäurefermentierte Tee der De'ang in Yunnan — in Bambusrohren vergraben fermentiert, der sowohl aufgegossen getrunken als auch als Gericht gegessen wird.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5064,7 +5064,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-heizhuan": {
     "name": "Hei Zhuan",
-    "oneLine": "Dunkler Anhua-Tee aus Hunan, zu einem Ziegel gepresst, mit Kieferrauch, dattelähnlicher Süße und schwerem Körper.",
+    "oneLine": "Dunkler Anhua-Tee aus Hunan, zu einem Ziegel gepresst — mit Kieferrauch, dattelähnlicher Süße und schwerem Körper.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "6 oder mehr Aufgüsse",
@@ -5080,7 +5080,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-qujiang-baopian": {
     "name": "Qu Jiang Bao Pian",
-    "oneLine": "Dünnblättriger dunkler Tee aus Qujiang in Hunan, in Aufzeichnungen der Tang- und Fünf Dynastien genannt, mit leichtem Kieferrauch und weicher Süße.",
+    "oneLine": "Dünnblättriger dunkler Tee aus Qujiang in Hunan — in Aufzeichnungen der Tang- und Fünf Dynastien genannt, mit leichtem Kieferrauch und weicher Süße.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "6 oder mehr Aufgüsse",
@@ -5096,7 +5096,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-buckwheat": {
     "name": "Buchweizentee",
-    "oneLine": "Ein Aufguss aus gerösteten Buchweizensamen, geprägt von herzhaftem Getreidearoma und Süße hinter leichter Bitterkeit.",
+    "oneLine": "Ein Aufguss aus gerösteten Buchweizensamen — geprägt von herzhaftem Getreidearoma und Süße hinter leichter Bitterkeit.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "5 g auf 300 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5112,7 +5112,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-laoyingcha": {
     "name": "Lao Ying Cha",
-    "oneLine": "Ein südwestchinesischer Ersatztee aus Litsea-Blättern, geprägt von kühlem Aroma und langer Süße.",
+    "oneLine": "Ein südwestchinesischer Ersatztee aus Litsea-Blättern — geprägt von kühlem Aroma und langer Süße.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "3 g auf 300 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5144,7 +5144,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-baisha": {
     "name": "Baisha Grüner Tee",
-    "oneLine": "Ein grüner Tee, gewachsen unter der tropischen Sonne von Hainan, mit kräftigem Geschmack und klarer zurückkehrender Süße.",
+    "oneLine": "Ein grüner Tee, gewachsen unter der tropischen Sonne von Hainan — mit kräftigem Geschmack und klarer zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5160,7 +5160,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-bashan-queshe": {
     "name": "Bashan Queshe",
-    "oneLine": "Ein berühmter Sichuan-Tee aus kleinen, flachen jungen Knospen in Form einer Sperlingszunge.",
+    "oneLine": "Ein berühmter Sichuan-Tee aus kleinen — flachen jungen Knospen in Form einer Sperlingszunge.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5176,7 +5176,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-banan-yinzhen": {
     "name": "Banan Yinzhen",
-    "oneLine": "Ein grüner Tee aus Banan in Chongqing, hergestellt als silberflaumige nadelförmige Triebe.",
+    "oneLine": "Ein grüner Tee aus Banan in Chongqing — hergestellt als silberflaumige nadelförmige Triebe.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5192,7 +5192,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-baohong": {
     "name": "Baohong Tee",
-    "oneLine": "Ein klein- bis mittelblättriger grüner Tee vom Baohong-Berg, Yiliang, Yunnan, mit einer Tributaufzeichnung aus Ming-Qing.",
+    "oneLine": "Ein klein- bis mittelblättriger grüner Tee vom Baohong-Berg — Yiliang, Yunnan, mit einer Tributaufzeichnung aus Ming-Qing.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5208,7 +5208,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-changshan-yinhao": {
     "name": "Changshan Yinhao",
-    "oneLine": "Ein grüner Tee aus Changshan in Zhejiang mit auffälligem Silberflaum und klarem, frischem Geschmack.",
+    "oneLine": "Ein grüner Tee aus Changshan in Zhejiang mit auffälligem Silberflaum und klarem — frischem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5224,7 +5224,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-cangshan-xuelv": {
     "name": "Cangshan Xuelv",
-    "oneLine": "Ein großblättriger Hongqing-Grüntee aus den Ausläufern des Cangshan in Dali, mit schneeähnlichem Flaum und reichhaltigem Aroma.",
+    "oneLine": "Ein großblättriger Hongqing-Grüntee aus den Ausläufern des Cangshan in Dali — mit schneeähnlichem Flaum und reichhaltigem Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5240,7 +5240,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-caihua-maojian": {
     "name": "Caihua Maojian",
-    "oneLine": "Ein grüner Tee im Maojian-Stil aus Caihua in Wufeng, Hubei, mit klarem Aroma und zurückkehrender Süße.",
+    "oneLine": "Ein grüner Tee im Maojian-Stil aus Caihua in Wufeng — Hubei, mit klarem Aroma und zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5256,7 +5256,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-duobei": {
     "name": "Duobei Tee",
-    "oneLine": "Ein Hochland-Grüntee aus Guizhou: tiefes Grasaroma, klare Adstringenz, dann zurückkehrende Süße.",
+    "oneLine": "Ein Hochland-Grüntee aus Guizhou — tiefes Grasaroma, klare Adstringenz, dann zurückkehrende Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5272,7 +5272,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-dali-gantong": {
     "name": "Dali Gantong Tee",
-    "oneLine": "Ein grüner Tee rund um den Gantong-Tempel in Dali, Yunnan, mit Blumennoten und langem Nachgeschmack.",
+    "oneLine": "Ein grüner Tee rund um den Gantong-Tempel in Dali — Yunnan, mit Blumennoten und langem Nachgeschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5288,7 +5288,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-dingjun-mingmei": {
     "name": "Dingjun Mingmei",
-    "oneLine": "Ein grüner Tee aus Hanzhong, Shaanxi, mit augenbrauenförmig gekrümmtem Blatt und Kastanienaroma.",
+    "oneLine": "Ein grüner Tee aus Hanzhong, Shaanxi — mit augenbrauenförmig gekrümmtem Blatt und Kastanienaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5304,7 +5304,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-dinggudafang": {
     "name": "Dinggu Dafang",
-    "oneLine": "Der höchste Grad von Anhuis Dafang-Familie, flach gepresst und in der Pfanne geröstet.",
+    "oneLine": "Der höchste Grad von Anhuis Dafang-Familie — flach gepresst und in der Pfanne geröstet.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5320,7 +5320,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-fulaiqing": {
     "name": "Fulaiqing",
-    "oneLine": "Ein nördlicher grüner Tee aus Shandong: dickes Blatt, Röstaroma und Ausdauer.",
+    "oneLine": "Ein nördlicher grüner Tee aus Shandong — dickes Blatt, Röstaroma und Ausdauer.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5336,7 +5336,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-fuyao-xianzhi": {
     "name": "Fuyao Xianzhi",
-    "oneLine": "Ein grüner Tee aus den Yaoli-Bergen von Fuliang, Jiangxi, mit klarem Blumenaroma, weicher Süße und klarem Abgang.",
+    "oneLine": "Ein grüner Tee aus den Yaoli-Bergen von Fuliang — Jiangxi, mit klarem Blumenaroma, weicher Süße und klarem Abgang.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5352,7 +5352,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-guiding-xueya": {
     "name": "Guiding Xueya",
-    "oneLine": "Ein grüner Tee aus flaumigen jungen Knospen auf dem Yunwu-Berg, Guiding, Guizhou, mit klarer Süße und glatter Textur.",
+    "oneLine": "Ein grüner Tee aus flaumigen jungen Knospen auf dem Yunwu-Berg — Guiding, Guizhou, mit klarer Süße und glatter Textur.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5368,7 +5368,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-guzhu-zisun": {
     "name": "Guzhu Zisun",
-    "oneLine": "Ein grüner Tee vom Guzhu-Berg, Changxing, Zhejiang, mit violettlichen jungen Trieben, klarem orchideenähnlichem Aroma und langem süßem Nachgeschmack.",
+    "oneLine": "Ein grüner Tee vom Guzhu-Berg, Changxing, Zhejiang — mit violettlichen jungen Trieben, klarem orchideenähnlichem Aroma und langem süßem Nachgeschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5384,7 +5384,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-gaoqiao-yinfeng": {
     "name": "Silbergipfel von Gaoqiao",
-    "oneLine": "Ein grüner Tee aus Gaoqiao in Hunan, mit nadelähnlichen Trieben in stehendem Silberflaum, klarem hohem Aroma und weicher Süße.",
+    "oneLine": "Ein grüner Tee aus Gaoqiao in Hunan — mit nadelähnlichen Trieben in stehendem Silberflaum, klarem hohem Aroma und weicher Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5400,7 +5400,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-gelao-yucui": {
     "name": "Gelao Yucui",
-    "oneLine": "Ein flacher grüner Tee aus dem Gelao-Berggebiet von Daozhen, Guizhou, mit jadegrünem Blatt, Berggrasigkeit und weicher Süße.",
+    "oneLine": "Ein flacher grüner Tee aus dem Gelao-Berggebiet von Daozhen — Guizhou, mit jadegrünem Blatt, Berggrasigkeit und weicher Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5416,7 +5416,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-huanggangshan-yulv": {
     "name": "Huanggangshan Yulv",
-    "oneLine": "Ein Hochgebirgs-Grüntee von den Hängen des Huanggang-Bergs in Jiangxi, mit Jadeaufguss und klarem, anhaltendem Grünaroma.",
+    "oneLine": "Ein Hochgebirgs-Grüntee von den Hängen des Huanggang-Bergs in Jiangxi — mit Jadeaufguss und klarem, anhaltendem Grünaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5432,7 +5432,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-hongan-laojunmei": {
     "name": "Hong'an Laojunmei",
-    "oneLine": "Ein grüner Tee aus den Dabie-Ausläufern von Hong'an, Hubei, mit schlankem nadelähnlichem Blatt, klarem Grünaroma und voller Süße.",
+    "oneLine": "Ein grüner Tee aus den Dabie-Ausläufern von Hong'an — Hubei, mit schlankem nadelähnlichem Blatt, klarem Grünaroma und voller Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5448,7 +5448,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jietan-green": {
     "name": "Jietan Grüner Tee",
-    "oneLine": "Ein historischer berühmter Tee vom Jietan-Berg in Yuanling, Hunan, mit Kastaniennussigkeit und langer zurückkehrender Süße.",
+    "oneLine": "Ein historischer berühmter Tee vom Jietan-Berg in Yuanling — Hunan, mit Kastaniennussigkeit und langer zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5464,7 +5464,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jiangshan-lvmudan": {
     "name": "Jiangshan Grüne Pfingstrose",
-    "oneLine": "Ein grüner Tee aus der Xianxia-Kette in Jiangshan, Zhejiang, dessen Triebe sich im Wasser wie Pfingstrosen öffnen, mit klarem Aroma.",
+    "oneLine": "Ein grüner Tee aus der Xianxia-Kette in Jiangshan, Zhejiang — dessen Triebe sich im Wasser wie Pfingstrosen öffnen, mit klarem Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5480,7 +5480,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jiukeng": {
     "name": "Jiukeng Tee",
-    "oneLine": "Ein historischer berühmter Tee aus Jiukeng in Chun'an, Zhejiang, mit ordentlichem Grünaroma, weicher Süße und seinem Status als Heimat der Jiukeng-Sorte.",
+    "oneLine": "Ein historischer berühmter Tee aus Jiukeng in Chun'an, Zhejiang — mit ordentlichem Grünaroma, weicher Süße und seinem Status als Heimat der Jiukeng-Sorte.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5496,7 +5496,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jiuhua-focha": {
     "name": "Jiuhua-Buddha-Tee",
-    "oneLine": "Ein Grüntee vom Berg Jiuhua in Anhui, in flach-gerader und streifenförmiger Form, mit blumigem, klarem oder Kastanienaroma und reiner Süße.",
+    "oneLine": "Ein Grüntee vom Berg Jiuhua in Anhui, in flach-gerader und streifenförmiger Form — mit blumigem, klarem oder Kastanienaroma und reiner Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5512,7 +5512,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jingting-lvxue": {
     "name": "Jingting Grüner Schnee",
-    "oneLine": "Ein gebackener Grüntee vom Berg Jingting, Xuancheng, Anhui, benannt nach flaumigen Knospen, die wie Schnee in der Tasse treiben.",
+    "oneLine": "Ein gebackener Grüntee vom Berg Jingting, Xuancheng — Anhui, benannt nach flaumigen Knospen, die wie Schnee in der Tasse treiben.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5528,7 +5528,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jingan-baicha": {
     "name": "Jing'an Weißblatt-Grüntee",
-    "oneLine": "Ein Weißblatt-Grüntee aus Jing'an, Jiangxi: wegen seiner hellen Frühlingsblätter „weißer Tee“ genannt, aber als Grüntee hergestellt.",
+    "oneLine": "Ein Weißblatt-Grüntee aus Jing'an, Jiangxi — wegen seiner hellen Frühlingsblätter „weißer Tee“ genannt, aber als Grüntee hergestellt.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5544,7 +5544,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jingxian-lanxiang": {
     "name": "Jingxian Orchideenduft-Tee",
-    "oneLine": "Ein Grüntee aus dem Kreis Jing, Anhui, benannt nach dem eigenen Orchideenduft des Blattes und geformt wie Klingen einer Stickschere.",
+    "oneLine": "Ein Grüntee aus dem Kreis Jing, Anhui — benannt nach dem eigenen Orchideenduft des Blattes und geformt wie Klingen einer Stickschere.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5560,7 +5560,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jinshan-cuiya": {
     "name": "Jinshan Cuiya",
-    "oneLine": "Ein flacher Grüntee, der in den 1980er Jahren in Zhenjiang, Jiangsu, geschaffen wurde, mit flachen geraden Knospen und klarem, hohem Aroma.",
+    "oneLine": "Ein flacher Grüntee, der in den 1980er Jahren in Zhenjiang — Jiangsu, geschaffen wurde, mit flachen geraden Knospen und klarem, hohem Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5576,7 +5576,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jintan-queshe": {
     "name": "Jintan Spatzenzunge",
-    "oneLine": "Ein flacher, in der Pfanne gerösteter Grüntee aus Jintan, Jiangsu, dessen kleine flache Knospen klares grünes Aroma und weiche Süße geben.",
+    "oneLine": "Ein flacher, in der Pfanne gerösteter Grüntee aus Jintan — Jiangsu, dessen kleine flache Knospen klares grünes Aroma und weiche Süße geben.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5592,7 +5592,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-jinggang-cuilv": {
     "name": "Jinggang Cuilv",
-    "oneLine": "Ein in der Pfanne gerösteter Grüntee aus Jinggangshan, Jiangxi, mit hakenförmig gebogenen Strängen, sichtbarem Flaum, klarem Aroma und süßem, mildem Geschmack.",
+    "oneLine": "Ein in der Pfanne gerösteter Grüntee aus Jinggangshan, Jiangxi — mit hakenförmig gebogenen Strängen, sichtbarem Flaum, klarem Aroma und süßem, mildem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5608,7 +5608,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-kaihua-longding": {
     "name": "Kaihua Longding",
-    "oneLine": "Ein nadelförmiger Grüntee aus Kaihua, Zhejiang, mit aufrechten Knospen, Drei-Grün-Farbe und klarem, hohem Blumenaroma.",
+    "oneLine": "Ein nadelförmiger Grüntee aus Kaihua, Zhejiang — mit aufrechten Knospen, Drei-Grün-Farbe und klarem, hohem Blumenaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5624,7 +5624,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-kanghe": {
     "name": "Kanghe-Tee",
-    "oneLine": "Ein Grüntee aus Kanghe, Heyuan, Guangdong, mit klarem, durch Rösten geschichtetem Aroma und reinem, mildem Geschmack mit zurückkehrender Süße.",
+    "oneLine": "Ein Grüntee aus Kanghe, Heyuan, Guangdong, mit klarem — durch Rösten geschichtetem Aroma und reinem, mildem Geschmack mit zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5640,7 +5640,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-lanxi-maofeng": {
     "name": "Lanxi Maofeng",
-    "oneLine": "Ein Maofeng-Grüntee aus Lanxi, Zhejiang, mit orchideenähnlicher Form, süßem Orchideenaroma und süß-frischem Geschmack.",
+    "oneLine": "Ein Maofeng-Grüntee aus Lanxi, Zhejiang — mit orchideenähnlicher Form, süßem Orchideenaroma und süß-frischem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5656,7 +5656,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-leishan-yinqiu": {
     "name": "Leishan Silberkugel-Tee",
-    "oneLine": "Ein kugelförmiger Grüntee aus Leishan, Guizhou; die flaumbedeckte Kugel öffnet sich langsam mit klarem Aroma und zurückkehrender Süße.",
+    "oneLine": "Ein kugelförmiger Grüntee aus Leishan, Guizhou — die flaumbedeckte Kugel öffnet sich langsam mit klarem Aroma und zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–4 Aufgüsse",
@@ -5672,7 +5672,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-liping-queshe": {
     "name": "Liping Spatzenzunge",
-    "oneLine": "Ein flacher Grüntee aus einzelnen Knospen aus Liping, Guizhou, mit klarer grasiger Frische, schwachen Blumennoten und leichter Süße.",
+    "oneLine": "Ein flacher Grüntee aus einzelnen Knospen aus Liping — Guizhou, mit klarer grasiger Frische, schwachen Blumennoten und leichter Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5688,7 +5688,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-lvyangchun": {
     "name": "Lvyangchun",
-    "oneLine": "Ein Frühlingsgrüntee aus Yizheng, Yangzhou, Jiangsu, dessen dünne gebogene Weidentriebblätter klares und Kastanienaroma mit milder Süße geben.",
+    "oneLine": "Ein Frühlingsgrüntee aus Yizheng, Yangzhou, Jiangsu — dessen dünne gebogene Weidentriebblätter klares und Kastanienaroma mit milder Süße geben.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5704,7 +5704,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-magu": {
     "name": "Magu-Tee",
-    "oneLine": "Ein Grüntee rund um den Berg Magu, Nancheng, Jiangxi, mit straffen flaumigen Strängen, frischem reinem Aroma und vollem mildem Geschmack.",
+    "oneLine": "Ein Grüntee rund um den Berg Magu, Nancheng, Jiangxi — mit straffen flaumigen Strängen, frischem reinem Aroma und vollem mildem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–4 Aufgüsse",
@@ -5720,7 +5720,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-maoshan-changqing": {
     "name": "Maoshan Changqing",
-    "oneLine": "Ein flacher Grüntee am Fuß des Berges Mao, Jurong, Jiangsu, dessen flache gerade Blätter klares und schwaches Blumenaroma mit reiner Süße geben.",
+    "oneLine": "Ein flacher Grüntee am Fuß des Berges Mao, Jurong, Jiangsu — dessen flache gerade Blätter klares und schwaches Blumenaroma mit reiner Süße geben.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5736,7 +5736,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-meitan-cuiya": {
     "name": "Meitan Cuiya",
-    "oneLine": "Ein flacher Grüntee aus flachen geraden Knospen aus Meitan, Guizhou, mit Kastanienaroma, reicher würziger Tiefe und milder Süße.",
+    "oneLine": "Ein flacher Grüntee aus flachen geraden Knospen aus Meitan — Guizhou, mit Kastanienaroma, reicher würziger Tiefe und milder Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5752,7 +5752,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-nanyue-yunwu": {
     "name": "Nanyue Wolken-Nebel-Tee",
-    "oneLine": "Ein in der Pfanne gerösteter Grüntee vom Berg Heng, Hunan, mit Kastanienaroma, geschichtet mit Orchidee, klarem Aufguss und langer zurückkehrender Süße.",
+    "oneLine": "Ein in der Pfanne gerösteter Grüntee vom Berg Heng, Hunan — mit Kastanienaroma, geschichtet mit Orchidee, klarem Aufguss und langer zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–4 Aufgüsse",
@@ -5768,7 +5768,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-ningqiang-queshe": {
     "name": "Ningqiang Spatzenzunge",
-    "oneLine": "Ein Spatzenzungen-Grüntee aus der Pfanne aus Ningqiang, Shaanxi, mit hohem Aroma und mildem, süßem Geschmack.",
+    "oneLine": "Ein Spatzenzungen-Grüntee aus der Pfanne aus Ningqiang — Shaanxi, mit hohem Aroma und mildem, süßem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5784,7 +5784,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-pingli-nuwa": {
     "name": "Pingli Nuwa-Tee",
-    "oneLine": "Eine Grüntee-Marke aus Pingli, Shaanxi, in den Linien Yinfeng, Yunwu und Maojian, mit hohem, anhaltendem Aroma.",
+    "oneLine": "Eine Grüntee-Marke aus Pingli, Shaanxi — in den Linien Yinfeng, Yunwu und Maojian, mit hohem, anhaltendem Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5800,7 +5800,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-pingshui-rizhu": {
     "name": "Pingshui Rizhu-Tee",
-    "oneLine": "Ein historischer berühmter Tee aus Pingshui, Shaoxing, Zhejiang, knospengerollt mit Kastanienaroma und langer Süße.",
+    "oneLine": "Ein historischer berühmter Tee aus Pingshui, Shaoxing — Zhejiang, knospengerollt mit Kastanienaroma und langer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–4 Aufgüsse",
@@ -5816,7 +5816,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-pujiang-queshe": {
     "name": "Pujiang Spatzenzunge",
-    "oneLine": "Ein Spatzenzungen-Grüntee aus der Pfanne aus Pujiang, Sichuan, mit smaragdgrüner Farbe, hohem Aroma und mildem, lebhaftem Geschmack.",
+    "oneLine": "Ein Spatzenzungen-Grüntee aus der Pfanne aus Pujiang — Sichuan, mit smaragdgrüner Farbe, hohem Aroma und mildem, lebhaftem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5832,7 +5832,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-putuo-focha": {
     "name": "Putuo Buddha-Tee",
-    "oneLine": "Ein Grüntee vom Berg Putuo, Zhoushan, Zhejiang, mit gebogener Spiral-Augenbrauenform, sichtbarem Flaum und reinem frischem Geschmack.",
+    "oneLine": "Ein Grüntee vom Berg Putuo, Zhoushan, Zhejiang — mit gebogener Spiral-Augenbrauenform, sichtbarem Flaum und reinem frischem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5848,7 +5848,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-qiandao-yuye": {
     "name": "Qiandao Jadeblatt",
-    "oneLine": "Ein flacher Grüntee rund um den Qiandao-See, Chun'an, Zhejiang, mit stämmigen flaumigen Knospen und vollem, mildem würzigem Geschmack.",
+    "oneLine": "Ein flacher Grüntee rund um den Qiandao-See, Chun'an — Zhejiang, mit stämmigen flaumigen Knospen und vollem, mildem würzigem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5864,7 +5864,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-qingcheng-xueya": {
     "name": "Qingcheng Schneeknospe",
-    "oneLine": "Ein Grüntee aus flaumigen Knospen vom Berg Qingcheng, Sichuan, mit klarem Aufguss, hohem Aroma und anhaltender Süße.",
+    "oneLine": "Ein Grüntee aus flaumigen Knospen vom Berg Qingcheng — Sichuan, mit klarem Aufguss, hohem Aroma und anhaltender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5880,7 +5880,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-quxiang-simian": {
     "name": "Quxiang Seidenwatte-Tee",
-    "oneLine": "Ein Grüntee aus Zigui, Hubei, mit straffen eleganten flaumigen Strängen, reinem Blumenaroma und Süße.",
+    "oneLine": "Ein Grüntee aus Zigui, Hubei — mit straffen eleganten flaumigen Strängen, reinem Blumenaroma und Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -5896,7 +5896,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-ruoyang-longzhen": {
     "name": "Ruoyang Longzhen",
-    "oneLine": "Ein flacher Berggrüntee aus Wucheng, Jinhua, Zhejiang, mit Bambusblattform und -aroma und vollem süßem Geschmack.",
+    "oneLine": "Ein flacher Berggrüntee aus Wucheng, Jinhua — Zhejiang, mit Bambusblattform und -aroma und vollem süßem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5912,7 +5912,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-rizhao": {
     "name": "Rizhao Grüntee",
-    "oneLine": "Ein nördlicher Grüntee von der Küste Shandongs; dicke Blätter geben Kastanienaroma und tiefe Würzigkeit, die wiederholte Aufgüsse aushalten.",
+    "oneLine": "Ein nördlicher Grüntee von der Küste Shandongs — dicke Blätter geben Kastanienaroma und tiefe Würzigkeit, die wiederholte Aufgüsse aushalten.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5928,7 +5928,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shuangjinglv": {
     "name": "Shuangjing Grün",
-    "oneLine": "Ein historischer Jiangxi-Tee, aufgezeichnet in Song-Literatur, mit gekräuselten flaumigen Blättern und klarem, gefasstem Geschmack.",
+    "oneLine": "Ein historischer Jiangxi-Tee, aufgezeichnet in Song-Literatur — mit gekräuselten flaumigen Blättern und klarem, gefasstem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5944,7 +5944,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shuiman": {
     "name": "Shuiman Grüntee",
-    "oneLine": "Ein großblättriger Grüntee aus dem tropischen Hochland von Wuzhishan, Hainan, mit frischem Aroma, klarer Süße und kühlendem Abgang.",
+    "oneLine": "Ein großblättriger Grüntee aus dem tropischen Hochland von Wuzhishan — Hainan, mit frischem Aroma, klarer Süße und kühlendem Abgang.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5960,7 +5960,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shangrao-baimei": {
     "name": "Shangrao Baimei",
-    "oneLine": "Ein augenbrauenförmiger berühmter Tee aus Shangrao, Jiangxi; flaumige gebogene Triebe geben klare, weiche Süße.",
+    "oneLine": "Ein augenbrauenförmiger berühmter Tee aus Shangrao, Jiangxi — flaumige gebogene Triebe geben klare, weiche Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5976,7 +5976,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shaowu-suitong": {
     "name": "Shaowu Suitong Tee",
-    "oneLine": "Ein Grüntee aus Shaowu, Fujian; feine, saubere grüne Blätter geben ein klares Aroma und einen vollen, doch milden Geschmack.",
+    "oneLine": "Ein Grüntee aus Shaowu, Fujian — feine, saubere grüne Blätter geben ein klares Aroma und einen vollen, doch milden Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -5992,7 +5992,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shengzhou-huibai": {
     "name": "Shengzhou Huibai",
-    "oneLine": "Ein rund gerollter Grüntee aus Shengzhou, Zhejiang, mit frostartigem Glanz und reichem, mildem Geschmack.",
+    "oneLine": "Ein rund gerollter Grüntee aus Shengzhou — Zhejiang, mit frostartigem Glanz und reichem, mildem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6008,7 +6008,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shiqian-tai": {
     "name": "Shiqian Tai Tee",
-    "oneLine": "Ein flacher Grüntee aus der einheimischen Tai-Sorte von Shiqian, Guizhou, mit Aroma junger Kastanien und klarer Süße.",
+    "oneLine": "Ein flacher Grüntee aus der einheimischen Tai-Sorte von Shiqian — Guizhou, mit Aroma junger Kastanien und klarer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6024,7 +6024,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-shucheng-xiaolanhua": {
     "name": "Shucheng Xiaolanhua",
-    "oneLine": "Ein orchideenduftender Grüntee aus Shucheng, Anhui, dessen verbundene Knospe und Blätter einer kleinen Orchidee ähneln.",
+    "oneLine": "Ein orchideenduftender Grüntee aus Shucheng, Anhui — dessen verbundene Knospe und Blätter einer kleinen Orchidee ähneln.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6040,7 +6040,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-songyang-yinhou": {
     "name": "Songyang Yinhou",
-    "oneLine": "Ein Grüntee aus Songyang, Zhejiang, mit hakenförmigen silberflaumigen Strängen und reichem Kastanienaroma.",
+    "oneLine": "Ein Grüntee aus Songyang, Zhejiang — mit hakenförmigen silberflaumigen Strängen und reichem Kastanienaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6056,7 +6056,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tianmu-qingding": {
     "name": "Tianmu Qingding",
-    "oneLine": "Ein Hochgebirgs-Grüntee vom Berg Tianmu, mit geraden Strängen, klarem oder blumigem Aroma und frischer, milder Süße.",
+    "oneLine": "Ein Hochgebirgs-Grüntee vom Berg Tianmu — mit geraden Strängen, klarem oder blumigem Aroma und frischer, milder Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6072,7 +6072,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tianmuhu-baicha": {
     "name": "Tianmuhu Weißblatt-Tee",
-    "oneLine": "Ein Weißblatt-Grüntee aus Liyang, Jiangsu, gekennzeichnet durch Umami, Kastanienaroma und gänsegelben Aufguss.",
+    "oneLine": "Ein Weißblatt-Grüntee aus Liyang, Jiangsu — gekennzeichnet durch Umami, Kastanienaroma und gänsegelben Aufguss.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6088,7 +6088,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tianzhu-jianhao": {
     "name": "Tianzhu Jianhao",
-    "oneLine": "Ein Schwertknospen-Grüntee vom Berg Tianzhu, Anhui, gekennzeichnet durch weißen Flaum und Orchideenaroma.",
+    "oneLine": "Ein Schwertknospen-Grüntee vom Berg Tianzhu — Anhui, gekennzeichnet durch weißen Flaum und Orchideenaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6104,7 +6104,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-taishun-sanbeixiang": {
     "name": "Taishun Sanbeixiang",
-    "oneLine": "Ein pfannengerösteter Grüntee aus Taishun, Zhejiang, gekennzeichnet durch sauberes Aroma, das über mehrere Aufgüsse anhält.",
+    "oneLine": "Ein pfannengerösteter Grüntee aus Taishun, Zhejiang — gekennzeichnet durch sauberes Aroma, das über mehrere Aufgüsse anhält.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6120,7 +6120,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-taishan-nver": {
     "name": "Taishan Nver",
-    "oneLine": "Ein nördlicher Grüntee vom Fuß des Berges Tai, Shandong, gekennzeichnet durch Kastanienaroma und vollen Geschmack.",
+    "oneLine": "Ein nördlicher Grüntee vom Fuß des Berges Tai — Shandong, gekennzeichnet durch Kastanienaroma und vollen Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6136,7 +6136,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tongbai-yuye": {
     "name": "Tongbai Yuye",
-    "oneLine": "Ein flacher Grüntee vom Berg Tongbai, Henan, gekennzeichnet durch seine glatte Jadeblatt-Form und Kastanien-Orchideen-Aroma.",
+    "oneLine": "Ein flacher Grüntee vom Berg Tongbai, Henan — gekennzeichnet durch seine glatte Jadeblatt-Form und Kastanien-Orchideen-Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6152,7 +6152,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tongcheng-xiaohua": {
     "name": "Tongcheng Xiaohua",
-    "oneLine": "Ein gebackener Grüntee vom Berg Longmian, Tongcheng, Anhui, mit Orchideenaroma ohne zugesetzte Blumen und zurückkehrender Süße.",
+    "oneLine": "Ein gebackener Grüntee vom Berg Longmian, Tongcheng — Anhui, mit Orchideenaroma ohne zugesetzte Blumen und zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6168,7 +6168,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-tunlv": {
     "name": "Tun Grüntee",
-    "oneLine": "Der Name für Huizhou pfannengeröstete Grüntees, die über Tunxi veredelt und versandt werden, gekennzeichnet durch dichten Geschmack, Kastanienaroma und Ausdauer.",
+    "oneLine": "Der Name für Huizhou pfannengeröstete Grüntees — die über Tunxi veredelt und versandt werden, gekennzeichnet durch dichten Geschmack, Kastanienaroma und Ausdauer.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6184,7 +6184,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wanghai": {
     "name": "Wanghai Bergtee",
-    "oneLine": "Ein moderner berühmter Tee aus Ninghai, Zhejiang, beurteilt nach seinen drei Grüns und Aroma junger Kastanien.",
+    "oneLine": "Ein moderner berühmter Tee aus Ninghai, Zhejiang — beurteilt nach seinen drei Grüns und Aroma junger Kastanien.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6200,7 +6200,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wenjun": {
     "name": "Wenjun Grüntee",
-    "oneLine": "Ein gekräuselter Grüntee aus Qionglai, Sichuan, mit weißem Flaum, zartem Aroma und milder zurückkehrender Süße.",
+    "oneLine": "Ein gekräuselter Grüntee aus Qionglai, Sichuan — mit weißem Flaum, zartem Aroma und milder zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6216,7 +6216,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wuyuan-xianzhi": {
     "name": "Wuyuan Xianzhi",
-    "oneLine": "Ein pfannengerösteter Grüntee aus Wuyuan, Jiangxi, mit aufrechten Streifen, klarem Kastanienaroma und sauberer Süße.",
+    "oneLine": "Ein pfannengerösteter Grüntee aus Wuyuan, Jiangxi — mit aufrechten Streifen, klarem Kastanienaroma und sauberer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6232,7 +6232,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wuniuzao": {
     "name": "Wuniu Zao",
-    "oneLine": "Ein flacher Grüntee aus der extrafrühen Wuniu-Sorte von Yongjia, Zhejiang, mit der frischen Süße einer Pflückung vor Qingming.",
+    "oneLine": "Ein flacher Grüntee aus der extrafrühen Wuniu-Sorte von Yongjia — Zhejiang, mit der frischen Süße einer Pflückung vor Qingming.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6248,7 +6248,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wudang-dao": {
     "name": "Wudang Dao Tee",
-    "oneLine": "Ein Regionalmarken-Grüntee aus dem Gebiet der Wudang-Berge von Shiyan, Hubei, mit hohem Aroma und festem Berggeschmack.",
+    "oneLine": "Ein Regionalmarken-Grüntee aus dem Gebiet der Wudang-Berge von Shiyan — Hubei, mit hohem Aroma und festem Berggeschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6264,7 +6264,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wufeng-maojian": {
     "name": "Wufeng Maojian",
-    "oneLine": "Ein Maojian-artiger Grüntee aus Wufeng, Hubei, dessen flaumige spitze Knospen Kastanienaroma und klare Süße geben.",
+    "oneLine": "Ein Maojian-artiger Grüntee aus Wufeng, Hubei — dessen flaumige spitze Knospen Kastanienaroma und klare Süße geben.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6280,7 +6280,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wujiatai-gong": {
     "name": "Wujiatai Grüntee",
-    "oneLine": "Ein Grüntee mit Tributlinie aus Wujiatai, Xuan'en, Hubei, dessen saubere Stränge reifes Kastanienaroma und lange Süße geben.",
+    "oneLine": "Ein Grüntee mit Tributlinie aus Wujiatai, Xuan'en — Hubei, dessen saubere Stränge reifes Kastanienaroma und lange Süße geben.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6296,7 +6296,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-wuyang-chunyu": {
     "name": "Wuyang Chunyu",
-    "oneLine": "Ein nadelförmiger Grüntee, 1994 in Wuyi, Zhejiang, geschaffen, mit Orchideen- und sanften Kastaniennoten.",
+    "oneLine": "Ein nadelförmiger Grüntee, 1994 in Wuyi, Zhejiang — geschaffen, mit Orchideen- und sanften Kastaniennoten.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6312,7 +6312,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-xiazhou-bifeng": {
     "name": "Xiazhou Bifeng",
-    "oneLine": "Ein halb gerösteter, halb gebackener Streifen-Grüntee aus Yiling, Yichang in Hubei, mit smaragdgrünem Blatt und zurückkehrender Süße.",
+    "oneLine": "Ein halb gerösteter, halb gebackener Streifen-Grüntee aus Yiling — Yichang in Hubei, mit smaragdgrünem Blatt und zurückkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6328,7 +6328,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-xianrenzhang": {
     "name": "Xianrenzhang",
-    "oneLine": "Ein gedämpfter Grüntee vom Berg Yuquan, Dangyang in Hubei, mit handflächenflachen Blättern und klarer Süße.",
+    "oneLine": "Ein gedämpfter Grüntee vom Berg Yuquan — Dangyang in Hubei, mit handflächenflachen Blättern und klarer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6344,7 +6344,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-xiaokeng": {
     "name": "Xiaokeng Grüntee",
-    "oneLine": "Ein Grüntee mit geografischer Angabe auf Dorfebene aus Xiaokeng, Guichi in Anhui, zentriert auf Kastanienaroma.",
+    "oneLine": "Ein Grüntee mit geografischer Angabe auf Dorfebene aus Xiaokeng — Guichi in Anhui, zentriert auf Kastanienaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6360,7 +6360,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-xijian-chunxue": {
     "name": "Xijian Chunxue",
-    "oneLine": "Ein flacher Grüntee aus der Stadt Shiji, Chuzhou in Anhui, mit weißem Flaum und sauberem Blumenaroma.",
+    "oneLine": "Ein flacher Grüntee aus der Stadt Shiji — Chuzhou in Anhui, mit weißem Flaum und sauberem Blumenaroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6376,7 +6376,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yuexi-cuilan": {
     "name": "Yuexi Cuilan",
-    "oneLine": "Ein Grüntee aus Yuexi, Anhui, gekennzeichnet durch eine verbundene Knospe und Blätter, die sich wie eine Orchidee öffnen, und einen klaren Blumenduft.",
+    "oneLine": "Ein Grüntee aus Yuexi, Anhui, gekennzeichnet durch eine verbundene Knospe und Blätter — die sich wie eine Orchidee öffnen, und einen klaren Blumenduft.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6392,7 +6392,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yandang-maofeng": {
     "name": "Yandang Maofeng",
-    "oneLine": "Ein Maofeng-artiger Grüntee vom Berg Yandang, Zhejiang, gekennzeichnet durch das klare Aroma und die Süße flaumiger Knospen, gewachsen auf Vulkangestein.",
+    "oneLine": "Ein Maofeng-artiger Grüntee vom Berg Yandang, Zhejiang — gekennzeichnet durch das klare Aroma und die Süße flaumiger Knospen, gewachsen auf Vulkangestein.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6408,7 +6408,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yangxian-xueya": {
     "name": "Yangxian Schneeknospe",
-    "oneLine": "Ein Knospentee, benannt nach Yangxian, dem alten Namen von Yixing; ein modern geschaffener berühmter Tee, gekennzeichnet durch silbrigen Flaum und ein klares, elegantes Aroma.",
+    "oneLine": "Ein Knospentee, benannt nach Yangxian, dem alten Namen von Yixing — ein modern geschaffener berühmter Tee, gekennzeichnet durch silbrigen Flaum und ein klares, elegantes Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6424,7 +6424,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yangyan-gouqing": {
     "name": "Yangyan Gouqing",
-    "oneLine": "Ein Grüntee vom Berg Yangyan in Linhai, Zhejiang, gekennzeichnet durch hakenförmige Blätter und ein hohes, anhaltendes Jungblatt-Aroma.",
+    "oneLine": "Ein Grüntee vom Berg Yangyan in Linhai, Zhejiang — gekennzeichnet durch hakenförmige Blätter und ein hohes, anhaltendes Jungblatt-Aroma.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6440,7 +6440,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yibin-zao": {
     "name": "Yibin Frühlingstee",
-    "oneLine": "Ein Frühfrühlings-Grüntee aus Yibin, Sichuan, gekennzeichnet durch Pflücken vor anderen Bezirken und die Frische zarter Knospen.",
+    "oneLine": "Ein Frühfrühlings-Grüntee aus Yibin, Sichuan — gekennzeichnet durch Pflücken vor anderen Bezirken und die Frische zarter Knospen.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6456,7 +6456,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yashan-ruicaokui": {
     "name": "Yashan Ruicaokui",
-    "oneLine": "Ein gerader, leicht abgeflachter grüner Tee aus Langxi in Anhui mit sauberem, frischem Aroma und milder, wiederkehrender Süße.",
+    "oneLine": "Ein gerader, leicht abgeflachter grüner Tee aus Langxi in Anhui mit sauberem — frischem Aroma und milder, wiederkehrender Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6472,7 +6472,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yingshan-yunwu": {
     "name": "Yingshan Wolken-und-Nebel-Tee",
-    "oneLine": "Ein grüner Tee aus Yingshan an den südlichen Hängen des Dabie-Gebirges, je nach Qualität als gerade Knospen oder schlanke Locken gefertigt.",
+    "oneLine": "Ein grüner Tee aus Yingshan an den südlichen Hängen des Dabie-Gebirges — je nach Qualität als gerade Knospen oder schlanke Locken gefertigt.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6488,7 +6488,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yongchuan-xiuya": {
     "name": "Yongchuan Xiuya",
-    "oneLine": "Ein nadelförmiger grüner Tee aus Yongchuan in Chongqing mit geraden, schlanken Knospen und klarer Süße.",
+    "oneLine": "Ein nadelförmiger grüner Tee aus Yongchuan in Chongqing mit geraden — schlanken Knospen und klarer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6504,7 +6504,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-yongxi-huoqing": {
     "name": "Yongxi Huoqing",
-    "oneLine": "Ein kugelförmiger grüner Tee aus Yongxi in Jingxian, Anhui, fest gerollt und mit vollem, erfrischendem Geschmack.",
+    "oneLine": "Ein kugelförmiger grüner Tee aus Yongxi in Jingxian — Anhui, fest gerollt und mit vollem, erfrischendem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6520,7 +6520,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-zhengan-baicha": {
     "name": "Zheng'an Weißblatt-Grüntee (Guizhou)",
-    "oneLine": "Ein Weißblatt-Grüntee aus Zheng'an in Guizhou: Baicha genannt, aber als grüner Tee gefertigt, mit weicher Süße.",
+    "oneLine": "Ein Weißblatt-Grüntee aus Zheng'an in Guizhou — Baicha genannt, aber als grüner Tee gefertigt, mit weicher Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6536,7 +6536,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-zhaoping-yinshan": {
     "name": "Zhaoping Silbertannen-Tee",
-    "oneLine": "Ein flach geformter grüner Tee aus Zhaoping in Guangxi, bei dem zartes Grün durch weißen Flaum hindurchscheint, mit sauberem Aroma und langer Süße.",
+    "oneLine": "Ein flach geformter grüner Tee aus Zhaoping in Guangxi — bei dem zartes Grün durch weißen Flaum hindurchscheint, mit sauberem Aroma und langer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6552,7 +6552,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-zhuji-majian": {
     "name": "Zhuji Majian Tee",
-    "oneLine": "Ein schwertförmiger grüner Tee aus Zhejiang, in den 1990er Jahren geschaffen, mit Kastanienaroma, frischer Süße und dem Unterwasserwald-Effekt im Glas.",
+    "oneLine": "Ein schwertförmiger grüner Tee aus Zhejiang, in den 1990er Jahren geschaffen — mit Kastanienaroma, frischer Süße und dem Unterwasserwald-Effekt im Glas.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6568,7 +6568,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-zunyi-maofeng": {
     "name": "Zunyi Maofeng",
-    "oneLine": "Ein Maofeng-Grüntee, 1974 in Meitan in Guizhou entwickelt, mit Silberflaum, geraden Knospen und sauberer, frischer Süße.",
+    "oneLine": "Ein Maofeng-Grüntee, 1974 in Meitan in Guizhou entwickelt — mit Silberflaum, geraden Knospen und sauberer, frischer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6584,7 +6584,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-ziyang-maojian": {
     "name": "Ziyang Maojian",
-    "oneLine": "Ein Maojian-Grüntee aus Ziyang in Shaanxi, geprägt von selenreichen Böden, tiefem Kastanienaroma und einem konzentrierten, doch nicht adstringierenden Geschmack.",
+    "oneLine": "Ein Maojian-Grüntee aus Ziyang in Shaanxi, geprägt von selenreichen Böden — tiefem Kastanienaroma und einem konzentrierten, doch nicht adstringierenden Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6600,7 +6600,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-emei-maofeng": {
     "name": "Emei Maofeng",
-    "oneLine": "Ein Maofeng-Grüntee aus Fengming in Ya'an, Sichuan, mit Silberknospen, jungem Kastanienaroma und frischem, lebhaftem Geschmack.",
+    "oneLine": "Ein Maofeng-Grüntee aus Fengming in Ya'an, Sichuan — mit Silberknospen, jungem Kastanienaroma und frischem, lebhaftem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6616,7 +6616,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-emei-xueya": {
     "name": "Emei Schneeknospe",
-    "oneLine": "Ein Schneeknospen-Grüntee aus Hochgebirgsknospen des Berges Emei, geprägt von silbrigem Flaum und klarer Süße.",
+    "oneLine": "Ein Schneeknospen-Grüntee aus Hochgebirgsknospen des Berges Emei — geprägt von silbrigem Flaum und klarer Süße.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6632,7 +6632,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-anhua-songzhen": {
     "name": "Anhua Kiefernnadel",
-    "oneLine": "Ein nadelförmiger grüner Tee, 1959 in Anhua, einem Gebiet für dunklen Tee, geschaffen, geprägt von geraden Blättern und vollem, süßem Geschmack.",
+    "oneLine": "Ein nadelförmiger grüner Tee, 1959 in Anhua, einem Gebiet für dunklen Tee — geschaffen, geprägt von geraden Blättern und vollem, süßem Geschmack.",
     "oxidation": "0%",
     "ratioNote": "3 g auf 150 ml",
     "rounds": "3–4 Aufgüsse",
@@ -6648,7 +6648,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-beiyuan-gong": {
     "name": "Beiyuan Oolong",
-    "oneLine": "Ein Oolong mit geschützter geografischer Angabe aus Jian'ou in Fujian, der den Ortsnamen des Beiyuan-Tributtees der Song-Zeit erbt, mit ruhiger Röstung und abgerundeter Süße.",
+    "oneLine": "Ein Oolong mit geschützter geografischer Angabe aus Jian'ou in Fujian — der den Ortsnamen des Beiyuan-Tributtees der Song-Zeit erbt, mit ruhiger Röstung und abgerundeter Süße.",
     "oxidation": "55%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6664,7 +6664,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-changtai-tianzhuyan": {
     "name": "Changtai Tianzhuyan Cha",
-    "oneLine": "Ein Oolong mit geschützter geografischer Angabe aus Changtai in Fujian, benannt nach dem Ortsnamen Tianzhuyan, gefertigt in Formen von klaren Blüten bis zu getoasteter Tiefe.",
+    "oneLine": "Ein Oolong mit geschützter geografischer Angabe aus Changtai in Fujian — benannt nach dem Ortsnamen Tianzhuyan, gefertigt in Formen von klaren Blüten bis zu getoasteter Tiefe.",
     "oxidation": "50%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6680,7 +6680,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-cuilan": {
     "name": "Cuilan Oolong",
-    "oneLine": "Ein Qingxin-Hochgebirgs-Oolong aus Cuilan in Taiwans weiterem Lishan-Gebiet, mit klarem Orchideenduft und abgerundeter Süße.",
+    "oneLine": "Ein Qingxin-Hochgebirgs-Oolong aus Cuilan in Taiwans weiterem Lishan-Gebiet — mit klarem Orchideenduft und abgerundeter Süße.",
     "oxidation": "20%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6696,7 +6696,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-dabu": {
     "name": "Dabu Oolong",
-    "oneLine": "Ein Oolong mit geschützter geografischer Angabe aus dem Kreis Dabu, Meizhou, Guangdong, mit festem Körper, Duft reifer Früchte und anhaltender Süße.",
+    "oneLine": "Ein Oolong mit geschützter geografischer Angabe aus dem Kreis Dabu — Meizhou, Guangdong, mit festem Körper, Duft reifer Früchte und anhaltender Süße.",
     "oxidation": "45%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -6712,7 +6712,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-dancong-bairuixiang": {
     "name": "Bairuixiang Dancong",
-    "oneLine": "Ein seltener Aromatyp des Phoenix Dancong, geprägt von süßem Weißblütenduft, der mit Seidelbast verglichen wird, und klarer Süße.",
+    "oneLine": "Ein seltener Aromatyp des Phoenix Dancong — geprägt von süßem Weißblütenduft, der mit Seidelbast verglichen wird, und klarer Süße.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6728,7 +6728,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-huizhou-yan": {
     "name": "Huizhou Yan Cha",
-    "oneLine": "Ein Oolong im Felsentee-Stil, gefertigt aus Wuyi-Sorten in Huidong in Guangdong, mit Röstduft und festem Gerüst.",
+    "oneLine": "Ein Oolong im Felsentee-Stil — gefertigt aus Wuyi-Sorten in Huidong in Guangdong, mit Röstduft und festem Gerüst.",
     "oxidation": "50%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6744,7 +6744,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-jinguanyin": {
     "name": "Jin Guanyin",
-    "oneLine": "Ein Sortentee aus Fujian, gekreuzt aus Tieguanyin und Huangdan, geprägt von hellen Blüten und goldenem Aufguss.",
+    "oneLine": "Ein Sortentee aus Fujian, gekreuzt aus Tieguanyin und Huangdan — geprägt von hellen Blüten und goldenem Aufguss.",
     "oxidation": "30%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6760,7 +6760,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-longzhou": {
     "name": "Longzhou Oolong",
-    "oneLine": "Ein moderner regionaler Oolong aus Jin Xuan in Longzhou in Guangxi, mit weichen Blüten und runder Süße.",
+    "oneLine": "Ein moderner regionaler Oolong aus Jin Xuan in Longzhou in Guangxi — mit weichen Blüten und runder Süße.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -6776,7 +6776,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-nanjing-tulou": {
     "name": "Nanjing Tulou",
-    "oneLine": "Ein Oolong einer öffentlichen Marke aus der Tulou-Landschaft von Nanjing in Fujian, mit Schwerpunkt auf der duftenden Sorte Dangui.",
+    "oneLine": "Ein Oolong einer öffentlichen Marke aus der Tulou-Landschaft von Nanjing in Fujian — mit Schwerpunkt auf der duftenden Sorte Dangui.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -6792,7 +6792,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-shiru": {
     "name": "Shiru (Wuyi-Fels-Oolong)",
-    "oneLine": "Shi Ru, ein benannter Strauch aus Wuyi mit weicher, abgerundeter Textur und langer, wiederkehrender Süße über einem gerösteten Gerüst.",
+    "oneLine": "Shi Ru, ein benannter Strauch aus Wuyi mit weicher — abgerundeter Textur und langer, wiederkehrender Süße über einem gerösteten Gerüst.",
     "oxidation": "55%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6808,7 +6808,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-shaxian-hongbian": {
     "name": "Shaxian Hongbian Cha",
-    "oneLine": "Ein historischer Oolong aus Shaxian in Fujian, bekannt für seinen roten Blattrand und blumiges, fruchtiges, honigartiges Aroma.",
+    "oneLine": "Ein historischer Oolong aus Shaxian in Fujian — bekannt für seinen roten Blattrand und blumiges, fruchtiges, honigartiges Aroma.",
     "oxidation": "35%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -6824,7 +6824,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-tengchong": {
     "name": "Tengchong Oolong",
-    "oneLine": "Ein Oolong aus dem vulkanischen Hochland von Tengchong in Yunnan, der Qingxin-Blüten über reiche Süße und Körper legt.",
+    "oneLine": "Ein Oolong aus dem vulkanischen Hochland von Tengchong in Yunnan — der Qingxin-Blüten über reiche Süße und Körper legt.",
     "oxidation": "45%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -6840,7 +6840,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-xiyan": {
     "name": "Xiyan Oolong",
-    "oneLine": "Ein regionaler Oolong vom Berg Xiyan, Fenglang, Dabu, Guangdong, geprägt von blumig-honigartigem Aroma, milder Süße und wiederkehrender Süße.",
+    "oneLine": "Ein regionaler Oolong vom Berg Xiyan, Fenglang, Dabu, Guangdong — geprägt von blumig-honigartigem Aroma, milder Süße und wiederkehrender Süße.",
     "oxidation": "45%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6856,7 +6856,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-yanping-gong": {
     "name": "Yanping Oolong",
-    "oneLine": "Ein Oolong aus Yanping in Nanping, Fujian, der den Tributtee-Namen trägt, mit reicher Süße und Ausdauer über mehrere Aufgüsse.",
+    "oneLine": "Ein Oolong aus Yanping in Nanping, Fujian — der den Tributtee-Namen trägt, mit reicher Süße und Ausdauer über mehrere Aufgüsse.",
     "oxidation": "50%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6872,7 +6872,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-dancong-yulanxiang": {
     "name": "Yulanxiang Dancong",
-    "oneLine": "Ein Dufttyp des Fenghuang Dancong mit klarem, magnolienartigem Blütenduft, honigartiger Süße und langem Abgang.",
+    "oneLine": "Ein Dufttyp des Fenghuang Dancong mit klarem — magnolienartigem Blütenduft, honigartiger Süße und langem Abgang.",
     "oxidation": "35%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6888,7 +6888,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-yongfu-gaoshan": {
     "name": "Yongfu Oolong",
-    "oneLine": "Ein klarer, blumiger Oolong im Stil taiwanischen Hochgebirgstees, gefertigt in den hoch gelegenen Gärten von Yongfu in Zhangping, Fujian.",
+    "oneLine": "Ein klarer, blumiger Oolong im Stil taiwanischen Hochgebirgstees — gefertigt in den hoch gelegenen Gärten von Yongfu in Zhangping, Fujian.",
     "oxidation": "25%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6904,7 +6904,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-zhaoan-baxian": {
     "name": "Zhao'an Baxian",
-    "oneLine": "Ein Minnan-Oolong aus der in Zhao'an gezüchteten Sorte Baxian, geprägt von hohem, klarem Sortenaroma und schneller, wiederkehrender Süße.",
+    "oneLine": "Ein Minnan-Oolong aus der in Zhao'an gezüchteten Sorte Baxian — geprägt von hohem, klarem Sortenaroma und schneller, wiederkehrender Süße.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6920,7 +6920,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-zhengzhai": {
     "name": "Zhengzhai Tee",
-    "oneLine": "Ein regionaler Oolong aus Xianyou in Fujian, überliefert unter dem Namen des Zheng-Clans, geprägt von klarem Aufguss und sanft sich ausbreitendem Aroma.",
+    "oneLine": "Ein regionaler Oolong aus Xianyou in Fujian — überliefert unter dem Namen des Zheng-Clans, geprägt von klarem Aufguss und sanft sich ausbreitendem Aroma.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml in der Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6936,7 +6936,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-zhangzhou-liuxiang": {
     "name": "Zhangzhou Liuxiang",
-    "oneLine": "Ein traditioneller Oolong aus Minnan, der in der Teefabrik Zhangzhou durch Mischen und Veredeln vollendet wird – unter der Röstnote fließt lange ein Blumenduft.",
+    "oneLine": "Ein traditioneller Oolong aus Minnan, der in der Teefabrik Zhangzhou durch Mischen und Veredeln vollendet wird — unter der Röstnote fließt lange ein Blumenduft.",
     "oxidation": "35%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6952,7 +6952,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-zhangzhou-sezhong": {
     "name": "Zhangzhou Sezhong",
-    "oneLine": "Ein Oolong aus dem Süden Fujians, aus mehreren Sorten für Ausgewogenheit und Gleichmäßigkeit gemischt, mit Blumen und Röstung über runder Süße.",
+    "oneLine": "Ein Oolong aus dem Süden Fujians — aus mehreren Sorten für Ausgewogenheit und Gleichmäßigkeit gemischt, mit Blumen und Röstung über runder Süße.",
     "oxidation": "45%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6968,7 +6968,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-zhangzhou-yizhichun": {
     "name": "Zhangzhou Yizhichun",
-    "oneLine": "Ein Minnan-Oolong, der in der Teefabrik Zhangzhou durch Mischen vollendet wird, geprägt von klarem Blumenduft und der Frische eines Frühjahrstees.",
+    "oneLine": "Ein Minnan-Oolong, der in der Teefabrik Zhangzhou durch Mischen vollendet wird — geprägt von klarem Blumenduft und der Frische eines Frühjahrstees.",
     "oxidation": "30%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -6984,7 +6984,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-aijiao": {
     "name": "Aijiao Oolong",
-    "oneLine": "Ein Oolong aus einer alten, niedrig wachsenden Sorte aus dem Norden Fujians, geprägt von Blumen-Frucht-Aroma und dichter Süße.",
+    "oneLine": "Ein Oolong aus einer alten, niedrig wachsenden Sorte aus dem Norden Fujians — geprägt von Blumen-Frucht-Aroma und dichter Süße.",
     "oxidation": "40%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "6–8 Aufgüsse",
@@ -7000,7 +7000,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-baimajunhong": {
     "name": "Baima Junhong",
-    "oneLine": "Schwarzer Tee von den tropischen Hügeln von Baimailing auf Hainan – Blumen-Frucht-Aroma, klare Süße und eine leuchtend rote Tassenfarbe.",
+    "oneLine": "Schwarzer Tee von den tropischen Hügeln von Baimailing auf Hainan — Blumen-Frucht-Aroma, klare Süße und eine leuchtend rote Tassenfarbe.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7016,7 +7016,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-chigan-xiaozhong": {
     "name": "Chigan Xiaozhong",
-    "oneLine": "Ungeräucherter Xiaozhong-Schwarztee aus Tongmu in den Wuyi-Bergen – honigartige, longanähnliche Süße und eine orangerote Tassenfarbe.",
+    "oneLine": "Ungeräucherter Xiaozhong-Schwarztee aus Tongmu in den Wuyi-Bergen — honigartige, longanähnliche Süße und eine orangerote Tassenfarbe.",
     "oxidation": "100%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -7032,7 +7032,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-guzhu-hong": {
     "name": "Guzhu Hong",
-    "oneLine": "Schwarzer Tee vom Berg Guzhu, Heimat des Guzhu Zisun – Honigsüße, klares Blumenaroma und ein leichter Körper.",
+    "oneLine": "Schwarzer Tee vom Berg Guzhu, Heimat des Guzhu Zisun — Honigsüße, klares Blumenaroma und ein leichter Körper.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7048,7 +7048,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-hehong": {
     "name": "He Hong Cha",
-    "oneLine": "Historischer Gongfu-Schwarztee aus Hekou, Yanshan, Jiangxi – klares Blumen-Frucht-Aroma und eine süße, weiche Tasse.",
+    "oneLine": "Historischer Gongfu-Schwarztee aus Hekou, Yanshan, Jiangxi — klares Blumen-Frucht-Aroma und eine süße, weiche Tasse.",
     "oxidation": "100%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -7064,7 +7064,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-lichuan-hong": {
     "name": "Lichuan Hong",
-    "oneLine": "Gongfu-Schwarztee aus den hoch gelegenen Gärten von Lichuan, Hubei – Blumen-Honig-Aroma mit einem Aufguss, der beim Abkühlen trüb wird.",
+    "oneLine": "Gongfu-Schwarztee aus den hoch gelegenen Gärten von Lichuan, Hubei — Blumen-Honig-Aroma mit einem Aufguss, der beim Abkühlen trüb wird.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7080,7 +7080,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-muzi-apo": {
     "name": "Muzi Apo Cha",
-    "oneLine": "Ein volkstümlicher schwarzer Tee aus Muzi in Guigang, Guangxi – reiches Blumen-Frucht-Aroma und weiche Süße.",
+    "oneLine": "Ein volkstümlicher schwarzer Tee aus Muzi in Guigang, Guangxi — reiches Blumen-Frucht-Aroma und weiche Süße.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7096,7 +7096,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-ninghong-gongfu": {
     "name": "Ninghong Gongfu",
-    "oneLine": "Ein historischer Gongfu-Schwarztee aus Xiushui, Jiangxi – schlankes Blatt, klares süßes Aroma und eine leuchtend rote Tassenfarbe.",
+    "oneLine": "Ein historischer Gongfu-Schwarztee aus Xiushui, Jiangxi — schlankes Blatt, klares süßes Aroma und eine leuchtend rote Tassenfarbe.",
     "oxidation": "100%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -7112,7 +7112,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-shaxian-gongfu": {
     "name": "Shaxian Gongfu Cha",
-    "oneLine": "Kleinblättriger Gongfu-Schwarztee aus Shaxian, Fujian – klares Blumen-Frucht-Aroma, Honigsüße und eine rote Tassenfarbe mit goldenem Rand.",
+    "oneLine": "Kleinblättriger Gongfu-Schwarztee aus Shaxian, Fujian — klares Blumen-Frucht-Aroma, Honigsüße und eine rote Tassenfarbe mit goldenem Rand.",
     "oxidation": "100%",
     "ratioNote": "5 g auf 110 ml im Gaiwan",
     "rounds": "5–7 Aufgüsse",
@@ -7128,7 +7128,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-taiping-kuihong": {
     "name": "Taiping Kuihong",
-    "oneLine": "Schwarzer Tee aus Shida-Blatt in den Taiping-Houkui-Hügeln von Huangshan – Blumen-Honig-Aroma und volle Süße.",
+    "oneLine": "Schwarzer Tee aus Shida-Blatt in den Taiping-Houkui-Hügeln von Huangshan — Blumen-Honig-Aroma und volle Süße.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7144,7 +7144,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-qiyun": {
     "name": "Qiyun (TTES Nr. 23)",
-    "oneLine": "Eine kleinblättrige Schwarztee-Sorte, in Taiwan aus Qimen-Samen gezogen, mit Blumen-Frucht-Aroma und leuchtender orangeroter Tassenfarbe.",
+    "oneLine": "Eine kleinblättrige Schwarztee-Sorte, in Taiwan aus Qimen-Samen gezogen — mit Blumen-Frucht-Aroma und leuchtender orangeroter Tassenfarbe.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7160,7 +7160,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-xinyang-hong": {
     "name": "Xinyang Hong",
-    "oneLine": "Schwarzer Tee aus Xinyang, Heimat des Maojian-Grüntees, mit klarem Blumenaroma und weicher Süße.",
+    "oneLine": "Schwarzer Tee aus Xinyang, Heimat des Maojian-Grüntees — mit klarem Blumenaroma und weicher Süße.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7176,7 +7176,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-yinghong-1": {
     "name": "Yinghong Nr. 1",
-    "oneLine": "Eine Schwarztee-Sorte der Assam-Linie aus Yingde, Guangdong, eine feste, volle Tasse mit blumigem Auftrieb.",
+    "oneLine": "Eine Schwarztee-Sorte der Assam-Linie aus Yingde — Guangdong, eine feste, volle Tasse mit blumigem Auftrieb.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7192,7 +7192,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-yinghong-9": {
     "name": "Yinghong Nr. 9",
-    "oneLine": "Die charakteristische großblättrige Sorte des Yingde-Schwarztees, mit goldenen Knospen und Honigsüße.",
+    "oneLine": "Die charakteristische großblättrige Sorte des Yingde-Schwarztees — mit goldenen Knospen und Honigsüße.",
     "oxidation": "100%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7208,7 +7208,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white-baijian": {
     "name": "Baijian Weißer Tee",
-    "oneLine": "Ein weißer Tee aus den großen einzelnen Knospen der Yunnan Jinggu Dabai, geprägt von spitzen, weiß beflaumten Spitzen und klarer Süße.",
+    "oneLine": "Ein weißer Tee aus den großen einzelnen Knospen der Yunnan Jinggu Dabai — geprägt von spitzen, weiß beflaumten Spitzen und klarer Süße.",
     "oxidation": "5%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7224,7 +7224,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-dayeqing": {
     "name": "Dayeqing Gelber Tee",
-    "oneLine": "Ein großblättriger gelber Tee aus Guangdong, zu einer goldenen Tassenfarbe vergilbt, mit der Röstnote gekochten Getreides und weicher Süße.",
+    "oneLine": "Ein großblättriger gelber Tee aus Guangdong — zu einer goldenen Tassenfarbe vergilbt, mit der Röstnote gekochten Getreides und weicher Süße.",
     "oxidation": "15%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7240,7 +7240,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-haimagong": {
     "name": "Haima Gong Gelber Tee",
-    "oneLine": "Ein gelber Tee aus Haima Gong, Dafang, Guizhou – junges Blatt, versiegelt vergilbt, mit klaren Blüten und runder Süße.",
+    "oneLine": "Ein gelber Tee aus Haima Gong, Dafang, Guizhou — junges Blatt, versiegelt vergilbt, mit klaren Blüten und runder Süße.",
     "oxidation": "10%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7256,7 +7256,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-pingjiang-yan": {
     "name": "Pingjiang Geräucherter Gelber Tee",
-    "oneLine": "Ein geräucherter gelber Tee aus Pingjiang, Hunan – Kieferrauch, geschichtet über der runden Süße des versiegelten Vergilbens.",
+    "oneLine": "Ein geräucherter gelber Tee aus Pingjiang, Hunan — Kieferrauch, geschichtet über der runden Süße des versiegelten Vergilbens.",
     "oxidation": "15%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7272,7 +7272,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-yueyang-huangya": {
     "name": "Yueyang Huangya Gelber Knospentee",
-    "oneLine": "Ein gelber Knospentee aus Yueyang am Dongting-See – junge Knospen, vergilbt für eine leuchtend goldene Tassenfarbe und klare Süße.",
+    "oneLine": "Ein gelber Knospentee aus Yueyang am Dongting-See — junge Knospen, vergilbt für eine leuchtend goldene Tassenfarbe und klare Süße.",
     "oxidation": "10%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7288,7 +7288,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-emei-huangya": {
     "name": "Emei Huangya Gelber Knospentee",
-    "oneLine": "Ein gelber Knospentee vom Berg Emei in Sichuan – Knospen aus wolkenverhangenen Hochgärten, vergilbt für eine klare, weiche Süße.",
+    "oneLine": "Ein gelber Knospentee vom Berg Emei in Sichuan — Knospen aus wolkenverhangenen Hochgärten, vergilbt für eine klare, weiche Süße.",
     "oxidation": "10%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7304,7 +7304,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow-zhonghuang-1": {
     "name": "Zhonghuang Nr. 1 Tee der gelbblättrigen Sorte",
-    "oneLine": "Gelber Tee aus Zhonghuang Nr. 1, einer Sorte, deren Blätter gelb wachsen – viel Süße, wenig Adstringenz.",
+    "oneLine": "Gelber Tee aus Zhonghuang Nr. 1, einer Sorte, deren Blätter gelb wachsen — viel Süße, wenig Adstringenz.",
     "oxidation": "10%",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7320,7 +7320,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-hubei-qingzhuan": {
     "name": "Hubei Qingzhuan Ziegeltee",
-    "oneLine": "Qingzhuan-Ziegeltee aus Hubei, aus Lao Qing Cha gepresst, mit Röstaroma, schwerem Körper und stiller Süße.",
+    "oneLine": "Qingzhuan-Ziegeltee aus Hubei, aus Lao Qing Cha gepresst — mit Röstaroma, schwerem Körper und stiller Süße.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "5–7 Aufgüsse",
@@ -7336,7 +7336,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-huazhuan": {
     "name": "Anhua Huazhuan Gemusterter Ziegeltee",
-    "oneLine": "Der gemusterte Ziegeltee von Anhua, Hunan – ein dunkler Tee mit gemusterter Vorderseite, dattelartiger Süße und dichtem Körper.",
+    "oneLine": "Der gemusterte Ziegeltee von Anhua, Hunan — ein dunkler Tee mit gemusterter Vorderseite, dattelartiger Süße und dichtem Körper.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "5–7 Aufgüsse",
@@ -7352,7 +7352,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-jietan-hei": {
     "name": "Jietan Dunkler Tee",
-    "oneLine": "Ein dunkler Tee, stapelfermentiert aus Blatt rund um Jietan in Yuanling, Hunan, zentriert auf gereiftes Aroma, holzige, jujubenartige Süße und einen dichten Körper.",
+    "oneLine": "Ein dunkler Tee, stapelfermentiert aus Blatt rund um Jietan in Yuanling — Hunan, zentriert auf gereiftes Aroma, holzige, jujubenartige Süße und einen dichten Körper.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "5–7 Aufgüsse",
@@ -7368,7 +7368,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-pukeng": {
     "name": "Pukeng Dunkler Tee",
-    "oneLine": "Ein dunkler Tee aus der Umgebung des Dorfes Pukeng, Gemeinde Shitan, Qingyuan, Guangdong, dessen erneutes Dämpfen und Stapelfermentation klare Süße und gereiftes Aroma geben.",
+    "oneLine": "Ein dunkler Tee aus der Umgebung des Dorfes Pukeng, Gemeinde Shitan, Qingyuan — Guangdong, dessen erneutes Dämpfen und Stapelfermentation klare Süße und gereiftes Aroma geben.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "5–7 Aufgüsse",
@@ -7384,7 +7384,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-sheqian": {
     "name": "Sheqian Dunkler Tee des frühen Frühlings",
-    "oneLine": "Blatt des frühen Frühlings, vor dem She-Tag des Frühlings gepflückt und nach der Methode des dunklen Tees hergestellt, das unter der Weichheit der Fermentation die Klarheit jungen Blatts bewahrt.",
+    "oneLine": "Blatt des frühen Frühlings, vor dem She-Tag des Frühlings gepflückt und nach der Methode des dunklen Tees hergestellt — das unter der Weichheit der Fermentation die Klarheit jungen Blatts bewahrt.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "5–7 Aufgüsse",
@@ -7400,7 +7400,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-bianzi": {
     "name": "Geflochtener Pu'er-Tee",
-    "oneLine": "Pu'er-Blatt, zu einem Zopf geflochten; der Geschmack hängt nicht von der Form ab, sondern davon, ob das Basisblatt roh oder gereift ist.",
+    "oneLine": "Pu'er-Blatt, zu einem Zopf geflochten — der Geschmack hängt nicht von der Form ab, sondern davon, ob das Basisblatt roh oder gereift ist.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 110 ml",
     "rounds": "6–8 Aufgüsse",
@@ -7416,7 +7416,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-bazi": {
     "name": "Gebündelter Pu-Erh-Tee (Bazi)",
-    "oneLine": "Zu Bündeln gebundener Pu-Erh; der Geschmack hängt nicht von der Form ab, sondern davon, ob das Blattgut roh oder reif ist.",
+    "oneLine": "Zu Bündeln gebundener Pu-Erh — der Geschmack hängt nicht von der Form ab, sondern davon, ob das Blattgut roh oder reif ist.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 110 ml",
     "rounds": "6–8 Aufgüsse",
@@ -7432,7 +7432,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-dahonggan": {
     "name": "Dahonggan Zitrus-Pu-Erh",
-    "oneLine": "In reifer roter Mandarinschale verpackter Zitrus-Pu-Erh, der süßes Schalenaroma über die runde Süße reifen Pu-Erhs legt.",
+    "oneLine": "In reifer roter Mandarinschale verpackter Zitrus-Pu-Erh — der süßes Schalenaroma über die runde Süße reifen Pu-Erhs legt.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "8 g auf 200 ml",
     "rounds": "5–7 Aufgüsse",
@@ -7448,7 +7448,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-jingua-gong": {
     "name": "Jingua Gong Melonenförmiger Pu-Erh",
-    "oneLine": "In Melonenform gepresster Pu-Erh aus Yunnan, in roher und reifer Ausführung mit sehr unterschiedlichem Aufguss und Adstringenz.",
+    "oneLine": "In Melonenform gepresster Pu-Erh aus Yunnan — in roher und reifer Ausführung mit sehr unterschiedlichem Aufguss und Adstringenz.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "7 g auf 100 ml",
     "rounds": "6–8 Aufgüsse",
@@ -7464,7 +7464,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-suiyinzi": {
     "name": "Suiyinzi Reife Pu-Erh-Klumpen",
-    "oneLine": "Kleine, zurechtgeschnittene Klumpen, die bei der Haufenfermentation reifen Pu-Erhs entstehen und einen dunklen Aufguss mit jujubenartiger Süße geben, der sich langsam öffnet.",
+    "oneLine": "Kleine, zurechtgeschnittene Klumpen — die bei der Haufenfermentation reifen Pu-Erhs entstehen und einen dunklen Aufguss mit jujubenartiger Süße geben, der sich langsam öffnet.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "7 g auf 100 ml",
     "rounds": "6–8 Aufgüsse",
@@ -7480,7 +7480,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-bailanhua": {
     "name": "Baiyulan Hua Cha",
-    "oneLine": "Ein aromatisierter Tee, der reiches Parfüm weißer Champaca in Grüntee trägt, mit cremigen süßen Blüten über einem klaren Aufguss.",
+    "oneLine": "Ein aromatisierter Tee, der reiches Parfüm weißer Champaca in Grüntee trägt — mit cremigen süßen Blüten über einem klaren Aufguss.",
     "oxidation": "0 % (Grüntee-Basis)",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3 Aufgüsse",
@@ -7496,7 +7496,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-lily": {
     "name": "Lilienblütentee",
-    "oneLine": "Ein Aufguss aus getrockneten Lilienblütenblättern, geprägt von sanftem Blütenduft und weicher Süße.",
+    "oneLine": "Ein Aufguss aus getrockneten Lilienblütenblättern — geprägt von sanftem Blütenduft und weicher Süße.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7512,7 +7512,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-daidaihua": {
     "name": "Daidaihua Cha",
-    "oneLine": "Ein koffeinfreier Kräuteraufguss aus getrockneten Bitterorangenblüten, hell und klar, mit sanfter Bitterkeit, die in Süße übergeht.",
+    "oneLine": "Ein koffeinfreier Kräuteraufguss aus getrockneten Bitterorangenblüten — hell und klar, mit sanfter Bitterkeit, die in Süße übergeht.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3 Aufgüsse",
@@ -7528,7 +7528,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-azalea": {
     "name": "Azaleenblütentee",
-    "oneLine": "Ein Frühlingsblütentee aus getrockneter essbarer Azalee, geprägt von blassrosa Aufguss und sanftem Blütenduft.",
+    "oneLine": "Ein Frühlingsblütentee aus getrockneter essbarer Azalee — geprägt von blassrosa Aufguss und sanftem Blütenduft.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7544,7 +7544,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-senna": {
     "name": "Sennesblättertee",
-    "oneLine": "Ein Arzneistoff aus getrockneten Sennesblättchen; nicht als Alltagsgetränk trinken und zuerst die Warnhinweise prüfen.",
+    "oneLine": "Ein Arzneistoff aus getrockneten Sennesblättchen — nicht als Alltagsgetränk trinken und zuerst die Warnhinweise prüfen.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 250 ml",
     "rounds": "1 Aufguss (nur bei Bedarf)",
@@ -7560,7 +7560,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-hongqiaomei": {
     "name": "Hongqiaomei-Blütentee",
-    "oneLine": "Getrocknete kleine rosa Blütenköpfchen, die wegen Farbe und Form genossen werden; die Bestätigung des wissenschaftlichen Namens ist uneinheitlich.",
+    "oneLine": "Getrocknete kleine rosa Blütenköpfchen, die wegen Farbe und Form genossen werden — die Bestätigung des wissenschaftlichen Namens ist uneinheitlich.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7576,7 +7576,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-jiaogulan": {
     "name": "Jiaogulan-Tee",
-    "oneLine": "Ein Ersatztee aus getrockneten Jiaogulan-Blättern und -Stängeln, geprägt von Süße, die hinter schwacher Bitterkeit kreist.",
+    "oneLine": "Ein Ersatztee aus getrockneten Jiaogulan-Blättern und -Stängeln — geprägt von Süße, die hinter schwacher Bitterkeit kreist.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7592,7 +7592,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-honeysuckle": {
     "name": "Geißblatt-Blütentee",
-    "oneLine": "Getrocknete Geißblattknospen, geprägt von honigartigem Blütenduft und leichter Bitterkeit.",
+    "oneLine": "Getrocknete Geißblattknospen — geprägt von honigartigem Blütenduft und leichter Bitterkeit.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7608,7 +7608,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-calendula": {
     "name": "Ringelblumen-Blütentee",
-    "oneLine": "Ein Blütentee aus getrockneten Ringelblumenblütenblättern, geprägt von goldenem Aufguss und leichter Bitterkeit.",
+    "oneLine": "Ein Blütentee aus getrockneten Ringelblumenblütenblättern — geprägt von goldenem Aufguss und leichter Bitterkeit.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7624,7 +7624,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-carnation": {
     "name": "Nelkenblütentee",
-    "oneLine": "Ein Blütentee aus getrockneten essbaren Nelkenblütenblättern, geprägt von blassrosa Aufguss und sanftem Duft.",
+    "oneLine": "Ein Blütentee aus getrockneten essbaren Nelkenblütenblättern — geprägt von blassrosa Aufguss und sanftem Duft.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7640,7 +7640,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-kuding": {
     "name": "Kuding-Tee",
-    "oneLine": "Ein Blatt-Ersatztee von starker Bitterkeit und Süße dahinter, in kleiner Menge und kurz aufgegossen.",
+    "oneLine": "Ein Blatt-Ersatztee von starker Bitterkeit und Süße dahinter — in kleiner Menge und kurz aufgegossen.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "2 g auf 250 ml",
     "rounds": "3 Aufgüsse",
@@ -7656,7 +7656,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-lotus-seed-heart": {
     "name": "Lotuskeim-Tee",
-    "oneLine": "Ein Ersatztee aus getrockneten grünen Lotuskeimen, geprägt von klarer Bitterkeit und Süße dahinter.",
+    "oneLine": "Ein Ersatztee aus getrockneten grünen Lotuskeimen — geprägt von klarer Bitterkeit und Süße dahinter.",
     "oxidation": "Nicht zutreffend (Kräuter)",
     "ratioNote": "1 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7672,7 +7672,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-luobuma": {
     "name": "Luobuma-Tee",
-    "oneLine": "Ein Luobuma-Blatt-Ersatztee aus der Xinjiang-Region, geprägt von grünem Aroma und schlichter schwacher Süße.",
+    "oneLine": "Ein Luobuma-Blatt-Ersatztee aus der Xinjiang-Region — geprägt von grünem Aroma und schlichter schwacher Süße.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "3 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7688,7 +7688,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-peony-flower": {
     "name": "Pfingstrosen-Blütentee",
-    "oneLine": "Ein Blütentee aus ganzer getrockneter Pfingstrose, geprägt von honigartigem Duft und klarer Süße.",
+    "oneLine": "Ein Blütentee aus ganzer getrockneter Pfingstrose — geprägt von honigartigem Duft und klarer Süße.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "2 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7704,7 +7704,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-lemon-slice": {
     "name": "Getrockneter Zitronentee",
-    "oneLine": "Ein Aufguss aus dünnen getrockneten Zitronenscheiben, geprägt von Säure und Schalenaroma.",
+    "oneLine": "Ein Aufguss aus dünnen getrockneten Zitronenscheiben — geprägt von Säure und Schalenaroma.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "5 g (etwa 2 Scheiben) auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7720,7 +7720,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-apple-blossom": {
     "name": "Apfelblütentee",
-    "oneLine": "Ein Blütentee aus getrockneten Frühlings-Apfelknospen, geprägt von sanftem Duft und apfelartiger Süße.",
+    "oneLine": "Ein Blütentee aus getrockneten Frühlings-Apfelknospen — geprägt von sanftem Duft und apfelartiger Süße.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "2 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7736,7 +7736,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-hawthorn": {
     "name": "Weißdorntee",
-    "oneLine": "Ein Ersatztee aus gekochten getrockneten Weißdornfrüchten, geprägt von süß-saurem rotem Geschmack.",
+    "oneLine": "Ein Ersatztee aus gekochten getrockneten Weißdornfrüchten — geprägt von süß-saurem rotem Geschmack.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "10 g auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -7752,7 +7752,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-sanbaozha": {
     "name": "Sanbao Zha",
-    "oneLine": "Gesalzene Olive, in Xinhui-Chenpi gewickelt und gereift, geprägt von salzig-saurem Zitrusduft.",
+    "oneLine": "Gesalzene Olive, in Xinhui-Chenpi gewickelt und gereift — geprägt von salzig-saurem Zitrusduft.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "1 Stück (etwa 8 g) auf 800 ml",
     "rounds": "2 Aufgüsse",
@@ -7768,7 +7768,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-sanqi-flower": {
     "name": "Sanqi-Blütentee",
-    "oneLine": "Ein Ersatztee aus getrockneten Sanqi-Knospen aus Yunnan, geprägt von ginsengartigem Duft und Süße hinter Bitterkeit.",
+    "oneLine": "Ein Ersatztee aus getrockneten Sanqi-Knospen aus Yunnan — geprägt von ginsengartigem Duft und Süße hinter Bitterkeit.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "2 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7784,7 +7784,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-peach-blossom": {
     "name": "Pfirsichblütentee",
-    "oneLine": "Ein Blütentee aus getrockneter blassrosa Pfirsichblüte, geprägt von sanftem Frühlingsduft und schlichtem Geschmack.",
+    "oneLine": "Ein Blütentee aus getrockneter blassrosa Pfirsichblüte — geprägt von sanftem Frühlingsduft und schlichtem Geschmack.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "2 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7800,7 +7800,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-xinhui-chenpi": {
     "name": "Xinhui Chenpi",
-    "oneLine": "Lange getrocknete und gereifte Mandarinenschale, geprägt vom konzentrierten Zitrusduft der Xinhui-Chazhi-Gan-Schale.",
+    "oneLine": "Lange getrocknete und gereifte Mandarinenschale — geprägt vom konzentrierten Zitrusduft der Xinhui-Chazhi-Gan-Schale.",
     "oxidation": "Nicht zutreffend (Zutat / Kräuteraufguss)",
     "ratioNote": "3 g (ein Stück) auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -7816,7 +7816,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-china-rose": {
     "name": "Chinesische Rose Tee",
-    "oneLine": "Getrocknete Knospen der Chinesischen Rose (Rosa chinensis), einer wiederholt blühenden Rose, die ein klares Rosenaroma mit sanfter Süße und leichter Bitterkeit geben.",
+    "oneLine": "Getrocknete Knospen der Chinesischen Rose (Rosa chinensis) — einer wiederholt blühenden Rose, die ein klares Rosenaroma mit sanfter Süße und leichter Bitterkeit geben.",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "3 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7832,7 +7832,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-bamboo-leaf": {
     "name": "Bambusblättertee",
-    "oneLine": "Getrocknete junge Bambusblätter, ein koffeinfreier Aufguss von grünem, grasigem Duft und klarer, milder Süße. Es ist eine andere Pflanze als das arzneiliche Danzhuye (Lophatherum).",
+    "oneLine": "Getrocknete junge Bambusblätter, ein koffeinfreier Aufguss von grünem, grasigem Duft und klarer, milder Süße — Es ist eine andere Pflanze als das arzneiliche Danzhuye (Lophatherum).",
     "oxidation": "Nicht zutreffend (Kräuteraufguss)",
     "ratioNote": "3 g auf 300 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7848,7 +7848,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-zhulanhua": {
     "name": "Zhulan-Blütentee",
-    "oneLine": "Grüntee aus Shexian, aromatisiert mit Zhulan-Blüten, elegante winzige gelbe Blüten über einem klaren grünen Geschmack.",
+    "oneLine": "Grüntee aus Shexian, aromatisiert mit Zhulan-Blüten — elegante winzige gelbe Blüten über einem klaren grünen Geschmack.",
     "oxidation": "0 % (Grüntee-Basis)",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7864,7 +7864,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-malawi": {
     "name": "Malawi-Schwarztee",
-    "oneLine": "Schwarztee aus Afrikas ältester kontinuierlich betriebener kommerzieller Teeindustrie, tief im Aufguss und lebhaft in der Stärke.",
+    "oneLine": "Schwarztee aus Afrikas ältester kontinuierlich betriebener kommerzieller Teeindustrie — tief im Aufguss und lebhaft in der Stärke.",
     "oxidation": "100 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "1–2 Aufgüsse",
@@ -7880,7 +7880,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-java": {
     "name": "Java-Schwarztee",
-    "oneLine": "Orthodoxer Schwarztee aus dem Priangan-Hochland Westjavas, mit Malz und Trockenfrüchten über einer sauberen Lebhaftigkeit.",
+    "oneLine": "Orthodoxer Schwarztee aus dem Priangan-Hochland Westjavas — mit Malz und Trockenfrüchten über einer sauberen Lebhaftigkeit.",
     "oxidation": "100 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -7928,7 +7928,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-huangdan": {
     "name": "Huang Dan",
-    "oneLine": "Eine Oolong-Sorte aus Luoyan, Anxi; der repräsentative daraus hergestellte Tee ist Huang Jin Gui.",
+    "oneLine": "Eine Oolong-Sorte aus Luoyan, Anxi — der repräsentative daraus hergestellte Tee ist Huang Jin Gui.",
     "oxidation": "ca. 35 %",
     "ratioNote": "7 g in einer 110-ml-Gaiwan",
     "rounds": "6 Aufgüsse",
@@ -7944,7 +7944,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong-yingzhi-hongxin": {
     "name": "Yingzhi Hongxin",
-    "oneLine": "Eine taiwanische Landsorte, Pollenelternteil von Jin Xuan und Samenelternteil von Cuiyu, an der Wurzel der taiwanischen Oolong-Züchtung.",
+    "oneLine": "Eine taiwanische Landsorte, Pollenelternteil von Jin Xuan und Samenelternteil von Cuiyu — an der Wurzel der taiwanischen Oolong-Züchtung.",
     "oxidation": "ca. 25 %",
     "ratioNote": "5 g auf 150 ml",
     "rounds": "5 Aufgüsse",
@@ -7960,7 +7960,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-peach-oolong": {
     "name": "Pfirsich-Oolong",
-    "oneLine": "Taiwanischer Oolong, mit Pfirsich aromatisiert und mit getrockneten Pfirsichstücken gemischt, reife Weißpfirsichsüße über leichten Blüten.",
+    "oneLine": "Taiwanischer Oolong, mit Pfirsich aromatisiert und mit getrockneten Pfirsichstücken gemischt — reife Weißpfirsichsüße über leichten Blüten.",
     "oxidation": "ca. 20–40 % (hängt von der Basis ab)",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3–4 Aufgüsse",
@@ -7976,7 +7976,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend-yuzu-puer": {
     "name": "Yuzu-Pu'er",
-    "oneLine": "Reifer Pu'er, mit Yuzuschale aromatisiert, deren bittersüßes, helles Parfüm sich über die Süße des reifen Tees legt.",
+    "oneLine": "Reifer Pu'er, mit Yuzuschale aromatisiert — deren bittersüßes, helles Parfüm sich über die Süße des reifen Tees legt.",
     "oxidation": "Nachfermentiert · reif",
     "ratioNote": "5 g auf 200 ml, einmal spülen",
     "rounds": "6–8 Aufgüsse",
@@ -7992,7 +7992,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-azores": {
     "name": "Azoren-Schwarztee",
-    "oneLine": "Schwarztee von São Miguel, einer vulkanischen Atlantikinsel, mit klarem Aufguss und sanfter Malzsüße.",
+    "oneLine": "Schwarztee von São Miguel, einer vulkanischen Atlantikinsel — mit klarem Aufguss und sanfter Malzsüße.",
     "oxidation": "100 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8008,7 +8008,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-krasnodar": {
     "name": "Krasnodar-Schwarztee",
-    "oneLine": "Schwarztee aus dem Bezirk Sotschi am Schwarzen Meer, mit tiefem Aufguss, herzhaftem Malzaroma und klarer Adstringenz.",
+    "oneLine": "Schwarztee aus dem Bezirk Sotschi am Schwarzen Meer — mit tiefem Aufguss, herzhaftem Malzaroma und klarer Adstringenz.",
     "oxidation": "100 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8024,7 +8024,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-lankaran": {
     "name": "Lankaran-Schwarztee",
-    "oneLine": "Schwarztee aus Lankaran an der Küste des Kaspischen Meeres, mit tiefem Aufguss, Malzsüße und festem Körper.",
+    "oneLine": "Schwarztee aus Lankaran an der Küste des Kaspischen Meeres — mit tiefem Aufguss, Malzsüße und festem Körper.",
     "oxidation": "100 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8040,7 +8040,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black-charleston": {
     "name": "Charleston-Schwarztee",
-    "oneLine": "Schwarztee, angebaut auf Wadmalaw Island in den Vereinigten Staaten, mit klarem Aufguss und sanfter Malzsüße.",
+    "oneLine": "Schwarztee, angebaut auf Wadmalaw Island in den Vereinigten Staaten — mit klarem Aufguss und sanfter Malzsüße.",
     "oxidation": "100 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8056,7 +8056,7 @@ window.TEAFaiDataDe = (function () {
   },
   "etc-cascara": {
     "name": "Cascara",
-    "oneLine": "Ein Aufguss aus getrockneter Kaffeekirschenhaut und -fruchtfleisch, herb-süß wie Rosinen und Hibiskus.",
+    "oneLine": "Ein Aufguss aus getrockneter Kaffeekirschenhaut und -fruchtfleisch — herb-süß wie Rosinen und Hibiskus.",
     "oxidation": "Keine Oxidation · wenig Koffein",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8072,7 +8072,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-dandelion": {
     "name": "Löwenzahntee",
-    "oneLine": "Geröstete Löwenzahnwurzel oder getrocknetes Blatt aufgegossen, herzhaftes Röstaroma und Bitterkeit.",
+    "oneLine": "Geröstete Löwenzahnwurzel oder getrocknetes Blatt aufgegossen — herzhaftes Röstaroma und Bitterkeit.",
     "oxidation": "Keine Oxidation · koffeinfrei",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8088,7 +8088,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-mogwa": {
     "name": "Quittentee",
-    "oneLine": "Koreanisches Wintergetränk aus in Honig oder Zucker eingelegter Quitte, heiß aufgelöst; starkes Aroma, süß-säuerlich.",
+    "oneLine": "Koreanisches Wintergetränk aus in Honig oder Zucker eingelegter Quitte, heiß aufgelöst — starkes Aroma, süß-säuerlich.",
     "oxidation": "Keine Oxidation · koffeinfrei",
     "ratioNote": "2 EL Sirup auf 200 ml",
     "rounds": "1 Portion",
@@ -8104,7 +8104,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-pine": {
     "name": "Kiefernnadeltee",
-    "oneLine": "Getrocknete Kiefernsprossen aufgegossen, klares Kiefernaroma und schlichter Geschmack.",
+    "oneLine": "Getrocknete Kiefernsprossen aufgegossen — klares Kiefernaroma und schlichter Geschmack.",
     "oxidation": "Keine Oxidation · koffeinfrei",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8120,7 +8120,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-karigane": {
     "name": "Karigane",
-    "oneLine": "Ein japanischer Stängeltee aus Gyokuro- und feinen Sencha-Stängeln, süß und sanft herzhaft mit wenig Bitterkeit.",
+    "oneLine": "Ein japanischer Stängeltee aus Gyokuro- und feinen Sencha-Stängeln — süß und sanft herzhaft mit wenig Bitterkeit.",
     "oxidation": "0 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -8136,7 +8136,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark-batabata": {
     "name": "Batabatacha",
-    "oneLine": "Ein dunkler Tee aus Asahi, Toyama, aus Sommerblättern schimmelfermentiert, dann gekocht und zu Schaum geschlagen.",
+    "oneLine": "Ein dunkler Tee aus Asahi, Toyama — aus Sommerblättern schimmelfermentiert, dann gekocht und zu Schaum geschlagen.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 300 ml",
     "rounds": "2 Portionen",
@@ -8152,7 +8152,7 @@ window.TEAFaiDataDe = (function () {
   },
   "green-sayama": {
     "name": "Sayama-Tee",
-    "oneLine": "Sencha aus dicken Blättern im Südwesten von Saitama, geprägt von starker Schlussröstung und kraftvollem Geschmack.",
+    "oneLine": "Sencha aus dicken Blättern im Südwesten von Saitama — geprägt von starker Schlussröstung und kraftvollem Geschmack.",
     "oxidation": "0 %",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2–3 Aufgüsse",
@@ -8344,7 +8344,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-geranium": {
     "name": "Duftpelargonie",
-    "oneLine": "Duftpelargonienblatt aufgegossen, Rosen-, Zitronen- und Kräuterfrische; keine echte Geranie.",
+    "oneLine": "Duftpelargonienblatt aufgegossen, Rosen-, Zitronen- und Kräuterfrische — keine echte Geranie.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g (2–3 Blätter) auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8376,7 +8376,7 @@ window.TEAFaiDataDe = (function () {
   },
   "etc-guayusa": {
     "name": "Guayusa",
-    "oneLine": "Ein koffeinhaltiger Blattee aus dem ecuadorianischen Amazonas – ein Verwandter von Mate und Yaupon, mild und sanft süß ohne Adstringenz.",
+    "oneLine": "Ein koffeinhaltiger Blattee aus dem ecuadorianischen Amazonas — ein Verwandter von Mate und Yaupon, mild und sanft süß ohne Adstringenz.",
     "oxidation": "Keine · hoher Koffeingehalt",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8392,7 +8392,7 @@ window.TEAFaiDataDe = (function () {
   },
   "etc-coffee-leaf": {
     "name": "Kaffeeblatttee",
-    "oneLine": "Tee aus Kaffeeblättern statt Bohnen – fast kein Kaffeegeschmack, aber eine klare, grasige Süße wie bei grünem Tee.",
+    "oneLine": "Tee aus Kaffeeblättern statt Bohnen — fast kein Kaffeegeschmack, aber eine klare, grasige Süße wie bei grünem Tee.",
     "oxidation": "Keine · wenig Koffein",
     "ratioNote": "3 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8408,7 +8408,7 @@ window.TEAFaiDataDe = (function () {
   },
   "etc-cacao": {
     "name": "Kakaotee",
-    "oneLine": "Tee aus Kakaoschalen oder Kakaonibs – ein röstiges, schokoladenähnliches Aroma mit fast keiner Süße und wenig Koffein.",
+    "oneLine": "Tee aus Kakaoschalen oder Kakaonibs — ein röstiges, schokoladenähnliches Aroma mit fast keiner Süße und wenig Koffein.",
     "oxidation": "Keine · wenig Koffein",
     "ratioNote": "5 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8424,7 +8424,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-nurungji": {
     "name": "Nurungji",
-    "oneLine": "Angebrannter Topfreis, zu einem Getränk gekocht, mit röstiger Reiswürze und milder Süße.",
+    "oneLine": "Angebrannter Topfreis, zu einem Getränk gekocht — mit röstiger Reiswürze und milder Süße.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "30 g Nurungji auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -8440,7 +8440,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-angelica": {
     "name": "Angelika",
-    "oneLine": "Abkochung aus Angelikawurzel, süß-scharfes Kräuteraroma; Artenunterscheidung erforderlich.",
+    "oneLine": "Abkochung aus Angelikawurzel, süß-scharfes Kräuteraroma — Artenunterscheidung erforderlich.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "5 g auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -8456,7 +8456,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-camellia": {
     "name": "Kamelie",
-    "oneLine": "Getrocknete Kamelienblüten aufgegossen, hellrosa Aufguss und sanftes Blütenaroma; kein Blatttee.",
+    "oneLine": "Getrocknete Kamelienblüten aufgegossen, hellrosa Aufguss und sanftes Blütenaroma — kein Blatttee.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g (2–3 Blüten) auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -8472,7 +8472,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-magnolia": {
     "name": "Magnolie",
-    "oneLine": "Getrocknete Magnolienknospen aufgegossen, scharfes, kühles Blütenaroma.",
+    "oneLine": "Getrocknete Magnolienknospen aufgegossen — scharfes, kühles Blütenaroma.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g (3–4 Knospen) auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -8488,7 +8488,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-cherryblossom": {
     "name": "Kirschblüte",
-    "oneLine": "Salzeingelegte Kirschblüten mit heißem Wasser geöffnet, hellrosa Blüte und sanfte Salzigkeit.",
+    "oneLine": "Salzeingelegte Kirschblüten mit heißem Wasser geöffnet — hellrosa Blüte und sanfte Salzigkeit.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "3 g eingelegte Blüten (2–3 Blüten) auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8504,7 +8504,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-loquat": {
     "name": "Wollmispel",
-    "oneLine": "Getrocknete Wollmispelblätter abgekocht, schlichter klarer Geschmack mit leichter Bitterkeit im Abgang.",
+    "oneLine": "Getrocknete Wollmispelblätter abgekocht — schlichter klarer Geschmack mit leichter Bitterkeit im Abgang.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "3 g auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -8520,7 +8520,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-cinnamon": {
     "name": "Zimt",
-    "oneLine": "Zimtrinde abgekocht, süß-scharfes Aroma; Cassia und Ceylon sind verschiedene Arten.",
+    "oneLine": "Zimtrinde abgekocht, süß-scharfes Aroma — Cassia und Ceylon sind verschiedene Arten.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "5 g (eine Stange) auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -8536,7 +8536,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-tamarind": {
     "name": "Tamarinde",
-    "oneLine": "Tamarindenfruchtfleisch in Wasser aufgelöst, Säure zuerst und Süße dahinter.",
+    "oneLine": "Tamarindenfruchtfleisch in Wasser aufgelöst — Säure zuerst und Süße dahinter.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "10 g Fruchtfleisch auf 500 ml",
     "rounds": "2 Aufgüsse",
@@ -8552,7 +8552,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-marjoram": {
     "name": "Majoran",
-    "oneLine": "Majoranblätter aufgegossen, süß-warmes Kräuteraroma; eine andere Art als Oregano.",
+    "oneLine": "Majoranblätter aufgegossen, süß-warmes Kräuteraroma — eine andere Art als Oregano.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g auf 200 ml",
     "rounds": "2 Aufgüsse",
@@ -8568,7 +8568,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-acacia": {
     "name": "Akazie",
-    "oneLine": "Getrocknete Robinienblüten aufgegossen, honigähnliches süßes Blütenaroma; keine echte Akazie.",
+    "oneLine": "Getrocknete Robinienblüten aufgegossen, honigähnliches süßes Blütenaroma — keine echte Akazie.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -8584,7 +8584,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-edelweiss": {
     "name": "Edelweiß",
-    "oneLine": "Kultivierte Edelweißblüten aufgegossen, schlichter klarer Geschmack mit leichten Blütennoten.",
+    "oneLine": "Kultivierte Edelweißblüten aufgegossen — schlichter klarer Geschmack mit leichten Blütennoten.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -8600,7 +8600,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-osmanthus": {
     "name": "Osmanthus",
-    "oneLine": "Osmanthusblüten allein aufgegossen, aprikosen- und pfirsichähnliches süßes Blütenaroma.",
+    "oneLine": "Osmanthusblüten allein aufgegossen — aprikosen- und pfirsichähnliches süßes Blütenaroma.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g Blüten (2 TL) auf 300 ml",
     "rounds": "3 Aufgüsse",
@@ -8616,7 +8616,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-celosia": {
     "name": "Hahnenkamm",
-    "oneLine": "Getrocknete Hahnenkammblüten aufgegossen, hellrosa Aufguss, klarer schlichter Geschmack.",
+    "oneLine": "Getrocknete Hahnenkammblüten aufgegossen — hellrosa Aufguss, klarer schlichter Geschmack.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "3 g Blüten auf 300 ml",
     "rounds": "3 Aufgüsse",
@@ -8632,7 +8632,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-violet": {
     "name": "Veilchen",
-    "oneLine": "Getrocknete Veilchenblüten aufgegossen, violetter Aufguss, der sich mit Säure rosa verfärbt.",
+    "oneLine": "Getrocknete Veilchenblüten aufgegossen — violetter Aufguss, der sich mit Säure rosa verfärbt.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g Blüten auf 300 ml",
     "rounds": "3 Aufgüsse",
@@ -8648,7 +8648,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-iris": {
     "name": "Iris",
-    "oneLine": "Iris wird üblicherweise nicht als Tee getrunken; dieser Eintrag dient der enzyklopädischen Dokumentation.",
+    "oneLine": "Iris wird üblicherweise nicht als Tee getrunken — dieser Eintrag dient der enzyklopädischen Dokumentation.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g Blüten auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -8664,7 +8664,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-pansy": {
     "name": "Stiefmütterchen",
-    "oneLine": "Lebensmittelangebaute Stiefmütterchenblüten aufgegossen, farblich interessant und sanftes Aroma.",
+    "oneLine": "Lebensmittelangebaute Stiefmütterchenblüten aufgegossen — farblich interessant und sanftes Aroma.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g Blüten auf 300 ml",
     "rounds": "3 Aufgüsse",
@@ -8680,7 +8680,7 @@ window.TEAFaiDataDe = (function () {
   },
   "herb-freesia": {
     "name": "Freesie",
-    "oneLine": "Freesie wird üblicherweise nicht als Tee getrunken; dieser Eintrag dient der enzyklopädischen Dokumentation.",
+    "oneLine": "Freesie wird üblicherweise nicht als Tee getrunken — dieser Eintrag dient der enzyklopädischen Dokumentation.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "2 g Blüten auf 300 ml",
     "rounds": "2 Aufgüsse",
@@ -8699,7 +8699,7 @@ window.TEAFaiDataDe = (function () {
   var GROUPS = {
   "green": {
     "name": "Grüner Tee",
-    "oneLine": "Alles wird innerhalb von 24 Stunden nach der Pflückung entschieden – ein Wettlauf gegen die Zeit.",
+    "oneLine": "Alles wird innerhalb von 24 Stunden nach der Pflückung entschieden — ein Wettlauf gegen die Zeit.",
     "oxidation": "0%",
     "ratioNote": "2–3 g auf 150 ml – etwas mehr als ein gestrichener Teelöffel",
     "rounds": "3–4 Aufgüsse",
@@ -8714,7 +8714,7 @@ window.TEAFaiDataDe = (function () {
   },
   "white": {
     "name": "Weißer Tee",
-    "oneLine": "Welken und trocknen – das ist alles, daher zeigt sich die Qualität des Blattes unberührt.",
+    "oneLine": "Welken und trocknen — das ist alles, daher zeigt sich die Qualität des Blattes unberührt.",
     "oxidation": "5–10%",
     "ratioNote": "3 g für Silver Needle; 4 g, wenn das Blatt dick ist, wie bei Shou Mei",
     "rounds": "4–5 Aufgüsse",
@@ -8729,7 +8729,7 @@ window.TEAFaiDataDe = (function () {
   },
   "yellow": {
     "name": "Gelber Tee",
-    "oneLine": "Ein zusätzlicher Schritt – versiegeltes Gelbwerden – ergibt die weichste Süße der sechs Teefamilien, und die seltenste von ihnen.",
+    "oneLine": "Ein zusätzlicher Schritt — versiegeltes Gelbwerden – ergibt die weichste Süße der sechs Teefamilien, und die seltenste von ihnen.",
     "oxidation": "10–20%",
     "ratioNote": "3 g auf 200 ml; in einem Glas zuerst das Wasser",
     "rounds": "3–4 Aufgüsse",
@@ -8744,7 +8744,7 @@ window.TEAFaiDataDe = (function () {
   },
   "oolong": {
     "name": "Oolong",
-    "oneLine": "Die Kunst der Halboxidation: genau an dem Punkt stoppen, den man will.",
+    "oneLine": "Die Kunst der Halboxidation — genau an dem Punkt stoppen, den man will.",
     "oxidation": "15–70%",
     "ratioNote": "5–7 g auf 110 ml im Gaiwan; 5 g auf 300 ml in einer westlichen Tasse",
     "rounds": "7–10 Aufgüsse",
@@ -8759,7 +8759,7 @@ window.TEAFaiDataDe = (function () {
   },
   "black": {
     "name": "Schwarzer Tee",
-    "oneLine": "Vollständig oxidiert. Die rote Farbe und die Stärke, Milch zu tragen, kommen von hier.",
+    "oneLine": "Vollständig oxidiert — Die rote Farbe und die Stärke, Milch zu tragen, kommen von hier.",
     "oxidation": "80–95%",
     "ratioNote": "Für Milchtee 5 g auf 200 ml für eine stärkere Tasse verwenden",
     "rounds": "1–2 Aufgüsse",
@@ -8774,7 +8774,7 @@ window.TEAFaiDataDe = (function () {
   },
   "dark": {
     "name": "Dunkler Tee · Pu-Erh",
-    "oneLine": "Zeit ist hier kein Haltbarkeitsdatum; sie ist eine Zutat.",
+    "oneLine": "Zeit ist hier kein Haltbarkeitsdatum — sie ist eine Zutat.",
     "oxidation": "Nachfermentiert",
     "ratioNote": "5 g auf 100 ml im Gaiwan oder Yixing-Kännchen; ein- oder zweimal spülen",
     "rounds": "8 oder mehr Aufgüsse",
@@ -8789,7 +8789,7 @@ window.TEAFaiDataDe = (function () {
   },
   "blend": {
     "name": "Bedufteter · Blend-Tee",
-    "oneLine": "Blätter aus verschiedenen Gärten, gemischt – oder beduftet –, um einen fertigen Geschmack aufzubauen.",
+    "oneLine": "Blätter aus verschiedenen Gärten, gemischt — oder beduftet –, um einen fertigen Geschmack aufzubauen.",
     "oxidation": "Je nach Basistee unterschiedlich",
     "ratioNote": "2–3 g auf 200 ml – etwa ein Teebeutel",
     "rounds": "1–2 Aufgüsse",
@@ -8804,7 +8804,7 @@ window.TEAFaiDataDe = (function () {
   },
   "everyday": {
     "name": "Koffeinfrei",
-    "oneLine": "Getreide, Wurzeln und Früchte, geröstet oder getrocknet statt vom Teestrauch, und Blüten und Blätter, so aufgegossen, wie sie sind – koffeinfrei, immer griffbereit.",
+    "oneLine": "Getreide, Wurzeln und Früchte, geröstet oder getrocknet statt vom Teestrauch, und Blüten und Blätter, so aufgegossen, wie sie sind — koffeinfrei, immer griffbereit.",
     "oxidation": "Keine · koffeinfrei",
     "ratioNote": "3 g auf 200 ml; 5 g für Getreide",
     "rounds": "1–3 Aufgüsse",
@@ -8819,7 +8819,7 @@ window.TEAFaiDataDe = (function () {
   },
   "etc": {
     "name": "Sonstige",
-    "oneLine": "Tees, die in keine andere Gruppe sauber passen – Tees am Rand der Kategorien, wie Mate mit seinem Koffein.",
+    "oneLine": "Tees, die in keine andere Gruppe sauber passen — Tees am Rand der Kategorien, wie Mate mit seinem Koffein.",
     "oxidation": "Unterschiedlich",
     "ratioNote": "Je nach Tee unterschiedlich",
     "rounds": "Unterschiedlich",

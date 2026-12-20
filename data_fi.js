@@ -3784,7 +3784,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-maoxie": {
       "name": "Maoxie-oolong (Anxi)",
-      "oneLine": "Yksi Anxin neljästä kuuluisasta teestä: lajike nukkaisilla silmuilla ja sahalaitaisilla lehden reunoilla kaartuneina kuin ravun kynsi, siitä 'karvainen rapu'. Jasmiinimainen kukka ja selkeä makeus.",
+      "oneLine": "Yksi Anxin neljästä kuuluisasta teestä — lajike nukkaisilla silmuilla ja sahalaitaisilla lehden reunoilla kaartuneina kuin ravun kynsi, siitä 'karvainen rapu'. Jasmiinimainen kukka ja selkeä makeus.",
       "oxidation": "noin 20%",
       "ratioNote": "4 g / 150 ml",
       "rounds": "6–7 haudutusta",
@@ -3799,7 +3799,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "Xiaguanin kypsä pu-erh-tuo, tehty Ranskan vientiin, tunnettu pyöreästä makeudesta ja karamellimaisesta käymisaromista.",
+    "oneLine": "Xiaguanin kypsä pu-erh-tuo, tehty Ranskan vientiin — tunnettu pyöreästä makeudesta ja karamellimaisesta käymisaromista.",
     "oxidation": "jälkikäynyt",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3815,7 +3815,7 @@ window.TEAFaiDataFi = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "Suurilehtinen pu-erh Menghaista, Xishuangbannasta, Yunnanista, tunnettu voimasta ja selkeästä palaavasta makeudesta.",
+    "oneLine": "Suurilehtinen pu-erh Menghaista, Xishuangbannasta — Yunnanista, tunnettu voimasta ja selkeästä palaavasta makeudesta.",
     "oxidation": "jälkikäynyt",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3847,7 +3847,7 @@ window.TEAFaiDataFi = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Taiwanilainen baozhong Qingxin Oolong -lajikkeesta, kevyesti hapettunut ja suikaleiksi rullattu, selkeä orkidean ja gardenian kukkaistuoksu.",
+    "oneLine": "Taiwanilainen baozhong Qingxin Oolong -lajikkeesta — kevyesti hapettunut ja suikaleiksi rullattu, selkeä orkidean ja gardenian kukkaistuoksu.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataFi = (function () {
   },
   "white-mudanwang": {
       "name": "Mudan Wang",
-      "oneLine": "Nimi valkoisen pionin hienoimmalle laadulle: suuri, pullea alkukevään silmu, jossa on yksi pieni, juuri avautumaan alkava lehti.",
+      "oneLine": "Nimi valkoisen pionin hienoimmalle laadulle — suuri, pullea alkukevään silmu, jossa on yksi pieni, juuri avautumaan alkava lehti.",
       "oxidation": "noin 5–10%",
       "ratioNote": "4–5 g / 150 ml",
       "rounds": "5–6 haudutusta",
@@ -3879,7 +3879,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-shuixian-bai": {
       "name": "Shuixian Bai",
-      "oneLine": "Valkoinen tee, jossa on kirkas orkideamainen tuoksu, tehty lakastuttamalla ja kuivaamalla suurlehtisen Shuixian-lajikkeen silmut ja nuoret lehdet, joka tunnetaan paremmin oolong-lajikkeena.",
+      "oneLine": "Valkoinen tee, jossa on kirkas orkideamainen tuoksu — tehty lakastuttamalla ja kuivaamalla suurlehtisen Shuixian-lajikkeen silmut ja nuoret lehdet, joka tunnetaan paremmin oolong-lajikkeena.",
       "oxidation": "noin 5–10%",
       "ratioNote": "4 g / 200 ml",
       "rounds": "5–6 haudutusta",
@@ -3895,7 +3895,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-songxi-jiulong-dabai": {
       "name": "Songxi Jiulong Dabai",
-      "oneLine": "Valkoinen tee Fujianin Songxin piirikunnan Jiulong Dabai -lajikkeesta, tunnettu suurista pulleista silmuista, tiheästä hopeisesta nukasta, kirkkaasta kukkaisaromista ja makeudesta.",
+      "oneLine": "Valkoinen tee Fujianin Songxin piirikunnan Jiulong Dabai -lajikkeesta — tunnettu suurista pulleista silmuista, tiheästä hopeisesta nukasta, kirkkaasta kukkaisaromista ja makeudesta.",
       "oxidation": "noin 5–10%",
       "ratioNote": "4–5 g / 150 ml",
       "rounds": "4–6 haudutusta",
@@ -3911,7 +3911,7 @@ window.TEAFaiDataFi = (function () {
     },
     "yellow-dawu-huangcha": {
       "name": "Dawun keltainen tee",
-      "oneLine": "Uusi keltainen tee Hubein Dawun piirikunnasta, tehty kesä- ja syyslehdistä; kolminkertainen keltaistuminen antaa hunajaista aromia ja pehmeää makeutta.",
+      "oneLine": "Uusi keltainen tee Hubein Dawun piirikunnasta, tehty kesä- ja syyslehdistä — kolminkertainen keltaistuminen antaa hunajaista aromia ja pehmeää makeutta.",
       "oxidation": "noin 20%",
       "ratioNote": "3–4 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -3927,7 +3927,7 @@ window.TEAFaiDataFi = (function () {
     },
     "yellow-mingqian-huangjinya": {
       "name": "Mingqian Huangjinya",
-      "oneLine": "Huangjinya-lajikkeen kultaisia silmuja, poimittu ennen Qingmingiä, kirkkaalla makeudella ja umamilla ja hyvin vähällä kitkeryydellä.",
+      "oneLine": "Huangjinya-lajikkeen kultaisia silmuja, poimittu ennen Qingmingiä — kirkkaalla makeudella ja umamilla ja hyvin vähällä kitkeryydellä.",
       "oxidation": "noin 10%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -3943,7 +3943,7 @@ window.TEAFaiDataFi = (function () {
     },
     "yellow-zhaoqing": {
       "name": "Zhaoqingin keltainen tee",
-      "oneLine": "Keltainen tee Guangdongin Zhaoqingin lämpimiltä, kosteilta juurilta, keltaistettu menhuang-menetelmällä kultaiseksi juomaksi, jossa on pehmeää makeutta ja keitetyn viljan lämpöä.",
+      "oneLine": "Keltainen tee Guangdongin Zhaoqingin lämpimiltä, kosteilta juurilta — keltaistettu menhuang-menetelmällä kultaiseksi juomaksi, jossa on pehmeää makeutta ja keitetyn viljan lämpöä.",
       "oxidation": "15%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -3959,7 +3959,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-sylhet": {
       "name": "Sylhetin CTC-tee",
-      "oneLine": "Mustaa teetä Surman laaksossa sijaitsevasta Sylhetistä: maltaista aromia, paksua runkoa ja napakkaa supistavuutta, jotka sopivat maitoiseen ja makeaan doodh chaan.",
+      "oneLine": "Mustaa teetä Surman laaksossa sijaitsevasta Sylhetistä — maltaista aromia, paksua runkoa ja napakkaa supistavuutta, jotka sopivat maitoiseen ja makeaan doodh chaan.",
       "oxidation": "100 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -3975,7 +3975,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-lahijan": {
       "name": "Lahijanin tee",
-      "oneLine": "Iranilaista mustaa teetä Kaspianmeren rannalla sijaitsevasta Lahijanista: pehmeää mallasta, kevyttä supistavuutta ja hiljaista makeutta jälkimaussa.",
+      "oneLine": "Iranilaista mustaa teetä Kaspianmeren rannalla sijaitsevasta Lahijanista — pehmeää mallasta, kevyttä supistavuutta ja hiljaista makeutta jälkimaussa.",
       "oxidation": "100 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -3991,7 +3991,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-gaba": {
       "name": "GABA-oolong",
-      "oneLine": "Taiwanilainen oolong, jonka GABA-pitoisuutta nostetaan hapettomalla käsittelyllä; tunnusmerkkejä ovat kypsän hedelmän makeus ja pehmeä, pyöreä nielaisu.",
+      "oneLine": "Taiwanilainen oolong, jonka GABA-pitoisuutta nostetaan hapettomalla käsittelyllä — tunnusmerkkejä ovat kypsän hedelmän makeus ja pehmeä, pyöreä nielaisu.",
       "oxidation": "40 %",
       "ratioNote": "5 g 110 ml:n gaiwaniin",
       "rounds": "6–8 haudutusta",
@@ -4007,7 +4007,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-huangmeigui": {
       "name": "Huang Mei Gui",
-      "oneLine": "Moderni jalostettu Wuyin kalliotee, jossa on ruusumaisia kukkia, jotka syntyvät lajikkeesta, ravistelusta ja paahdosta eikä maustamisesta.",
+      "oneLine": "Moderni jalostettu Wuyin kalliotee, jossa on ruusumaisia kukkia — jotka syntyvät lajikkeesta, ravistelusta ja paahdosta eikä maustamisesta.",
       "oxidation": "50 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4023,7 +4023,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-jinmudan": {
       "name": "Jin Mu Dan",
-      "oneLine": "Voimakasarominen lajike, joka on jalostettu Tie Guan Yinistä ja Huang Danista ja valmistetaan Wuyin kallioteen menetelmin; siinä on pionimaisia kukkia ja pyöreää makeutta.",
+      "oneLine": "Voimakasarominen lajike, joka on jalostettu Tie Guan Yinistä ja Huang Danista ja valmistetaan Wuyin kallioteen menetelmin — siinä on pionimaisia kukkia ja pyöreää makeutta.",
       "oxidation": "50 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4039,7 +4039,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-beidou": {
       "name": "Bei Dou",
-      "oneLine": "Wuyin kalliotee, joka tunnetaan Da Hong Paon emopensasryhmästä peräisin olevana linjana ja jonka ytimessä ovat paksu runko, syvä kallion sointi ja pitkä paahdon jälkimaku.",
+      "oneLine": "Wuyin kalliotee, joka tunnetaan Da Hong Paon emopensasryhmästä peräisin olevana linjana ja jonka ytimessä ovat paksu runko — syvä kallion sointi ja pitkä paahdon jälkimaku.",
       "oxidation": "55 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4055,7 +4055,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-qidan": {
       "name": "Qi Dan",
-      "oneLine": "Wuyin kalliotee, josta keskustellaan Da Hong Paon emopensasryhmän yksittäisenä linjana ja jonka ytimessä on kukkien, kallion mineraalin ja paksun makeuden tasapaino.",
+      "oneLine": "Wuyin kalliotee, josta keskustellaan Da Hong Paon emopensasryhmän yksittäisenä linjana ja jonka ytimessä on kukkien — kallion mineraalin ja paksun makeuden tasapaino.",
       "oxidation": "55 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4071,7 +4071,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-queshe": {
       "name": "Que She (Wuyi)",
-      "oneLine": "Perinteinen nimetyn pensaan Wuyin kalliotee, jossa on pieniä teräviä lehtiä ja joka versoo hyvin myöhään; paahdettu oolong, joka eroaa korealaisesta jakseol-vihreästä teestä.",
+      "oneLine": "Perinteinen nimetyn pensaan Wuyin kalliotee, jossa on pieniä teräviä lehtiä ja joka versoo hyvin myöhään — paahdettu oolong, joka eroaa korealaisesta jakseol-vihreästä teestä.",
       "oxidation": "50 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4087,7 +4087,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-ruixiang": {
       "name": "Rui Xiang",
-      "oneLine": "Wuyin kalliotee lajikkeesta 305, joka on valittu Huang Jin Guin jälkeläisistä; makea kukkais-hedelmäinen tuoksu pehmeän kallion sävyn päällä.",
+      "oneLine": "Wuyin kalliotee lajikkeesta 305, joka on valittu Huang Jin Guin jälkeläisistä — makea kukkais-hedelmäinen tuoksu pehmeän kallion sävyn päällä.",
       "oxidation": "50 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4103,7 +4103,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-dancong-jianghua": {
       "name": "Jiang Hua Xiang Dan Cong",
-      "oneLine": "Phoenix dan congin aromityyppi, jonka tunnusmerkkejä ovat kirkas inkiväärinkukan tuoksu ja hieno lämmin sävy.",
+      "oneLine": "Phoenix dan congin aromityyppi — jonka tunnusmerkkejä ovat kirkas inkiväärinkukan tuoksu ja hieno lämmin sävy.",
       "oxidation": "45 %",
       "ratioNote": "6 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4119,7 +4119,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-dancong-xuepian": {
       "name": "Xue Pian Dan Cong",
-      "oneLine": "Kausinimi Phoenix dan congille, joka valmistetaan talven alun jälkeen poimitusta talvilehdestä; tunnusmerkkejä ovat korkea tuoksu ja kevyt maku.",
+      "oneLine": "Kausinimi Phoenix dan congille, joka valmistetaan talven alun jälkeen poimitusta talvilehdestä — tunnusmerkkejä ovat korkea tuoksu ja kevyt maku.",
       "oxidation": "40 %",
       "ratioNote": "6 g 110 ml:n gaiwaniin",
       "rounds": "6–8 haudutusta",
@@ -4135,7 +4135,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-georgian-amber": {
       "name": "Georgialainen meripihkatee",
-      "oneLine": "Moderni osittain hapetettu tee Länsi-Georgian lehdistä; tunnusmerkkejä ovat meripihkanvärinen juoma ja hunajainen makeus.",
+      "oneLine": "Moderni osittain hapetettu tee Länsi-Georgian lehdistä — tunnusmerkkejä ovat meripihkanvärinen juoma ja hunajainen makeus.",
       "oxidation": "55 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -4151,7 +4151,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-gangkou": {
       "name": "Gang Kou Cha",
-      "oneLine": "Matalalla kasvava oolong Gang koun kylästä Taiwanin eteläkärjestä; tunnusmerkkejä ovat kitkeryyden jälkeen palaava makeus ja paahteinen paahto.",
+      "oneLine": "Matalalla kasvava oolong Gang koun kylästä Taiwanin eteläkärjestä — tunnusmerkkejä ovat kitkeryyden jälkeen palaava makeus ja paahteinen paahto.",
       "oxidation": "50 %",
       "ratioNote": "5 g 110 ml:n gaiwaniin",
       "rounds": "6–8 haudutusta",
@@ -4167,7 +4167,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-guranse": {
       "name": "Guranse Nepalin oolong",
-      "oneLine": "Osittain hapetettu lehtitee Guranse-tilalta Dhankutasta, Nepalista, jossa kukat, muscatmainen hedelmä ja hunajainen makeus ovat kirkkaassa linjassa.",
+      "oneLine": "Osittain hapetettu lehtitee Guranse-tilalta Dhankutasta, Nepalista — jossa kukat, muscatmainen hedelmä ja hunajainen makeus ovat kirkkaassa linjassa.",
       "oxidation": "40 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -4183,7 +4183,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-baiyaqilan": {
       "name": "Bai Ya Qi Lan",
-      "oneLine": "Lajikeoolong Fujianin Pinghestä, nimetty valkeanvihreiden silmujensa ja orkidean tuoksunsa mukaan, kirkas ja makea.",
+      "oneLine": "Lajikeoolong Fujianin Pinghestä — nimetty valkeanvihreiden silmujensa ja orkidean tuoksunsa mukaan, kirkas ja makea.",
       "oxidation": "35 %",
       "ratioNote": "5 g 110 ml:n gaiwaniin",
       "rounds": "6–8 haudutusta",
@@ -4199,7 +4199,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-jianou": {
       "name": "Jian'ou-oolong",
-      "oneLine": "Alueellinen oolong Pohjois-Fujianin Jian'ousta, jossa on paahdetun viljan paahteisuutta, kukkaisia ja hedelmäisiä sävyjä sekä paksu runko.",
+      "oneLine": "Alueellinen oolong Pohjois-Fujianin Jian'ousta — jossa on paahdetun viljan paahteisuutta, kukkaisia ja hedelmäisiä sävyjä sekä paksu runko.",
       "oxidation": "55 %",
       "ratioNote": "7 g 110 ml:n gaiwaniin",
       "rounds": "8–10 haudutusta",
@@ -4215,7 +4215,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-gaba": {
       "name": "GABA-vihreä tee",
-      "oneLine": "Vihreä tee, jonka GABAa nostetaan typen hapettomalla käsittelyllä; ruohoista aromia, lempeää happamuutta ja pyöristynyttä makeutta.",
+      "oneLine": "Vihreä tee, jonka GABAa nostetaan typen hapettomalla käsittelyllä — ruohoista aromia, lempeää happamuutta ja pyöristynyttä makeutta.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4231,7 +4231,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-bancha": {
       "name": "Bancha",
-      "oneLine": "Japanin arkinen vihreä tee suurista myöhään poimituista lehdistä, kevyt ja paahteinen aterian rinnalla.",
+      "oneLine": "Japanin arkinen vihreä tee suurista myöhään poimituista lehdistä — kevyt ja paahteinen aterian rinnalla.",
       "oxidation": "0 %",
       "ratioNote": "4 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4247,7 +4247,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-kukicha": {
       "name": "Kukicha",
-      "oneLine": "Japanilainen vihreä tee, joka valmistetaan varsista eikä lehdistä; vähän supistavuutta ja pehmeää kermaista makeutta.",
+      "oneLine": "Japanilainen vihreä tee, joka valmistetaan varsista eikä lehdistä — vähän supistavuutta ja pehmeää kermaista makeutta.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4263,7 +4263,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-dianlv": {
       "name": "Dian Lv",
-      "oneLine": "Yleisnimi Yunnanin suurlehtisestä materiaalista valmistetulle vihreälle teelle, jossa on paksu runko ja syvä ruohois-kukkainen aromi.",
+      "oneLine": "Yleisnimi Yunnanin suurlehtisestä materiaalista valmistetulle vihreälle teelle — jossa on paksu runko ja syvä ruohois-kukkainen aromi.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4279,7 +4279,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-zijuan-taiwan": {
       "name": "Taiwanin Zi Juan -vihreä tee",
-      "oneLine": "Vihreä tee, jota viljellään Taiwanissa Yunnanissa jalostetusta Zi Juan -lajikkeesta; violetti lehti, kukkainen aromi ja häivähdys hedelmää.",
+      "oneLine": "Vihreä tee, jota viljellään Taiwanissa Yunnanissa jalostetusta Zi Juan -lajikkeesta — violetti lehti, kukkainen aromi ja häivähdys hedelmää.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4359,7 +4359,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-kaga-boucha": {
       "name": "Kaga Boucha",
-      "oneLine": "Ishikawan alueellinen tee, joka valmistetaan paahtamalla varsia lehden sijaan; paahteista aromia ja pehmeää makeutta.",
+      "oneLine": "Ishikawan alueellinen tee, joka valmistetaan paahtamalla varsia lehden sijaan — paahteista aromia ja pehmeää makeutta.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4375,7 +4375,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jingshan": {
       "name": "Jingshan Chan Cha",
-      "oneLine": "Vihreä tee, joka kantaa Hangzhoun lähellä sijaitsevan Jingshan-temppelin Chan-perinnettä; kirkasta ruohoista aromia ja pehmeää makeutta.",
+      "oneLine": "Vihreä tee, joka kantaa Hangzhoun lähellä sijaitsevan Jingshan-temppelin Chan-perinnettä — kirkasta ruohoista aromia ja pehmeää makeutta.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4391,7 +4391,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tianzun-gongya": {
       "name": "Tianzun Gongya",
-      "oneLine": "Nuoren silmun vihreä tee Tianzun Rockilta Tonglusta, Zhejiangista; puhdas korkea aromi ja pehmeä makeus.",
+      "oneLine": "Nuoren silmun vihreä tee Tianzun Rockilta Tonglusta, Zhejiangista — puhdas korkea aromi ja pehmeä makeus.",
       "oxidation": "0 %",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4407,7 +4407,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-kolkhida": {
       "name": "Kolkhidan georgialainen vihreä tee",
-      "oneLine": "Georgialainen vihreä tee Mustanmeren Kolkhetin tasangolta; pehmeää ruohoa ja sitrusmaista kirkkautta.",
+      "oneLine": "Georgialainen vihreä tee Mustanmeren Kolkhetin tasangolta — pehmeää ruohoa ja sitrusmaista kirkkautta.",
       "oxidation": "0 %",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -4423,7 +4423,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-trasen": {
       "name": "Länsijärven lootustee",
-      "oneLine": "Vietnam­ilainen hajustettu tee: vihreä tee, joka on hajustettu Hanoin Länsijärven Bach Diep -lootuksen heteillä ja tuoksuu pehmeästi.",
+      "oneLine": "Vietnam­ilainen hajustettu tee — vihreä tee, joka on hajustettu Hanoin Länsijärven Bach Diep -lootuksen heteillä ja tuoksuu pehmeästi.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4439,7 +4439,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-ankang": {
       "name": "Ankangin seleenirikas vihreä tee",
-      "oneLine": "Vihreä tee Shaanxin Ankangin seleenirikkaalta maaperältä, kirkas tuoksu ja pehmeä makeus.",
+      "oneLine": "Vihreä tee Shaanxin Ankangin seleenirikkaalta maaperältä — kirkas tuoksu ja pehmeä makeus.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4455,7 +4455,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-baojing-huangjin": {
       "name": "Bao Jing Huang Jin Cha",
-      "oneLine": "Vihreä tee Hunanin Baojingin Huangjin-lajikkeesta, alkukevään silmuissa korostuva umami ja makeus.",
+      "oneLine": "Vihreä tee Hunanin Baojingin Huangjin-lajikkeesta — alkukevään silmuissa korostuva umami ja makeus.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4471,7 +4471,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-fenggang": {
       "name": "Fenggangin sinkki-seleenitee",
-      "oneLine": "Vihreä tee Guizhoun Fenggangista, nimetty sinkki-seleenipitoisen maaperänsä mukaan, kirkas ja pehmeä ylänköjen maku.",
+      "oneLine": "Vihreä tee Guizhoun Fenggangista — nimetty sinkki-seleenipitoisen maaperänsä mukaan, kirkas ja pehmeä ylänköjen maku.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4487,7 +4487,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-guzhang-maojian": {
       "name": "Gu Zhang Mao Jian",
-      "oneLine": "Maojian-vihreä tee Hunanin Wuling-vuorten Guzhangista, nukkaiset silmut, kirkas tuoksu ja umami.",
+      "oneLine": "Maojian-vihreä tee Hunanin Wuling-vuorten Guzhangista — nukkaiset silmut, kirkas tuoksu ja umami.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4503,7 +4503,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-guiding-yunwu": {
       "name": "Guiding Yun Wu",
-      "oneLine": "Vihreä tee Guizhoun Guidingin Yunwu Shanista, veroteenä tunnettu alkuperä, kirkas tuoksu ja pehmeä makeus.",
+      "oneLine": "Vihreä tee Guizhoun Guidingin Yunwu Shanista — veroteenä tunnettu alkuperä, kirkas tuoksu ja pehmeä makeus.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4519,7 +4519,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-hainan": {
       "name": "Hainanin vihreä tee",
-      "oneLine": "Vihreä tee trooppisen Hainanin Wuzhishanin ympäristöstä, voimakas isolehtinen ruoho ja tanakka maku.",
+      "oneLine": "Vihreä tee trooppisen Hainanin Wuzhishanin ympäristöstä — voimakas isolehtinen ruoho ja tanakka maku.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4535,7 +4535,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-mengding-shihua": {
       "name": "Meng Ding Shi Hua",
-      "oneLine": "Lit­teä silmuvihreä tee Sichuanin Mengding-vuorelta, hopeinen nukka, kirkas tuoksu ja pehmeä makeus.",
+      "oneLine": "Lit­teä silmuvihreä tee Sichuanin Mengding-vuorelta — hopeinen nukka, kirkas tuoksu ja pehmeä makeus.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -4567,7 +4567,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-yabao": {
       "name": "Ya Bao",
-      "oneLine": "Yunnanin teepuiden kuivatut talvileposilmut, männyn, pihkan ja hunajan vivahteet ja hyvin vähän karvautta.",
+      "oneLine": "Yunnanin teepuiden kuivatut talvileposilmut — männyn, pihkan ja hunajan vivahteet ja hyvin vähän karvautta.",
       "oxidation": "5 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "4–6 haudutusta",
@@ -4583,7 +4583,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-zijuan": {
       "name": "Zi Juan -valkoinen tee",
-      "oneLine": "Valkoinen tee Zi Juanista, Yunnanissa jalostetusta lajikkeesta, jossa on violetit silmut ja lehdet, kukkia ja rypälemäistä hedelmää.",
+      "oneLine": "Valkoinen tee Zi Juanista, Yunnanissa jalostetusta lajikkeesta — jossa on violetit silmut ja lehdet, kukkia ja rypälemäistä hedelmää.",
       "oxidation": "8 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–5 haudutusta",
@@ -4599,7 +4599,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-ceylon-silver-tips": {
       "name": "Ceylon Silver Tips",
-      "oneLine": "Srilankalainen valkoinen tee pelkistä silmuista, kirkas hunaja ja kukkaiset vivahteet ja lähes ei lainkaan karvautta.",
+      "oneLine": "Srilankalainen valkoinen tee pelkistä silmuista — kirkas hunaja ja kukkaiset vivahteet ja lähes ei lainkaan karvautta.",
       "oxidation": "5 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -4615,7 +4615,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-malawi-antlers": {
       "name": "Malawi Satemwa Antlers White",
-      "oneLine": "Valkoinen tee nuorista varsista ja silmuista Malawin Satemwa-tilalta, hunaja, vaniljamainen makeus ja puinen tuoksu.",
+      "oneLine": "Valkoinen tee nuorista varsista ja silmuista Malawin Satemwa-tilalta — hunaja, vaniljamainen makeus ja puinen tuoksu.",
       "oxidation": "8 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–5 haudutusta",
@@ -4631,7 +4631,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-suoi-giang": {
       "name": "Suoi Giang Wild Silver Tips",
-      "oneLine": "Valkoinen tee vanhojen Shan Tuyet -puiden silmuista Vietnamin Suoi Giangin ylängöiltä, luonnonkukkien tuoksu ja hitaasti rakentuva makeus.",
+      "oneLine": "Valkoinen tee vanhojen Shan Tuyet -puiden silmuista Vietnamin Suoi Giangin ylängöiltä — luonnonkukkien tuoksu ja hitaasti rakentuva makeus.",
       "oxidation": "5 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–5 haudutusta",
@@ -4647,7 +4647,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-chenpi": {
       "name": "Chen Pi -valkoinen tee",
-      "oneLine": "Kypsytetyn mandariininkuoren ja valkoisen teen sekoitus, haudutetaan yhdessä niin, että kirkas kuoren tuoksu sulautuu valkoisen teen makeuteen. Kuvassa on pieni puristettu minikakku; sitä valmistetaan myös irtonaisena ilman puristusta, mutta tässä käytettiin tarkoituksella puristetun kakun kuvaa.",
+      "oneLine": "Kypsytetyn mandariininkuoren ja valkoisen teen sekoitus, haudutetaan yhdessä niin, että kirkas kuoren tuoksu sulautuu valkoisen teen makeuteen. Kuvassa on pieni puristettu minikakku — sitä valmistetaan myös irtonaisena ilman puristusta, mutta tässä käytettiin tarkoituksella puristetun kakun kuvaa.",
       "oxidation": "10 %",
       "ratioNote": "4 g / 200 ml",
       "rounds": "3–5 haudutusta",
@@ -4663,7 +4663,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-dongpian": {
       "name": "Dong Pian",
-      "oneLine": "Fujianilainen valkoinen tee talvella poimituista lehdistä, nuudutettu ja kuivattu, antaa karkeasta lehdestä pyöreän, syvän makeuden.",
+      "oneLine": "Fujianilainen valkoinen tee talvella poimituista lehdistä — nuudutettu ja kuivattu, antaa karkeasta lehdestä pyöreän, syvän makeuden.",
       "oxidation": "10 %",
       "ratioNote": "4 g / 200 ml",
       "rounds": "3–5 haudutusta",
@@ -4679,7 +4679,7 @@ window.TEAFaiDataFi = (function () {
     },
     "yellow-hadong": {
       "name": "Hadong Hwangcha",
-      "oneLine": "Korealainen hapetettu keltainen tee Jirisanin alapuolisesta Hadongista, paahdettu vilja, pyöreä makeus ja vähäinen karvaus.",
+      "oneLine": "Korealainen hapetettu keltainen tee Jirisanin alapuolisesta Hadongista — paahdettu vilja, pyöreä makeus ja vähäinen karvaus.",
       "oxidation": "15 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -4695,7 +4695,7 @@ window.TEAFaiDataFi = (function () {
     },
     "yellow-mogan-huangya": {
       "name": "Mo Gan Huang Ya",
-      "oneLine": "Keltainen tee silmuista Zhejiangin Mogan-vuoren ympäristöstä, keltaistettu kultaiseksi juomaksi, kastanjan ja maissin makeus ja hiljaiset kukat.",
+      "oneLine": "Keltainen tee silmuista Zhejiangin Mogan-vuoren ympäristöstä — keltaistettu kultaiseksi juomaksi, kastanjan ja maissin makeus ja hiljaiset kukat.",
       "oxidation": "10 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -4711,7 +4711,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-zijuan": {
       "name": "Zi Juan -musta tee",
-      "oneLine": "Musta tee Yunnanin Zijuan-lajikkeen violetista lehdestä, rypäleen kuori, kukat ja lempeästi kirpeä makeus.",
+      "oneLine": "Musta tee Yunnanin Zijuan-lajikkeen violetista lehdestä — rypäleen kuori, kukat ja lempeästi kirpeä makeus.",
       "oxidation": "90 %",
       "ratioNote": "5 g / 100 ml",
       "rounds": "5–7 haudutusta",
@@ -4839,7 +4839,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-nuomixiang": {
       "name": "Nuo Mi Xiang Pu'er",
-      "oneLine": "Yunnanin kypsä pu'er, johon on lisätty nuo mi xiang -lehden tuoksua; tahmean riisin tuoksu kypsän teen pehmeän makeuden päällä.",
+      "oneLine": "Yunnanin kypsä pu'er, johon on lisätty nuo mi xiang -lehden tuoksua — tahmean riisin tuoksu kypsän teen pehmeän makeuden päällä.",
       "oxidation": "Jälkifermentoitu · kypsä",
       "ratioNote": "7 g / 100 ml, yksi huuhtelu",
       "rounds": "6–8 haudutusta",
@@ -4855,7 +4855,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-laochatou": {
       "name": "Lao Cha Tou",
-      "oneLine": "Luonnollisesti paakkuuntuneet möykyt kypsän pu'erin kasakäymisestä, avautuvat hitaasti syvän, kestävän makeuden kanssa.",
+      "oneLine": "Luonnollisesti paakkuuntuneet möykyt kypsän pu'erin kasakäymisestä — avautuvat hitaasti syvän, kestävän makeuden kanssa.",
       "oxidation": "Jälkifermentoitu · kypsä",
       "ratioNote": "7 g / 100 ml, yksi huuhtelu",
       "rounds": "8–10 haudutusta",
@@ -4871,7 +4871,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-huangpian": {
       "name": "Huang Pian",
-      "oneLine": "Suuret kypsät lehdet pu'erin lajittelusta, vähäinen karvaus ja täyteläinen, kestävä makeus.",
+      "oneLine": "Suuret kypsät lehdet pu'erin lajittelusta — vähäinen karvaus ja täyteläinen, kestävä makeus.",
       "oxidation": "Jälkifermentoitu · raaka",
       "ratioNote": "7 g / 100 ml, yksi huuhtelu",
       "rounds": "8–10 haudutusta",
@@ -4887,7 +4887,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-xiaoqinggan": {
       "name": "Xiao Qing Gan",
-      "oneLine": "Yunnanin kypsytetty pu'er, joka on täytetty pieneen vihreään Xinhuin mandariiniin ja kuivattu; kirkas kuoren tuoksu kypsän teen makeuden päällä.",
+      "oneLine": "Yunnanin kypsytetty pu'er, joka on täytetty pieneen vihreään Xinhuin mandariiniin ja kuivattu — kirkas kuoren tuoksu kypsän teen makeuden päällä.",
       "oxidation": "Jälkifermentoitu · kypsytetty",
       "ratioNote": "Yksi kappale (noin 7 g) 200 ml:aan, yksi huuhtelu",
       "rounds": "6–8 haudutusta",
@@ -4903,7 +4903,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-goishicha": {
       "name": "Goishicha",
-      "oneLine": "Jälkifermentoitu tee Otoyosta, Kochista, valmistettu ensin home- ja sitten maitohappofermentoinnilla, lempeän hapokas ja pehmeä.",
+      "oneLine": "Jälkifermentoitu tee Otoyosta, Kochista — valmistettu ensin home- ja sitten maitohappofermentoinnilla, lempeän hapokas ja pehmeä.",
       "oxidation": "Jälkifermentoitu",
       "ratioNote": "5 g 300 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4919,7 +4919,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-liuan": {
       "name": "Liu An Hei Cha",
-      "oneLine": "Anhuin tumma tee, jota kypsytetään bambukoreissa, syvä ja pehmeä, ja jonka kauppanimi vaatii huolellista alkuperän tarkistusta.",
+      "oneLine": "Anhuin tumma tee, jota kypsytetään bambukoreissa — syvä ja pehmeä, ja jonka kauppanimi vaatii huolellista alkuperän tarkistusta.",
       "oxidation": "Jälkifermentoitu",
       "ratioNote": "5 g 150 ml:aan",
       "rounds": "6 tai useampi haudutus",
@@ -4935,7 +4935,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-ancha": {
       "name": "An Cha",
-      "oneLine": "Tumma tee Qimenin Luxin alueelta, kypsytetty bambusaralla vuoratuissa koreissa, betelpähkinää muistuttavalla aromilla ja pehmeällä makeudella.",
+      "oneLine": "Tumma tee Qimenin Luxin alueelta, kypsytetty bambusaralla vuoratuissa koreissa — betelpähkinää muistuttavalla aromilla ja pehmeällä makeudella.",
       "oxidation": "Jälkifermentoitu",
       "ratioNote": "5 g 150 ml:aan",
       "rounds": "6 tai useampi haudutus",
@@ -4951,7 +4951,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-deang-suancha": {
       "name": "De'ang Suan Cha",
-      "oneLine": "Yunnanin de'ang-kansan maitohappofermentoitu tee, fermentoitu bambuputkiin haudattuna, sekä juotavaksi haudutettuna että ruokana syötynä.",
+      "oneLine": "Yunnanin de'ang-kansan maitohappofermentoitu tee — fermentoitu bambuputkiin haudattuna, sekä juotavaksi haudutettuna että ruokana syötynä.",
       "oxidation": "Jälkifermentoitu",
       "ratioNote": "5 g 300 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -4967,7 +4967,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-heizhuan": {
       "name": "Hei Zhuan",
-      "oneLine": "Anhuan tumma tee Hunanista puristettuna tiileksi, mäntysavu, taatelia muistuttava makeus ja raskas runko.",
+      "oneLine": "Anhuan tumma tee Hunanista puristettuna tiileksi — mäntysavu, taatelia muistuttava makeus ja raskas runko.",
       "oxidation": "Jälkifermentoitu",
       "ratioNote": "5 g 150 ml:aan",
       "rounds": "6 tai useampi haudutus",
@@ -4983,7 +4983,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-qujiang-baopian": {
       "name": "Qu Jiang Bao Pian",
-      "oneLine": "Ohutlevyinen tumma tee Qujiangista Hunanista, nimetty Tang- ja Viiden dynastian aikaisissa asiakirjoissa, kevyellä mäntysavulla ja pehmeällä makeudella.",
+      "oneLine": "Ohutlevyinen tumma tee Qujiangista Hunanista — nimetty Tang- ja Viiden dynastian aikaisissa asiakirjoissa, kevyellä mäntysavulla ja pehmeällä makeudella.",
       "oxidation": "Jälkifermentoitu",
       "ratioNote": "5 g 150 ml:aan",
       "rounds": "6 tai useampi haudutus",
@@ -4999,7 +4999,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-buckwheat": {
       "name": "Tattaritee",
-      "oneLine": "Paahdettujen tattarisiementen hauduke, jota leimaavat suolainen viljan aromi ja makeus kevyen kitkeryyden takana.",
+      "oneLine": "Paahdettujen tattarisiementen hauduke — jota leimaavat suolainen viljan aromi ja makeus kevyen kitkeryyden takana.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "5 g 300 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5015,7 +5015,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-laoyingcha": {
       "name": "Lao Ying Cha",
-      "oneLine": "Lounais-Kiinan korviketee Litsea-lehdistä, jota leimaavat viileä aromi ja pitkä makeus.",
+      "oneLine": "Lounais-Kiinan korviketee Litsea-lehdistä — jota leimaavat viileä aromi ja pitkä makeus.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "3 g 300 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5047,7 +5047,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-baisha": {
       "name": "Baisha-vihreä tee",
-      "oneLine": "Vihreä tee, jota kasvatetaan Hainanin trooppisessa auringossa, voimakkaalla maulla ja kirkkaalla palaavalla makeudella.",
+      "oneLine": "Vihreä tee, jota kasvatetaan Hainanin trooppisessa auringossa — voimakkaalla maulla ja kirkkaalla palaavalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5063,7 +5063,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-bashan-queshe": {
       "name": "Bashan Queshe",
-      "oneLine": "Sichuanin kuuluisa tee pienistä, litteistä nuorista silmuista, jotka ovat varpusen kielen muotoisia.",
+      "oneLine": "Sichuanin kuuluisa tee pienistä — litteistä nuorista silmuista, jotka ovat varpusen kielen muotoisia.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5079,7 +5079,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-banan-yinzhen": {
       "name": "Banan Yinzhen",
-      "oneLine": "Chongqingin vihreä tee Bananista, valmistettu hopeanukkaisina neulamaisina versoina.",
+      "oneLine": "Chongqingin vihreä tee Bananista — valmistettu hopeanukkaisina neulamaisina versoina.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5095,7 +5095,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-baohong": {
       "name": "Baohong-tee",
-      "oneLine": "Pieni- tai keskilehtinen vihreä tee Baohong-vuorelta, Yiliangista, Yunnanista, Ming-Qing-ajan verokirjauksella.",
+      "oneLine": "Pieni- tai keskilehtinen vihreä tee Baohong-vuorelta — Yiliangista, Yunnanista, Ming-Qing-ajan verokirjauksella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5111,7 +5111,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-changshan-yinhao": {
       "name": "Changshan Yinhao",
-      "oneLine": "Zhejiangin vihreä tee Changshanista, silmiinpistävällä hopeanukalla ja kirkkaalla, tuoreella maulla.",
+      "oneLine": "Zhejiangin vihreä tee Changshanista — silmiinpistävällä hopeanukalla ja kirkkaalla, tuoreella maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5127,7 +5127,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-cangshan-xuelv": {
       "name": "Cangshan Xuelv",
-      "oneLine": "Isolehtinen hongqing-vihreä tee Cangshanin juurelta Dalista, lumimaisella nukalla ja rikkaalla aromilla.",
+      "oneLine": "Isolehtinen hongqing-vihreä tee Cangshanin juurelta Dalista — lumimaisella nukalla ja rikkaalla aromilla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5143,7 +5143,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-caihua-maojian": {
       "name": "Caihua Maojian",
-      "oneLine": "Maojian-tyylinen vihreä tee Caihuasta Wufengista, Hubeista, kirkkaalla aromilla ja palaavalla makeudella.",
+      "oneLine": "Maojian-tyylinen vihreä tee Caihuasta Wufengista — Hubeista, kirkkaalla aromilla ja palaavalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5159,7 +5159,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-duobei": {
       "name": "Duobei-tee",
-      "oneLine": "Guizhoun ylänköjen vihreä tee: syvä ruohoinen aromi, kirkas supistavuus, sitten palaava makeus.",
+      "oneLine": "Guizhoun ylänköjen vihreä tee — syvä ruohoinen aromi, kirkas supistavuus, sitten palaava makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5175,7 +5175,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-dali-gantong": {
       "name": "Dalin Gantong-tee",
-      "oneLine": "Vihreä tee Gantong-temppelin ympäriltä Dalista, Yunnanista, kukkaissävyillä ja pitkällä jälkimaulla.",
+      "oneLine": "Vihreä tee Gantong-temppelin ympäriltä Dalista — Yunnanista, kukkaissävyillä ja pitkällä jälkimaulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5191,7 +5191,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-dingjun-mingmei": {
       "name": "Dingjun Mingmei",
-      "oneLine": "Hanzhongin, Shaanxin vihreä tee kulmakarvan muotoon kaartuvalla lehdellä ja kastanja-aromilla.",
+      "oneLine": "Hanzhongin — Shaanxin vihreä tee kulmakarvan muotoon kaartuvalla lehdellä ja kastanja-aromilla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5207,7 +5207,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-dinggudafang": {
       "name": "Dinggu Dafang",
-      "oneLine": "Anhuin Dafang-perheen korkein laatu, puristettu litteäksi ja paistettu pannulla.",
+      "oneLine": "Anhuin Dafang-perheen korkein laatu — puristettu litteäksi ja paistettu pannulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5223,7 +5223,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-fulaiqing": {
       "name": "Fulaiqing",
-      "oneLine": "Pohjois-Shandongin vihreä tee: paksu lehti, paahteinen aromi ja kestävyys.",
+      "oneLine": "Pohjois-Shandongin vihreä tee — paksu lehti, paahteinen aromi ja kestävyys.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5239,7 +5239,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-fuyao-xianzhi": {
       "name": "Fuyao Xianzhi",
-      "oneLine": "Vihreä tee Yaolin vuorilta Fuliangista, Jiangxista, kirkkaalla kukkaisaromilla, pehmeällä makeudella ja puhtaalla jälkimaulla.",
+      "oneLine": "Vihreä tee Yaolin vuorilta Fuliangista, Jiangxista — kirkkaalla kukkaisaromilla, pehmeällä makeudella ja puhtaalla jälkimaulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5255,7 +5255,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-guiding-xueya": {
       "name": "Guiding Xueya",
-      "oneLine": "Vihreä tee nukkaisista nuorista silmuista Yunwu-vuorelta, Guidingista, Guizhoussa, kirkkaalla makeudella ja sileällä rakenteella.",
+      "oneLine": "Vihreä tee nukkaisista nuorista silmuista Yunwu-vuorelta — Guidingista, Guizhoussa, kirkkaalla makeudella ja sileällä rakenteella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5271,7 +5271,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-guzhu-zisun": {
       "name": "Guzhu Zisun",
-      "oneLine": "Vihreä tee Guzhu-vuorelta, Changxingista, Zhejiangista, purppuraisilla nuorilla versoilla, kirkkaalla orkideaa muistuttavalla aromilla ja pitkällä makealla jälkimaulla.",
+      "oneLine": "Vihreä tee Guzhu-vuorelta, Changxingista, Zhejiangista — purppuraisilla nuorilla versoilla, kirkkaalla orkideaa muistuttavalla aromilla ja pitkällä makealla jälkimaulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5287,7 +5287,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-gaoqiao-yinfeng": {
       "name": "Gaoqiaon hopeahuippu",
-      "oneLine": "Hunanin vihreä tee Gaoqiaosta, neulamaisilla versoilla seisovassa hopeanukassa, kirkkaalla korkealla aromilla ja pehmeällä makeudella.",
+      "oneLine": "Hunanin vihreä tee Gaoqiaosta, neulamaisilla versoilla seisovassa hopeanukassa — kirkkaalla korkealla aromilla ja pehmeällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5303,7 +5303,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-gelao-yucui": {
       "name": "Gelao Yucui",
-      "oneLine": "Litteä vihreä tee Guizhoun Daozhenin Gelao-vuoristoalueelta, jadenvärisellä lehdellä, vuoristoruohoisuudella ja pehmeällä makeudella.",
+      "oneLine": "Litteä vihreä tee Guizhoun Daozhenin Gelao-vuoristoalueelta — jadenvärisellä lehdellä, vuoristoruohoisuudella ja pehmeällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5319,7 +5319,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-huanggangshan-yulv": {
       "name": "Huanggangshan Yulv",
-      "oneLine": "Korkean vuoren vihreä tee Huanggang-vuoren rinteiltä Jiangxista, jadejuomalla ja kirkkaalla, kestävällä vihreällä aromilla.",
+      "oneLine": "Korkean vuoren vihreä tee Huanggang-vuoren rinteiltä Jiangxista — jadejuomalla ja kirkkaalla, kestävällä vihreällä aromilla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5335,7 +5335,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-hongan-laojunmei": {
       "name": "Hong'an Laojunmei",
-      "oneLine": "Vihreä tee Hubein Hong'anin Dabie-juurelta, hoikalla neulamaisella lehdellä, kirkkaalla vihreällä aromilla ja täyteläisellä makeudella.",
+      "oneLine": "Vihreä tee Hubein Hong'anin Dabie-juurelta — hoikalla neulamaisella lehdellä, kirkkaalla vihreällä aromilla ja täyteläisellä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jietan-green": {
       "name": "Jietanin vihreä tee",
-      "oneLine": "Historiallinen kuuluisa tee Hunanin Yuanlingin Jietan-vuorelta, jossa on kastanjamaista pähkinäisyyttä ja pitkä palaava makeus.",
+      "oneLine": "Historiallinen kuuluisa tee Hunanin Yuanlingin Jietan-vuorelta — jossa on kastanjamaista pähkinäisyyttä ja pitkä palaava makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5367,7 +5367,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jiangshan-lvmudan": {
       "name": "Jiangshanin vihreä pioni",
-      "oneLine": "Vihreä tee Zhejiangi Jiangshanin Xianxia-vuorijonosta, jonka versot avautuvat vedessä kuin pionit ja tuoksuvat kirkkaasti.",
+      "oneLine": "Vihreä tee Zhejiangi Jiangshanin Xianxia-vuorijonosta — jonka versot avautuvat vedessä kuin pionit ja tuoksuvat kirkkaasti.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5383,7 +5383,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jiukeng": {
       "name": "Jiukeng-tee",
-      "oneLine": "Historiallinen kuuluisa tee Zhejiangi Chun'anin Jiukengistä, jossa on siisti vihreä tuoksu, pehmeä makeus ja asema Jiukeng-lajikkeen kotina.",
+      "oneLine": "Historiallinen kuuluisa tee Zhejiangi Chun'anin Jiukengistä — jossa on siisti vihreä tuoksu, pehmeä makeus ja asema Jiukeng-lajikkeen kotina.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5399,7 +5399,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jiuhua-focha": {
       "name": "Jiuhuan buddhalainen tee",
-      "oneLine": "Vihreä tee Anhuin Jiuhua-vuorelta, litteän suoran ja nauhamaisen muotoisena, kukkaisella, kirkkaalla tai kastanjan tuoksulla ja puhtaalla makeudella.",
+      "oneLine": "Vihreä tee Anhuin Jiuhua-vuorelta, litteän suoran ja nauhamaisen muotoisena — kukkaisella, kirkkaalla tai kastanjan tuoksulla ja puhtaalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5415,7 +5415,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jingting-lvxue": {
       "name": "Jingtingin vihreä lumi",
-      "oneLine": "Paahtamalla kuivattu vihreä tee Anhuin Xuanchengin Jingting-vuorelta, saanut nimensä nukkaisista silmuista, jotka leijuvat kupissa kuin lumi.",
+      "oneLine": "Paahtamalla kuivattu vihreä tee Anhuin Xuanchengin Jingting-vuorelta — saanut nimensä nukkaisista silmuista, jotka leijuvat kupissa kuin lumi.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5431,7 +5431,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jingan-baicha": {
       "name": "Jing'anin valkolehtinen vihreä tee",
-      "oneLine": "Valkolehtinen vihreä tee Jiangxin Jing'anista: vaaleiden kevätlehtiensä vuoksi sitä kutsutaan 'valkoiseksi teeksi', mutta se valmistetaan vihreänä teenä.",
+      "oneLine": "Valkolehtinen vihreä tee Jiangxin Jing'anista — vaaleiden kevätlehtiensä vuoksi sitä kutsutaan 'valkoiseksi teeksi', mutta se valmistetaan vihreänä teenä.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5447,7 +5447,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jingxian-lanxiang": {
       "name": "Jingxianin orkideantuoksuinen tee",
-      "oneLine": "Vihreä tee Anhuin Jingin piirikunnasta, saanut nimensä lehden omasta orkideantuoksusta ja muotoiltu kuin kirjontasaksien terät.",
+      "oneLine": "Vihreä tee Anhuin Jingin piirikunnasta — saanut nimensä lehden omasta orkideantuoksusta ja muotoiltu kuin kirjontasaksien terät.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5463,7 +5463,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jinshan-cuiya": {
       "name": "Jinshan Cuiya",
-      "oneLine": "Litteä vihreä tee, joka luotiin Jiangsun Zhenjiangissa 1980-luvulla, litteillä suorilla silmuilla ja kirkkaalla, korkealla tuoksulla.",
+      "oneLine": "Litteä vihreä tee, joka luotiin Jiangsun Zhenjiangissa 1980-luvulla — litteillä suorilla silmuilla ja kirkkaalla, korkealla tuoksulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5479,7 +5479,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jintan-queshe": {
       "name": "Jintanin varpusenkieli",
-      "oneLine": "Litteä pannulla paistettu vihreä tee Jiangsun Jintanista, jonka pienet litteät silmut antavat kirkkaan vihreän tuoksun ja pehmeän makeuden.",
+      "oneLine": "Litteä pannulla paistettu vihreä tee Jiangsun Jintanista — jonka pienet litteät silmut antavat kirkkaan vihreän tuoksun ja pehmeän makeuden.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5495,7 +5495,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-jinggang-cuilv": {
       "name": "Jinggang Cuilv",
-      "oneLine": "Pannulla paistettu vihreä tee Jiangxin Jinggangshanista, koukkumaisesti kaartuvilla nauhoilla, näkyvällä nukalla, kirkkaalla tuoksulla ja makealla, pehmeällä maulla.",
+      "oneLine": "Pannulla paistettu vihreä tee Jiangxin Jinggangshanista — koukkumaisesti kaartuvilla nauhoilla, näkyvällä nukalla, kirkkaalla tuoksulla ja makealla, pehmeällä maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5511,7 +5511,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-kaihua-longding": {
       "name": "Kaihuan Longding",
-      "oneLine": "Neulamainen vihreä tee Zhejiangi Kaihuasta, pystyillä silmuilla, kolmen vihreän värillä ja kirkkaalla, korkealla kukkaistuoksulla.",
+      "oneLine": "Neulamainen vihreä tee Zhejiangi Kaihuasta, pystyillä silmuilla — kolmen vihreän värillä ja kirkkaalla, korkealla kukkaistuoksulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5527,7 +5527,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-kanghe": {
       "name": "Kanghe-tee",
-      "oneLine": "Vihreä tee Guangdongin Heyuanin Kanghesta, kirkkaalla paiston kerrostamalla tuoksulla ja puhtaalla, pehmeällä maulla palaavalla makeudella.",
+      "oneLine": "Vihreä tee Guangdongin Heyuanin Kanghesta — kirkkaalla paiston kerrostamalla tuoksulla ja puhtaalla, pehmeällä maulla palaavalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5543,7 +5543,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-lanxi-maofeng": {
       "name": "Lanxin Maofeng",
-      "oneLine": "Maofeng-tyylinen vihreä tee Zhejiangi Lanxista, orkideamaisella muodolla, makealla orkideantuoksulla ja makean raikkaalla maulla.",
+      "oneLine": "Maofeng-tyylinen vihreä tee Zhejiangi Lanxista — orkideamaisella muodolla, makealla orkideantuoksulla ja makean raikkaalla maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5559,7 +5559,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-leishan-yinqiu": {
       "name": "Leishanin hopeapallotee",
-      "oneLine": "Pallomainen vihreä tee Guizhoun Leishanista; nukan peittämä pallo avautuu hitaasti kirkkaalla tuoksulla ja palaavalla makeudella.",
+      "oneLine": "Pallomainen vihreä tee Guizhoun Leishanista — nukan peittämä pallo avautuu hitaasti kirkkaalla tuoksulla ja palaavalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–4 haudutusta",
@@ -5575,7 +5575,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-liping-queshe": {
       "name": "Lipingin varpusenkieli",
-      "oneLine": "Litteä vihreä tee yksittäisistä silmuista Guizhoun Lipingistä, kirkkaalla ruohoisella raikkaudella, hennolla kukkaisuudella ja kevyellä makeudella.",
+      "oneLine": "Litteä vihreä tee yksittäisistä silmuista Guizhoun Lipingistä — kirkkaalla ruohoisella raikkaudella, hennolla kukkaisuudella ja kevyellä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5591,7 +5591,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-lvyangchun": {
       "name": "Lvyangchun",
-      "oneLine": "Kevään vihreä tee Jiangsun Yangzhoun Yizhengistä, jonka ohuet kaartuvat pajunverson lehdet antavat kirkkaan ja kastanjan tuoksun pehmeällä makeudella.",
+      "oneLine": "Kevään vihreä tee Jiangsun Yangzhoun Yizhengistä — jonka ohuet kaartuvat pajunverson lehdet antavat kirkkaan ja kastanjan tuoksun pehmeällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5607,7 +5607,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-magu": {
       "name": "Magu-tee",
-      "oneLine": "Vihreä tee Jiangxin Nanchengin Magu-vuoren ympäristöstä, tiiviillä nukkaisilla nauhoilla, raikkaalla puhtaalla tuoksulla ja täyteläisellä pehmeällä maulla.",
+      "oneLine": "Vihreä tee Jiangxin Nanchengin Magu-vuoren ympäristöstä — tiiviillä nukkaisilla nauhoilla, raikkaalla puhtaalla tuoksulla ja täyteläisellä pehmeällä maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–4 haudutusta",
@@ -5623,7 +5623,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-maoshan-changqing": {
       "name": "Maoshan Changqing",
-      "oneLine": "Litteä vihreä tee Jiangsun Jurongin Mao-vuoren juurelta, jonka litteät suorat lehdet antavat kirkkaan ja hennon kukkaistuoksun puhtaalla makeudella.",
+      "oneLine": "Litteä vihreä tee Jiangsun Jurongin Mao-vuoren juurelta — jonka litteät suorat lehdet antavat kirkkaan ja hennon kukkaistuoksun puhtaalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5639,7 +5639,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-meitan-cuiya": {
       "name": "Meitan Cuiya",
-      "oneLine": "Litteä vihreä tee litteistä suorista silmuista Guizhoun Meitanista, kastanjan tuoksulla, runsaalla umamin syvyydellä ja pehmeällä makeudella.",
+      "oneLine": "Litteä vihreä tee litteistä suorista silmuista Guizhoun Meitanista — kastanjan tuoksulla, runsaalla umamin syvyydellä ja pehmeällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5655,7 +5655,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-nanyue-yunwu": {
       "name": "Nanyuen pilvi-sumutee",
-      "oneLine": "Pannulla paistettu vihreä tee Hunanin Heng-vuorelta, kastanjan tuoksulla orkidean kerrostamana, kirkkaalla haudukkeella ja pitkällä palaavalla makeudella.",
+      "oneLine": "Pannulla paistettu vihreä tee Hunanin Heng-vuorelta — kastanjan tuoksulla orkidean kerrostamana, kirkkaalla haudukkeella ja pitkällä palaavalla makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–4 haudutusta",
@@ -5671,7 +5671,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-ningqiang-queshe": {
       "name": "Ningqiangin varpusenkieli",
-      "oneLine": "Varpusenkielen muotoinen pannulla paistettu vihreä tee Shaanxin Ningqiangista, korkealla tuoksulla ja pehmeällä, makealla maulla.",
+      "oneLine": "Varpusenkielen muotoinen pannulla paistettu vihreä tee Shaanxin Ningqiangista — korkealla tuoksulla ja pehmeällä, makealla maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5687,7 +5687,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-pingli-nuwa": {
       "name": "Pinglin Nuwa-tee",
-      "oneLine": "Vihreän teen merkki Shaanxin Pinglistä, Yinfeng-, Yunwu- ja Maojian-linjoissa, korkealla, kestävällä tuoksulla.",
+      "oneLine": "Vihreän teen merkki Shaanxin Pinglistä, Yinfeng- — Yunwu- ja Maojian-linjoissa, korkealla, kestävällä tuoksulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5703,7 +5703,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-pingshui-rizhu": {
       "name": "Pingshuin Rizhu-tee",
-      "oneLine": "Historiallinen kuuluisa tee Zhejiangi Shaoxingin Pingshuista, silmuksi rullattu kastanjan tuoksulla ja pitkällä makeudella.",
+      "oneLine": "Historiallinen kuuluisa tee Zhejiangi Shaoxingin Pingshuista — silmuksi rullattu kastanjan tuoksulla ja pitkällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–4 haudutusta",
@@ -5719,7 +5719,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-pujiang-queshe": {
       "name": "Pujiangin varpusenkieli",
-      "oneLine": "Varpusenkielen muotoinen pannulla paistettu vihreä tee Sichuanin Pujiangista, smaragdinvihreällä värillä, korkealla tuoksulla ja pehmeällä, pirteällä maulla.",
+      "oneLine": "Varpusenkielen muotoinen pannulla paistettu vihreä tee Sichuanin Pujiangista — smaragdinvihreällä värillä, korkealla tuoksulla ja pehmeällä, pirteällä maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5735,7 +5735,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-putuo-focha": {
       "name": "Putuon Buddha-tee",
-      "oneLine": "Vihreä tee Zhejiangi Zhoushanin Putuo-vuorelta, kaartuvalla kierteisellä kulmamuodolla, näkyvällä nukalla ja puhtaalla raikkaalla maulla.",
+      "oneLine": "Vihreä tee Zhejiangi Zhoushanin Putuo-vuorelta — kaartuvalla kierteisellä kulmamuodolla, näkyvällä nukalla ja puhtaalla raikkaalla maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5751,7 +5751,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-qiandao-yuye": {
       "name": "Qiandaon jadilehti",
-      "oneLine": "Litteä vihreä tee Zhejiangi Chun'anin Qiandao-järven ympäristöstä, tanakoilla nukkaisilla silmuilla ja täyteläisellä, pehmeällä umamin maulla.",
+      "oneLine": "Litteä vihreä tee Zhejiangi Chun'anin Qiandao-järven ympäristöstä — tanakoilla nukkaisilla silmuilla ja täyteläisellä, pehmeällä umamin maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5767,7 +5767,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-qingcheng-xueya": {
       "name": "Qingchengin lumisilmu",
-      "oneLine": "Vihreä tee nukkaisista silmuista Sichuanin Qingcheng-vuorelta, kirkkaalla haudukkeella, korkealla tuoksulla ja viipyvällä makeudella.",
+      "oneLine": "Vihreä tee nukkaisista silmuista Sichuanin Qingcheng-vuorelta — kirkkaalla haudukkeella, korkealla tuoksulla ja viipyvällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5783,7 +5783,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-quxiang-simian": {
       "name": "Quxiangin silkkinöyhtötee",
-      "oneLine": "Vihreä tee Hubein Ziguista, tiiviillä tyylikkäillä nukkaisilla nauhoilla, puhtaalla kukkaistuoksulla ja makeudella.",
+      "oneLine": "Vihreä tee Hubein Ziguista — tiiviillä tyylikkäillä nukkaisilla nauhoilla, puhtaalla kukkaistuoksulla ja makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g 200 ml:aan",
       "rounds": "2–3 haudutusta",
@@ -5799,7 +5799,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-ruoyang-longzhen": {
       "name": "Ruoyang Longzhen",
-      "oneLine": "Litteä vuoristovihreä tee Zhejiangi Jinhuan Wuchengistä, bambunlehden muodolla ja tuoksulla sekä täyteläisellä makealla maulla.",
+      "oneLine": "Litteä vuoristovihreä tee Zhejiangi Jinhuan Wuchengistä — bambunlehden muodolla ja tuoksulla sekä täyteläisellä makealla maulla.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5815,7 +5815,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-rizhao": {
       "name": "Rizhaon vihreä tee",
-      "oneLine": "Pohjoinen vihreä tee Shandongin rannikolta; paksut lehdet antavat kastanjan tuoksua ja syvää umamia, jotka kestävät useita haudutuksia.",
+      "oneLine": "Pohjoinen vihreä tee Shandongin rannikolta — paksut lehdet antavat kastanjan tuoksua ja syvää umamia, jotka kestävät useita haudutuksia.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5831,7 +5831,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shuangjinglv": {
       "name": "Shuangjing-vihreä",
-      "oneLine": "Historiallinen Jiangxin tee, joka on kirjattu Song-kauden kirjallisuuteen; kiharat nukkaiset lehdet ja kirkas, hillitty maku.",
+      "oneLine": "Historiallinen Jiangxin tee, joka on kirjattu Song-kauden kirjallisuuteen — kiharat nukkaiset lehdet ja kirkas, hillitty maku.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5847,7 +5847,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shuiman": {
       "name": "Shuimanin vihreä tee",
-      "oneLine": "Suurilehtinen vihreä tee Hainanin Wuzhishanin trooppisilta ylängöiltä; raikas tuoksu, kirkas makeus ja viilentävä jälkimaku.",
+      "oneLine": "Suurilehtinen vihreä tee Hainanin Wuzhishanin trooppisilta ylängöiltä — raikas tuoksu, kirkas makeus ja viilentävä jälkimaku.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5863,7 +5863,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shangrao-baimei": {
       "name": "Shangrao Baimei",
-      "oneLine": "Kulmia muistuttava kuuluisa tee Shangraosta, Jiangxista; nukkaiset kaarevat versot antavat kirkkaan, pehmeän makeuden.",
+      "oneLine": "Kulmia muistuttava kuuluisa tee Shangraosta, Jiangxista — nukkaiset kaarevat versot antavat kirkkaan, pehmeän makeuden.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5879,7 +5879,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shaowu-suitong": {
       "name": "Shaowu Suitong -tee",
-      "oneLine": "Vihreä tee Shaowusta, Fujianista; hienot siistit vihreät lehdet antavat kirkkaan tuoksun ja täyteläisen mutta pehmeän maun.",
+      "oneLine": "Vihreä tee Shaowusta, Fujianista — hienot siistit vihreät lehdet antavat kirkkaan tuoksun ja täyteläisen mutta pehmeän maun.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5895,7 +5895,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shengzhou-huibai": {
       "name": "Shengzhou Huibai",
-      "oneLine": "Pyöreäksi rullattu vihreä tee Shengzhousta, Zhejiangista; huurteinen kiilto ja rikas, pehmeä maku.",
+      "oneLine": "Pyöreäksi rullattu vihreä tee Shengzhousta, Zhejiangista — huurteinen kiilto ja rikas, pehmeä maku.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5911,7 +5911,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shiqian-tai": {
       "name": "Shiqian Tai -tee",
-      "oneLine": "Litteä vihreä tee Shiqianin paikallisesta Tai-lajikkeesta Guizhoussa; nuoren kastanjan tuoksu ja kirkas makeus.",
+      "oneLine": "Litteä vihreä tee Shiqianin paikallisesta Tai-lajikkeesta Guizhoussa — nuoren kastanjan tuoksu ja kirkas makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5927,7 +5927,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-shucheng-xiaolanhua": {
       "name": "Shucheng Xiaolanhua",
-      "oneLine": "Orkideantuoksuinen vihreä tee Shuchengistä, Anhuista, jonka yhdistyneet silmu ja lehdet muistuttavat pientä orkideaa.",
+      "oneLine": "Orkideantuoksuinen vihreä tee Shuchengistä, Anhuista — jonka yhdistyneet silmu ja lehdet muistuttavat pientä orkideaa.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5943,7 +5943,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-songyang-yinhou": {
       "name": "Songyang Yinhou",
-      "oneLine": "Vihreä tee Songyangista, Zhejiangista; koukulliset hopeanukkaiset säikeet ja rikas kastanjan tuoksu.",
+      "oneLine": "Vihreä tee Songyangista, Zhejiangista — koukulliset hopeanukkaiset säikeet ja rikas kastanjan tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5959,7 +5959,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tianmu-qingding": {
       "name": "Tianmu Qingding",
-      "oneLine": "Korkean vuoren vihreä tee Tianmu-vuorelta; suorat säikeet, kirkas tai kukkainen tuoksu ja raikas, pehmeä makeus.",
+      "oneLine": "Korkean vuoren vihreä tee Tianmu-vuorelta — suorat säikeet, kirkas tai kukkainen tuoksu ja raikas, pehmeä makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5975,7 +5975,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tianmuhu-baicha": {
       "name": "Tianmuhun valkolehtinen tee",
-      "oneLine": "Valkolehtinen vihreä tee Liyangista, Jiangsusta; tunnusmerkkeinä umami, kastanjan tuoksu ja hanhenkeltainen liemi.",
+      "oneLine": "Valkolehtinen vihreä tee Liyangista, Jiangsusta — tunnusmerkkeinä umami, kastanjan tuoksu ja hanhenkeltainen liemi.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -5991,7 +5991,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tianzhu-jianhao": {
       "name": "Tianzhu Jianhao",
-      "oneLine": "Miekkasilmuinen vihreä tee Tianzhu-vuorelta, Anhuista; tunnusmerkkeinä valkoinen nukka ja orkidean tuoksu.",
+      "oneLine": "Miekkasilmuinen vihreä tee Tianzhu-vuorelta, Anhuista — tunnusmerkkeinä valkoinen nukka ja orkidean tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6007,7 +6007,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-taishun-sanbeixiang": {
       "name": "Taishun Sanbeixiang",
-      "oneLine": "Pannulla paahdettu vihreä tee Taishunista, Zhejiangista; tunnusmerkkinä puhdas tuoksu, joka kestää useita haudutuksia.",
+      "oneLine": "Pannulla paahdettu vihreä tee Taishunista, Zhejiangista — tunnusmerkkinä puhdas tuoksu, joka kestää useita haudutuksia.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6023,7 +6023,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-taishan-nver": {
       "name": "Taishan Nver",
-      "oneLine": "Pohjoinen vihreä tee Tai-vuoren juurelta, Shandongista; tunnusmerkkeinä kastanjan tuoksu ja täyteläinen maku.",
+      "oneLine": "Pohjoinen vihreä tee Tai-vuoren juurelta, Shandongista — tunnusmerkkeinä kastanjan tuoksu ja täyteläinen maku.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6039,7 +6039,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tongbai-yuye": {
       "name": "Tongbai Yuye",
-      "oneLine": "Litteä vihreä tee Tongbai-vuorelta, Henanista; tunnusmerkkeinä sileä jadilehden muoto ja kastanjan ja orkidean tuoksu.",
+      "oneLine": "Litteä vihreä tee Tongbai-vuorelta, Henanista — tunnusmerkkeinä sileä jadilehden muoto ja kastanjan ja orkidean tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6055,7 +6055,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tongcheng-xiaohua": {
       "name": "Tongcheng Xiaohua",
-      "oneLine": "Paistettu vihreä tee Longmian-vuorelta Tongchengistä, Anhuista; orkidean tuoksu ilman lisättyjä kukkia ja palaava makeus.",
+      "oneLine": "Paistettu vihreä tee Longmian-vuorelta Tongchengistä, Anhuista — orkidean tuoksu ilman lisättyjä kukkia ja palaava makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6071,7 +6071,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-tunlv": {
       "name": "Tun-vihreä tee",
-      "oneLine": "Nimi Huizhoun pannulla paahdetuille vihreille teille, jotka jalostettiin ja lähetettiin Tunxin kautta; tunnusmerkkeinä paksu maku, kastanjan tuoksu ja kestävyys.",
+      "oneLine": "Nimi Huizhoun pannulla paahdetuille vihreille teille, jotka jalostettiin ja lähetettiin Tunxin kautta — tunnusmerkkeinä paksu maku, kastanjan tuoksu ja kestävyys.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wanghai": {
       "name": "Wanghai-vuoren tee",
-      "oneLine": "Nykyaikainen kuuluisa tee Ninghaista, Zhejiangista, jota arvioidaan sen kolmen vihreän ja nuoren kastanjan tuoksun perusteella.",
+      "oneLine": "Nykyaikainen kuuluisa tee Ninghaista, Zhejiangista — jota arvioidaan sen kolmen vihreän ja nuoren kastanjan tuoksun perusteella.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6103,7 +6103,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wenjun": {
       "name": "Wenjunin vihreä tee",
-      "oneLine": "Kihara vihreä tee Qionglaista, Sichuanista; valkoinen nukka, herkkä tuoksu ja pehmeä palaava makeus.",
+      "oneLine": "Kihara vihreä tee Qionglaista, Sichuanista — valkoinen nukka, herkkä tuoksu ja pehmeä palaava makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6119,7 +6119,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wuyuan-xianzhi": {
       "name": "Wuyuan Xianzhi",
-      "oneLine": "Pannulla paahdettu vihreä tee Wuyuanista, Jiangxista; pystyt nauhat, kirkas kastanjan tuoksu ja puhdas makeus.",
+      "oneLine": "Pannulla paahdettu vihreä tee Wuyuanista, Jiangxista — pystyt nauhat, kirkas kastanjan tuoksu ja puhdas makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6135,7 +6135,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wuniuzao": {
       "name": "Wuniu Zao",
-      "oneLine": "Litteä vihreä tee, joka on tehty Yongjian erittäin aikaisesta Wuniu-lajikkeesta Zhejiangissa; Qingmingiä edeltävän poiminnan raikas makeus.",
+      "oneLine": "Litteä vihreä tee, joka on tehty Yongjian erittäin aikaisesta Wuniu-lajikkeesta Zhejiangissa — Qingmingiä edeltävän poiminnan raikas makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6151,7 +6151,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wudang-dao": {
       "name": "Wudang Dao -tee",
-      "oneLine": "Aluebrändin vihreä tee Wudang-vuorten alueelta Shiyanista, Hubeista; korkea tuoksu ja kiinteä vuoren maku.",
+      "oneLine": "Aluebrändin vihreä tee Wudang-vuorten alueelta Shiyanista, Hubeista — korkea tuoksu ja kiinteä vuoren maku.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wufeng-maojian": {
       "name": "Wufeng Maojian",
-      "oneLine": "Maojian-tyylinen vihreä tee Wufengistä, Hubeista, jonka nukkaiset terävät silmut antavat kastanjan tuoksua ja kirkasta makeutta.",
+      "oneLine": "Maojian-tyylinen vihreä tee Wufengistä, Hubeista — jonka nukkaiset terävät silmut antavat kastanjan tuoksua ja kirkasta makeutta.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6183,7 +6183,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wujiatai-gong": {
       "name": "Wujiatain vihreä tee",
-      "oneLine": "Veroteeperinteeseen kuuluva vihreä tee Wujiataista Xuan'enista, Hubeista, jonka siistit säikeet antavat kypsän kastanjan tuoksua ja pitkää makeutta.",
+      "oneLine": "Veroteeperinteeseen kuuluva vihreä tee Wujiataista Xuan'enista — Hubeista, jonka siistit säikeet antavat kypsän kastanjan tuoksua ja pitkää makeutta.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6199,7 +6199,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-wuyang-chunyu": {
       "name": "Wuyang Chunyu",
-      "oneLine": "Neulanmuotoinen vihreä tee, joka luotiin vuonna 1994 Wuyissä, Zhejiangissa; orkidean ja hellän kastanjan vivahteet.",
+      "oneLine": "Neulanmuotoinen vihreä tee, joka luotiin vuonna 1994 Wuyissä, Zhejiangissa — orkidean ja hellän kastanjan vivahteet.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6215,7 +6215,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-xiazhou-bifeng": {
       "name": "Xiazhou Bifeng",
-      "oneLine": "Puoliksi pannulla paahdettu, puoliksi paistettu nauhamainen vihreä tee Yilingistä, Yichangista Hubeissa; smaragdinvihreä lehti ja palaava makeus.",
+      "oneLine": "Puoliksi pannulla paahdettu, puoliksi paistettu nauhamainen vihreä tee Yilingistä, Yichangista Hubeissa — smaragdinvihreä lehti ja palaava makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6231,7 +6231,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-xianrenzhang": {
       "name": "Xianrenzhang",
-      "oneLine": "Höyrytetty vihreä tee Yuquan-vuorelta Dangyangista Hubeissa; kämmenenlitteät lehdet ja kirkas makeus.",
+      "oneLine": "Höyrytetty vihreä tee Yuquan-vuorelta Dangyangista Hubeissa — kämmenenlitteät lehdet ja kirkas makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-xiaokeng": {
       "name": "Xiaokengin vihreä tee",
-      "oneLine": "Kylätason maantieteellisen merkinnän vihreä tee Xiaokengistä Guichista Anhuissa, keskiössä kastanjan tuoksu.",
+      "oneLine": "Kylätason maantieteellisen merkinnän vihreä tee Xiaokengistä Guichista Anhuissa — keskiössä kastanjan tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6263,7 +6263,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-xijian-chunxue": {
       "name": "Xijian Chunxue",
-      "oneLine": "Litteä vihreä tee Shijin kaupungista Chuzhousta Anhuissa; valkoinen nukka ja puhdas kukkainen tuoksu.",
+      "oneLine": "Litteä vihreä tee Shijin kaupungista Chuzhousta Anhuissa — valkoinen nukka ja puhdas kukkainen tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g 150 ml:aan",
       "rounds": "3–4 haudutusta",
@@ -6279,7 +6279,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yuexi-cuilan": {
       "name": "Yuexi Cuilan",
-      "oneLine": "Anhuin Yuexistä peräisin oleva vihreä tee, jolle ovat ominaisia yhteen liittyneet silmu ja lehdet, jotka avautuvat kuin orkidea, sekä selkeä kukkaistuoksu.",
+      "oneLine": "Anhuin Yuexistä peräisin oleva vihreä tee — jolle ovat ominaisia yhteen liittyneet silmu ja lehdet, jotka avautuvat kuin orkidea, sekä selkeä kukkaistuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6295,7 +6295,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yandang-maofeng": {
       "name": "Yandang Maofeng",
-      "oneLine": "Zhejiangin Yandang-vuorelta peräisin oleva Maofeng-tyylinen vihreä tee, jolle ovat ominaisia vulkaanisella kivellä kasvaneiden nukkaisten silmujen selkeä tuoksu ja makeus.",
+      "oneLine": "Zhejiangin Yandang-vuorelta peräisin oleva Maofeng-tyylinen vihreä tee — jolle ovat ominaisia vulkaanisella kivellä kasvaneiden nukkaisten silmujen selkeä tuoksu ja makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6311,7 +6311,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yangxian-xueya": {
       "name": "Yangxian-lumisilmu",
-      "oneLine": "Silmuttee, joka on nimetty Yangxianin, Yixingin vanhan nimen, mukaan; nykyaikana luotu kuuluisa tee, jolle ovat ominaisia hopeinen nukka ja selkeä, tyylikäs tuoksu.",
+      "oneLine": "Silmuttee, joka on nimetty Yangxianin, Yixingin vanhan nimen, mukaan — nykyaikana luotu kuuluisa tee, jolle ovat ominaisia hopeinen nukka ja selkeä, tyylikäs tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yangyan-gouqing": {
       "name": "Yangyan Gouqing",
-      "oneLine": "Zhejiangin Linhain Yangyan-vuorelta peräisin oleva vihreä tee, jolle ovat ominaisia koukkuiset lehdet ja korkea, kestävä nuoren lehden tuoksu.",
+      "oneLine": "Zhejiangin Linhain Yangyan-vuorelta peräisin oleva vihreä tee — jolle ovat ominaisia koukkuiset lehdet ja korkea, kestävä nuoren lehden tuoksu.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6343,7 +6343,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yibin-zao": {
       "name": "Yibinin alkukevään tee",
-      "oneLine": "Sichuanin Yibinistä peräisin oleva alkukevään vihreä tee, jolle ovat ominaisia muita alueita aikaisempi poiminta ja herkkien silmujen raikkaus.",
+      "oneLine": "Sichuanin Yibinistä peräisin oleva alkukevään vihreä tee — jolle ovat ominaisia muita alueita aikaisempi poiminta ja herkkien silmujen raikkaus.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6359,7 +6359,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yashan-ruicaokui": {
       "name": "Yashan Ruicaokui",
-      "oneLine": "Anhuin Langxistä peräisin oleva suora, hieman litistetty vihreä tee, jossa on puhdas raikas tuoksu ja pehmeä palaava makeus.",
+      "oneLine": "Anhuin Langxistä peräisin oleva suora, hieman litistetty vihreä tee — jossa on puhdas raikas tuoksu ja pehmeä palaava makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6375,7 +6375,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yingshan-yunwu": {
       "name": "Yingshanin pilvisumu-tee",
-      "oneLine": "Dabien etelärinteillä sijaitsevasta Yingshanista peräisin oleva vihreä tee, joka valmistetaan luokasta riippuen suorina silmuina tai hoikkina kiharoina.",
+      "oneLine": "Dabien etelärinteillä sijaitsevasta Yingshanista peräisin oleva vihreä tee — joka valmistetaan luokasta riippuen suorina silmuina tai hoikkina kiharoina.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yongchuan-xiuya": {
       "name": "Yongchuan Xiuya",
-      "oneLine": "Chongqingin Yongchuanista peräisin oleva neulanmuotoinen vihreä tee, jossa on suorat hoikat silmut ja selkeä makeus.",
+      "oneLine": "Chongqingin Yongchuanista peräisin oleva neulanmuotoinen vihreä tee — jossa on suorat hoikat silmut ja selkeä makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-yongxi-huoqing": {
       "name": "Yongxi Huoqing",
-      "oneLine": "Anhuin Jingxianin Yongxistä peräisin oleva pellettimäinen vihreä tee, tiiviisti rullattu ja täyteläisen raikastavan makuinen.",
+      "oneLine": "Anhuin Jingxianin Yongxistä peräisin oleva pellettimäinen vihreä tee — tiiviisti rullattu ja täyteläisen raikastavan makuinen.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6423,7 +6423,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-zhengan-baicha": {
       "name": "Zheng'anin valkolehtinen vihreä (Guizhou)",
-      "oneLine": "Guizhoun Zheng'anista peräisin oleva valkolehtinen vihreä tee: sitä kutsutaan baichaksi, mutta se valmistetaan vihreänä teenä, pehmeän makeana.",
+      "oneLine": "Guizhoun Zheng'anista peräisin oleva valkolehtinen vihreä tee — sitä kutsutaan baichaksi, mutta se valmistetaan vihreänä teenä, pehmeän makeana.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6439,7 +6439,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-zhaoping-yinshan": {
       "name": "Zhaopingin hopeakuusitee",
-      "oneLine": "Guangxin Zhaopingista peräisin oleva litteämuotoinen vihreä tee, jossa herkkä vihreys näkyy valkoisen nukan läpi, puhtaalla tuoksulla ja pitkällä makeudella.",
+      "oneLine": "Guangxin Zhaopingista peräisin oleva litteämuotoinen vihreä tee — jossa herkkä vihreys näkyy valkoisen nukan läpi, puhtaalla tuoksulla ja pitkällä makeudella.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6455,7 +6455,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-zhuji-majian": {
       "name": "Zhuji Majian -tee",
-      "oneLine": "1990-luvulla luotu miekanmuotoinen zhejiangilainen vihreä tee, jossa on kastanjantuoksu, raikas makeus ja vedenalaisen metsän vaikutelma lasissa.",
+      "oneLine": "1990-luvulla luotu miekanmuotoinen zhejiangilainen vihreä tee — jossa on kastanjantuoksu, raikas makeus ja vedenalaisen metsän vaikutelma lasissa.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6471,7 +6471,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-zunyi-maofeng": {
       "name": "Zunyi Maofeng",
-      "oneLine": "Guizhoun Meitanissa vuonna 1974 kehitetty maofeng-vihreä tee, jossa on hopeanukka, suorat silmut ja puhdas raikas makeus.",
+      "oneLine": "Guizhoun Meitanissa vuonna 1974 kehitetty maofeng-vihreä tee — jossa on hopeanukka, suorat silmut ja puhdas raikas makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-ziyang-maojian": {
       "name": "Ziyang Maojian",
-      "oneLine": "Shaanxin Ziyangista peräisin oleva maojian-vihreä tee, jota määrittävät seleenipitoiset maaperät, syvä kastanjantuoksu ja tiivistynyt mutta karvaudeton maku.",
+      "oneLine": "Shaanxin Ziyangista peräisin oleva maojian-vihreä tee — jota määrittävät seleenipitoiset maaperät, syvä kastanjantuoksu ja tiivistynyt mutta karvaudeton maku.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6503,7 +6503,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-emei-maofeng": {
       "name": "Emei Maofeng",
-      "oneLine": "Sichuanin Ya'anin Fengmingistä peräisin oleva maofeng-vihreä tee, jossa on hopeasilmut, nuori kastanjantuoksu ja raikas pirteä maku.",
+      "oneLine": "Sichuanin Ya'anin Fengmingistä peräisin oleva maofeng-vihreä tee — jossa on hopeasilmut, nuori kastanjantuoksu ja raikas pirteä maku.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6519,7 +6519,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-emei-xueya": {
       "name": "Emei-lumisilmu",
-      "oneLine": "Emei-vuoren korkeiden vuorten silmuista peräisin oleva lumisilmu-vihreä tee, jolle ovat ominaisia hopeinen nukka ja selkeä makeus.",
+      "oneLine": "Emei-vuoren korkeiden vuorten silmuista peräisin oleva lumisilmu-vihreä tee — jolle ovat ominaisia hopeinen nukka ja selkeä makeus.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6535,7 +6535,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-anhua-songzhen": {
       "name": "Anhuan männynneula",
-      "oneLine": "Vuonna 1959 Anhuassa, tumman teen alueella, luotu neulanmuotoinen vihreä tee, jolle ovat ominaisia suorat lehdet ja täyteläinen, makea maku.",
+      "oneLine": "Vuonna 1959 Anhuassa, tumman teen alueella — luotu neulanmuotoinen vihreä tee, jolle ovat ominaisia suorat lehdet ja täyteläinen, makea maku.",
       "oxidation": "0%",
       "ratioNote": "3 g / 150 ml",
       "rounds": "3–4 haudutusta",
@@ -6551,7 +6551,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-beiyuan-gong": {
       "name": "Beiyuan-oolong",
-      "oneLine": "Fujianin Jian'ousta peräisin oleva maantieteellisen merkinnän oolong, joka perii Song-kauden Beiyuanin veroteen paikannimen, rauhallisella paahdolla ja pyöreällä makeudella.",
+      "oneLine": "Fujianin Jian'ousta peräisin oleva maantieteellisen merkinnän oolong — joka perii Song-kauden Beiyuanin veroteen paikannimen, rauhallisella paahdolla ja pyöreällä makeudella.",
       "oxidation": "55%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-changtai-tianzhuyan": {
       "name": "Changtai Tianzhuyan Cha",
-      "oneLine": "Fujianin Changtaista peräisin oleva maantieteellisen merkinnän oolong, nimetty Tianzhuyan-paikannimen mukaan, valmistettu muodoissa selkeistä kukista paahdettuun syvyyteen.",
+      "oneLine": "Fujianin Changtaista peräisin oleva maantieteellisen merkinnän oolong — nimetty Tianzhuyan-paikannimen mukaan, valmistettu muodoissa selkeistä kukista paahdettuun syvyyteen.",
       "oxidation": "50%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6583,7 +6583,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-cuilan": {
       "name": "Cuilan-oolong",
-      "oneLine": "Taiwanin suuremman Lishan-alueen Cuilanista peräisin oleva Qingxin-korkean vuoren oolong, jossa on selkeä orkideantuoksu ja pyöreä makeus.",
+      "oneLine": "Taiwanin suuremman Lishan-alueen Cuilanista peräisin oleva Qingxin-korkean vuoren oolong — jossa on selkeä orkideantuoksu ja pyöreä makeus.",
       "oxidation": "20%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6599,7 +6599,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-dabu": {
       "name": "Dabu-oolong",
-      "oneLine": "Guangdongin Meizhoun Dabun piirikunnasta peräisin oleva maantieteellisen merkinnän oolong, jossa on kiinteä runko, kypsän hedelmän tuoksu ja viipyvä makeus.",
+      "oneLine": "Guangdongin Meizhoun Dabun piirikunnasta peräisin oleva maantieteellisen merkinnän oolong — jossa on kiinteä runko, kypsän hedelmän tuoksu ja viipyvä makeus.",
       "oxidation": "45%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "5–7 haudutusta",
@@ -6615,7 +6615,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-dancong-bairuixiang": {
       "name": "Bairuixiang Dancong",
-      "oneLine": "Harvinainen Phoenix dancong -tuoksutyyppi, jolle ovat ominaisia makea valkoisten kukkien tuoksu, jota verrataan näsiään, ja selkeä makeus.",
+      "oneLine": "Harvinainen Phoenix dancong -tuoksutyyppi — jolle ovat ominaisia makea valkoisten kukkien tuoksu, jota verrataan näsiään, ja selkeä makeus.",
       "oxidation": "40%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-huizhou-yan": {
       "name": "Huizhou Yan Cha",
-      "oneLine": "Wuyi-lajikkeista Guangdongin Huidongissa valmistettu kallioteetyylinen oolong, jossa on paahtotuoksu ja kiinteä kehys.",
+      "oneLine": "Wuyi-lajikkeista Guangdongin Huidongissa valmistettu kallioteetyylinen oolong — jossa on paahtotuoksu ja kiinteä kehys.",
       "oxidation": "50%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-jinguanyin": {
       "name": "Jin Guanyin",
-      "oneLine": "Fujianilainen lajiketee, joka on risteytetty Tieguanyinista ja Huangdanista, jolle ovat ominaisia kirkkaat kukat ja kultainen juoma.",
+      "oneLine": "Fujianilainen lajiketee, joka on risteytetty Tieguanyinista ja Huangdanista — jolle ovat ominaisia kirkkaat kukat ja kultainen juoma.",
       "oxidation": "30%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6663,7 +6663,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-longzhou": {
       "name": "Longzhou-oolong",
-      "oneLine": "Jin Xuanista Guangxin Longzhoussa valmistettu nykyaikainen alueellinen oolong, jossa on pehmeät kukat ja pyöreä makeus.",
+      "oneLine": "Jin Xuanista Guangxin Longzhoussa valmistettu nykyaikainen alueellinen oolong — jossa on pehmeät kukat ja pyöreä makeus.",
       "oxidation": "40%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "5–7 haudutusta",
@@ -6679,7 +6679,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-nanjing-tulou": {
       "name": "Nanjing Tulou",
-      "oneLine": "Fujianin Nanjingin tulou-maisemasta peräisin oleva julkinen brändioolong, keskittyen tuoksuvaan Dangui-lajikkeeseen.",
+      "oneLine": "Fujianin Nanjingin tulou-maisemasta peräisin oleva julkinen brändioolong — keskittyen tuoksuvaan Dangui-lajikkeeseen.",
       "oxidation": "40%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "5–7 haudutusta",
@@ -6695,7 +6695,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-shiru": {
       "name": "Shiru (Wuyin kallio-oolong)",
-      "oneLine": "Shi Ru, Wuyin nimetty pensas, jossa on pehmeä, pyöreä rakenne ja pitkä palaava makeus paahdetun kehyksen yllä.",
+      "oneLine": "Shi Ru, Wuyin nimetty pensas, jossa on pehmeä — pyöreä rakenne ja pitkä palaava makeus paahdetun kehyksen yllä.",
       "oxidation": "55%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6711,7 +6711,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-shaxian-hongbian": {
       "name": "Shaxian Hongbian Cha",
-      "oneLine": "Fujianin Shaxianista peräisin oleva historiallinen oolong, tunnettu punaisesta lehden reunastaan ja kukkaisesta, hedelmäisestä, hunajaisesta tuoksustaan.",
+      "oneLine": "Fujianin Shaxianista peräisin oleva historiallinen oolong — tunnettu punaisesta lehden reunastaan ja kukkaisesta, hedelmäisestä, hunajaisesta tuoksustaan.",
       "oxidation": "35%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "5–7 haudutusta",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-tengchong": {
       "name": "Tengchong-oolong",
-      "oneLine": "Yunnanin Tengchongin vulkaaniselta ylängöltä peräisin oleva oolong, joka kerrostaa Qingxinin kukat rikkaan makeuden ja rungon ylle.",
+      "oneLine": "Yunnanin Tengchongin vulkaaniselta ylängöltä peräisin oleva oolong — joka kerrostaa Qingxinin kukat rikkaan makeuden ja rungon ylle.",
       "oxidation": "45%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "5–7 haudutusta",
@@ -6743,7 +6743,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-xiyan": {
       "name": "Xiyan-ooolong",
-      "oneLine": "Alueellinen oolong Guangdongin Dabun Fenglangin Xiyan-vuorelta, jossa on kukkaista hunaja-aromia, pehmeää makeutta ja palautuvaa makeutta.",
+      "oneLine": "Alueellinen oolong Guangdongin Dabun Fenglangin Xiyan-vuorelta — jossa on kukkaista hunaja-aromia, pehmeää makeutta ja palautuvaa makeutta.",
       "oxidation": "45%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6759,7 +6759,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-yanping-gong": {
       "name": "Yanping-ooolong",
-      "oneLine": "Oolong Fujianin Nanpingin Yanpingistä, joka kantaa tribuuttiteen nimeä ja jossa on runsasta makeutta ja kestävyyttä useissa haudutuksissa.",
+      "oneLine": "Oolong Fujianin Nanpingin Yanpingistä — joka kantaa tribuuttiteen nimeä ja jossa on runsasta makeutta ja kestävyyttä useissa haudutuksissa.",
       "oxidation": "50%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6775,7 +6775,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-dancong-yulanxiang": {
       "name": "Yulanxiang-dancong",
-      "oneLine": "Fenghuang Dancong -tuoksutyyppi, jossa on selkeä magnoliakukkia muistuttava aromi, hunajaista makeutta ja pitkä jälkimaku.",
+      "oneLine": "Fenghuang Dancong -tuoksutyyppi — jossa on selkeä magnoliakukkia muistuttava aromi, hunajaista makeutta ja pitkä jälkimaku.",
       "oxidation": "35%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6791,7 +6791,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-yongfu-gaoshan": {
       "name": "Yongfu-ooolong",
-      "oneLine": "Selkeä, kukkainen oolong, joka valmistetaan Taiwanin korkean vuoriston tyyliin Fujianin Zhangpingin Yongfun korkeissa puutarhoissa.",
+      "oneLine": "Selkeä, kukkainen oolong — joka valmistetaan Taiwanin korkean vuoriston tyyliin Fujianin Zhangpingin Yongfun korkeissa puutarhoissa.",
       "oxidation": "25%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-zhaoan-baxian": {
       "name": "Zhao'an Baxian",
-      "oneLine": "Minnan-ooolong Zhao'anissa jalostetusta Baxian-lajikkeesta, jossa on korkea, selkeä lajikearomi ja nopeasti palautuva makeus.",
+      "oneLine": "Minnan-ooolong Zhao'anissa jalostetusta Baxian-lajikkeesta — jossa on korkea, selkeä lajikearomi ja nopeasti palautuva makeus.",
       "oxidation": "40%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6823,7 +6823,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-zhengzhai": {
       "name": "Zhengzhai-tee",
-      "oneLine": "Alueellinen oolong Fujianin Xianyousta, joka on kulkenut Zheng-suvun nimen alla ja jossa on kirkas liemi ja lempeästi leviävä aromi.",
+      "oneLine": "Alueellinen oolong Fujianin Xianyousta — joka on kulkenut Zheng-suvun nimen alla ja jossa on kirkas liemi ja lempeästi leviävä aromi.",
       "oxidation": "40%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6839,7 +6839,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-zhangzhou-liuxiang": {
       "name": "Zhangzhou Liuxiang",
-      "oneLine": "Perinteinen Minnan-ooolong, joka viimeistellään sekoittamalla ja jalostamalla Zhangzhoun teetehtaalla, ja jossa kukkaisaromi virtaa pitkään paahdon alla.",
+      "oneLine": "Perinteinen Minnan-ooolong, joka viimeistellään sekoittamalla ja jalostamalla Zhangzhoun teetehtaalla — ja jossa kukkaisaromi virtaa pitkään paahdon alla.",
       "oxidation": "35%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6855,7 +6855,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-zhangzhou-sezhong": {
       "name": "Zhangzhou Sezhong",
-      "oneLine": "Eteläisen Fujianin oolong, joka sekoitetaan useista lajikkeista tasapainon ja tasalaatuisuuden vuoksi, ja jossa kukat ja paahto ovat pyöreän makeuden päällä.",
+      "oneLine": "Eteläisen Fujianin oolong, joka sekoitetaan useista lajikkeista tasapainon ja tasalaatuisuuden vuoksi — ja jossa kukat ja paahto ovat pyöreän makeuden päällä.",
       "oxidation": "45%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6871,7 +6871,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-zhangzhou-yizhichun": {
       "name": "Zhangzhou Yizhichun",
-      "oneLine": "Minnan-ooolong, joka viimeistellään sekoittamalla Zhangzhoun teetehtaalla ja jossa on selkeä kukkaisaromi ja kevätteen raikkaus.",
+      "oneLine": "Minnan-ooolong — joka viimeistellään sekoittamalla Zhangzhoun teetehtaalla ja jossa on selkeä kukkaisaromi ja kevätteen raikkaus.",
       "oxidation": "30%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-aijiao": {
       "name": "Aijiao-ooolong",
-      "oneLine": "Oolong vanhasta, matalakasvuisesta pohjoisen Fujianin lajikkeesta, jossa on kukkais-hedelmäinen aromi ja paksu makeus.",
+      "oneLine": "Oolong vanhasta, matalakasvuisesta pohjoisen Fujianin lajikkeesta — jossa on kukkais-hedelmäinen aromi ja paksu makeus.",
       "oxidation": "40%",
       "ratioNote": "5 g / 110 ml gaiwanissa",
       "rounds": "6–8 haudutusta",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-qiyun": {
       "name": "Qiyun (TTES nro 23)",
-      "oneLine": "Pienilehtinen mustan teen lajike, joka on kasvatettu Taiwanissa Qimen-siemenestä, ja jossa on kukkais-hedelmäinen aromi ja kirkas oranssinpunainen liemi.",
+      "oneLine": "Pienilehtinen mustan teen lajike, joka on kasvatettu Taiwanissa Qimen-siemenestä — ja jossa on kukkais-hedelmäinen aromi ja kirkas oranssinpunainen liemi.",
       "oxidation": "100%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7063,7 +7063,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-xinyang-hong": {
       "name": "Xinyang Hong",
-      "oneLine": "Mustaa teetä Xinyangista, Maojian-vihreän teen kotiseudulta, jossa on kirkas kukkaisaromi ja pehmeä makeus.",
+      "oneLine": "Mustaa teetä Xinyangista, Maojian-vihreän teen kotiseudulta — jossa on kirkas kukkaisaromi ja pehmeä makeus.",
       "oxidation": "100%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7079,7 +7079,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-yinghong-1": {
       "name": "Yinghong nro 1",
-      "oneLine": "Mustan teen lajike assamilaisesta sukulinjasta Guangdongin Yingdestä, kiinteä täyteläinen kuppi kukkaisella nosteella.",
+      "oneLine": "Mustan teen lajike assamilaisesta sukulinjasta Guangdongin Yingdestä — kiinteä täyteläinen kuppi kukkaisella nosteella.",
       "oxidation": "100%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7095,7 +7095,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-yinghong-9": {
       "name": "Yinghong nro 9",
-      "oneLine": "Yingden mustan teen tunnusomainen suurlehtinen lajike, jossa on kultaiset silmut ja hunajainen makeus.",
+      "oneLine": "Yingden mustan teen tunnusomainen suurlehtinen lajike — jossa on kultaiset silmut ja hunajainen makeus.",
       "oxidation": "100%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7111,7 +7111,7 @@ window.TEAFaiDataFi = (function () {
     },
     "white-baijian": {
       "name": "Baijian-valkoinen tee",
-      "oneLine": "Valkoinen tee Yunnanin Jinggu Dabain suurista yksittäisistä silmuista, jossa on terävät valkoisen nukan peittämät kärjet ja kirkas makeus.",
+      "oneLine": "Valkoinen tee Yunnanin Jinggu Dabain suurista yksittäisistä silmuista — jossa on terävät valkoisen nukan peittämät kärjet ja kirkas makeus.",
       "oxidation": "5%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataFi = (function () {
     },
     "yellow-dayeqing": {
       "name": "Dayeqing-keltainen tee",
-      "oneLine": "Guangdongilainen suurlehtinen keltainen tee, joka on kellastettu kultaiseksi liemeksi ja jossa on kypsennetyn viljan paahteisuutta ja pehmeää makeutta.",
+      "oneLine": "Guangdongilainen suurlehtinen keltainen tee — joka on kellastettu kultaiseksi liemeksi ja jossa on kypsennetyn viljan paahteisuutta ja pehmeää makeutta.",
       "oxidation": "15%",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -7223,7 +7223,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-hubei-qingzhuan": {
       "name": "Hubein Qingzhuan-tiilitee",
-      "oneLine": "Hubeista peräisin oleva Qingzhuan-tiilitee, joka on puristettu lao qing cha -teestä; paahteinen tuoksu, raskas runko ja hiljainen makeus.",
+      "oneLine": "Hubeista peräisin oleva Qingzhuan-tiilitee, joka on puristettu lao qing cha -teestä — paahteinen tuoksu, raskas runko ja hiljainen makeus.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 200 ml",
       "rounds": "5–7 haudutusta",
@@ -7255,7 +7255,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-jietan-hei": {
       "name": "Jietan-tumma tee",
-      "oneLine": "Tumma tee, joka on kasakäytetty Jietanin ympäristön lehdistä Yuanlingissä, Hunanissa; keskiössä ikääntynyt tuoksu, puumainen jujuben kaltainen makeus ja paksu runko.",
+      "oneLine": "Tumma tee, joka on kasakäytetty Jietanin ympäristön lehdistä Yuanlingissä, Hunanissa — keskiössä ikääntynyt tuoksu, puumainen jujuben kaltainen makeus ja paksu runko.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 200 ml",
       "rounds": "5–7 haudutusta",
@@ -7271,7 +7271,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-pukeng": {
       "name": "Pukeng-tumma tee",
-      "oneLine": "Tumma tee Pukengin kylän ympäristöstä Shitanin kaupungissa, Qingyuanissa, Guangdongissa, jonka uudelleenhöyrytys ja kasakäyminen antavat selkeän makeuden ja ikääntyneen tuoksun.",
+      "oneLine": "Tumma tee Pukengin kylän ympäristöstä Shitanin kaupungissa, Qingyuanissa — Guangdongissa, jonka uudelleenhöyrytys ja kasakäyminen antavat selkeän makeuden ja ikääntyneen tuoksun.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 200 ml",
       "rounds": "5–7 haudutusta",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-sheqian": {
       "name": "Sheqian-alkukevään tumma tee",
-      "oneLine": "Alkukevään lehti, joka on poimittu ennen kevään she-päivää ja valmistettu tumman teen menetelmällä, säilyttäen nuoren lehden kirkkauden käymisen pehmeyden alla.",
+      "oneLine": "Alkukevään lehti, joka on poimittu ennen kevään she-päivää ja valmistettu tumman teen menetelmällä — säilyttäen nuoren lehden kirkkauden käymisen pehmeyden alla.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 200 ml",
       "rounds": "5–7 haudutusta",
@@ -7303,7 +7303,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-bianzi": {
       "name": "Letitetty pu'er-tee",
-      "oneLine": "Letiksi punottu pu'er-lehti; maku riippuu ei muodosta vaan siitä, onko pohjalehti raaka vai kypsä.",
+      "oneLine": "Letiksi punottu pu'er-lehti — maku riippuu ei muodosta vaan siitä, onko pohjalehti raaka vai kypsä.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 110 ml",
       "rounds": "6–8 haudutusta",
@@ -7319,7 +7319,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-bazi": {
       "name": "Niputettu pu'er-tee",
-      "oneLine": "Nippuihin sidottu pu'er-lehti; maku riippuu ei muodosta vaan siitä, onko pohjalehti raaka vai kypsä.",
+      "oneLine": "Nippuihin sidottu pu'er-lehti — maku riippuu ei muodosta vaan siitä, onko pohjalehti raaka vai kypsä.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 110 ml",
       "rounds": "6–8 haudutusta",
@@ -7335,7 +7335,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-dahonggan": {
       "name": "Dahonggan-sitruspu'er",
-      "oneLine": "Sitruspu'er, joka on pakattu kypsään punaiseen mandariininkuoreen, kerrostaen makean kuoren tuoksun kypsän pu'erin pyöreän makeuden päälle.",
+      "oneLine": "Sitruspu'er, joka on pakattu kypsään punaiseen mandariininkuoreen — kerrostaen makean kuoren tuoksun kypsän pu'erin pyöreän makeuden päälle.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "8 g / 200 ml",
       "rounds": "5–7 haudutusta",
@@ -7351,7 +7351,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-jingua-gong": {
       "name": "Jingua Gong -meloninmuotoinen pu'er",
-      "oneLine": "Melonin muotoon puristettu Yunnanin pu'er, jota valmistetaan sekä raakana että kypsänä versiona, hyvin erilaisella liemellä ja karvaudella.",
+      "oneLine": "Melonin muotoon puristettu Yunnanin pu'er — jota valmistetaan sekä raakana että kypsänä versiona, hyvin erilaisella liemellä ja karvaudella.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "7 g / 100 ml",
       "rounds": "6–8 haudutusta",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-suiyinzi": {
       "name": "Suiyinzi-kypsän pu'erin nuggetit",
-      "oneLine": "Pienet leikatut kokkareet, jotka muodostuvat kypsän pu'erin kasakäymisen aikana, antaen tumman liemen ja jujuben kaltaisen makeuden, joka avautuu hitaasti.",
+      "oneLine": "Pienet leikatut kokkareet, jotka muodostuvat kypsän pu'erin kasakäymisen aikana — antaen tumman liemen ja jujuben kaltaisen makeuden, joka avautuu hitaasti.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "7 g / 100 ml",
       "rounds": "6–8 haudutusta",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataFi = (function () {
     },
     "blend-bailanhua": {
       "name": "Baiyulan Hua Cha",
-      "oneLine": "Tuoksutettu tee, joka kantaa runsaan valkoisen champacan parfyymin vihreään teehen, kermaisen makeilla kukilla selkeän liemen päällä.",
+      "oneLine": "Tuoksutettu tee, joka kantaa runsaan valkoisen champacan parfyymin vihreään teehen — kermaisen makeilla kukilla selkeän liemen päällä.",
       "oxidation": "0% (vihreä tee pohjana)",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3 haudutusta",
@@ -7399,7 +7399,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-lily": {
       "name": "Liljankukkatee",
-      "oneLine": "Kuivattujen liljan terälehtien hauduke, jota leimaa lempeä kukkainen tuoksu ja pehmeä makeus.",
+      "oneLine": "Kuivattujen liljan terälehtien hauduke — jota leimaa lempeä kukkainen tuoksu ja pehmeä makeus.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7415,7 +7415,7 @@ window.TEAFaiDataFi = (function () {
     },
     "blend-daidaihua": {
       "name": "Daidaihua Cha",
-      "oneLine": "Kofeiiniton yrttihauduke kuivatuista karvaan appelsiinin kukista, kirkas ja selkeä, lempeällä karvaudella, joka muuttuu makeaksi.",
+      "oneLine": "Kofeiiniton yrttihauduke kuivatuista karvaan appelsiinin kukista — kirkas ja selkeä, lempeällä karvaudella, joka muuttuu makeaksi.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3 haudutusta",
@@ -7431,7 +7431,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-azalea": {
       "name": "Atsalean kukkatee",
-      "oneLine": "Kuivatusta syötävästä atsaleasta tehty kevään kukkatee, jota leimaa vaaleanpunainen liemi ja lempeä kukkainen tuoksu.",
+      "oneLine": "Kuivatusta syötävästä atsaleasta tehty kevään kukkatee — jota leimaa vaaleanpunainen liemi ja lempeä kukkainen tuoksu.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-senna": {
       "name": "Sennanlehtitee",
-      "oneLine": "Kuivatuista sennan lehdyköistä tehty lääkinnällinen materiaali; älä juo sitä arkijuomana ja tarkista varoitukset ensin.",
+      "oneLine": "Kuivatuista sennan lehdyköistä tehty lääkinnällinen materiaali — älä juo sitä arkijuomana ja tarkista varoitukset ensin.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 250 ml",
       "rounds": "1 haudutus (vain tarvittaessa)",
@@ -7463,7 +7463,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-hongqiaomei": {
       "name": "Hongqiaomei-kukkatee",
-      "oneLine": "Kuivatut pienet vaaleanpunaiset kukkapäät, joista nautitaan värin ja muodon vuoksi; tieteellisen nimen varmistus on epäjohdonmukaista.",
+      "oneLine": "Kuivatut pienet vaaleanpunaiset kukkapäät, joista nautitaan värin ja muodon vuoksi — tieteellisen nimen varmistus on epäjohdonmukaista.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7479,7 +7479,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-jiaogulan": {
       "name": "Jiaogulan-tee",
-      "oneLine": "Kuivatuista jiaogulanin lehdistä ja varsista tehty korviketee, jota leimaa heikon karvauden taakse kiertävä makeus.",
+      "oneLine": "Kuivatuista jiaogulanin lehdistä ja varsista tehty korviketee — jota leimaa heikon karvauden taakse kiertävä makeus.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7495,7 +7495,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-honeysuckle": {
       "name": "Kuusaman kukkatee",
-      "oneLine": "Kuivatut kuusaman silmut, joita leimaa hunajan kaltainen kukkainen tuoksu ja kevyt karvaus.",
+      "oneLine": "Kuivatut kuusaman silmut — joita leimaa hunajan kaltainen kukkainen tuoksu ja kevyt karvaus.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7511,7 +7511,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-calendula": {
       "name": "Kehäkukan kukkatee",
-      "oneLine": "Kuivatuista kehäkukan terälehdistä tehty kukkatee, jota leimaa kultainen liemi ja kevyt karvaus.",
+      "oneLine": "Kuivatuista kehäkukan terälehdistä tehty kukkatee — jota leimaa kultainen liemi ja kevyt karvaus.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-carnation": {
       "name": "Neilikankukkatee",
-      "oneLine": "Kuivatuista syötävistä neilikankukan terälehdistä tehty kukkatee, jota leimaa vaaleanpunainen liemi ja lempeä tuoksu.",
+      "oneLine": "Kuivatuista syötävistä neilikankukan terälehdistä tehty kukkatee — jota leimaa vaaleanpunainen liemi ja lempeä tuoksu.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7543,7 +7543,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-kuding": {
       "name": "Kuding-tee",
-      "oneLine": "Lehtikorvike, jossa on voimakasta karvautta ja makeutta takana, haudutetaan vähän ja lyhyesti.",
+      "oneLine": "Lehtikorvike, jossa on voimakasta karvautta ja makeutta takana — haudutetaan vähän ja lyhyesti.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "2 g / 250 ml",
       "rounds": "3 haudutusta",
@@ -7559,7 +7559,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-lotus-seed-heart": {
       "name": "Lootuksen plumulan tee",
-      "oneLine": "Kuivatuista vihreistä lootuksen plumuloista tehty korviketee, jota leimaa selkeä karvaus ja makeus takana.",
+      "oneLine": "Kuivatuista vihreistä lootuksen plumuloista tehty korviketee — jota leimaa selkeä karvaus ja makeus takana.",
       "oxidation": "Ei sovellu (yrtti)",
       "ratioNote": "1 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7575,7 +7575,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-luobuma": {
       "name": "Luobuma-tee",
-      "oneLine": "Xinjiangin alueen luobuman lehtikorvike, jota leimaa vihreä tuoksu ja tavallinen heikko makeus.",
+      "oneLine": "Xinjiangin alueen luobuman lehtikorvike — jota leimaa vihreä tuoksu ja tavallinen heikko makeus.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "3 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7591,7 +7591,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-peony-flower": {
       "name": "Pioninkukkatee",
-      "oneLine": "Kokonaisesta kuivatusta pionista tehty kukkatee, jota leimaa hunajan kaltainen tuoksu ja selkeä makeus.",
+      "oneLine": "Kokonaisesta kuivatusta pionista tehty kukkatee — jota leimaa hunajan kaltainen tuoksu ja selkeä makeus.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "2 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-lemon-slice": {
       "name": "Kuivattu sitruunatee",
-      "oneLine": "Ohuiden kuivattujen sitruunaviipaleiden hauduke, jota leimaa happamuus ja kuoren tuoksu.",
+      "oneLine": "Ohuiden kuivattujen sitruunaviipaleiden hauduke — jota leimaa happamuus ja kuoren tuoksu.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "5 g (noin 2 viipaletta) / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-apple-blossom": {
       "name": "Omenankukkatee",
-      "oneLine": "Kuivatuista kevään omenan silmuista tehty kukkatee, jota leimaa lempeä tuoksu ja omenan kaltainen makeus.",
+      "oneLine": "Kuivatuista kevään omenan silmuista tehty kukkatee — jota leimaa lempeä tuoksu ja omenan kaltainen makeus.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "2 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7639,7 +7639,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-hawthorn": {
       "name": "Orapihlajatee",
-      "oneLine": "Kuivatun orapihlajan hedelmän keittämisestä tehty korviketee, jota leimaa makeanhapan punainen maku.",
+      "oneLine": "Kuivatun orapihlajan hedelmän keittämisestä tehty korviketee — jota leimaa makeanhapan punainen maku.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "10 g / 500 ml",
       "rounds": "2 haudutusta",
@@ -7655,7 +7655,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-sanbaozha": {
       "name": "Sanbao Zha",
-      "oneLine": "Suolattu oliivi käärittynä Xinhuin chenpiin ja ikäännytettynä, jota leimaa suolaisen hapan sitruksen tuoksu.",
+      "oneLine": "Suolattu oliivi käärittynä Xinhuin chenpiin ja ikäännytettynä — jota leimaa suolaisen hapan sitruksen tuoksu.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "1 kappale (noin 8 g) / 800 ml",
       "rounds": "2 haudutusta",
@@ -7671,7 +7671,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-sanqi-flower": {
       "name": "Sanqi-kukkatee",
-      "oneLine": "Kuivatuista Yunnanin sanqi-nupuista tehty korviketee, jolle on ominaista ginsengin kaltainen tuoksu ja karvauden taakse palaava makeus.",
+      "oneLine": "Kuivatuista Yunnanin sanqi-nupuista tehty korviketee — jolle on ominaista ginsengin kaltainen tuoksu ja karvauden taakse palaava makeus.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "2 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-peach-blossom": {
       "name": "Persikankukkatee",
-      "oneLine": "Kuivatuista vaaleanpunaisista persikankukista tehty kukkatee, jolle on ominaista lempeä kevään tuoksu ja yksinkertainen maku.",
+      "oneLine": "Kuivatuista vaaleanpunaisista persikankukista tehty kukkatee — jolle on ominaista lempeä kevään tuoksu ja yksinkertainen maku.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "2 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7703,7 +7703,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-xinhui-chenpi": {
       "name": "Xinhui Chenpi",
-      "oneLine": "Kuivattua ja pitkään kypsytettyä mandariininkuorta, jolle on ominaista Xinhuin chazhi-gan-kuoren tiivistynyt sitrustuoksu.",
+      "oneLine": "Kuivattua ja pitkään kypsytettyä mandariininkuorta — jolle on ominaista Xinhuin chazhi-gan-kuoren tiivistynyt sitrustuoksu.",
       "oxidation": "Ei sovellu (raaka-aine / yrttihauduke)",
       "ratioNote": "3 g (yksi pala) / 500 ml",
       "rounds": "2 haudutusta",
@@ -7719,7 +7719,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-china-rose": {
       "name": "Kiinanruusutee",
-      "oneLine": "Kiinanruusun (Rosa chinensis), toistuvasti kukkivan ruusun, kuivattuja nuppuja, jotka antavat kirkkaan ruusun tuoksun, lempeän makeuden ja kevyen karvauden.",
+      "oneLine": "Kiinanruusun (Rosa chinensis), toistuvasti kukkivan ruusun — kuivattuja nuppuja, jotka antavat kirkkaan ruusun tuoksun, lempeän makeuden ja kevyen karvauden.",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "3 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7735,7 +7735,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-bamboo-leaf": {
       "name": "Bambunlehtitee",
-      "oneLine": "Kuivattuja nuoria bambunlehtiä, kofeiiniton hauduke, jossa on vihreä, ruohomainen tuoksu ja kirkas, mieto makeus. Se on eri kasvi kuin lääkinnällinen danzhuye (Lophatherum).",
+      "oneLine": "Kuivattuja nuoria bambunlehtiä, kofeiiniton hauduke, jossa on vihreä, ruohomainen tuoksu ja kirkas, mieto makeus — Se on eri kasvi kuin lääkinnällinen danzhuye (Lophatherum).",
       "oxidation": "Ei sovellu (yrttihauduke)",
       "ratioNote": "3 g / 300 ml",
       "rounds": "2–3 haudutusta",
@@ -7751,7 +7751,7 @@ window.TEAFaiDataFi = (function () {
     },
     "blend-zhulanhua": {
       "name": "Zhulan-kukkatee",
-      "oneLine": "Zhulan-kukilla tuoksutettua Shexianin vihreää teetä, hienostuneita pieniä keltaisia kukkia kirkkaan vihreän maun päällä.",
+      "oneLine": "Zhulan-kukilla tuoksutettua Shexianin vihreää teetä — hienostuneita pieniä keltaisia kukkia kirkkaan vihreän maun päällä.",
       "oxidation": "0 % (vihreä teepohja)",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-malawi": {
       "name": "Malawin musta tee",
-      "oneLine": "Mustaa teetä Afrikan vanhimmasta yhtäjaksoisesti toimineesta kaupallisesta teeteollisuudesta, syvä juoma ja pirteä voimakkuus.",
+      "oneLine": "Mustaa teetä Afrikan vanhimmasta yhtäjaksoisesti toimineesta kaupallisesta teeteollisuudesta — syvä juoma ja pirteä voimakkuus.",
       "oxidation": "100 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "1–2 haudutusta",
@@ -7783,7 +7783,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-java": {
       "name": "Jaavan musta tee",
-      "oneLine": "Ortodoksista mustaa teetä Länsi-Jaavan Prianganin ylängöltä, mallasta ja kuivattuja hedelmiä puhtaan pirteyden päällä.",
+      "oneLine": "Ortodoksista mustaa teetä Länsi-Jaavan Prianganin ylängöltä — mallasta ja kuivattuja hedelmiä puhtaan pirteyden päällä.",
       "oxidation": "100 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -7831,7 +7831,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-huangdan": {
       "name": "Huang Dan",
-      "oneLine": "Anxin Luoyanista peräisin oleva oolonglajike; siitä valmistettava edustava tee on Huang Jin Gui.",
+      "oneLine": "Anxin Luoyanista peräisin oleva oolonglajike — siitä valmistettava edustava tee on Huang Jin Gui.",
       "oxidation": "noin 35 %",
       "ratioNote": "7 g 110 ml:n gaiwanissa",
       "rounds": "6 haudutusta",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataFi = (function () {
     },
     "oolong-yingzhi-hongxin": {
       "name": "Yingzhi Hongxin",
-      "oneLine": "Taiwanilainen paikallislajike, Jin Xuanin siitepölyvanhempi ja Cuiyun siemenvanhempi, Taiwanin oolongjalostuksen juurella.",
+      "oneLine": "Taiwanilainen paikallislajike — Jin Xuanin siitepölyvanhempi ja Cuiyun siemenvanhempi, Taiwanin oolongjalostuksen juurella.",
       "oxidation": "noin 25 %",
       "ratioNote": "5 g 150 ml:ssa",
       "rounds": "5 haudutusta",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataFi = (function () {
     },
     "blend-peach-oolong": {
       "name": "Persikkaoolong",
-      "oneLine": "Persikalla tuoksutettua ja kuivatuilla persikanpaloilla sekoitettua taiwanilaista oolongia, kypsän valkoisen persikan makeus leviää kevyiden kukkien päälle.",
+      "oneLine": "Persikalla tuoksutettua ja kuivatuilla persikanpaloilla sekoitettua taiwanilaista oolongia — kypsän valkoisen persikan makeus leviää kevyiden kukkien päälle.",
       "oxidation": "noin 20–40 % (riippuu pohjasta)",
       "ratioNote": "3 g / 200 ml",
       "rounds": "3–4 haudutusta",
@@ -7879,7 +7879,7 @@ window.TEAFaiDataFi = (function () {
     },
     "blend-yuzu-puer": {
       "name": "Yuzu Pu'er",
-      "oneLine": "Yuzunkuorella tuoksutettua kypsää pu'eria, sen karvasmakea kirkas tuoksu kerrostuneena kypsän teen makeuden päälle.",
+      "oneLine": "Yuzunkuorella tuoksutettua kypsää pu'eria — sen karvasmakea kirkas tuoksu kerrostuneena kypsän teen makeuden päälle.",
       "oxidation": "Jälkikäynyt · kypsä",
       "ratioNote": "5 g / 200 ml, yksi huuhtelu",
       "rounds": "6–8 haudutusta",
@@ -7895,7 +7895,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-azores": {
       "name": "Azorien musta tee",
-      "oneLine": "Mustaa teetä São Miguelilta, vulkaaniselta Atlantin saarelta, kirkas juoma ja pehmeä maltaan makeus.",
+      "oneLine": "Mustaa teetä São Miguelilta — vulkaaniselta Atlantin saarelta, kirkas juoma ja pehmeä maltaan makeus.",
       "oxidation": "100 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -7911,7 +7911,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-krasnodar": {
       "name": "Krasnodarin musta tee",
-      "oneLine": "Mustaa teetä Mustanmeren rannikon Sotšin seudulta, syvä juoma, suolainen maltaan tuoksu ja selkeä supistavuus.",
+      "oneLine": "Mustaa teetä Mustanmeren rannikon Sotšin seudulta — syvä juoma, suolainen maltaan tuoksu ja selkeä supistavuus.",
       "oxidation": "100 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-lankaran": {
       "name": "Lankaranin musta tee",
-      "oneLine": "Mustaa teetä Kaspianmeren rannikon Lankaranista, syvä juoma, maltaan makeutta ja tukeva runko.",
+      "oneLine": "Mustaa teetä Kaspianmeren rannikon Lankaranista — syvä juoma, maltaan makeutta ja tukeva runko.",
       "oxidation": "100 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -7943,7 +7943,7 @@ window.TEAFaiDataFi = (function () {
     },
     "black-charleston": {
       "name": "Charlestonin musta tee",
-      "oneLine": "Yhdysvaltojen Wadmalaw Islandilla kasvatettua mustaa teetä, kirkas juoma ja pehmeä maltaan makeus.",
+      "oneLine": "Yhdysvaltojen Wadmalaw Islandilla kasvatettua mustaa teetä — kirkas juoma ja pehmeä maltaan makeus.",
       "oxidation": "100 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -7959,7 +7959,7 @@ window.TEAFaiDataFi = (function () {
     },
     "etc-cascara": {
       "name": "Cascara",
-      "oneLine": "Kuivatusta kahvikirsikan kuoresta ja hedelmälihasta tehty hauduke, kirpeä ja makea kuin rusinat ja hibiskus.",
+      "oneLine": "Kuivatusta kahvikirsikan kuoresta ja hedelmälihasta tehty hauduke — kirpeä ja makea kuin rusinat ja hibiskus.",
       "oxidation": "Ei hapettumista · vähän kofeiinia",
       "ratioNote": "5 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -7975,7 +7975,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-dandelion": {
       "name": "Voikukkatee",
-      "oneLine": "Paahdettua voikukanjuurta tai kuivattua lehteä haudutettuna, suolainen paahdon tuoksu ja karvaus.",
+      "oneLine": "Paahdettua voikukanjuurta tai kuivattua lehteä haudutettuna — suolainen paahdon tuoksu ja karvaus.",
       "oxidation": "Ei hapettumista · kofeiiniton",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -7991,7 +7991,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-mogwa": {
       "name": "Kvittenitee",
-      "oneLine": "Korealainen talvijuoma hunajaan tai sokeriin säilötystä kvittenistä, kuumaan veteen liuotettuna; voimakas tuoksu, makean kirpeä.",
+      "oneLine": "Korealainen talvijuoma hunajaan tai sokeriin säilötystä kvittenistä, kuumaan veteen liuotettuna — voimakas tuoksu, makean kirpeä.",
       "oxidation": "Ei hapettumista · kofeiiniton",
       "ratioNote": "2 rkl siirappia / 200 ml",
       "rounds": "1 annos",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-pine": {
       "name": "Männynneulastee",
-      "oneLine": "Kuivattuja männynversoja haudutettuna, kirkas männyn tuoksu ja yksinkertainen maku.",
+      "oneLine": "Kuivattuja männynversoja haudutettuna — kirkas männyn tuoksu ja yksinkertainen maku.",
       "oxidation": "Ei hapettumista · kofeiiniton",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2 haudutusta",
@@ -8023,7 +8023,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-karigane": {
       "name": "Karigane",
-      "oneLine": "Japanilainen varsitee gyokuron ja hienon senchan varsista, makea ja pehmeän suolainen, vähän karvautta.",
+      "oneLine": "Japanilainen varsitee gyokuron ja hienon senchan varsista — makea ja pehmeän suolainen, vähän karvautta.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -8039,7 +8039,7 @@ window.TEAFaiDataFi = (function () {
     },
     "dark-batabata": {
       "name": "Batabatacha",
-      "oneLine": "Tumma tee Toyaman Asahista, kesälehtien homekäymisellä valmistettu, sitten keitetty ja vaahdoksi vispattu.",
+      "oneLine": "Tumma tee Toyaman Asahista — kesälehtien homekäymisellä valmistettu, sitten keitetty ja vaahdoksi vispattu.",
       "oxidation": "Jälkikäynyt",
       "ratioNote": "5 g / 300 ml",
       "rounds": "2 annosta",
@@ -8055,7 +8055,7 @@ window.TEAFaiDataFi = (function () {
     },
     "green-sayama": {
       "name": "Sayama-tee",
-      "oneLine": "Senchaa Lounais-Saitaman paksuista lehdistä, jolle on ominaista voimakas viimeinen paahto ja voimakas maku.",
+      "oneLine": "Senchaa Lounais-Saitaman paksuista lehdistä — jolle on ominaista voimakas viimeinen paahto ja voimakas maku.",
       "oxidation": "0 %",
       "ratioNote": "3 g / 200 ml",
       "rounds": "2–3 haudutusta",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-geranium": {
       "name": "Tuoksupelargoni",
-      "oneLine": "Tuoksupelargonin lehti haudutettuna, ruusua, sitruunaa ja yrttistä raikkautta; ei aito Geranium.",
+      "oneLine": "Tuoksupelargonin lehti haudutettuna, ruusua, sitruunaa ja yrttistä raikkautta — ei aito Geranium.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g (2–3 lehteä) 200 ml:aan",
       "rounds": "2 haudutusta",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-nurungji": {
       "name": "Nurungji",
-      "oneLine": "Pohjaan palanut kattilariisi keitettynä juomaksi, paahdetun riisin täyteläisyys ja mieto makeus.",
+      "oneLine": "Pohjaan palanut kattilariisi keitettynä juomaksi — paahdetun riisin täyteläisyys ja mieto makeus.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "30 g nurungjia 500 ml:aan",
       "rounds": "2 haudutusta",
@@ -8343,7 +8343,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-angelica": {
       "name": "Väinönputki",
-      "oneLine": "Väinönputken juuren keite, makean pistävä yrttinen aromi; lajierottelu on tarpeen.",
+      "oneLine": "Väinönputken juuren keite, makean pistävä yrttinen aromi — lajierottelu on tarpeen.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "5 g 500 ml:aan",
       "rounds": "2 haudutusta",
@@ -8359,7 +8359,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-camellia": {
       "name": "Kamelia",
-      "oneLine": "Kuivattu kamelian kukka haudutettuna, vaaleanpunainen juoma ja lempeä kukkainen aromi; ei lehtiteetä.",
+      "oneLine": "Kuivattu kamelian kukka haudutettuna, vaaleanpunainen juoma ja lempeä kukkainen aromi — ei lehtiteetä.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g (2–3 kukkaa) 300 ml:aan",
       "rounds": "2 haudutusta",
@@ -8375,7 +8375,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-magnolia": {
       "name": "Magnolia",
-      "oneLine": "Kuivatut magnolian silmut haudutettuina, pistävä viileä kukkainen aromi.",
+      "oneLine": "Kuivatut magnolian silmut haudutettuina — pistävä viileä kukkainen aromi.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g (3–4 silmua) 300 ml:aan",
       "rounds": "2 haudutusta",
@@ -8391,7 +8391,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-cherryblossom": {
       "name": "Kirsikankukka",
-      "oneLine": "Suolalla säilötty kirsikankukka avattuna kuumalla vedellä, vaaleanpunainen kukka ja lempeä suolaisuus.",
+      "oneLine": "Suolalla säilötty kirsikankukka avattuna kuumalla vedellä — vaaleanpunainen kukka ja lempeä suolaisuus.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "3 g säilöttyjä kukkia (2–3 kukkaa) 200 ml:aan",
       "rounds": "2 haudutusta",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-loquat": {
       "name": "Japaninmispeli",
-      "oneLine": "Kuivattu japaninmispelin lehti keitettynä, tavallinen kirkas maku ja lievä kitkeryys taustalla.",
+      "oneLine": "Kuivattu japaninmispelin lehti keitettynä — tavallinen kirkas maku ja lievä kitkeryys taustalla.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "3 g 500 ml:aan",
       "rounds": "2 haudutusta",
@@ -8423,7 +8423,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-cinnamon": {
       "name": "Kaneli",
-      "oneLine": "Kanelin kuori keitettynä, makean pistävä aromi; kassia ja Ceylon-kaneli ovat eri lajeja.",
+      "oneLine": "Kanelin kuori keitettynä, makean pistävä aromi — kassia ja Ceylon-kaneli ovat eri lajeja.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "5 g (yksi tanko) 500 ml:aan",
       "rounds": "2 haudutusta",
@@ -8439,7 +8439,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-tamarind": {
       "name": "Tamarindi",
-      "oneLine": "Tamarindin hedelmäliha liuotettuna veteen, happamuus ensin ja makeus taustalla.",
+      "oneLine": "Tamarindin hedelmäliha liuotettuna veteen — happamuus ensin ja makeus taustalla.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "10 g hedelmälihaa 500 ml:aan",
       "rounds": "2 haudutusta",
@@ -8455,7 +8455,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-marjoram": {
       "name": "Meirami",
-      "oneLine": "Meiramin lehti haudutettuna, makean lämmin yrttinen aromi; eri laji kuin oregano.",
+      "oneLine": "Meiramin lehti haudutettuna, makean lämmin yrttinen aromi — eri laji kuin oregano.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g 200 ml:aan",
       "rounds": "2 haudutusta",
@@ -8471,7 +8471,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-acacia": {
       "name": "Akaasia",
-      "oneLine": "Kuivatut robinian kukat haudutettuina, hunajan kaltainen makea kukkainen aromi; ei aito Acacia.",
+      "oneLine": "Kuivatut robinian kukat haudutettuina, hunajan kaltainen makea kukkainen aromi — ei aito Acacia.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g 300 ml:aan",
       "rounds": "2 haudutusta",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-edelweiss": {
       "name": "Alppitähti",
-      "oneLine": "Viljellyt alppitähden kukat haudutettuina, tavallinen kirkas maku ja kevyet kukkaiset vivahteet.",
+      "oneLine": "Viljellyt alppitähden kukat haudutettuina — tavallinen kirkas maku ja kevyet kukkaiset vivahteet.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g 300 ml:aan",
       "rounds": "2 haudutusta",
@@ -8503,7 +8503,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-osmanthus": {
       "name": "Tuoksuoliivipuu",
-      "oneLine": "Tuoksuoliivipuun kukat yksinään haudutettuina, aprikoosin ja persikan kaltainen makea kukkainen aromi.",
+      "oneLine": "Tuoksuoliivipuun kukat yksinään haudutettuina — aprikoosin ja persikan kaltainen makea kukkainen aromi.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g kukkia (2 tl) 300 ml:aan",
       "rounds": "3 haudutusta",
@@ -8519,7 +8519,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-celosia": {
       "name": "Kukonharja",
-      "oneLine": "Kuivatut kukonharjan kukat haudutettuina, vaaleanpunainen juoma, kirkas tavallinen maku.",
+      "oneLine": "Kuivatut kukonharjan kukat haudutettuina — vaaleanpunainen juoma, kirkas tavallinen maku.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "3 g kukkia 300 ml:aan",
       "rounds": "3 haudutusta",
@@ -8535,7 +8535,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-violet": {
       "name": "Orvokki",
-      "oneLine": "Kuivatut orvokin kukat haudutettuina, violetti juoma, joka muuttuu vaaleanpunaiseksi hapon vaikutuksesta.",
+      "oneLine": "Kuivatut orvokin kukat haudutettuina, violetti juoma — joka muuttuu vaaleanpunaiseksi hapon vaikutuksesta.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g kukkia 300 ml:aan",
       "rounds": "3 haudutusta",
@@ -8551,7 +8551,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-iris": {
       "name": "Iiris",
-      "oneLine": "Iiristä ei yleensä juoda teenä; tämä merkintä on tietosanakirjaa varten.",
+      "oneLine": "Iiristä ei yleensä juoda teenä — tämä merkintä on tietosanakirjaa varten.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g kukkia 300 ml:aan",
       "rounds": "2 haudutusta",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-pansy": {
       "name": "Orvokki (tarhaorvokki)",
-      "oneLine": "Ruokakäyttöön kasvatetut tarhaorvokin kukat haudutettuina, värin kiinnostavuus ja lempeä aromi.",
+      "oneLine": "Ruokakäyttöön kasvatetut tarhaorvokin kukat haudutettuina — värin kiinnostavuus ja lempeä aromi.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g kukkia 300 ml:aan",
       "rounds": "3 haudutusta",
@@ -8583,7 +8583,7 @@ window.TEAFaiDataFi = (function () {
     },
     "herb-freesia": {
       "name": "Freesia",
-      "oneLine": "Freesiaa ei yleensä juoda teenä; tämä merkintä on tietosanakirjaa varten.",
+      "oneLine": "Freesiaa ei yleensä juoda teenä — tämä merkintä on tietosanakirjaa varten.",
       "oxidation": "Ei hapetusta · kofeiiniton",
       "ratioNote": "2 g kukkia 300 ml:aan",
       "rounds": "2 haudutusta",
@@ -8664,7 +8664,7 @@ window.TEAFaiDataFi = (function () {
       "keep": "Kevyesti hapettuneet tyylit tulisi sulkea ja jäähdyttää tai pakastaa avaamisen jälkeen; voimakkaasti paahdettu Wuyin kivitytee ja perinteinen Tieguanyin säilyvät hyvin huoneenlämmössä. Hauduta käytetyt lehdet uudelleen saman päivän aikana.",
       "keywords": "oriental beauty korkeavuoristo alishan shanlinxi lishan wuyi kivi da hong pao tieguanyin kolhiminen paahtaminen kivirimmi",
       "name": "Oolong-tee",
-      "oneLine": "Osittaisen hapettumisen taide: pysähtyminen täsmälleen haluamaasi kohtaan.",
+      "oneLine": "Osittaisen hapettumisen taide — pysähtyminen täsmälleen haluamaasi kohtaan.",
       "oxidation": "15–70%",
       "pairing": "Grillattu liha, juusto ja hedelmät. Oolong-maitotee: 8 g Tieguanyinia 200 ml:ssa 95 °C:ssa 4 minuuttia, sitten 150 ml maitoa. Oolong-highball: 60 ml oolongia, 45 ml viskiä, 90 ml soodaa.",
       "process": "Nuudutus → kolhiminen (neljä–kahdeksan kierrosta tai enemmän) → kuumennus → rullaus → kuivaus → paahtaminen. Lehden reunat hapettuvat kohdista, joissa lehdet kolhiutuvat toisiaan vasten — “vihreä lehti, punainen reuna” — ja se on oolongin sydän.",
@@ -8684,7 +8684,7 @@ window.TEAFaiDataFi = (function () {
       "keep": "Tarkista tuotantopäivä ja ajattele vuoden aikajänteellä. Läpinäkymätön, suljettu rasia poissa valosta, ilmasta ja hajuista sekä mausteista ja kahvista.",
       "keywords": "darjeeling assam uva keemun lapsang souchong golden tips CTC orthodox maitotee sconssi savu",
       "name": "Musta tee",
-      "oneLine": "Täysin hapettunut. Punainen väri ja voima kantaa maitoa tulevat täältä.",
+      "oneLine": "Täysin hapettunut — Punainen väri ja voima kantaa maitoa tulevat täältä.",
       "oxidation": "80–95%",
       "pairing": "Darjeeling sconssien ja hedelmätorttujen kanssa; Assam tuorejuustobagelien, voilla voideltujen paahtoleipien ja suklaakakun kanssa; Keemun tumman suklaan kanssa.",
       "process": "Nuudutus → rullaus → hapettuminen (22–26 °C 90 %:n kosteudessa 2–4 tuntia) → kuivaus (kuuma ilma yli 100 °C 3 %:n kosteuteen). Kaikki on rullauksessa: solujen rikkominen, jotta katekiinit kohtaavat hapen.",
@@ -8705,7 +8705,7 @@ window.TEAFaiDataFi = (function () {
       "keep": "20–25 °C, 60–70 %:n kosteus, paikassa, jossa ilma liikkuu eikä ole vieraita hajuja. Ei koskaan jääkaappiin. Sheng pitää pienestä ilmasta; shou voidaan sulkea.",
       "keywords": "pu-erh sheng shou wo dui theabrowniini menghai yiwu jingmai liubao yixing huuhtelu aterian jälkeen",
       "name": "Tumma tee · Pu-erh",
-      "oneLine": "Aika ei ole tässä säilyvyysaika; se on ainesosa.",
+      "oneLine": "Aika ei ole tässä säilyvyysaika — se on ainesosa.",
       "oxidation": "Jälkikäynyt",
       "pairing": "Hyvä runsaiden aterioiden, kiinalaisen ruoan ja lihan jälkeen. Vältä tyhjää vatsaa; 30 minuuttia syömisen jälkeen on mukava. Lisää vahvaan shouhun maitoa ja kondensoitua maitoa, niin siitä tulee pu-erh-maitoteetä.",
       "process": "Sheng: nuudutus → kuumennus → rullaus → kuivaus → puristus, sitten luonnollinen jälkikäyminen. Shou lisää wo duin: kostutettu lehti 30–40 %:n kosteudessa kasataan metrin korkeaksi ja käydetään 50–65 °C:ssa 40–70 päivää.",
