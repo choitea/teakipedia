@@ -3784,7 +3784,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-maoxie": {
       "name": "Maoxie-oolong (Anxi)",
-      "oneLine": "Ett av Anxis fyra berömda teer: en kultivar med duniga knoppar och tandade bladkanter böjda som krabbklor, därav ”hårig krabba”. Jasminliknande blomma och klar sötma.",
+      "oneLine": "Ett av Anxis fyra berömda teer — en kultivar med duniga knoppar och tandade bladkanter böjda som krabbklor, därav ”hårig krabba”. Jasminliknande blomma och klar sötma.",
       "oxidation": "cirka 20%",
       "ratioNote": "4 g till 150 ml",
       "rounds": "6–7 upphällningar",
@@ -3799,7 +3799,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-xiaofa-tuo": {
     "name": "Xiao Fa Tuo",
-    "oneLine": "En mogen pu-erh-tuo från Xiaguan skapad för export till Frankrike, känd för rund sötma och karamellaktig fermenteringsarom.",
+    "oneLine": "En mogen pu-erh-tuo från Xiaguan skapad för export till Frankrike — känd för rund sötma och karamellaktig fermenteringsarom.",
     "oxidation": "efterfermenterad",
     "ratioNote": "5 g / 150 ml",
     "rounds": "8",
@@ -3815,7 +3815,7 @@ window.TEAFaiDataSv = (function () {
   },
   "dark-menghai": {
     "name": "Menghai",
-    "oneLine": "En storbladig pu-erh från Menghai, Xishuangbanna, Yunnan, känd för styrka och tydlig återvändande sötma.",
+    "oneLine": "En storbladig pu-erh från Menghai, Xishuangbanna — Yunnan, känd för styrka och tydlig återvändande sötma.",
     "oxidation": "efterfermenterad",
     "ratioNote": "5–8 g / 150 ml",
     "rounds": "10",
@@ -3847,7 +3847,7 @@ window.TEAFaiDataSv = (function () {
   },
   "oolong-qingxin-baozhong": {
     "name": "Qingxin Baozhong",
-    "oneLine": "Taiwanesisk baozhong av sorten Qingxin Oolong, lätt oxiderad och rullad i remsor, med klar doft av orkidé och gardenia.",
+    "oneLine": "Taiwanesisk baozhong av sorten Qingxin Oolong — lätt oxiderad och rullad i remsor, med klar doft av orkidé och gardenia.",
     "oxidation": "8–12%",
     "ratioNote": "3 g / 150 ml",
     "rounds": "3–4",
@@ -3863,7 +3863,7 @@ window.TEAFaiDataSv = (function () {
   },
   "white-mudanwang": {
       "name": "Mudan Wang",
-      "oneLine": "Namnet på den finaste graden av White Peony: en stor, fyllig knopp från tidig vår med ett litet blad som just börjar öppna sig.",
+      "oneLine": "Namnet på den finaste graden av White Peony — en stor, fyllig knopp från tidig vår med ett litet blad som just börjar öppna sig.",
       "oxidation": "cirka 5–10%",
       "ratioNote": "4–5 g till 150 ml",
       "rounds": "5–6 upphällningar",
@@ -3879,7 +3879,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-shuixian-bai": {
       "name": "Shuixian Bai",
-      "oneLine": "Ett vitt te med klar orkidelliknande doft, gjort genom att vissna och torka knopparna och de unga bladen av den storbladiga Shuixian-kultivaren, bättre känd som en oolong-kultivar.",
+      "oneLine": "Ett vitt te med klar orkidelliknande doft — gjort genom att vissna och torka knopparna och de unga bladen av den storbladiga Shuixian-kultivaren, bättre känd som en oolong-kultivar.",
       "oxidation": "cirka 5–10%",
       "ratioNote": "4 g till 200 ml",
       "rounds": "5–6 upphällningar",
@@ -3895,7 +3895,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-songxi-jiulong-dabai": {
       "name": "Songxi Jiulong Dabai",
-      "oneLine": "Ett vitt te från Jiulong Dabai-kultivaren i Songxi-distriktet, Fujian, känt för stora fylliga knoppar, tätt silvrigt dun, klar blommig arom och sötma.",
+      "oneLine": "Ett vitt te från Jiulong Dabai-kultivaren i Songxi-distriktet — Fujian, känt för stora fylliga knoppar, tätt silvrigt dun, klar blommig arom och sötma.",
       "oxidation": "cirka 5–10%",
       "ratioNote": "4–5 g till 150 ml",
       "rounds": "4–6 upphällningar",
@@ -3911,7 +3911,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-dawu-huangcha": {
       "name": "Dawu gult te",
-      "oneLine": "Ett nytt gult te från Dawu-distriktet i Hubei, gjort av sommar- och höstblad; tredubbel gulning ger honungsarom och mjuk sötma.",
+      "oneLine": "Ett nytt gult te från Dawu-distriktet i Hubei, gjort av sommar- och höstblad — tredubbel gulning ger honungsarom och mjuk sötma.",
       "oxidation": "cirka 20%",
       "ratioNote": "3–4 g till 150 ml",
       "rounds": "3–4 upphällningar",
@@ -3927,7 +3927,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-mingqian-huangjinya": {
       "name": "Mingqian Huangjinya",
-      "oneLine": "Gyllene knoppar av Huangjinya-kultivaren plockade före Qingming, med klar sötma och umami och mycket lite bitterhet.",
+      "oneLine": "Gyllene knoppar av Huangjinya-kultivaren plockade före Qingming — med klar sötma och umami och mycket lite bitterhet.",
       "oxidation": "cirka 10%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 upphällningar",
@@ -3943,7 +3943,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-zhaoqing": {
       "name": "Zhaoqing gult te",
-      "oneLine": "Ett gult te från Zhaoqings varma, fuktiga fot i Guangdong, gulnat med menhuang till en gyllene dryck med mjuk sötma och värme av kokt spannmål.",
+      "oneLine": "Ett gult te från Zhaoqings varma, fuktiga fot i Guangdong — gulnat med menhuang till en gyllene dryck med mjuk sötma och värme av kokt spannmål.",
       "oxidation": "15%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 upphällningar",
@@ -3959,7 +3959,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-sylhet": {
       "name": "Sylhette CTC",
-      "oneLine": "Svart te från Sylhet i Surmadalen, med maltarom, fyllig kropp och bestämd strävhet som passar till mjölkig, söt doodh cha.",
+      "oneLine": "Svart te från Sylhet i Surmadalen, med maltarom — fyllig kropp och bestämd strävhet som passar till mjölkig, söt doodh cha.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -3975,7 +3975,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-lahijan": {
       "name": "Lahijante",
-      "oneLine": "Iranskt svart te från Lahijan vid Kaspiska havets kust, med mjuk malt, lätt strävhet och en stilla sötma i eftersmaken.",
+      "oneLine": "Iranskt svart te från Lahijan vid Kaspiska havets kust — med mjuk malt, lätt strävhet och en stilla sötma i eftersmaken.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -3991,7 +3991,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-gaba": {
       "name": "GABA-oolong",
-      "oneLine": "En taiwanesisk oolong vars GABA-halt höjs genom anaerob behandling, präglad av mogen fruktsötma och en mjuk, rund känsla vid sväljning.",
+      "oneLine": "En taiwanesisk oolong vars GABA-halt höjs genom anaerob behandling — präglad av mogen fruktsötma och en mjuk, rund känsla vid sväljning.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -4007,7 +4007,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-huangmeigui": {
       "name": "Huang Mei Gui",
-      "oneLine": "Ett modernt förädlat Wuyi-klippte med rosliknande blommor, skapat genom sort, skakning och rostning snarare än genom doftsättning.",
+      "oneLine": "Ett modernt förädlat Wuyi-klippte med rosliknande blommor — skapat genom sort, skakning och rostning snarare än genom doftsättning.",
       "oxidation": "50%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4023,7 +4023,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-jinmudan": {
       "name": "Jin Mu Dan",
-      "oneLine": "En mycket aromatisk sort förädlad från Tie Guan Yin och Huang Dan, tillverkad med Wuyi-klippteets metoder, med pionliknande blommor och rund sötma.",
+      "oneLine": "En mycket aromatisk sort förädlad från Tie Guan Yin och Huang Dan — tillverkad med Wuyi-klippteets metoder, med pionliknande blommor och rund sötma.",
       "oxidation": "50%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4039,7 +4039,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-beidou": {
       "name": "Bei Dou",
-      "oneLine": "Ett Wuyi-klippte känt som en linje från Da Hong Paos moderbuskgrupp, med fokus på fyllig kropp, djup klipprytm och lång rostad eftersmak.",
+      "oneLine": "Ett Wuyi-klippte känt som en linje från Da Hong Paos moderbuskgrupp — med fokus på fyllig kropp, djup klipprytm och lång rostad eftersmak.",
       "oxidation": "55%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4055,7 +4055,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-qidan": {
       "name": "Qi Dan",
-      "oneLine": "Ett Wuyi-klippte som diskuteras som en enskild linje från Da Hong Paos moderbuskgrupp, med fokus på balans mellan blommor, klippmineral och fyllig sötma.",
+      "oneLine": "Ett Wuyi-klippte som diskuteras som en enskild linje från Da Hong Paos moderbuskgrupp — med fokus på balans mellan blommor, klippmineral och fyllig sötma.",
       "oxidation": "55%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4071,7 +4071,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-queshe": {
       "name": "Que She (Wuyi)",
-      "oneLine": "Ett traditionellt namngivet buskte från Wuyi med små spetsiga blad och mycket sen knoppning, en rostad oolong till skillnad från koreanskt jakseol-grönt te.",
+      "oneLine": "Ett traditionellt namngivet buskte från Wuyi med små spetsiga blad och mycket sen knoppning — en rostad oolong till skillnad från koreanskt jakseol-grönt te.",
       "oxidation": "50%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4087,7 +4087,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-ruixiang": {
       "name": "Rui Xiang",
-      "oneLine": "Ett Wuyi-klippte från sort 305, utvald bland Huang Jin Gui-avkomma, med söt blommig-fruktig doft över en mjuk klippton.",
+      "oneLine": "Ett Wuyi-klippte från sort 305, utvald bland Huang Jin Gui-avkomma — med söt blommig-fruktig doft över en mjuk klippton.",
       "oxidation": "50%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4103,7 +4103,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-dancong-jianghua": {
       "name": "Jiang Hua Xiang Dan Cong",
-      "oneLine": "En aromtyp av Phoenix dan cong präglad av klar ingefärsblomsdoft med en svag varm kant.",
+      "oneLine": "En aromtyp av Phoenix dan cong — präglad av klar ingefärsblomsdoft med en svag varm kant.",
       "oxidation": "45%",
       "ratioNote": "6 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4119,7 +4119,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-dancong-xuepian": {
       "name": "Xue Pian Dan Cong",
-      "oneLine": "Säsongsnamnet för Phoenix dan cong tillverkad av vinterblad efter vinterns början, präglad av hög doft och lätt smak.",
+      "oneLine": "Säsongsnamnet för Phoenix dan cong tillverkad av vinterblad efter vinterns början — präglad av hög doft och lätt smak.",
       "oxidation": "40%",
       "ratioNote": "6 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -4135,7 +4135,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-georgian-amber": {
       "name": "Georgiskt bärnstenste",
-      "oneLine": "Ett modernt delvis oxiderat te av västgeorgiska blad, präglat av bärnstensfärgad dryck och honungssötma.",
+      "oneLine": "Ett modernt delvis oxiderat te av västgeorgiska blad — präglat av bärnstensfärgad dryck och honungssötma.",
       "oxidation": "55%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -4151,7 +4151,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-gangkou": {
       "name": "Gang Kou Cha",
-      "oneLine": "En lågt belägen oolong från byn Gangkou vid Taiwans södra spets, präglad av återvändande sötma efter bitterhet och en rostad rostning.",
+      "oneLine": "En lågt belägen oolong från byn Gangkou vid Taiwans södra spets — präglad av återvändande sötma efter bitterhet och en rostad rostning.",
       "oxidation": "50%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -4167,7 +4167,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-guranse": {
       "name": "Guranse Nepal-oolong",
-      "oneLine": "Ett delvis oxiderat bladte från egendomen Guranse i Dhankuta, Nepal, med blommor, muskatliknande frukt och honungssötma i en klar linje.",
+      "oneLine": "Ett delvis oxiderat bladte från egendomen Guranse i Dhankuta — Nepal, med blommor, muskatliknande frukt och honungssötma i en klar linje.",
       "oxidation": "40%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -4183,7 +4183,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-baiyaqilan": {
       "name": "Bai Ya Qi Lan",
-      "oneLine": "En sortoolong från Pinghe i Fujian, uppkallad efter sina vitaktigt gröna knoppar och orkidédoft, klar och söt.",
+      "oneLine": "En sortoolong från Pinghe i Fujian — uppkallad efter sina vitaktigt gröna knoppar och orkidédoft, klar och söt.",
       "oxidation": "35%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -4199,7 +4199,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-jianou": {
       "name": "Jian'ou-oolong",
-      "oneLine": "En regional oolong från Jian'ou i norra Fujian, med rostad spannmålsrostighet, blommiga och fruktiga toner samt en fyllig kropp.",
+      "oneLine": "En regional oolong från Jian'ou i norra Fujian — med rostad spannmålsrostighet, blommiga och fruktiga toner samt en fyllig kropp.",
       "oxidation": "55%",
       "ratioNote": "7 g till 110 ml i en gaiwan",
       "rounds": "8–10 bryggningar",
@@ -4215,7 +4215,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-gaba": {
       "name": "GABA-grönt te",
-      "oneLine": "Grönt te vars GABA höjs genom anaerob kvävebehandling, med gräsig arom, mild syrlighet och rundad sötma.",
+      "oneLine": "Grönt te vars GABA höjs genom anaerob kvävebehandling — med gräsig arom, mild syrlighet och rundad sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4231,7 +4231,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-bancha": {
       "name": "Bancha",
-      "oneLine": "Japans vardagliga gröna te av stora sent plockade blad, lätt och rostat bredvid en måltid.",
+      "oneLine": "Japans vardagliga gröna te av stora sent plockade blad — lätt och rostat bredvid en måltid.",
       "oxidation": "0%",
       "ratioNote": "4 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4247,7 +4247,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-kukicha": {
       "name": "Kukicha",
-      "oneLine": "Japanskt grönt te tillverkat av stjälkar, inte blad, med liten strävhet och en mjuk krämig sötma.",
+      "oneLine": "Japanskt grönt te tillverkat av stjälkar — inte blad, med liten strävhet och en mjuk krämig sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4263,7 +4263,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-dianlv": {
       "name": "Dian Lv",
-      "oneLine": "Det allmänna namnet för grönt te av Yunnans storbladiga material, med fyllig kropp och djup gräsig-blommig arom.",
+      "oneLine": "Det allmänna namnet för grönt te av Yunnans storbladiga material — med fyllig kropp och djup gräsig-blommig arom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4279,7 +4279,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-zijuan-taiwan": {
       "name": "Taiwanesiskt Zi Juan-grönt te",
-      "oneLine": "Grönt te odlat i Taiwan från den Yunnan-förädlade sorten Zi Juan, med lila blad, blomdoft och en antydan av frukt.",
+      "oneLine": "Grönt te odlat i Taiwan från den Yunnan-förädlade sorten Zi Juan — med lila blad, blomdoft och en antydan av frukt.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4359,7 +4359,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-kaga-boucha": {
       "name": "Kaga boucha",
-      "oneLine": "Ett regionalt te från Ishikawa tillverkat genom rostning av stjälkar snarare än blad, med rostad arom och mjuk sötma.",
+      "oneLine": "Ett regionalt te från Ishikawa tillverkat genom rostning av stjälkar snarare än blad — med rostad arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4375,7 +4375,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jingshan": {
       "name": "Jingshan Chan Cha",
-      "oneLine": "Grönt te som bär Chan-traditionen från Jingshan-templet nära Hangzhou, med klar gräsig arom och mjuk sötma.",
+      "oneLine": "Grönt te som bär Chan-traditionen från Jingshan-templet nära Hangzhou — med klar gräsig arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4391,7 +4391,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tianzun-gongya": {
       "name": "Tianzun Gongya",
-      "oneLine": "Grönt te av unga knoppar från Tianzun Rock i Tonglu, Zhejiang, med en ren hög arom och mjuk sötma.",
+      "oneLine": "Grönt te av unga knoppar från Tianzun Rock i Tonglu — Zhejiang, med en ren hög arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -4407,7 +4407,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-kolkhida": {
       "name": "Kolkhida georgiskt grönt te",
-      "oneLine": "Georgiskt grönt te från Kolkheti-slätten vid Svarta havet, med mjukt gräs och citrusliknande ljushet.",
+      "oneLine": "Georgiskt grönt te från Kolkheti-slätten vid Svarta havet — med mjukt gräs och citrusliknande ljushet.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4423,7 +4423,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-trasen": {
       "name": "Lotuste från Västra sjön",
-      "oneLine": "Ett vietnamesiskt doftte: grönt te som doftsatts med ståndarna från Bach Diep-lotus vid Västra sjön i Hanoi, med mjuk doft.",
+      "oneLine": "Ett vietnamesiskt doftte — grönt te som doftsatts med ståndarna från Bach Diep-lotus vid Västra sjön i Hanoi, med mjuk doft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4439,7 +4439,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-ankang": {
       "name": "Ankang selenrikt grönt te",
-      "oneLine": "Grönt te från de selenrika jordarna i Ankang i Shaanxi, med klar arom och mjuk sötma.",
+      "oneLine": "Grönt te från de selenrika jordarna i Ankang i Shaanxi — med klar arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4455,7 +4455,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-baojing-huangjin": {
       "name": "Bao Jing Huang Jin Cha",
-      "oneLine": "Grönt te från Huangjin-sorten i Baojing i Hunan, med framträdande umami och sötma i tidiga vårknoppar.",
+      "oneLine": "Grönt te från Huangjin-sorten i Baojing i Hunan — med framträdande umami och sötma i tidiga vårknoppar.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4471,7 +4471,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-fenggang": {
       "name": "Fenggang zink-selen-te",
-      "oneLine": "Grönt te från Fenggang i Guizhou, uppkallat efter sin zink-selenjord, med klar och mjuk höglandssmak.",
+      "oneLine": "Grönt te från Fenggang i Guizhou — uppkallat efter sin zink-selenjord, med klar och mjuk höglandssmak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4487,7 +4487,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-guzhang-maojian": {
       "name": "Gu Zhang Mao Jian",
-      "oneLine": "Maojian grönt te från Guzhang i Hunans Wuling-bergen, med duniga knoppar, klar arom och umami.",
+      "oneLine": "Maojian grönt te från Guzhang i Hunans Wuling-bergen — med duniga knoppar, klar arom och umami.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4503,7 +4503,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-guiding-yunwu": {
       "name": "Guiding Yun Wu",
-      "oneLine": "Grönt te från Yunwu Shan i Guiding i Guizhou, ett ursprung med tributanteckningar, med klar arom och mjuk sötma.",
+      "oneLine": "Grönt te från Yunwu Shan i Guiding i Guizhou — ett ursprung med tributanteckningar, med klar arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4519,7 +4519,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-hainan": {
       "name": "Hainan grönt te",
-      "oneLine": "Grönt te från trakten kring Wuzhishan på tropiska Hainan, med djärvt storbladigt gräs och fast smak.",
+      "oneLine": "Grönt te från trakten kring Wuzhishan på tropiska Hainan — med djärvt storbladigt gräs och fast smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4535,7 +4535,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-mengding-shihua": {
       "name": "Meng Ding Shi Hua",
-      "oneLine": "Ett platt knoppgrönt te från berget Mengding i Sichuan, med silvrigt dun, klar arom och mjuk sötma.",
+      "oneLine": "Ett platt knoppgrönt te från berget Mengding i Sichuan — med silvrigt dun, klar arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -4567,7 +4567,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-yabao": {
       "name": "Ya Bao",
-      "oneLine": "Torkade vilande vinterknoppar från Yunnans tebuskar, med tall, harts och honungstoner och mycket lite strävhet.",
+      "oneLine": "Torkade vilande vinterknoppar från Yunnans tebuskar — med tall, harts och honungstoner och mycket lite strävhet.",
       "oxidation": "5%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "4–6 bryggningar",
@@ -4583,7 +4583,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-zijuan": {
       "name": "Zi Juan vitt te",
-      "oneLine": "Ett vitt te från Zi Juan, en i Yunnan förädlad sort med lila knoppar och blad, som visar blommor och druvliknande frukt.",
+      "oneLine": "Ett vitt te från Zi Juan — en i Yunnan förädlad sort med lila knoppar och blad, som visar blommor och druvliknande frukt.",
       "oxidation": "8%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–5 bryggningar",
@@ -4599,7 +4599,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-ceylon-silver-tips": {
       "name": "Ceylon Silver Tips",
-      "oneLine": "Ett srilankesiskt vitt te av enbart knoppar, med klara honungs- och blomtoner och nästan ingen strävhet.",
+      "oneLine": "Ett srilankesiskt vitt te av enbart knoppar — med klara honungs- och blomtoner och nästan ingen strävhet.",
       "oxidation": "5%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -4615,7 +4615,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-malawi-antlers": {
       "name": "Malawi Satemwa Antlers vitt te",
-      "oneLine": "Ett vitt te av unga stjälkar och knoppar från Satemwa Estate i Malawi, med honung, vaniljliknande sötma och träarom.",
+      "oneLine": "Ett vitt te av unga stjälkar och knoppar från Satemwa Estate i Malawi — med honung, vaniljliknande sötma och träarom.",
       "oxidation": "8%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–5 bryggningar",
@@ -4631,7 +4631,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-suoi-giang": {
       "name": "Suoi Giang vilda Silver Tips",
-      "oneLine": "Ett vitt te från knopparna på gamla Shan Tuyet-träd i Vietnams Suoi Giang-högland, med vildblomsarom och långsamt byggande sötma.",
+      "oneLine": "Ett vitt te från knopparna på gamla Shan Tuyet-träd i Vietnams Suoi Giang-högland — med vildblomsarom och långsamt byggande sötma.",
       "oxidation": "5%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–5 bryggningar",
@@ -4647,7 +4647,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-chenpi": {
       "name": "Chen Pi vitt te",
-      "oneLine": "En blandning av lagrat mandarinskal och vitt te, bryggda tillsammans så att ljus skaldoft överlappar det vita teets sötma. Fotot visar en liten komprimerad minikakstil; det görs också löst utan kompression, men ett foto på komprimerad kaka användes avsiktligt här.",
+      "oneLine": "En blandning av lagrat mandarinskal och vitt te, bryggda tillsammans så att ljus skaldoft överlappar det vita teets sötma. Fotot visar en liten komprimerad minikakstil — det görs också löst utan kompression, men ett foto på komprimerad kaka användes avsiktligt här.",
       "oxidation": "10%",
       "ratioNote": "4 g till 200 ml",
       "rounds": "3–5 bryggningar",
@@ -4663,7 +4663,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-dongpian": {
       "name": "Dong Pian",
-      "oneLine": "Ett Fujian vitt te av vinterplockade blad, vissnade och torkade, som ger rundad, djup sötma från grovt blad.",
+      "oneLine": "Ett Fujian vitt te av vinterplockade blad — vissnade och torkade, som ger rundad, djup sötma från grovt blad.",
       "oxidation": "10%",
       "ratioNote": "4 g till 200 ml",
       "rounds": "3–5 bryggningar",
@@ -4679,7 +4679,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-hadong": {
       "name": "Hadong Hwangcha",
-      "oneLine": "Ett koreanskt oxiderat gult te från Hadong nedanför Jirisan, med rostat spannmål, rundad sötma och låg strävhet.",
+      "oneLine": "Ett koreanskt oxiderat gult te från Hadong nedanför Jirisan — med rostat spannmål, rundad sötma och låg strävhet.",
       "oxidation": "15%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -4695,7 +4695,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-mogan-huangya": {
       "name": "Mo Gan Huang Ya",
-      "oneLine": "Ett gult te av knoppar från trakten kring berget Mogan i Zhejiang, gulfärgat till en gyllene dryck med kastanje- och majssötma och tysta blommor.",
+      "oneLine": "Ett gult te av knoppar från trakten kring berget Mogan i Zhejiang — gulfärgat till en gyllene dryck med kastanje- och majssötma och tysta blommor.",
       "oxidation": "10%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -4711,7 +4711,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-zijuan": {
       "name": "Zi Juan svart te",
-      "oneLine": "Svart te från det lila bladet hos Yunnans Zijuan-sort, med druvskal, blommor och en milt syrlig sötma.",
+      "oneLine": "Svart te från det lila bladet hos Yunnans Zijuan-sort — med druvskal, blommor och en milt syrlig sötma.",
       "oxidation": "90%",
       "ratioNote": "5 g till 100 ml",
       "rounds": "5–7 bryggningar",
@@ -4839,7 +4839,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-nuomixiang": {
       "name": "Nuo Mi Xiang Pu'er",
-      "oneLine": "Yunnan mogen pu'er med tillsatt nuo mi xiang-bladdoft; klibbrisarom över det mogna teets mjuka sötma.",
+      "oneLine": "Yunnan mogen pu'er med tillsatt nuo mi xiang-bladdoft — klibbrisarom över det mogna teets mjuka sötma.",
       "oxidation": "Efterfermenterad · mogen",
       "ratioNote": "7 g till 100 ml, en sköljning",
       "rounds": "6–8 bryggningar",
@@ -4855,7 +4855,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-laochatou": {
       "name": "Lao Cha Tou",
-      "oneLine": "Naturligt klumpade bitar från mogen pu'er-högfermentering, som öppnas långsamt med djup, varaktig sötma.",
+      "oneLine": "Naturligt klumpade bitar från mogen pu'er-högfermentering — som öppnas långsamt med djup, varaktig sötma.",
       "oxidation": "Efterfermenterad · mogen",
       "ratioNote": "7 g till 100 ml, en sköljning",
       "rounds": "8–10 bryggningar",
@@ -4871,7 +4871,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-huangpian": {
       "name": "Huang Pian",
-      "oneLine": "Stora mogna blad från pu'er-sortering, med låg bitterhet och fyllig, varaktig sötma.",
+      "oneLine": "Stora mogna blad från pu'er-sortering — med låg bitterhet och fyllig, varaktig sötma.",
       "oxidation": "Efterfermenterad · rå",
       "ratioNote": "7 g till 100 ml, en sköljning",
       "rounds": "8–10 bryggningar",
@@ -4887,7 +4887,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-xiaoqinggan": {
       "name": "Xiao Qing Gan",
-      "oneLine": "Moget pu'er från Yunnan fyllt i en liten grön Xinhui-mandarin och torkat; ljus skaldoft över det mogna teets sötma.",
+      "oneLine": "Moget pu'er från Yunnan fyllt i en liten grön Xinhui-mandarin och torkat — ljus skaldoft över det mogna teets sötma.",
       "oxidation": "Efterfermenterat · moget",
       "ratioNote": "En bit (ca 7 g) till 200 ml, en sköljning",
       "rounds": "6–8 bryggningar",
@@ -4903,7 +4903,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-goishicha": {
       "name": "Goishicha",
-      "oneLine": "Ett efterfermenterat te från Otoyo, Kochi, tillverkat genom mögel- och sedan mjölksyre­fermentering, milt syrligt och mjukt.",
+      "oneLine": "Ett efterfermenterat te från Otoyo, Kochi — tillverkat genom mögel- och sedan mjölksyre­fermentering, milt syrligt och mjukt.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 300 ml",
       "rounds": "2–3 bryggningar",
@@ -4919,7 +4919,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-liuan": {
       "name": "Liu An Hei Cha",
-      "oneLine": "Ett mörkt te från Anhui lagrat i bambukorgar, djupt och mjukt, vars handelsnamn kräver noggrann ursprungskontroll.",
+      "oneLine": "Ett mörkt te från Anhui lagrat i bambukorgar — djupt och mjukt, vars handelsnamn kräver noggrann ursprungskontroll.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 150 ml",
       "rounds": "6 eller fler bryggningar",
@@ -4935,7 +4935,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-ancha": {
       "name": "An Cha",
-      "oneLine": "Ett mörkt te från Luxi-området i Qimen, lagrat i korgar fodrade med bambustarr, med betelnötsliknande arom och mjuk sötma.",
+      "oneLine": "Ett mörkt te från Luxi-området i Qimen — lagrat i korgar fodrade med bambustarr, med betelnötsliknande arom och mjuk sötma.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 150 ml",
       "rounds": "6 eller fler bryggningar",
@@ -4951,7 +4951,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-deang-suancha": {
       "name": "De'ang Suan Cha",
-      "oneLine": "De'ang-folkets mjölksyre­fermenterade te från Yunnan, fermenterat nedgrävt i bamburör, som både bryggs att dricka och äts som rätt.",
+      "oneLine": "De'ang-folkets mjölksyre­fermenterade te från Yunnan — fermenterat nedgrävt i bamburör, som både bryggs att dricka och äts som rätt.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 300 ml",
       "rounds": "2–3 bryggningar",
@@ -4967,7 +4967,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-heizhuan": {
       "name": "Hei Zhuan",
-      "oneLine": "Anhua mörkt te från Hunan pressat till en tegelsten, med tallrök, dadelliknande sötma och tung kropp.",
+      "oneLine": "Anhua mörkt te från Hunan pressat till en tegelsten — med tallrök, dadelliknande sötma och tung kropp.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 150 ml",
       "rounds": "6 eller fler bryggningar",
@@ -4983,7 +4983,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-qujiang-baopian": {
       "name": "Qu Jiang Bao Pian",
-      "oneLine": "Tunnskivat mörkt te från Qujiang i Hunan, nämnt i uppteckningar från Tang och De fem dynastierna, med lätt tallrök och mjuk sötma.",
+      "oneLine": "Tunnskivat mörkt te från Qujiang i Hunan — nämnt i uppteckningar från Tang och De fem dynastierna, med lätt tallrök och mjuk sötma.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 150 ml",
       "rounds": "6 eller fler bryggningar",
@@ -4999,7 +4999,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-buckwheat": {
       "name": "Bovetete",
-      "oneLine": "Ett avkok på rostade bovetefrön, präglat av mustig spannmålsarom och sötma bakom lätt bitterhet.",
+      "oneLine": "Ett avkok på rostade bovetefrön — präglat av mustig spannmålsarom och sötma bakom lätt bitterhet.",
       "oxidation": "Ingen · koffeinfritt",
       "ratioNote": "5 g till 300 ml",
       "rounds": "3–4 bryggningar",
@@ -5015,7 +5015,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-laoyingcha": {
       "name": "Lao Ying Cha",
-      "oneLine": "Ett ersättningste från sydvästra Kina av Litsea-blad, präglat av sval arom och lång sötma.",
+      "oneLine": "Ett ersättningste från sydvästra Kina av Litsea-blad — präglat av sval arom och lång sötma.",
       "oxidation": "Ingen · koffeinfritt",
       "ratioNote": "3 g till 300 ml",
       "rounds": "3–4 bryggningar",
@@ -5047,7 +5047,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-baisha": {
       "name": "Baisha grönt te",
-      "oneLine": "Ett grönt te odlat under Hainans tropiska sol, med kraftig smak och en klar återvändande sötma.",
+      "oneLine": "Ett grönt te odlat under Hainans tropiska sol — med kraftig smak och en klar återvändande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5063,7 +5063,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-bashan-queshe": {
       "name": "Bashan Queshe",
-      "oneLine": "Ett berömt Sichuan-te tillverkat av små, platta unga knoppar formade som en sparvtunga.",
+      "oneLine": "Ett berömt Sichuan-te tillverkat av små — platta unga knoppar formade som en sparvtunga.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5079,7 +5079,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-banan-yinzhen": {
       "name": "Banan Yinzhen",
-      "oneLine": "Ett grönt te från Chongqing, från Banan, tillverkat som silvriga luddiga nålformade skott.",
+      "oneLine": "Ett grönt te från Chongqing, från Banan — tillverkat som silvriga luddiga nålformade skott.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5095,7 +5095,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-baohong": {
       "name": "Baohong-te",
-      "oneLine": "Ett grönt te med små till medelstora blad från Baohong-berget, Yiliang, Yunnan, med en tributuppteckning från Ming-Qing.",
+      "oneLine": "Ett grönt te med små till medelstora blad från Baohong-berget — Yiliang, Yunnan, med en tributuppteckning från Ming-Qing.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5111,7 +5111,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-changshan-yinhao": {
       "name": "Changshan Yinhao",
-      "oneLine": "Ett grönt te från Zhejiang, från Changshan, med påfallande silverludd och en klar, frisk smak.",
+      "oneLine": "Ett grönt te från Zhejiang, från Changshan — med påfallande silverludd och en klar, frisk smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5127,7 +5127,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-cangshan-xuelv": {
       "name": "Cangshan Xuelv",
-      "oneLine": "Ett storbladigt hongqing-grönt te från Cangshans fot i Dali, med snöliknande ludd och rik arom.",
+      "oneLine": "Ett storbladigt hongqing-grönt te från Cangshans fot i Dali — med snöliknande ludd och rik arom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5143,7 +5143,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-caihua-maojian": {
       "name": "Caihua Maojian",
-      "oneLine": "Ett grönt te i Maojian-stil från Caihua i Wufeng, Hubei, med klar arom och återvändande sötma.",
+      "oneLine": "Ett grönt te i Maojian-stil från Caihua i Wufeng — Hubei, med klar arom och återvändande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5159,7 +5159,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-duobei": {
       "name": "Duobei-te",
-      "oneLine": "Ett grönt höglandste från Guizhou: djup gräsig arom, klar strävhet, sedan återvändande sötma.",
+      "oneLine": "Ett grönt höglandste från Guizhou — djup gräsig arom, klar strävhet, sedan återvändande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5175,7 +5175,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-dali-gantong": {
       "name": "Dali Gantong-te",
-      "oneLine": "Ett grönt te från kring Gantong-templet i Dali, Yunnan, med blommiga toner och lång eftersmak.",
+      "oneLine": "Ett grönt te från kring Gantong-templet i Dali — Yunnan, med blommiga toner och lång eftersmak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5191,7 +5191,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-dingjun-mingmei": {
       "name": "Dingjun Mingmei",
-      "oneLine": "Ett grönt te från Hanzhong, Shaanxi, med ögonbrynskrullat blad och kastanjarom.",
+      "oneLine": "Ett grönt te från Hanzhong, Shaanxi — med ögonbrynskrullat blad och kastanjarom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5207,7 +5207,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-dinggudafang": {
       "name": "Dinggu Dafang",
-      "oneLine": "Den högsta graden i Anhuis Dafang-familj, pressad platt och pannstekt.",
+      "oneLine": "Den högsta graden i Anhuis Dafang-familj — pressad platt och pannstekt.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5223,7 +5223,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-fulaiqing": {
       "name": "Fulaiqing",
-      "oneLine": "Ett grönt te från norra Shandong: tjockt blad, rostad arom och uthållighet.",
+      "oneLine": "Ett grönt te från norra Shandong — tjockt blad, rostad arom och uthållighet.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5239,7 +5239,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-fuyao-xianzhi": {
       "name": "Fuyao Xianzhi",
-      "oneLine": "Ett grönt te från Yaoli-bergen i Fuliang, Jiangxi, med klar blommig arom, mjuk sötma och ren eftersmak.",
+      "oneLine": "Ett grönt te från Yaoli-bergen i Fuliang — Jiangxi, med klar blommig arom, mjuk sötma och ren eftersmak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5255,7 +5255,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-guiding-xueya": {
       "name": "Guiding Xueya",
-      "oneLine": "Ett grönt te från luddiga unga knoppar på Yunwu-berget, Guiding, Guizhou, med klar sötma och len textur.",
+      "oneLine": "Ett grönt te från luddiga unga knoppar på Yunwu-berget — Guiding, Guizhou, med klar sötma och len textur.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5271,7 +5271,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-guzhu-zisun": {
       "name": "Guzhu Zisun",
-      "oneLine": "Ett grönt te från Guzhu-berget, Changxing, Zhejiang, med purpuraktiga unga skott, klar orkidéliknande arom och lång söt eftersmak.",
+      "oneLine": "Ett grönt te från Guzhu-berget, Changxing, Zhejiang — med purpuraktiga unga skott, klar orkidéliknande arom och lång söt eftersmak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5287,7 +5287,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-gaoqiao-yinfeng": {
       "name": "Silver Peak of Gaoqiao",
-      "oneLine": "Ett grönt te från Hunan, från Gaoqiao, med nålliknande skott i stående silverludd, klar hög arom och mjuk sötma.",
+      "oneLine": "Ett grönt te från Hunan, från Gaoqiao — med nålliknande skott i stående silverludd, klar hög arom och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5303,7 +5303,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-gelao-yucui": {
       "name": "Gelao Yucui",
-      "oneLine": "Ett platt grönt te från Gelao-bergdistriktet i Daozhen, Guizhou, med jadefärgat blad, bergsgräsighet och mjuk sötma.",
+      "oneLine": "Ett platt grönt te från Gelao-bergdistriktet i Daozhen — Guizhou, med jadefärgat blad, bergsgräsighet och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5319,7 +5319,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-huanggangshan-yulv": {
       "name": "Huanggangshan Yulv",
-      "oneLine": "Ett grönt högbergste från sluttningarna av Huanggang-berget i Jiangxi, med jadebrygd och en klar, bestående grön arom.",
+      "oneLine": "Ett grönt högbergste från sluttningarna av Huanggang-berget i Jiangxi — med jadebrygd och en klar, bestående grön arom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5335,7 +5335,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-hongan-laojunmei": {
       "name": "Hong'an Laojunmei",
-      "oneLine": "Ett grönt te från Dabies fot i Hong'an, Hubei, med smalt nålliknande blad, klar grön arom och fyllig sötma.",
+      "oneLine": "Ett grönt te från Dabies fot i Hong'an, Hubei — med smalt nålliknande blad, klar grön arom och fyllig sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jietan-green": {
       "name": "Jietan grönt te",
-      "oneLine": "Ett historiskt berömt te från berget Jietan i Yuanling, Hunan, med nötig kastanjesmak och lång, återkommande sötma.",
+      "oneLine": "Ett historiskt berömt te från berget Jietan i Yuanling — Hunan, med nötig kastanjesmak och lång, återkommande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -5367,7 +5367,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jiangshan-lvmudan": {
       "name": "Jiangshan grön pion",
-      "oneLine": "Ett grönt te från Xianxiakedjan i Jiangshan, Zhejiang, vars skott öppnar sig som pioner i vatten, med en klar doft.",
+      "oneLine": "Ett grönt te från Xianxiakedjan i Jiangshan, Zhejiang — vars skott öppnar sig som pioner i vatten, med en klar doft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -5383,7 +5383,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jiukeng": {
       "name": "Jiukeng-te",
-      "oneLine": "Ett historiskt berömt te från Jiukeng i Chun'an, Zhejiang, med prydlig grön doft, mjuk sötma och sin ställning som hem för Jiukengsorten.",
+      "oneLine": "Ett historiskt berömt te från Jiukeng i Chun'an, Zhejiang — med prydlig grön doft, mjuk sötma och sin ställning som hem för Jiukengsorten.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5399,7 +5399,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jiuhua-focha": {
       "name": "Jiuhua buddhistte",
-      "oneLine": "Ett grönt te från berget Jiuhua, Anhui, gjort i platt-raka och remsformade varianter, med blom-, klar eller kastanjedoft och ren sötma.",
+      "oneLine": "Ett grönt te från berget Jiuhua, Anhui — gjort i platt-raka och remsformade varianter, med blom-, klar eller kastanjedoft och ren sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5415,7 +5415,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jingting-lvxue": {
       "name": "Jingting grön snö",
-      "oneLine": "Ett bakat grönt te från berget Jingting, Xuancheng, Anhui, namngivet efter duniga knoppar som driver i koppen som snö.",
+      "oneLine": "Ett bakat grönt te från berget Jingting, Xuancheng — Anhui, namngivet efter duniga knoppar som driver i koppen som snö.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5431,7 +5431,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jingan-baicha": {
       "name": "Jing'an vitbladigt grönt te",
-      "oneLine": "Ett vitbladigt grönt te från Jing'an, Jiangxi: kallat 'vitt te' för sina bleka vårblad, men gjort som ett grönt te.",
+      "oneLine": "Ett vitbladigt grönt te från Jing'an, Jiangxi — kallat 'vitt te' för sina bleka vårblad, men gjort som ett grönt te.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5447,7 +5447,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jingxian-lanxiang": {
       "name": "Jingxian orkidédoftte",
-      "oneLine": "Ett grönt te från Jing härad, Anhui, namngivet efter bladets egen orkidédoft och format som broderisaxblad.",
+      "oneLine": "Ett grönt te från Jing härad, Anhui — namngivet efter bladets egen orkidédoft och format som broderisaxblad.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5463,7 +5463,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jinshan-cuiya": {
       "name": "Jinshan Cuiya",
-      "oneLine": "Ett platt grönt te skapat i Zhenjiang, Jiangsu, på 1980-talet, med platta raka knoppar och klar, hög doft.",
+      "oneLine": "Ett platt grönt te skapat i Zhenjiang, Jiangsu — på 1980-talet, med platta raka knoppar och klar, hög doft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5479,7 +5479,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jintan-queshe": {
       "name": "Jintan sparvtunga",
-      "oneLine": "Ett platt pannrostat grönt te från Jintan, Jiangsu, vars små platta knoppar ger en klar grön doft och mjuk sötma.",
+      "oneLine": "Ett platt pannrostat grönt te från Jintan, Jiangsu — vars små platta knoppar ger en klar grön doft och mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5495,7 +5495,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-jinggang-cuilv": {
       "name": "Jinggang Cuilv",
-      "oneLine": "Ett pannrostat grönt te från Jinggangshan, Jiangxi, med krokböjda remsor, synligt dun, klar doft och en söt, mild smak.",
+      "oneLine": "Ett pannrostat grönt te från Jinggangshan, Jiangxi — med krokböjda remsor, synligt dun, klar doft och en söt, mild smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5511,7 +5511,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-kaihua-longding": {
       "name": "Kaihua Longding",
-      "oneLine": "Ett nålformat grönt te från Kaihua, Zhejiang, med upprätta knoppar, tregrön färg och klar, hög blomdoft.",
+      "oneLine": "Ett nålformat grönt te från Kaihua, Zhejiang — med upprätta knoppar, tregrön färg och klar, hög blomdoft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5527,7 +5527,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-kanghe": {
       "name": "Kanghe-te",
-      "oneLine": "Ett grönt te från Kanghe, Heyuan, Guangdong, med klar doft lagrad av rostning och en ren, mild smak med återkommande sötma.",
+      "oneLine": "Ett grönt te från Kanghe, Heyuan, Guangdong — med klar doft lagrad av rostning och en ren, mild smak med återkommande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -5543,7 +5543,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-lanxi-maofeng": {
       "name": "Lanxi Maofeng",
-      "oneLine": "Ett grönt te i Maofengstil från Lanxi, Zhejiang, med orkidélika form, söt orkidédoft och sötfrisk smak.",
+      "oneLine": "Ett grönt te i Maofengstil från Lanxi, Zhejiang — med orkidélika form, söt orkidédoft och sötfrisk smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5559,7 +5559,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-leishan-yinqiu": {
       "name": "Leishan silverbollste",
-      "oneLine": "Ett bollformat grönt te från Leishan, Guizhou; den duntäckta bollen öppnar sig långsamt med klar doft och återkommande sötma.",
+      "oneLine": "Ett bollformat grönt te från Leishan, Guizhou — den duntäckta bollen öppnar sig långsamt med klar doft och återkommande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–4 bryggningar",
@@ -5575,7 +5575,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-liping-queshe": {
       "name": "Liping sparvtunga",
-      "oneLine": "Ett platt grönt te av enstaka knoppar från Liping, Guizhou, med klar gräsig friskhet, svaga blomtoner och lätt sötma.",
+      "oneLine": "Ett platt grönt te av enstaka knoppar från Liping — Guizhou, med klar gräsig friskhet, svaga blomtoner och lätt sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5591,7 +5591,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-lvyangchun": {
       "name": "Lvyangchun",
-      "oneLine": "Ett grönt vårte från Yizheng, Yangzhou, Jiangsu, vars tunna böjda pilskottsblad ger klar och kastanjedoft med mild sötma.",
+      "oneLine": "Ett grönt vårte från Yizheng, Yangzhou, Jiangsu — vars tunna böjda pilskottsblad ger klar och kastanjedoft med mild sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5607,7 +5607,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-magu": {
       "name": "Magu-te",
-      "oneLine": "Ett grönt te från runt berget Magu, Nancheng, Jiangxi, med täta duniga remsor, frisk ren doft och fyllig mild smak.",
+      "oneLine": "Ett grönt te från runt berget Magu, Nancheng — Jiangxi, med täta duniga remsor, frisk ren doft och fyllig mild smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–4 bryggningar",
@@ -5623,7 +5623,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-maoshan-changqing": {
       "name": "Maoshan Changqing",
-      "oneLine": "Ett platt grönt te från berget Maos fot, Jurong, Jiangsu, vars platta raka blad ger klar och svag blomdoft med ren sötma.",
+      "oneLine": "Ett platt grönt te från berget Maos fot, Jurong — Jiangsu, vars platta raka blad ger klar och svag blomdoft med ren sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5639,7 +5639,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-meitan-cuiya": {
       "name": "Meitan Cuiya",
-      "oneLine": "Ett platt grönt te av platta raka knoppar från Meitan, Guizhou, med kastanjedoft, rikt umamidjup och mild sötma.",
+      "oneLine": "Ett platt grönt te av platta raka knoppar från Meitan — Guizhou, med kastanjedoft, rikt umamidjup och mild sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5655,7 +5655,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-nanyue-yunwu": {
       "name": "Nanyue molndimste",
-      "oneLine": "Ett pannrostat grönt te från berget Heng, Hunan, med kastanjedoft lagrad med orkidé, en klar dryck och lång återkommande sötma.",
+      "oneLine": "Ett pannrostat grönt te från berget Heng, Hunan — med kastanjedoft lagrad med orkidé, en klar dryck och lång återkommande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–4 bryggningar",
@@ -5671,7 +5671,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-ningqiang-queshe": {
       "name": "Ningqiang sparvtunga",
-      "oneLine": "Ett pannrostat grönt sparvtungete från Ningqiang, Shaanxi, med hög doft och en mild, söt smak.",
+      "oneLine": "Ett pannrostat grönt sparvtungete från Ningqiang — Shaanxi, med hög doft och en mild, söt smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5687,7 +5687,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-pingli-nuwa": {
       "name": "Pingli Nuwa-te",
-      "oneLine": "Ett gröntemärke från Pingli, Shaanxi, i Yinfeng-, Yunwu- och Maojianlinjer, med hög, varaktig doft.",
+      "oneLine": "Ett gröntemärke från Pingli, Shaanxi — i Yinfeng-, Yunwu- och Maojianlinjer, med hög, varaktig doft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5703,7 +5703,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-pingshui-rizhu": {
       "name": "Pingshui Rizhu-te",
-      "oneLine": "Ett historiskt berömt te från Pingshui, Shaoxing, Zhejiang, knopprullat med kastanjedoft och lång sötma.",
+      "oneLine": "Ett historiskt berömt te från Pingshui, Shaoxing — Zhejiang, knopprullat med kastanjedoft och lång sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–4 bryggningar",
@@ -5719,7 +5719,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-pujiang-queshe": {
       "name": "Pujiang sparvtunga",
-      "oneLine": "Ett pannrostat grönt sparvtungete från Pujiang, Sichuan, med smaragdfärg, hög doft och en mild, pigg smak.",
+      "oneLine": "Ett pannrostat grönt sparvtungete från Pujiang — Sichuan, med smaragdfärg, hög doft och en mild, pigg smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5735,7 +5735,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-putuo-focha": {
       "name": "Putuo Buddha-te",
-      "oneLine": "Ett grönt te från berget Putuo, Zhoushan, Zhejiang, med en böjd spiralögonbrynsform, synligt dun och en ren frisk smak.",
+      "oneLine": "Ett grönt te från berget Putuo, Zhoushan, Zhejiang — med en böjd spiralögonbrynsform, synligt dun och en ren frisk smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5751,7 +5751,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-qiandao-yuye": {
       "name": "Qiandao jadeblad",
-      "oneLine": "Ett platt grönt te från runt Qiandaosjön, Chun'an, Zhejiang, med kraftiga duniga knoppar och en fyllig, mild umamismak.",
+      "oneLine": "Ett platt grönt te från runt Qiandaosjön, Chun'an — Zhejiang, med kraftiga duniga knoppar och en fyllig, mild umamismak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5767,7 +5767,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-qingcheng-xueya": {
       "name": "Qingcheng snöknopp",
-      "oneLine": "Ett grönt te av duniga knoppar från berget Qingcheng, Sichuan, med en klar dryck, hög doft och dröjande sötma.",
+      "oneLine": "Ett grönt te av duniga knoppar från berget Qingcheng — Sichuan, med en klar dryck, hög doft och dröjande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5783,7 +5783,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-quxiang-simian": {
       "name": "Quxiang silkesvaddste",
-      "oneLine": "Ett grönt te från Zigui, Hubei, med täta eleganta duniga remsor, ren blomdoft och sötma.",
+      "oneLine": "Ett grönt te från Zigui, Hubei — med täta eleganta duniga remsor, ren blomdoft och sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -5799,7 +5799,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-ruoyang-longzhen": {
       "name": "Ruoyang Longzhen",
-      "oneLine": "Ett platt grönt bergste från Wucheng, Jinhua, Zhejiang, med bambubladsform och -doft och en fyllig söt smak.",
+      "oneLine": "Ett platt grönt bergste från Wucheng, Jinhua — Zhejiang, med bambubladsform och -doft och en fyllig söt smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -5815,7 +5815,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-rizhao": {
       "name": "Rizhao grönt te",
-      "oneLine": "Ett nordligt grönt te från Shandongs kust; tjocka blad ger kastanjearom och djup umami som håller över upprepade infusioner.",
+      "oneLine": "Ett nordligt grönt te från Shandongs kust — tjocka blad ger kastanjearom och djup umami som håller över upprepade infusioner.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5831,7 +5831,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shuangjinglv": {
       "name": "Shuangjing grönt te",
-      "oneLine": "Ett historiskt te från Jiangxi som omnämns i Song-litteraturen, med lockiga duniga blad och en klar, samlad smak.",
+      "oneLine": "Ett historiskt te från Jiangxi som omnämns i Song-litteraturen — med lockiga duniga blad och en klar, samlad smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5847,7 +5847,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shuiman": {
       "name": "Shuiman grönt te",
-      "oneLine": "Ett storbladigt grönt te från Wuzhishans tropiska högland på Hainan, med frisk arom, klar sötma och en svalkande eftersmak.",
+      "oneLine": "Ett storbladigt grönt te från Wuzhishans tropiska högland på Hainan — med frisk arom, klar sötma och en svalkande eftersmak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5863,7 +5863,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shangrao-baimei": {
       "name": "Shangrao Baimei",
-      "oneLine": "Ett ögonbrynsformat berömt te från Shangrao, Jiangxi; duniga böjda skott ger en klar, mjuk sötma.",
+      "oneLine": "Ett ögonbrynsformat berömt te från Shangrao, Jiangxi — duniga böjda skott ger en klar, mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5879,7 +5879,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shaowu-suitong": {
       "name": "Shaowu Suitong-te",
-      "oneLine": "Ett grönt te från Shaowu, Fujian; fina prydliga gröna blad ger en klar arom och en fyllig men mild smak.",
+      "oneLine": "Ett grönt te från Shaowu, Fujian — fina prydliga gröna blad ger en klar arom och en fyllig men mild smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5895,7 +5895,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shengzhou-huibai": {
       "name": "Shengzhou Huibai",
-      "oneLine": "Ett rundrullat grönt te från Shengzhou, Zhejiang, med frostliknande glans och en rik, mild smak.",
+      "oneLine": "Ett rundrullat grönt te från Shengzhou — Zhejiang, med frostliknande glans och en rik, mild smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5911,7 +5911,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shiqian-tai": {
       "name": "Shiqian Tai-te",
-      "oneLine": "Ett platt grönt te av den lokala Tai-sorten från Shiqian, Guizhou, med ung kastanjearom och klar sötma.",
+      "oneLine": "Ett platt grönt te av den lokala Tai-sorten från Shiqian — Guizhou, med ung kastanjearom och klar sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5927,7 +5927,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-shucheng-xiaolanhua": {
       "name": "Shucheng Xiaolanhua",
-      "oneLine": "Ett orkidédoftande grönt te från Shucheng, Anhui, vars sammanfogade knopp och blad liknar en liten orkidé.",
+      "oneLine": "Ett orkidédoftande grönt te från Shucheng, Anhui — vars sammanfogade knopp och blad liknar en liten orkidé.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5943,7 +5943,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-songyang-yinhou": {
       "name": "Songyang Yinhou",
-      "oneLine": "Ett grönt te från Songyang, Zhejiang, med krokformade silverduniga strängar och rik kastanjearom.",
+      "oneLine": "Ett grönt te från Songyang, Zhejiang — med krokformade silverduniga strängar och rik kastanjearom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5959,7 +5959,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tianmu-qingding": {
       "name": "Tianmu Qingding",
-      "oneLine": "Ett högbergs-grönt te från Mount Tianmu, med raka strängar, klar eller blommig arom och frisk, mild sötma.",
+      "oneLine": "Ett högbergs-grönt te från Mount Tianmu — med raka strängar, klar eller blommig arom och frisk, mild sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5975,7 +5975,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tianmuhu-baicha": {
       "name": "Tianmuhu vitbladste",
-      "oneLine": "Ett vitbladigt grönt te från Liyang, Jiangsu, utmärkt av umami, kastanjearom och gåsgul brygd.",
+      "oneLine": "Ett vitbladigt grönt te från Liyang — Jiangsu, utmärkt av umami, kastanjearom och gåsgul brygd.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -5991,7 +5991,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tianzhu-jianhao": {
       "name": "Tianzhu Jianhao",
-      "oneLine": "Ett svärdsknopp-grönt te från Mount Tianzhu, Anhui, utmärkt av vitt dun och orkidédoft.",
+      "oneLine": "Ett svärdsknopp-grönt te från Mount Tianzhu — Anhui, utmärkt av vitt dun och orkidédoft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6007,7 +6007,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-taishun-sanbeixiang": {
       "name": "Taishun Sanbeixiang",
-      "oneLine": "Ett pannrostat grönt te från Taishun, Zhejiang, utmärkt av ren arom som varar genom flera infusioner.",
+      "oneLine": "Ett pannrostat grönt te från Taishun, Zhejiang — utmärkt av ren arom som varar genom flera infusioner.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6023,7 +6023,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-taishan-nver": {
       "name": "Taishan Nver",
-      "oneLine": "Ett nordligt grönt te från foten av Mount Tai, Shandong, utmärkt av kastanjearom och fyllig smak.",
+      "oneLine": "Ett nordligt grönt te från foten av Mount Tai — Shandong, utmärkt av kastanjearom och fyllig smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6039,7 +6039,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tongbai-yuye": {
       "name": "Tongbai Yuye",
-      "oneLine": "Ett platt grönt te från Mount Tongbai, Henan, utmärkt av sin släta jadebladsform och kastanje- och orkidédoft.",
+      "oneLine": "Ett platt grönt te från Mount Tongbai, Henan — utmärkt av sin släta jadebladsform och kastanje- och orkidédoft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6055,7 +6055,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tongcheng-xiaohua": {
       "name": "Tongcheng Xiaohua",
-      "oneLine": "Ett bakat grönt te från Mount Longmian, Tongcheng, Anhui, med orkidédoft uppnådd utan tillsatta blommor och en återvändande sötma.",
+      "oneLine": "Ett bakat grönt te från Mount Longmian, Tongcheng, Anhui — med orkidédoft uppnådd utan tillsatta blommor och en återvändande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6071,7 +6071,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-tunlv": {
       "name": "Tun grönt te",
-      "oneLine": "Namnet för Huizhous pannrostade gröna teer som raffineras och skickas via Tunxi, utmärkta av tjock smak, kastanjearom och uthållighet.",
+      "oneLine": "Namnet för Huizhous pannrostade gröna teer som raffineras och skickas via Tunxi — utmärkta av tjock smak, kastanjearom och uthållighet.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6087,7 +6087,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wanghai": {
       "name": "Wanghai bergste",
-      "oneLine": "Ett modernt berömt te från Ninghai, Zhejiang, bedömt efter sina tre gröna nyanser och unga kastanjearom.",
+      "oneLine": "Ett modernt berömt te från Ninghai, Zhejiang — bedömt efter sina tre gröna nyanser och unga kastanjearom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6103,7 +6103,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wenjun": {
       "name": "Wenjun grönt te",
-      "oneLine": "Ett lockigt grönt te från Qionglai, Sichuan, med vitt dun, späd arom och mild återvändande sötma.",
+      "oneLine": "Ett lockigt grönt te från Qionglai, Sichuan — med vitt dun, späd arom och mild återvändande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6119,7 +6119,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wuyuan-xianzhi": {
       "name": "Wuyuan Xianzhi",
-      "oneLine": "Ett pannrostat grönt te från Wuyuan, Jiangxi, med upprätta strängar, klar kastanjearom och ren sötma.",
+      "oneLine": "Ett pannrostat grönt te från Wuyuan, Jiangxi — med upprätta strängar, klar kastanjearom och ren sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6135,7 +6135,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wuniuzao": {
       "name": "Wuniu Zao",
-      "oneLine": "Ett platt grönt te tillverkat av den extra tidiga Wuniu-sorten från Yongjia, Zhejiang, med den friska sötman hos en plockning före Qingming.",
+      "oneLine": "Ett platt grönt te tillverkat av den extra tidiga Wuniu-sorten från Yongjia — Zhejiang, med den friska sötman hos en plockning före Qingming.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6151,7 +6151,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wudang-dao": {
       "name": "Wudang Dao-te",
-      "oneLine": "Ett regionalt märkesgrönt te från Wudang-bergsområdet i Shiyan, Hubei, med hög arom och en fast bergssmak.",
+      "oneLine": "Ett regionalt märkesgrönt te från Wudang-bergsområdet i Shiyan — Hubei, med hög arom och en fast bergssmak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6167,7 +6167,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wufeng-maojian": {
       "name": "Wufeng Maojian",
-      "oneLine": "Ett maojian-stilat grönt te från Wufeng, Hubei, vars duniga spetsiga knoppar ger kastanjearom och klar sötma.",
+      "oneLine": "Ett maojian-stilat grönt te från Wufeng, Hubei — vars duniga spetsiga knoppar ger kastanjearom och klar sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6183,7 +6183,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wujiatai-gong": {
       "name": "Wujiatai grönt te",
-      "oneLine": "Ett grönt te med tributlinje från Wujiatai, Xuan'en, Hubei, vars prydliga strängar ger mogen kastanjearom och lång sötma.",
+      "oneLine": "Ett grönt te med tributlinje från Wujiatai, Xuan'en — Hubei, vars prydliga strängar ger mogen kastanjearom och lång sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6199,7 +6199,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-wuyang-chunyu": {
       "name": "Wuyang Chunyu",
-      "oneLine": "Ett nålformat grönt te skapat 1994 i Wuyi, Zhejiang, med orkidé- och milda kastanjetoner.",
+      "oneLine": "Ett nålformat grönt te skapat 1994 i Wuyi — Zhejiang, med orkidé- och milda kastanjetoner.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6215,7 +6215,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-xiazhou-bifeng": {
       "name": "Xiazhou Bifeng",
-      "oneLine": "Ett halvrostad, halvbakat strängformat grönt te från Yiling, Yichang i Hubei, med smaragdgrönt blad och återvändande sötma.",
+      "oneLine": "Ett halvrostad, halvbakat strängformat grönt te från Yiling — Yichang i Hubei, med smaragdgrönt blad och återvändande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6231,7 +6231,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-xianrenzhang": {
       "name": "Xianrenzhang",
-      "oneLine": "Ett ångat grönt te från Mount Yuquan, Dangyang i Hubei, med handflatsplatta blad och klar sötma.",
+      "oneLine": "Ett ångat grönt te från Mount Yuquan — Dangyang i Hubei, med handflatsplatta blad och klar sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6247,7 +6247,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-xiaokeng": {
       "name": "Xiaokeng grönt te",
-      "oneLine": "Ett grönt te med geografisk beteckning på bynivå från Xiaokeng, Guichi i Anhui, centrerat kring kastanjearom.",
+      "oneLine": "Ett grönt te med geografisk beteckning på bynivå från Xiaokeng — Guichi i Anhui, centrerat kring kastanjearom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6263,7 +6263,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-xijian-chunxue": {
       "name": "Xijian Chunxue",
-      "oneLine": "Ett platt grönt te från Shiji stad, Chuzhou i Anhui, med vitt dun och ren blommig arom.",
+      "oneLine": "Ett platt grönt te från Shiji stad — Chuzhou i Anhui, med vitt dun och ren blommig arom.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 infusioner",
@@ -6279,7 +6279,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yuexi-cuilan": {
       "name": "Yuexi Cuilan",
-      "oneLine": "Ett grönt te från Yuexi i Anhui, kännetecknat av en sammanhängande knopp med blad som öppnar sig som en orkidé och en klar blomdoft.",
+      "oneLine": "Ett grönt te från Yuexi i Anhui — kännetecknat av en sammanhängande knopp med blad som öppnar sig som en orkidé och en klar blomdoft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6295,7 +6295,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yandang-maofeng": {
       "name": "Yandang Maofeng",
-      "oneLine": "Ett grönt te i Maofeng-stil från berget Yandang i Zhejiang, kännetecknat av den klara doften och sötman hos duniga knoppar som vuxit på vulkanisk berggrund.",
+      "oneLine": "Ett grönt te i Maofeng-stil från berget Yandang i Zhejiang — kännetecknat av den klara doften och sötman hos duniga knoppar som vuxit på vulkanisk berggrund.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6311,7 +6311,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yangxian-xueya": {
       "name": "Yangxian snöknopp",
-      "oneLine": "Ett knoppte uppkallat efter Yangxian, det gamla namnet på Yixing; ett modernt skapat berömt te kännetecknat av silvrigt dun och en klar, elegant doft.",
+      "oneLine": "Ett knoppte uppkallat efter Yangxian, det gamla namnet på Yixing — ett modernt skapat berömt te kännetecknat av silvrigt dun och en klar, elegant doft.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6327,7 +6327,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yangyan-gouqing": {
       "name": "Yangyan Gouqing",
-      "oneLine": "Ett grönt te från berget Yangyan i Linhai, Zhejiang, kännetecknat av krokformade blad och en hög, varaktig doft av unga blad.",
+      "oneLine": "Ett grönt te från berget Yangyan i Linhai, Zhejiang — kännetecknat av krokformade blad och en hög, varaktig doft av unga blad.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6343,7 +6343,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yibin-zao": {
       "name": "Yibin tidigt vårte",
-      "oneLine": "Ett grönt te från tidig vår från Yibin i Sichuan, kännetecknat av plockning före andra distrikt och de späda knopparnas friskhet.",
+      "oneLine": "Ett grönt te från tidig vår från Yibin i Sichuan — kännetecknat av plockning före andra distrikt och de späda knopparnas friskhet.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6359,7 +6359,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yashan-ruicaokui": {
       "name": "Yashan Ruicaokui",
-      "oneLine": "Ett rakt, något tillplattat grönt te från Langxi i Anhui, med ren frisk doft och mild återkommande sötma.",
+      "oneLine": "Ett rakt, något tillplattat grönt te från Langxi i Anhui — med ren frisk doft och mild återkommande sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6375,7 +6375,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yingshan-yunwu": {
       "name": "Yingshan moln- och dimte",
-      "oneLine": "Ett grönt te från Yingshan på Dabiebergets södra sluttningar, tillverkat som raka knoppar eller smala lockar beroende på kvalitet.",
+      "oneLine": "Ett grönt te från Yingshan på Dabiebergets södra sluttningar — tillverkat som raka knoppar eller smala lockar beroende på kvalitet.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6391,7 +6391,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yongchuan-xiuya": {
       "name": "Yongchuan Xiuya",
-      "oneLine": "Ett nålformat grönt te från Yongchuan i Chongqing, med raka smala knoppar och klar sötma.",
+      "oneLine": "Ett nålformat grönt te från Yongchuan i Chongqing — med raka smala knoppar och klar sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6407,7 +6407,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-yongxi-huoqing": {
       "name": "Yongxi Huoqing",
-      "oneLine": "Ett kulformat grönt te från Yongxi, Jingxian, Anhui, tätt rullat med fyllig, uppfriskande smak.",
+      "oneLine": "Ett kulformat grönt te från Yongxi, Jingxian — Anhui, tätt rullat med fyllig, uppfriskande smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6423,7 +6423,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-zhengan-baicha": {
       "name": "Zheng'an vitbladigt grönt te (Guizhou)",
-      "oneLine": "Ett vitbladigt grönt te från Zheng'an i Guizhou: kallat baicha men tillverkat som grönt te, med mjuk sötma.",
+      "oneLine": "Ett vitbladigt grönt te från Zheng'an i Guizhou — kallat baicha men tillverkat som grönt te, med mjuk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6439,7 +6439,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-zhaoping-yinshan": {
       "name": "Zhaoping silvergranste",
-      "oneLine": "Ett platt format grönt te från Zhaoping i Guangxi, med späd grönska som syns genom vitt dun, ren doft och lång sötma.",
+      "oneLine": "Ett platt format grönt te från Zhaoping i Guangxi — med späd grönska som syns genom vitt dun, ren doft och lång sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6455,7 +6455,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-zhuji-majian": {
       "name": "Zhuji Majian-te",
-      "oneLine": "Ett svärdformat grönt te från Zhejiang skapat på 1990-talet, med kastanjedoft, frisk sötma och undervattensskogs-effekten i glas.",
+      "oneLine": "Ett svärdformat grönt te från Zhejiang skapat på 1990-talet — med kastanjedoft, frisk sötma och undervattensskogs-effekten i glas.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6471,7 +6471,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-zunyi-maofeng": {
       "name": "Zunyi Maofeng",
-      "oneLine": "Ett Maofeng-grönt te utvecklat i Meitan, Guizhou 1974, med silverdun, raka knoppar och ren frisk sötma.",
+      "oneLine": "Ett Maofeng-grönt te utvecklat i Meitan — Guizhou 1974, med silverdun, raka knoppar och ren frisk sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6487,7 +6487,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-ziyang-maojian": {
       "name": "Ziyang Maojian",
-      "oneLine": "Ett Maojian-grönt te från Ziyang i Shaanxi, definierat av selenrika jordar, djup kastanjedoft och koncentrerad men osträv smak.",
+      "oneLine": "Ett Maojian-grönt te från Ziyang i Shaanxi — definierat av selenrika jordar, djup kastanjedoft och koncentrerad men osträv smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6503,7 +6503,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-emei-maofeng": {
       "name": "Emei Maofeng",
-      "oneLine": "Ett Maofeng-grönt te från Fengming, Ya'an, Sichuan, med silverknoppar, ung kastanjedoft och frisk pigg smak.",
+      "oneLine": "Ett Maofeng-grönt te från Fengming, Ya'an — Sichuan, med silverknoppar, ung kastanjedoft och frisk pigg smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6519,7 +6519,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-emei-xueya": {
       "name": "Emei snöknopp",
-      "oneLine": "Ett snöknoppsgrönt te från högbergsknoppar på berget Emei, kännetecknat av silvrigt dun och klar sötma.",
+      "oneLine": "Ett snöknoppsgrönt te från högbergsknoppar på berget Emei — kännetecknat av silvrigt dun och klar sötma.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6535,7 +6535,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-anhua-songzhen": {
       "name": "Anhua tallbarr",
-      "oneLine": "Ett nålformat grönt te skapat 1959 i Anhua, ett distrikt för mörkt te, kännetecknat av raka blad och fyllig, söt smak.",
+      "oneLine": "Ett nålformat grönt te skapat 1959 i Anhua — ett distrikt för mörkt te, kännetecknat av raka blad och fyllig, söt smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 150 ml",
       "rounds": "3–4 bryggningar",
@@ -6551,7 +6551,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-beiyuan-gong": {
       "name": "Beiyuan-oolong",
-      "oneLine": "En oolong med geografisk ursprungsbeteckning från Jian'ou i Fujian, som ärver ortnamnet från Songdynastins Beiyuan hyllningste, med lugn rostning och rundad sötma.",
+      "oneLine": "En oolong med geografisk ursprungsbeteckning från Jian'ou i Fujian — som ärver ortnamnet från Songdynastins Beiyuan hyllningste, med lugn rostning och rundad sötma.",
       "oxidation": "55%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6567,7 +6567,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-changtai-tianzhuyan": {
       "name": "Changtai Tianzhuyan-te",
-      "oneLine": "En oolong med geografisk ursprungsbeteckning från Changtai i Fujian, uppkallad efter ortnamnet Tianzhuyan, tillverkad i former från klara blommor till rostad djup.",
+      "oneLine": "En oolong med geografisk ursprungsbeteckning från Changtai i Fujian — uppkallad efter ortnamnet Tianzhuyan, tillverkad i former från klara blommor till rostad djup.",
       "oxidation": "50%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6583,7 +6583,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-cuilan": {
       "name": "Cuilan-oolong",
-      "oneLine": "En Qingxin-högbergsoolong från Cuilan i Taiwans större Lishan-region, med klar orkidédoft och rundad sötma.",
+      "oneLine": "En Qingxin-högbergsoolong från Cuilan i Taiwans större Lishan-region — med klar orkidédoft och rundad sötma.",
       "oxidation": "20%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6599,7 +6599,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-dabu": {
       "name": "Dabu-oolong",
-      "oneLine": "En oolong med geografisk ursprungsbeteckning från Dabu härad, Meizhou, Guangdong, med fast kropp, doft av mogen frukt och kvarstående sötma.",
+      "oneLine": "En oolong med geografisk ursprungsbeteckning från Dabu härad — Meizhou, Guangdong, med fast kropp, doft av mogen frukt och kvarstående sötma.",
       "oxidation": "45%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "5–7 bryggningar",
@@ -6615,7 +6615,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-dancong-bairuixiang": {
       "name": "Bairuixiang Dancong",
-      "oneLine": "En sällsynt Phoenix dancong-dofttyp, kännetecknad av söt vit blomdoft liknad vid tibast och klar sötma.",
+      "oneLine": "En sällsynt Phoenix dancong-dofttyp — kännetecknad av söt vit blomdoft liknad vid tibast och klar sötma.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6631,7 +6631,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-huizhou-yan": {
       "name": "Huizhou Yan-te",
-      "oneLine": "En oolong i klippte-stil tillverkad från Wuyi-kultivarer i Huidong, Guangdong, med rostdoft och fast ram.",
+      "oneLine": "En oolong i klippte-stil tillverkad från Wuyi-kultivarer i Huidong — Guangdong, med rostdoft och fast ram.",
       "oxidation": "50%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6647,7 +6647,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-jinguanyin": {
       "name": "Jin Guanyin",
-      "oneLine": "Ett kultivarte från Fujian korsat från Tieguanyin och Huangdan, kännetecknat av ljusa blommor och gyllene tevatten.",
+      "oneLine": "Ett kultivarte från Fujian korsat från Tieguanyin och Huangdan — kännetecknat av ljusa blommor och gyllene tevatten.",
       "oxidation": "30%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6663,7 +6663,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-longzhou": {
       "name": "Longzhou-oolong",
-      "oneLine": "En modern regional oolong tillverkad från Jin Xuan i Longzhou, Guangxi, med mjuka blommor och rund sötma.",
+      "oneLine": "En modern regional oolong tillverkad från Jin Xuan i Longzhou — Guangxi, med mjuka blommor och rund sötma.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "5–7 bryggningar",
@@ -6679,7 +6679,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-nanjing-tulou": {
       "name": "Nanjing Tulou",
-      "oneLine": "En oolong under offentligt varumärke från tulou-landskapet i Nanjing, Fujian, centrerad kring den doftande Dangui-kultivaren.",
+      "oneLine": "En oolong under offentligt varumärke från tulou-landskapet i Nanjing — Fujian, centrerad kring den doftande Dangui-kultivaren.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "5–7 bryggningar",
@@ -6695,7 +6695,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-shiru": {
       "name": "Shiru (Wuyi-klippolong)",
-      "oneLine": "Shi Ru, en namngiven Wuyi-busk med mjuk, rundad textur och lång återkommande sötma över en rostad ram.",
+      "oneLine": "Shi Ru, en namngiven Wuyi-busk med mjuk — rundad textur och lång återkommande sötma över en rostad ram.",
       "oxidation": "55%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6711,7 +6711,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-shaxian-hongbian": {
       "name": "Shaxian Hongbian-te",
-      "oneLine": "En historisk oolong från Shaxian i Fujian, känd för sin röda bladkant och blommiga, fruktiga, honungslika doft.",
+      "oneLine": "En historisk oolong från Shaxian i Fujian — känd för sin röda bladkant och blommiga, fruktiga, honungslika doft.",
       "oxidation": "35%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "5–7 bryggningar",
@@ -6727,7 +6727,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-tengchong": {
       "name": "Tengchong-oolong",
-      "oneLine": "En oolong från Tengchongs vulkaniska högland i Yunnan, med Qingxin-blommor i lager över rik sötma och kropp.",
+      "oneLine": "En oolong från Tengchongs vulkaniska högland i Yunnan — med Qingxin-blommor i lager över rik sötma och kropp.",
       "oxidation": "45%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "5–7 bryggningar",
@@ -6743,7 +6743,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-xiyan": {
       "name": "Xiyan oolong",
-      "oneLine": "En regional oolong från berget Xiyan i Fenglang, Dabu, Guangdong, präglad av blom- och honungsdoft, mild sötma och återkommande sötma.",
+      "oneLine": "En regional oolong från berget Xiyan i Fenglang, Dabu — Guangdong, präglad av blom- och honungsdoft, mild sötma och återkommande sötma.",
       "oxidation": "45%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6759,7 +6759,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-yanping-gong": {
       "name": "Yanping oolong",
-      "oneLine": "En oolong från Yanping, Nanping, Fujian, som bär tributteets namn, med rik sötma och uthållighet över flera bryggningar.",
+      "oneLine": "En oolong från Yanping, Nanping, Fujian — som bär tributteets namn, med rik sötma och uthållighet över flera bryggningar.",
       "oxidation": "50%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6775,7 +6775,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-dancong-yulanxiang": {
       "name": "Yulanxiang Dancong",
-      "oneLine": "En dofttyp av Fenghuang Dancong med klar magnolialiknande blomdoft, honungssötma och lång eftersmak.",
+      "oneLine": "En dofttyp av Fenghuang Dancong med klar magnolialiknande blomdoft — honungssötma och lång eftersmak.",
       "oxidation": "35%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6791,7 +6791,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-yongfu-gaoshan": {
       "name": "Yongfu oolong",
-      "oneLine": "En klar, blommig oolong tillverkad i Taiwans högbergsstil i Yongfus höga trädgårdar, Zhangping, Fujian.",
+      "oneLine": "En klar, blommig oolong tillverkad i Taiwans högbergsstil i Yongfus höga trädgårdar — Zhangping, Fujian.",
       "oxidation": "25%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6807,7 +6807,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-zhaoan-baxian": {
       "name": "Zhao'an Baxian",
-      "oneLine": "En Minnan-oolong från Baxian-sorten förädlad i Zhao'an, präglad av hög, klar sortdoft och snabb återkommande sötma.",
+      "oneLine": "En Minnan-oolong från Baxian-sorten förädlad i Zhao'an — präglad av hög, klar sortdoft och snabb återkommande sötma.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6823,7 +6823,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-zhengzhai": {
       "name": "Zhengzhai-te",
-      "oneLine": "En regional oolong från Xianyou, Fujian, nedärvd under Zheng-släktens namn, präglad av klar brygd och mjukt spridande doft.",
+      "oneLine": "En regional oolong från Xianyou, Fujian — nedärvd under Zheng-släktens namn, präglad av klar brygd och mjukt spridande doft.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6839,7 +6839,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-zhangzhou-liuxiang": {
       "name": "Zhangzhou Liuxiang",
-      "oneLine": "En traditionell Minnan-oolong fullbordad genom blandning och förädling vid Zhangzhous tefabrik, med blomdoft som flödar länge under rostningen.",
+      "oneLine": "En traditionell Minnan-oolong fullbordad genom blandning och förädling vid Zhangzhous tefabrik — med blomdoft som flödar länge under rostningen.",
       "oxidation": "35%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6855,7 +6855,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-zhangzhou-sezhong": {
       "name": "Zhangzhou Sezhong",
-      "oneLine": "En oolong från södra Fujian blandad av flera sorter för balans och jämnhet, med blommor och rostning över rund sötma.",
+      "oneLine": "En oolong från södra Fujian blandad av flera sorter för balans och jämnhet — med blommor och rostning över rund sötma.",
       "oxidation": "45%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6871,7 +6871,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-zhangzhou-yizhichun": {
       "name": "Zhangzhou Yizhichun",
-      "oneLine": "En Minnan-oolong fullbordad genom blandning vid Zhangzhous tefabrik, präglad av klar blomdoft och vårteets fräschör.",
+      "oneLine": "En Minnan-oolong fullbordad genom blandning vid Zhangzhous tefabrik — präglad av klar blomdoft och vårteets fräschör.",
       "oxidation": "30%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -6887,7 +6887,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-aijiao": {
       "name": "Aijiao oolong",
-      "oneLine": "En oolong från en gammal, lågt växande sort i norra Fujian, präglad av blom- och fruktdoft och tjock sötma.",
+      "oneLine": "En oolong från en gammal, lågt växande sort i norra Fujian — präglad av blom- och fruktdoft och tjock sötma.",
       "oxidation": "40%",
       "ratioNote": "5 g till 110 ml i en gaiwan",
       "rounds": "6–8 bryggningar",
@@ -7047,7 +7047,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-qiyun": {
       "name": "Qiyun (TTES nr 23)",
-      "oneLine": "En småbladig svartte-sort uppfödd i Taiwan från Qimen-frö, med blom- och fruktdoft och ljus orange-röd brygd.",
+      "oneLine": "En småbladig svartte-sort uppfödd i Taiwan från Qimen-frö — med blom- och fruktdoft och ljus orange-röd brygd.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7063,7 +7063,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-xinyang-hong": {
       "name": "Xinyang Hong",
-      "oneLine": "Svart te från Xinyang, hem för Maojian-grönt te, med klar blomdoft och len sötma.",
+      "oneLine": "Svart te från Xinyang, hem för Maojian-grönt te — med klar blomdoft och len sötma.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7079,7 +7079,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-yinghong-1": {
       "name": "Yinghong nr 1",
-      "oneLine": "En svartte-sort av Assam-härstamning från Yingde, Guangdong, en fast fyllig kopp med blomlyft.",
+      "oneLine": "En svartte-sort av Assam-härstamning från Yingde — Guangdong, en fast fyllig kopp med blomlyft.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7095,7 +7095,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-yinghong-9": {
       "name": "Yinghong nr 9",
-      "oneLine": "Den signaturstora storbladiga sorten för Yingde-svartte, med gyllene knoppar och honungssötma.",
+      "oneLine": "Den signaturstora storbladiga sorten för Yingde-svartte — med gyllene knoppar och honungssötma.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7111,7 +7111,7 @@ window.TEAFaiDataSv = (function () {
     },
     "white-baijian": {
       "name": "Baijian vitt te",
-      "oneLine": "Ett vitt te från de stora enstaka knopparna av Yunnans Jinggu Dabai, präglat av spetsiga vitduniga toppar och klar sötma.",
+      "oneLine": "Ett vitt te från de stora enstaka knopparna av Yunnans Jinggu Dabai — präglat av spetsiga vitduniga toppar och klar sötma.",
       "oxidation": "5%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -7127,7 +7127,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-dayeqing": {
       "name": "Dayeqing gult te",
-      "oneLine": "Ett storbladigt gult te från Guangdong, gulnat till en gyllene brygd med kokt spannmåls rostighet och mjuk sötma.",
+      "oneLine": "Ett storbladigt gult te från Guangdong — gulnat till en gyllene brygd med kokt spannmåls rostighet och mjuk sötma.",
       "oxidation": "15%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -7207,7 +7207,7 @@ window.TEAFaiDataSv = (function () {
     },
     "yellow-zhonghuang-1": {
       "name": "Gult te av kultivaren Zhonghuang nr 1 med gula blad",
-      "oneLine": "Gult te av Zhonghuang nr 1, en kultivar vars blad växer gula – mycket sötma, lite strävhet.",
+      "oneLine": "Gult te av Zhonghuang nr 1, en kultivar vars blad växer gula — mycket sötma, lite strävhet.",
       "oxidation": "10%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 bryggningar",
@@ -7223,7 +7223,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-hubei-qingzhuan": {
       "name": "Qingzhuan-tegelte från Hubei",
-      "oneLine": "Qingzhuan-tegelte från Hubei, pressat av lao qing cha, med rostad arom, tung kropp och stilla sötma.",
+      "oneLine": "Qingzhuan-tegelte från Hubei, pressat av lao qing cha — med rostad arom, tung kropp och stilla sötma.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 200 ml",
       "rounds": "5–7 bryggningar",
@@ -7239,7 +7239,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-huazhuan": {
       "name": "Huazhuan-mönstrat tegelte från Anhua",
-      "oneLine": "Det mönstrade tegelteet från Anhua, Hunan – ett mörkt te med mönstrad yta, dadellik sötma och tjock kropp.",
+      "oneLine": "Det mönstrade tegelteet från Anhua, Hunan — ett mörkt te med mönstrad yta, dadellik sötma och tjock kropp.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 200 ml",
       "rounds": "5–7 bryggningar",
@@ -7255,7 +7255,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-jietan-hei": {
       "name": "Mörkt Jietan-te",
-      "oneLine": "Ett mörkt te högfermenterat av blad runt Jietan i Yuanling, Hunan, centrerat kring lagrad arom, träig jujubelik sötma och tjock kropp.",
+      "oneLine": "Ett mörkt te högfermenterat av blad runt Jietan i Yuanling — Hunan, centrerat kring lagrad arom, träig jujubelik sötma och tjock kropp.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 200 ml",
       "rounds": "5–7 bryggningar",
@@ -7271,7 +7271,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-pukeng": {
       "name": "Mörkt Pukeng-te",
-      "oneLine": "Ett mörkt te från trakten kring Pukeng by, Shitan stad, Qingyuan, Guangdong, vars omångning och högfermentering ger klar sötma och lagrad arom.",
+      "oneLine": "Ett mörkt te från trakten kring Pukeng by, Shitan stad, Qingyuan — Guangdong, vars omångning och högfermentering ger klar sötma och lagrad arom.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 200 ml",
       "rounds": "5–7 bryggningar",
@@ -7287,7 +7287,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-sheqian": {
       "name": "Mörkt Sheqian-te från tidig vår",
-      "oneLine": "Tidigt vårblad plockat före vårens she-dag och tillverkat med mörkte-metod, som behåller ungbladets klarhet under fermenteringens mjukhet.",
+      "oneLine": "Tidigt vårblad plockat före vårens she-dag och tillverkat med mörkte-metod — som behåller ungbladets klarhet under fermenteringens mjukhet.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 200 ml",
       "rounds": "5–7 bryggningar",
@@ -7303,7 +7303,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-bianzi": {
       "name": "Flätat pu'er-te",
-      "oneLine": "Pu'er-blad flätat till en fläta; smaken beror inte på formen utan på om basbladet är rått eller moget.",
+      "oneLine": "Pu'er-blad flätat till en fläta — smaken beror inte på formen utan på om basbladet är rått eller moget.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 110 ml",
       "rounds": "6–8 bryggningar",
@@ -7319,7 +7319,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-bazi": {
       "name": "Bundlat pu'er-te",
-      "oneLine": "Pu'er-blad bundet i knippen; smaken beror inte på formen utan på om basbladet är rått eller moget.",
+      "oneLine": "Pu'er-blad bundet i knippen — smaken beror inte på formen utan på om basbladet är rått eller moget.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 110 ml",
       "rounds": "6–8 bryggningar",
@@ -7335,7 +7335,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-dahonggan": {
       "name": "Dahonggan citrus-pu'er",
-      "oneLine": "Citrus-pu'er packat i moget rött mandarinskal, som lägger söt skalarom över det mogna pu'er-teets runda sötma.",
+      "oneLine": "Citrus-pu'er packat i moget rött mandarinskal — som lägger söt skalarom över det mogna pu'er-teets runda sötma.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "8 g till 200 ml",
       "rounds": "5–7 bryggningar",
@@ -7351,7 +7351,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-jingua-gong": {
       "name": "Jingua Gong melonformat pu'er",
-      "oneLine": "Pu'er från Yunnan pressat till melonform, tillverkat i både råa och mogna versioner med mycket olika vätska och strävhet.",
+      "oneLine": "Pu'er från Yunnan pressat till melonform — tillverkat i både råa och mogna versioner med mycket olika vätska och strävhet.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "7 g till 100 ml",
       "rounds": "6–8 bryggningar",
@@ -7367,7 +7367,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-suiyinzi": {
       "name": "Suiyinzi-klumpar av moget pu'er",
-      "oneLine": "Små trimmade klumpar bildade under högfermentering av moget pu'er, som ger en mörk vätska och jujubelik sötma som öppnar sig långsamt.",
+      "oneLine": "Små trimmade klumpar bildade under högfermentering av moget pu'er — som ger en mörk vätska och jujubelik sötma som öppnar sig långsamt.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "7 g till 100 ml",
       "rounds": "6–8 bryggningar",
@@ -7383,7 +7383,7 @@ window.TEAFaiDataSv = (function () {
     },
     "blend-bailanhua": {
       "name": "Baiyulan Hua Cha",
-      "oneLine": "Ett doftande te som för rik vit champaca-parfym in i grönt te, med krämiga söta blommor över en klar vätska.",
+      "oneLine": "Ett doftande te som för rik vit champaca-parfym in i grönt te — med krämiga söta blommor över en klar vätska.",
       "oxidation": "0% (bas av grönt te)",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3 bryggningar",
@@ -7399,7 +7399,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-lily": {
       "name": "Liljeblomste",
-      "oneLine": "En infusion av torkade liljeblad, präglad av mild blomdoft och mjuk sötma.",
+      "oneLine": "En infusion av torkade liljeblad — präglad av mild blomdoft och mjuk sötma.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7415,7 +7415,7 @@ window.TEAFaiDataSv = (function () {
     },
     "blend-daidaihua": {
       "name": "Daidaihua Cha",
-      "oneLine": "En koffeinfri örtinfusion av torkade pomeransblommor, ljus och klar med mild bitterhet som övergår i sötma.",
+      "oneLine": "En koffeinfri örtinfusion av torkade pomeransblommor — ljus och klar med mild bitterhet som övergår i sötma.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3 bryggningar",
@@ -7431,7 +7431,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-azalea": {
       "name": "Azaleablomste",
-      "oneLine": "Ett vårblomste av torkad ätbar azalea, präglat av blekrosa vätska och mild blomdoft.",
+      "oneLine": "Ett vårblomste av torkad ätbar azalea — präglat av blekrosa vätska och mild blomdoft.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7447,7 +7447,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-senna": {
       "name": "Sennabladste",
-      "oneLine": "Ett medicinskt material av torkade sennablad; drick det inte som vardagsdryck och kontrollera varningar först.",
+      "oneLine": "Ett medicinskt material av torkade sennablad — drick det inte som vardagsdryck och kontrollera varningar först.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 250 ml",
       "rounds": "1 bryggning (endast vid behov)",
@@ -7463,7 +7463,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-hongqiaomei": {
       "name": "Hongqiaomei-blomste",
-      "oneLine": "Torkade små rosa blomkorgar njutna för färg och form; bekräftelse av vetenskapligt namn är inkonsekvent.",
+      "oneLine": "Torkade små rosa blomkorgar njutna för färg och form — bekräftelse av vetenskapligt namn är inkonsekvent.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7479,7 +7479,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-jiaogulan": {
       "name": "Jiaogulan-te",
-      "oneLine": "Ett ersättningste av torkade jiaogulan-blad och stjälkar, präglat av sötma som cirklar bakom svag bitterhet.",
+      "oneLine": "Ett ersättningste av torkade jiaogulan-blad och stjälkar — präglat av sötma som cirklar bakom svag bitterhet.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7495,7 +7495,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-honeysuckle": {
       "name": "Kaprifolblomste",
-      "oneLine": "Torkade kaprifolknoppar, präglade av honungslik blomdoft och lätt bitterhet.",
+      "oneLine": "Torkade kaprifolknoppar — präglade av honungslik blomdoft och lätt bitterhet.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7511,7 +7511,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-calendula": {
       "name": "Ringblomste",
-      "oneLine": "Ett blomste av torkade ringblomskronblad, präglat av gyllene vätska och lätt bitterhet.",
+      "oneLine": "Ett blomste av torkade ringblomskronblad — präglat av gyllene vätska och lätt bitterhet.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7527,7 +7527,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-carnation": {
       "name": "Nejlikblomste",
-      "oneLine": "Ett blomste av torkade ätbara nejlikkronblad, präglat av blekrosa vätska och mild doft.",
+      "oneLine": "Ett blomste av torkade ätbara nejlikkronblad — präglat av blekrosa vätska och mild doft.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7543,7 +7543,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-kuding": {
       "name": "Kuding-te",
-      "oneLine": "Ett blad-ersättningste med stark bitterhet och sötma bakom, draget litet och kort.",
+      "oneLine": "Ett blad-ersättningste med stark bitterhet och sötma bakom — draget litet och kort.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "2 g till 250 ml",
       "rounds": "3 bryggningar",
@@ -7559,7 +7559,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-lotus-seed-heart": {
       "name": "Te av lotusplumula",
-      "oneLine": "Ett ersättningste av torkade gröna lotusplumulor, präglat av klar bitterhet och sötma bakom.",
+      "oneLine": "Ett ersättningste av torkade gröna lotusplumulor — präglat av klar bitterhet och sötma bakom.",
       "oxidation": "Ej tillämpligt (örtte)",
       "ratioNote": "1 g till 200 ml",
       "rounds": "2–3 bryggningar",
@@ -7575,7 +7575,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-luobuma": {
       "name": "Luobuma-te",
-      "oneLine": "Ett luobuma-bladersättningste från Xinjiang-regionen, präglat av grön arom och enkel svag sötma.",
+      "oneLine": "Ett luobuma-bladersättningste från Xinjiang-regionen — präglat av grön arom och enkel svag sötma.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "3 g till 300 ml",
       "rounds": "2–3 bryggningar",
@@ -7591,7 +7591,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-peony-flower": {
       "name": "Pionblomste",
-      "oneLine": "Ett blomste av hel torkad pion, präglat av honungslik doft och klar sötma.",
+      "oneLine": "Ett blomste av hel torkad pion — präglat av honungslik doft och klar sötma.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "2 g till 300 ml",
       "rounds": "2–3 bryggningar",
@@ -7607,7 +7607,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-lemon-slice": {
       "name": "Torkat citronte",
-      "oneLine": "En infusion av tunna torkade citronskivor, präglad av syrlighet och skalarom.",
+      "oneLine": "En infusion av tunna torkade citronskivor — präglad av syrlighet och skalarom.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "5 g (cirka 2 skivor) till 300 ml",
       "rounds": "2–3 bryggningar",
@@ -7623,7 +7623,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-apple-blossom": {
       "name": "Äppelblomste",
-      "oneLine": "Ett blomste av torkade våräppelknoppar, präglat av mild doft och äppellik sötma.",
+      "oneLine": "Ett blomste av torkade våräppelknoppar — präglat av mild doft och äppellik sötma.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "2 g till 300 ml",
       "rounds": "2–3 bryggningar",
@@ -7639,7 +7639,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-hawthorn": {
       "name": "Hagtornste",
-      "oneLine": "Ett ersättningste av torkad hagtornsfrukt kokad, präglat av sötsur röd smak.",
+      "oneLine": "Ett ersättningste av torkad hagtornsfrukt kokad — präglat av sötsur röd smak.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "10 g till 500 ml",
       "rounds": "2 bryggningar",
@@ -7655,7 +7655,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-sanbaozha": {
       "name": "Sanbao Zha",
-      "oneLine": "Saltad oliv inslagen i Xinhui-chenpi och lagrad, präglad av saltsur citrusdoft.",
+      "oneLine": "Saltad oliv inslagen i Xinhui-chenpi och lagrad — präglad av saltsur citrusdoft.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "1 stycke (cirka 8 g) till 800 ml",
       "rounds": "2 bryggningar",
@@ -7671,7 +7671,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-sanqi-flower": {
       "name": "Sanqiblomte",
-      "oneLine": "Ett ersättningste av torkade sanqiknoppar från Yunnan, präglat av ginsengliknande doft och sötma bakom beskan.",
+      "oneLine": "Ett ersättningste av torkade sanqiknoppar från Yunnan — präglat av ginsengliknande doft och sötma bakom beskan.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "2 g till 300 ml",
       "rounds": "2–3 infusioner",
@@ -7687,7 +7687,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-peach-blossom": {
       "name": "Persikoblomte",
-      "oneLine": "Ett blomte av torkad blekrosa persikoblom, präglat av mild vårdoft och enkel smak.",
+      "oneLine": "Ett blomte av torkad blekrosa persikoblom — präglat av mild vårdoft och enkel smak.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "2 g till 300 ml",
       "rounds": "2–3 infusioner",
@@ -7703,7 +7703,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-xinhui-chenpi": {
       "name": "Xinhui Chenpi",
-      "oneLine": "Mandarinskal som torkats och lagrats länge, präglat av koncentrerad citrusdoft från Xinhui chazhi-gan-skal.",
+      "oneLine": "Mandarinskal som torkats och lagrats länge — präglat av koncentrerad citrusdoft från Xinhui chazhi-gan-skal.",
       "oxidation": "Ej tillämpligt (ingrediens / örtinfusion)",
       "ratioNote": "3 g (en bit) till 500 ml",
       "rounds": "2 infusioner",
@@ -7719,7 +7719,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-china-rose": {
       "name": "Kinaroste",
-      "oneLine": "Torkade knoppar av kinaros (Rosa chinensis), en återblommande ros, som ger klar rosdoft med mild sötma och lätt beska.",
+      "oneLine": "Torkade knoppar av kinaros (Rosa chinensis) — en återblommande ros, som ger klar rosdoft med mild sötma och lätt beska.",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "3 g till 300 ml",
       "rounds": "2–3 infusioner",
@@ -7735,7 +7735,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-bamboo-leaf": {
       "name": "Bambubladte",
-      "oneLine": "Torkade unga bambublad, en koffeinfri infusion med grön, gräsig doft och klar, mild sötma. Det är en annan växt än medicinala danzhuye (Lophatherum).",
+      "oneLine": "Torkade unga bambublad, en koffeinfri infusion med grön, gräsig doft och klar, mild sötma — Det är en annan växt än medicinala danzhuye (Lophatherum).",
       "oxidation": "Ej tillämpligt (örtinfusion)",
       "ratioNote": "3 g till 300 ml",
       "rounds": "2–3 infusioner",
@@ -7751,7 +7751,7 @@ window.TEAFaiDataSv = (function () {
     },
     "blend-zhulanhua": {
       "name": "Zhulanblomte",
-      "oneLine": "Shexian grönt te doftsatt med zhulanblommor, eleganta små gula blommor över en klar grön smak.",
+      "oneLine": "Shexian grönt te doftsatt med zhulanblommor — eleganta små gula blommor över en klar grön smak.",
       "oxidation": "0% (bas av grönt te)",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 infusioner",
@@ -7767,7 +7767,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-malawi": {
       "name": "Malawiskt svart te",
-      "oneLine": "Svart te från Afrikas äldsta kontinuerligt verksamma kommersiella teindustri, djupt i vätska och piggt i styrka.",
+      "oneLine": "Svart te från Afrikas äldsta kontinuerligt verksamma kommersiella teindustri — djupt i vätska och piggt i styrka.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "1–2 infusioner",
@@ -7783,7 +7783,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-java": {
       "name": "Svart te från Java",
-      "oneLine": "Ortodoxt svart te från Priangan-höglandet på västra Java, med malt och torkad frukt över en ren pigghet.",
+      "oneLine": "Ortodoxt svart te från Priangan-höglandet på västra Java — med malt och torkad frukt över en ren pigghet.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 infusioner",
@@ -7831,7 +7831,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-huangdan": {
       "name": "Huang Dan",
-      "oneLine": "En oolongkultivar från Luoyan, Anxi; det representativa teet som görs av den är Huang Jin Gui.",
+      "oneLine": "En oolongkultivar från Luoyan, Anxi — det representativa teet som görs av den är Huang Jin Gui.",
       "oxidation": "cirka 35%",
       "ratioNote": "7 g i en 110 ml gaiwan",
       "rounds": "6 infusioner",
@@ -7847,7 +7847,7 @@ window.TEAFaiDataSv = (function () {
     },
     "oolong-yingzhi-hongxin": {
       "name": "Yingzhi Hongxin",
-      "oneLine": "En taiwanesisk lantraskultivar, pollenförälder till Jin Xuan och fröförälder till Cuiyu, vid roten av Taiwans oolongförädling.",
+      "oneLine": "En taiwanesisk lantraskultivar — pollenförälder till Jin Xuan och fröförälder till Cuiyu, vid roten av Taiwans oolongförädling.",
       "oxidation": "cirka 25%",
       "ratioNote": "5 g i 150 ml",
       "rounds": "5 infusioner",
@@ -7863,7 +7863,7 @@ window.TEAFaiDataSv = (function () {
     },
     "blend-peach-oolong": {
       "name": "Persiko-oolong",
-      "oneLine": "Taiwanesisk oolong doftsatt med persika och blandad med torkade persikobitar, mogen vitpersikosötma som sprider sig över lätta blommor.",
+      "oneLine": "Taiwanesisk oolong doftsatt med persika och blandad med torkade persikobitar — mogen vitpersikosötma som sprider sig över lätta blommor.",
       "oxidation": "cirka 20–40% (beror på basen)",
       "ratioNote": "3 g till 200 ml",
       "rounds": "3–4 infusioner",
@@ -7879,7 +7879,7 @@ window.TEAFaiDataSv = (function () {
     },
     "blend-yuzu-puer": {
       "name": "Yuzu Pu'er",
-      "oneLine": "Mogen pu'er doftsatt med yuzuskal, dess besksöta ljusa parfym lagrad över moget teets sötma.",
+      "oneLine": "Mogen pu'er doftsatt med yuzuskal — dess besksöta ljusa parfym lagrad över moget teets sötma.",
       "oxidation": "Efterfermenterad · mogen",
       "ratioNote": "5 g till 200 ml, en sköljning",
       "rounds": "6–8 infusioner",
@@ -7895,7 +7895,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-azores": {
       "name": "Svart te från Azorerna",
-      "oneLine": "Svart te från São Miguel, en vulkanisk atlantö, med klar vätska och mjuk maltsötma.",
+      "oneLine": "Svart te från São Miguel — en vulkanisk atlantö, med klar vätska och mjuk maltsötma.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2 infusioner",
@@ -7911,7 +7911,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-krasnodar": {
       "name": "Krasnodar svart te",
-      "oneLine": "Svart te från Sochi-distriktet vid Svarta havet, med djup vätska, smakrik maltarom och klar strävhet.",
+      "oneLine": "Svart te från Sochi-distriktet vid Svarta havet — med djup vätska, smakrik maltarom och klar strävhet.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2 infusioner",
@@ -7927,7 +7927,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-lankaran": {
       "name": "Lankaran svart te",
-      "oneLine": "Svart te från Lankaran vid Kaspiska havets kust, med djup vätska, maltsötma och fast kropp.",
+      "oneLine": "Svart te från Lankaran vid Kaspiska havets kust — med djup vätska, maltsötma och fast kropp.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2 infusioner",
@@ -7943,7 +7943,7 @@ window.TEAFaiDataSv = (function () {
     },
     "black-charleston": {
       "name": "Charleston svart te",
-      "oneLine": "Svart te odlat på Wadmalaw Island i USA, med klar vätska och mjuk maltsötma.",
+      "oneLine": "Svart te odlat på Wadmalaw Island i USA — med klar vätska och mjuk maltsötma.",
       "oxidation": "100%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2 infusioner",
@@ -7959,7 +7959,7 @@ window.TEAFaiDataSv = (function () {
     },
     "etc-cascara": {
       "name": "Cascara",
-      "oneLine": "En infusion av torkat kaffebärsskal och fruktkött, syrlig och söt som russin och hibiskus.",
+      "oneLine": "En infusion av torkat kaffebärsskal och fruktkött — syrlig och söt som russin och hibiskus.",
       "oxidation": "Ingen oxidering · lågt koffein",
       "ratioNote": "5 g till 200 ml",
       "rounds": "2 infusioner",
@@ -7975,7 +7975,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-dandelion": {
       "name": "Maskroste",
-      "oneLine": "Rostad maskrosrot eller torkat blad infunderat, smakrik rostarom och beska.",
+      "oneLine": "Rostad maskrosrot eller torkat blad infunderat — smakrik rostarom och beska.",
       "oxidation": "Ingen oxidering · koffeinfri",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2 infusioner",
@@ -7991,7 +7991,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-mogwa": {
       "name": "Kvitten-te",
-      "oneLine": "Koreansk vinterdryck av kvitten konserverad i honung eller socker, upplöst varm; stark arom, sötsyrlig.",
+      "oneLine": "Koreansk vinterdryck av kvitten konserverad i honung eller socker, upplöst varm — stark arom, sötsyrlig.",
       "oxidation": "Ingen oxidering · koffeinfri",
       "ratioNote": "2 msk sirap till 200 ml",
       "rounds": "1 portion",
@@ -8007,7 +8007,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-pine": {
       "name": "Tallbarrste",
-      "oneLine": "Torkade tallskott infunderade, klar talldoft och enkel smak.",
+      "oneLine": "Torkade tallskott infunderade — klar talldoft och enkel smak.",
       "oxidation": "Ingen oxidering · koffeinfri",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2 infusioner",
@@ -8023,7 +8023,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-karigane": {
       "name": "Karigane",
-      "oneLine": "Ett japanskt stjälkte från gyokuro- och fin sencha-stjälkar, sött och mjukt smakrikt med lite beska.",
+      "oneLine": "Ett japanskt stjälkte från gyokuro- och fin sencha-stjälkar — sött och mjukt smakrikt med lite beska.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 infusioner",
@@ -8039,7 +8039,7 @@ window.TEAFaiDataSv = (function () {
     },
     "dark-batabata": {
       "name": "Batabatacha",
-      "oneLine": "Ett mörkt te från Asahi, Toyama, mögelfermenterat från sommarblad, sedan kokat och vispat till skum.",
+      "oneLine": "Ett mörkt te från Asahi, Toyama — mögelfermenterat från sommarblad, sedan kokat och vispat till skum.",
       "oxidation": "Efterfermenterat",
       "ratioNote": "5 g till 300 ml",
       "rounds": "2 portioner",
@@ -8055,7 +8055,7 @@ window.TEAFaiDataSv = (function () {
     },
     "green-sayama": {
       "name": "Sayama-te",
-      "oneLine": "Sencha från tjocka blad i sydvästra Saitama, präglad av stark slutupphettning och kraftfull smak.",
+      "oneLine": "Sencha från tjocka blad i sydvästra Saitama — präglad av stark slutupphettning och kraftfull smak.",
       "oxidation": "0%",
       "ratioNote": "3 g till 200 ml",
       "rounds": "2–3 infusioner",
@@ -8247,7 +8247,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-geranium": {
       "name": "Pelargon",
-      "oneLine": "Doftpelargonblad som dragits, med ros, citron och örtig friskhet; inte äkta Geranium.",
+      "oneLine": "Doftpelargonblad som dragits, med ros, citron och örtig friskhet — inte äkta Geranium.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g (2–3 blad) till 200 ml",
       "rounds": "2 bryggningar",
@@ -8327,7 +8327,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-nurungji": {
       "name": "Nurungji",
-      "oneLine": "Skorpat grytris kokt till en dryck, rostat ris umami och mild sötma.",
+      "oneLine": "Skorpat grytris kokt till en dryck — rostat ris umami och mild sötma.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "30 g nurungji till 500 ml",
       "rounds": "2 bryggningar",
@@ -8343,7 +8343,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-angelica": {
       "name": "Angelika",
-      "oneLine": "Avkok på angelikarot, söt kryddig örtarom; artåtskillnad krävs.",
+      "oneLine": "Avkok på angelikarot, söt kryddig örtarom — artåtskillnad krävs.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "5 g till 500 ml",
       "rounds": "2 bryggningar",
@@ -8359,7 +8359,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-camellia": {
       "name": "Kamelia",
-      "oneLine": "Torkad kameliablomma som dragits, blekrosa dryck och mild blomarom; inte bladte.",
+      "oneLine": "Torkad kameliablomma som dragits, blekrosa dryck och mild blomarom — inte bladte.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g (2–3 blommor) till 300 ml",
       "rounds": "2 bryggningar",
@@ -8375,7 +8375,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-magnolia": {
       "name": "Magnolia",
-      "oneLine": "Torkade magnoliaknoppar som dragits, kryddig sval blomarom.",
+      "oneLine": "Torkade magnoliaknoppar som dragits — kryddig sval blomarom.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g (3–4 knoppar) till 300 ml",
       "rounds": "2 bryggningar",
@@ -8391,7 +8391,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-cherryblossom": {
       "name": "Körsbärsblomma",
-      "oneLine": "Saltinlagd körsbärsblomma öppnad med hett vatten, blekrosa blomma och mild sälta.",
+      "oneLine": "Saltinlagd körsbärsblomma öppnad med hett vatten — blekrosa blomma och mild sälta.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "3 g inlagda blommor (2–3 blommor) till 200 ml",
       "rounds": "2 bryggningar",
@@ -8407,7 +8407,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-loquat": {
       "name": "Mispel",
-      "oneLine": "Torkat mispelblad som kokts av, enkel klar smak med lätt beska bakom.",
+      "oneLine": "Torkat mispelblad som kokts av — enkel klar smak med lätt beska bakom.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "3 g till 500 ml",
       "rounds": "2 bryggningar",
@@ -8423,7 +8423,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-cinnamon": {
       "name": "Kanel",
-      "oneLine": "Kanelbark som kokts av, söt kryddig arom; kassia och Ceylon är olika arter.",
+      "oneLine": "Kanelbark som kokts av, söt kryddig arom — kassia och Ceylon är olika arter.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "5 g (en stång) till 500 ml",
       "rounds": "2 bryggningar",
@@ -8439,7 +8439,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-tamarind": {
       "name": "Tamarind",
-      "oneLine": "Tamarindmassa upplöst i vatten, syrlighet först och sötma bakom.",
+      "oneLine": "Tamarindmassa upplöst i vatten — syrlighet först och sötma bakom.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "10 g massa till 500 ml",
       "rounds": "2 bryggningar",
@@ -8455,7 +8455,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-marjoram": {
       "name": "Mejram",
-      "oneLine": "Mejramblad som dragits, söt varm örtarom; en annan art än oregano.",
+      "oneLine": "Mejramblad som dragits, söt varm örtarom — en annan art än oregano.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g till 200 ml",
       "rounds": "2 bryggningar",
@@ -8471,7 +8471,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-acacia": {
       "name": "Akacia",
-      "oneLine": "Torkade Robinia-blommor som dragits, honungslik söt blomarom; inte äkta Acacia.",
+      "oneLine": "Torkade Robinia-blommor som dragits, honungslik söt blomarom — inte äkta Acacia.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g till 300 ml",
       "rounds": "2 bryggningar",
@@ -8487,7 +8487,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-edelweiss": {
       "name": "Edelweiss",
-      "oneLine": "Odlad edelweissblommor som dragits, enkel klar smak med lätta blomtoner.",
+      "oneLine": "Odlad edelweissblommor som dragits — enkel klar smak med lätta blomtoner.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g till 300 ml",
       "rounds": "2 bryggningar",
@@ -8503,7 +8503,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-osmanthus": {
       "name": "Osmanthus",
-      "oneLine": "Osmanthusblommor ensamma dragna, aprikos- och persikolik söt blomarom.",
+      "oneLine": "Osmanthusblommor ensamma dragna — aprikos- och persikolik söt blomarom.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g blommor (2 tsk) till 300 ml",
       "rounds": "3 bryggningar",
@@ -8519,7 +8519,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-celosia": {
       "name": "Celosia",
-      "oneLine": "Torkade celosiablommor som dragits, blekrosa dryck, klar enkel smak.",
+      "oneLine": "Torkade celosiablommor som dragits — blekrosa dryck, klar enkel smak.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "3 g blommor till 300 ml",
       "rounds": "3 bryggningar",
@@ -8535,7 +8535,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-violet": {
       "name": "Viol",
-      "oneLine": "Torkade violblommor som dragits, violett dryck som skiftar till rosa med syra.",
+      "oneLine": "Torkade violblommor som dragits — violett dryck som skiftar till rosa med syra.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g blommor till 300 ml",
       "rounds": "3 bryggningar",
@@ -8551,7 +8551,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-iris": {
       "name": "Iris",
-      "oneLine": "Iris dricks inte vanligtvis som te; denna post är för encyklopedisk dokumentation.",
+      "oneLine": "Iris dricks inte vanligtvis som te — denna post är för encyklopedisk dokumentation.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g blommor till 300 ml",
       "rounds": "2 bryggningar",
@@ -8567,7 +8567,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-pansy": {
       "name": "Pensé",
-      "oneLine": "Penséblommor odlade för livsmedel som dragits, färgintresse och mild arom.",
+      "oneLine": "Penséblommor odlade för livsmedel som dragits — färgintresse och mild arom.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g blommor till 300 ml",
       "rounds": "3 bryggningar",
@@ -8583,7 +8583,7 @@ window.TEAFaiDataSv = (function () {
     },
     "herb-freesia": {
       "name": "Freesia",
-      "oneLine": "Freesia dricks inte vanligtvis som te; denna post är för encyklopedisk dokumentation.",
+      "oneLine": "Freesia dricks inte vanligtvis som te — denna post är för encyklopedisk dokumentation.",
       "oxidation": "Ingen · koffeinfri",
       "ratioNote": "2 g blommor till 300 ml",
       "rounds": "2 bryggningar",
@@ -8664,7 +8664,7 @@ window.TEAFaiDataSv = (function () {
       "keep": "Lätt oxiderade stilar bör förseglas och kylas eller frysas efter öppning; kraftigt rostat Wuyi-klippte och traditionell Tieguanyin håller bra i rumstemperatur. Brygg om använda blad inom dagen.",
       "keywords": "oriental beauty högfjäll alishan shanlinxi lishan wuyi klippa da hong pao tieguanyin stötning rostning klipprim",
       "name": "Oolongte",
-      "oneLine": "Halvoxideringens konst: att stanna exakt vid den punkt du vill.",
+      "oneLine": "Halvoxideringens konst — att stanna exakt vid den punkt du vill.",
       "oxidation": "15–70%",
       "pairing": "Grillat kött, ost och frukt. Oolong-mjölkte: 8 g Tieguanyin i 200 ml vid 95 °C i 4 minuter, sedan 150 ml mjölk. Oolong highball: 60 ml oolong, 45 ml whisky, 90 ml soda.",
       "process": "Vissnande → stötning (fyra till åtta omgångar eller mer) → upphettning → rullning → torkning → rostning. Bladkanterna oxiderar där bladen stöter mot varandra — ”grönt blad, röd kant” — och det är oolongens hjärta.",
@@ -8684,7 +8684,7 @@ window.TEAFaiDataSv = (function () {
       "keep": "Kontrollera produktionsdatumet och tänk i termer av ett år. En ogenomskinlig, förseglad burk borta från ljus, luft och lukter, och borta från kryddor eller kaffe.",
       "keywords": "darjeeling assam uva keemun lapsang souchong golden tips CTC orthodox mjölkte scone rök",
       "name": "Svart te",
-      "oneLine": "Fullt oxiderat. Den röda färgen och styrkan att bära mjölk kommer härifrån.",
+      "oneLine": "Fullt oxiderat — Den röda färgen och styrkan att bära mjölk kommer härifrån.",
       "oxidation": "80–95%",
       "pairing": "Darjeeling med scones och frukttårtor; Assam med bagels med färskost, smörad rostat bröd och chokladkaka; Keemun med mörk choklad.",
       "process": "Vissnande → rullning → oxidering (22–26 °C vid 90 % luftfuktighet i 2–4 timmar) → torkning (varmluft över 100 °C ned till 3 % fukt). Allt ligger i rullningen: att bryta cellerna så att katekiner möter syre.",
@@ -8705,7 +8705,7 @@ window.TEAFaiDataSv = (function () {
       "keep": "20–25 °C, 60–70 % luftfuktighet, någonstans med luftrörelse och inga främmande lukter. Aldrig kylskåpet. Sheng gillar lite luft; shou kan förseglas.",
       "keywords": "pu-erh sheng shou wo dui theabrownin menghai yiwu jingmai liubao yixing sköljning efter måltid",
       "name": "Mörkt te · Pu-erh",
-      "oneLine": "Tid är ingen hållbarhet här; den är en ingrediens.",
+      "oneLine": "Tid är ingen hållbarhet här — den är en ingrediens.",
       "oxidation": "Efterfermenterat",
       "pairing": "Bra efter rika måltider, kinesisk mat och kött. Undvik tom mage; 30 minuter efter att ha ätit är bekvämt. Lägg mjölk och kondenserad mjölk i en stark shou så blir det pu-erh-mjölkte.",
       "process": "Sheng: vissnande → upphettning → rullning → torkning → pressning, sedan naturlig efterfermentering. Shou lägger till wo dui: fuktat blad vid 30–40 % fukt läggs i en meterhög hög och fermenteras vid 50–65 °C i 40–70 dagar.",
