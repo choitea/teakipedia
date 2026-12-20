@@ -8893,3 +8893,18 @@ img[data-save-photo] {
 .tea-photo.save-ready .detail-photo-mask {
   background: transparent;
 }
+
+/* 웹(넓은 화면)에서도 펼친 차 카드는 앱처럼 전체 폭으로 넓게 펼칩니다
+   (2026-12-20 CHOI). 전체 폭 규칙이 899px 이하에만 있어, 웹 2·3열
+   그리드에서는 펼친 카드가 한 칸 폭으로 좁게 남아 아래로 길게
+   뻗어나갔습니다. 계열 카드와 티백 펼친 카드도 같은 기준으로 맞춥니다. */
+@media (min-width: 900px) {
+  #teaList .tea-card.is-group,
+  #teaList .tea-card.open {
+    grid-column: 1 / -1;
+  }
+
+  #bagList .bag-card.open {
+    grid-column: 1 / -1;
+  }
+}
