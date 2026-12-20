@@ -1724,7 +1724,8 @@
     { hash: "4fc8c62ada752b0d2dae3546723a717a70c3cfc7adea3ef3477c82e2b48941fc", expiresAt: 1798086240842 },
     { hash: "d9d5d7b4b1a38ed2d1af85f11a025f44755334fd9fb155e0bf352628f6a152bf", expiresAt: 1798086240842 },
     { hash: "8d973d80e2daf456b4c46ee97934034d07dea62f00a92b4723bed0946ab56a64", expiresAt: 1798086240842 },
-    { hash: "2e424ae55e81b1b0371d5a3186544beeb1738e96190f392af7f6c73d7ea3c707", expiresAt: 1798187310977 }
+    { hash: "2e424ae55e81b1b0371d5a3186544beeb1738e96190f392af7f6c73d7ea3c707", expiresAt: 1798187310977 },
+    { hash: "221ae90ed3109158592ca5be97b83e885b15f43feb97319ef56968f4e862422a", expiresAt: 1798385760000 }
   ];
   /* 증정 코드 문구: 제목·설명·입력란·버튼·확인 실패·코드 오류·성공 (32개 언어) */
   var GIFT_CODE_TEXT = {
