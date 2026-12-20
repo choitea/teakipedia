@@ -3886,38 +3886,38 @@
       기록이 많으면 앱 안쪽에 떨어져 나가기가 안 되는 문제가 있었습니다) */
   function exitText(kind) {
     var map = {
-      ko: { ask: "티키피디아에서 나가시겠습니까?", leave: "나가기", cancel: "취소" },
-      en: { ask: "Leave TEAKIPEDIA?", leave: "Leave", cancel: "Cancel" },
-      "zh-CN": { ask: "要退出 TEAKIPEDIA 吗？", leave: "退出", cancel: "取消" },
-      "zh-TW": { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" },
-      yue: { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" },
-      ja: { ask: "TEAKIPEDIA を終了しますか？", leave: "終了", cancel: "キャンセル" },
-      hi: { ask: "क्या आप TEAKIPEDIA छोड़ना चाहते हैं?", leave: "छोड़ें", cancel: "रद्द करें" },
-      ar: { ask: "هل تريد مغادرة TEAKIPEDIA؟", leave: "مغادرة", cancel: "إلغاء" },
-      vi: { ask: "Bạn có muốn rời TEAKIPEDIA không?", leave: "Rời đi", cancel: "Hủy" },
-      fr: { ask: "Quitter TEAKIPEDIA ?", leave: "Quitter", cancel: "Annuler" },
-      th: { ask: "ต้องการออกจาก TEAKIPEDIA หรือไม่?", leave: "ออก", cancel: "ยกเลิก" },
-      es: { ask: "¿Salir de TEAKIPEDIA?", leave: "Salir", cancel: "Cancelar" },
-      ru: { ask: "Выйти из TEAKIPEDIA?", leave: "Выйти", cancel: "Отмена" },
-      tur: { ask: "TEAKIPEDIA'dan çıkmak istiyor musunuz?", leave: "Çık", cancel: "İptal" },
-      it: { ask: "Uscire da TEAKIPEDIA?", leave: "Esci", cancel: "Annulla" },
-      ms: { ask: "Keluar dari TEAKIPEDIA?", leave: "Keluar", cancel: "Batal" },
-      my: { ask: "TEAKIPEDIA မှ ထွက်လိုပါသလား?", leave: "ထွက်မည်", cancel: "ပယ်ဖျက်မည်" },
-      km: { ask: "តើអ្នកចង់ចាកចេញពី TEAKIPEDIA ទេ?", leave: "ចាកចេញ", cancel: "បោះបង់" },
-      mn: { ask: "TEAKIPEDIA-аас гарах уу?", leave: "Гарах", cancel: "Цуцлах" },
-      ind: { ask: "Keluar dari TEAKIPEDIA?", leave: "Keluar", cancel: "Batal" },
-      pt: { ask: "Sair do TEAKIPEDIA?", leave: "Sair", cancel: "Cancelar" },
-      de: { ask: "TEAKIPEDIA verlassen?", leave: "Verlassen", cancel: "Abbrechen" },
-      sv: { ask: "Lämna TEAKIPEDIA?", leave: "Lämna", cancel: "Avbryt" },
-      da: { ask: "Forlad TEAKIPEDIA?", leave: "Forlad", cancel: "Annuller" },
-      nl: { ask: "TEAKIPEDIA verlaten?", leave: "Verlaten", cancel: "Annuleren" },
-      pl: { ask: "Opuścić TEAKIPEDIA?", leave: "Opuść", cancel: "Anuluj" },
-      fi: { ask: "Poistutaanko TEAKIPEDIAsta?", leave: "Poistu", cancel: "Peruuta" },
-      he: { ask: "לצאת מ-TEAKIPEDIA?", leave: "יציאה", cancel: "ביטול" },
-      tl: { ask: "Lumabas sa TEAKIPEDIA?", leave: "Lumabas", cancel: "Kanselahin" },
-      sw: { ask: "Kuondoka TEAKIPEDIA?", leave: "Ondoka", cancel: "Ghairi" },
-      si: {"ask":"ටීකිපීඩියා වෙතින් ඉවත් වෙන්නද?","cancel":"අවලංගු කරන්න","leave":"ඉවත් වන්න"},
-      bn: {"ask":"TEAKIPEDIA থেকে বেরিয়ে যাবেন?","leave":"বেরিয়ে যান","cancel":"বাতিল করুন"}
+      ko: { ask: "티키피디아에서 나가시겠습니까?", leave: "나가기", cancel: "취소" , again: "뒤로 가기를 한 번 더 누르면 나갑니다", stay: "계속 사용하기" },
+      en: { ask: "Leave TEAKIPEDIA?", leave: "Leave", cancel: "Cancel" , again: "Press Back once more to leave", stay: "Keep using" },
+      "zh-CN": { ask: "要退出 TEAKIPEDIA 吗？", leave: "退出", cancel: "取消" , again: "再按一次返回键即可退出", stay: "继续使用" },
+      "zh-TW": { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" , again: "再按一次返回鍵即可離開", stay: "繼續使用" },
+      yue: { ask: "要離開 TEAKIPEDIA 嗎？", leave: "離開", cancel: "取消" , again: "再撳一次返回掣就可以離開", stay: "繼續使用" },
+      ja: { ask: "TEAKIPEDIA を終了しますか？", leave: "終了", cancel: "キャンセル" , again: "もう一度戻るボタンを押すと終了します", stay: "使い続ける" },
+      hi: { ask: "क्या आप TEAKIPEDIA छोड़ना चाहते हैं?", leave: "छोड़ें", cancel: "रद्द करें" , again: "बाहर निकलने के लिए बैक एक बार और दबाएँ", stay: "इस्तेमाल जारी रखें" },
+      ar: { ask: "هل تريد مغادرة TEAKIPEDIA؟", leave: "مغادرة", cancel: "إلغاء" , again: "اضغط زر الرجوع مرة أخرى للمغادرة", stay: "متابعة الاستخدام" },
+      vi: { ask: "Bạn có muốn rời TEAKIPEDIA không?", leave: "Rời đi", cancel: "Hủy" , again: "Nhấn Quay lại một lần nữa để rời đi", stay: "Tiếp tục sử dụng" },
+      fr: { ask: "Quitter TEAKIPEDIA ?", leave: "Quitter", cancel: "Annuler" , again: "Appuyez encore une fois sur Retour pour quitter", stay: "Continuer" },
+      th: { ask: "ต้องการออกจาก TEAKIPEDIA หรือไม่?", leave: "ออก", cancel: "ยกเลิก" , again: "กดย้อนกลับอีกครั้งเพื่อออก", stay: "ใช้ต่อ" },
+      es: { ask: "¿Salir de TEAKIPEDIA?", leave: "Salir", cancel: "Cancelar" , again: "Pulsa Atrás una vez más para salir", stay: "Seguir usando" },
+      ru: { ask: "Выйти из TEAKIPEDIA?", leave: "Выйти", cancel: "Отмена" , again: "Нажмите «Назад» ещё раз, чтобы выйти", stay: "Продолжить" },
+      tur: { ask: "TEAKIPEDIA'dan çıkmak istiyor musunuz?", leave: "Çık", cancel: "İptal" , again: "Çıkmak için Geri'ye bir kez daha basın", stay: "Kullanmaya devam et" },
+      it: { ask: "Uscire da TEAKIPEDIA?", leave: "Esci", cancel: "Annulla" , again: "Premi ancora Indietro per uscire", stay: "Continua a usare" },
+      ms: { ask: "Keluar dari TEAKIPEDIA?", leave: "Keluar", cancel: "Batal" , again: "Tekan Kembali sekali lagi untuk keluar", stay: "Terus guna" },
+      my: { ask: "TEAKIPEDIA မှ ထွက်လိုပါသလား?", leave: "ထွက်မည်", cancel: "ပယ်ဖျက်မည်" , again: "ထွက်ရန် နောက်သို့ တစ်ကြိမ် ထပ်နှိပ်ပါ", stay: "ဆက်သုံးရန်" },
+      km: { ask: "តើអ្នកចង់ចាកចេញពី TEAKIPEDIA ទេ?", leave: "ចាកចេញ", cancel: "បោះបង់" , again: "ចុចថយក្រោយម្តងទៀតដើម្បីចេញ", stay: "បន្តប្រើ" },
+      mn: { ask: "TEAKIPEDIA-аас гарах уу?", leave: "Гарах", cancel: "Цуцлах" , again: "Гарахын тулд Буцах товчийг дахин нэг удаа дарна уу", stay: "Үргэлжлүүлэн ашиглах" },
+      ind: { ask: "Keluar dari TEAKIPEDIA?", leave: "Keluar", cancel: "Batal" , again: "Tekan Kembali sekali lagi untuk keluar", stay: "Terus gunakan" },
+      pt: { ask: "Sair do TEAKIPEDIA?", leave: "Sair", cancel: "Cancelar" , again: "Prima Voltar mais uma vez para sair", stay: "Continuar a usar" },
+      de: { ask: "TEAKIPEDIA verlassen?", leave: "Verlassen", cancel: "Abbrechen" , again: "Drücken Sie noch einmal Zurück, um zu verlassen", stay: "Weiter verwenden" },
+      sv: { ask: "Lämna TEAKIPEDIA?", leave: "Lämna", cancel: "Avbryt" , again: "Tryck på Tillbaka en gång till för att lämna", stay: "Fortsätt använda" },
+      da: { ask: "Forlad TEAKIPEDIA?", leave: "Forlad", cancel: "Annuller" , again: "Tryk på Tilbage en gang til for at forlade", stay: "Fortsæt med at bruge" },
+      nl: { ask: "TEAKIPEDIA verlaten?", leave: "Verlaten", cancel: "Annuleren" , again: "Druk nogmaals op Terug om te verlaten", stay: "Blijven gebruiken" },
+      pl: { ask: "Opuścić TEAKIPEDIA?", leave: "Opuść", cancel: "Anuluj" , again: "Naciśnij Wstecz jeszcze raz, aby wyjść", stay: "Używaj dalej" },
+      fi: { ask: "Poistutaanko TEAKIPEDIAsta?", leave: "Poistu", cancel: "Peruuta" , again: "Paina Takaisin vielä kerran poistuaksesi", stay: "Jatka käyttöä" },
+      he: { ask: "לצאת מ-TEAKIPEDIA?", leave: "יציאה", cancel: "ביטול" , again: "לחצו שוב על חזרה כדי לצאת", stay: "המשך להשתמש" },
+      tl: { ask: "Lumabas sa TEAKIPEDIA?", leave: "Lumabas", cancel: "Kanselahin" , again: "Pindutin muli ang Back para lumabas", stay: "Magpatuloy sa paggamit" },
+      sw: { ask: "Kuondoka TEAKIPEDIA?", leave: "Ondoka", cancel: "Ghairi" , again: "Bonyeza Rudi tena ili kuondoka", stay: "Endelea kutumia" },
+      si: {"ask":"ටීකිපීඩියා වෙතින් ඉවත් වෙන්නද?","cancel":"අවලංගු කරන්න","leave":"ඉවත් වන්න","again":"ඉවත් වීමට ආපසු බොත්තම තවත් වරක් ඔබන්න","stay":"දිගටම භාවිත කරන්න"},
+      bn: {"ask":"TEAKIPEDIA থেকে বেরিয়ে যাবেন?","leave":"বেরিয়ে যান","cancel":"বাতিল করুন","again":"বেরিয়ে যেতে ব্যাক আবার একবার চাপুন","stay":"ব্যবহার চালিয়ে যান"}
     };
     var m = map[lang] || map.en;
     return m[kind] || map.en[kind] || "";
@@ -3953,29 +3953,65 @@
   function exitFlagFresh() {
     try {
       var t = Number(sessionStorage.getItem(EXIT_FLAG_KEY) || 0);
-      return t > 0 && Date.now() - t < 8000;
+      return t > 0 && Date.now() - t < 30000;
     } catch (e) { return false; }
   }
   function exitFinish() {
     exitConfirmed = false;
     window.__teafaiExiting = false;
     try { window.close(); } catch (e) {}
-    if (exitDialogOpen || exitConfirmed) return;
+    if (exitDialogOpen) return;
     exitArmed = true;
     exitFlagClear();
+    showExitArmed();
   }
-  function exitDisarm(e) {
-    if (!exitArmed) return;
-    /* 빈 화면·토스트를 누른 것은 머물겠다는 뜻이 아닙니다.
-       탭·버튼·링크·입력칸을 눌렀을 때만 가드를 복원합니다. */
-    var t = e && e.target;
-    if (!t || !t.closest ||
-        !t.closest("button, a, input, select, textarea, [role='button']")) return;
+  /* 나가기 확정 뒤에는 안내 화면이 전체를 덮습니다. 화면을 누르거나
+     가장자리에서 뒤로 가기 제스처를 시작해도 무장이 풀리지 않습니다.
+     (예전에는 pointerdown이 탭·버튼 위에서 무장을 풀고 가드를 복원해,
+     제스처 뒤로 가기나 화면 탭 뒤에 대화창이 다시 뜨는 순환이 됐습니다.)
+     머물려면 안내 화면의 계속 사용하기 버튼을 눌러야 합니다. */
+  function exitStay() {
     exitArmed = false;
+    exitConfirmed = false;
+    window.__teafaiExiting = false;
+    if (exitStepTimer) { clearTimeout(exitStepTimer); exitStepTimer = null; }
     exitFlagClear();
+    hideExitArmed();
     pushExitGuard();
   }
-  document.addEventListener("pointerdown", exitDisarm, true);
+  function hideExitArmed() {
+    var el = $("#exitArmed");
+    if (el) { el.hidden = true; el.style.display = "none"; }
+    if (!exitDialogOpen) document.body.classList.remove("modal-open");
+  }
+  function showExitArmed() {
+    var el = $("#exitArmed");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "exitArmed";
+      el.setAttribute("role", "alertdialog");
+      el.setAttribute("aria-modal", "true");
+      el.style.cssText = "position:fixed;inset:0;z-index:400;display:flex;" +
+        "align-items:center;justify-content:center;padding:24px;" +
+        "background:rgba(20,32,24,.55)";
+      el.innerHTML =
+        '<div style="background:#f7f3eb;color:#1b3b2b;border-radius:18px;' +
+        'padding:28px 24px;max-width:340px;width:100%;text-align:center;' +
+        'box-shadow:0 18px 50px rgba(0,0,0,.35)">' +
+        '<p id="exitArmedText" style="margin:0 0 20px;font-size:17px;' +
+        'font-weight:700;line-height:1.5"></p>' +
+        '<button type="button" id="exitStay" style="width:100%;padding:13px;' +
+        'border:0;border-radius:12px;background:#1b3b2b;color:#f7f3eb;' +
+        'font-size:15px;font-weight:700;cursor:pointer"></button></div>';
+      document.body.appendChild(el);
+      el.querySelector("#exitStay").addEventListener("click", exitStay);
+    }
+    el.querySelector("#exitArmedText").textContent = exitText("again");
+    el.querySelector("#exitStay").textContent = exitText("stay");
+    el.hidden = false;
+    el.style.display = "flex";
+    document.body.classList.add("modal-open");
+  }
   function exitStep() {
     if (!exitConfirmed || exitSteps > 100) return;
     exitSteps++;
@@ -4012,12 +4048,16 @@
       modal.querySelectorAll("[data-exit-cancel]").forEach(function (el) {
         el.addEventListener("click", function () {
           exitFlagClear();
+          hideExitArmed();
           closeExitDialog();
         });
       });
       modal.querySelector("#exitLeave").addEventListener("click", function () {
         closeExitDialog();
         exitFlagSet();
+        /* 되짚는 동안 화면을 덮어, 탭이 무장을 풀거나 다른 화면으로
+           새지 않게 하고 다음 뒤로 가기가 나가기임을 분명히 보여 줍니다 */
+        showExitArmed();
         if (history.length <= 1) {
           try { window.close(); } catch (e) {}
           exitArmed = true;
@@ -4043,14 +4083,22 @@
     exitConfirmed = true;
     window.__teafaiExiting = true;
     exitSteps = 0;
+    showExitArmed();
     setTimeout(exitStep, 50);
   }
+  window.__teafaiExitReady = true;
   if (exitFlagFresh()) {
     /* 나가기를 확정한 뒤 되짚어 온 이전 티키피디아 문서입니다.
        가드를 쌓지 않고 계속 나갑니다. */
     exitResume();
-  } else {
+  } else if (!window.__teafaiExitGuardEarly) {
     pushExitGuard();
+  }
+  if (window.__teafaiExitDialogPending) {
+    /* 앱 파일이 늦게 도착하는 동안 뒤로 가기를 눌러 조기 가드가
+       막아 둔 경우입니다. 이제 종료 대화창을 띄웁니다. */
+    window.__teafaiExitDialogPending = false;
+    showExitDialog();
   }
   window.addEventListener("pageshow", function (e) {
     if (e && e.persisted) exitResume();
@@ -4059,8 +4107,9 @@
     if (exitConfirmed) { exitStep(); return; }
     if (exitArmed) {
       /* 무장했는데 내부 기록이 남아 있으면 바닥까지 계속 되짚습니다.
-         바닥이면 history.back()은 무동작이고, 다음 기기 뒤로 가기가
-         앱을 끝냅니다. */
+         바닥이면 이 popstate 자체가 오지 않고 기기 뒤로 가기가
+         앱을 끝냅니다. 안내 화면은 그대로 둡니다. */
+      showExitArmed();
       try { history.back(); } catch (err) {}
       return;
     }
@@ -12229,7 +12278,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1958", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1959", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });

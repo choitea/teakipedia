@@ -36,6 +36,27 @@
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
     <link rel="stylesheet" href="styles.css?v=1185" />
+    <script>
+      /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
+         받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
+         앱이 준비되면 종료 대화창을 띄웁니다. 나가기를 확정한 뒤
+         되짚어 온 문서에서는 가드를 쌓지 않습니다. */
+      (function () {
+        try {
+          var t = Number(sessionStorage.getItem("teafai.exiting.v1") || 0);
+          if (t && Date.now() - t < 30000) return;
+          history.pushState({ teafaiExitGuard: true }, "");
+          window.__teafaiExitGuardEarly = true;
+          window.addEventListener("popstate", function (e) {
+            if (window.__teafaiExitReady) return;
+            var st = (e && e.state) || {};
+            if (st.teafaiTeaBack || st.teafaiTea || st.teafaiExitGuard) return;
+            try { history.pushState({ teafaiExitGuard: true }, ""); } catch (err) {}
+            window.__teafaiExitDialogPending = true;
+          });
+        } catch (e) {}
+      })();
+    </script>
     <!-- 데이터·스크립트는 미리 받지 않습니다. 첫 화면(껍데기)이 먼저 뜨고,
          본문 끝 부트 로더가 필요한 파일을 그때 받아 화면을 채웁니다. -->
     <script>
@@ -940,7 +961,7 @@
             load("i18n.js?v=1221"),
             load("data.js?v=1950")
           ])
-            .then(function () { return load("app.js?v=1248"); })
+            .then(function () { return load("app.js?v=1249"); })
             .then(function () {
               var idle = window.requestIdleCallback
                 ? function (fn) { window.requestIdleCallback(fn, { timeout: 2000 }); }
