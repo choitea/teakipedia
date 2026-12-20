@@ -6651,38 +6651,38 @@
     "exam.cat5", "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat8", "exam.cat10"];
   /* 화학적 요소·차상식 카드 발췌 문항 문구 — 32개 언어 전부 */
   var EXAM_STEMS = {
-    ko: { chem: "{name}의 화학적 요소 설명으로 맞는 것은?", culture: "다음 내용은 어느 차 상식 카드에서 발췌한 것일까요?" },
-    en: { chem: "Which statement about the chemical elements of {name} is correct?", culture: "From which tea-basics card is the following excerpt taken?" },
-    "zh-CN": { chem: "关于{name}化学要素的说明，正确的是？", culture: "以下内容摘自哪一张茶常识卡片？" },
-    "zh-TW": { chem: "關於{name}化學要素的說明，正確的是？", culture: "以下內容摘自哪一張茶常識卡片？" },
-    ja: { chem: "{name}の化学的要素の説明として正しいのは？", culture: "次の内容はどの茶の常識カードから抜粋したものでしょうか？" },
-    yue: { chem: "關於{name}化學要素嘅說明，邊個啱？", culture: "以下內容係摘自邊張茶常識卡？" },
-    hi: { chem: "{name} के रासायनिक तत्वों के बारे में कौन-सा कथन सही है?", culture: "निम्नलिखित अंश किस चाय-ज्ञान कार्ड से लिया गया है?" },
-    si: { chem: "{name} හි රසායනික මූලද්‍රව්‍ය ගැන නිවැරදි ප්‍රකාශය කුමක්ද?", culture: "පහත උපුටනය කුමන තේ දැනුම කාඩ්පතෙන් ගත් එකක්ද?" },
-    vi: { chem: "Phát biểu nào về yếu tố hóa học của {name} là đúng?", culture: "Đoạn trích sau được lấy từ thẻ kiến thức trà nào?" },
-    th: { chem: "ข้อใดถูกต้องเกี่ยวกับองค์ประกอบทางเคมีของ {name}?", culture: "ข้อความต่อไปนี้คัดมาจากการ์ดความรู้เรื่องชาใบใด?" },
-    my: { chem: "{name} ၏ ဓာတုဒြပ်စင်များအကြောင်း မည်သည့်ဖော်ပြချက်မှန်သနည်း?", culture: "အောက်ပါစာပိုဒ်ကို မည်သည့်လက်ဖက်ရည်ဗဟုသုတကတ်မှ ကောက်နုတ်ထားသနည်း?" },
-    km: { chem: "តើសេចក្តីថ្លែងណាមួយអំពីធាតុគីមីនៃ {name} ត្រឹមត្រូវ?", culture: "អត្ថបទខាងក្រោមដកស្រង់ពីកាតចំណេះដឹងតែមួយណា?" },
-    ind: { chem: "Pernyataan mana tentang unsur kimia {name} yang benar?", culture: "Kutipan berikut diambil dari kartu pengetahuan teh yang mana?" },
-    ms: { chem: "Pernyataan manakah tentang unsur kimia {name} yang betul?", culture: "Petikan berikut diambil daripada kad pengetahuan teh yang mana?" },
-    tl: { chem: "Aling pahayag tungkol sa mga elementong kemikal ng {name} ang tama?", culture: "Sa aling card ng kaalaman tungkol sa tsaa kinuha ang sumusunod na sipi?" },
-    bn: { chem: "{name}-এর রাসায়নিক উপাদান সম্পর্কে কোন বক্তব্যটি সঠিক?", culture: "নিম্নলিখিত অংশটি কোন চা-জ্ঞান কার্ড থেকে নেওয়া হয়েছে?" },
-    ar: { chem: "أي عبارة عن العناصر الكيميائية في {name} صحيحة؟", culture: "من أي بطاقة لمعارف الشاي أُخذ المقتطف التالي؟" },
-    he: { chem: "איזו קביעה על היסודות הכימיים של {name} נכונה?", culture: "מאיזה כרטיס ידע על תה נלקח הקטע הבא?" },
-    tur: { chem: "{name} çayının kimyasal unsurlarıyla ilgili hangi ifade doğrudur?", culture: "Aşağıdaki alıntı hangi çay bilgisi kartından alınmıştır?" },
-    mn: { chem: "{name}-ийн химийн элементийн тухай аль мэдэгдэл зөв бэ?", culture: "Дараах ишлэлийг аль цайны мэдлэгийн картаас авсан бэ?" },
-    sw: { chem: "Kauli ipi kuhusu elementi za kikemikali za {name} ni sahihi?", culture: "Dondoo lifuatalo limetolewa kwenye kadi ipi ya maarifa ya chai?" },
-    fr: { chem: "Quelle affirmation sur les éléments chimiques de {name} est correcte ?", culture: "De quelle carte de connaissances sur le thé l'extrait suivant est-il tiré ?" },
-    es: { chem: "¿Qué afirmación sobre los elementos químicos de {name} es correcta?", culture: "¿De qué tarjeta de conocimientos sobre el té se ha extraído el siguiente fragmento?" },
-    pt: { chem: "Qual afirmação sobre os elementos químicos de {name} está correta?", culture: "De qual cartão de conhecimentos sobre chá foi retirado o trecho a seguir?" },
-    ru: { chem: "Какое утверждение о химических элементах чая {name} верно?", culture: "Из какой карточки чайных знаний взят следующий отрывок?" },
-    it: { chem: "Quale affermazione sugli elementi chimici di {name} è corretta?", culture: "Da quale scheda di conoscenze sul tè è tratto il seguente estratto?" },
-    de: { chem: "Welche Aussage über die chemischen Elemente von {name} ist richtig?", culture: "Von welcher Teewissenskarte stammt der folgende Auszug?" },
-    nl: { chem: "Welke uitspraak over de chemische elementen van {name} is juist?", culture: "Van welke theekenniskaart is het volgende fragment afkomstig?" },
-    pl: { chem: "Które stwierdzenie o pierwiastkach chemicznych herbaty {name} jest prawdziwe?", culture: "Z której karty wiedzy o herbacie pochodzi poniższy fragment?" },
-    sv: { chem: "Vilket påstående om de kemiska elementen i {name} är riktigt?", culture: "Från vilket tekunskapskort är följande utdrag hämtat?" },
-    da: { chem: "Hvilken påstand om de kemiske elementer i {name} er korrekt?", culture: "Fra hvilket tevidenkort er følgende uddrag taget?" },
-    fi: { chem: "Mikä väite teen {name} kemiallisista alkuaineista on oikea?", culture: "Mistä tietokortista seuraava katkelma on otettu?" }
+    ko: { chem: "{name}의 화학적 요소 설명으로 맞는 것은?", culture: "다음 내용은 어느 차 상식 카드에서 발췌한 것일까요?", cultureSection: "다음 내용은 '{name}' 카드의 어느 섹션에 있을까요?" },
+    en: { chem: "Which statement about the chemical elements of {name} is correct?", culture: "From which tea-basics card is the following excerpt taken?", cultureSection: "In which section of the '{name}' card does the following appear?" },
+    "zh-CN": { chem: "关于{name}化学要素的说明，正确的是？", culture: "以下内容摘自哪一张茶常识卡片？", cultureSection: "以下内容出现在“{name}”卡片的哪个部分？" },
+    "zh-TW": { chem: "關於{name}化學要素的說明，正確的是？", culture: "以下內容摘自哪一張茶常識卡片？", cultureSection: "以下內容出現在「{name}」卡片的哪個部分？" },
+    ja: { chem: "{name}の化学的要素の説明として正しいのは？", culture: "次の内容はどの茶の常識カードから抜粋したものでしょうか？", cultureSection: "次の内容は「{name}」カードのどのセクションにありますか？" },
+    yue: { chem: "關於{name}化學要素嘅說明，邊個啱？", culture: "以下內容係摘自邊張茶常識卡？", cultureSection: "以下內容係喺「{name}」卡嘅邊個部分？" },
+    hi: { chem: "{name} के रासायनिक तत्वों के बारे में कौन-सा कथन सही है?", culture: "निम्नलिखित अंश किस चाय-ज्ञान कार्ड से लिया गया है?", cultureSection: "निम्नलिखित अंश '{name}' कार्ड के किस खंड में है?" },
+    si: { chem: "{name} හි රසායනික මූලද්‍රව්‍ය ගැන නිවැරදි ප්‍රකාශය කුමක්ද?", culture: "පහත උපුටනය කුමන තේ දැනුම කාඩ්පතෙන් ගත් එකක්ද?", cultureSection: "පහත උපුටනය '{name}' කාඩ්පතේ කුමන කොටසේ තිබේද?" },
+    vi: { chem: "Phát biểu nào về yếu tố hóa học của {name} là đúng?", culture: "Đoạn trích sau được lấy từ thẻ kiến thức trà nào?", cultureSection: "Đoạn trích sau nằm trong phần nào của thẻ '{name}'?" },
+    th: { chem: "ข้อใดถูกต้องเกี่ยวกับองค์ประกอบทางเคมีของ {name}?", culture: "ข้อความต่อไปนี้คัดมาจากการ์ดความรู้เรื่องชาใบใด?", cultureSection: "ข้อความต่อไปนี้อยู่ในส่วนใดของการ์ด '{name}'?" },
+    my: { chem: "{name} ၏ ဓာတုဒြပ်စင်များအကြောင်း မည်သည့်ဖော်ပြချက်မှန်သနည်း?", culture: "အောက်ပါစာပိုဒ်ကို မည်သည့်လက်ဖက်ရည်ဗဟုသုတကတ်မှ ကောက်နုတ်ထားသနည်း?", cultureSection: "အောက်ပါစာပိုဒ်သည် '{name}' ကတ်၏ မည်သည့်အပိုင်းတွင် ရှိသနည်း?" },
+    km: { chem: "តើសេចក្តីថ្លែងណាមួយអំពីធាតុគីមីនៃ {name} ត្រឹមត្រូវ?", culture: "អត្ថបទខាងក្រោមដកស្រង់ពីកាតចំណេះដឹងតែមួយណា?", cultureSection: "អត្ថបទខាងក្រោមស្ថិតនៅក្នុងផ្នែកមួយណានៃកាត '{name}'?" },
+    ind: { chem: "Pernyataan mana tentang unsur kimia {name} yang benar?", culture: "Kutipan berikut diambil dari kartu pengetahuan teh yang mana?", cultureSection: "Kutipan berikut terdapat di bagian mana dari kartu '{name}'?" },
+    ms: { chem: "Pernyataan manakah tentang unsur kimia {name} yang betul?", culture: "Petikan berikut diambil daripada kad pengetahuan teh yang mana?", cultureSection: "Petikan berikut terdapat dalam bahagian mana kad '{name}'?" },
+    tl: { chem: "Aling pahayag tungkol sa mga elementong kemikal ng {name} ang tama?", culture: "Sa aling card ng kaalaman tungkol sa tsaa kinuha ang sumusunod na sipi?", cultureSection: "Sa aling bahagi ng card na '{name}' matatagpuan ang sumusunod na sipi?" },
+    bn: { chem: "{name}-এর রাসায়নিক উপাদান সম্পর্কে কোন বক্তব্যটি সঠিক?", culture: "নিম্নলিখিত অংশটি কোন চা-জ্ঞান কার্ড থেকে নেওয়া হয়েছে?", cultureSection: "নিম্নলিখিত অংশটি '{name}' কার্ডের কোন বিভাগে রয়েছে?" },
+    ar: { chem: "أي عبارة عن العناصر الكيميائية في {name} صحيحة؟", culture: "من أي بطاقة لمعارف الشاي أُخذ المقتطف التالي؟", cultureSection: "في أي قسم من بطاقة '{name}' يظهر المقتطف التالي؟" },
+    he: { chem: "איזו קביעה על היסודות הכימיים של {name} נכונה?", culture: "מאיזה כרטיס ידע על תה נלקח הקטע הבא?", cultureSection: "באיזה חלק בכרטיס '{name}' מופיע הקטע הבא?" },
+    tur: { chem: "{name} çayının kimyasal unsurlarıyla ilgili hangi ifade doğrudur?", culture: "Aşağıdaki alıntı hangi çay bilgisi kartından alınmıştır?", cultureSection: "Aşağıdaki alıntı '{name}' kartının hangi bölümünde yer alır?" },
+    mn: { chem: "{name}-ийн химийн элементийн тухай аль мэдэгдэл зөв бэ?", culture: "Дараах ишлэлийг аль цайны мэдлэгийн картаас авсан бэ?", cultureSection: "Дараах ишлэл '{name}' картын аль хэсэгт байна вэ?" },
+    sw: { chem: "Kauli ipi kuhusu elementi za kikemikali za {name} ni sahihi?", culture: "Dondoo lifuatalo limetolewa kwenye kadi ipi ya maarifa ya chai?", cultureSection: "Dondoo lifuatalo liko katika sehemu ipi ya kadi ya '{name}'?" },
+    fr: { chem: "Quelle affirmation sur les éléments chimiques de {name} est correcte ?", culture: "De quelle carte de connaissances sur le thé l'extrait suivant est-il tiré ?", cultureSection: "Dans quelle section de la carte « {name} » figure l'extrait suivant ?" },
+    es: { chem: "¿Qué afirmación sobre los elementos químicos de {name} es correcta?", culture: "¿De qué tarjeta de conocimientos sobre el té se ha extraído el siguiente fragmento?", cultureSection: "¿En qué sección de la tarjeta «{name}» aparece el siguiente fragmento?" },
+    pt: { chem: "Qual afirmação sobre os elementos químicos de {name} está correta?", culture: "De qual cartão de conhecimentos sobre chá foi retirado o trecho a seguir?", cultureSection: "Em que seção do cartão «{name}» aparece o trecho a seguir?" },
+    ru: { chem: "Какое утверждение о химических элементах чая {name} верно?", culture: "Из какой карточки чайных знаний взят следующий отрывок?", cultureSection: "В каком разделе карточки «{name}» находится следующий отрывок?" },
+    it: { chem: "Quale affermazione sugli elementi chimici di {name} è corretta?", culture: "Da quale scheda di conoscenze sul tè è tratto il seguente estratto?", cultureSection: "In quale sezione della scheda «{name}» si trova il seguente estratto?" },
+    de: { chem: "Welche Aussage über die chemischen Elemente von {name} ist richtig?", culture: "Von welcher Teewissenskarte stammt der folgende Auszug?", cultureSection: "In welchem Abschnitt der Karte „{name}“ steht der folgende Auszug?" },
+    nl: { chem: "Welke uitspraak over de chemische elementen van {name} is juist?", culture: "Van welke theekenniskaart is het volgende fragment afkomstig?", cultureSection: "In welk deel van de kaart '{name}' staat het volgende fragment?" },
+    pl: { chem: "Które stwierdzenie o pierwiastkach chemicznych herbaty {name} jest prawdziwe?", culture: "Z której karty wiedzy o herbacie pochodzi poniższy fragment?", cultureSection: "W której sekcji karty „{name}” znajduje się poniższy fragment?" },
+    sv: { chem: "Vilket påstående om de kemiska elementen i {name} är riktigt?", culture: "Från vilket tekunskapskort är följande utdrag hämtat?", cultureSection: "I vilken sektion på kortet '{name}' finns följande utdrag?" },
+    da: { chem: "Hvilken påstand om de kemiske elementer i {name} er korrekt?", culture: "Fra hvilket tevidenkort er følgende uddrag taget?", cultureSection: "I hvilken sektion på kortet '{name}' står følgende uddrag?" },
+    fi: { chem: "Mikä väite teen {name} kemiallisista alkuaineista on oikea?", culture: "Mistä tietokortista seuraava katkelma on otettu?", cultureSection: "Missä '{name}'-kortin osiossa seuraava katkelma on?" }
   };
   function examStem(kind, name) {
     var m = EXAM_STEMS[lang] || EXAM_STEMS.en;
@@ -8329,18 +8329,21 @@
     }
     glossaryQ(7);
     glossaryQ(8);
-    /* ⑩ 차상식 카드 — 모든 카드(31편) 중 한 카드의 본문에서 발췌해
-       어느 카드인지 고르게 합니다. 발췌문에 카드 제목 조각이 들어가
+    /* ⑩ 차상식 카드 — 2026-12-20 CHOI: 무작위로 카드 하나를 먼저 고르고,
+       그 카드 안에서만 문제를 냅니다. 고른 카드의 한 섹션 본문에서
+       발췌해 어느 섹션인지 고르게 하며, 보기 4개도 모두 같은 카드의
+       섹션 제목입니다. 발췌문에 카드 제목·섹션 제목 조각이 들어가
        정답이 드러나는 문장은 후보에서 제외합니다. */
     (function cultureCardQ() {
       var arts = (window.TEAFaiCulture || []).slice();
-      if (arts.length < 4) return;
+      if (!arts.length) return;
       function artBody(art) {
         return (art.body && (art.body[lang] ||
           (lang === "yue" ? art.body["zh-TW"] : null) ||
           ((lang === "yue" || lang === "zh-TW") ? art.body["zh-CN"] : null) ||
           (lang === "ko" ? art.body.ko : art.body.en || art.body.ko))) || [];
       }
+      /* 카드 하나를 무작위로 고릅니다(최근 낸 카드는 뒤로 미룹니다) */
       var order = examShuffle(arts);
       order.sort(function (a, b) {
         var ra = recent.culture.indexOf(a.id) < 0 ? 0 : 1;
@@ -8351,33 +8354,45 @@
         var art = order[ai];
         var title = cultureField(art.title);
         if (!title) continue;
-        var texts = [];
+        /* 고른 카드 안의 섹션만 모읍니다(제목이 겹치는 섹션은 하나로) */
+        var secs = [];
+        var seenHead = {};
         artBody(art).forEach(function (sec) {
-          var ps = Array.isArray(sec.p) ? sec.p : [sec.p];
-          ps.forEach(function (tx) { if (tx) texts.push(hanConv(tx)); });
-        });
-        var sents = [];
-        texts.forEach(function (tx) {
-          examSentences(tx).forEach(function (sent) {
-            if (sent.length >= 30 && sent.length <= 220 &&
-                !examMentionsName(sent, [title])) sents.push(sent);
+          var head = hanConv(sec.h || "");
+          if (!head || seenHead[head]) return;
+          seenHead[head] = 1;
+          var texts = [];
+          (Array.isArray(sec.p) ? sec.p : [sec.p]).forEach(function (tx) {
+            if (tx) texts.push(hanConv(tx));
           });
+          secs.push({ h: head, texts: texts });
         });
-        if (!sents.length) continue;
-        var excerpt = sents[Math.floor(Math.random() * sents.length)];
-        var others = examShuffle(arts.filter(function (x) { return x.id !== art.id; }));
-        var distractors = [];
-        others.forEach(function (x) {
-          var tx = cultureField(x.title);
-          if (distractors.length < 3 && tx && tx !== title &&
-              distractors.indexOf(tx) < 0) distractors.push(tx);
-        });
-        if (distractors.length < 3) continue;
-        var madeC = examChoices(title, distractors);
-        qs.push({ cat: EXAM_CATS[9], stem: examStem("culture"), body: excerpt,
-          choices: madeC.choices, answer: madeC.answer, explain: title,
-          cultureId: art.id });
-        return;
+        if (secs.length < 4) continue;
+        /* 그 카드 안에서 섹션 하나를 무작위로 골라 발췌합니다 */
+        var secOrder = examShuffle(secs);
+        for (var si = 0; si < secOrder.length; si++) {
+          var sec = secOrder[si];
+          var sents = [];
+          sec.texts.forEach(function (tx) {
+            examSentences(tx).forEach(function (sent) {
+              if (sent.length >= 30 && sent.length <= 220 &&
+                  !examMentionsName(sent, [title, sec.h])) sents.push(sent);
+            });
+          });
+          if (!sents.length) continue;
+          var excerpt = sents[Math.floor(Math.random() * sents.length)];
+          var distractors = examShuffle(secs.filter(function (x) {
+            return x.h !== sec.h;
+          })).slice(0, 3).map(function (x) { return x.h; });
+          if (distractors.length < 3) continue;
+          var madeC = examChoices(sec.h, distractors);
+          qs.push({ cat: EXAM_CATS[9],
+            stem: examStem("cultureSection", title), body: excerpt,
+            choices: madeC.choices, answer: madeC.answer,
+            explain: title + " — " + sec.h,
+            cultureId: art.id });
+          return;
+        }
       }
     })();
     /* 출제 순서는 무작위 (2026-12-20 CHOI) */
