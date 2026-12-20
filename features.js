@@ -1604,25 +1604,31 @@
     return st.source === "owner" || st.source === "owner-test";
   }
   var GRADE_TEST_ORDER = ["none", "personal", "teahouse", "maker"];
-  var GRADE_TEST_LABEL = { none: "무료", personal: "개인 회원", teahouse: "찻집 회원", maker: "제조사(다원) 회원" };
+  var GRADE_TEST_LABEL = { none: "비구독", personal: "다우", teahouse: "다실", maker: "다원" };
   function gradeTestHtml() {
     if (!isOwnerDevice()) return "";
     var cur = memberState().plan;
-    var next = GRADE_TEST_ORDER[(GRADE_TEST_ORDER.indexOf(cur) + 1) % GRADE_TEST_ORDER.length];
     return (
-      '<div class="lock-card" style="margin-top:12px"><h3>등급 테스트 (소유자 전용)</h3>' +
-      "<p>현재 등급: <b>" + GRADE_TEST_LABEL[cur] + "</b>. 버튼을 누르면 다음 등급으로 바뀝니다. " +
+      '<div class="lock-card" style="margin-top:12px"><h3>내 권한 스위치 (소유자 전용)</h3>' +
+      "<p>현재 등급: <b>" + GRADE_TEST_LABEL[cur] + "</b>. 아래 버튼으로 내 권한을 바로 바꿀 수 있습니다. " +
       "무료로 내리면 커뮤니티·내 기록 잠금과 구독 버튼이 보여 결제 창을 테스트할 수 있습니다.</p>" +
-      '<button class="btn btn-dark btn-block" type="button" id="gradeTestBtn">' +
-      GRADE_TEST_LABEL[next] + "(으)로 바꾸기</button></div>"
+      '<div class="billing-toggle" role="group" aria-label="내 권한 스위치">' +
+      GRADE_TEST_ORDER.map(function (plan) {
+        return (
+          '<button type="button" data-grade-test="' + plan + '" class="' +
+          (cur === plan ? "on" : "") + '" aria-pressed="' + (cur === plan) + '">' +
+          GRADE_TEST_LABEL[plan] + "</button>"
+        );
+      }).join("") +
+      "</div></div>"
     );
   }
   function bindGradeTest(box) {
-    var btn = box.querySelector("#gradeTestBtn");
-    if (!btn) return;
+    var btns = box.querySelectorAll("[data-grade-test]");
+    Array.prototype.forEach.call(btns, function (btn) {
     btn.addEventListener("click", function () {
-      var cur = memberState().plan;
-      var next = GRADE_TEST_ORDER[(GRADE_TEST_ORDER.indexOf(cur) + 1) % GRADE_TEST_ORDER.length];
+      var next = btn.getAttribute("data-grade-test");
+      if (GRADE_TEST_ORDER.indexOf(next) < 0) return;
       storeSet(MEMBER_KEY, {
         plan: next,
         sku: null,
@@ -1635,6 +1641,7 @@
       if (typeof toast === "function") toast("등급 테스트: " + GRADE_TEST_LABEL[next] + " 상태입니다.");
       renderMemberPanel();
       if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
+    });
     });
   }
 
@@ -2075,24 +2082,22 @@
     if (main) main.hidden = MEMBERSHIP_LIVE && !unlocked();
     if (!box) return;
     var state = memberState();
-    if (state.plan !== "none") {
-      box.innerHTML =
-        '<span class="member-state"><svg width="13" height="13"><use href="#ic-check"/></svg>' +
-        esc(t("member.current")) +
-        " · " +
-        esc(t("member." + state.plan)) +
-        "</span>" +
-        '<p class="member-note">' +
-        esc(t("member.upgrade")) +
-        "</p>" +
-        gradeTestHtml();
-      bindGradeTest(box);
-      renderUploads();
-      renderPartnerMap();
-      return;
-    }
+    /* 이미 등급이 있어도 코드 입력·등급 설명·내 권한 스위치가 사라지지 않게
+       현재 등급 표시만 위에 붙이고 전체 패널을 항상 보여 줍니다. */
+    var currentHtml =
+      state.plan !== "none"
+        ? '<span class="member-state"><svg width="13" height="13"><use href="#ic-check"/></svg>' +
+          esc(t("member.current")) +
+          " · " +
+          esc(t("member." + state.plan)) +
+          "</span>" +
+          '<p class="member-note">' +
+          esc(t("member.upgrade")) +
+          "</p>"
+        : "";
 
     box.innerHTML =
+      currentHtml +
       '<div class="section-head"><h2>' +
       esc(t("partner.plansTitle")) +
       "</h2></div>" +
