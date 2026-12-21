@@ -710,7 +710,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-korea",
   "img": "images/culture/culture-korea.svg",
-  "imgCredit": "Photo: Mai-Linh Doan · Wikimedia Commons (CC BY-SA 1.0)",
   "related": [
    "green-sejak",
    "green-hadong"
@@ -1366,7 +1365,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-china-gongfu",
   "img": "images/culture/culture-china-gongfu.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "oolong-dancong",
    "oolong-tieguanyin"
@@ -2150,7 +2148,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-japan-sado",
   "img": "images/culture/culture-japan-sado.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "green-matcha"
   ],
@@ -2933,7 +2930,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-taiwan",
   "img": "images/culture/culture-taiwan.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "oolong-dongding",
    "oolong-baozhong"
@@ -3717,7 +3713,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-britain",
   "img": "images/culture/culture-britain.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "blend-ladygrey",
    "blend-englishbreakfast"
@@ -4501,7 +4496,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-turkiye",
   "img": "images/culture/culture-turkiye.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "black-rize"
   ],
@@ -5284,7 +5278,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-morocco",
   "img": "images/culture/culture-morocco.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "blend-moroccan-mint"
   ],
@@ -6067,7 +6060,6 @@ window.TEAFaiCulture = [
   "cat": "ceremony",
   "id": "culture-russia",
   "img": "images/culture/culture-russia.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "black-lapsang"
   ],
@@ -8642,7 +8634,6 @@ window.TEAFaiCulture = [
   "cat": "ware",
   "id": "ware-types",
   "img": "images/culture/ware-types.svg",
-  "imgCredit": "Photo: Pexels",
   "photos": {
    "1": [
     "images/culture/ware-photo-infuser.jpg",
@@ -9481,7 +9472,6 @@ window.TEAFaiCulture = [
   "cat": "ware",
   "id": "ware-gongfu-set",
   "img": "images/culture/ware-gongfu-set.svg",
-  "imgCredit": "Photo: Pexels",
   "related": [
    "oolong-tieguanyin"
   ],
@@ -11960,7 +11950,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-six-types",
   "img": "images/culture/basics-six-types.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "من الشاي الأخضر إلى الشاي الداكن، كل شاي حقيقي يبدأ كورقة من نبتة الشاي نفسها. يشرح هذا المقال كيف تقسمها الأكسدة والمعالجة إلى ستة أنواع — ولماذا لا تُعد المشروبات العشبية، بالمعنى الدقيق، شايًا.",
@@ -12741,7 +12730,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-temp-time",
   "img": "images/culture/basics-temp-time.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "يمكن أن يختلف مذاق الشاي نفسه تمامًا بحسب درجة حرارة الماء ووقت النقع. يغطي هذا الدليل درجات الحرارة الموصى بها حسب نوع الشاي، ولماذا يجعل الماء الساخن جدًا الشاي مرًا، وكيفية تبريد الماء بإبريق تبريد، وكيفية إطالة كل إعادة نقع.",
@@ -13650,7 +13638,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-caffeine",
   "img": "images/culture/basics-caffeine.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-hojicha"
   ],
@@ -14433,7 +14420,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-storage",
   "img": "images/culture/basics-storage.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "الشاي هش أمام الضوء والرطوبة والهواء والروائح والحرارة. يغطي هذا الدليل القواعد الأساسية للحفاظ على الشاي طازجًا، وكيفية اختيار وعاء محكم الإغلاق، وما يجب الانتباه له مع التبريد، وإحساسًا بمدة بقاء كل نوع.",
@@ -15214,7 +15200,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-shelf-life",
   "img": "images/culture/basics-shelf-life.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-sencha",
    "green-matcha"
@@ -15998,7 +15983,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-leafies-2026",
   "img": "images/culture/basics-leafies-2026.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-sencha",
    "black-hongyun"
@@ -16910,7 +16894,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-puerh",
   "img": "images/culture/basics-puerh.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "dark-sheng",
    "dark-shou"
@@ -18334,7 +18317,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-world-milk-tea",
   "img": "images/culture/basics-world-milk-tea.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "blend-hongkong",
    "blend-masala",
@@ -19247,7 +19229,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-grades",
   "img": "images/culture/basics-grades.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "black-assam",
    "black-assam-ctc",
@@ -19869,7 +19850,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-water",
   "img": "images/culture/basics-water.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-sejak"
   ],
@@ -21106,7 +21086,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-oolong-oxidation",
   "img": "images/culture/basics-oolong-oxidation.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "oolong-tieguanyin",
    "oolong-dongding"
@@ -21606,7 +21585,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-blending",
   "img": "images/culture/basics-blending.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "blend-englishbreakfast",
    "blend-earlgrey"
@@ -22604,7 +22582,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-terroir",
   "img": "images/culture/basics-terroir.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "black-darjeeling-first"
   ],
@@ -23103,7 +23080,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-pairing",
   "img": "images/culture/basics-pairing.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "شاي قابض للطعام الدسم، وشاي أسود قوي للحلويات: مبادئ المرافقة وتركيبات يُفضّل تجنّبها.",
@@ -23600,7 +23576,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-health",
   "img": "images/culture/basics-health.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "يسهل تسويق الشاي مبالغاً فيه كمشروب صحي. الكافيين وامتصاص الحديد والحمل، مرتبة بحسب مستوى الدليل.",
@@ -24097,7 +24072,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-buying",
   "img": "images/culture/basics-buying.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "وقت الحصاد والمنشأ والدرجة والتنكيه: ما يجب التحقق منه على الملصق ولماذا تختلف الأسعار.",
@@ -24594,7 +24568,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-price-fakes",
   "img": "images/culture/basics-price-fakes.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "ما الذي يكوّن سعر الشاي، وترتيب بسيط للفحوص لتجنب المقلدات والمبالغة.",
@@ -25091,7 +25064,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-tea-expo",
   "img": "images/culture/basics-tea-expo.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "ما الذي تبحث عنه في معرض للشاي، وبأي ترتيب تتذوق، وكيف تشتري بشكل جيد.",
@@ -25828,7 +25800,6 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-kombucha",
   "img": "images/culture/basics-kombucha.svg",
-  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "مشروب مخمّر حامض وغازي يُصنع بتخمير الشاي المحلّى بالخمائر وبكتيريا حمض الخليك.",
