@@ -28788,7 +28788,45 @@ window.TEAFaiI18N = (function () {
 
   var YUE56 = {"comm.sitemapTitle": "茶園會員網頁地圖即將上載"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92];
+  /* V93 (2026-12-21): 다원 회원 혜택 사이트맵 줄을 커뮤니티 페이지에서
+     푸터 화면으로 되돌림(32개 언어, V89 문구 그대로). 격자도 푸터로 이동. */
+  var V93 = {
+    "ko": {"member.makerF3": "사이트와 로고가 있을 경우, 사이트맵으로 푸터 화면에 게재 가능 (로고를 누르면 해당 사이트로 이동)"},
+    "en": {"member.makerF3": "If you have a website and logo, they can be listed in the footer sitemap (tapping the logo goes to your site)"},
+    "zh-CN": {"member.makerF3": "如有网站和标志，可刊登在页脚的网站地图中（点击标志即可前往该网站）"},
+    "zh-TW": {"member.makerF3": "如有網站和標誌，可刊登在頁腳的網站地圖中（點擊標誌即可前往該網站）"},
+    "ja": {"member.makerF3": "サイトとロゴがある場合、フッターのサイトマップに掲載可能（ロゴをタップするとそのサイトへ移動）"},
+    "hi": {"member.makerF3": "यदि आपकी वेबसाइट और लोगो है, तो उन्हें फ़ुटर साइटमैप में प्रकाशित किया जा सकता है (लोगो दबाने पर आपकी साइट खुलती है)"},
+    "si": {"member.makerF3": "ඔබට වෙබ් අඩවියක් සහ ලාංඡනයක් ඇත්නම්, ඒවා පාදක සයිට්මැප් එකේ පළ කළ හැකිය (ලාංඡනය එබූ විට ඔබේ අඩවියට යයි)"},
+    "vi": {"member.makerF3": "Nếu có trang web và logo, có thể đăng trong sơ đồ trang web ở chân trang (nhấn logo để đến trang của bạn)"},
+    "th": {"member.makerF3": "หากมีเว็บไซต์และโลโก้ สามารถลงในแผนผังเว็บไซต์ที่ส่วนท้ายได้ (แตะโลโก้เพื่อไปยังเว็บไซต์ของคุณ)"},
+    "my": {"member.makerF3": "ဝဘ်ဆိုက်နှင့် လိုဂိုရှိပါက အောက်ခြေ ဆိုက်မြေပုံတွင် ဖော်ပြနိုင်သည် (လိုဂိုကို နှိပ်လျှင် သင့်ဆိုက်သို့ သွားသည်)"},
+    "km": {"member.makerF3": "ប្រសិនបើមានគេហទំព័រ និងឡូហ្គោ អាចដាក់ក្នុងផែនទីគេហទំព័រនៅផ្នែកខាងក្រោមបាន (ចុចឡូហ្គោដើម្បីទៅកាន់គេហទំព័ររបស់អ្នក)"},
+    "ind": {"member.makerF3": "Jika memiliki situs web dan logo, dapat dimuat di peta situs footer (ketuk logo untuk membuka situs Anda)"},
+    "ms": {"member.makerF3": "Jika mempunyai laman web dan logo, boleh disiarkan dalam peta laman footer (ketik logo untuk ke laman anda)"},
+    "tl": {"member.makerF3": "Kung may website at logo, maaaring ilathala sa sitemap sa footer (i-tap ang logo para pumunta sa iyong site)"},
+    "bn": {"member.makerF3": "ওয়েবসাইট ও লোগো থাকলে ফুটারের সাইটম্যাপে প্রকাশ করা যাবে (লোগোতে চাপ দিলে আপনার সাইটে যাবে)"},
+    "ar": {"member.makerF3": "إذا كان لديك موقع وشعار، يمكن نشرهما في خريطة الموقع بالتذييل (النقر على الشعار ينقلك إلى موقعك)"},
+    "he": {"member.makerF3": "אם יש אתר ולוגו, ניתן לפרסם אותם במפת האתר שבכותרת התחתונה (לחיצה על הלוגו מעבירה לאתר שלך)"},
+    "tur": {"member.makerF3": "Web siteniz ve logonuz varsa, alt bilgi site haritasında yayınlanabilir (logoya dokunmak sitenize götürür)"},
+    "mn": {"member.makerF3": "Вэбсайт болон логотой бол хөл хэсгийн сайтын зураглалд нийтлэх боломжтой (лого дээр дарахад таны сайт руу орно)"},
+    "sw": {"member.makerF3": "Ukiwa na tovuti na nembo, zinaweza kuchapishwa kwenye ramani ya tovuti ya chini (kugusa nembo huenda kwenye tovuti yako)"},
+    "fr": {"member.makerF3": "Si vous avez un site web et un logo, ils peuvent être publiés dans le plan du site en pied de page (toucher le logo mène à votre site)"},
+    "es": {"member.makerF3": "Si tienes un sitio web y un logotipo, pueden publicarse en el mapa del sitio del pie de página (al tocar el logotipo se va a tu sitio)"},
+    "pt": {"member.makerF3": "Se tiver um site e um logotipo, podem ser publicados no mapa do site no rodapé (tocar no logotipo leva ao seu site)"},
+    "ru": {"member.makerF3": "Если у вас есть сайт и логотип, их можно разместить в карте сайта в подвале (нажатие на логотип ведёт на ваш сайт)"},
+    "it": {"member.makerF3": "Se hai un sito web e un logo, possono essere pubblicati nella mappa del sito nel piè di pagina (toccando il logo si va al tuo sito)"},
+    "de": {"member.makerF3": "Wenn Sie eine Website und ein Logo haben, können sie in der Sitemap in der Fußzeile veröffentlicht werden (Tippen auf das Logo führt zu Ihrer Website)"},
+    "nl": {"member.makerF3": "Als je een website en logo hebt, kunnen ze in de sitemap in de voettekst worden geplaatst (tik op het logo om naar je site te gaan)"},
+    "pl": {"member.makerF3": "Jeśli masz stronę internetową i logo, mogą zostać zamieszczone w mapie witryny w stopce (dotknięcie logo prowadzi do Twojej strony)"},
+    "sv": {"member.makerF3": "Om du har en webbplats och logotyp kan de publiceras i webbplatskartan i sidfoten (tryck på logotypen för att gå till din webbplats)"},
+    "da": {"member.makerF3": "Hvis du har et website og et logo, kan de udgives i sitemapet i sidefoden (tryk på logoet for at gå til dit website)"},
+    "fi": {"member.makerF3": "Jos sinulla on verkkosivusto ja logo, ne voidaan julkaista alatunnisteen sivustokartassa (logoa napauttamalla pääsee sivustollesi)"}
+  };
+
+  var YUE57 = {"member.makerF3": "如果有網頁同標誌，可以刊登喺頁腳嘅網頁地圖（撳標誌就會去嗰個網頁）"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93];
 
 
   /* ============================================================
@@ -29808,6 +29846,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE54) merged[k] = YUE54[k];
       for (k in YUE55) merged[k] = YUE55[k];
       for (k in YUE56) merged[k] = YUE56[k];
+      for (k in YUE57) merged[k] = YUE57[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
