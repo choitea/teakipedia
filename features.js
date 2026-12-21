@@ -1902,7 +1902,7 @@
   var GIFT_CODE_TEXT = {
     "ko": [
       "증정 코드",
-      "받은 코드를 입력하면 다우 권한이 켜집니다.",
+      "",
       "코드",
       "코드 적용",
       "코드를 확인하지 못했습니다.",
@@ -1911,7 +1911,7 @@
     ],
     "en": [
       "Gift code",
-      "Enter your code to unlock 다우 membership.",
+      "",
       "Code",
       "Apply code",
       "Could not verify the code.",
@@ -1920,7 +1920,7 @@
     ],
     "zh-CN": [
       "赠送代码",
-      "输入您收到的代码，即可开通다우权限。",
+      "",
       "代码",
       "应用代码",
       "无法验证该代码。",
@@ -1929,7 +1929,7 @@
     ],
     "zh-TW": [
       "贈送代碼",
-      "輸入您收到的代碼，即可開通다우權限。",
+      "",
       "代碼",
       "套用代碼",
       "無法驗證該代碼。",
@@ -1938,7 +1938,7 @@
     ],
     "ja": [
       "ギフトコード",
-      "受け取ったコードを入力すると、다우権限が有効になります。",
+      "",
       "コード",
       "コードを適用",
       "コードを確認できませんでした。",
@@ -1947,7 +1947,7 @@
     ],
     "yue": [
       "贈送代碼",
-      "輸入收到嘅代碼，就可以開通다우權限。",
+      "",
       "代碼",
       "套用代碼",
       "驗證唔到個代碼。",
@@ -1956,7 +1956,7 @@
     ],
     "hi": [
       "उपहार कोड",
-      "अपना कोड दर्ज करें और 다우 चालू करें।",
+      "",
       "कोड",
       "कोड लागू करें",
       "कोड सत्यापित नहीं हो सका।",
@@ -1965,7 +1965,7 @@
     ],
     "th": [
       "รหัสของขวัญ",
-      "ป้อนรหัสที่ได้รับเพื่อเปิดสิทธิ์다우",
+      "",
       "รหัส",
       "ใช้รหัส",
       "ไม่สามารถตรวจสอบรหัสได้",
@@ -1974,7 +1974,7 @@
     ],
     "vi": [
       "Mã quà tặng",
-      "Nhập mã bạn đã nhận để mở quyền 다우.",
+      "",
       "Mã",
       "Áp dụng mã",
       "Không thể xác minh mã.",
@@ -1983,7 +1983,7 @@
     ],
     "ar": [
       "رمز الهدية",
-      "أدخل الرمز الذي تلقيته لتفعيل 다우.",
+      "",
       "الرمز",
       "تطبيق الرمز",
       "تعذّر التحقق من الرمز.",
@@ -1992,7 +1992,7 @@
     ],
     "ind": [
       "Kode hadiah",
-      "Masukkan kode yang Anda terima untuk mengaktifkan 다우.",
+      "",
       "Kode",
       "Terapkan kode",
       "Kode tidak dapat diverifikasi.",
@@ -2001,7 +2001,7 @@
     ],
     "de": [
       "Geschenkcode",
-      "Geben Sie Ihren Code ein, um die 다우 freizuschalten.",
+      "",
       "Code",
       "Code anwenden",
       "Der Code konnte nicht überprüft werden.",
@@ -2010,7 +2010,7 @@
     ],
     "tur": [
       "Hediye kodu",
-      "다우 açmak için aldığınız kodu girin.",
+      "",
       "Kod",
       "Kodu uygula",
       "Kod doğrulanamadı.",
@@ -2019,7 +2019,7 @@
     ],
     "it": [
       "Codice regalo",
-      "Inserisci il codice ricevuto per attivare l'다우.",
+      "",
       "Codice",
       "Applica codice",
       "Impossibile verificare il codice.",
@@ -2028,7 +2028,7 @@
     ],
     "es": [
       "Código de regalo",
-      "Introduce el código recibido para activar la 다우.",
+      "",
       "Código",
       "Aplicar código",
       "No se pudo verificar el código.",
@@ -2037,7 +2037,7 @@
     ],
     "fr": [
       "Code cadeau",
-      "Saisissez le code reçu pour activer l'다우.",
+      "",
       "Code",
       "Appliquer le code",
       "Impossible de vérifier le code.",
@@ -2046,7 +2046,7 @@
     ],
     "ms": [
       "Kod hadiah",
-      "Masukkan kod yang anda terima untuk mengaktifkan 다우.",
+      "",
       "Kod",
       "Gunakan kod",
       "Kod tidak dapat disahkan.",
@@ -2055,7 +2055,7 @@
     ],
     "ru": [
       "Подарочный код",
-      "Введите полученный код, чтобы включить 다우.",
+      "",
       "Код",
       "Применить код",
       "Не удалось проверить код.",
@@ -2064,7 +2064,7 @@
     ],
     "pt": [
       "Código de presente",
-      "Insira o código recebido para ativar a 다우.",
+      "",
       "Código",
       "Aplicar código",
       "Não foi possível verificar o código.",
@@ -2073,7 +2073,7 @@
     ],
     "pl": [
       "Kod podarunkowy",
-      "Wpisz otrzymany kod, aby włączyć 다우.",
+      "",
       "Kod",
       "Zastosuj kod",
       "Nie udało się zweryfikować kodu.",
@@ -2082,7 +2082,7 @@
     ],
     "nl": [
       "Cadeauboncode",
-      "Voer de ontvangen code in om het 다우 te activeren.",
+      "",
       "Code",
       "Code toepassen",
       "De code kon niet worden geverifieerd.",
@@ -2091,7 +2091,7 @@
     ],
     "mn": [
       "Бэлгийн код",
-      "다우 идэвхжүүлэхийн тулд хүлээн авсан кодоо оруулна уу.",
+      "",
       "Код",
       "Код хэрэглэх",
       "Кодыг шалгаж чадсангүй.",
@@ -2100,7 +2100,7 @@
     ],
     "my": [
       "လက်ဆောင်ကုဒ်",
-      "다우 ဖွင့်ရန် ရရှိထားသော ကုဒ်ကို ထည့်ပါ။",
+      "",
       "ကုဒ်",
       "ကုဒ်အသုံးပြုရန်",
       "ကုဒ်ကို စစ်ဆေး၍မရပါ။",
@@ -2109,7 +2109,7 @@
     ],
     "km": [
       "លេខកូដអំណោយ",
-      "បញ្ចូលលេខកូដដែលអ្នកបានទទួល ដើម្បីបើក다우។",
+      "",
       "លេខកូដ",
       "អនុវត្តលេខកូដ",
       "មិនអាចផ្ទៀងផ្ទាត់លេខកូដបានទេ។",
@@ -2118,7 +2118,7 @@
     ],
     "da": [
       "Gavekode",
-      "Indtast den modtagne kode for at aktivere 다우.",
+      "",
       "Kode",
       "Brug kode",
       "Koden kunne ikke verificeres.",
@@ -2127,7 +2127,7 @@
     ],
     "fi": [
       "Lahjakoodi",
-      "Syötä saamasi koodi aktivoidaksesi 다우.",
+      "",
       "Koodi",
       "Käytä koodia",
       "Koodia ei voitu vahvistaa.",
@@ -2136,7 +2136,7 @@
     ],
     "sv": [
       "Presentkod",
-      "Ange koden du fått för att aktivera 다우skap.",
+      "",
       "Kod",
       "Använd kod",
       "Koden kunde inte verifieras.",
@@ -2145,7 +2145,7 @@
     ],
     "he": [
       "קוד מתנה",
-      "הזינו את הקוד שקיבלתם כדי להפעיל 다우.",
+      "",
       "קוד",
       "הפעלת קוד",
       "לא ניתן היה לאמת את הקוד.",
@@ -2154,7 +2154,7 @@
     ],
     "tl": [
       "Gift code",
-      "Ilagay ang code na natanggap mo upang i-activate ang 다우.",
+      "",
       "Code",
       "Gamitin ang code",
       "Hindi ma-verify ang code.",
@@ -2163,15 +2163,15 @@
     ],
     "sw": [
       "Msimbo wa zawadi",
-      "Weka msimbo uliopokea ili kuamilisha 다우.",
+      "",
       "Msimbo",
       "Tumia msimbo",
       "Msimbo haukuweza kuthibitishwa.",
       "Msimbo si sahihi.",
       "다우 umeamilishwa."
     ],
-    "si": ["තෑගි කේතය","다우 සාමාජිකත්වය අගුළු හැරීමට ඔබේ කේතය ඇතුළත් කරන්න.","කේතය","කේතය යොදන්න","කේතය තහවුරු කළ නොහැකි විය.","එම කේතය වලංගු නැත.","다우 සාමාජිකත්වය අගුළු හැර ඇත."],
-    "bn": ["উপহার কোড","다우 সদস্যপদ আনলক করতে আপনার কোডটি লিখুন।","কোড","কোড প্রয়োগ করুন","কোডটি যাচাই করা যায়নি।","এই কোডটি বৈধ নয়।","다우 সদস্যপদ আনলক হয়েছে।"]
+    "si": ["තෑගි කේතය","","කේතය","කේතය යොදන්න","කේතය තහවුරු කළ නොහැකි විය.","එම කේතය වලංගු නැත.","다우 සාමාජිකත්වය අගුළු හැර ඇත."],
+    "bn": ["উপহার কোড","","কোড","কোড প্রয়োগ করুন","কোডটি যাচাই করা যায়নি।","এই কোডটি বৈধ নয়।","다우 সদস্যপদ আনলক হয়েছে।"]
   };
   function giftCodeText(index) {
     var texts = GIFT_CODE_TEXT[lang()] || GIFT_CODE_TEXT.en;
@@ -2181,9 +2181,7 @@
     return (
       '<div class="lock-card" style="margin-top:12px"><h3>' +
       esc(giftCodeText(0)) +
-      "</h3><p>" +
-      esc(giftCodeText(1)) +
-      '</p><div class="field" style="margin-top:12px;text-align:left"><label for="giftCodeInput">' +
+      '</h3><div class="field" style="margin-top:12px;text-align:left"><label for="giftCodeInput">' +
       esc(giftCodeText(2)) +
       '</label><input id="giftCodeInput" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TEAKI-XXXX-XXXX-XXXX-XXXX" /></div>' +
       '<button class="btn btn-dark btn-block" type="button" id="giftCodeBtn" style="margin-top:10px">' +
