@@ -1089,12 +1089,12 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1225"),
+            load("i18n.js?v=1226"),
             load("data.js?v=1972")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1265");
+              return load("app.js?v=1266");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }

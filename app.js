@@ -10244,11 +10244,19 @@
     if (othersCount) othersCount.textContent = others.length ? t("cafe.count", { n: others.length }) : "";
 
     if (!others.length) {
-      /* 아직 다른 입점 매장이 없으면 안내 문구로 다음 자리를 채웁니다 */
-      row.innerHTML = '<div class="empty">' + esc(t(rest.length || cafeState.region !== "all" ? "cafe.empty" : "partner.othersEmpty")) + "</div>";
+      /* 다른 입점 매장이 없으면 안내 박스 없이 비워 아래 칸이 바로 붙게 합니다.
+         검색·지역 필터로 결과가 없을 때만 빈 결과 문구를 보여 줍니다 */
+      if (rest.length || cafeState.region !== "all") {
+        row.hidden = false;
+        row.innerHTML = '<div class="empty">' + esc(t("cafe.empty")) + "</div>";
+      } else {
+        row.hidden = true;
+        row.innerHTML = "";
+      }
       partnerAfterRender();
       return;
     }
+    row.hidden = false;
     row.innerHTML = others.map(shopCardHtml).join("");
     bindShop(row);
     partnerAfterRender();
