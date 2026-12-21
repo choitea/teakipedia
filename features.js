@@ -1481,9 +1481,10 @@
     teahouse: "teakipedia_teahouse_annual",
     maker: "teakipedia_maker_annual"
   };
-  var billingPeriod = "monthly";
+  /* 기본 선택은 연간(2개월 무료)입니다. 직접 월간을 고른 기기만 그 선택을 유지합니다. */
+  var billingPeriod = "annual";
   try {
-    if (window.localStorage.getItem("teafai.billingPeriod.v1") === "annual") billingPeriod = "annual";
+    if (window.localStorage.getItem("teafai.billingPeriod.v2") === "monthly") billingPeriod = "monthly";
   } catch (e) {}
   function skuFor(plan) {
     var table = billingPeriod === "annual" ? SKU_ANNUAL : SKU;
@@ -2335,7 +2336,7 @@
       btoggles[b].addEventListener("click", function () {
         billingPeriod = this.getAttribute("data-billing") === "annual" ? "annual" : "monthly";
         try {
-          window.localStorage.setItem("teafai.billingPeriod.v1", billingPeriod);
+          window.localStorage.setItem("teafai.billingPeriod.v2", billingPeriod);
         } catch (e) {}
         renderMemberPanel();
       });
