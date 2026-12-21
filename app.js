@@ -6318,13 +6318,89 @@
     return '<div class="cmp-head">' + thumb + "<b>" + esc(item.name) + "</b>" +
       (item.oneLine ? "<p>" + esc(item.oneLine) + "</p>" : "") + "</div>";
   }
+  /* 관능평가표 비교 — 상세와 같은 평균(sensoryData)을 향·맛 레이더
+     두 개에 두 차를 겹쳐 그리고, 항목별 점수도 나란히 보여 줍니다. */
+  function compareScoreText(v) {
+    v = Math.max(0, Math.min(5, Number(v) || 0));
+    return Math.round(v * 10) % 10 === 0 ? String(Math.round(v)) : v.toFixed(1);
+  }
+  function compareRadarSvg(group, avgA, avgB) {
+    var cx = 140, cy = 100, r = 58, html = "";
+    html += '<svg class="flavor-radar-svg" viewBox="0 0 280 200" role="img" aria-label="' + esc(radarLabel(group)) + '">';
+    for (var step = 5; step >= 1; step--) {
+      var pts = group.axes.map(function (_, i) {
+        return radarPoint(cx, cy, r, i, step).map(function (n) { return n.toFixed(1); }).join(",");
+      }).join(" ");
+      html += '<polygon class="radar-grid" points="' + pts + '"></polygon>';
+    }
+    group.axes.forEach(function (a, i) {
+      var end = radarPoint(cx, cy, r, i, 5);
+      html += '<line class="radar-axis" x1="' + cx + '" y1="' + cy + '" x2="' + end[0].toFixed(1) + '" y2="' + end[1].toFixed(1) + '"></line>';
+    });
+    [avgA, avgB].forEach(function (avg, k) {
+      var valuePts = group.axes.map(function (a, i) {
+        return radarPoint(cx, cy, r, i, avg[a.id] || 0).map(function (n) { return n.toFixed(1); }).join(",");
+      }).join(" ");
+      html += '<polygon class="cmp-radar-value cmp-radar-' + (k ? "b" : "a") + '" points="' + valuePts + '"></polygon>';
+      group.axes.forEach(function (a, i) {
+        var pt = radarPoint(cx, cy, r, i, avg[a.id] || 0);
+        html += '<circle class="cmp-radar-dot cmp-radar-' + (k ? "b" : "a") + '" cx="' + pt[0].toFixed(1) + '" cy="' + pt[1].toFixed(1) + '" r="3.2"></circle>';
+      });
+    });
+    group.axes.forEach(function (a, i) {
+      var vertex = radarPoint(cx, cy, r, i, 5), lp, anchor;
+      if (i === 0) { lp = [cx, vertex[1] - 14]; anchor = "middle"; }
+      else if (i === 3) { lp = [cx, vertex[1] + 20]; anchor = "middle"; }
+      else if (vertex[0] > cx) { lp = [vertex[0] + 7, vertex[1]]; anchor = "start"; }
+      else { lp = [vertex[0] - 7, vertex[1]]; anchor = "end"; }
+      var lines = radarLabelLines(radarLabel(a));
+      var available = (i === 0 || i === 3) ? 140 : 82;
+      var fontSize = radarFontSize(lines, available, 13, 7);
+      var totalH = lines.length * fontSize * 1.16;
+      var cyLabel = Math.max(totalH / 2 + 1, Math.min(199 - totalH / 2, lp[1]));
+      var firstY = cyLabel - totalH / 2 + fontSize * 0.58;
+      html += '<text class="radar-label" x="' + lp[0].toFixed(1) + '" y="' + firstY.toFixed(1) +
+        '" text-anchor="' + anchor + '" dominant-baseline="middle" style="font-size:' + fontSize.toFixed(1) + 'px">' +
+        lines.map(function (line, li) {
+          return '<tspan x="' + lp[0].toFixed(1) + '" dy="' + (li === 0 ? 0 : fontSize * 1.16).toFixed(1) + '">' + esc(line) + '</tspan>';
+        }).join("") + "</text>";
+    });
+    return html + "</svg>";
+  }
+  function compareSensoryHtml(a, b) {
+    var dataA = sensoryData(a), dataB = sensoryData(b);
+    var legend = function (item, data, cls) {
+      return '<span class="cmp-legend-item"><span class="cmp-legend-dot ' + cls + '"></span>' +
+        esc(item.name) +
+        (data.count ? " · " + esc(radarText(24).replace("{n}", data.count)) : "") + "</span>";
+    };
+    var charts = '<div class="cmp-sensory-charts">' + RADAR_GROUPS.map(function (g) {
+      return '<figure class="flavor-radar flavor-radar--' + g.id + '"><figcaption>' +
+        esc(radarLabel(g)) + "</figcaption>" + compareRadarSvg(g, dataA.avg, dataB.avg) + "</figure>";
+    }).join("") + "</div>";
+    var rows = RADAR_GROUPS.map(function (g) {
+      return '<div class="cmp-label">' + esc(radarLabel(g)) + "</div>" +
+        g.axes.map(function (ax) {
+          return '<div class="cmp-score-row"><span class="cmp-score-name">' + esc(radarLabel(ax)) + "</span>" +
+            '<span class="cmp-score cmp-score-a">' + esc(compareScoreText(dataA.avg[ax.id])) + "</span>" +
+            '<span class="cmp-score cmp-score-b">' + esc(compareScoreText(dataB.avg[ax.id])) + "</span></div>";
+        }).join("");
+    }).join("");
+    rows = '<div class="cmp-scores">' + rows + "</div>";
+    var notes = [dataA.note, dataB.note].filter(function (n, i, arr) {
+      return n && arr.indexOf(n) === i;
+    }).map(function (n) { return '<p class="cmp-sensory-note">' + esc(n) + "</p>"; }).join("");
+    return '<div class="cmp-label cmp-sensory-title">' + esc(radarText(15)) + "</div>" +
+      '<div class="cmp-legend">' + legend(a, dataA, "cmp-legend-a") + legend(b, dataB, "cmp-legend-b") + "</div>" +
+      charts + rows + notes;
+  }
   function compareTableHtml(a, b) {
     return '<div class="cmp-grid">' + compareHeadHtml(a) + compareHeadHtml(b) +
       compareRows(a, b).map(function (r) {
         return '<div class="cmp-label">' + esc(r[0]) + "</div>" +
           '<div class="cmp-cell">' + esc(r[1] || "-") + "</div>" +
           '<div class="cmp-cell">' + esc(r[2] || "-") + "</div>";
-      }).join("") + "</div>" +
+      }).join("") + compareSensoryHtml(a, b) + "</div>" +
       '<button class="btn btn-outline btn-block" type="button" data-cmp-change>' +
       esc(t("compare.change")) + "</button>";
   }

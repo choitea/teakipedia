@@ -10056,3 +10056,42 @@ body.modal-open .toast {
   white-space: pre-wrap;
   word-break: break-word;
 }
+
+/* 차 비교 관능평가표 겹쳐 그리기 (2026-12-21) */
+.cmp-sensory-title { margin-top: 16px; font-size: 13px; }
+.cmp-legend {
+  grid-column: 1 / -1;
+  display: flex; flex-wrap: wrap; gap: 6px 16px;
+  font-size: 12.5px; font-weight: 700; color: var(--ink);
+}
+.cmp-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.cmp-legend-dot { width: 11px; height: 11px; border-radius: 50%; flex: none; }
+.cmp-legend-a { background: #57a047; }
+.cmp-legend-b { background: #d97706; }
+.cmp-sensory-charts {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+}
+.cmp-radar-value { stroke-width: 2; stroke-linejoin: round; }
+polygon.cmp-radar-a { fill: rgba(111,191,90,.30); stroke: #57a047; }
+polygon.cmp-radar-b { fill: rgba(217,119,6,.24); stroke: #d97706; }
+circle.cmp-radar-a { fill: #57a047; stroke: #fff; stroke-width: 1.1; }
+circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
+.cmp-scores { grid-column: 1 / -1; display: grid; gap: 4px; }
+.cmp-scores .cmp-label { margin-top: 8px; }
+.cmp-score-row {
+  display: grid; grid-template-columns: 1fr 52px 52px; gap: 6px; align-items: center;
+}
+.cmp-score-name { font-size: 12.5px; font-weight: 600; color: var(--ink-soft); }
+.cmp-score {
+  padding: 5px 10px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--paper-2);
+  font-size: 14px; font-weight: 700; text-align: center;
+}
+.cmp-score-a { color: #57a047; }
+.cmp-score-b { color: #d97706; }
+.cmp-sensory-note {
+  grid-column: 1 / -1;
+  margin: 4px 0 0; font-size: 12px; color: var(--muted);
+}
