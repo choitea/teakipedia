@@ -5148,7 +5148,7 @@
        기록 추가는 다우 회원부터라 무료 회원에게는 버튼이 없어
        타이머가 마지막 줄 전체 폭으로 늘어납니다(CSS). */
     var timerBtn =
-      '<button class="btn btn-dark btn-block" type="button" data-timer="' +
+      '<button class="btn btn-outline btn-block" type="button" data-timer="' +
       item.id +
       '">' +
       esc(t("guide.toTimer")) +
