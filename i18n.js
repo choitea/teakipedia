@@ -28973,7 +28973,129 @@ window.TEAFaiI18N = (function () {
     "fi": {"compare.btn": "Vertaa toiseen teehen", "compare.title": "Teen vertailu 1:1", "compare.pick": "Valitse verrattava tee", "compare.searchPh": "Hae teen nimeä", "compare.change": "Valitse toinen tee", "compare.locked": "Teen vertailu on käytettävissä Tea Friend -tilauksesta alkaen", "compare.empty": "Ei tuloksia", "compare.group": "Teeperhe"}
   };
   var YUE61 = {"compare.btn": "同其他茶比較", "compare.title": "茶葉一對一比較", "compare.pick": "揀一款茶嚟比較", "compare.searchPh": "搜尋茶名", "compare.change": "揀其他茶", "compare.locked": "茶葉比較要茶友會員先可以用", "compare.empty": "冇搜尋結果", "compare.group": "類別"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97];
+  var V98 = {
+    "my": {
+      "footer.kst": "ကိုရီးယား စံတော်ချိန်",
+      "footer.visitToday": "ယနေ့",
+      "footer.visitTotal": "စုစုပေါင်း လာရောက်မှု",
+      "footer.referrerToday": "ယနေ့ ဝင်ရောက်လမ်းကြောင်း",
+      "footer.referrerTotal": "စုစုပေါင်း ဝင်ရောက်လမ်းကြောင်း",
+      "footer.rights": "မူပိုင်ခွင့်အားလုံး လက်ဝယ်ရှိသည်။",
+      "lens.title": "စမတ် မှန်ဘီလူး"
+    },
+    "km": {
+      "footer.kst": "ម៉ោងស្តង់ដារកូរ៉េ",
+      "footer.visitToday": "ថ្ងៃនេះ",
+      "footer.visitTotal": "ការចូលមើលសរុប",
+      "footer.referrerToday": "ប្រភពចូលថ្ងៃនេះ",
+      "footer.referrerTotal": "ប្រភពចូលសរុប",
+      "footer.rights": "រក្សាសិទ្ធិគ្រប់យ៉ាង។"
+    },
+    "bn": {
+      "footer.kst": "কোরিয়া মান সময়",
+      "footer.visitToday": "আজ",
+      "footer.visitTotal": "মোট ভিজিট",
+      "footer.referrerToday": "আজকের রেফারার",
+      "footer.referrerTotal": "মোট রেফারার",
+      "footer.rights": "সর্বস্বত্ব সংরক্ষিত।",
+      "guide.sourceText": "চা পাতার সময়, আজকের কাপ; প্রথম সুগন্ধি কালো চা — আর্ল গ্রে সম্পর্কে সবকিছু (চোই টি)।",
+      "ch.blogTitle": "Hong Kong Tea · Naver মানচিত্র"
+    },
+    "hi": {
+      "guide.sourceText": "चाय की पत्तियों का समय, आज का प्याला; पहली सुगंधित काली चाय — अर्ल ग्रे के बारे में सब कुछ (चोई टी)।",
+      "ch.blogTitle": "Hong Kong Tea · Naver मानचित्र"
+    },
+    "vi": {
+      "guide.sourceText": "Thời gian của lá trà, tách trà hôm nay; Trà đen ướp hương đầu tiên — Tất cả về Earl Grey (Choi Ti)."
+    },
+    "ms": {
+      "guide.sourceText": "Masa Daun Teh, Cawan Hari Ini; Teh Hitam Beraroma Pertama — Segalanya tentang Earl Grey (Choi Ti).",
+      "records.edit": "Sunting"
+    },
+    "tl": {
+      "guide.sourceText": "Panahon ng mga Dahon ng Tsaa, Tasa Ngayon; Ang Unang Mababangong Itim na Tsaa — Lahat tungkol sa Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Mapa ng Naver",
+      "member.personal": "Kaibigan sa Tsaa",
+      "member.teahouse": "Silid ng Tsaa",
+      "member.maker": "Hardin ng Tsaa",
+      "lens.title": "Matalinong lente",
+      "tab.partner": "Pagiging miyembro",
+      "partner.title": "Pagiging miyembro",
+      "title.partner": "Pagiging miyembro — Teakipedia",
+      "partner.featuredBadge": "Tampok na tindahan",
+      "cafe.address": "Tirahan",
+      "apply.address": "Tirahan",
+      "upload.shopAddress": "Tirahan",
+      "bag.brand": "Tatak",
+      "lens.regBrand": "Tatak",
+      "upload.shopContact": "Kontak"
+    },
+    "he": {
+      "guide.sourceText": "זמן עלי התה, הכוס של היום; התה השחור המבושם הראשון — הכול על ארל גריי (צ'וי טי).",
+      "ch.blogTitle": "Hong Kong Tea · מפת Naver"
+    },
+    "sw": {
+      "guide.sourceText": "Wakati wa Majani ya Chai, Kikombe cha Leo; Chai Nyeusi Yenye Harufu ya Kwanza — Yote kuhusu Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Ramani ya Naver"
+    },
+    "es": {
+      "guide.sourceText": "El tiempo de las hojas de té, la taza de hoy; El primer té negro aromatizado — Todo sobre el Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Mapa de Naver"
+    },
+    "pt": {
+      "guide.sourceText": "O tempo das folhas de chá, a xícara de hoje; O primeiro chá preto aromatizado — Tudo sobre o Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Mapa do Naver"
+    },
+    "it": {
+      "guide.sourceText": "Il tempo delle foglie di tè, la tazza di oggi; Il primo tè nero aromatizzato — Tutto sull'Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Mappa Naver",
+      "comm.nick": "Soprannome"
+    },
+    "de": {
+      "guide.sourceText": "Die Zeit der Teeblätter, die Tasse von heute; Der erste aromatisierte Schwarztee — Alles über Earl Grey (Choi Ti).",
+      "member.personal": "Teefreund",
+      "member.teahouse": "Teeraum",
+      "member.maker": "Teegarten"
+    },
+    "nl": {
+      "guide.sourceText": "De tijd van de theebladeren, het kopje van vandaag; De eerste gearomatiseerde zwarte thee — Alles over Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Naver-kaart",
+      "info.temp": "Watertemperatuur",
+      "fact.temp": "Watertemperatuur",
+      "reco.temp": "Watertemperatuur",
+      "btn.reset": "Resetten"
+    },
+    "sv": {
+      "guide.sourceText": "Tebladens tid, dagens kopp; Det första smaksatta svarta teet — Allt om Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Naver-karta"
+    },
+    "da": {
+      "guide.sourceText": "Tebladenes tid, dagens kop; Den første aromatiserede sorte te — Alt om Earl Grey (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Naver-kort",
+      "timer.stopAlarm": "Stop alarmen"
+    },
+    "fi": {
+      "guide.sourceText": "Teenlehtien aika, tämän päivän kuppi; Ensimmäinen maustettu musta tee — Kaikki Earl Greystä (Choi Ti).",
+      "ch.blogTitle": "Hong Kong Tea · Naver-kartta",
+      "member.personal": "Tee-ystävä",
+      "member.teahouse": "Teetupa",
+      "member.maker": "Teepuutarha"
+    },
+    "fr": {
+      "ch.blogTitle": "Hong Kong Tea · Carte Naver",
+      "pv.metaContact": "Contact : teakipedia@gmail.com"
+    },
+    "ru": {
+      "ch.blogTitle": "Hong Kong Tea · Карта Naver"
+    },
+    "pl": {
+      "ch.blogTitle": "Hong Kong Tea · Mapa Naver"
+    },
+    "tur": {
+      "rel.anxi": "Anxi oolong çayı"
+    }
+  };
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98];
 
 
   /* ============================================================
