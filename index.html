@@ -708,7 +708,7 @@
           </div>
           <div class="field">
             <label for="postBody" data-i18n="comm.body">내용</label>
-            <textarea id="postBody" maxlength="300" placeholder="예: 95도에서 3분, 베르가못이 진하게 올라왔어요." data-i18n-ph="comm.bodyPh"></textarea>
+            <textarea id="postBody" maxlength="300" placeholder="" data-i18n-ph="comm.bodyPh"></textarea>
           </div>
           <div class="field">
             <label data-i18n="comm.photo">사진</label>
@@ -1096,7 +1096,7 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1236"),
+            load("i18n.js?v=1237"),
             load("data.js?v=1972")
           ])
             .then(function (ok) {
