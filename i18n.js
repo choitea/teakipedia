@@ -28826,7 +28826,45 @@ window.TEAFaiI18N = (function () {
 
   var YUE57 = {"member.makerF3": "如果有網頁同標誌，可以刊登喺頁腳嘅網頁地圖（撳標誌就會去嗰個網頁）"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93];
+  /* V94 (2026-12-21): 푸터 사이트맵 로고 아래 제목 빈 공간에
+     '링크 대기중' 표기(32개 언어). 실제 링크 게재 기능은 아직 없음. */
+  var V94 = {
+    "ko": {"comm.sitemapLinkWaiting": "링크 대기중"},
+    "en": {"comm.sitemapLinkWaiting": "Link pending"},
+    "zh-CN": {"comm.sitemapLinkWaiting": "链接待定"},
+    "zh-TW": {"comm.sitemapLinkWaiting": "連結待定"},
+    "ja": {"comm.sitemapLinkWaiting": "リンク待機中"},
+    "hi": {"comm.sitemapLinkWaiting": "लिंक प्रतीक्षा में"},
+    "si": {"comm.sitemapLinkWaiting": "සබැඳිය බලාපොරොත්තුවෙන්"},
+    "vi": {"comm.sitemapLinkWaiting": "Đang chờ liên kết"},
+    "th": {"comm.sitemapLinkWaiting": "รอลิงก์"},
+    "my": {"comm.sitemapLinkWaiting": "လင့်ခ် စောင့်ဆိုင်းနေသည်"},
+    "km": {"comm.sitemapLinkWaiting": "កំពុងរង់ចាំតំណ"},
+    "ind": {"comm.sitemapLinkWaiting": "Menunggu tautan"},
+    "ms": {"comm.sitemapLinkWaiting": "Menunggu pautan"},
+    "tl": {"comm.sitemapLinkWaiting": "Naghihintay ng link"},
+    "bn": {"comm.sitemapLinkWaiting": "লিঙ্ক অপেক্ষমাণ"},
+    "ar": {"comm.sitemapLinkWaiting": "الرابط قيد الانتظار"},
+    "he": {"comm.sitemapLinkWaiting": "הקישור בהמתנה"},
+    "tur": {"comm.sitemapLinkWaiting": "Bağlantı bekleniyor"},
+    "mn": {"comm.sitemapLinkWaiting": "Холбоос хүлээгдэж байна"},
+    "sw": {"comm.sitemapLinkWaiting": "Kiungo kinasubiri"},
+    "fr": {"comm.sitemapLinkWaiting": "Lien en attente"},
+    "es": {"comm.sitemapLinkWaiting": "Enlace en espera"},
+    "pt": {"comm.sitemapLinkWaiting": "Link em espera"},
+    "ru": {"comm.sitemapLinkWaiting": "Ссылка ожидается"},
+    "it": {"comm.sitemapLinkWaiting": "Link in attesa"},
+    "de": {"comm.sitemapLinkWaiting": "Link ausstehend"},
+    "nl": {"comm.sitemapLinkWaiting": "Link in afwachting"},
+    "pl": {"comm.sitemapLinkWaiting": "Link oczekujący"},
+    "sv": {"comm.sitemapLinkWaiting": "Länk väntar"},
+    "da": {"comm.sitemapLinkWaiting": "Link afventer"},
+    "fi": {"comm.sitemapLinkWaiting": "Linkki odottaa"}
+  };
+
+  var YUE58 = {"comm.sitemapLinkWaiting": "連結等候中"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94];
 
 
   /* ============================================================
@@ -29847,6 +29885,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE55) merged[k] = YUE55[k];
       for (k in YUE56) merged[k] = YUE56[k];
       for (k in YUE57) merged[k] = YUE57[k];
+      for (k in YUE58) merged[k] = YUE58[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
