@@ -625,7 +625,7 @@
         <div class="view-head" style="margin-bottom: 12px">
           <p class="eyebrow" data-i18n="partner.kicker">Membership</p>
           <h1 id="partnerTitle" data-i18n="partner.title">멤버십</h1>
-          <p data-i18n="partner.lead">티키피디아와 함께하는 찻집입니다. 대표 파트너 홍콩티는 모두에게 열려 있고, 전체 목록과 지도는 다우부터 볼 수 있습니다.</p>
+          <p data-i18n="partner.lead">티키피디아와 함께하는 찻집입니다. 대표 파트너 홍콩티는 모두에게 열려 있고, 전체 목록과 지도는 다우 회원부터 볼 수 있습니다.</p>
           <p class="partner-free" data-i18n="partner.freeLine">대표 파트너 홍콩티는 모두에게 열려 있습니다</p>
         </div>
 
@@ -669,7 +669,7 @@
         <div id="adSlotPartner" class="ad-slot" hidden></div>
         <div class="partner-apply">
           <button class="btn btn-dark btn-block" type="button" data-apply-open data-i18n="apply.title">내 매장 입점 신청</button>
-          <p class="member-note" data-i18n="partner.applyNote">입점 신청은 무료입니다. 매장 노출·관리는 다실부터입니다.</p>
+          <p class="member-note" data-i18n="partner.applyNote">입점 신청은 무료입니다. 매장 노출·관리는 다실 회원부터입니다.</p>
         </div>
 
         <div id="memberPanel"></div>
@@ -936,7 +936,7 @@
             </div>
             <div class="field">
               <label for="applyBizCert" data-i18n="apply.bizCert">사업자등록증</label>
-              <p class="field-hint" data-i18n="apply.bizCertHint">다실·다원 입점 신청 시 사업자등록증 사진이나 PDF를 올려 주세요.</p>
+              <p class="field-hint" data-i18n="apply.bizCertHint">찻집·제조사 입점 신청 시 사업자등록증 사진이나 PDF를 올려 주세요.</p>
               <input type="file" id="applyBizCert" accept="image/*,.pdf" />
               <div class="cert-preview" id="applyCertPreview" hidden></div>
             </div>
@@ -1084,7 +1084,7 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1224"),
+            load("i18n.js?v=1225"),
             load("data.js?v=1972")
           ])
             .then(function (ok) {
@@ -1106,7 +1106,7 @@
                 Promise.all([
                   load("supabase-adapter.js?v=1176"),
                   load("sensory.js?v=4"),
-                  load("features.js?v=1041")
+                  load("features.js?v=1042")
                 ]).then(function () {
                   if (window.TeaFaiApp && window.TeaFaiApp.loadMarkCounts) window.TeaFaiApp.loadMarkCounts();
                   if (window.TeaFaiApp && window.TeaFaiApp.refreshSensory) window.TeaFaiApp.refreshSensory();
