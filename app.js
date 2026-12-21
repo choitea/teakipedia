@@ -754,11 +754,6 @@
     if (glossEl2) glossEl2.hidden = true;
     detailEl.hidden = true;
     listEl.hidden = false;
-    var cats = [
-      ["basics", t("culture.cat.basics")],
-      ["ceremony", t("culture.cat.ceremony")],
-      ["ware", t("culture.cat.ware")]
-    ];
     var out = "";
     out += newsSectionHtml();
     out += '<div id="adSlotCulture" class="ad-slot" hidden></div>';
@@ -774,16 +769,8 @@
       "</b><span>" +
       esc(t("gloss.count", { n: glossTerms().length })) +
       "</span></span></button></div>";
-    var merged = [];
-    cats.forEach(function (pair) {
-      arts
-        .filter(function (x) {
-          return x.cat === pair[0];
-        })
-        .forEach(function (x) {
-          merged.push(x);
-        });
-    });
+    /* 카드 순서는 culture.js 배열 순서 그대로(2열 왼쪽·오른쪽 번갈아) */
+    var merged = arts.slice();
     if (merged.length) {
       var items = merged;
       out +=
