@@ -2635,6 +2635,23 @@ html[lang="zh-TW"] .quiz-q {
   overflow-wrap: anywhere;
 }
 
+.sc-addr-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.sc-more .sc-addr-head h4 {
+  margin: 0;
+  padding-top: 2px;
+}
+
+.sc-addr-head .sc-maps {
+  margin-top: 0;
+  margin-left: auto;
+}
+
 .sc-maps {
   display: flex;
   justify-content: flex-end;
