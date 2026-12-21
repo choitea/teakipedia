@@ -28596,7 +28596,46 @@ window.TEAFaiI18N = (function () {
 
   var YUE51 = {"pv.r2.k": "茶室會員舖頭登記", "pv.r3.k": "茶園會員商品登記", "pv.s6.body": "茶友會員、茶室會員、茶園會員嘅月費經 Google Play 應用內購買處理。付款方法同卡資料由 Google Play 處理，茶基百科唔會直接收或者存卡號。應用淨係讀 Google Play 講嘅訂閱狀態（買咗邊個商品、仲有冇效）嚟開會員等級，再將呢個等級存喺部機。取消訂閱同退款跟 Google Play 嘅政策同流程。", "member.lockBody": "入駐合作茶館名單同全國地圖搜尋係會員訂閱功能。茶室、茶園會員可以自己上傳舖頭同產品。", "member.general": "一般會員", "member.business": "商戶會員", "member.gateBiz": "呢個功能只限茶園會員。", "partner.lead": "同Teakipedia合作嘅茶館。代表合作店香港茶開放畀所有人，完整名單同地圖要茶友會員或以上先睇到。", "partner.bizLead": "將舖頭賣嘅茶葉同茶放入應用嘅百科同商店。只限茶園會員登記。", "member.personal": "茶友會員", "member.teahouse": "茶室會員", "member.maker": "茶園會員", "member.teahouseF3": "（包括茶友會員嘅權限。）", "member.gateShop": "上傳舖頭由茶室會員開始。", "member.gateProduct": "淨係茶園會員可以上傳產品。", "upload.shopLead": "上傳位置、舖頭資料同菜單，會出現喺合作店名單同地圖（茶室會員或以上）。", "upload.prodLead": "將茶葉、茶包、茶具同其他放入應用資料庫（茶園會員）。", "member.freeBody": "入駐合作茶館名單同全國地圖搜尋係會員訂閱功能。茶室、茶園會員可以自己上傳舖頭同產品。", "partner.freeLine": "合作名單同地圖開放畀個人會員", "partner.applyNote": "入駐申請免費。舖頭曝光同管理由茶室會員開始。", "upload.soonBody": "茶室會員可以直接喺應用入面登記舖頭資料，茶園會員仲可以登記自家產品。未係會員都可以透過下面「申請我間舖入駐」申請。", "member.commLockBody": "社羣同我嘅記錄，要茶友會員（每月 1,900 韓圜）先可以用。", "apply.bizCertHint": "茶館·廠商入駐申請時，請上傳營業執照照片或PDF。", "member.recordsLockBody": "個人試茶記錄要茶友會員（每月 1,900 韓圜）先可以用。之前留低嘅記錄，訂閱之後會原樣顯示。", "upload.makerName": "茶園名", "upload.storeUrl": "銷售連結或茶園主頁（必填）", "upload.storeUrlHint": "自營店、電商店鋪產品頁或茶園主頁地址。冇連結無法申請。", "upload.storeUrlRequired": "請輸入銷售連結或茶園主頁地址。", "member.personalF5": "可搜尋茶館（茶室會員、茶園會員）", "member.makerF4": "（包括茶室會員嘅權限。）"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87];
+  /* V88 (2026-12-21): 다원 회원 권한에 푸터 사이트맵 게재 추가(32개 언어).
+     사이트·로고가 있으면 푸터 사이트맵에 게재, 로고를 누르면 해당 사이트로 이동.
+     기존 포함 문구는 makerF5로 이동. */
+  var V88 = {
+    "ko": {"member.makerF4": "사이트와 로고가 있을 경우, 사이트맵으로 푸터 화면에 게재 가능 (로고를 누르면 해당 사이트로 이동)", "member.makerF5": "(다실 회원의 권한을 포함합니다.)"},
+    "en": {"member.makerF4": "If you have a website and logo, they can be listed in the footer sitemap (tapping the logo goes to your site)", "member.makerF5": "(Includes Tea Room member benefits.)"},
+    "zh-CN": {"member.makerF4": "如有网站和标志，可刊登在页脚的网站地图中（点击标志即可前往该网站）", "member.makerF5": "（包含茶室会员的权限。）"},
+    "zh-TW": {"member.makerF4": "如有網站和標誌，可刊登在頁腳的網站地圖中（點擊標誌即可前往該網站）", "member.makerF5": "（包含茶室會員的權限。）"},
+    "ja": {"member.makerF4": "サイトとロゴがある場合、フッターのサイトマップに掲載可能（ロゴをタップするとそのサイトへ移動）", "member.makerF5": "（茶室会員の権限を含みます。）"},
+    "hi": {"member.makerF4": "यदि आपकी वेबसाइट और लोगो है, तो उन्हें फ़ुटर साइटमैप में प्रकाशित किया जा सकता है (लोगो दबाने पर आपकी साइट खुलती है)", "member.makerF5": "(चाय कक्ष सदस्य के अधिकार शामिल हैं।)"},
+    "si": {"member.makerF4": "ඔබට වෙබ් අඩවියක් සහ ලාංඡනයක් ඇත්නම්, ඒවා පාදක සයිට්මැප් එකේ පළ කළ හැකිය (ලාංඡනය එබූ විට ඔබේ අඩවියට යයි)", "member.makerF5": "(තේ කාමර සාමාජිකයාගේ අයිතිවාසිකම් ඇතුළත් වේ.)"},
+    "vi": {"member.makerF4": "Nếu có trang web và logo, có thể đăng trong sơ đồ trang web ở chân trang (nhấn logo để đến trang của bạn)", "member.makerF5": "(Bao gồm quyền của thành viên Phòng Trà.)"},
+    "th": {"member.makerF4": "หากมีเว็บไซต์และโลโก้ สามารถลงในแผนผังเว็บไซต์ที่ส่วนท้ายได้ (แตะโลโก้เพื่อไปยังเว็บไซต์ของคุณ)", "member.makerF5": "(รวมสิทธิ์ของสมาชิกห้องชา)"},
+    "my": {"member.makerF4": "ဝဘ်ဆိုက်နှင့် လိုဂိုရှိပါက အောက်ခြေ ဆိုက်မြေပုံတွင် ဖော်ပြနိုင်သည် (လိုဂိုကို နှိပ်လျှင် သင့်ဆိုက်သို့ သွားသည်)", "member.makerF5": "(Tea Room အဖွဲ့ဝင်၏ အခွင့်အရေးများ ပါဝင်ပါသည်။)"},
+    "km": {"member.makerF4": "ប្រសិនបើមានគេហទំព័រ និងឡូហ្គោ អាចដាក់ក្នុងផែនទីគេហទំព័រនៅផ្នែកខាងក្រោមបាន (ចុចឡូហ្គោដើម្បីទៅកាន់គេហទំព័ររបស់អ្នក)", "member.makerF5": "(រួមបញ្ចូលសិទ្ធិរបស់សមាជិក Tea Room។)"},
+    "ind": {"member.makerF4": "Jika memiliki situs web dan logo, dapat dimuat di peta situs footer (ketuk logo untuk membuka situs Anda)", "member.makerF5": "(Termasuk hak anggota Tea Room.)"},
+    "ms": {"member.makerF4": "Jika mempunyai laman web dan logo, boleh disiarkan dalam peta laman footer (ketik logo untuk ke laman anda)", "member.makerF5": "(Termasuk hak ahli Tea Room.)"},
+    "tl": {"member.makerF4": "Kung may website at logo, maaaring ilathala sa sitemap sa footer (i-tap ang logo para pumunta sa iyong site)", "member.makerF5": "(Kasama ang mga karapatan ng miyembro ng Tea Room.)"},
+    "bn": {"member.makerF4": "ওয়েবসাইট ও লোগো থাকলে ফুটারের সাইটম্যাপে প্রকাশ করা যাবে (লোগোতে চাপ দিলে আপনার সাইটে যাবে)", "member.makerF5": "(Tea Room সদস্যের অধিকার অন্তর্ভুক্ত।)"},
+    "ar": {"member.makerF4": "إذا كان لديك موقع وشعار، يمكن نشرهما في خريطة الموقع بالتذييل (النقر على الشعار ينقلك إلى موقعك)", "member.makerF5": "(يشمل حقوق عضو Tea Room.)"},
+    "he": {"member.makerF4": "אם יש אתר ולוגו, ניתן לפרסם אותם במפת האתר שבכותרת התחתונה (לחיצה על הלוגו מעבירה לאתר שלך)", "member.makerF5": "(כולל את זכויות חבר Tea Room.)"},
+    "tur": {"member.makerF4": "Web siteniz ve logonuz varsa, alt bilgi site haritasında yayınlanabilir (logoya dokunmak sitenize götürür)", "member.makerF5": "(Çay Odası üyesinin yetkilerini içerir.)"},
+    "mn": {"member.makerF4": "Вэбсайт болон логотой бол хөл хэсгийн сайтын зураглалд нийтлэх боломжтой (лого дээр дарахад таны сайт руу орно)", "member.makerF5": "(Цайны өрөө гишүүний эрхийг багтаана.)"},
+    "sw": {"member.makerF4": "Ukiwa na tovuti na nembo, zinaweza kuchapishwa kwenye ramani ya tovuti ya chini (kugusa nembo huenda kwenye tovuti yako)", "member.makerF5": "(Inajumuisha haki za mwanachama wa Tea Room.)"},
+    "fr": {"member.makerF4": "Si vous avez un site web et un logo, ils peuvent être publiés dans le plan du site en pied de page (toucher le logo mène à votre site)", "member.makerF5": "(Inclut les droits des membres Tea Room.)"},
+    "es": {"member.makerF4": "Si tienes un sitio web y un logotipo, pueden publicarse en el mapa del sitio del pie de página (al tocar el logotipo se va a tu sitio)", "member.makerF5": "(Incluye los derechos de los miembros Tea Room.)"},
+    "pt": {"member.makerF4": "Se tiver um site e um logotipo, podem ser publicados no mapa do site no rodapé (tocar no logotipo leva ao seu site)", "member.makerF5": "(Inclui os direitos dos membros Tea Room.)"},
+    "ru": {"member.makerF4": "Если у вас есть сайт и логотип, их можно разместить в карте сайта в подвале (нажатие на логотип ведёт на ваш сайт)", "member.makerF5": "(Включает права участника Tea Room.)"},
+    "it": {"member.makerF4": "Se hai un sito web e un logo, possono essere pubblicati nella mappa del sito nel piè di pagina (toccando il logo si va al tuo sito)", "member.makerF5": "(Include i diritti dei membri Tea Room.)"},
+    "de": {"member.makerF4": "Wenn Sie eine Website und ein Logo haben, können sie in der Sitemap in der Fußzeile veröffentlicht werden (Tippen auf das Logo führt zu Ihrer Website)", "member.makerF5": "(Enthält die Vorteile der Tea-Room-Mitgliedschaft.)"},
+    "nl": {"member.makerF4": "Als je een website en logo hebt, kunnen ze in de sitemap in de voettekst worden geplaatst (tik op het logo om naar je site te gaan)", "member.makerF5": "(Inclusief de voordelen van het Tea Room-lidmaatschap.)"},
+    "pl": {"member.makerF4": "Jeśli masz stronę internetową i logo, mogą zostać zamieszczone w mapie witryny w stopce (dotknięcie logo prowadzi do Twojej strony)", "member.makerF5": "(Obejmuje uprawnienia członkostwa Tea Room.)"},
+    "sv": {"member.makerF4": "Om du har en webbplats och logotyp kan de publiceras i webbplatskartan i sidfoten (tryck på logotypen för att gå till din webbplats)", "member.makerF5": "(Inkluderar förmånerna för Tea Room-medlemskap.)"},
+    "da": {"member.makerF4": "Hvis du har et website og et logo, kan de udgives i sitemapet i sidefoden (tryk på logoet for at gå til dit website)", "member.makerF5": "(Inkluderer fordelene ved Tea Room-medlemskab.)"},
+    "fi": {"member.makerF4": "Jos sinulla on verkkosivusto ja logo, ne voidaan julkaista alatunnisteen sivustokartassa (logoa napauttamalla pääsee sivustollesi)", "member.makerF5": "(Sisältää Tea Room -jäsenyyden edut.)"}
+  };
+
+  var YUE52 = {"member.makerF4": "如果有網頁同標誌，可以刊登喺頁腳嘅網頁地圖（撳標誌就會去嗰個網頁）", "member.makerF5": "（包括茶室會員嘅權限。）"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88];
 
 
   /* ============================================================
@@ -29611,6 +29650,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE49) merged[k] = YUE49[k];
       for (k in YUE50) merged[k] = YUE50[k];
       for (k in YUE51) merged[k] = YUE51[k];
+      for (k in YUE52) merged[k] = YUE52[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */

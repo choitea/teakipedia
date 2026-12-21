@@ -1678,8 +1678,8 @@
   }
 
   function planBoxHtml(plan) {
-    /* 등급 설명 최종 문구 (2026-12-20 CHOI): 다우 7줄·다실 3줄·다원 4줄 */
-    var counts = { personal: 7, teahouse: 3, maker: 4 };
+    /* 등급 설명 최종 문구 (2026-12-20 CHOI): 다우 7줄·다실 3줄·다원 5줄 */
+    var counts = { personal: 7, teahouse: 3, maker: 5 };
     var feats = [];
     for (var fi = 1; fi <= (counts[plan] || 3); fi++) feats.push("member." + plan + "F" + fi);
     return (
