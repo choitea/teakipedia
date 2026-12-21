@@ -6379,12 +6379,12 @@
         esc(radarLabel(g)) + "</figcaption>" + compareRadarSvg(g, dataA.avg, dataB.avg) + "</figure>";
     }).join("") + "</div>";
     var rows = RADAR_GROUPS.map(function (g) {
-      return '<div class="cmp-label">' + esc(radarLabel(g)) + "</div>" +
+      return '<div class="cmp-score-group"><div class="cmp-label">' + esc(radarLabel(g)) + "</div>" +
         g.axes.map(function (ax) {
           return '<div class="cmp-score-row"><span class="cmp-score-name">' + esc(radarLabel(ax)) + "</span>" +
             '<span class="cmp-score cmp-score-a">' + esc(compareScoreText(dataA.avg[ax.id])) + "</span>" +
             '<span class="cmp-score cmp-score-b">' + esc(compareScoreText(dataB.avg[ax.id])) + "</span></div>";
-        }).join("");
+        }).join("") + "</div>";
     }).join("");
     rows = '<div class="cmp-scores">' + rows + "</div>";
     var notes = [dataA.note, dataB.note].filter(function (n, i, arr) {

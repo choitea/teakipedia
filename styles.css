@@ -10009,7 +10009,10 @@ body.modal-open .toast {
   align-items: center;
   justify-content: center;
 }
-.cmp-item-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.cmp-item-thumb { background: #fff; border: 1px solid var(--line); box-sizing: border-box; }
+/* 백과 카드(.tea-thumb img)와 같은 기본 1.35배 확대 크롭 — 사진별 z/fx/fy가
+   있으면 인라인 photoStyle이 이 값을 덮어 백과와 똑같이 맞춥니다 (2026-12-21 CHOI) */
+.cmp-item-thumb img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.35); }
 .cmp-glyph-sm {
   width: 100%; height: 100%;
   display: inline-flex; align-items: center; justify-content: center;
@@ -10034,7 +10037,8 @@ body.modal-open .toast {
   align-items: center; justify-content: center;
   margin-bottom: 6px;
 }
-.cmp-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.cmp-thumb { background: #fff; border: 1px solid var(--line); box-sizing: border-box; }
+.cmp-thumb img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.35); }
 .cmp-glyph { font-size: 26px; font-weight: 700; }
 .cmp-head b { display: block; font-size: 15px; line-height: 1.35; }
 .cmp-head p { margin: 3px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--ink-soft); }
@@ -10061,7 +10065,7 @@ body.modal-open .toast {
 .cmp-sensory-title { margin-top: 16px; font-size: 13px; }
 .cmp-legend {
   grid-column: 1 / -1;
-  display: flex; flex-wrap: wrap; gap: 6px 16px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px;
   font-size: 12.5px; font-weight: 700; color: var(--ink);
 }
 .cmp-legend-item { display: inline-flex; align-items: center; gap: 6px; }
@@ -10070,21 +10074,26 @@ body.modal-open .toast {
 .cmp-legend-b { background: #d97706; }
 .cmp-sensory-charts {
   grid-column: 1 / -1;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px;
 }
+.cmp-sensory-charts > .flavor-radar { min-width: 0; }
 .cmp-radar-value { stroke-width: 2; stroke-linejoin: round; }
 polygon.cmp-radar-a { fill: rgba(111,191,90,.30); stroke: #57a047; }
 polygon.cmp-radar-b { fill: rgba(217,119,6,.24); stroke: #d97706; }
 circle.cmp-radar-a { fill: #57a047; stroke: #fff; stroke-width: 1.1; }
 circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
-.cmp-scores { grid-column: 1 / -1; display: grid; gap: 4px; }
+.cmp-scores {
+  grid-column: 1 / -1;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-items: start;
+}
+.cmp-score-group { display: grid; gap: 4px; min-width: 0; }
 .cmp-scores .cmp-label { margin-top: 8px; }
 .cmp-score-row {
-  display: grid; grid-template-columns: 1fr 52px 52px; gap: 6px; align-items: center;
+  display: grid; grid-template-columns: minmax(0, 1fr) 40px 40px; gap: 4px; align-items: center;
 }
 .cmp-score-name { font-size: 12.5px; font-weight: 600; color: var(--ink-soft); }
 .cmp-score {
-  padding: 5px 10px;
+  padding: 5px 2px;
   border: 1px solid var(--line); border-radius: 10px;
   background: var(--paper-2);
   font-size: 14px; font-weight: 700; text-align: center;
