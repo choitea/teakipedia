@@ -467,9 +467,12 @@ window.TeaFaiSupabase = (function () {
       var src = String(q.get("utm_source") || "").toLowerCase();
       /* 옛 게시물 링크의 twitter는 x로, 구글검색 표기는 google로 모아 기록합니다
          (2026-12-21 CHOI 지시: X 유입 꼬리표 twitter도 잡히게, 구글검색도 유입 경로에) */
-      var aliases = { twitter: "x", google_search: "google", "google-search": "google", googlesearch: "google" };
+      var aliases = { twitter: "x", google_search: "google", "google-search": "google", googlesearch: "google",
+        fb: "facebook", ig: "instagram", yt: "youtube", tt: "tiktok", rednote: "xiaohongshu", xhs: "xiaohongshu",
+        ok: "odnoklassniki", ddg: "duckduckgo", openai: "chatgpt", google_news: "googlenews", apple_news: "applenews" };
       if (aliases[src]) src = aliases[src];
-      var sources = ["blog", "youtube", "instagram", "threads", "x", "tiktok", "xiaohongshu", "facebook", "naver", "google", "kakao", "whatsapp", "telegram", "pinterest", "reddit", "linkedin", "douyin", "bilibili", "wechat", "line", "discord", "baidu", "weibo", "snapchat", "twitch"];
+      /* 전 세계 주요 유입 경로 전부 (2026-12-21 CHOI 지시) */
+      var sources = ["google", "bing", "yahoo", "duckduckgo", "yandex", "baidu", "naver", "daum", "sogou", "ecosia", "brave", "qwant", "chatgpt", "perplexity", "gemini", "claude", "copilot", "youtube", "instagram", "threads", "facebook", "messenger", "x", "tiktok", "douyin", "kuaishou", "xiaohongshu", "weibo", "bilibili", "snapchat", "pinterest", "reddit", "linkedin", "twitch", "discord", "tumblr", "mastodon", "bluesky", "vk", "odnoklassniki", "quora", "medium", "substack", "spotify", "vimeo", "zhihu", "toutiao", "dcard", "lemon8", "sharechat", "band", "note", "hatena", "kakao", "line", "whatsapp", "telegram", "wechat", "qq", "viber", "zalo", "signal", "blog", "tistory", "googlenews", "flipboard", "smartnews", "applenews", "wikipedia", "producthunt"];
       if (sources.indexOf(src) < 0) return null;
       var content = String(q.get("utm_content") || "");
       var contents = ["ko", "zh-TW", "zh-CN", "en", "ja"];
@@ -498,10 +501,68 @@ window.TeaFaiSupabase = (function () {
     try {
       var r = document.referrer;
       if (r && r.indexOf("android-app://") === 0) {
-        /* 구글 검색 앱에서 넘어온 경우도 구글검색 유입으로 기록합니다(2026-12-21 CHOI 지시).
-           그 밖의 앱 패키지는 티키피디아 자체로 뭉치지 않고 패키지명 그대로 남깁니다. */
-        if (r.indexOf("com.google.android.googlequicksearchbox") >= 0) return "google";
-        if (r.indexOf("io.github.choitea.teakipedia") >= 0) return "io.github.choitea.teakipedia";
+        /* 앱에서 넘어온 경우 패키지명을 플랫폼으로 바꿔 기록합니다.
+           구글 검색 앱도 구글검색 유입으로 잡고(2026-12-21 CHOI 지시),
+           전 세계 주요 앱을 전부 넣었습니다. 모르는 패키지는 그대로 남깁니다. */
+        var apps = [
+          ["io.github.choitea.teakipedia", "io.github.choitea.teakipedia"],
+          ["com.google.android.googlequicksearchbox", "google"],
+          ["com.google.android.youtube", "youtube"],
+          ["com.google.android.apps.bard", "gemini"],
+          ["com.instagram.barcelona", "threads"],
+          ["com.instagram.android", "instagram"],
+          ["com.facebook.orca", "messenger"],
+          ["com.facebook.katana", "facebook"],
+          ["com.facebook.lite", "facebook"],
+          ["com.twitter.android", "x"],
+          ["com.zhiliaoapp.musically", "tiktok"],
+          ["com.ss.android.ugc.trill", "tiktok"],
+          ["com.ss.android.ugc.aweme", "douyin"],
+          ["com.smile.gifmaker", "kuaishou"],
+          ["com.xingin.xhs", "xiaohongshu"],
+          ["com.sina.weibo", "weibo"],
+          ["tv.danmaku.bili", "bilibili"],
+          ["com.kakao.talk", "kakao"],
+          ["jp.naver.line.android", "line"],
+          ["com.whatsapp", "whatsapp"],
+          ["org.telegram.messenger", "telegram"],
+          ["com.tencent.mm", "wechat"],
+          ["com.tencent.mobileqq", "qq"],
+          ["com.snapchat.android", "snapchat"],
+          ["com.pinterest", "pinterest"],
+          ["com.reddit.frontpage", "reddit"],
+          ["com.linkedin.android", "linkedin"],
+          ["tv.twitch.android.app", "twitch"],
+          ["com.discord", "discord"],
+          ["com.vkontakte.android", "vk"],
+          ["ru.ok.android", "odnoklassniki"],
+          ["com.zing.zalo", "zalo"],
+          ["com.viber.voip", "viber"],
+          ["org.thoughtcrime.securesms", "signal"],
+          ["com.nhn.android.search", "naver"],
+          ["com.nhn.android.band", "band"],
+          ["com.microsoft.bing", "bing"],
+          ["com.duckduckgo.mobile.android", "duckduckgo"],
+          ["ru.yandex", "yandex"],
+          ["com.openai.chatgpt", "chatgpt"],
+          ["ai.perplexity.app.android", "perplexity"],
+          ["com.anthropic.claude", "claude"],
+          ["com.microsoft.copilot", "copilot"],
+          ["com.spotify.music", "spotify"],
+          ["com.zhihu.android", "zhihu"],
+          ["com.ss.android.article.news", "toutiao"],
+          ["xyz.blueskyweb.app", "bluesky"],
+          ["org.joinmastodon.android", "mastodon"],
+          ["com.tumblr", "tumblr"],
+          ["com.quora.android", "quora"],
+          ["com.medium.reader", "medium"],
+          ["com.substack.app", "substack"],
+          ["com.flipboard.app", "flipboard"],
+          ["jp.gocro.smartnews.android", "smartnews"],
+          ["in.mohalla.sharechat", "sharechat"],
+          ["com.dcard.app", "dcard"]
+        ];
+        for (var ai = 0; ai < apps.length; ai++) if (r.indexOf(apps[ai][0]) >= 0) return apps[ai][1];
         return r.slice("android-app://".length).split("/")[0].slice(0, 100) || "direct";
       }
       if (!r) return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
@@ -567,6 +628,51 @@ window.TeaFaiSupabase = (function () {
     weibo: refSvg('<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3.2"/>', "#e6162d"),
     snapchat: refSvg('<path d="M12 3.5c3 0 5 2.2 5 5.4 0 1.2.1 2.3.4 3.3l2.1 1.4-2.3 1c.3.8.2 1.6-.6 1.9-.9.4-2-.2-2.9.2-.7.3-1 .8-1.7.8s-1-.5-1.7-.8c-.9-.4-2 .2-2.9-.2-.8-.3-.9-1.1-.6-1.9l-2.3-1 2.1-1.4c.3-1 .4-2.1.4-3.3 0-3.2 2-5.4 5-5.4z"/>', "#c9a227"),
     twitch: refSvg('<path d="M5 3.5h15v10l-4 4h-4l-2.5 2.5H7v-2.5H5z"/><path d="M10.5 8v4M15.5 8v4"/>', "#9146ff"),
+    bing: refText("B", "#008373", 16),
+    yahoo: refText("Y!", "#6001d2", 13),
+    duckduckgo: refText("D", "#de5833", 16),
+    yandex: refText("Я", "#fc3f1d", 16),
+    daum: refText("D", "#ffcd00", 16),
+    sogou: refText("S", "#ff6a00", 16),
+    ecosia: refText("E", "#008009", 16),
+    brave: refText("B", "#fb542b", 16),
+    qwant: refText("Q", "#5c97ff", 16),
+    chatgpt: refText("AI", "#10a37f", 13),
+    perplexity: refText("P", "#20808d", 16),
+    gemini: refText("✦", "#4796e3", 16),
+    claude: refText("C", "#d97757", 16),
+    copilot: refText("Co", "#7719aa", 13),
+    messenger: refText("M", "#0084ff", 16),
+    kuaishou: refText("快", "#ff4906", 16),
+    tumblr: refText("t", "#36465d", 16),
+    mastodon: refText("M", "#6364ff", 16),
+    bluesky: refText("B", "#0285ff", 16),
+    vk: refText("VK", "#0077ff", 13),
+    odnoklassniki: refText("OK", "#ee8208", 13),
+    quora: refText("Q", "#b92b27", 16),
+    medium: refText("M", "#000000", 16),
+    substack: refText("S", "#ff6719", 16),
+    spotify: refText("S", "#1db954", 16),
+    vimeo: refText("V", "#1ab7ea", 16),
+    zhihu: refText("知", "#0066ff", 16),
+    toutiao: refText("头", "#f04142", 16),
+    dcard: refText("D", "#006aa6", 16),
+    lemon8: refText("L8", "#f5c518", 13),
+    sharechat: refText("S", "#e91e63", 16),
+    band: refText("B", "#21c531", 16),
+    note: refText("n", "#41c9b4", 16),
+    hatena: refText("B!", "#00a4de", 13),
+    qq: refText("QQ", "#12b7f5", 13),
+    viber: refText("V", "#7360f2", 16),
+    zalo: refText("Z", "#0068ff", 16),
+    signal: refText("S", "#3a76f0", 16),
+    tistory: refText("T", "#eb531f", 16),
+    googlenews: refText("G", "#4285f4", 16),
+    flipboard: refText("F", "#e12828", 16),
+    smartnews: refText("S", "#1e88e5", 16),
+    applenews: refText("", "#fa2d48", 16),
+    wikipedia: refText("W", "#636466", 16),
+    producthunt: refText("P", "#da552f", 16),
     unknown: refSvg('<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.3 3.6 5.2 3.6 8.5s-1.2 6.2-3.6 8.5c-2.4-2.3-3.6-5.2-3.6-8.5S9.6 5.8 12 3.5z"/>', "currentColor")
   };
   /* 기록값(꼬리표 instagram/ko 또는 도메인 instagram.com 등)을 플랫폼 키로 바꿉니다 */
@@ -576,15 +682,39 @@ window.TeaFaiSupabase = (function () {
     if (slash >= 0) v = v.slice(0, slash); /* 꼬리표 언어(ko·zh-CN 등)는 표시에서 버리고 플랫폼만 남김 */
     if (!v || v === "direct" || v.indexOf("github.io") >= 0 || v.indexOf("teakipedia") >= 0) return { key: "teakipedia" };
     var rules = [
+      ["gemini.google", "gemini"], ["news.google", "googlenews"], ["googlequicksearchbox", "google"],
+      ["blog.naver", "blog"], ["cafe.naver", "blog"], ["jp.naver.line", "line"],
+      ["com.zhiliaoapp", "tiktok"], ["musically", "tiktok"], ["ugc.trill", "tiktok"],
+      ["ugc.aweme", "douyin"], ["facebook.orca", "messenger"], ["messenger.com", "messenger"],
+      ["barcelona", "threads"], ["chat.openai", "chatgpt"], ["chatgpt", "chatgpt"],
+      ["perplexity", "perplexity"], ["claude.ai", "claude"], ["copilot.microsoft", "copilot"],
       ["instagram", "instagram"], ["youtube", "youtube"], ["youtu.be", "youtube"],
-      ["tiktok", "tiktok"], ["xiaohongshu", "xiaohongshu"], ["rednote", "xiaohongshu"],
-      ["threads", "threads"], ["facebook", "facebook"], ["fb.com", "facebook"],
-      ["blog.naver", "blog"], ["naver", "naver"], ["googlequicksearchbox", "google"], ["google", "google"],
-      ["kakao", "kakao"], ["whatsapp", "whatsapp"], ["telegram", "telegram"], ["t.me", "telegram"],
-      ["pinterest", "pinterest"], ["reddit", "reddit"], ["linkedin", "linkedin"],
-      ["douyin", "douyin"], ["bilibili", "bilibili"], ["wechat", "wechat"], ["weixin", "wechat"],
-      ["line.me", "line"], ["discord", "discord"], ["baidu", "baidu"], ["weibo", "weibo"],
-      ["snapchat", "snapchat"], ["twitch", "twitch"], ["t.co", "x"], ["twitter", "x"], ["x.com", "x"]
+      ["tiktok", "tiktok"], ["douyin", "douyin"], ["kuaishou", "kuaishou"],
+      ["kwai", "kuaishou"], ["xiaohongshu", "xiaohongshu"], ["rednote", "xiaohongshu"],
+      ["xingin", "xiaohongshu"], ["threads", "threads"], ["facebook", "facebook"],
+      ["fb.com", "facebook"], ["naver", "naver"], ["daum", "daum"],
+      ["google", "google"], ["bing", "bing"], ["yahoo", "yahoo"],
+      ["duckduckgo", "duckduckgo"], ["yandex", "yandex"], ["sogou", "sogou"],
+      ["ecosia", "ecosia"], ["brave.com", "brave"], ["qwant", "qwant"],
+      ["kakao", "kakao"], ["band.us", "band"], ["whatsapp", "whatsapp"],
+      ["wa.me", "whatsapp"], ["telegram", "telegram"], ["t.me", "telegram"],
+      ["wechat", "wechat"], ["weixin", "wechat"], ["tencent.mm", "wechat"],
+      ["qq.com", "qq"], ["viber", "viber"], ["zalo", "zalo"],
+      ["signal", "signal"], ["line.me", "line"], ["pinterest", "pinterest"],
+      ["pin.it", "pinterest"], ["reddit", "reddit"], ["redd.it", "reddit"],
+      ["linkedin", "linkedin"], ["lnkd.in", "linkedin"], ["bilibili", "bilibili"],
+      ["weibo", "weibo"], ["zhihu", "zhihu"], ["toutiao", "toutiao"],
+      ["snapchat", "snapchat"], ["twitch", "twitch"], ["discord", "discord"],
+      ["tumblr", "tumblr"], ["mastodon", "mastodon"], ["mstdn", "mastodon"],
+      ["bsky.app", "bluesky"], ["bluesky", "bluesky"], ["vk.com", "vk"],
+      ["vk.ru", "vk"], ["vkontakte", "vk"], ["ok.ru", "odnoklassniki"],
+      ["quora", "quora"], ["medium.com", "medium"], ["substack", "substack"],
+      ["spotify", "spotify"], ["vimeo", "vimeo"], ["dcard", "dcard"],
+      ["lemon8", "lemon8"], ["sharechat", "sharechat"], ["note.com", "note"],
+      ["hatena", "hatena"], ["tistory", "tistory"], ["flipboard", "flipboard"],
+      ["smartnews", "smartnews"], ["apple.news", "applenews"], ["wikipedia", "wikipedia"],
+      ["producthunt", "producthunt"], ["baidu", "baidu"], ["t.co", "x"],
+      ["twitter", "x"], ["x.com", "x"]
     ];
     for (var i = 0; i < rules.length; i++) if (v.indexOf(rules[i][0]) >= 0) return { key: rules[i][1] };
     if (REF_ICONS[v]) return { key: v };
