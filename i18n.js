@@ -28712,7 +28712,45 @@ window.TEAFaiI18N = (function () {
 
   var YUE54 = {"member.makerF3": "如果有網頁同標誌，可以刊登喺社群頁面嘅網頁地圖（撳標誌就會去嗰個網頁）"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90];
+  /* V91 (2026-12-21): 커뮤니티 제목 아래 다원 회원 사이트맵 빈칸 격자(32개 언어).
+     '다원 회원 사이트' + '사이트맵 업로드 예정'. 실제 로고 게재 기능은 아직 없음. */
+  var V91 = {
+    "ko": {"comm.sitemapTitle": "다원 회원 사이트", "comm.sitemapSoon": "사이트맵 업로드 예정"},
+    "en": {"comm.sitemapTitle": "Maker member sites", "comm.sitemapSoon": "Sitemap coming soon"},
+    "zh-CN": {"comm.sitemapTitle": "茶园会员网站", "comm.sitemapSoon": "网站地图即将上线"},
+    "zh-TW": {"comm.sitemapTitle": "茶園會員網站", "comm.sitemapSoon": "網站地圖即將上線"},
+    "ja": {"comm.sitemapTitle": "茶園会員サイト", "comm.sitemapSoon": "サイトマップ準備中"},
+    "hi": {"comm.sitemapTitle": "निर्माता सदस्य साइटें", "comm.sitemapSoon": "साइटमैप जल्द आ रहा है"},
+    "si": {"comm.sitemapTitle": "නිෂ්පාදක සාමාජික අඩවි", "comm.sitemapSoon": "සයිට්මැප් එක ඉක්මනින්"},
+    "vi": {"comm.sitemapTitle": "Trang của thành viên nhà sản xuất", "comm.sitemapSoon": "Sơ đồ trang web sắp có"},
+    "th": {"comm.sitemapTitle": "เว็บไซต์สมาชิกผู้ผลิต", "comm.sitemapSoon": "แผนผังเว็บไซต์เร็ว ๆ นี้"},
+    "my": {"comm.sitemapTitle": "ထုတ်လုပ်သူ အဖွဲ့ဝင် ဆိုက်များ", "comm.sitemapSoon": "ဆိုက်မြေပုံ မကြာမီ လာမည်"},
+    "km": {"comm.sitemapTitle": "គេហទំព័រសមាជិកអ្នកផលិត", "comm.sitemapSoon": "ផែនទីគេហទំព័រនឹងមកដល់ឆាប់ៗ"},
+    "ind": {"comm.sitemapTitle": "Situs anggota produsen", "comm.sitemapSoon": "Peta situs segera hadir"},
+    "ms": {"comm.sitemapTitle": "Laman ahli pengeluar", "comm.sitemapSoon": "Peta laman akan datang"},
+    "tl": {"comm.sitemapTitle": "Mga site ng miyembrong tagagawa", "comm.sitemapSoon": "Malapit na ang sitemap"},
+    "bn": {"comm.sitemapTitle": "প্রস্তুতকারক সদস্যদের সাইট", "comm.sitemapSoon": "সাইটম্যাপ শীঘ্রই আসছে"},
+    "ar": {"comm.sitemapTitle": "مواقع الأعضاء المصنّعين", "comm.sitemapSoon": "خريطة الموقع قادمة قريبًا"},
+    "he": {"comm.sitemapTitle": "אתרי חברים יצרנים", "comm.sitemapSoon": "מפת האתר בקרוב"},
+    "tur": {"comm.sitemapTitle": "Üretici üye siteleri", "comm.sitemapSoon": "Site haritası yakında"},
+    "mn": {"comm.sitemapTitle": "Үйлдвэрлэгч гишүүдийн сайтууд", "comm.sitemapSoon": "Сайтын зураглал удахгүй"},
+    "sw": {"comm.sitemapTitle": "Tovuti za wanachama watengenezaji", "comm.sitemapSoon": "Ramani ya tovuti inakuja hivi karibuni"},
+    "fr": {"comm.sitemapTitle": "Sites des membres producteurs", "comm.sitemapSoon": "Plan du site bientôt disponible"},
+    "es": {"comm.sitemapTitle": "Sitios de miembros productores", "comm.sitemapSoon": "Mapa del sitio próximamente"},
+    "pt": {"comm.sitemapTitle": "Sites de membros produtores", "comm.sitemapSoon": "Mapa do site em breve"},
+    "ru": {"comm.sitemapTitle": "Сайты участников-производителей", "comm.sitemapSoon": "Карта сайта скоро появится"},
+    "it": {"comm.sitemapTitle": "Siti dei membri produttori", "comm.sitemapSoon": "Mappa del sito in arrivo"},
+    "de": {"comm.sitemapTitle": "Websites der Hersteller-Mitglieder", "comm.sitemapSoon": "Sitemap demnächst"},
+    "nl": {"comm.sitemapTitle": "Sites van producent-leden", "comm.sitemapSoon": "Sitemap binnenkort beschikbaar"},
+    "pl": {"comm.sitemapTitle": "Strony członków producentów", "comm.sitemapSoon": "Mapa witryny wkrótce"},
+    "sv": {"comm.sitemapTitle": "Producentmedlemmarnas webbplatser", "comm.sitemapSoon": "Webbplatskarta kommer snart"},
+    "da": {"comm.sitemapTitle": "Producentmedlemmers websites", "comm.sitemapSoon": "Sitemap kommer snart"},
+    "fi": {"comm.sitemapTitle": "Valmistajajäsenten sivustot", "comm.sitemapSoon": "Sivustokartta tulossa pian"}
+  };
+
+  var YUE55 = {"comm.sitemapTitle": "茶園會員網頁", "comm.sitemapSoon": "網頁地圖即將上載"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91];
 
 
   /* ============================================================
@@ -29730,6 +29768,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE52) merged[k] = YUE52[k];
       for (k in YUE53) merged[k] = YUE53[k];
       for (k in YUE54) merged[k] = YUE54[k];
+      for (k in YUE55) merged[k] = YUE55[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */

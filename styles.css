@@ -3475,6 +3475,45 @@ html[lang="zh-TW"] .quiz-q {
 #commLock:empty {
   display: none;
 }
+/* 다원 회원 로고 사이트맵 자리 — 업로드 예정 빈칸 격자 */
+.comm-sitemap {
+  margin: 0 0 12px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid var(--amber-light);
+  background: var(--paper-2);
+}
+.comm-sitemap-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.comm-sitemap-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--amber);
+}
+.comm-sitemap-soon {
+  font-size: 11.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.comm-sitemap-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+.comm-sitemap-cell {
+  display: block;
+  aspect-ratio: 1 / 0.78;
+  border-radius: 10px;
+  border: 1.5px dashed var(--line);
+  background: var(--paper-3);
+  opacity: 0.65;
+}
+
 .comm-rules {
   margin: 0 0 12px;
   padding: 10px 12px;
