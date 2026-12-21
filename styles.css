@@ -1221,6 +1221,28 @@ a {
   height: 44px;
 }
 
+/* 차 상세 버튼 4개 2×2 (시음 리뷰·기록 추가 / 비교·타이머) */
+.tea-detail-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.tea-more .tea-detail-actions .btn {
+  margin-top: 0;
+  height: auto;
+  min-height: 44px;
+  padding: 10px 8px;
+  line-height: 1.35;
+  text-align: center;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+/* 무료 회원은 기록 추가 버튼이 없어 타이머가 마지막 줄을 채웁니다 */
+.tea-detail-actions .btn:last-child:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
 .empty {
   padding: 32px 18px;
   text-align: center;

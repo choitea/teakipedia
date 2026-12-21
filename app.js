@@ -5142,6 +5142,40 @@
         return '<div class="detail"><h4>' + esc(d[0]) + "</h4><p>" + esc(d[1]) + "</p></div>";
       })
       .join("");
+    /* 상세 버튼 4개는 2×2로 둡니다(2026-12-21 CHOI 그림 지시):
+       이 차의 시음 리뷰 | 이 차의 시음 기록 추가
+       다른 차와 비교하기 | 이 차로 타이머 설정
+       기록 추가는 다우 회원부터라 무료 회원에게는 버튼이 없어
+       타이머가 마지막 줄 전체 폭으로 늘어납니다(CSS). */
+    var timerBtn =
+      '<button class="btn btn-dark btn-block" type="button" data-timer="' +
+      item.id +
+      '">' +
+      esc(t("guide.toTimer")) +
+      "</button>";
+    var detailActions = isGroup
+      ? timerBtn
+      : '<div class="tea-detail-actions">' +
+        '<button class="btn btn-outline btn-block" type="button" data-tea-reviews="' +
+        item.id +
+        '">' +
+        esc(t("detail.reviews")) +
+        "</button>" +
+        (memberLocked()
+          ? ""
+          : '<button class="btn btn-outline btn-block" type="button" data-rec-add="' +
+            item.id +
+            '">' +
+            esc(t("records.addTea")) +
+            "</button>") +
+        '<button class="btn btn-outline btn-block" type="button" data-compare-tea="' +
+        item.id +
+        '">' +
+        esc(t("compare.btn")) +
+        "</button>" +
+        timerBtn +
+        "</div>" +
+        (memberLocked() ? "" : '<div data-rec-form-slot></div>');
     return (
       (isGroup ? "" : teaPhotoHtml(item)) +
       (isGroup ? "" : makerProvidedHtml(item)) +
@@ -5158,35 +5192,7 @@
           '"><svg width="15" height="15" style="vertical-align:-2px;margin-right:5px"><use href="#ic-store"/></svg>' +
           esc(t("store.forTea")) +
           "</button>") +
-      (isGroup
-        ? ""
-        : '<button class="btn btn-outline btn-block" type="button" data-tea-reviews="' +
-          item.id +
-          '">' +
-          esc(t("detail.reviews")) +
-          "</button>") +
-      (isGroup
-        ? ""
-        : '<button class="btn btn-outline btn-block" type="button" data-compare-tea="' +
-          item.id +
-          '">' +
-          esc(t("compare.btn")) +
-          "</button>") +
-      /* 기록 추가는 아래쪽 내 기록 섹션에 묻히지 않게 버튼 묶음에 둡니다.
-         무료 회원은 내 기록 섹션의 잠금 카드가 그대로 안내합니다. */
-      (isGroup || memberLocked()
-        ? ""
-        : '<button class="btn btn-outline btn-block" type="button" data-rec-add="' +
-          item.id +
-          '">' +
-          esc(t("records.addTea")) +
-          "</button>" +
-          '<div data-rec-form-slot></div>') +
-      '<button class="btn btn-dark btn-block" type="button" data-timer="' +
-      item.id +
-      '">' +
-      esc(t("guide.toTimer")) +
-      "</button>" +
+      detailActions +
       '<p class="card-save-hint">' +
       esc(cardSaveText("hint")) +
       "</p>" 
@@ -6606,6 +6612,11 @@
       btn.addEventListener("click", function () {
         var sec = btn.closest("[data-my-record]");
         var slot = sec ? $("[data-rec-form-slot]", sec) : null;
+        /* 2×2 버튼 묶음에서는 폼 슬롯이 묶음 바로 아래에 있습니다 */
+        if (!slot) {
+          var more = btn.closest(".tea-more-inner");
+          if (more) slot = $("[data-rec-form-slot]", more);
+        }
         if (!slot && btn.nextElementSibling && btn.nextElementSibling.hasAttribute("data-rec-form-slot"))
           slot = btn.nextElementSibling;
         if (!slot) return;
