@@ -3487,24 +3487,6 @@ html[lang="zh-TW"] .quiz-q {
   overflow-wrap: anywhere;
 }
 
-.comm-hidden-note {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin: 12px 0 0;
-  padding: 9px 12px;
-  border-radius: 10px;
-  border: 1px dashed var(--line);
-  font-size: 11.5px;
-  line-height: 1.5;
-  color: var(--muted);
-}
-
-.comm-hidden-note[hidden] {
-  display: none;
-}
-
 .comm-undo {
   flex: 0 0 auto;
   font-size: 11.5px;

@@ -10708,7 +10708,7 @@
   /* 비구독 회원이면 커뮤니티 본문을 숨기고 잠금 안내를 보여 줍니다 */
   function renderCommunityGate() {
     var locked = communityLocked();
-    ["commLead", "commRules", "commFilterChips", "commTeaFilter", "postList", "commHiddenNote"].forEach(function (id) {
+    ["commLead", "commRules", "commFilterChips", "commTeaFilter", "postList"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.hidden = locked;
     });
@@ -10797,34 +10797,14 @@
     if (note) { note.hidden = true; note.innerHTML = ""; }
     if (!posts.length) {
       list.innerHTML = '<div class="empty">' + esc(t("comm.empty")) + "</div>";
-      renderHiddenNote(hiddenIds);
       return;
     }
     var radarGroups = myPostRadarGroups(hiddenIds);
     list.innerHTML = posts.map(function (p) {
       return postHtml(p, radarGroups[p.id]);
     }).join("");
-    renderHiddenNote(hiddenIds);
   }
 
-  /* 신고로 숨긴 글이 있으면 개수와 되돌리기를 보여 줍니다 */
-  function renderHiddenNote(hiddenIds) {
-    var note = $("#commHiddenNote");
-    if (!note) return;
-    var n = (hiddenIds || []).length;
-    if (!n) {
-      note.hidden = true;
-      note.innerHTML = "";
-      return;
-    }
-    note.hidden = false;
-    note.innerHTML =
-      "<span>" +
-      esc(t("comm.hiddenNote", { n: n })) +
-      '</span><button class="comm-undo" type="button" id="commUndoHide">' +
-      esc(t("comm.undo")) +
-      "</button>";
-  }
 
   /* 차·티백 고르는 목록 — 검색창에 입력하면 이름·별칭이 맞는 것만 남겨
      긴 스크롤 없이 바로 고를 수 있게 합니다. 이미 고른 항목은 검색 결과에
@@ -11068,16 +11048,6 @@
     }
     var submit = $("#reportSubmit");
     if (submit) submit.addEventListener("click", submitReport);
-    var undo = $("#commHiddenNote");
-    if (undo) {
-      undo.addEventListener("click", function (e) {
-        var btn = e.target.closest ? e.target.closest("#commUndoHide") : null;
-        if (!btn) return;
-        var ids = loadHidden();
-        if (ids.length) unhidePost(ids[ids.length - 1]);
-        renderPostList();
-      });
-    }
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && modal && !modal.hidden) closeReport();
     });
