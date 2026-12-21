@@ -1678,10 +1678,11 @@
   }
 
   function planBoxHtml(plan) {
-    /* 등급 설명 최종 문구: 다우 8줄(찻잎 1:1 비교는 시음 기록 줄 위)·다실 3줄·다원 5줄 */
+    /* 등급 설명 최종 문구: 다우 9줄(찻잎 도감 저장은 카드 저장 줄 밑, 찻잎 1:1 비교는 시음 기록 줄 위)·다실 3줄·다원 5줄 */
     var counts = { personal: 7, teahouse: 3, maker: 5 };
     var feats = [];
     for (var fi = 1; fi <= (counts[plan] || 3); fi++) {
+      if (plan === "personal" && fi === 2) feats.push("member.personalGuideSave");
       if (plan === "personal" && fi === 3) feats.push("member.personalCompare");
       feats.push("member." + plan + "F" + fi);
     }

@@ -29163,8 +29163,43 @@ window.TEAFaiI18N = (function () {
     "da": {"upload.shopLogo": "Butikslogo", "upload.shopLogoHint": "Som en fordel ved producentmedlemskab vil dit logo blive udgivet i sitemapet i sidefoden. Upload et logobillede.", "upload.shopSite": "Websitelink", "upload.shopSiteHint": "Tryk på logoet for at gå til dette website. Indtast en adresse, der starter med https://.", "upload.shopSiteBad": "Websitelinket skal starte med https://."},
     "fi": {"upload.shopLogo": "Kaupan logo", "upload.shopLogoHint": "Valmistajajäsenyyden etuna logosi julkaistaan alatunnisteen sivustokartassa. Lataa logokuva.", "upload.shopSite": "Verkkosivustolinkki", "upload.shopSiteHint": "Logoa napauttamalla pääsee tälle verkkosivustolle. Syötä osoite, joka alkaa merkkijonolla https://.", "upload.shopSiteBad": "Verkkosivustolinkin on alettava merkkijonolla https://."}
   };
+  /* 다우 혜택 찻잎 도감 저장 (2026-12-22, 카드 저장 줄 밑, 도감 번체 圖鑑·간체 图鉴, 32개 언어) */
+  var V101 = {
+    "ko": {"member.personalGuideSave": "찻잎 도감 저장 가능"},
+    "en": {"member.personalGuideSave": "Save the tea-leaf atlas"},
+    "zh-CN": {"member.personalGuideSave": "可保存茶叶图鉴"},
+    "zh-TW": {"member.personalGuideSave": "可儲存茶葉圖鑑"},
+    "ja": {"member.personalGuideSave": "茶葉図鑑を保存可能"},
+    "yue": {"member.personalGuideSave": "可以儲存茶葉圖鑑"},
+    "hi": {"member.personalGuideSave": "चाय पत्ती एटलस सहेज सकते हैं"},
+    "si": {"member.personalGuideSave": "තේ කොළ ඇට්ලසය සුරැකිය හැකිය"},
+    "vi": {"member.personalGuideSave": "Có thể lưu atlas lá trà"},
+    "th": {"member.personalGuideSave": "สามารถบันทึกแอตลาสใบชาได้"},
+    "my": {"member.personalGuideSave": "လက်ဖက်ရွက် အက်တလက်ကို သိမ်းဆည်းနိုင်ပါသည်"},
+    "km": {"member.personalGuideSave": "អាចរក្សាទុកអាត្លាសស្លឹកតែបាន"},
+    "ind": {"member.personalGuideSave": "Dapat menyimpan atlas daun teh"},
+    "ms": {"member.personalGuideSave": "Boleh menyimpan atlas daun teh"},
+    "tl": {"member.personalGuideSave": "Maaaring i-save ang atlas ng dahon ng tsaa"},
+    "bn": {"member.personalGuideSave": "চা পাতার অ্যাটলাস সংরক্ষণ করা যাবে"},
+    "ar": {"member.personalGuideSave": "يمكن حفظ أطلس أوراق الشاي"},
+    "he": {"member.personalGuideSave": "ניתן לשמור את אטלס עלי התה"},
+    "tur": {"member.personalGuideSave": "Çay yaprağı atlasını kaydedebilirsiniz"},
+    "mn": {"member.personalGuideSave": "Цайны навчны атласыг хадгалах боломжтой"},
+    "sw": {"member.personalGuideSave": "Unaweza kuhifadhi atlasi ya majani ya chai"},
+    "fr": {"member.personalGuideSave": "Vous pouvez enregistrer l'atlas des feuilles de thé"},
+    "es": {"member.personalGuideSave": "Puedes guardar el atlas de hojas de té"},
+    "pt": {"member.personalGuideSave": "Pode guardar o atlas de folhas de chá"},
+    "ru": {"member.personalGuideSave": "Вы можете сохранять атлас чайных листьев"},
+    "it": {"member.personalGuideSave": "Puoi salvare l'atlante delle foglie di tè"},
+    "de": {"member.personalGuideSave": "Teeblatt-Atlas speichern"},
+    "nl": {"member.personalGuideSave": "Theebladatlas opslaan"},
+    "pl": {"member.personalGuideSave": "Zapisywanie atlasu liści herbaty"},
+    "sv": {"member.personalGuideSave": "Spara tebladsatlasen"},
+    "da": {"member.personalGuideSave": "Gem tebladsatlasset"},
+    "fi": {"member.personalGuideSave": "Teelehtiatlaksen tallennus käytettävissä"}
+  };
   var YUE62 = {"member.personalCompare": "可以做茶葉一對一比較"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100];
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101];
 
 
   /* ============================================================
