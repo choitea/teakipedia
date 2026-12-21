@@ -28750,7 +28750,45 @@ window.TEAFaiI18N = (function () {
 
   var YUE55 = {"comm.sitemapTitle": "茶園會員網頁", "comm.sitemapSoon": "網頁地圖即將上載"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91];
+  /* V92 (2026-12-21): 커뮤니티 사이트맵 격자 제목을 '다원 회원 사이트맵 업로드 예정'
+     하나로 합침(32개 언어). 오른쪽 '사이트맵 업로드 예정' 글은 삭제. */
+  var V92 = {
+    "ko": {"comm.sitemapTitle": "다원 회원 사이트맵 업로드 예정"},
+    "en": {"comm.sitemapTitle": "Maker member sitemap coming soon"},
+    "zh-CN": {"comm.sitemapTitle": "茶园会员网站地图即将上线"},
+    "zh-TW": {"comm.sitemapTitle": "茶園會員網站地圖即將上線"},
+    "ja": {"comm.sitemapTitle": "茶園会員サイトマップ準備中"},
+    "hi": {"comm.sitemapTitle": "निर्माता सदस्य साइटमैप जल्द आ रहा है"},
+    "si": {"comm.sitemapTitle": "නිෂ්පාදක සාමාජික සයිට්මැප් එක ඉක්මනින්"},
+    "vi": {"comm.sitemapTitle": "Sơ đồ trang web của thành viên nhà sản xuất sắp có"},
+    "th": {"comm.sitemapTitle": "แผนผังเว็บไซต์สมาชิกผู้ผลิตเร็ว ๆ นี้"},
+    "my": {"comm.sitemapTitle": "ထုတ်လုပ်သူ အဖွဲ့ဝင် ဆိုက်မြေပုံ မကြာမီ လာမည်"},
+    "km": {"comm.sitemapTitle": "ផែនទីគេហទំព័រសមាជិកអ្នកផលិតនឹងមកដល់ឆាប់ៗ"},
+    "ind": {"comm.sitemapTitle": "Peta situs anggota produsen segera hadir"},
+    "ms": {"comm.sitemapTitle": "Peta laman ahli pengeluar akan datang"},
+    "tl": {"comm.sitemapTitle": "Malapit na ang sitemap ng miyembrong tagagawa"},
+    "bn": {"comm.sitemapTitle": "প্রস্তুতকারক সদস্যদের সাইটম্যাপ শীঘ্রই আসছে"},
+    "ar": {"comm.sitemapTitle": "خريطة مواقع الأعضاء المصنّعين قادمة قريبًا"},
+    "he": {"comm.sitemapTitle": "מפת אתרי החברים היצרנים בקרוב"},
+    "tur": {"comm.sitemapTitle": "Üretici üye site haritası yakında"},
+    "mn": {"comm.sitemapTitle": "Үйлдвэрлэгч гишүүдийн сайтын зураглал удахгүй"},
+    "sw": {"comm.sitemapTitle": "Ramani ya tovuti za wanachama watengenezaji inakuja hivi karibuni"},
+    "fr": {"comm.sitemapTitle": "Plan des sites des membres producteurs bientôt disponible"},
+    "es": {"comm.sitemapTitle": "Mapa de sitios de miembros productores próximamente"},
+    "pt": {"comm.sitemapTitle": "Mapa dos sites de membros produtores em breve"},
+    "ru": {"comm.sitemapTitle": "Карта сайтов участников-производителей скоро появится"},
+    "it": {"comm.sitemapTitle": "Mappa dei siti dei membri produttori in arrivo"},
+    "de": {"comm.sitemapTitle": "Sitemap der Hersteller-Mitglieder demnächst"},
+    "nl": {"comm.sitemapTitle": "Sitemap van producent-leden binnenkort beschikbaar"},
+    "pl": {"comm.sitemapTitle": "Mapa stron członków producentów wkrótce"},
+    "sv": {"comm.sitemapTitle": "Webbplatskarta för producentmedlemmar kommer snart"},
+    "da": {"comm.sitemapTitle": "Sitemap for producentmedlemmer kommer snart"},
+    "fi": {"comm.sitemapTitle": "Valmistajajäsenten sivustokartta tulossa pian"}
+  };
+
+  var YUE56 = {"comm.sitemapTitle": "茶園會員網頁地圖即將上載"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92];
 
 
   /* ============================================================
@@ -29769,6 +29807,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE53) merged[k] = YUE53[k];
       for (k in YUE54) merged[k] = YUE54[k];
       for (k in YUE55) merged[k] = YUE55[k];
+      for (k in YUE56) merged[k] = YUE56[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
