@@ -1033,7 +1033,7 @@
 
   /* 없는 차 요청 — 커뮤니티에 요청 글로 올립니다 (2026-12-12 CHOI 승인,
      메일 흐름 폐기). 스마트렌즈 인식 실패 시에도 같은 함수를 씁니다. */
-  var pendingReqPhoto = null; /* 닉네임이 없어 글쓰기 폼으로 넘길 때의 첨부 사진 */
+  var pendingReqPhoto = null; /* 요청 글쓰기 폼으로 넘길 때의 첨부 사진 */
   function teaRequestHtml(q) {
     return (
       '<div class="req-card"><b>' + esc(t("req.title")) + "</b><p>" +
@@ -1064,85 +1064,41 @@
     var lines = [t("req.ask", { name: name || title })];
     if (texts) lines.push(t("req.ocr", { texts: texts }));
     var body = lines.join("\n").slice(0, 300);
-    var nick = effectiveNickname();
-    if (!nick) {
-      /* 닉네임이 아직 없으면 글쓰기 폼에 내용을 채워 넘깁니다
-         (첫 닉네임 고정 규칙은 기존 폼이 처리합니다). */
-      commState.type = "question";
-      commState.teaId = null;
-      commState.filter = "all";
-      pendingReqPhoto = o.photoDataUrl
-        ? { name: "tea-request.jpg", size: 0, type: "image/jpeg", dataUrl: o.photoDataUrl }
-        : null;
-      go("community");
-      renderCommFilters();
-      renderPostForm();
-      renderPostList();
-      var form = $("#postForm");
-      if (form) form.hidden = false;
-      var bodyEl = $("#postBody");
-      if (bodyEl) bodyEl.value = (title + "\n" + body).slice(0, 300);
-      var prev = $("#postPhotoPreview");
-      if (pendingReqPhoto && prev) {
-        prev.hidden = false;
-        var im = $("#postPhotoImg");
-        if (im) im.src = pendingReqPhoto.dataUrl;
-        var nm = $("#postPhotoName");
-        if (nm) nm.textContent = pendingReqPhoto.name;
-      }
-      if (form) form.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      var nickEl = $("#postNick");
-      if (nickEl) nickEl.focus();
-      toast(t("req.draft"));
-      return;
+    /* 닉네임이 있어도 자동 게시하지 않고, 커뮤니티 요청 글 작성 폼으로
+       바로 보냅니다 (2026-12-21 CHOI: 버튼을 누르면 차 시음 리뷰
+       화면이 나오던 문제 수정). 글 종류를 '질문·요청'으로 고정해
+       시음 리뷰 폼(향미 평가표)이 보이지 않게 합니다. */
+    commState.type = "question";
+    commState.teaId = null;
+    commState.filter = "all";
+    pendingReqPhoto = o.photoDataUrl
+      ? { name: "tea-request.jpg", size: 0, type: "image/jpeg", dataUrl: o.photoDataUrl }
+      : null;
+    go("community");
+    renderCommFilters();
+    renderPostForm();
+    renderPostList();
+    var form = $("#postForm");
+    if (form) form.hidden = false;
+    var subjEl = $("#postSubject");
+    if (subjEl) subjEl.value = "";
+    var subjSearchEl = $("#postSubjectSearch");
+    if (subjSearchEl) subjSearchEl.value = title.slice(0, 60);
+    var bodyEl = $("#postBody");
+    if (bodyEl) bodyEl.value = (title + "\n" + body).slice(0, 300);
+    var prev = $("#postPhotoPreview");
+    if (pendingReqPhoto && prev) {
+      prev.hidden = false;
+      var im = $("#postPhotoImg");
+      if (im) im.src = pendingReqPhoto.dataUrl;
+      var nm = $("#postPhotoName");
+      if (nm) nm.textContent = pendingReqPhoto.name;
     }
-    var post = {
-      id: "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-      type: "question",
-      teaId: null,
-      bagId: null,
-      teaName: title.slice(0, 120),
-      nickname: nick.slice(0, 20),
-      body: body,
-      flavors: [],
-      likes: 0,
-      helpful: 0,
-      createdAt: Date.now(),
-      lang: lang
-    };
-    var finish = function (photoFailed) {
-      var list = loadPosts();
-      list.push(post);
-      savePosts(list);
-      rememberMyPostId(post.id);
-      if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
-        window.TeaFaiSupabase.submitPost(post).then(function (res) {
-          if (res && res.ok) renderPostList();
-        });
-      }
-      commState.teaId = null;
-      commState.filter = "all";
-      go("community");
-      renderCommFilters();
-      renderPostList();
-      toast(photoFailed ? t("comm.photoFail") : t("req.posted"));
-    };
-    if (o.photoDataUrl) post.imageData = o.photoDataUrl;
-    if (o.photoDataUrl && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.uploadPostPhoto === "function") {
-      window.TeaFaiSupabase.uploadPostPhoto(
-        { name: "tea-request.jpg", size: 0, type: "image/jpeg", dataUrl: o.photoDataUrl },
-        o.photoDataUrl
-      ).then(function (up) {
-        if (up && up.ok) {
-          post.imagePath = up.path;
-          finish(false);
-        } else {
-          finish(true);
-        }
-      }).catch(function () { finish(true); });
-    } else {
-      finish(false);
-    }
+    if (form) form.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    var nickEl = $("#postNick");
+    if (nickEl && !effectiveNickname()) nickEl.focus();
+    else if (bodyEl) bodyEl.focus();
+    toast(t("req.draft"));
   }
 
   /* 정렬 — 인기순은 널리 알려진 차부터 (목록 안에서는 가나다순 유지) */
