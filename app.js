@@ -9180,17 +9180,18 @@
           "</p>"
         : "") +
       (address || near || mapLinks
-        ? '<div class="sc-addr-head">' +
+        ? '<div class="sc-addr-row"><div class="sc-addr-left">' +
           (address || near ? "<h4>" + esc(t("shop.address")) + "</h4>" : "") +
-          (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
-          "</div>" +
           (address || near
             ? '<p class="sc-addr">' +
               esc(address) +
               (address && near ? "<br />" : "") +
               esc(near) +
               "</p>"
-            : "")
+            : "") +
+          "</div>" +
+          (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
+          "</div>"
         : "") +
       (phone && phone.display
         ? '<p class="sc-note">' +
@@ -10252,13 +10253,13 @@
       hoursRows +
       "</ul>" +
       (cafe.hoursNote ? '<p class="sc-note">' + esc(l10n(cafe.hoursNote)) + "</p>" : "") +
-      '<div class="sc-addr-head"><h4>' +
+      '<div class="sc-addr-row"><div class="sc-addr-left"><h4>' +
       esc(t("cafe.address")) +
-      "</h4>" +
-      (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
-      '</div><p class="sc-addr">' +
+      '</h4><p class="sc-addr">' +
       esc(l10n(cafe.address)) +
-      "</p>" +
+      "</p></div>" +
+      (mapLinks ? '<div class="sc-maps">' + mapLinks + "</div>" : "") +
+      "</div>" +
       (cafe.source ? '<p class="sc-note">' + esc(t("cafe.source")) + " · " + esc(cafe.source) + "</p>" : "") +
       "</div></article>"
     );

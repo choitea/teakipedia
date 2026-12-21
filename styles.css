@@ -2635,21 +2635,26 @@ html[lang="zh-TW"] .quiz-q {
   overflow-wrap: anywhere;
 }
 
-.sc-addr-head {
+.sc-addr-row {
   display: flex;
   align-items: flex-start;
-  gap: 12px;
+  gap: 16px;
   margin-top: 10px;
 }
 
-.sc-more .sc-addr-head h4 {
-  margin: 0;
-  padding-top: 2px;
+.sc-addr-left {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
-.sc-addr-head .sc-maps {
+.sc-more .sc-addr-left h4 {
+  margin: 0 0 6px;
+}
+
+.sc-addr-row .sc-maps {
   margin-top: 0;
   margin-left: auto;
+  flex: 0 0 auto;
 }
 
 .sc-maps {
