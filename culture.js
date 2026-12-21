@@ -15998,7 +15998,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-leafies-2026",
   "img": "images/culture/basics-leafies-2026.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-sencha",
    "black-hongyun"
@@ -16910,7 +16910,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-puerh",
   "img": "images/culture/basics-puerh.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "dark-sheng",
    "dark-shou"
@@ -19869,7 +19869,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-water",
   "img": "images/culture/basics-water.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "green-sejak"
   ],
@@ -20487,7 +20487,7 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-matcha-grades",
-  "img": "images/culture/ware-photo-matcha.jpg",
+  "img": "images/culture/basics-matcha-grades.svg",
   "related": [
    "green-matcha"
   ],
@@ -21106,7 +21106,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-oolong-oxidation",
   "img": "images/culture/basics-oolong-oxidation.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "oolong-tieguanyin",
    "oolong-dongding"
@@ -21606,7 +21606,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-blending",
   "img": "images/culture/basics-blending.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "blend-englishbreakfast",
    "blend-earlgrey"
@@ -22105,7 +22105,7 @@ window.TEAFaiCulture = [
   },
   "cat": "basics",
   "id": "basics-coldbrew",
-  "img": "images/culture/ware-photo-coldbrew.jpg",
+  "img": "images/culture/basics-coldbrew.svg",
   "related": [
    "green-sencha"
   ],
@@ -22604,7 +22604,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-terroir",
   "img": "images/culture/basics-terroir.svg",
-  "imgCredit": "Photo: shankar s. · Wikimedia Commons (CC BY 2.0)",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "black-darjeeling-first"
   ],
@@ -23600,7 +23600,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-health",
   "img": "images/culture/basics-health.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "يسهل تسويق الشاي مبالغاً فيه كمشروب صحي. الكافيين وامتصاص الحديد والحمل، مرتبة بحسب مستوى الدليل.",
@@ -24097,7 +24097,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-buying",
   "img": "images/culture/basics-buying.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "وقت الحصاد والمنشأ والدرجة والتنكيه: ما يجب التحقق منه على الملصق ولماذا تختلف الأسعار.",
