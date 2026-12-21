@@ -1,4 +1,4 @@
-/* 차 문화 글 31편 — 나라별 다례 · 다구 입문 · 차 상식 (32개 언어) */
+/* 차 문화 글 32편 — 나라별 다례 · 다구 입문 · 차 상식 (32개 언어) */
 window.TEAFaiCulture = [
  {
   "body": {
@@ -25868,6 +25868,791 @@ window.TEAFaiCulture = [
    "yue": "康普茶——發酵嘅茶",
    "si": "කොම්බුචා — පැසවූ තේ",
    "bn": "কম্বুচা — চা, গাঁজন করা"
+  }
+ },
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "اسم منشأ لا اسم صنف",
+     "p": "في شاي سيلان الأسود، «سيلان» هو الاسم القديم لسريلانكا. فهو لا يدل على صنف من نبات الشاي ولا على طريقة تنكيه، بل يبيّن المنشأ: شاي زُرع وصُنع في سريلانكا. وحتى داخل شاي سيلان تختلف الرائحة والنكهة اختلافاً كبيراً بحسب المنطقة وطريقة التصنيع، لذا فإن جمعه كصنف واحد يطمس المعلومات. ولهذا لا توجد في موسوعة تيكيبيديا مادة واحدة باسم شاي سيلان الأسود؛ بل ابحث عنه بأسماء المناطق الحقيقية مثل نوارا إليا وديمبولا وأوفا وكاندي وساباراغاموا وروهونا."
+    },
+    {
+     "h": "لماذا ما زال يُسمى سيلان",
+     "p": "بدأت سريلانكا استخدام اسمها الحالي عام 1972، لكن صناعة الشاي احتفظت باسم سيلان المعروف أصلاً في أنحاء العالم. وشعار الأسد الذي يديره مجلس الشاي السريلانكي (Sri Lanka Tea Board) يدل على شاي سيلان نقي بنسبة 100% عُبّئ في سريلانكا. فلا يجوز تسمية خلطة تحتوي على أوراق من بلد آخر شاي سيلان، وإن كان يجوز خلط شاي من مناطق مختلفة داخل سريلانكا. والتحقق من شعار الأسد واسم المنطقة معاً على العبوة يتيح قراءة المنشأ بدقة أكبر."
+    },
+    {
+     "h": "سبع مناطق والارتفاع يقسمان النكهة",
+     "p": "يميز مجلس الشاي السريلانكي سبع مناطق: نوارا إليا، وأودا بوسيلاوا، وأوفا، وديمبولا، وكاندي، وساباراغاموا، وروهونا. وبوجه عام، يعطي شاي المرتفعات فوق نحو 1,200 متر منقوعاً مشرقاً ورائحة رقيقة، ويظهر شاي المناطق المتوسطة بين نحو 600 و1,200 متر منقوعاً نحاسي اللون وقواماً متوازناً، بينما يميل شاي المنخفضات دون نحو 600 متر إلى أن يكون أغمق وأقوى وأمتلأ. غير أن حدود المناطق ونطاقات الارتفاع لا تنقسم بهذه الحدة في الواقع، وتوجد فروق حتى داخل المنطقة الواحدة بحسب المزرعة والموسم."
+    },
+    {
+     "h": "حروف الدرجة ليست ترتيباً للنكهة",
+     "p": "حروف مثل OP (Orange Pekoe) وBOP وFBOP على العبوة هي علامات درجة تدل على حجم الورقة المجففة وشكلها، لا على نكهة البرتقال ولا على ترتيب الجودة. فشاي OP كامل الورقة يُنقع ببطء، بينما BOP المكسّر أو الفتات له مساحة سطح أكبر فيُنقع بسرعة وبقوة. ويتركز الشاي الأسود السريلانكي على التصنيع التقليدي الأرثوذكسي، لكن يُصنع أيضاً شاي CTC. فبدلاً من تخمين النكهة من اسم سيلان وحده، الأدق أن تقرأ المنطقة والارتفاع والدرجة وطريقة التصنيع معاً."
+    },
+    {
+     "h": "الاختيار والتخمير",
+     "p": "لكوب صافٍ عطر، انظر أولاً إلى شاي المرتفعات مثل نوارا إليا أو ديمبولا؛ ولطعم قوي وشاي بالحليب، انظر إلى شاي المنخفضات مثل روهونا أو ساباراغاموا. كنقطة بداية، صب الماء المغلي وانقع نحو 3–5 دقائق بحسب حجم الورقة، مع تقصير الوقت للأوراق المكسّرة. تذوق شاي المرتفعات صافياً أولاً للتحقق من رائحته، وقارن ما إذا كان شاي المنخفضات يحتفظ بنكهته مع إضافة الحليب؛ فهذا التباين يبيّن كم من الشايات المختلفة يجمعها اسم سيلان الواحد."
+    }
+   ],
+   "de": [
+    {
+     "h": "Eine Herkunftsbezeichnung, keine Sorte",
+     "p": "Bei Ceylon-Schwarztee ist Ceylon der frühere Name Sri Lankas. Er bezeichnet weder eine Teepflanzensorte noch ein Aromatisierungsverfahren, sondern die Herkunft: Tee, der in Sri Lanka angebaut und hergestellt wurde. Selbst innerhalb des Ceylon-Tees unterscheiden sich Duft und Geschmack je nach Anbaugebiet und Herstellung stark, sodass eine Zusammenfassung als eine einzige Sorte die Informationen verwischen würde. Deshalb gibt es in der Teakipedia-Enzyklopädie keinen einzelnen Eintrag namens Ceylon-Schwarztee. Suchen Sie stattdessen nach den tatsächlichen Gebietsnamen wie Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa und Ruhuna."
+    },
+    {
+     "h": "Warum er immer noch Ceylon heißt",
+     "p": "Sri Lanka begann 1972, seinen heutigen Landesnamen zu verwenden, doch die Teebranche behielt den Namen Ceylon bei, der weltweit bereits bekannt war. Das vom Sri Lanka Tea Board verwaltete Lion Logo kennzeichnet 100 % reinen Ceylon-Tee, der in Sri Lanka verpackt wurde. Eine Mischung, die Blatt aus einem anderen Land enthält, darf nicht Ceylon-Tee genannt werden, Tees aus verschiedenen Gebieten innerhalb Sri Lankas dürfen dagegen gemischt werden. Wer auf einer Packung sowohl das Lion Logo als auch den Gebietsnamen prüft, kann die Herkunft genauer ablesen."
+    },
+    {
+     "h": "Sieben Gebiete und die Höhenlage bestimmen den Geschmack",
+     "p": "Das Sri Lanka Tea Board unterscheidet sieben Gebiete: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa und Ruhuna. Im Allgemeinen ergeben Tees aus Hochlagen über etwa 1.200 m einen hellen Aufguss und ein feines Aroma, Tees aus mittleren Lagen bei etwa 600–1.200 m zeigen einen kupferfarbenen Aufguss und einen ausgewogenen Körper, und Tees aus Tieflagen unter etwa 600 m sind eher dunkler, kräftiger und voller. Gebietsgrenzen und Höhenstufen lassen sich in der Praxis jedoch nicht so sauber trennen, und Plantage und Jahreszeit sorgen selbst innerhalb eines Gebiets für Unterschiede."
+    },
+    {
+     "h": "Gradbuchstaben sind keine Geschmacksrangliste",
+     "p": "Buchstaben wie OP (Orange Pekoe), BOP und FBOP auf einer Packung sind Gradangaben für Größe und Form des getrockneten Blatts, keine Orangenaroma- oder Qualitätsrangliste. Ganzblättriger OP zieht langsam, während gebrochener BOP oder Fannings mehr Oberfläche haben und schnell und kräftig ziehen. Sri-lankischer Schwarztee wird vor allem nach traditioneller orthodoxer Methode hergestellt, aber auch CTC-Tee wird produziert. Statt den Geschmack allein aus dem Namen Ceylon zu erraten, ist es genauer, Gebiet, Höhenlage, Grad und Herstellungsmethode zusammen zu betrachten."
+    },
+    {
+     "h": "Auswahl und Zubereitung",
+     "p": "Für eine klare, duftende Tasse sehen Sie sich zuerst Hochlagentees wie Nuwara Eliya oder Dimbula an; für einen kräftigen Geschmack und Milchtee Tees aus Tieflagen wie Ruhuna oder Sabaragamuwa. Als Ausgangspunkt gießen Sie kochendes Wasser auf und lassen den Tee je nach Blattgröße etwa 3–5 Minuten ziehen, wobei Sie die Zeit für gebrochenes Blatt verkürzen. Probieren Sie einen Hochlagentee zuerst pur, um sein Aroma zu prüfen, und vergleichen Sie, ob ein Tieflagentee seinen Geschmack auch mit Milch behält; der Gegensatz zeigt, wie viele verschiedene Tees sich hinter dem einen Namen Ceylon verbergen."
+    }
+   ],
+   "en": [
+    {
+     "h": "An origin name, not a cultivar",
+     "p": "In Ceylon black tea, Ceylon is the former name of Sri Lanka. It does not name a tea cultivar or a flavouring method; it states the origin — tea cultivated and manufactured in Sri Lanka. Even within Ceylon tea, aroma and flavour differ greatly by district and manufacture, so grouping it as a single variety would blur the information. That is why the Teakipedia encyclopedia has no single entry called Ceylon black tea. Instead, look it up by real district names such as Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa and Ruhuna."
+    },
+    {
+     "h": "Why it is still called Ceylon",
+     "p": "Sri Lanka began using its present country name in 1972, but the tea industry kept the name Ceylon, already known around the world. The Lion Logo administered by the Sri Lanka Tea Board marks 100% pure Ceylon tea packed in Sri Lanka. A blend containing leaf from another country cannot be called Ceylon tea, although teas from different districts within Sri Lanka may be blended. Checking both the Lion Logo and the district name on a packet lets you read the origin more accurately."
+    },
+    {
+     "h": "Seven districts and elevation divide the flavour",
+     "p": "The Sri Lanka Tea Board distinguishes seven districts: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa and Ruhuna. In general, high-grown teas above about 1,200 m give a bright liquor and delicate aroma, mid-grown teas at about 600–1,200 m show a coppery liquor and balanced body, and low-grown teas below about 600 m tend to be darker, stronger and fuller. District boundaries and elevation bands do not divide so neatly in practice, however, and estate and season create differences even within one district."
+    },
+    {
+     "h": "Grade letters are not a flavour ranking",
+     "p": "Letters such as OP (Orange Pekoe), BOP and FBOP on a packet are grade marks for the size and shape of the dried leaf, not orange flavour or a quality ranking. Whole-leaf OP infuses slowly, while broken BOP or fannings have more surface area and infuse quickly and strongly. Sri Lankan black tea is centred on traditional orthodox manufacture, but CTC tea is also made. Rather than guessing flavour from the name Ceylon alone, it is more accurate to read district, elevation, grade and manufacture together."
+    },
+    {
+     "h": "Choosing and brewing",
+     "p": "For a clear, fragrant cup, look first at high-grown teas such as Nuwara Eliya or Dimbula; for a strong taste and milk tea, look at low-grown teas such as Ruhuna or Sabaragamuwa. As a starting point, pour on boiling water and steep for about 3–5 minutes depending on leaf size, shortening the time for broken leaf. Taste a high-grown tea straight first to check its aroma, and compare whether a low-grown tea keeps its flavour with milk added; the contrast shows how many different teas sit inside the single name Ceylon."
+    }
+   ],
+   "es": [
+    {
+     "h": "Un nombre de origen, no un cultivar",
+     "p": "En el té negro de Ceilán, Ceilán es el antiguo nombre de Sri Lanka. No designa un cultivar de la planta del té ni un método de aromatización; indica el origen: té cultivado y elaborado en Sri Lanka. Incluso dentro del té de Ceilán, el aroma y el sabor difieren mucho según el distrito y la elaboración, por lo que agruparlo como una sola variedad difuminaría la información. Por eso la enciclopedia Teakipedia no tiene una única entrada llamada té negro de Ceilán. En su lugar, búscalo por nombres reales de distritos como Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa y Ruhuna."
+    },
+    {
+     "h": "Por qué sigue llamándose Ceilán",
+     "p": "Sri Lanka empezó a usar su nombre actual de país en 1972, pero la industria del té conservó el nombre Ceilán, ya conocido en todo el mundo. El Lion Logo administrado por la Sri Lanka Tea Board marca el té de Ceilán 100 % puro envasado en Sri Lanka. Una mezcla que contenga hoja de otro país no puede llamarse té de Ceilán, aunque sí pueden mezclarse tés de distintos distritos dentro de Sri Lanka. Comprobar tanto el Lion Logo como el nombre del distrito en un paquete permite leer el origen con mayor precisión."
+    },
+    {
+     "h": "Siete distritos y la altitud dividen el sabor",
+     "p": "La Sri Lanka Tea Board distingue siete distritos: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa y Ruhuna. En general, los tés de altura por encima de unos 1.200 m dan una infusión luminosa y un aroma delicado, los tés de media altura, de unos 600–1.200 m, muestran una infusión cobriza y un cuerpo equilibrado, y los tés de baja altura, por debajo de unos 600 m, tienden a ser más oscuros, más fuertes y más plenos. Sin embargo, los límites de los distritos y las franjas de altitud no se dividen con tanta nitidez en la práctica, y la finca y la estación crean diferencias incluso dentro de un mismo distrito."
+    },
+    {
+     "h": "Las letras de grado no son una clasificación de sabor",
+     "p": "Letras como OP (Orange Pekoe), BOP y FBOP en un paquete son marcas de grado para el tamaño y la forma de la hoja seca, no un sabor a naranja ni una clasificación de calidad. El OP de hoja entera se infusiona lentamente, mientras que el BOP partido o los fannings tienen más superficie y se infusionan rápido y con fuerza. El té negro de Sri Lanka se centra en la elaboración ortodoxa tradicional, pero también se produce té CTC. En lugar de adivinar el sabor solo por el nombre Ceilán, es más preciso leer juntos el distrito, la altitud, el grado y la elaboración."
+    },
+    {
+     "h": "Elegir e infusionar",
+     "p": "Para una taza clara y fragante, mira primero tés de altura como Nuwara Eliya o Dimbula; para un sabor fuerte y té con leche, mira tés de baja altura como Ruhuna o Sabaragamuwa. Como punto de partida, vierte agua hirviendo e infusiona unos 3–5 minutos según el tamaño de la hoja, acortando el tiempo para la hoja partida. Prueba primero un té de altura solo para comprobar su aroma, y compara si un té de baja altura mantiene su sabor con leche añadida; el contraste muestra cuántos tés distintos caben dentro del único nombre Ceilán."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Un nom d'origine, pas un cultivar",
+     "p": "Dans le thé noir de Ceylan, Ceylan est l'ancien nom du Sri Lanka. Il ne désigne ni un cultivar de théier ni une méthode d'aromatisation ; il indique l'origine — un thé cultivé et fabriqué au Sri Lanka. Même au sein du thé de Ceylan, l'arôme et la saveur diffèrent grandement selon le district et la fabrication, de sorte que le regrouper comme une seule variété brouillerait l'information. C'est pourquoi l'encyclopédie Teakipedia ne comporte pas d'article unique intitulé thé noir de Ceylan. Cherchez-le plutôt par les vrais noms de districts tels que Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa et Ruhuna."
+    },
+    {
+     "h": "Pourquoi on l'appelle encore Ceylan",
+     "p": "Le Sri Lanka a commencé à utiliser son nom actuel en 1972, mais l'industrie du thé a conservé le nom de Ceylan, déjà connu dans le monde entier. Le Lion Logo administré par le Sri Lanka Tea Board marque un thé de Ceylan 100 % pur, conditionné au Sri Lanka. Un mélange contenant des feuilles d'un autre pays ne peut pas être appelé thé de Ceylan, bien que des thés de différents districts du Sri Lanka puissent être mélangés. Vérifier à la fois le Lion Logo et le nom du district sur un paquet permet de lire l'origine avec plus de précision."
+    },
+    {
+     "h": "Sept districts et l'altitude divisent la saveur",
+     "p": "Le Sri Lanka Tea Board distingue sept districts : Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa et Ruhuna. En général, les thés de haute altitude, au-dessus d'environ 1 200 m, donnent une liqueur claire et un arôme délicat, les thés de moyenne altitude, entre environ 600 et 1 200 m, présentent une liqueur cuivrée et un corps équilibré, et les thés de basse altitude, en dessous d'environ 600 m, tendent à être plus foncés, plus forts et plus pleins. Toutefois, les limites des districts et les tranches d'altitude ne se découpent pas si nettement en pratique, et le domaine et la saison créent des différences même au sein d'un seul district."
+    },
+    {
+     "h": "Les lettres de grade ne sont pas un classement de saveur",
+     "p": "Les lettres telles que OP (Orange Pekoe), BOP et FBOP sur un paquet sont des marques de grade indiquant la taille et la forme de la feuille séchée, et non un arôme d'orange ni un classement de qualité. L'OP en feuilles entières infuse lentement, tandis que le BOP brisé ou les fannings ont une plus grande surface et infusent vite et fort. Le thé noir sri-lankais est centré sur la fabrication orthodoxe traditionnelle, mais on y produit aussi du thé CTC. Plutôt que de deviner la saveur à partir du seul nom de Ceylan, il est plus exact de lire ensemble le district, l'altitude, le grade et la fabrication."
+    },
+    {
+     "h": "Choisir et infuser",
+     "p": "Pour une tasse claire et parfumée, regardez d'abord les thés de haute altitude comme Nuwara Eliya ou Dimbula ; pour un goût fort et le thé au lait, regardez les thés de basse altitude comme Ruhuna ou Sabaragamuwa. Comme point de départ, versez de l'eau bouillante et laissez infuser environ 3 à 5 minutes selon la taille des feuilles, en raccourcissant le temps pour les feuilles brisées. Goûtez d'abord un thé de haute altitude nature pour vérifier son arôme, et comparez si un thé de basse altitude conserve sa saveur avec du lait ajouté ; ce contraste montre combien de thés différents se cachent sous le seul nom de Ceylan."
+    }
+   ],
+   "hi": [
+    {
+     "h": "यह किस्म नहीं, मूल-स्थान का नाम है",
+     "p": "सीलोन काली चाय में ‘सीलोन’ (Ceylon) श्रीलंका का पुराना नाम है। यह न तो चाय के पौधे की किसी किस्म को बताता है और न ही सुगंध मिलाने की किसी विधि को; यह मूल-स्थान बताता है — अर्थात श्रीलंका में उगाई और बनाई गई चाय। सीलोन चाय के भीतर भी क्षेत्र और निर्माण-विधि के अनुसार सुगंध और स्वाद बहुत भिन्न होते हैं, इसलिए उसे एक ही किस्म के रूप में समूहित करने से जानकारी धुंधली हो जाएगी। यही कारण है कि Teakipedia विश्वकोश में ‘सीलोन काली चाय’ नाम की कोई एकल प्रविष्टि नहीं है। इसके बजाय, नुवारा एलिया (Nuwara Eliya), डिंबुला (Dimbula), ऊवा (Uva), कैंडी (Kandy), सबरागामुवा (Sabaragamuwa) और रुहुना (Ruhuna) जैसे वास्तविक क्षेत्र-नामों से खोजें।"
+    },
+    {
+     "h": "देश का नाम बदलने पर भी सीलोन क्यों कहा जाता है",
+     "p": "श्रीलंका ने 1972 में अपने वर्तमान देश-नाम का प्रयोग शुरू किया, लेकिन चाय उद्योग ने दुनिया भर में पहले से प्रसिद्ध ‘सीलोन’ नाम को बनाए रखा। श्रीलंका चाय बोर्ड (Sri Lanka Tea Board) द्वारा प्रशासित लायन लोगो (Lion Logo) श्रीलंका में पैक की गई 100% शुद्ध सीलोन चाय का चिह्न है। किसी अन्य देश की पत्ती मिला हुआ ब्लेंड सीलोन चाय नहीं कहलाया जा सकता, हालांकि श्रीलंका के भीतर के विभिन्न क्षेत्रों की चायों को आपस में मिलाया जा सकता है। पैकेट पर लायन लोगो और क्षेत्र का नाम दोनों देखने से मूल-स्थान को अधिक सटीक ढंग से समझा जा सकता है।"
+    },
+    {
+     "h": "सात क्षेत्र और ऊंचाई स्वाद को बांटते हैं",
+     "p": "श्रीलंका चाय बोर्ड सात क्षेत्रों को अलग करता है: नुवारा एलिया, उडा पुस्सेलावा (Uda Pussellawa), ऊवा, डिंबुला, कैंडी, सबरागामुवा और रुहुना। सामान्यतः लगभग 1,200 मीटर से अधिक ऊंचाई पर उगाई गई चाय का रंग चमकीला और सुगंध कोमल होती है, लगभग 600–1,200 मीटर की मध्य-ऊंचाई वाली चाय में तांबे जैसा रंग और संतुलित बॉडी होती है, तथा लगभग 600 मीटर से नीचे की निचली भूमि वाली चाय अधिक गहरी, तेज़ और भरपूर स्वाद वाली होती है। हालांकि व्यवहार में क्षेत्र-सीमाएं और ऊंचाई के स्तर इतनी साफ़ रेखाओं में नहीं बंटते, और एक ही क्षेत्र के भीतर भी बागान और मौसम के कारण अंतर आ जाता है।"
+    },
+    {
+     "h": "ग्रेड के अक्षर स्वाद की रैंकिंग नहीं हैं",
+     "p": "पैकेट पर लिखे OP (Orange Pekoe), BOP और FBOP जैसे अक्षर संतरे की सुगंध या गुणवत्ता की रैंकिंग नहीं बताते; ये सूखी पत्ती के आकार और रूप के ग्रेड-चिह्न हैं। साबुत पत्ती वाली OP धीरे-धीरे निकलती है, जबकि टूटी हुई BOP या फैनिंग्स का सतह-क्षेत्र अधिक होता है, इसलिए वे जल्दी और तेज़ निकलती हैं। श्रीलंका की काली चाय पारंपरिक ऑर्थोडॉक्स निर्माण पर केंद्रित है, लेकिन CTC चाय भी बनाई जाती है। केवल ‘सीलोन’ नाम से स्वाद का अनुमान लगाने के बजाय क्षेत्र, ऊंचाई, ग्रेड और निर्माण-विधि को साथ-साथ पढ़ना अधिक सटीक है।"
+    },
+    {
+     "h": "चुनना और बनाना",
+     "p": "साफ़, सुगंधित कप के लिए पहले नुवारा एलिया या डिंबुला जैसी ऊंचाई वाली चाय देखें; तेज़ स्वाद और दूध वाली चाय के लिए रुहुना या सबरागामुवा जैसी निचली भूमि वाली चाय देखें। शुरुआत के तौर पर उबलता पानी डालें और पत्ती के आकार के अनुसार लगभग 3–5 मिनट तक भिगोएं, टूटी पत्ती के लिए समय कम रखें। ऊंचाई वाली चाय को पहले बिना दूध के पीकर उसकी सुगंध जांचें, और तुलना करें कि निचली भूमि वाली चाय दूध मिलाने पर भी अपना स्वाद बनाए रखती है या नहीं; यह अंतर दिखाता है कि ‘सीलोन’ नाम के भीतर कितनी भिन्न चायें समाई हैं।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Nama asal, bukan varietas",
+     "p": "Dalam teh hitam Ceylon, Ceylon adalah nama lama Sri Lanka. Nama itu tidak menunjukkan varietas tanaman teh atau cara pemberian aroma; nama itu menyatakan asal — teh yang dibudidayakan dan diproduksi di Sri Lanka. Bahkan di dalam teh Ceylon sendiri, aroma dan rasa sangat berbeda menurut daerah dan cara pembuatannya, sehingga mengelompokkannya sebagai satu varietas akan mengaburkan informasi. Itulah sebabnya ensiklopedia Teakipedia tidak memiliki satu entri bernama teh hitam Ceylon. Sebaliknya, carilah dengan nama daerah yang sebenarnya seperti Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa, dan Ruhuna."
+    },
+    {
+     "h": "Mengapa masih disebut Ceylon",
+     "p": "Sri Lanka mulai menggunakan nama negaranya yang sekarang pada tahun 1972, tetapi industri teh tetap mempertahankan nama Ceylon yang sudah dikenal di seluruh dunia. Logo Singa (Lion Logo) yang dikelola oleh Dewan Teh Sri Lanka (Sri Lanka Tea Board) menandai teh Ceylon murni 100% yang dikemas di Sri Lanka. Campuran yang mengandung daun dari negara lain tidak dapat disebut teh Ceylon, meskipun teh dari daerah berbeda di dalam Sri Lanka boleh dicampur. Memeriksa Logo Singa dan nama daerah pada kemasan membuat Anda dapat membaca asal teh dengan lebih tepat."
+    },
+    {
+     "h": "Tujuh daerah dan ketinggian membagi rasa",
+     "p": "Dewan Teh Sri Lanka membedakan tujuh daerah: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa, dan Ruhuna. Secara umum, teh dataran tinggi di atas sekitar 1,200 m menghasilkan seduhan cerah dan aroma lembut, teh dataran menengah sekitar 600–1,200 m menunjukkan seduhan berwarna tembaga dan bodi yang seimbang, dan teh dataran rendah di bawah sekitar 600 m cenderung lebih gelap, lebih kuat, dan lebih penuh. Namun batas daerah dan pita ketinggian tidak terbagi serapi itu dalam praktiknya, dan perkebunan serta musim menimbulkan perbedaan bahkan di dalam satu daerah."
+    },
+    {
+     "h": "Huruf grade bukan peringkat rasa",
+     "p": "Huruf seperti OP (Orange Pekoe), BOP, dan FBOP pada kemasan adalah tanda grade untuk ukuran dan bentuk daun kering, bukan rasa jeruk atau peringkat kualitas. OP berdaun utuh menyeduh perlahan, sedangkan BOP yang pecah atau fannings memiliki permukaan lebih luas sehingga menyeduh cepat dan kuat. Teh hitam Sri Lanka berpusat pada pembuatan orthodox tradisional, tetapi teh CTC juga dibuat. Daripada menebak rasa hanya dari nama Ceylon, lebih tepat membaca daerah, ketinggian, grade, dan cara pembuatan secara bersama-sama."
+    },
+    {
+     "h": "Memilih dan menyeduh",
+     "p": "Untuk secangkir teh yang jernih dan harum, lihatlah dulu teh dataran tinggi seperti Nuwara Eliya atau Dimbula; untuk rasa kuat dan teh susu, lihatlah teh dataran rendah seperti Ruhuna atau Sabaragamuwa. Sebagai titik awal, tuangkan air mendidih dan seduh sekitar 3–5 menit tergantung ukuran daun, dengan waktu lebih singkat untuk daun pecah. Cicipi teh dataran tinggi tanpa tambahan terlebih dahulu untuk memeriksa aromanya, dan bandingkan apakah teh dataran rendah tetap mempertahankan rasanya setelah ditambah susu; kontras itu menunjukkan betapa banyak teh berbeda yang berada di dalam satu nama Ceylon."
+    }
+   ],
+   "it": [
+    {
+     "h": "Un nome di origine, non una cultivar",
+     "p": "Nel tè nero di Ceylon, Ceylon è l'antico nome dello Sri Lanka. Non indica una cultivar della pianta del tè né un metodo di aromatizzazione; indica l'origine — tè coltivato e prodotto in Sri Lanka. Anche all'interno del tè di Ceylon, aroma e sapore differiscono molto a seconda del distretto e della produzione, quindi raggrupparlo come un'unica varietà renderebbe le informazioni meno chiare. Ecco perché l'enciclopedia Teakipedia non ha una singola voce chiamata tè nero di Ceylon. Cercalo invece con i veri nomi dei distretti, come Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa e Ruhuna."
+    },
+    {
+     "h": "Perché si chiama ancora Ceylon",
+     "p": "Lo Sri Lanka ha iniziato a usare l'attuale nome del Paese nel 1972, ma l'industria del tè ha mantenuto il nome Ceylon, già noto in tutto il mondo. Il Lion Logo amministrato dallo Sri Lanka Tea Board contrassegna il tè di Ceylon puro al 100% confezionato in Sri Lanka. Una miscela contenente foglie di un altro Paese non può essere chiamata tè di Ceylon, sebbene i tè di distretti diversi all'interno dello Sri Lanka possano essere miscelati. Controllare sia il Lion Logo sia il nome del distretto su una confezione permette di leggere l'origine con maggiore precisione."
+    },
+    {
+     "h": "Sette distretti e l'altitudine dividono il sapore",
+     "p": "Lo Sri Lanka Tea Board distingue sette distretti: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa e Ruhuna. In generale, i tè di alta quota sopra circa 1.200 m danno un infuso luminoso e un aroma delicato, i tè di media quota tra circa 600–1.200 m mostrano un infuso ramato e un corpo equilibrato, e i tè di bassa quota sotto circa 600 m tendono a essere più scuri, più forti e più pieni. Tuttavia, i confini dei distretti e le fasce di altitudine non si dividono così nettamente nella pratica, e tenuta e stagione creano differenze anche all'interno di un singolo distretto."
+    },
+    {
+     "h": "Le lettere di grado non sono una classifica di sapore",
+     "p": "Lettere come OP (Orange Pekoe), BOP e FBOP su una confezione sono marchi di grado per le dimensioni e la forma della foglia essiccata, non un sapore d'arancia né una classifica di qualità. L'OP a foglia intera si infonde lentamente, mentre il BOP spezzato o i fannings hanno una superficie maggiore e si infondono rapidamente e con forza. Il tè nero dello Sri Lanka è incentrato sulla produzione ortodossa tradizionale, ma si produce anche tè CTC. Invece di indovinare il sapore dal solo nome Ceylon, è più preciso leggere insieme distretto, altitudine, grado e produzione."
+    },
+    {
+     "h": "Scegliere e preparare",
+     "p": "Per una tazza chiara e fragrante, cerca prima i tè di alta quota come Nuwara Eliya o Dimbula; per un gusto forte e il tè al latte, cerca i tè di bassa quota come Ruhuna o Sabaragamuwa. Come punto di partenza, versa acqua bollente e lascia in infusione per circa 3–5 minuti a seconda delle dimensioni della foglia, riducendo il tempo per le foglie spezzate. Assaggia prima un tè di alta quota da solo per verificarne l'aroma e confronta se un tè di bassa quota conserva il sapore con l'aggiunta di latte; il contrasto mostra quanti tè diversi stanno dentro l'unico nome Ceylon."
+    }
+   ],
+   "ja": [
+    {
+     "h": "品種ではなく産地の名前",
+     "p": "セイロン紅茶の「セイロン」（Ceylon）は、スリランカの旧称です。茶樹の品種や香り付けの方法を表すのではなく、スリランカで栽培し製造した茶であるという原産地を示しています。同じセイロン茶でも、産地や製法が違えば香りも味も大きく変わるため、一つの品種のようにまとめてしまうと、かえって情報がぼやけてしまいます。Teakipediaの百科に「セイロン紅茶」という単独の項目がないのはそのためです。代わりに、ヌワラエリヤ（Nuwara Eliya）、ディンブラ（Dimbula）、ウバ（Uva）、キャンディ（Kandy）、サバラガムワ（Sabaragamuwa）、ルフナ（Ruhuna）といった実際の産地名で調べることができます。"
+    },
+    {
+     "h": "国名が変わってもセイロンと呼ばれる理由",
+     "p": "スリランカは1972年から現在の国名を使うようになりましたが、茶業界では世界にすでに知られていた「セイロン」という名前がそのまま守られました。スリランカ紅茶局（Sri Lanka Tea Board）が管理するライオン・ロゴ（Lion Logo）は、スリランカで包装された100％純粋なセイロン茶であることを示す印です。他国の茶葉を混ぜたブレンドはセイロン茶とは呼べませんが、スリランカ国内の複数の産地同士をブレンドすることはできます。包装でライオン・ロゴと産地名の両方を確認すれば、原産地をより正確に読み取ることができます。"
+    },
+    {
+     "h": "七つの産地と標高が味を分ける",
+     "p": "スリランカ紅茶局は、ヌワラエリヤ、ウダ・プッセラワ（Uda Pussellawa）、ウバ、ディンブラ、キャンディ、サバラガムワ、ルフナの七つの産地を区別しています。一般に、標高約1,200m以上の高地の茶は水色が明るく香りが繊細で、約600～1,200mの中地の茶は銅色の水色とバランスの取れたボディを示し、約600m以下の低地の茶は水色が濃く、味わいが強くしっかりしている傾向があります。ただし、産地の境界や標高の区分がきっぱり分かれているわけではなく、同じ産地の中でも茶園や季節によって違いが生じます。"
+    },
+    {
+     "h": "等級の文字は味の順位ではない",
+     "p": "包装にあるOP（Orange Pekoe）、BOP、FBOPといった文字は、オレンジの香りや品質の順位ではなく、乾燥した茶葉の大きさと形を示す等級表示です。葉がそのまま残ったOPはゆっくり抽出され、細かく砕かれたBOPやファニングスは表面積が広いため、速く濃く抽出されます。スリランカの紅茶は伝統的なオーソドックス製法が中心ですが、CTC製法のものもあります。「セイロン」という名前だけで味を推測するよりも、産地、標高、等級、製法を合わせて見るほうが正確です。"
+    },
+    {
+     "h": "選び方と淹れ方",
+     "p": "澄んで香り高い茶が好みなら、ヌワラエリヤやディンブラのような高地の茶を、濃い味わいやミルクティーが好みなら、ルフナやサバラガムワのような低地の茶をまず見てみましょう。基本は熱湯を注ぎ、葉の大きさに応じて約3～5分蒸らすことで、砕けた葉は時間を短くします。高地の茶はまずストレートで飲んで香りを確かめ、低地の茶はミルクを加えても味が埋もれないか比べてみると、「セイロン」という一つの名前の中にどれほど違う茶が入っているかがはっきりします。"
+    }
+   ],
+   "ko": [
+    {
+     "h": "품종이 아니라 산지 이름이다",
+     "p": "실론 홍차에서 실론(Ceylon)은 스리랑카의 옛 이름입니다. 차나무 품종이나 가향 방식이 아니라, 스리랑카에서 재배하고 제조한 차라는 원산지를 뜻합니다. 같은 실론이라도 어느 산지에서 어떤 방식으로 만들었는지에 따라 향과 맛이 크게 달라지므로, 하나의 품종처럼 한 항목에 묶으면 오히려 정보가 흐려집니다. 티키피디아 백과에 실론 홍차라는 단일 항목이 없는 이유가 여기에 있습니다. 대신 누와라엘리야, 딤불라, 우바, 캔디, 사바라가무와, 루후나처럼 실제 산지 이름으로 찾아볼 수 있습니다."
+    },
+    {
+     "h": "나라 이름이 바뀌어도 실론인 이유",
+     "p": "스리랑카는 1972년에 지금의 나라 이름을 쓰기 시작했지만, 차 업계는 세계에 이미 알려진 실론이라는 이름을 그대로 지켰습니다. 스리랑카 차청(Sri Lanka Tea Board)이 관리하는 사자 로고(Lion Logo)는 스리랑카에서 포장한 100% 순수 실론차라는 표시입니다. 다른 나라 찻잎이 섞인 블렌딩은 실론차라고 부를 수 없고, 스리랑카 안의 여러 산지를 섞는 것은 가능합니다. 포장에서 사자 로고와 산지명을 함께 확인하면 원산지를 더 정확히 읽을 수 있습니다."
+    },
+    {
+     "h": "일곱 산지와 고도가 맛을 나눈다",
+     "p": "스리랑카 차청은 누와라엘리야, 우다푸셀라와, 우바, 딤불라, 캔디, 사바라가무와, 루후나의 일곱 산지를 구분합니다. 일반적으로 해발 약 1,200m 이상 고지대 차는 수색이 밝고 향이 섬세하며, 약 600~1,200m 중지대 차는 구릿빛 수색과 균형 잡힌 바디를 보이고, 약 600m 이하 저지대 차는 수색이 짙고 맛이 진하고 묵직한 편입니다. 다만 산지 경계와 고도 구간이 딱 잘라 나뉘는 것은 아니어서, 같은 산지 안에서도 다원과 계절에 따라 차이가 납니다."
+    },
+    {
+     "h": "등급 글자는 맛의 순위가 아니다",
+     "p": "포장의 OP(Orange Pekoe), BOP, FBOP 같은 글자는 오렌지 향이나 품질 순위가 아니라 건조한 잎의 크기와 형태를 나타내는 등급 표기입니다. 잎이 온전한 OP는 천천히 우러나고, 잘게 부서진 BOP나 패닝스는 표면적이 넓어 빠르고 진하게 우러납니다. 스리랑카 홍차는 전통적인 오서독스 제법이 중심이지만 CTC 방식도 있습니다. 따라서 실론이라는 이름만으로 맛을 짐작하기보다 산지, 고도, 등급, 제법을 함께 보는 편이 정확합니다."
+    },
+    {
+     "h": "고르고 우리는 법",
+     "p": "맑고 향긋한 차를 원하면 누와라엘리야나 딤불라 같은 고지대 차를, 진한 맛과 밀크티를 원하면 루후나나 사바라가무와 같은 저지대 차를 먼저 살펴보세요. 기본은 끓인 물을 붓고 잎 크기에 따라 3~5분 정도 우리되, 잘게 부서진 잎은 시간을 줄이는 것입니다. 고지대 차는 먼저 스트레이트로 마셔 향을 확인하고, 저지대 차는 우유를 더해도 맛이 묻히지 않는지 비교해 보면 실론이라는 한 이름 안에 얼마나 다른 차가 들어 있는지 분명해집니다."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Nama asal, bukan varieti",
+     "p": "Dalam teh hitam Ceylon, Ceylon ialah nama lama Sri Lanka. Ia tidak menamakan varieti pokok teh atau kaedah perisa; ia menyatakan asal — teh yang ditanam dan dihasilkan di Sri Lanka. Walaupun dalam teh Ceylon sendiri, aroma dan rasa berbeza dengan ketara mengikut kawasan dan cara penghasilan, jadi mengelompokkannya sebagai satu varieti akan mengaburkan maklumat. Itulah sebabnya ensiklopedia Teakipedia tidak mempunyai satu entri bernama teh hitam Ceylon. Sebaliknya, carilah mengikut nama kawasan sebenar seperti Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa dan Ruhuna."
+    },
+    {
+     "h": "Mengapa masih dipanggil Ceylon",
+     "p": "Sri Lanka mula menggunakan nama negaranya yang sekarang pada tahun 1972, tetapi industri teh mengekalkan nama Ceylon yang sudah dikenali di seluruh dunia. Logo Singa (Lion Logo) yang ditadbir oleh Lembaga Teh Sri Lanka (Sri Lanka Tea Board) menandakan teh Ceylon tulen 100% yang dibungkus di Sri Lanka. Campuran yang mengandungi daun dari negara lain tidak boleh dipanggil teh Ceylon, walaupun teh dari kawasan berbeza di dalam Sri Lanka boleh dicampur. Menyemak kedua-dua Logo Singa dan nama kawasan pada bungkusan membolehkan anda membaca asal teh dengan lebih tepat."
+    },
+    {
+     "h": "Tujuh kawasan dan ketinggian membahagikan rasa",
+     "p": "Lembaga Teh Sri Lanka membezakan tujuh kawasan: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa dan Ruhuna. Secara amnya, teh tanah tinggi melebihi kira-kira 1,200 m memberikan air teh yang cerah dan aroma yang halus, teh tanah pertengahan kira-kira 600–1,200 m menunjukkan air teh berwarna tembaga dan badan yang seimbang, dan teh tanah rendah di bawah kira-kira 600 m cenderung lebih gelap, lebih kuat dan lebih penuh. Walau bagaimanapun, sempadan kawasan dan jalur ketinggian tidak terbahagi sebegitu kemas dalam amalan, dan ladang serta musim mewujudkan perbezaan walaupun dalam satu kawasan."
+    },
+    {
+     "h": "Huruf gred bukan ranking rasa",
+     "p": "Huruf seperti OP (Orange Pekoe), BOP dan FBOP pada bungkusan ialah tanda gred bagi saiz dan bentuk daun kering, bukan perisa oren atau ranking kualiti. OP berdaun penuh meresap perlahan-lahan, manakala BOP yang pecah atau fannings mempunyai permukaan yang lebih luas dan meresap dengan cepat dan kuat. Teh hitam Sri Lanka berpusatkan penghasilan orthodox tradisional, tetapi teh CTC juga dihasilkan. Daripada meneka rasa daripada nama Ceylon sahaja, lebih tepat membaca kawasan, ketinggian, gred dan cara penghasilan bersama-sama."
+    },
+    {
+     "h": "Memilih dan membancuh",
+     "p": "Untuk secawan teh yang jernih dan harum, lihat dahulu teh tanah tinggi seperti Nuwara Eliya atau Dimbula; untuk rasa yang kuat dan teh susu, lihat teh tanah rendah seperti Ruhuna atau Sabaragamuwa. Sebagai titik permulaan, tuangkan air mendidih dan rendam selama kira-kira 3–5 minit bergantung pada saiz daun, dengan masa yang lebih singkat untuk daun pecah. Rasa teh tanah tinggi tanpa tambahan dahulu untuk memeriksa aromanya, dan bandingkan sama ada teh tanah rendah mengekalkan rasanya apabila susu ditambah; perbezaan itu menunjukkan betapa banyak teh berbeza yang terkandung dalam satu nama Ceylon."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Название происхождения, а не сорт",
+     "p": "В названии «цейлонский чёрный чай» Цейлон — прежнее название Шри-Ланки. Оно не обозначает сорт чайного куста или способ ароматизации; оно указывает происхождение — чай, выращенный и произведённый в Шри-Ланке. Даже внутри цейлонского чая аромат и вкус сильно различаются в зависимости от района и производства, поэтому объединение его в один сорт размыло бы информацию. Именно поэтому в энциклопедии Teakipedia нет одной статьи под названием «цейлонский чёрный чай». Вместо этого ищите его по настоящим названиям районов, таким как Нувара-Элия, Димбула, Ува, Канди, Сабарагамува и Рухуна."
+    },
+    {
+     "h": "Почему он до сих пор называется цейлонским",
+     "p": "Шри-Ланка начала использовать нынешнее название страны в 1972 году, но чайная отрасль сохранила название «Цейлон», уже известное во всём мире. Логотип со львом (Lion Logo), которым управляет Чайное управление Шри-Ланки (Sri Lanka Tea Board), обозначает на 100% чистый цейлонский чай, упакованный в Шри-Ланке. Смесь, содержащую лист из другой страны, нельзя называть цейлонским чаем, хотя чаи из разных районов внутри Шри-Ланки смешивать можно. Проверка и логотипа со львом, и названия района на упаковке позволяет точнее определить происхождение."
+    },
+    {
+     "h": "Семь районов и высота делят вкус",
+     "p": "Чайное управление Шри-Ланки различает семь районов: Нувара-Элия, Уда-Пусселава, Ува, Димбула, Канди, Сабарагамува и Рухуна. В целом высокогорные чаи выше примерно 1 200 м дают светлый настой и тонкий аромат, среднегорные чаи примерно на высоте 600–1 200 м показывают медный настой и сбалансированное тело, а низкогорные чаи ниже примерно 600 м, как правило, темнее, крепче и полнее. Однако границы районов и высотные пояса на практике не делятся так чётко, а плантация и сезон создают различия даже внутри одного района."
+    },
+    {
+     "h": "Буквы грейда — не рейтинг вкуса",
+     "p": "Такие буквы, как OP (Orange Pekoe), BOP и FBOP на упаковке, — это обозначения грейда по размеру и форме сухого листа, а не апельсиновый вкус или рейтинг качества. Цельнолистовой OP заваривается медленно, а ломаный BOP или высевки (fannings) имеют большую площадь поверхности и завариваются быстро и крепко. Шри-ланкийский чёрный чай сосредоточен на традиционном ортодоксальном производстве, но производится также чай CTC. Вместо того чтобы угадывать вкус только по названию «Цейлон», точнее читать вместе район, высоту, грейд и способ производства."
+    },
+    {
+     "h": "Выбор и заваривание",
+     "p": "Для чистой, ароматной чашки сначала обратите внимание на высокогорные чаи, такие как Нувара-Элия или Димбула; для крепкого вкуса и чая с молоком — на низкогорные чаи, такие как Рухуна или Сабарагамува. В качестве отправной точки залейте кипятком и настаивайте около 3–5 минут в зависимости от размера листа, сокращая время для ломаного листа. Сначала попробуйте высокогорный чай в чистом виде, чтобы проверить его аромат, и сравните, сохраняет ли низкогорный чай вкус с добавлением молока; этот контраст показывает, сколько разных чаёв скрывается под одним названием «Цейлон»."
+    }
+   ],
+   "th": [
+    {
+     "h": "เป็นชื่อแหล่งกำเนิด ไม่ใช่พันธุ์",
+     "p": "ในคำว่าชาดำซีลอน ‘ซีลอน’ (Ceylon) คือชื่อเดิมของศรีลังกา ไม่ได้หมายถึงพันธุ์ต้นชาหรือวิธีแต่งกลิ่น แต่บอกแหล่งกำเนิด คือชาที่ปลูกและผลิตในศรีลังกา แม้จะเป็นชาซีลอนเหมือนกัน กลิ่นและรสก็แตกต่างกันมากตามภูมิภาคและวิธีผลิต การรวมเป็นพันธุ์เดียวจึงทำให้ข้อมูลคลุมเครือ นี่คือเหตุผลที่สารานุกรม Teakipedia ไม่มีรายการเดี่ยวชื่อ ‘ชาดำซีลอน’ แต่ให้ค้นตามชื่อภูมิภาคจริง เช่น นูวาราเอลียา (Nuwara Eliya) ดิมบูลา (Dimbula) อูวา (Uva) แคนดี (Kandy) สบารากามูวา (Sabaragamuwa) และรูฮูนา (Ruhuna)"
+    },
+    {
+     "h": "เหตุใดชื่อประเทศเปลี่ยนแล้วยังเรียกว่าซีลอน",
+     "p": "ศรีลังกาเริ่มใช้ชื่อประเทศปัจจุบันในปี 1972 แต่วงการชายังคงรักษาชื่อ ‘ซีลอน’ ซึ่งเป็นที่รู้จักทั่วโลกอยู่แล้ว ตราสิงห์ (Lion Logo) ที่ดูแลโดยคณะกรรมการชาศรีลังกา (Sri Lanka Tea Board) เป็นเครื่องหมายของชาซีลอนแท้ 100% ที่บรรจุในศรีลังกา ชาผสมที่มีใบชาจากประเทศอื่นไม่สามารถเรียกว่าชาซีลอนได้ แต่สามารถผสมชาจากภูมิภาคต่าง ๆ ภายในศรีลังกาเข้าด้วยกันได้ การตรวจทั้งตราสิงห์และชื่อภูมิภาคบนบรรจุภัณฑ์ช่วยให้อ่านแหล่งกำเนิดได้ถูกต้องยิ่งขึ้น"
+    },
+    {
+     "h": "เจ็ดภูมิภาคและความสูงแบ่งรสชาติ",
+     "p": "คณะกรรมการชาศรีลังกาแบ่งภูมิภาคออกเป็นเจ็ดแห่ง ได้แก่ นูวาราเอลียา อูดาปุสเซลลาวา (Uda Pussellawa) อูวา ดิมบูลา แคนดี สบารากามูวา และรูฮูนา โดยทั่วไป ชาที่ปลูกบนที่สูงเกินประมาณ 1,200 เมตรจะมีน้ำชาสีสว่างและกลิ่นละเอียด ชาที่ความสูงปานกลางประมาณ 600–1,200 เมตรจะมีน้ำชาสีทองแดงและบอดี้สมดุล ส่วนชาที่ต่ำกว่าประมาณ 600 เมตรมักมีสีเข้ม รสจัด และหนักแน่นกว่า อย่างไรก็ตาม ในทางปฏิบัติ ขอบเขตภูมิภาคและช่วงความสูงไม่ได้แบ่งแยกอย่างเด็ดขาด และแม้ในภูมิภาคเดียวกัน สวนชาและฤดูกาลก็ทำให้เกิดความแตกต่างได้"
+    },
+    {
+     "h": "ตัวอักษรเกรดไม่ใช่การจัดอันดับรสชาติ",
+     "p": "ตัวอักษรบนบรรจุภัณฑ์ เช่น OP (Orange Pekoe) BOP และ FBOP ไม่ได้หมายถึงกลิ่นส้มหรืออันดับคุณภาพ แต่เป็นเครื่องหมายเกรดที่บอกขนาดและรูปร่างของใบชาแห้ง OP ที่เป็นใบเต็มจะค่อย ๆ ออกช้า ส่วน BOP ที่แตกหรือแฟนนิงส์มีพื้นที่ผิวมากกว่า จึงออกเร็วและเข้ม ชาดำศรีลังกามีศูนย์กลางอยู่ที่การผลิตแบบออร์โธดอกซ์ดั้งเดิม แต่ก็มีการผลิตชา CTC ด้วย แทนที่จะเดารสจากชื่อ ‘ซีลอน’ เพียงอย่างเดียว การอ่านภูมิภาค ความสูง เกรด และวิธีผลิตไปพร้อมกันจะถูกต้องกว่า"
+    },
+    {
+     "h": "การเลือกและชง",
+     "p": "หากต้องการถ้วยที่ใสและหอม ให้ดูชาที่สูง เช่น นูวาราเอลียาหรือดิมบูลาก่อน หากต้องการรสจัดและชานม ให้ดูชาที่ต่ำ เช่น รูฮูนาหรือสบารากามูวา วิธีเริ่มต้นคือเทน้ำเดือดและแช่ประมาณ 3–5 นาทีตามขนาดใบ โดยลดเวลาสำหรับใบที่แตก ลองดื่มชาที่สูงแบบไม่ใส่นมก่อนเพื่อตรวจกลิ่น และเปรียบเทียบว่าชาที่ต่ำยังคงรสไว้ได้หรือไม่เมื่อเติมนม ความแตกต่างนี้แสดงให้เห็นว่าภายใต้ชื่อ ‘ซีลอน’ เพียงชื่อเดียว มีชาที่แตกต่างกันมากมายเพียงใด"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Bir çeşit değil, köken adı",
+     "p": "Seylan siyah çayında Seylan (Ceylon), Sri Lanka'nın eski adıdır. Bir çay bitkisi çeşidini ya da aromalandırma yöntemini adlandırmaz; kökeni belirtir — Sri Lanka'da yetiştirilip üretilen çay. Seylan çayının içinde bile aroma ve tat bölgeye ve üretime göre büyük ölçüde değişir, bu yüzden onu tek bir çeşit gibi gruplandırmak bilgiyi bulanıklaştırır. Teakipedia ansiklopedisinde Seylan siyah çayı adlı tek bir madde olmamasının nedeni budur. Bunun yerine Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa ve Ruhuna gibi gerçek bölge adlarıyla arayın."
+    },
+    {
+     "h": "Neden hâlâ Seylan deniyor",
+     "p": "Sri Lanka bugünkü ülke adını 1972'de kullanmaya başladı, ancak çay sektörü dünyada zaten bilinen Seylan adını korudu. Sri Lanka Tea Board tarafından yönetilen Aslan Logosu (Lion Logo), Sri Lanka'da paketlenmiş %100 saf Seylan çayını gösterir. Başka bir ülkeden yaprak içeren bir harman Seylan çayı olarak adlandırılamaz, ancak Sri Lanka içindeki farklı bölgelerden çaylar harmanlanabilir. Bir pakette hem Aslan Logosunu hem de bölge adını kontrol etmek, kökeni daha doğru okumanızı sağlar."
+    },
+    {
+     "h": "Yedi bölge ve yükseklik tadı böler",
+     "p": "Sri Lanka Tea Board yedi bölge ayırır: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa ve Ruhuna. Genel olarak yaklaşık 1,200 m'nin üzerindeki yüksek kesim çayları parlak bir likör ve narin bir aroma verir, yaklaşık 600–1,200 m arasındaki orta kesim çayları bakır renkli bir likör ve dengeli bir gövde gösterir, yaklaşık 600 m'nin altındaki alçak kesim çayları ise daha koyu, daha güçlü ve daha dolgun olma eğilimindedir. Bununla birlikte bölge sınırları ve yükseklik kuşakları pratikte bu kadar düzgün bölünmez; çiftlik ve mevsim, tek bir bölge içinde bile farklılıklar yaratır."
+    },
+    {
+     "h": "Sınıf harfleri tat sıralaması değildir",
+     "p": "Bir paketteki OP (Orange Pekoe), BOP ve FBOP gibi harfler portakal aroması ya da kalite sıralaması değil, kuru yaprağın boyutu ve biçimi için sınıf işaretleridir. Bütün yapraklı OP yavaş demlenirken, kırık BOP veya fannings daha fazla yüzey alanına sahiptir ve hızlı, güçlü demlenir. Sri Lanka siyah çayı geleneksel orthodox üretimi merkezine alır, ancak CTC çayı da yapılır. Tadı yalnızca Seylan adından tahmin etmek yerine bölge, yükseklik, sınıf ve üretimi birlikte okumak daha doğrudur."
+    },
+    {
+     "h": "Seçme ve demleme",
+     "p": "Berrak, hoş kokulu bir fincan için önce Nuwara Eliya veya Dimbula gibi yüksek kesim çaylarına bakın; güçlü bir tat ve sütlü çay için Ruhuna veya Sabaragamuwa gibi alçak kesim çaylarına bakın. Başlangıç noktası olarak kaynar su dökün ve yaprak boyutuna bağlı olarak yaklaşık 3–5 dakika demleyin, kırık yaprak için süreyi kısaltın. Yüksek kesim çayını aromasını kontrol etmek için önce sade tadın ve alçak kesim çayının süt eklendiğinde tadını koruyup korumadığını karşılaştırın; bu karşıtlık, Seylan tek adının içinde ne kadar farklı çay bulunduğunu gösterir."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Tên nguồn gốc, không phải giống trà",
+     "p": "Trong hồng trà Ceylon, Ceylon là tên cũ của Sri Lanka. Nó không chỉ một giống cây trà hay cách ướp hương; nó cho biết nguồn gốc — trà được trồng và chế biến ở Sri Lanka. Ngay trong trà Ceylon, hương và vị cũng khác nhau rất nhiều tùy vùng trồng và cách chế biến, nên gộp thành một giống duy nhất sẽ làm mờ thông tin. Đó là lý do bách khoa toàn thư Teakipedia không có một mục riêng mang tên hồng trà Ceylon. Thay vào đó, hãy tra theo tên vùng thực tế như Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa và Ruhuna."
+    },
+    {
+     "h": "Vì sao vẫn gọi là Ceylon",
+     "p": "Sri Lanka bắt đầu dùng tên nước hiện nay từ năm 1972, nhưng ngành trà vẫn giữ tên Ceylon đã được biết đến khắp thế giới. Logo Sư tử (Lion Logo) do Cục Trà Sri Lanka (Sri Lanka Tea Board) quản lý là dấu hiệu của trà Ceylon nguyên chất 100%, được đóng gói tại Sri Lanka. Một hỗn hợp có chứa lá trà từ nước khác không thể gọi là trà Ceylon, dù trà từ các vùng khác nhau trong Sri Lanka có thể được phối trộn với nhau. Kiểm tra cả Logo Sư tử và tên vùng trên bao bì sẽ giúp bạn đọc nguồn gốc chính xác hơn."
+    },
+    {
+     "h": "Bảy vùng và độ cao chia hương vị",
+     "p": "Cục Trà Sri Lanka phân biệt bảy vùng: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa và Ruhuna. Nói chung, trà vùng cao trên khoảng 1,200 m cho nước trà sáng và hương tinh tế, trà vùng trung khoảng 600–1,200 m có nước trà màu đồng và thể chất cân bằng, còn trà vùng thấp dưới khoảng 600 m thường sẫm màu hơn, đậm và đầy đặn hơn. Tuy nhiên, ranh giới vùng và các khoảng độ cao không phân chia rạch ròi trong thực tế, và đồn điền cùng mùa vụ cũng tạo ra khác biệt ngay trong một vùng."
+    },
+    {
+     "h": "Chữ chỉ cấp loại không phải thứ hạng hương vị",
+     "p": "Các chữ như OP (Orange Pekoe), BOP và FBOP trên bao bì là ký hiệu cấp loại cho kích thước và hình dạng của lá trà khô, không phải hương cam hay thứ hạng chất lượng. OP nguyên lá ngấm chậm, trong khi BOP lá vỡ hoặc trà vụn (fannings) có diện tích bề mặt lớn hơn nên ngấm nhanh và đậm. Hồng trà Sri Lanka lấy phương pháp chế biến orthodox truyền thống làm trung tâm, nhưng trà CTC cũng được sản xuất. Thay vì đoán hương vị chỉ từ tên Ceylon, đọc cùng lúc vùng trồng, độ cao, cấp loại và phương pháp chế biến sẽ chính xác hơn."
+    },
+    {
+     "h": "Cách chọn và pha",
+     "p": "Để có một tách trà trong và thơm, hãy xem trước các trà vùng cao như Nuwara Eliya hoặc Dimbula; để có vị đậm và trà sữa, hãy xem các trà vùng thấp như Ruhuna hoặc Sabaragamuwa. Điểm khởi đầu là rót nước sôi và ngâm khoảng 3–5 phút tùy kích thước lá, rút ngắn thời gian đối với lá vỡ. Hãy nếm trà vùng cao nguyên chất trước để kiểm tra hương của nó, và so sánh xem trà vùng thấp có giữ được hương vị khi thêm sữa hay không; sự tương phản đó cho thấy có bao nhiêu loại trà khác nhau nằm trong một tên gọi Ceylon duy nhất."
+    }
+   ],
+   "yue": [
+    {
+     "h": "係產地名，唔係品種",
+     "p": "錫蘭紅茶入面嘅「錫蘭」（Ceylon）係斯里蘭卡嘅舊名。佢唔係指茶樹品種，亦唔係加香嘅方法，而係講原產地——即係喺斯里蘭卡種植同製造嘅茶。就算同樣係錫蘭茶，產區同做法唔同，香氣同味道都可以差好遠；如果將佢哋當成一個品種咁歸埋一齊，資料反而會變得含糊。呢個就係 Teakipedia 百科入面冇「錫蘭紅茶」呢個獨立條目嘅原因。取而代之，可以用努沃勒埃利耶（Nuwara Eliya）、汀布拉（Dimbula）、烏瓦（Uva）、康提（Kandy）、薩巴拉加穆瓦（Sabaragamuwa）同盧胡納（Ruhuna）呢啲實際產區名去搵。"
+    },
+    {
+     "h": "國名改咗，點解仲叫錫蘭",
+     "p": "斯里蘭卡由1972年開始用而家嘅國名，不過茶業界保留咗早已聞名全世界嘅「錫蘭」呢個名。由斯里蘭卡茶葉局（Sri Lanka Tea Board）管理嘅獅子標誌（Lion Logo），代表呢款係喺斯里蘭卡包裝嘅100%純錫蘭茶。溝咗其他國家茶葉嘅拼配茶唔可以叫做錫蘭茶，但係斯里蘭卡境內唔同產區嘅茶就可以拼埋一齊。喺包裝上面同時睇獅子標誌同產區名，就可以更準確咁知道佢嘅原產地。"
+    },
+    {
+     "h": "七大產區同海拔分出味道",
+     "p": "斯里蘭卡茶葉局分咗七個產區：努沃勒埃利耶、烏達普塞拉瓦（Uda Pussellawa）、烏瓦、汀布拉、康提、薩巴拉加穆瓦同盧胡納。一般嚟講，海拔約1,200米以上嘅高山茶，茶湯明亮、香氣細緻；約600～1,200米嘅中海拔茶，茶湯呈銅色、茶身均衡；約600米以下嘅低地茶，茶湯就比較深色，味道濃烈厚重。不過，產區界線同海拔區間喺實際上唔係分得咁清，就算同一個產區，茶園同季節唔同都會有分別。"
+    },
+    {
+     "h": "等級字母唔係味道排名",
+     "p": "包裝上面嘅 OP（Orange Pekoe）、BOP、FBOP 呢啲字母，唔係代表橙香味，亦唔係品質高低，而係表示乾茶大細同形狀嘅等級標記。葉片完整嘅 OP 沖起嚟出味比較慢；碎咗嘅 BOP 或者茶末（fannings）表面面積大啲，出味快而且濃。斯里蘭卡紅茶主要用傳統嘅正統製法（orthodox），但係亦都有 CTC 製法。與其淨係憑「錫蘭」呢個名去估味道，不如將產區、海拔、等級同製法一齊睇，咁會準確啲。"
+    },
+    {
+     "h": "點揀同點沖",
+     "p": "如果鍾意清澈芳香嘅茶，可以先睇努沃勒埃利耶或者汀布拉呢啲高山茶；如果鍾意濃烈味道同奶茶，就可以睇盧胡納或者薩巴拉加穆瓦呢啲低地茶。沖嘅時候可以先倒入滾水，按葉片大細浸約3～5分鐘，碎葉就浸短啲時間。高山茶不妨先齋飲，感受吓佢嘅香氣；低地茶就可以試吓加咗牛奶之後，味道係咪仲咁清晰。咁樣對比吓，就會清楚見到「錫蘭」呢一個名入面，包住幾多種唔同嘅茶。"
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "是产地名称，不是品种",
+     "p": "锡兰红茶中的“锡兰”（Ceylon）是斯里兰卡的旧称。它指的不是茶树品种，也不是加香方式，而是原产地——在斯里兰卡种植并制作的茶。即使同为锡兰茶，产区和制作方式不同，香气和滋味也会相差很大；若把它们归成一个品种，反而会使信息变得模糊。这正是 Teakipedia 百科中没有“锡兰红茶”这一单独条目的原因。取而代之，可以按努沃勒埃利耶（Nuwara Eliya）、汀布拉（Dimbula）、乌瓦（Uva）、康提（Kandy）、萨巴拉加穆瓦（Sabaragamuwa）和卢胡纳（Ruhuna）等实际产区名称来查找。"
+    },
+    {
+     "h": "国名改变后为何仍叫锡兰",
+     "p": "斯里兰卡自1972年开始使用现在的国名，但茶叶行业保留了早已享誉世界的“锡兰”之名。由斯里兰卡茶叶局（Sri Lanka Tea Board）管理的狮子标志（Lion Logo），表示这是在斯里兰卡包装的100%纯锡兰茶。掺有其他国家茶叶的拼配茶不能称为锡兰茶，但可以拼配斯里兰卡境内不同产区的茶叶。在包装上同时确认狮子标志和产区名称，就能更准确地了解其原产地。"
+    },
+    {
+     "h": "七大产区与海拔决定风味",
+     "p": "斯里兰卡茶叶局划分出七个产区：努沃勒埃利耶、乌达普塞拉瓦（Uda Pussellawa）、乌瓦、汀布拉、康提、萨巴拉加穆瓦和卢胡纳。一般来说，海拔约1,200米以上的高山茶汤色明亮、香气细腻；约600～1,200米的中海拔茶汤色呈铜色、茶体均衡；约600米以下的低地茶则汤色较深、滋味浓烈厚重。不过，产区边界和海拔区间在实际中并不能截然分开，同一产区内也会因茶园和季节而有所差异。"
+    },
+    {
+     "h": "等级字母不是滋味排名",
+     "p": "包装上的 OP（Orange Pekoe）、BOP、FBOP 等字母，并不表示橙子香气或品质高低，而是表示干茶大小和形状的等级标记。叶片完整的 OP 冲泡时出味较慢；破碎的 BOP 或茶末（fannings）表面积较大，出味快而浓。斯里兰卡红茶以传统的正统制法（orthodox）为主，但也有 CTC 制法。与其仅凭“锡兰”这个名称猜测滋味，不如把产区、海拔、等级和制法结合起来看，这样更为准确。"
+    },
+    {
+     "h": "如何挑选与冲泡",
+     "p": "若喜欢清澈芳香的茶，不妨先看努沃勒埃利耶或汀布拉等高山茶；若喜欢浓烈滋味和奶茶，则可看卢胡纳或萨巴拉加穆瓦等低地茶。冲泡时可先倒入沸水，根据叶片大小浸泡约3～5分钟，破碎的叶片则缩短时间。高山茶不妨先清饮，感受其香气；低地茶则可试试加入牛奶后滋味是否依然清晰。如此对比，便能清楚看到“锡兰”这一个名称之下，包含着多少种不同的茶。"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "是產地名稱，不是品種",
+     "p": "錫蘭紅茶中的「錫蘭」（Ceylon）是斯里蘭卡的舊稱。它指的不是茶樹品種，也不是加香方式，而是原產地——在斯里蘭卡種植並製作的茶。即使同為錫蘭茶，產區和製作方式不同，香氣和滋味也會相差很大；若把它們歸成一個品種，反而會使資訊變得模糊。這正是 Teakipedia 百科中沒有「錫蘭紅茶」這一單獨條目的原因。取而代之，可以按努沃勒埃利耶（Nuwara Eliya）、汀布拉（Dimbula）、烏瓦（Uva）、康提（Kandy）、薩巴拉加穆瓦（Sabaragamuwa）和盧胡納（Ruhuna）等實際產區名稱來查找。"
+    },
+    {
+     "h": "國名改變後為何仍叫錫蘭",
+     "p": "斯里蘭卡自1972年開始使用現在的國名，但茶葉業界保留了早已享譽世界的「錫蘭」之名。由斯里蘭卡茶葉局（Sri Lanka Tea Board）管理的獅子標誌（Lion Logo），表示這是在斯里蘭卡包裝的100%純錫蘭茶。摻有其他國家茶葉的拼配茶不能稱為錫蘭茶，但可以拼配斯里蘭卡境內不同產區的茶葉。在包裝上同時確認獅子標誌和產區名稱，就能更準確地了解其原產地。"
+    },
+    {
+     "h": "七大產區與海拔決定風味",
+     "p": "斯里蘭卡茶葉局劃分出七個產區：努沃勒埃利耶、烏達普塞拉瓦（Uda Pussellawa）、烏瓦、汀布拉、康提、薩巴拉加穆瓦和盧胡納。一般來說，海拔約1,200公尺以上的高山茶湯色明亮、香氣細膩；約600～1,200公尺的中海拔茶湯色呈銅色、茶體均衡；約600公尺以下的低地茶則湯色較深、滋味濃烈厚重。不過，產區邊界和海拔區間在實際中並不能截然分開，同一產區內也會因茶園和季節而有所差異。"
+    },
+    {
+     "h": "等級字母不是滋味排名",
+     "p": "包裝上的 OP（Orange Pekoe）、BOP、FBOP 等字母，並不表示柳橙香氣或品質高低，而是表示乾茶大小和形狀的等級標記。葉片完整的 OP 沖泡時出味較慢；破碎的 BOP 或茶末（fannings）表面積較大，出味快而濃。斯里蘭卡紅茶以傳統的正統製法（orthodox）為主，但也有 CTC 製法。與其僅憑「錫蘭」這個名稱猜測滋味，不如把產區、海拔、等級和製法結合起來看，這樣更為準確。"
+    },
+    {
+     "h": "如何挑選與沖泡",
+     "p": "若喜歡清澈芳香的茶，不妨先看努沃勒埃利耶或汀布拉等高山茶；若喜歡濃烈滋味和奶茶，則可看盧胡納或薩巴拉加穆瓦等低地茶。沖泡時可先倒入沸水，根據葉片大小浸泡約3～5分鐘，破碎的葉片則縮短時間。高山茶不妨先清飲，感受其香氣；低地茶則可試試加入牛奶後滋味是否依然清晰。如此對比，便能清楚看到「錫蘭」這一個名稱之下，包含著多少種不同的茶。"
+    }
+   ],
+   "pt": [
+    {
+     "h": "Um nome de origem, não uma cultivar",
+     "p": "No chá preto do Ceilão, Ceilão é o antigo nome do Sri Lanka. Não designa uma cultivar da planta do chá nem um método de aromatização; indica a origem — chá cultivado e produzido no Sri Lanka. Mesmo dentro do chá do Ceilão, o aroma e o sabor diferem muito conforme o distrito e a produção, de modo que agrupá-lo como uma única variedade tornaria a informação imprecisa. É por isso que a enciclopédia Teakipedia não tem um único verbete chamado chá preto do Ceilão. Em vez disso, procure-o por nomes reais de distritos, como Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa e Ruhuna."
+    },
+    {
+     "h": "Por que ainda se chama Ceilão",
+     "p": "O Sri Lanka começou a usar o seu atual nome de país em 1972, mas a indústria do chá manteve o nome Ceilão, já conhecido em todo o mundo. O Lion Logo administrado pelo Sri Lanka Tea Board assinala chá do Ceilão 100% puro embalado no Sri Lanka. Uma mistura que contenha folhas de outro país não pode ser chamada chá do Ceilão, embora chás de diferentes distritos dentro do Sri Lanka possam ser misturados. Verificar tanto o Lion Logo como o nome do distrito numa embalagem permite ler a origem com maior precisão."
+    },
+    {
+     "h": "Sete distritos e a altitude dividem o sabor",
+     "p": "O Sri Lanka Tea Board distingue sete distritos: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa e Ruhuna. Em geral, os chás de altitude elevada, acima de cerca de 1.200 m, dão uma infusão clara e um aroma delicado, os chás de altitude média, entre cerca de 600–1.200 m, apresentam uma infusão acobreada e um corpo equilibrado, e os chás de baixa altitude, abaixo de cerca de 600 m, tendem a ser mais escuros, mais fortes e mais encorpados. No entanto, os limites dos distritos e as faixas de altitude não se dividem de forma tão nítida na prática, e a propriedade e a estação criam diferenças mesmo dentro de um único distrito."
+    },
+    {
+     "h": "As letras de grau não são uma classificação de sabor",
+     "p": "Letras como OP (Orange Pekoe), BOP e FBOP numa embalagem são marcas de grau relativas ao tamanho e à forma da folha seca, não a sabor de laranja nem a uma classificação de qualidade. O OP de folha inteira infunde lentamente, enquanto o BOP partido ou os fannings têm maior área de superfície e infundem rápida e intensamente. O chá preto do Sri Lanka centra-se na produção ortodoxa tradicional, mas também se produz chá CTC. Em vez de adivinhar o sabor apenas pelo nome Ceilão, é mais preciso ler em conjunto o distrito, a altitude, o grau e a produção."
+    },
+    {
+     "h": "Escolher e preparar",
+     "p": "Para uma chávena clara e perfumada, procure primeiro chás de altitude elevada como Nuwara Eliya ou Dimbula; para um sabor forte e chá com leite, procure chás de baixa altitude como Ruhuna ou Sabaragamuwa. Como ponto de partida, deite água a ferver e deixe infundir cerca de 3–5 minutos conforme o tamanho da folha, encurtando o tempo para folhas partidas. Prove primeiro um chá de altitude elevada puro para verificar o seu aroma e compare se um chá de baixa altitude mantém o sabor com leite adicionado; o contraste mostra quantos chás diferentes cabem dentro do único nome Ceilão."
+    }
+   ],
+   "da": [
+    {
+     "h": "Et oprindelsesnavn, ikke en kultivar",
+     "p": "I sort ceylonte er Ceylon det tidligere navn for Sri Lanka. Det betegner hverken en tekultivar eller en aromatiseringsmetode, men oprindelsen — te, der dyrkes og fremstilles i Sri Lanka. Selv inden for ceylonte adskiller aroma og smag sig meget alt efter distrikt og fremstilling, så at samle det som én enkelt sort ville udviske informationerne. Derfor har Teakipedia-leksikonnet ingen enkelt artikel med navnet sort ceylonte. Slå det i stedet op under de virkelige distriktsnavne som Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa og Ruhuna."
+    },
+    {
+     "h": "Hvorfor det stadig kaldes Ceylon",
+     "p": "Sri Lanka begyndte at bruge sit nuværende landenavn i 1972, men tebranchen beholdt navnet Ceylon, som allerede var kendt over hele verden. Lion Logo, der administreres af Sri Lanka Tea Board, markerer 100 % ren ceylonte pakket i Sri Lanka. En blanding, der indeholder blade fra et andet land, må ikke kaldes ceylonte, selv om teer fra forskellige distrikter i Sri Lanka gerne må blandes. Ved at tjekke både Lion Logo og distriktsnavnet på en pakke kan du aflæse oprindelsen mere præcist."
+    },
+    {
+     "h": "Syv distrikter og højden deler smagen",
+     "p": "Sri Lanka Tea Board skelner mellem syv distrikter: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa og Ruhuna. Generelt giver teer fra højlandet over ca. 1.200 m en lys bryg og en delikat aroma, teer fra mellemhøjde på ca. 600–1.200 m viser en kobberfarvet bryg og en afbalanceret fylde, og teer fra lavlandet under ca. 600 m er typisk mørkere, stærkere og fyldigere. Distriktsgrænser og højdebånd deler sig dog ikke så pænt i praksis, og plantage og sæson skaber forskelle selv inden for ét distrikt."
+    },
+    {
+     "h": "Gradbogstaver er ikke en smagsrangliste",
+     "p": "Bogstaver som OP (Orange Pekoe), BOP og FBOP på en pakke er gradmærker for det tørrede blads størrelse og form, ikke appelsinsmag eller en kvalitetsrangliste. OP med hele blade trækker langsomt, mens brudt BOP eller fannings har større overflade og trækker hurtigt og stærkt. Sri lankansk sort te fremstilles især med traditionel ortodoks metode, men der produceres også CTC-te. I stedet for at gætte smagen alene ud fra navnet Ceylon er det mere præcist at læse distrikt, højde, grad og fremstillingsmetode sammen."
+    },
+    {
+     "h": "At vælge og brygge",
+     "p": "Til en klar, duftende kop skal du først se på højlandsteer som Nuwara Eliya eller Dimbula; til stærk smag og mælkete skal du se på lavlandsteer som Ruhuna eller Sabaragamuwa. Hæld som udgangspunkt kogende vand på og lad det trække i ca. 3–5 minutter afhængigt af bladstørrelsen, og forkort tiden for brudte blade. Smag først på en højlandste ren for at vurdere aromaen, og sammenlign, om en lavlandste bevarer smagen, når der tilsættes mælk; kontrasten viser, hvor mange forskellige teer der gemmer sig bag det ene navn Ceylon."
+    }
+   ],
+   "nl": [
+    {
+     "h": "Een herkomstnaam, geen cultivar",
+     "p": "Bij Ceylon zwarte thee is Ceylon de vroegere naam van Sri Lanka. Het duidt geen theecultivar of aromatiseringsmethode aan, maar de herkomst: thee die in Sri Lanka is geteeld en vervaardigd. Zelfs binnen Ceylonthee verschillen aroma en smaak sterk per district en bereidingswijze, dus alles als één soort groeperen zou de informatie vervagen. Daarom heeft de Teakipedia-encyclopedie geen afzonderlijk lemma met de naam Ceylon zwarte thee. Zoek in plaats daarvan op echte districtsnamen zoals Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa en Ruhuna."
+    },
+    {
+     "h": "Waarom het nog steeds Ceylon heet",
+     "p": "Sri Lanka begon in 1972 zijn huidige landsnaam te gebruiken, maar de theesector behield de naam Ceylon, die over de hele wereld al bekend was. Het Lion Logo, beheerd door de Sri Lanka Tea Board, markeert 100% pure Ceylonthee die in Sri Lanka is verpakt. Een blend met blad uit een ander land mag geen Ceylonthee worden genoemd, hoewel theeën uit verschillende districten binnen Sri Lanka wel mogen worden gemengd. Door op een verpakking zowel het Lion Logo als de districtsnaam te controleren, kun je de herkomst nauwkeuriger aflezen."
+    },
+    {
+     "h": "Zeven districten en hoogte verdelen de smaak",
+     "p": "De Sri Lanka Tea Board onderscheidt zeven districten: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa en Ruhuna. In het algemeen geven hooggelegen theeën boven ongeveer 1.200 m een heldere aftrekselkleur en een delicaat aroma, theeën uit middelhoge gebieden van ongeveer 600–1.200 m vertonen een koperkleurig aftreksel en een evenwichtige body, en laaggelegen theeën onder ongeveer 600 m zijn meestal donkerder, sterker en voller. Districtsgrenzen en hoogtebanden laten zich in de praktijk echter niet zo netjes scheiden, en plantage en seizoen zorgen zelfs binnen één district voor verschillen."
+    },
+    {
+     "h": "Graderingsletters zijn geen smaakranglijst",
+     "p": "Letters zoals OP (Orange Pekoe), BOP en FBOP op een verpakking zijn graderingsmerken voor de grootte en vorm van het gedroogde blad, geen sinaasappelsmaak of kwaliteitsranglijst. OP met heel blad trekt langzaam, terwijl gebroken BOP of fannings meer oppervlak hebben en snel en sterk trekken. Sri Lankaanse zwarte thee wordt vooral volgens de traditionele orthodoxe methode gemaakt, maar er wordt ook CTC-thee geproduceerd. In plaats van de smaak alleen uit de naam Ceylon te raden, is het nauwkeuriger om district, hoogte, gradering en bereidingswijze samen te lezen."
+    },
+    {
+     "h": "Kiezen en zetten",
+     "p": "Voor een heldere, geurige kop kijk je eerst naar hooggelegen theeën zoals Nuwara Eliya of Dimbula; voor een sterke smaak en melkthee naar laaggelegen theeën zoals Ruhuna of Sabaragamuwa. Giet als uitgangspunt kokend water op en laat ongeveer 3–5 minuten trekken, afhankelijk van de bladgrootte, en verkort de tijd voor gebroken blad. Proef een hooggelegen thee eerst puur om het aroma te beoordelen en vergelijk of een laaggelegen thee zijn smaak behoudt als je melk toevoegt; het contrast laat zien hoeveel verschillende theeën er achter de ene naam Ceylon schuilgaan."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Nazwa pochodzenia, a nie odmiana",
+     "p": "W czarnej herbacie cejlońskiej Cejlon to dawna nazwa Sri Lanki. Nie oznacza odmiany krzewu herbacianego ani metody aromatyzowania, lecz pochodzenie — herbatę uprawianą i wytwarzaną na Sri Lance. Nawet w obrębie herbaty cejlońskiej aromat i smak bardzo różnią się w zależności od regionu i sposobu produkcji, więc łączenie jej w jedną odmianę zacierałoby informacje. Dlatego w encyklopedii Teakipedia nie ma osobnego hasła o nazwie czarna herbata cejlońska. Zamiast tego szukaj jej pod prawdziwymi nazwami regionów, takimi jak Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa i Ruhuna."
+    },
+    {
+     "h": "Dlaczego nadal nazywa się cejlońską",
+     "p": "Sri Lanka zaczęła używać obecnej nazwy kraju w 1972 roku, ale branża herbaciana zachowała nazwę Cejlon, znaną już na całym świecie. Lion Logo, administrowane przez Sri Lanka Tea Board, oznacza w 100% czystą herbatę cejlońską pakowaną na Sri Lance. Mieszanki zawierającej liście z innego kraju nie można nazywać herbatą cejlońską, choć herbaty z różnych regionów Sri Lanki można ze sobą mieszać. Sprawdzenie na opakowaniu zarówno Lion Logo, jak i nazwy regionu pozwala dokładniej odczytać pochodzenie."
+    },
+    {
+     "h": "Siedem regionów i wysokość dzielą smak",
+     "p": "Sri Lanka Tea Board wyróżnia siedem regionów: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa i Ruhuna. Ogólnie herbaty wysokogórskie, rosnące powyżej około 1200 m, dają jasny napar i delikatny aromat, herbaty ze średnich wysokości, około 600–1200 m, mają miedziany napar i zrównoważoną pełnię, a herbaty nizinne, poniżej około 600 m, są zwykle ciemniejsze, mocniejsze i pełniejsze. Granice regionów i przedziały wysokości nie dzielą się jednak w praktyce tak wyraźnie, a plantacja i pora roku powodują różnice nawet w obrębie jednego regionu."
+    },
+    {
+     "h": "Litery klasy nie są rankingiem smaku",
+     "p": "Litery takie jak OP (Orange Pekoe), BOP i FBOP na opakowaniu są oznaczeniami klasy dotyczącymi wielkości i kształtu suszonego liścia, a nie smaku pomarańczowego ani rankingu jakości. OP z całych liści parzy się powoli, natomiast łamane BOP lub fannings mają większą powierzchnię i parzą się szybko oraz mocno. Lankijska czarna herbata powstaje głównie tradycyjną metodą ortodoksyjną, ale produkuje się też herbatę CTC. Zamiast zgadywać smak wyłącznie na podstawie nazwy Cejlon, dokładniej jest odczytywać razem region, wysokość, klasę i metodę produkcji."
+    },
+    {
+     "h": "Wybór i parzenie",
+     "p": "Jeśli chcesz czystej, pachnącej filiżanki, najpierw zwróć uwagę na herbaty wysokogórskie, takie jak Nuwara Eliya lub Dimbula; jeśli zależy ci na mocnym smaku i herbacie z mlekiem, wybierz herbaty nizinne, takie jak Ruhuna lub Sabaragamuwa. Na początek zalej wrzątkiem i parz około 3–5 minut w zależności od wielkości liści, skracając czas dla liści łamanych. Herbatę wysokogórską spróbuj najpierw bez dodatków, aby ocenić jej aromat, i porównaj, czy herbata nizinna zachowuje smak po dodaniu mleka; ten kontrast pokazuje, jak wiele różnych herbat kryje się pod jedną nazwą Cejlon."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Ett ursprungsnamn, inte en kultivar",
+     "p": "I ceylonte, alltså svart te från Ceylon, är Ceylon det tidigare namnet på Sri Lanka. Det betecknar varken en tekultivar eller en smaksättningsmetod, utan ursprunget — te som odlas och tillverkas i Sri Lanka. Även inom ceylonte skiljer sig doft och smak mycket beroende på distrikt och tillverkning, så att gruppera det som en enda sort skulle göra informationen otydlig. Därför har Teakipedia-encyklopedin ingen egen artikel som heter svart ceylonte. Leta i stället efter verkliga distriktsnamn som Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa och Ruhuna."
+    },
+    {
+     "h": "Varför det fortfarande kallas Ceylon",
+     "p": "Sri Lanka började använda sitt nuvarande landsnamn 1972, men tebranschen behöll namnet Ceylon, som redan var känt över hela världen. Lion Logo, som administreras av Sri Lanka Tea Board, markerar 100 % rent ceylonte som förpackats i Sri Lanka. En blandning som innehåller blad från ett annat land får inte kallas ceylonte, även om teer från olika distrikt inom Sri Lanka får blandas. Genom att kontrollera både Lion Logo och distriktsnamnet på förpackningen kan du läsa av ursprunget mer exakt."
+    },
+    {
+     "h": "Sju distrikt och höjden delar smaken",
+     "p": "Sri Lanka Tea Board skiljer på sju distrikt: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa och Ruhuna. I allmänhet ger höglandsodlade teer över cirka 1 200 m en ljus brygd och en delikat doft, teer från medelhög höjd på cirka 600–1 200 m visar en kopparfärgad brygd och en balanserad fyllighet, och låglandsodlade teer under cirka 600 m tenderar att vara mörkare, starkare och fylligare. Distriktsgränser och höjdband delar sig dock inte så prydligt i praktiken, och plantage och säsong skapar skillnader även inom ett och samma distrikt."
+    },
+    {
+     "h": "Gradbokstäver är ingen smakrankning",
+     "p": "Bokstäver som OP (Orange Pekoe), BOP och FBOP på en förpackning är gradmärken för det torkade bladets storlek och form, inte apelsinsmak eller en kvalitetsrankning. OP med hela blad drar långsamt, medan brutet BOP eller fannings har större yta och drar snabbt och starkt. Sri lankesiskt svart te tillverkas främst med traditionell ortodox metod, men även CTC-te produceras. I stället för att gissa smaken enbart utifrån namnet Ceylon är det mer exakt att läsa distrikt, höjd, grad och tillverkningsmetod tillsammans."
+    },
+    {
+     "h": "Att välja och brygga",
+     "p": "För en klar, doftande kopp, titta först på höglandsteer som Nuwara Eliya eller Dimbula; för stark smak och mjölkte, titta på låglandsteer som Ruhuna eller Sabaragamuwa. Häll som utgångspunkt på kokande vatten och låt dra i cirka 3–5 minuter beroende på bladstorlek, och förkorta tiden för brutet blad. Smaka först på ett höglandste rent för att bedöma doften, och jämför om ett låglandste behåller smaken när mjölk tillsätts; kontrasten visar hur många olika teer som ryms inom det enda namnet Ceylon."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Alkuperänimi, ei lajike",
+     "p": "Ceylon-mustassa teessä Ceylon on Sri Lankan entinen nimi. Se ei tarkoita teepensaan lajiketta eikä maustamistapaa, vaan alkuperää — Sri Lankassa kasvatettua ja valmistettua teetä. Myös ceylonteen sisällä tuoksu ja maku vaihtelevat suuresti alueen ja valmistuksen mukaan, joten sen ryhmittely yhdeksi lajikkeeksi hämärtäisi tietoa. Siksi Teakipedia-tietosanakirjassa ei ole erillistä artikkelia nimeltä ceylon-musta tee. Etsi sitä sen sijaan todellisilla aluenimillä, kuten Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa ja Ruhuna."
+    },
+    {
+     "h": "Miksi sitä kutsutaan yhä Ceyloniksi",
+     "p": "Sri Lanka alkoi käyttää nykyistä maan nimeään vuonna 1972, mutta teeala säilytti nimen Ceylon, joka tunnettiin jo kaikkialla maailmassa. Sri Lanka Tea Boardin hallinnoima Lion Logo merkitsee 100-prosenttisesti puhdasta ceylonteetä, joka on pakattu Sri Lankassa. Toisen maan lehtiä sisältävää sekoitusta ei saa kutsua ceylonteeksi, vaikka Sri Lankan eri alueiden teitä saa sekoittaa keskenään. Tarkistamalla pakkauksesta sekä Lion Logon että aluenimen voit lukea alkuperän tarkemmin."
+    },
+    {
+     "h": "Seitsemän aluetta ja korkeus jakavat maun",
+     "p": "Sri Lanka Tea Board erottaa seitsemän aluetta: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa ja Ruhuna. Yleisesti noin 1 200 metrin yläpuolella kasvavat ylänköteet antavat kirkkaan haudutteen ja hienostuneen tuoksun, noin 600–1 200 metrin keskikorkeuden teet ovat kuparinvärisiä ja tasapainoisen täyteläisiä, ja alle noin 600 metrin alankoteet ovat yleensä tummempia, voimakkaampia ja täyteläisempiä. Aluerajat ja korkeusvyöhykkeet eivät kuitenkaan jakaudu käytännössä niin siististi, ja viljelmä ja vuodenaika aiheuttavat eroja myös yhden alueen sisällä."
+    },
+    {
+     "h": "Laatukirjaimet eivät ole makujärjestys",
+     "p": "Pakkauksen kirjaimet, kuten OP (Orange Pekoe), BOP ja FBOP, ovat kuivatun lehden kokoa ja muotoa koskevia laatumerkintöjä, eivät appelsiinin makua tai laaturankingia. Kokonaislehtinen OP hautuu hitaasti, kun taas rikottu BOP tai fannings tarjoaa enemmän pinta-alaa ja hautuu nopeasti ja voimakkaasti. Sri lankalainen musta tee valmistetaan pääasiassa perinteisellä ortodoksisella menetelmällä, mutta myös CTC-teetä tuotetaan. Sen sijaan, että maun arvaisi pelkän Ceylon-nimen perusteella, on tarkempaa lukea yhdessä alue, korkeus, laatu ja valmistusmenetelmä."
+    },
+    {
+     "h": "Valitseminen ja hauduttaminen",
+     "p": "Kirkkaaseen, tuoksuvaan kupilliseen katso ensin ylänköteitä, kuten Nuwara Eliyaa tai Dimbulaa; voimakkaaseen makuun ja maitoteehen katso alankoteitä, kuten Ruhunaa tai Sabaragamuwaa. Kaada lähtökohdaksi kiehuvaa vettä ja hauduta lehden koosta riippuen noin 3–5 minuuttia, lyhentäen aikaa rikotulle lehdelle. Maista ylänköteetä ensin sellaisenaan tuoksun arvioimiseksi ja vertaa, säilyttääkö alankotee makunsa maidon lisäämisen jälkeen; vastakohta osoittaa, kuinka monta erilaista teetä yhden Ceylon-nimen sisällä on."
+    }
+   ],
+   "km": [
+    {
+     "h": "ឈ្មោះប្រភពដើម មិនមែនពូជទេ",
+     "p": "នៅក្នុងតែខ្មៅ Ceylon ពាក្យ Ceylon គឺជាឈ្មោះចាស់របស់ស្រីលង្កា។ វាមិនសំដៅលើពូជដើមតែ ឬវិធីបន្ថែមក្លិនទេ វាបញ្ជាក់ពីប្រភពដើម — តែដែលដាំ និងផលិតនៅស្រីលង្កា។ សូម្បីតែនៅក្នុងតែ Ceylon ក្លិន និងរសជាតិក៏ខុសគ្នាខ្លាំងតាមតំបន់ និងការផលិត ដូច្នេះការដាក់ជាក្រុមជាពូជតែមួយនឹងធ្វើឱ្យព័ត៌មានស្រពិចស្រពិល។ នោះហើយជាមូលហេតុដែលសព្វវចនាធិប្បាយ Teakipedia គ្មានធាតុតែមួយឈ្មោះតែខ្មៅ Ceylon ទេ។ ផ្ទុយទៅវិញ សូមរកតាមឈ្មោះតំបន់ពិតប្រាកដដូចជា Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa និង Ruhuna។"
+    },
+    {
+     "h": "ហេតុអ្វីនៅតែហៅថា Ceylon",
+     "p": "ស្រីលង្កាចាប់ផ្តើមប្រើឈ្មោះប្រទេសបច្ចុប្បន្នរបស់ខ្លួនក្នុងឆ្នាំ 1972 ប៉ុន្តែឧស្សាហកម្មតែបានរក្សាឈ្មោះ Ceylon ដែលត្រូវបានគេស្គាល់នៅទូទាំងពិភពលោករួចហើយ។ រូបសញ្ញាតោ (Lion Logo) ដែលគ្រប់គ្រងដោយក្រុមប្រឹក្សាតែស្រីលង្កា (Sri Lanka Tea Board) សម្គាល់តែ Ceylon សុទ្ធ 100% ដែលវេចខ្ចប់នៅស្រីលង្កា។ ល្បាយដែលមានស្លឹកពីប្រទេសផ្សេងមិនអាចហៅថាតែ Ceylon បានទេ ទោះបីជាតែពីតំបន់ផ្សេងៗគ្នាក្នុងស្រីលង្កាអាចលាយបញ្ចូលគ្នាបានក៏ដោយ។ ការពិនិត្យទាំងរូបសញ្ញាតោ និងឈ្មោះតំបន់នៅលើកញ្ចប់អនុញ្ញាតឱ្យអ្នកអានប្រភពដើមបានត្រឹមត្រូវជាងមុន។"
+    },
+    {
+     "h": "តំបន់ប្រាំពីរ និងកម្ពស់បែងចែករសជាតិ",
+     "p": "ក្រុមប្រឹក្សាតែស្រីលង្កាបែងចែកតំបន់ប្រាំពីរ៖ Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa និង Ruhuna។ ជាទូទៅ តែតំបន់ខ្ពស់លើសពីប្រហែល 1,200 m ផ្តល់ទឹកតែភ្លឺ និងក្លិនឆ្ងាញ់ តែតំបន់កណ្តាលប្រហែល 600–1,200 m បង្ហាញទឹកតែពណ៌ទង់ដែង និងរូបរាងមានតុល្យភាព ហើយតែតំបន់ទាបក្រោមប្រហែល 600 m មានទំនោរងងឹតជាង ខ្លាំងជាង និងពេញលេញជាង។ ទោះជាយ៉ាងណា ព្រំដែនតំបន់ និងចន្លោះកម្ពស់មិនបែងចែកយ៉ាងស្អាតបែបនេះក្នុងការអនុវត្តទេ ហើយចម្ការ និងរដូវកាលបង្កើតភាពខុសគ្នាសូម្បីតែនៅក្នុងតំបន់មួយក៏ដោយ។"
+    },
+    {
+     "h": "អក្សរថ្នាក់មិនមែនជាចំណាត់ថ្នាក់រសជាតិទេ",
+     "p": "អក្សរដូចជា OP (Orange Pekoe), BOP និង FBOP នៅលើកញ្ចប់គឺជាសញ្ញាថ្នាក់សម្រាប់ទំហំ និងរូបរាងរបស់ស្លឹកស្ងួត មិនមែនជារសជាតិក្រូច ឬចំណាត់ថ្នាក់គុណភាពទេ។ OP ស្លឹកពេញជ្រាបយឺត ខណៈ BOP ស្លឹកបែក ឬ fannings មានផ្ទៃធំជាង ហើយជ្រាបលឿន និងខ្លាំង។ តែខ្មៅស្រីលង្កាផ្តោតលើការផលិតបែប orthodox ប្រពៃណី ប៉ុន្តែតែ CTC ក៏ត្រូវបានផលិតផងដែរ។ ជំនួសឱ្យការទាយរសជាតិពីឈ្មោះ Ceylon តែមួយ ការអានតំបន់ កម្ពស់ ថ្នាក់ និងការផលិតរួមគ្នាគឺត្រឹមត្រូវជាង។"
+    },
+    {
+     "h": "ការជ្រើសរើស និងការឆុង",
+     "p": "សម្រាប់ពែងតែថ្លា និងក្រអូប សូមមើលតែតំបន់ខ្ពស់ដូចជា Nuwara Eliya ឬ Dimbula ជាមុន សម្រាប់រសជាតិខ្លាំង និងតែទឹកដោះគោ សូមមើលតែតំបន់ទាបដូចជា Ruhuna ឬ Sabaragamuwa។ ជាចំណុចចាប់ផ្តើម សូមចាក់ទឹកពុះ ហើយត្រាំប្រហែល 3–5 នាទីអាស្រ័យលើទំហំស្លឹក ដោយកាត់បន្ថយពេលវេលាសម្រាប់ស្លឹកបែក។ ភ្លក់តែតំបន់ខ្ពស់ដោយមិនលាយជាមុនដើម្បីពិនិត្យក្លិនរបស់វា ហើយប្រៀបធៀបថាតើតែតំបន់ទាបរក្សារសជាតិរបស់វានៅពេលបន្ថែមទឹកដោះគោឬអត់ ភាពខុសគ្នានោះបង្ហាញថាតែខុសគ្នាប៉ុន្មានស្ថិតនៅក្នុងឈ្មោះ Ceylon តែមួយ។"
+    }
+   ],
+   "mn": [
+    {
+     "h": "Сорт биш, гарал үүслийн нэр",
+     "p": "Ceylon хар цайнд Ceylon гэдэг нь Шри Ланкийн хуучин нэр юм. Энэ нь цайны ургамлын сорт эсвэл үнэр оруулах аргыг нэрлэдэггүй, харин гарал үүслийг заадаг — Шри Ланкад тариалж, үйлдвэрлэсэн цай гэсэн үг. Ceylon цайны дотор ч бүс нутаг, үйлдвэрлэлээс хамааран үнэр, амт нь ихээхэн ялгаатай тул нэг сорт мэт бүлэглэх нь мэдээллийг бүдгэрүүлнэ. Тийм учраас Teakipedia нэвтэрхий тольд Ceylon хар цай гэсэн нэг зүйл байхгүй. Үүний оронд Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa, Ruhuna зэрэг бодит бүс нутгийн нэрээр хайгаарай."
+    },
+    {
+     "h": "Яагаад одоо ч Ceylon гэж нэрлэдэг вэ",
+     "p": "Шри Ланка 1972 онд одоогийн улсын нэрээ хэрэглэж эхэлсэн боловч цайны салбар дэлхий даяар аль хэдийн танигдсан Ceylon нэрийг хэвээр хадгалсан. Sri Lanka Tea Board-ын удирддаг Lion Logo нь Шри Ланкад савласан 100% цэвэр Ceylon цайг тэмдэглэдэг. Өөр улсын навч агуулсан хольцыг Ceylon цай гэж нэрлэж болохгүй ч Шри Ланка доторх өөр өөр бүс нутгийн цайг хольж болно. Савлагаан дээрх Lion Logo болон бүс нутгийн нэрийг хоёуланг нь шалгах нь гарал үүслийг илүү нарийвчлалтай унших боломжийг олгоно."
+    },
+    {
+     "h": "Долоон бүс нутаг, өндөрлөг амтыг хуваадаг",
+     "p": "Sri Lanka Tea Board долоон бүс нутгийг ялгадаг: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa, Ruhuna. Ерөнхийдөө ойролцоогоор 1,200 м-ээс дээш өндөрлөг газрын цай нь тод өнгөтэй шингэн, нарийн үнэр өгдөг, ойролцоогоор 600–1,200 м дунд өндөрлөгийн цай нь зэс өнгөтэй шингэн, тэнцвэртэй биетэй байдаг бол ойролцоогоор 600 м-ээс доош нам дор газрын цай нь илүү бараан, хүчтэй, дүүрэн байх хандлагатай. Гэсэн хэдий ч бүс нутгийн хил, өндөрлөгийн зурвас практикт тийм цэвэрхэн хуваагддаггүй бөгөөд эдлэн газар, улирал нь нэг бүс нутгийн дотор ч ялгаа үүсгэдэг."
+    },
+    {
+     "h": "Зэргийн үсэг нь амтны эрэмбэ биш",
+     "p": "Савлагаан дээрх OP (Orange Pekoe), BOP, FBOP зэрэг үсэг нь жүржийн амт эсвэл чанарын эрэмбэ биш, хатаасан навчны хэмжээ, хэлбэрийг илэрхийлэх зэргийн тэмдэг юм. Бүтэн навчтай OP удаан хандалдаг бол бутарсан BOP эсвэл fannings нь гадаргуу ихтэй тул хурдан, хүчтэй хандалдаг. Шри Ланкийн хар цай нь уламжлалт orthodox үйлдвэрлэлийг төв болгодог ч CTC цай ч хийдэг. Зөвхөн Ceylon нэрнээс амтыг таамаглахын оронд бүс нутаг, өндөрлөг, зэрэг, үйлдвэрлэлийг хамтад нь унших нь илүү нарийвчлалтай."
+    },
+    {
+     "h": "Сонгох ба хандах",
+     "p": "Цэвэр, анхилуун аяга цайны тулд эхлээд Nuwara Eliya эсвэл Dimbula зэрэг өндөрлөг газрын цайг, хүчтэй амт, сүүтэй цайны тулд Ruhuna эсвэл Sabaragamuwa зэрэг нам дор газрын цайг харна уу. Эхлэх цэг болгон буцалсан ус асгаж, навчны хэмжээнээс хамааран ойролцоогоор 3–5 минут хандалж, бутарсан навчны хугацааг богиносгоорой. Өндөрлөг газрын цайг үнэрийг нь шалгахын тулд эхлээд шууд амсаж, нам дор газрын цай сүү нэмэхэд амтаа хадгалж байгаа эсэхийг харьцуулаарай; энэ ялгаа нь Ceylon гэсэн нэг нэрний дотор хичнээн өөр цай байгааг харуулдаг."
+    }
+   ],
+   "my": [
+    {
+     "h": "မျိုးစိတ်မဟုတ်ဘဲ မူလဒေသအမည်ဖြစ်သည်",
+     "p": "Ceylon လက်ဖက်ခြောက်တွင် Ceylon သည် သီရိလင်္ကာ၏ ယခင်အမည်ဖြစ်သည်။ ၎င်းသည် လက်ဖက်ပင်မျိုးစိတ် သို့မဟုတ် အနံ့သွင်းနည်းကို မဆိုလိုဘဲ သီရိလင်္ကာတွင် စိုက်ပျိုးထုတ်လုပ်သော လက်ဖက်ဖြစ်ကြောင်း မူလဒေသကို ဖော်ပြသည်။ Ceylon လက်ဖက်အတွင်း၌ပင် ဒေသနှင့် ထုတ်လုပ်ပုံအလိုက် အနံ့နှင့် အရသာ များစွာကွဲပြားသောကြောင့် မျိုးစိတ်တစ်ခုတည်းအဖြစ် စုစည်းလိုက်လျှင် အချက်အလက်များ မရှင်းမလင်းဖြစ်သွားမည်။ ထို့ကြောင့် Teakipedia စွယ်စုံကျမ်းတွင် Ceylon လက်ဖက်ခြောက်ဟူသော တစ်ခုတည်းသော အကြောင်းအရာခေါင်းစဉ် မရှိပါ။ အစား Nuwara Eliya၊ Dimbula၊ Uva၊ Kandy၊ Sabaragamuwa နှင့် Ruhuna ကဲ့သို့သော အမှန်တကယ်ဒေသအမည်များဖြင့် ရှာဖွေပါ။"
+    },
+    {
+     "h": "အဘယ်ကြောင့် Ceylon ဟု ဆက်လက်ခေါ်သနည်း",
+     "p": "သီရိလင်္ကာသည် 1972 ခုနှစ်တွင် လက်ရှိနိုင်ငံအမည်ကို စတင်အသုံးပြုခဲ့သော်လည်း လက်ဖက်လုပ်ငန်းသည် ကမ္ဘာတစ်ဝှမ်းတွင် လူသိများပြီးဖြစ်သော Ceylon အမည်ကို ဆက်လက်ထိန်းသိမ်းခဲ့သည်။ Sri Lanka Tea Board က စီမံခန့်ခွဲသော Lion Logo သည် သီရိလင်္ကာတွင် ထုပ်ပိုးထားသော 100% သန့်စင်သည့် Ceylon လက်ဖက်ဖြစ်ကြောင်း အမှတ်အသားဖြစ်သည်။ အခြားနိုင်ငံမှ အရွက်ပါဝင်သော အရောအနှောကို Ceylon လက်ဖက်ဟု မခေါ်နိုင်သော်လည်း သီရိလင်္ကာအတွင်းရှိ မတူညီသောဒေသများမှ လက်ဖက်များကို ရောစပ်နိုင်သည်။ ထုပ်ပိုးမှုပေါ်ရှိ Lion Logo နှင့် ဒေသအမည်နှစ်ခုလုံးကို စစ်ဆေးခြင်းဖြင့် မူလဒေသကို ပိုမိုတိကျစွာ ဖတ်နိုင်သည်။"
+    },
+    {
+     "h": "ဒေသခုနစ်ခုနှင့် အမြင့်က အရသာကို ခွဲခြားသည်",
+     "p": "Sri Lanka Tea Board သည် Nuwara Eliya၊ Uda Pussellawa၊ Uva၊ Dimbula၊ Kandy၊ Sabaragamuwa နှင့် Ruhuna ဟူ၍ ဒေသခုနစ်ခုကို ခွဲခြားထားသည်။ ယေဘုယျအားဖြင့် 1,200 m ခန့်အထက် မြင့်မားသောဒေသလက်ဖက်များသည် ကြည်လင်တောက်ပသော လက်ဖက်ရည်အရောင်နှင့် သိမ်မွေ့သောအနံ့ကို ပေးစွမ်းပြီး 600–1,200 m ခန့် အလယ်အလတ်ဒေသလက်ဖက်များသည် ကြေးနီရောင်အရည်နှင့် မျှတသောကိုယ်ထည်ကို ပြသကာ 600 m ခန့်အောက် နိမ့်သောဒေသလက်ဖက်များသည် ပိုမိုရင့်မာ၊ ပိုမိုပြင်းထန်ပြီး ပိုမိုပြည့်ဝလေ့ရှိသည်။ သို့သော် လက်တွေ့တွင် ဒေသနယ်နိမိတ်များနှင့် အမြင့်အပိုင်းအခြားများသည် ထိုမျှသပ်ရပ်စွာ မကွဲပြားဘဲ ခြံနှင့် ရာသီဥတုတို့က ဒေသတစ်ခုအတွင်း၌ပင် ကွဲပြားမှုများကို ဖန်တီးသည်။"
+    },
+    {
+     "h": "အဆင့်သတ်မှတ်အက္ခရာများသည် အရသာအဆင့်သတ်မှတ်ချက်မဟုတ်ပါ",
+     "p": "ထုပ်ပိုးမှုပေါ်ရှိ OP (Orange Pekoe)၊ BOP နှင့် FBOP ကဲ့သို့သော အက္ခရာများသည် လိမ္မော်အနံ့အရသာ သို့မဟုတ် အရည်အသွေးအဆင့်သတ်မှတ်ချက်မဟုတ်ဘဲ အခြောက်ခံထားသောအရွက်၏ အရွယ်အစားနှင့် ပုံသဏ္ဌာန်အတွက် အဆင့်အမှတ်အသားများဖြစ်သည်။ အရွက်အပြည့်ပါသော OP သည် ဖြည်းညှင်းစွာ စိမ့်ဝင်ပြီး ကျိုးပဲ့နေသော BOP သို့မဟုတ် fannings များသည် မျက်နှာပြင်ဧရိယာ ပိုများသောကြောင့် မြန်ဆန်ပြင်းထန်စွာ စိမ့်ဝင်သည်။ သီရိလင်္ကာလက်ဖက်ခြောက်သည် ရိုးရာ orthodox ထုတ်လုပ်နည်းကို အဓိကထားသော်လည်း CTC လက်ဖက်ကိုလည်း ထုတ်လုပ်သည်။ Ceylon အမည်တစ်ခုတည်းမှ အရသာကို ခန့်မှန်းမည့်အစား ဒေသ၊ အမြင့်၊ အဆင့်နှင့် ထုတ်လုပ်နည်းတို့ကို အတူတကွဖတ်ခြင်းက ပိုမိုတိကျသည်။"
+    },
+    {
+     "h": "ရွေးချယ်ခြင်းနှင့် ဖျော်ခြင်း",
+     "p": "ကြည်လင်မွှေးပျံ့သော ခွက်တစ်ခွက်အတွက် Nuwara Eliya သို့မဟုတ် Dimbula ကဲ့သို့သော မြင့်မားသောဒေသလက်ဖက်များကို ဦးစွာကြည့်ပါ။ ပြင်းထန်သောအရသာနှင့် နို့လက်ဖက်ရည်အတွက် Ruhuna သို့မဟုတ် Sabaragamuwa ကဲ့သို့သော နိမ့်သောဒေသလက်ဖက်များကို ကြည့်ပါ။ အစပြုချက်အဖြစ် ရေနွေးဆူဆူလောင်းပြီး အရွက်အရွယ်အစားပေါ်မူတည်၍ 3–5 မိနစ်ခန့် စိမ်ထားပါ၊ ကျိုးပဲ့နေသောအရွက်အတွက် အချိန်လျှော့ပါ။ မြင့်မားသောဒေသလက်ဖက်ကို အနံ့စစ်ဆေးရန် ဦးစွာ အရောမပါဘဲ မြည်းစမ်းပြီး နိမ့်သောဒေသလက်ဖက်သည် နို့ထည့်လိုက်သောအခါ အရသာတည်မြဲခြင်း ရှိ၊ မရှိ နှိုင်းယှဉ်ကြည့်ပါ။ ထိုကွဲပြားမှုက Ceylon ဟူသော အမည်တစ်ခုတည်းအတွင်း မည်မျှမတူညီသော လက်ဖက်များရှိနေသည်ကို ပြသသည်။"
+    }
+   ],
+   "he": [
+    {
+     "h": "שם מוצא, לא זן",
+     "p": "בתה ציילון שחור, ציילון הוא שמה הקודם של סרי לנקה. הוא אינו מציין זן של צמח התה או שיטת תיבול; הוא מציין את המוצא — תה שגודל ויוצר בסרי לנקה. גם בתוך תה ציילון, הניחוח והטעם שונים מאוד לפי אזור וייצור, כך שקיבוצו כזן אחד יטשטש את המידע. לכן באנציקלופדיית טיקיפדיה אין ערך יחיד בשם תה ציילון שחור. במקום זאת, חפשו אותו בשמות אזורים אמיתיים כמו נווארה אליה, דימבולה, אובה, קנדי, סברגמובה ורוהונה."
+    },
+    {
+     "h": "למה עדיין קוראים לו ציילון",
+     "p": "סרי לנקה החלה להשתמש בשם המדינה הנוכחי בשנת 1972, אבל תעשיית התה שמרה על השם ציילון, שכבר היה מוכר ברחבי העולם. לוגו האריה שבניהול מועצת התה של סרי לנקה (Sri Lanka Tea Board) מסמן תה ציילון טהור ב-100% שנארז בסרי לנקה. תערובת המכילה עלים ממדינה אחרת לא יכולה להיקרא תה ציילון, אף שאפשר לערבב תה מאזורים שונים בתוך סרי לנקה. בדיקת לוגו האריה ושם האזור יחד על האריזה מאפשרת לקרוא את המוצא במדויק יותר."
+    },
+    {
+     "h": "שבעה אזורים וגובה מחלקים את הטעם",
+     "p": "מועצת התה של סרי לנקה מבחינה בשבעה אזורים: נווארה אליה, אודה פוסלווה, אובה, דימבולה, קנדי, סברגמובה ורוהונה. בדרך כלל, תה מגובה רב מעל כ-1,200 מטר נותן חליטה בהירה וניחוח עדין, תה מגובה בינוני של כ-600–1,200 מטר מציג חליטה בצבע נחושת וגוף מאוזן, ותה מאזורים נמוכים מתחת לכ-600 מטר נוטה להיות כהה, חזק ומלא יותר. אולם גבולות האזורים ורצועות הגובה אינם מתחלקים בחדות כזו בפועל, ואחוזה ועונה יוצרות הבדלים גם בתוך אזור אחד."
+    },
+    {
+     "h": "אותיות הדרגה אינן דירוג טעם",
+     "p": "אותיות כמו OP (Orange Pekoe), BOP ו-FBOP על האריזה הן סימני דרגה לגודל ולצורה של העלה המיובש, לא לטעם תפוז או לדירוג איכות. OP מעלה שלם נחליט לאט, בעוד BOP שבור או פירורי עלים (fannings) בעלי שטח פנים גדול יותר נחליטים במהירות ובעוצמה. התה השחור מסרי לנקה מתרכז בייצור אורתודוקסי מסורתי, אבל מיוצר גם תה CTC. במקום לנחש את הטעם מהשם ציילון בלבד, מדויק יותר לקרוא יחד את האזור, הגובה, הדרגה ושיטת הייצור."
+    },
+    {
+     "h": "בחירה וחליטה",
+     "p": "לכוס צלולה וריחנית, חפשו תחילה תה מגובה רב כמו נווארה אליה או דימבולה; לטעם חזק ולתה עם חלב, חפשו תה מאזורים נמוכים כמו רוהונה או סברגמובה. כנקודת התחלה, מזגו מים רותחים וחלטו כ-3–5 דקות בהתאם לגודל העלה, וקצרו את הזמן לעלים שבורים. טעמו תחילה תה מגובה רב נקי כדי לבדוק את ניחוחו, והשוו אם תה מאזור נמוך שומר על טעמו עם תוספת חלב; הניגוד מראה כמה תה שונה מסתתר בתוך השם האחד ציילון."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Pangalan ng pinagmulan, hindi barayti",
+     "p": "Sa Ceylon black tea, ang Ceylon ay dating pangalan ng Sri Lanka. Hindi nito tinutukoy ang barayti ng halamang tsaa o paraan ng paglalagay ng aroma; sinasabi nito ang pinagmulan — tsaang itinanim at ginawa sa Sri Lanka. Kahit sa loob ng Ceylon tea, malaki ang pagkakaiba ng aroma at lasa ayon sa distrito at paggawa, kaya ang pagpapangkat nito bilang iisang barayti ay magpapalabo sa impormasyon. Iyon ang dahilan kung bakit walang iisang entry na tinatawag na Ceylon black tea ang ensiklopedyang Teakipedia. Sa halip, hanapin ito sa tunay na pangalan ng distrito tulad ng Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa at Ruhuna."
+    },
+    {
+     "h": "Bakit Ceylon pa rin ang tawag dito",
+     "p": "Sinimulang gamitin ng Sri Lanka ang kasalukuyang pangalan ng bansa nito noong 1972, ngunit pinanatili ng industriya ng tsaa ang pangalang Ceylon, na kilala na sa buong mundo. Ang Lion Logo na pinangangasiwaan ng Sri Lanka Tea Board ay tanda ng 100% purong Ceylon tea na inimpake sa Sri Lanka. Ang blend na may dahon mula sa ibang bansa ay hindi maaaring tawaging Ceylon tea, bagaman maaaring paghaluin ang mga tsaa mula sa iba't ibang distrito sa loob ng Sri Lanka. Ang pagsuri sa Lion Logo at pangalan ng distrito sa pakete ay nagbibigay-daan upang mabasa mo nang mas tumpak ang pinagmulan."
+    },
+    {
+     "h": "Pitong distrito at taas ang naghahati sa lasa",
+     "p": "Kinikilala ng Sri Lanka Tea Board ang pitong distrito: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa at Ruhuna. Sa pangkalahatan, ang mga tsaang high-grown na higit sa humigit-kumulang 1,200 m ay nagbibigay ng maliwanag na likido at maselang aroma, ang mga mid-grown na humigit-kumulang 600–1,200 m ay nagpapakita ng kulay-tansong likido at balanseng katawan, at ang mga low-grown na mas mababa sa humigit-kumulang 600 m ay karaniwang mas madilim, mas matapang at mas buo. Gayunman, hindi ganoon kalinis ang paghahati ng mga hangganan ng distrito at saklaw ng taas sa aktuwal, at ang estate at panahon ay lumilikha ng pagkakaiba kahit sa loob ng isang distrito."
+    },
+    {
+     "h": "Ang mga letra ng grado ay hindi ranggo ng lasa",
+     "p": "Ang mga letrang tulad ng OP (Orange Pekoe), BOP at FBOP sa pakete ay mga marka ng grado para sa laki at hugis ng tuyong dahon, hindi lasang orange o ranggo ng kalidad. Ang buong-dahong OP ay mabagal na sumasalin, samantalang ang sirang BOP o fannings ay may mas malawak na surface area at mabilis at matapang na sumasalin. Nakasentro ang black tea ng Sri Lanka sa tradisyonal na orthodox na paggawa, ngunit gumagawa rin ng CTC tea. Sa halip na hulaan ang lasa mula sa pangalang Ceylon lamang, mas tumpak na basahin nang magkakasama ang distrito, taas, grado at paggawa."
+    },
+    {
+     "h": "Pagpili at pagtitimpla",
+     "p": "Para sa malinaw at mabangong tasa, tingnan muna ang mga high-grown na tsaa tulad ng Nuwara Eliya o Dimbula; para sa matapang na lasa at milk tea, tingnan ang mga low-grown na tsaa tulad ng Ruhuna o Sabaragamuwa. Bilang panimula, buhusan ng kumukulong tubig at ibabad nang humigit-kumulang 3–5 minuto depende sa laki ng dahon, na paiikliin ang oras para sa sirang dahon. Tikman muna nang walang halo ang high-grown na tsaa upang suriin ang aroma nito, at ihambing kung nananatili ang lasa ng low-grown na tsaa kapag nilagyan ng gatas; ipinapakita ng pagkakaibang iyon kung gaano karaming magkakaibang tsaa ang nasa loob ng iisang pangalang Ceylon."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Jina la asili, si aina ya mmea",
+     "p": "Katika chai nyeusi ya Ceylon, Ceylon ni jina la zamani la Sri Lanka. Halitajwi aina ya mmea wa chai wala mbinu ya kuongeza ladha; linataja asili — chai iliyolimwa na kutengenezwa Sri Lanka. Hata ndani ya chai ya Ceylon, harufu na ladha hutofautiana sana kulingana na eneo na utengenezaji, hivyo kuziweka kama aina moja kungeficha taarifa. Ndiyo maana ensaiklopidia ya Teakipedia haina kipengele kimoja kiitwacho chai nyeusi ya Ceylon. Badala yake, itafute kwa majina halisi ya maeneo kama Nuwara Eliya, Dimbula, Uva, Kandy, Sabaragamuwa na Ruhuna."
+    },
+    {
+     "h": "Kwa nini bado inaitwa Ceylon",
+     "p": "Sri Lanka ilianza kutumia jina lake la sasa la nchi mwaka 1972, lakini sekta ya chai ilihifadhi jina Ceylon, ambalo tayari lilijulikana duniani kote. Nembo ya Simba inayosimamiwa na Bodi ya Chai ya Sri Lanka (Sri Lanka Tea Board) huashiria chai safi ya Ceylon kwa 100% iliyofungashwa Sri Lanka. Mchanganyiko wenye majani kutoka nchi nyingine hauwezi kuitwa chai ya Ceylon, ingawa chai kutoka maeneo tofauti ndani ya Sri Lanka inaweza kuchanganywa. Kukagua nembo ya Simba na jina la eneo pamoja kwenye pakiti hukusaidia kusoma asili kwa usahihi zaidi."
+    },
+    {
+     "h": "Maeneo saba na mwinuko hugawa ladha",
+     "p": "Bodi ya Chai ya Sri Lanka hutofautisha maeneo saba: Nuwara Eliya, Uda Pussellawa, Uva, Dimbula, Kandy, Sabaragamuwa na Ruhuna. Kwa ujumla, chai za miinuko ya juu zaidi ya takriban mita 1,200 hutoa kinywaji angavu na harufu laini, chai za miinuko ya kati ya takriban mita 600–1,200 huonyesha kinywaji cha rangi ya shaba na mwili uliosawazika, na chai za miinuko ya chini chini ya takriban mita 600 huwa nyeusi zaidi, kali zaidi na nzito zaidi. Hata hivyo, mipaka ya maeneo na viwango vya mwinuko havijigawi hivyo kwa uhalisi, na shamba na msimu huunda tofauti hata ndani ya eneo moja."
+    },
+    {
+     "h": "Herufi za daraja si orodha ya ladha",
+     "p": "Herufi kama OP (Orange Pekoe), BOP na FBOP kwenye pakiti ni alama za daraja kwa ukubwa na umbo la jani kavu, si ladha ya machungwa wala orodha ya ubora. OP ya jani zima huloweka polepole, ilhali BOP iliyovunjika au fannings ina eneo kubwa zaidi la uso na huloweka haraka na kwa nguvu. Chai nyeusi ya Sri Lanka hujikita katika utengenezaji wa jadi wa orthodox, lakini chai ya CTC pia hutengenezwa. Badala ya kukisia ladha kutokana na jina Ceylon pekee, ni sahihi zaidi kusoma eneo, mwinuko, daraja na utengenezaji kwa pamoja."
+    },
+    {
+     "h": "Kuchagua na kutengeneza",
+     "p": "Kwa kikombe safi chenye harufu nzuri, angalia kwanza chai za miinuko ya juu kama Nuwara Eliya au Dimbula; kwa ladha kali na chai ya maziwa, angalia chai za miinuko ya chini kama Ruhuna au Sabaragamuwa. Kama mwanzo, mimina maji yanayochemka na loweka kwa takriban dakika 3–5 kulingana na ukubwa wa jani, ukifupisha muda kwa majani yaliyovunjika. Onja chai ya miinuko ya juu ikiwa safi kwanza ili kuangalia harufu yake, na linganisha kama chai ya miinuko ya chini huhifadhi ladha yake maziwa yakiongezwa; tofauti hiyo huonyesha ni chai ngapi tofauti zilizomo ndani ya jina moja Ceylon."
+    }
+   ],
+   "si": [
+    {
+     "h": "ප්‍රභේදයක් නොව සම්භව නාමයකි",
+     "p": "සිලෝන් කළු තේ යන්නෙහි ‘සිලෝන්’ (Ceylon) යනු ශ්‍රී ලංකාවේ පැරණි නමයි. එය තේ වගාවේ ප්‍රභේදයක් හෝ සුවඳ එක් කිරීමේ ක්‍රමයක් නොව, සම්භවය දක්වයි — එනම් ශ්‍රී ලංකාවේ වගා කර නිෂ්පාදනය කළ තේය. සිලෝන් තේ තුළ පවා ප්‍රදේශය සහ නිෂ්පාදන ක්‍රමය අනුව සුවඳ හා රසය බෙහෙවින් වෙනස් වන බැවින්, එය එක් ප්‍රභේදයක් ලෙස එකට ගොනු කළහොත් තොරතුරු අපැහැදිලි වේ. Teakipedia විශ්වකෝෂයේ ‘සිලෝන් කළු තේ’ නමින් තනි ඇතුළත් කිරීමක් නොමැත්තේ එබැවිනි. ඒ වෙනුවට නුවරඑළිය (Nuwara Eliya), දිඹුල (Dimbula), ඌව (Uva), මහනුවර (Kandy), සබරගමුව (Sabaragamuwa) සහ රුහුණ (Ruhuna) වැනි සැබෑ ප්‍රදේශ නාමවලින් සොයන්න."
+    },
+    {
+     "h": "රටේ නම වෙනස් වුවද තවමත් සිලෝන් කියන්නේ ඇයි",
+     "p": "ශ්‍රී ලංකාව 1972 දී වර්තමාන රටේ නම භාවිතා කිරීමට පටන් ගත්තද, තේ කර්මාන්තය ලොව පුරා දැනටමත් ප්‍රසිද්ධව තිබූ ‘සිලෝන්’ නම රඳවා ගත්තේය. ශ්‍රී ලංකා තේ මණ්ඩලය (Sri Lanka Tea Board) විසින් පාලනය කරන සිංහ ලාංඡනය (Lion Logo) යනු ශ්‍රී ලංකාව තුළ ඇසුරුම් කළ 100% පිරිසිදු සිලෝන් තේ සඳහා වන සලකුණකි. වෙනත් රටක කොළ අඩංගු මිශ්‍රණයක් සිලෝන් තේ ලෙස හැඳින්විය නොහැකි වුවද, ශ්‍රී ලංකාව තුළ විවිධ ප්‍රදේශවල තේ එකිනෙක මිශ්‍ර කළ හැකිය. ඇසුරුමේ සිංහ ලාංඡනය සහ ප්‍රදේශ නාමය යන දෙකම පරීක්ෂා කිරීමෙන් සම්භවය වඩාත් නිවැරදිව තේරුම් ගත හැකිය."
+    },
+    {
+     "h": "ප්‍රදේශ හත සහ උන්නතාංශය රසය බෙදයි",
+     "p": "ශ්‍රී ලංකා තේ මණ්ඩලය ප්‍රදේශ හතක් වෙන් කරයි: නුවරඑළිය, උඩ පුස්සැල්ලාව (Uda Pussellawa), ඌව, දිඹුල, මහනුවර, සබරගමුව සහ රුහුණ. සාමාන්‍යයෙන්, මීටර් 1,200ක් පමණට වැඩි උස් බිම්වල තේවල පැහැය දීප්තිමත් වන අතර සුවඳ සියුම්ය; මීටර් 600–1,200ක් පමණ මැද බිම් තේවල තඹ පැහැයක් සහ සමබර ශරීරයක් ඇත; මීටර් 600ක් පමණට අඩු පහත් බිම් තේ සාමාන්‍යයෙන් තද පැහැති, සැර සහ පිරුණු රසයකින් යුක්තය. කෙසේ වෙතත්, ප්‍රදේශ සීමා සහ උන්නතාංශ කලාප ප්‍රායෝගිකව එතරම් පැහැදිලිව වෙන් නොවන අතර, එක් ප්‍රදේශයක් තුළ පවා වතුයාය සහ සෘතුව අනුව වෙනස්කම් ඇති වේ."
+    },
+    {
+     "h": "ශ්‍රේණි අකුරු රස ශ්‍රේණිගත කිරීමක් නොවේ",
+     "p": "ඇසුරුමේ ඇති OP (Orange Pekoe), BOP සහ FBOP වැනි අකුරු දොඩම් සුවඳ හෝ ගුණාත්මක ශ්‍රේණිගත කිරීමක් නොව, වියළි කොළවල ප්‍රමාණය සහ හැඩය දක්වන ශ්‍රේණි සලකුණුය. සම්පූර්ණ කොළ ඇති OP සෙමින් තැම්බෙන අතර, කැඩුණු BOP හෝ ෆැනින්ග්ස්වල මතුපිට වර්ගඵලය වැඩි බැවින් ඉක්මනින් සහ සැරට තැම්බේ. ශ්‍රී ලංකාවේ කළු තේ සාම්ප්‍රදායික ඕතඩොක්ස් නිෂ්පාදනය කේන්ද්‍ර කරගත් වුවද, CTC තේ ද සාදනු ලැබේ. ‘සිලෝන්’ යන නමෙන් පමණක් රසය අනුමාන කරනවාට වඩා ප්‍රදේශය, උන්නතාංශය, ශ්‍රේණිය සහ නිෂ්පාදන ක්‍රමය එකට කියවීම වඩාත් නිවැරදිය."
+    },
+    {
+     "h": "තෝරා ගැනීම සහ සාදා ගැනීම",
+     "p": "පැහැදිලි, සුවඳවත් කෝප්පයක් සඳහා පළමුව නුවරඑළිය හෝ දිඹුල වැනි උස් බිම් තේ දෙස බලන්න; සැර රසයක් සහ කිරි තේ සඳහා රුහුණ හෝ සබරගමුව වැනි පහත් බිම් තේ දෙස බලන්න. ආරම්භයක් ලෙස නටන වතුර වත් කර, කොළවල ප්‍රමාණය අනුව මිනිත්තු 3–5ක් පමණ තබන්න; කැඩුණු කොළ සඳහා කාලය අඩු කරන්න. උස් බිම් තේ පළමුව කිරි නොමැතිව බී එහි සුවඳ පරීක්ෂා කරන්න, පහත් බිම් තේ කිරි එක් කළ විටත් එහි රසය රඳවා ගන්නේදැයි සසඳන්න; එම වෙනසින් ‘සිලෝන්’ යන එක් නම තුළ කොපමණ විවිධ තේ ඇතිදැයි පෙනේ."
+    }
+   ],
+   "bn": [
+    {
+     "h": "জাত নয়, উৎসের নাম",
+     "p": "সিলোন কালো চায়ে ‘সিলোন’ (Ceylon) হলো শ্রীলঙ্কার পুরোনো নাম। এটি কোনো চা-গাছের জাত বা সুগন্ধ মেশানোর পদ্ধতির নাম নয়; এটি উৎস নির্দেশ করে — অর্থাৎ শ্রীলঙ্কায় চাষ ও তৈরি করা চা। সিলোন চায়ের ভেতরেও অঞ্চল ও তৈরির পদ্ধতি অনুযায়ী সুগন্ধ ও স্বাদ অনেকটাই আলাদা হয়, তাই একে একটি জাত হিসেবে একত্র করলে তথ্য অস্পষ্ট হয়ে যাবে। এই কারণেই Teakipedia বিশ্বকোষে ‘সিলোন কালো চা’ নামে কোনো একক এন্ট্রি নেই। বরং নুওয়ারা এলিয়া (Nuwara Eliya), ডিম্বুলা (Dimbula), উভা (Uva), ক্যান্ডি (Kandy), সাবারাগামুওয়া (Sabaragamuwa) ও রুহুনা (Ruhuna)-এর মতো প্রকৃত অঞ্চলের নাম ধরে খুঁজুন।"
+    },
+    {
+     "h": "দেশের নাম বদলালেও কেন এখনো সিলোন",
+     "p": "শ্রীলঙ্কা ১৯৭২ সালে বর্তমান দেশের নাম ব্যবহার শুরু করলেও, চা শিল্প সারা বিশ্বে আগে থেকেই পরিচিত ‘সিলোন’ নামটি ধরে রেখেছে। শ্রীলঙ্কা চা বোর্ড (Sri Lanka Tea Board) পরিচালিত লায়ন লোগো (Lion Logo) শ্রীলঙ্কায় প্যাক করা ১০০% খাঁটি সিলোন চায়ের চিহ্ন। অন্য দেশের পাতা মেশানো ব্লেন্ডকে সিলোন চা বলা যায় না, তবে শ্রীলঙ্কার ভেতরের বিভিন্ন অঞ্চলের চা একসঙ্গে মেশানো যায়। প্যাকেটে লায়ন লোগো ও অঞ্চলের নাম দুটোই দেখলে উৎস আরও নির্ভুলভাবে বোঝা যায়।"
+    },
+    {
+     "h": "সাতটি অঞ্চল ও উচ্চতা স্বাদ ভাগ করে",
+     "p": "শ্রীলঙ্কা চা বোর্ড সাতটি অঞ্চল আলাদা করে: নুওয়ারা এলিয়া, উদা পুসসেল্লাওয়া (Uda Pussellawa), উভা, ডিম্বুলা, ক্যান্ডি, সাবারাগামুওয়া ও রুহুনা। সাধারণত প্রায় ১,২০০ মিটারের বেশি উচ্চতায় জন্মানো চায়ের লিকার উজ্জ্বল ও সুগন্ধ সূক্ষ্ম হয়, প্রায় ৬০০–১,২০০ মিটারের মাঝারি উচ্চতার চায়ে তামাটে লিকার ও ভারসাম্যপূর্ণ বডি থাকে, আর প্রায় ৬০০ মিটারের নিচের নিম্নভূমির চা গাঢ়, জোরালো ও পূর্ণ স্বাদের হয়। তবে বাস্তবে অঞ্চলের সীমানা ও উচ্চতার স্তর এতটা পরিষ্কারভাবে ভাগ হয় না, এবং একই অঞ্চলের ভেতরেও বাগান ও ঋতু অনুযায়ী পার্থক্য তৈরি হয়।"
+    },
+    {
+     "h": "গ্রেডের অক্ষর স্বাদের র‍্যাংকিং নয়",
+     "p": "প্যাকেটে থাকা OP (Orange Pekoe), BOP ও FBOP-এর মতো অক্ষর কমলার সুগন্ধ বা মানের র‍্যাংকিং নয়; এগুলো শুকনো পাতার আকার ও আকৃতির গ্রেড-চিহ্ন। আস্ত পাতার OP ধীরে ধীরে বের হয়, আর ভাঙা BOP বা ফ্যানিংসের পৃষ্ঠের ক্ষেত্রফল বেশি বলে দ্রুত ও জোরালোভাবে বের হয়। শ্রীলঙ্কার কালো চা ঐতিহ্যবাহী অর্থোডক্স পদ্ধতিকে কেন্দ্র করে তৈরি হলেও CTC চাও তৈরি হয়। শুধু ‘সিলোন’ নাম দেখে স্বাদ অনুমান করার চেয়ে অঞ্চল, উচ্চতা, গ্রেড ও তৈরির পদ্ধতি একসঙ্গে পড়া বেশি নির্ভুল।"
+    },
+    {
+     "h": "বেছে নেওয়া ও তৈরি করা",
+     "p": "পরিষ্কার, সুগন্ধি কাপের জন্য প্রথমে নুওয়ারা এলিয়া বা ডিম্বুলার মতো উচ্চভূমির চা দেখুন; জোরালো স্বাদ ও দুধ-চায়ের জন্য রুহুনা বা সাবারাগামুওয়ার মতো নিম্নভূমির চা দেখুন। শুরু হিসেবে ফুটন্ত পানি ঢেলে পাতার আকার অনুযায়ী প্রায় ৩–৫ মিনিট ভিজিয়ে রাখুন, ভাঙা পাতার ক্ষেত্রে সময় কমান। উচ্চভূমির চা প্রথমে দুধ ছাড়া খেয়ে সুগন্ধ যাচাই করুন, আর নিম্নভূমির চা দুধ মেশালেও স্বাদ ধরে রাখে কি না তুলনা করুন; এই বৈপরীত্যে বোঝা যায় ‘সিলোন’ নামের ভেতরে কত রকমের চা লুকিয়ে আছে।"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-ceylon",
+  "img": "images/culture/basics-ceylon.svg",
+  "related": [
+   "black-nuwaraeliya",
+   "black-dimbula",
+   "black-uva",
+   "black-kandy"
+  ],
+  "summary": {
+   "ar": "سيلان ليس اسم صنف من الشاي، بل اسم منشأ يدل على الشاي المزروع والمصنوع في سريلانكا. لذلك تدرج هذه الموسوعة نوارا إليا وأوفا وديمبولا وكاندي وغيرها من المناطق كلاً على حدة.",
+   "de": "Ceylon ist nicht der Name einer Teesorte. Es ist eine Herkunftsbezeichnung für Tee, der in Sri Lanka angebaut und hergestellt wird. Deshalb führt diese Enzyklopädie Nuwara Eliya, Uva, Dimbula, Kandy und andere Anbaugebiete getrennt auf.",
+   "en": "Ceylon is not the name of a tea cultivar. It is an origin name for tea grown and made in Sri Lanka, which is why this encyclopedia lists Nuwara Eliya, Uva, Dimbula, Kandy and other districts separately.",
+   "es": "Ceilán no es el nombre de un cultivar de té. Es un nombre de origen para el té cultivado y elaborado en Sri Lanka, por lo que esta enciclopedia enumera por separado Nuwara Eliya, Uva, Dimbula, Kandy y otros distritos.",
+   "fr": "Ceylan n'est pas le nom d'un cultivar de thé. C'est un nom d'origine pour le thé cultivé et fabriqué au Sri Lanka, c'est pourquoi cette encyclopédie répertorie séparément Nuwara Eliya, Uva, Dimbula, Kandy et d'autres districts.",
+   "hi": "सीलोन किसी चाय की किस्म का नाम नहीं है। यह श्रीलंका में उगाई और बनाई गई चाय को बताने वाला मूल-स्थान का नाम है, इसलिए इस विश्वकोश में नुवारा एलिया, ऊवा, डिंबुला, कैंडी आदि क्षेत्रों को अलग-अलग सूचीबद्ध किया गया है।",
+   "ind": "Ceylon bukanlah nama varietas teh. Itu adalah nama asal untuk teh yang ditanam dan dibuat di Sri Lanka, karena itu ensiklopedia ini mencantumkan Nuwara Eliya, Uva, Dimbula, Kandy, dan daerah lain secara terpisah.",
+   "it": "Ceylon non è il nome di una cultivar di tè. È un nome di origine per il tè coltivato e prodotto in Sri Lanka, motivo per cui questa enciclopedia elenca separatamente Nuwara Eliya, Uva, Dimbula, Kandy e altri distretti.",
+   "ja": "セイロンは茶の品種名ではなく、スリランカで栽培・製造された茶を指す産地名です。そのため、この百科ではヌワラエリヤ、ウバ、ディンブラ、キャンディなどの産地ごとに分けて掲載しています。",
+   "ko": "실론은 찻잎 품종 이름이 아니라 스리랑카에서 나고 만들어진 차를 가리키는 산지 이름이에요. 그래서 백과에서는 누와라엘리야·우바·딤불라·캔디처럼 산지별로 나눠 실었습니다.",
+   "ms": "Ceylon bukan nama varieti teh. Ia ialah nama asal bagi teh yang ditanam dan dihasilkan di Sri Lanka, sebab itulah ensiklopedia ini menyenaraikan Nuwara Eliya, Uva, Dimbula, Kandy dan kawasan lain secara berasingan.",
+   "ru": "Цейлон — не название сорта чая. Это название происхождения для чая, выращенного и произведённого в Шри-Ланке, поэтому эта энциклопедия отдельно перечисляет Нувара-Элию, Уву, Димбулу, Канди и другие районы.",
+   "th": "ซีลอนไม่ใช่ชื่อพันธุ์ชา แต่เป็นชื่อแหล่งกำเนิดที่หมายถึงชาที่ปลูกและผลิตในศรีลังกา สารานุกรมนี้จึงแยกแสดงตามภูมิภาค เช่น นูวาราเอลียา อูวา ดิมบูลา และแคนดี",
+   "tur": "Seylan (Ceylon) bir çay çeşidinin adı değildir. Sri Lanka'da yetiştirilip üretilen çay için bir köken adıdır; bu yüzden bu ansiklopedi Nuwara Eliya, Uva, Dimbula, Kandy ve diğer bölgeleri ayrı ayrı listeler.",
+   "vi": "Ceylon không phải tên của một giống trà. Đó là tên chỉ nguồn gốc của trà được trồng và chế biến ở Sri Lanka, vì vậy bách khoa toàn thư này liệt kê riêng Nuwara Eliya, Uva, Dimbula, Kandy và các vùng khác.",
+   "yue": "錫蘭唔係茶葉品種嘅名，而係指喺斯里蘭卡種植同製造嘅茶嘅產地名。所以呢本百科會將努沃勒埃利耶、烏瓦、汀布拉、康提等產區分開列出。",
+   "zh-CN": "锡兰不是茶叶品种的名称，而是表示在斯里兰卡种植和制作的茶的产地名称。因此，本百科将努沃勒埃利耶、乌瓦、汀布拉、康提等产区分开列出。",
+   "zh-TW": "錫蘭不是茶葉品種的名稱，而是表示在斯里蘭卡種植和製作的茶的產地名稱。因此，本百科將努沃勒埃利耶、烏瓦、汀布拉、康提等產區分開列出。",
+   "pt": "Ceilão não é o nome de uma cultivar de chá. É um nome de origem para o chá cultivado e produzido no Sri Lanka, razão pela qual esta enciclopédia lista separadamente Nuwara Eliya, Uva, Dimbula, Kandy e outros distritos.",
+   "da": "Ceylon er ikke navnet på en tekultivar. Det er et oprindelsesnavn for te, der dyrkes og fremstilles i Sri Lanka, og derfor opfører dette leksikon Nuwara Eliya, Uva, Dimbula, Kandy og andre distrikter separat.",
+   "nl": "Ceylon is niet de naam van een theecultivar. Het is een herkomstnaam voor thee die in Sri Lanka wordt geteeld en gemaakt, en daarom vermeldt deze encyclopedie Nuwara Eliya, Uva, Dimbula, Kandy en andere districten afzonderlijk.",
+   "pl": "Cejlon nie jest nazwą odmiany herbaty. To nazwa pochodzenia herbaty uprawianej i wytwarzanej na Sri Lance, dlatego ta encyklopedia wymienia Nuwara Eliya, Uva, Dimbula, Kandy i inne regiony osobno.",
+   "sv": "Ceylon är inte namnet på en tekultivar. Det är ett ursprungsnamn för te som odlas och tillverkas i Sri Lanka, och därför listar den här encyklopedin Nuwara Eliya, Uva, Dimbula, Kandy och andra distrikt separat.",
+   "fi": "Ceylon ei ole teelajikkeen nimi. Se on alkuperänimi Sri Lankassa kasvatetulle ja valmistetulle teelle, ja siksi tämä tietosanakirja luettelee Nuwara Eliyan, Uvan, Dimbulan, Kandyn ja muut alueet erikseen.",
+   "km": "Ceylon មិនមែនជាឈ្មោះពូជតែទេ។ វាជាឈ្មោះប្រភពដើមសម្រាប់តែដែលដាំ និងផលិតនៅស្រីលង្កា ហេតុដូច្នេះហើយសព្វវចនាធិប្បាយនេះរាយ Nuwara Eliya, Uva, Dimbula, Kandy និងតំបន់ផ្សេងទៀតដោយឡែកពីគ្នា។",
+   "mn": "Ceylon бол цайны сортын нэр биш. Энэ нь Шри Ланкад тариалж, үйлдвэрлэсэн цайны гарал үүслийн нэр тул энэхүү нэвтэрхий тольд Nuwara Eliya, Uva, Dimbula, Kandy болон бусад бүс нутгийг тусад нь жагсаасан болно.",
+   "my": "Ceylon သည် လက်ဖက်မျိုးစိတ်တစ်ခု၏ အမည်မဟုတ်ပါ။ ၎င်းသည် သီရိလင်္ကာတွင် စိုက်ပျိုးထုတ်လုပ်သော လက်ဖက်အတွက် မူလဒေသအမည်ဖြစ်သောကြောင့် ဤစွယ်စုံကျမ်းတွင် Nuwara Eliya၊ Uva၊ Dimbula၊ Kandy နှင့် အခြားဒေသများကို သီးခြားဖော်ပြထားပါသည်။",
+   "he": "ציילון אינו שם של זן תה. זהו שם מוצא לתה שגודל ויוצר בסרי לנקה, ולכן האנציקלופדיה הזו מפרטת בנפרד את נווארה אליה, אובה, דימבולה, קנדי ואזורים אחרים.",
+   "tl": "Ang Ceylon ay hindi pangalan ng barayti ng tsaa. Ito ay pangalan ng pinagmulan para sa tsaang itinanim at ginawa sa Sri Lanka, kaya hiwalay na inililista ng ensiklopedyang ito ang Nuwara Eliya, Uva, Dimbula, Kandy at iba pang distrito.",
+   "sw": "Ceylon si jina la aina ya chai. Ni jina la asili kwa chai iliyolimwa na kutengenezwa Sri Lanka, ndiyo maana ensaiklopidia hii inaorodhesha Nuwara Eliya, Uva, Dimbula, Kandy na maeneo mengine kando kando.",
+   "si": "සිලෝන් යනු තේ ප්‍රභේදයක නමක් නොවේ. එය ශ්‍රී ලංකාවේ වගා කර නිෂ්පාදනය කරන තේ හඳුන්වන සම්භව නාමයකි. එබැවින් මෙම විශ්වකෝෂයේ නුවරඑළිය, ඌව, දිඹුල, මහනුවර වැනි ප්‍රදේශ වෙන වෙනම දක්වා ඇත.",
+   "bn": "সিলোন কোনো চায়ের জাতের নাম নয়। এটি শ্রীলঙ্কায় উৎপাদিত ও তৈরি চায়ের উৎস-নাম, তাই এই বিশ্বকোষে নুওয়ারা এলিয়া, উভা, ডিম্বুলা, ক্যান্ডি প্রভৃতি অঞ্চল আলাদাভাবে তালিকাভুক্ত করা হয়েছে।"
+  },
+  "title": {
+   "ar": "لماذا لا يوجد سيلان بين أصناف الشاي الأسود؟ - ما معنى شاي سيلان الأسود",
+   "de": "Warum gibt es Ceylon nicht unter den Schwarzteesorten? – Was Ceylon-Schwarztee bedeutet",
+   "en": "Why Is There No Ceylon in the Black Tea Varieties? - What Ceylon Black Tea Means",
+   "es": "¿Por qué no hay Ceilán entre las variedades de té negro? - Qué significa el té negro de Ceilán",
+   "fr": "Pourquoi n'y a-t-il pas de Ceylan parmi les variétés de thé noir ? - Ce que signifie le thé noir de Ceylan",
+   "hi": "काली चाय की किस्मों में सीलोन क्यों नहीं है? — सीलोन काली चाय का अर्थ",
+   "ind": "Mengapa Ceylon Tidak Ada di Antara Varietas Teh Hitam? - Makna Teh Hitam Ceylon",
+   "it": "Perché non c'è il Ceylon tra le varietà di tè nero? - Cosa significa tè nero di Ceylon",
+   "ja": "紅茶の品種にセイロンがないのはなぜ？――セイロン紅茶の意味",
+   "ko": "홍차 품종에 실론이 왜 없지? - 실론 홍차의 의미",
+   "ms": "Mengapa Ceylon Tiada dalam Varieti Teh Hitam? - Maksud Teh Hitam Ceylon",
+   "ru": "Почему среди сортов чёрного чая нет цейлонского? — Что означает цейлонский чёрный чай",
+   "th": "ทำไมในพันธุ์ชาดำจึงไม่มีซีลอน? — ความหมายของชาดำซีลอน",
+   "tur": "Siyah Çay Çeşitlerinde Neden Seylan Yok? - Seylan Siyah Çayının Anlamı",
+   "vi": "Vì sao trong các loại hồng trà lại không có Ceylon? - Ý nghĩa của hồng trà Ceylon",
+   "yue": "點解紅茶品種入面冇錫蘭？——錫蘭紅茶嘅意思",
+   "zh-CN": "为什么红茶品种里没有锡兰？——锡兰红茶的含义",
+   "zh-TW": "為什麼紅茶品種裡沒有錫蘭？——錫蘭紅茶的含義",
+   "pt": "Por que não há Ceilão entre as variedades de chá preto? - O que significa o chá preto do Ceilão",
+   "da": "Hvorfor findes Ceylon ikke blandt de sorte tesorter? – Hvad ceylonte betyder",
+   "nl": "Waarom staat Ceylon niet tussen de zwarte theesoorten? – Wat Ceylon zwarte thee betekent",
+   "pl": "Dlaczego wśród odmian czarnej herbaty nie ma cejlońskiej? – Co oznacza czarna herbata cejlońska",
+   "sv": "Varför finns Ceylon inte bland de svarta tesorterna? – Vad ceylonte betyder",
+   "fi": "Miksi Ceylonia ei ole mustien teelajikkeiden joukossa? – Mitä ceylontee tarkoittaa",
+   "km": "ហេតុអ្វីបានជាមិនមាន Ceylon ក្នុងពូជតែខ្មៅ? - អត្ថន័យនៃតែខ្មៅ Ceylon",
+   "mn": "Хар цайны сортуудад Ceylon яагаад байхгүй вэ? - Ceylon хар цайны утга",
+   "my": "လက်ဖက်ခြောက်အမျိုးအစားများထဲတွင် Ceylon ဘာကြောင့် မပါသလဲ - Ceylon လက်ဖက်ခြောက်၏ အဓိပ္ပာယ်",
+   "he": "למה אין ציילון בזני התה השחור? - מה פירוש תה ציילון שחור",
+   "tl": "Bakit Walang Ceylon sa mga Barayti ng Black Tea? - Ang Kahulugan ng Ceylon Black Tea",
+   "sw": "Kwa Nini Hakuna Ceylon katika Aina za Chai Nyeusi? - Maana ya Chai Nyeusi ya Ceylon",
+   "si": "කළු තේ ප්‍රභේද අතර සිලෝන් නැත්තේ ඇයි? — සිලෝන් කළු තේ යන්නෙහි අර්ථය",
+   "bn": "কালো চায়ের জাতের মধ্যে সিলোন নেই কেন? — সিলোন কালো চায়ের অর্থ"
   }
  }
 ];
