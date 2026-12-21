@@ -287,6 +287,12 @@ window.TeaFaiSupabase = (function () {
     return uploadToBucket(file, dataUrl, "shop-photos");
   }
 
+  /* ---------- 다원 회원 매장 로고 업로드 (Storage: business-certs 버킷, shop-logos 폴더) ----------
+     푸터 사이트맵 게재용. 검수 뒤 등록 단계에서 노출 위치로 옮깁니다. */
+  function uploadShopLogo(file, dataUrl) {
+    return uploadToBucket(file, dataUrl, "shop-logos");
+  }
+
   /* ---------- 제품 사진 업로드 (Storage: business-certs 버킷, product-photos 폴더) ---------- */
   function uploadProductPhoto(file, dataUrl) {
     return uploadToBucket(file, dataUrl, "product-photos");
@@ -356,6 +362,8 @@ window.TeaFaiSupabase = (function () {
     var lines = ["[찻집 회원 업로드]", "등급: " + (e.plan || "")];
     if (e.place) lines.push("위치·지도: " + e.place);
     if (e.hours) lines.push("영업시간: " + e.hours);
+    if (e.logo) lines.push("로고: " + e.logo);
+    if (e.siteUrl) lines.push("사이트: " + e.siteUrl);
     if (e.menu) lines.push("메뉴: " + e.menu);
     if (e.photos && e.photos.length) lines.push("사진: " + e.photos.join(", "));
     var row = {
@@ -1149,6 +1157,7 @@ window.TeaFaiSupabase = (function () {
     submitApplication: submitApplication,
     uploadBizCert: uploadBizCert,
     uploadShopPhoto: uploadShopPhoto,
+    uploadShopLogo: uploadShopLogo,
     submitTeaBag: submitTeaBag,
     submitShopUpload: submitShopUpload,
     submitMakerProduct: submitMakerProduct,

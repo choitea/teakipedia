@@ -3535,6 +3535,21 @@ html[lang="zh-TW"] .quiz-q {
   background: var(--paper-3);
   opacity: 0.65;
 }
+a.comm-sitemap-cell {
+  text-decoration: none;
+}
+a.comm-sitemap-cell .comm-sitemap-logo {
+  border-style: solid;
+  opacity: 1;
+  overflow: hidden;
+}
+.comm-sitemap-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
 .comm-sitemap-name {
   display: block;
   min-height: 14px;

@@ -9797,6 +9797,13 @@
             : esc(phone.display)) +
           "</p>"
         : "") +
+      (shop.siteUrl && /^https?:\/\//i.test(shop.siteUrl)
+        ? '<p class="sc-note"><a href="' +
+          esc(shop.siteUrl) +
+          '" target="_blank" rel="noopener">' +
+          esc(t("upload.shopSite")) +
+          "</a></p>"
+        : "") +
       "</div>" +
       "</article>"
     );
@@ -10737,7 +10744,46 @@
     }, 60);
   }
 
+  /* 다원 회원 사이트맵 — 로고와 사이트 링크가 등록된 매장을 푸터 격자에 게재합니다.
+     로고를 누르면 해당 사이트로 이동하고, 빈칸은 링크 대기중으로 남깁니다. */
+  function renderSitemap() {
+    var grids = document.querySelectorAll(".comm-sitemap-grid");
+    if (!grids.length) return;
+    var listed = (PARTNER.shops || []).filter(function (shop) {
+      return shop.logo && shop.siteUrl && /^https?:\/\//i.test(shop.siteUrl);
+    });
+    var cells = listed.map(function (shop) {
+      return (
+        '<a class="comm-sitemap-cell" href="' +
+        esc(shop.siteUrl) +
+        '" target="_blank" rel="noopener">' +
+        '<span class="comm-sitemap-logo"><img src="' +
+        esc(shop.logo) +
+        '" alt="' +
+        esc(l10n(shop.name)) +
+        '" loading="lazy" /></span>' +
+        '<span class="comm-sitemap-name">' +
+        esc(l10n(shop.name)) +
+        "</span></a>"
+      );
+    });
+    while (cells.length < 5) {
+      cells.push(
+        '<span class="comm-sitemap-cell"><span class="comm-sitemap-logo"></span>' +
+          '<span class="comm-sitemap-name">' +
+          esc(t("comm.sitemapLinkWaiting")) +
+          "</span></span>"
+      );
+    }
+    grids.forEach(function (grid) {
+      grid.innerHTML = cells.join("");
+      if (listed.length) grid.removeAttribute("aria-hidden");
+      else grid.setAttribute("aria-hidden", "true");
+    });
+  }
+
   function renderPartnerShops() {
+    renderSitemap();
     var row = $("#partnerShops");
     var pinnedRow = $("#partnerPinned");
     var head = $("#partnerHead");

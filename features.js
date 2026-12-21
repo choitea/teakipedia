@@ -2439,6 +2439,18 @@
           '</label><input id="upShopPhotos" type="file" accept="image/*" multiple /><p class="field-hint">' +
           esc(t("upload.shopPhotosHint", { n: shopPhotoMax() })) +
           '</p><div class="cert-preview" id="upShopPhotoPreview" hidden></div></div>' +
+          (canUploadProduct()
+            ? '<div class="field"><label for="upShopLogo">' +
+              esc(t("upload.shopLogo")) +
+              '</label><input id="upShopLogo" type="file" accept="image/*" /><p class="field-hint">' +
+              esc(t("upload.shopLogoHint")) +
+              '</p><div class="cert-preview" id="upShopLogoPreview" hidden></div></div>' +
+              '<div class="field"><label for="upShopSite">' +
+              esc(t("upload.shopSite")) +
+              '</label><input id="upShopSite" type="url" maxlength="300" placeholder="https://" /><p class="field-hint">' +
+              esc(t("upload.shopSiteHint")) +
+              "</p></div>"
+            : "") +
           '<button class="btn btn-dark btn-block" type="submit">' +
           esc(t("upload.shopSubmit")) +
           "</button></form></div>"
@@ -2587,6 +2599,8 @@
     if (shopForm) shopForm.addEventListener("submit", submitShopProfile);
     var shopPhotosInput = $("#upShopPhotos");
     if (shopPhotosInput) shopPhotosInput.addEventListener("change", onShopPhotosChange);
+    var shopLogoInput = $("#upShopLogo");
+    if (shopLogoInput) shopLogoInput.addEventListener("change", onShopLogoChange);
     var prodForm = $("#bizForm");
     if (prodForm) prodForm.addEventListener("submit", submitProduct);
     var prodPhoto = $("#bizPhoto");
@@ -2665,6 +2679,35 @@
       });
     });
   }
+  /* 다원 회원 매장 로고 — 푸터 사이트맵 게재용, 1장만 1200px JPEG로 줄여 둡니다 */
+  var shopLogoItem = null;
+  function onShopLogoChange() {
+    var input = $("#upShopLogo");
+    var preview = $("#upShopLogoPreview");
+    shopLogoItem = null;
+    if (preview) {
+      preview.innerHTML = "";
+      preview.hidden = true;
+    }
+    if (!input || !input.files || !input.files[0]) return;
+    var file = input.files[0];
+    readShopPhoto(file, function (item) {
+      if (!item) return;
+      shopLogoItem = item;
+      if (preview) {
+        if (item.dataUrl) {
+          var im = document.createElement("img");
+          im.src = item.dataUrl;
+          im.alt = "";
+          preview.appendChild(im);
+        }
+        var cap = document.createElement("span");
+        cap.textContent = file.name;
+        preview.appendChild(cap);
+        preview.hidden = false;
+      }
+    });
+  }
   function readShopPhoto(file, done) {
     /* 형식이 맞지 않는 사진은 조용히 빼지 않고 파일명과 함께 안내합니다 */
     if (!file || (file.type || "").indexOf("image/") !== 0) {
@@ -2714,6 +2757,13 @@
       if (nameEl) nameEl.focus();
       return;
     }
+    var siteEl = $("#upShopSite");
+    var siteUrl = siteEl ? siteEl.value.trim() : "";
+    if (siteUrl && !/^https?:\/\//i.test(siteUrl)) {
+      toast(t("upload.shopSiteBad"));
+      if (siteEl) siteEl.focus();
+      return;
+    }
     var entry = {
       id: "sh" + Date.now().toString(36),
       shopName: name.slice(0, 80),
@@ -2728,6 +2778,8 @@
         .join("\n")
         .slice(0, 600),
       contact: ($("#upShopContact") ? $("#upShopContact").value.trim() : "").slice(0, 80),
+      siteUrl: siteUrl.slice(0, 300),
+      logo: "",
       photos: [],
       plan: memberState().plan,
       createdAt: Date.now(),
@@ -2749,7 +2801,13 @@
         toast(t("upload.shopOk"));
       }
       shopPhotoItems = [];
+      shopLogoItem = null;
       form.reset();
+      var logoPreview = $("#upShopLogoPreview");
+      if (logoPreview) {
+        logoPreview.innerHTML = "";
+        logoPreview.hidden = true;
+      }
       var preview = $("#upShopPhotoPreview");
       if (preview) {
         preview.innerHTML = "";
@@ -2759,8 +2817,9 @@
     };
     /* 사진이 있으면 먼저 Storage에 올리고 경로를 신청에 남깁니다(실패해도 신청은 진행) */
     var items = shopPhotoItems.slice(0, shopPhotoMax());
+    var logoItem = canUploadProduct() ? shopLogoItem : null;
     if (
-      items.length &&
+      (items.length || logoItem) &&
       window.TeaFaiSupabase &&
       window.TeaFaiSupabase.uploadShopPhoto &&
       window.TeaFaiSupabase.isConfigured &&
@@ -2768,6 +2827,16 @@
     ) {
       if (btn) btn.disabled = true;
       var chain = Promise.resolve();
+      if (logoItem) {
+        chain = chain.then(function () {
+          var uploadLogo =
+            window.TeaFaiSupabase.uploadShopLogo || window.TeaFaiSupabase.uploadShopPhoto;
+          return uploadLogo(logoItem.file, logoItem.dataUrl).then(function (up) {
+            if (up && up.ok) entry.logo = up.path;
+            else toast(t("upload.shopFail") + (logoItem.file && logoItem.file.name ? " (" + logoItem.file.name + ")" : ""));
+          });
+        });
+      }
       items.forEach(function (item) {
         chain = chain.then(function () {
           return window.TeaFaiSupabase.uploadShopPhoto(item.file, item.dataUrl).then(function (up) {
