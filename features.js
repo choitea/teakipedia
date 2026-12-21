@@ -2295,17 +2295,10 @@
         .join("") +
       "</ul></div>" +
       '<div class="billing-toggle" role="group" aria-label="' +
-      esc(t("member.billingMonthly")) +
-      " / " +
       esc(t("member.billingAnnual")) +
-      '">' +
-      '<button type="button" data-billing="monthly" class="' +
-      (billingPeriod === "monthly" ? "on" : "") +
-      '" aria-pressed="' +
-      (billingPeriod === "monthly") +
-      '">' +
+      " / " +
       esc(t("member.billingMonthly")) +
-      "</button>" +
+      '">' +
       '<button type="button" data-billing="annual" class="' +
       (billingPeriod === "annual" ? "on" : "") +
       '" aria-pressed="' +
@@ -2314,7 +2307,14 @@
       esc(t("member.billingAnnual")) +
       ' <span class="bt-save">' +
       esc(t("member.annualSave")) +
-      "</span></button></div>" +
+      "</span></button>" +
+      '<button type="button" data-billing="monthly" class="' +
+      (billingPeriod === "monthly" ? "on" : "") +
+      '" aria-pressed="' +
+      (billingPeriod === "monthly") +
+      '">' +
+      esc(t("member.billingMonthly")) +
+      "</button></div>" +
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
