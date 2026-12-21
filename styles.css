@@ -10139,3 +10139,8 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
     align-items: stretch;
   }
 }
+
+/* ---------- 우림 타이머: 백과식 검색 + 카테고리 칩 (2026-12-22 CHOI) ---------- */
+#view-timer .search-row { margin-bottom: 8px; }
+#view-timer #groupChips { margin-bottom: 6px; }
+#view-timer #teaChips .empty { flex: 1 1 100%; padding: 18px; }

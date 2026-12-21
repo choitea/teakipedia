@@ -1232,6 +1232,12 @@
     custom: null
   };
 
+  /* 타이머 차 고르기 — 백과처럼 검색 + 카테고리 칩으로 좁힙니다
+     (2026-12-22 CHOI: 찻잎이 많으면 스크롤이 너무 길어짐).
+     group이 null이면 지금 고른 차의 계열을 따르고, 칩은 한 번에
+     24개까지만 보여 준 뒤 '더 보기'로 늘립니다. */
+  var timerPick = { q: "", group: null, limit: 24 };
+
   function timerTea() {
     return D.byId(timer.teaId || "green-longjing");
   }
@@ -1267,21 +1273,42 @@
     return view.steeps[clamp(timer.steep, 1, view.steeps.length) - 1];
   }
 
+  function timerPickGroup() {
+    return timerPick.group || timer.groupId;
+  }
+
   function renderGroupChips() {
     var wrap = $("#groupChips");
     if (!wrap) return;
+    /* 백과 계열 칩과 같은 모양: 전체 (554) · 녹차 (161) … 줄바꿈으로 한눈에 */
+    var items = [{ id: "all", name: t("guide.all"), count: D.teas.length }].concat(
+      orderedGroups().map(function (g) {
+        return { id: g.id, name: g.name, count: D.teasOf(g.id).length };
+      })
+    );
+    /* 기타·무카페인 위치만 서로 바꿉니다 (백과와 동일) */
+    var etcIx = items.findIndex(function (item) { return item.id === "etc"; });
+    var everydayIx = items.findIndex(function (item) { return item.id === "everyday"; });
+    if (etcIx >= 0 && everydayIx >= 0) {
+      var tmp = items[etcIx];
+      items[etcIx] = items[everydayIx];
+      items[everydayIx] = tmp;
+    }
     wrap.innerHTML = "";
-    orderedGroups().forEach(function (g) {
+    items.forEach(function (item) {
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip small";
-      btn.setAttribute("aria-pressed", String(g.id === timer.groupId));
-      btn.innerHTML =
-        '<span class="dot" style="background:' + g.accent + '"></span><span>' + esc(g.name) + "</span>";
+      btn.setAttribute("aria-pressed", String(timerPickGroup() === item.id));
+      btn.setAttribute("data-timer-group-chip", item.id);
+      btn.textContent = item.name + " (" + item.count + ")";
       btn.addEventListener("click", function () {
-        if (timer.groupId === g.id) return;
-        var list = sortedTeas(g.id);
-        if (list.length) setTimerTea(list[0].id, 1);
+        if (timerPickGroup() === item.id) return;
+        /* 카테고리는 목록만 좁히고, 지금 고른 차와 타이머는 그대로 둡니다 */
+        timerPick.group = item.id;
+        timerPick.limit = 24;
+        renderGroupChips();
+        renderTeaChips();
       });
       wrap.appendChild(btn);
     });
@@ -1291,8 +1318,41 @@
     var wrap = $("#teaChips");
     if (!wrap) return;
     wrap.innerHTML = "";
-    var list = sortedTeas(timer.groupId);
-    list.forEach(function (tea) {
+    var group = timerPickGroup();
+    var list = group === "all" ? sortTeaList(D.teas.slice()) : sortedTeas(group);
+    var q = timerPick.q.trim().toLowerCase();
+    if (q) {
+      var qn = foldName(q);
+      list = list.filter(function (tea) {
+        return haystack(tea).indexOf(q) >= 0 || (qn && nameHaystack(tea).indexOf(qn) >= 0);
+      });
+      /* 이름이 검색어와 같은·시작하는·포함하는 차를 먼저 (백과 검색과 같은 순서) */
+      list.sort(function (a, b) {
+        function rank(tea) {
+          var name = foldName(tea.name);
+          if (name === qn) return 0;
+          if (name.indexOf(qn) === 0) return 1;
+          if (name.indexOf(qn) !== -1) return 2;
+          if (nameHaystack(tea).indexOf(qn) !== -1) return 3;
+          return 4;
+        }
+        return rank(a) - rank(b);
+      });
+    }
+    if (!list.length) {
+      var empty = document.createElement("div");
+      empty.className = "empty";
+      empty.innerHTML = t("guide.empty", { q: esc(timerPick.q.trim()) });
+      wrap.appendChild(empty);
+      return;
+    }
+    var shown = list.slice(0, timerPick.limit);
+    /* 지금 고른 차는 첫 24개 밖에 있어도 칩이 보이게 뒤에 붙입니다 */
+    if (!q && timer.teaId && shown.every(function (tea) { return tea.id !== timer.teaId; })) {
+      var current = list.filter(function (tea) { return tea.id === timer.teaId; })[0];
+      if (current) shown.push(current);
+    }
+    shown.forEach(function (tea) {
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip small";
@@ -1304,10 +1364,25 @@
         esc(tea.temp) +
         "℃</span>";
       btn.addEventListener("click", function () {
-        setTimerTea(tea.id, 1);
+        setTimerTea(tea.id, 1, true);
       });
       wrap.appendChild(btn);
     });
+    var rest = list.length - Math.min(timerPick.limit, list.length);
+    if (rest > 0) {
+      var more = document.createElement("button");
+      more.type = "button";
+      more.className = "chip small";
+      more.id = "timerMoreChips";
+      more.textContent = t("timer.more", { n: rest });
+      more.addEventListener("click", function () {
+        timerPick.limit += 48;
+        renderTeaChips();
+        var next = $("#timerMoreChips");
+        if (next) next.focus();
+      });
+      wrap.appendChild(more);
+    }
   }
 
   function renderSteepRow() {
@@ -1445,11 +1520,19 @@
     renderDoneExtra();
   }
 
-  function setTimerTea(id, steep) {
+  function setTimerTea(id, steep, keepPick) {
     var tea = D.byId(id);
     timer.custom = null;
     timer.teaId = tea.id;
     timer.groupId = tea.group;
+    if (!keepPick) {
+      /* 백과 등 밖에서 차를 골라 오면 검색을 비우고 그 차의 계열부터 보여 줍니다 */
+      timerPick.q = "";
+      timerPick.group = tea.group;
+      timerPick.limit = 24;
+      var pickInput = $("#timerSearchInput");
+      if (pickInput) pickInput.value = "";
+    }
     timer.steep = steep || 1;
     timer.adjust = 0;
     storeSet(LAST_TEA_KEY, tea.id);
@@ -2081,6 +2164,15 @@
   }
 
   function bindTimer() {
+    var pickInput = $("#timerSearchInput");
+    if (pickInput && !pickInput.__bound) {
+      pickInput.__bound = true;
+      pickInput.addEventListener("input", function () {
+        timerPick.q = pickInput.value;
+        timerPick.limit = 24;
+        renderTeaChips();
+      });
+    }
     $("#startBtn").addEventListener("click", function () {
       if (timer.done) {
         startTimer();
@@ -12859,6 +12951,7 @@
     var startId = lastTea && D.byId(lastTea).id === lastTea ? lastTea : D.teas[0].id;
     timer.teaId = startId;
     timer.groupId = D.byId(startId).group;
+    timerPick.group = timer.groupId;
     renderGroupChips();
     renderTeaChips();
     renderSteepRow();

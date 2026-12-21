@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1210" />
+    <link rel="stylesheet" href="styles.css?v=1211" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -521,7 +521,22 @@
           <button type="button" id="bagModeExit" data-i18n="bag.timerOff">차 목록으로 돌아가기</button>
         </div>
 
-        <div class="chip-row" id="groupChips" role="group" aria-label="계열 선택" data-i18n-aria="a11y.group"></div>
+        <!-- 백과와 같은 검색 + 카테고리 칩 (2026-12-22 CHOI: 찻잎이 많으면 스크롤이 너무 길어짐) -->
+        <div class="search-row">
+          <div class="search-box">
+            <svg><use href="#ic-search" /></svg>
+            <input
+              type="search"
+              id="timerSearchInput"
+              placeholder="차 이름, 향, 산지, 나라로 찾기"
+              data-i18n-ph="guide.searchLeaf"
+              autocomplete="off"
+              aria-label="차 백과 검색"
+              data-i18n-aria="a11y.search"
+            />
+          </div>
+        </div>
+        <div class="chip-row wrap" id="groupChips" role="group" aria-label="계열 선택" data-i18n-aria="a11y.group"></div>
         <div class="chip-row wrap" id="teaChips" role="group" aria-label="차 종류 선택" data-i18n-aria="a11y.tea"></div>
 
         <div class="timer-stage">
@@ -1096,12 +1111,12 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1244"),
+            load("i18n.js?v=1245"),
             load("data.js?v=1973")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1281");
+              return load("app.js?v=1282");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }

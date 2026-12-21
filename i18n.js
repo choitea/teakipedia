@@ -29198,8 +29198,43 @@ window.TEAFaiI18N = (function () {
     "da": {"member.personalGuideSave": "Gem tebladsatlasset"},
     "fi": {"member.personalGuideSave": "Teelehtiatlaksen tallennus käytettävissä"}
   };
+  /* 타이머 차 칩 더 보기 (2026-12-22, 32개 언어) */
+  var V102 = {
+    "ko": {"timer.more": "더 보기 ({n}개)"},
+    "en": {"timer.more": "Show more ({n})"},
+    "zh-CN": {"timer.more": "查看更多（{n}）"},
+    "zh-TW": {"timer.more": "查看更多（{n}）"},
+    "ja": {"timer.more": "もっと見る（{n}）"},
+    "yue": {"timer.more": "睇多啲（{n}）"},
+    "hi": {"timer.more": "और देखें ({n})"},
+    "si": {"timer.more": "තවත් බලන්න ({n})"},
+    "vi": {"timer.more": "Xem thêm ({n})"},
+    "th": {"timer.more": "ดูเพิ่มเติม ({n})"},
+    "my": {"timer.more": "နောက်ထပ် ကြည့်ရန် ({n})"},
+    "km": {"timer.more": "មើលបន្ថែម ({n})"},
+    "ind": {"timer.more": "Lihat lainnya ({n})"},
+    "ms": {"timer.more": "Lihat lagi ({n})"},
+    "tl": {"timer.more": "Tingnan pa ({n})"},
+    "bn": {"timer.more": "আরও দেখুন ({n})"},
+    "ar": {"timer.more": "عرض المزيد ({n})"},
+    "he": {"timer.more": "הצג עוד ({n})"},
+    "tur": {"timer.more": "Daha fazla göster ({n})"},
+    "mn": {"timer.more": "Цааш үзэх ({n})"},
+    "sw": {"timer.more": "Onyesha zaidi ({n})"},
+    "fr": {"timer.more": "Afficher plus ({n})"},
+    "es": {"timer.more": "Mostrar más ({n})"},
+    "pt": {"timer.more": "Mostrar mais ({n})"},
+    "ru": {"timer.more": "Показать ещё ({n})"},
+    "it": {"timer.more": "Mostra altro ({n})"},
+    "de": {"timer.more": "Mehr anzeigen ({n})"},
+    "nl": {"timer.more": "Meer weergeven ({n})"},
+    "pl": {"timer.more": "Pokaż więcej ({n})"},
+    "sv": {"timer.more": "Visa mer ({n})"},
+    "da": {"timer.more": "Vis mere ({n})"},
+    "fi": {"timer.more": "Näytä lisää ({n})"}
+  };
   var YUE62 = {"member.personalCompare": "可以做茶葉一對一比較"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101];
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101, V102];
 
 
   /* ============================================================
