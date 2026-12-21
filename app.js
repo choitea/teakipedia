@@ -9062,7 +9062,7 @@
     });
     $$("[data-guide]", root).forEach(function (btn) {
       btn.addEventListener("click", function () {
-        openTeaInGuide(btn.getAttribute("data-guide"));
+        openTeaInGuide(btn.getAttribute("data-guide"), true);
       });
     });
     var again = $("#quizRestart", root);
