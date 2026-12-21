@@ -555,8 +555,8 @@
   var PRICE_REGION_B = {
     /* 유럽 전 국가·영토 — 러시아·동유럽 포함 유럽 전체는 유럽 가격(구간 B) */
     AL:1,AD:1,AM:1,AT:1,AZ:1,AX:1,BY:1,BE:1,BA:1,BG:1,HR:1,CY:1,CZ:1,DK:1,EE:1,FI:1,FO:1,FR:1,GE:1,DE:1,GI:1,GR:1,HU:1,IS:1,IE:1,IM:1,JE:1,GG:1,IT:1,LV:1,LI:1,LT:1,LU:1,MT:1,MD:1,MC:1,ME:1,NL:1,MK:1,NO:1,PL:1,PT:1,RO:1,RU:1,SM:1,RS:1,SK:1,SI:1,ES:1,SE:1,CH:1,UA:1,GB:1,UK:1,VA:1,SJ:1,XK:1,EU:1,FX:1,IC:1,EA:1,
-    /* 북미: 미국·캐나다·멕시코·그린란드·중앙아메리카·카리브 전 국가·영토 */
-    US:1,CA:1,MX:1,GL:1,BM:1,PM:1,BZ:1,CR:1,SV:1,GT:1,HN:1,NI:1,PA:1,AI:1,AG:1,AW:1,BS:1,BB:1,BQ:1,VG:1,KY:1,CU:1,CW:1,DM:1,DO:1,GD:1,GP:1,HT:1,JM:1,MQ:1,MS:1,PR:1,BL:1,KN:1,LC:1,MF:1,VC:1,SX:1,TT:1,TC:1,VI:1,GU:1,MP:1,AS:1,UM:1,
+    /* 북미 5,900원 구간은 미국·캐나다만(그린란드·버뮤다·생피에르미클롱 포함) */
+    US:1,CA:1,GL:1,BM:1,PM:1,GU:1,MP:1,AS:1,UM:1,
     /* 중동 전 국가는 5,900원 구간 B (키프로스·튀르키예·이집트 포함) */
     AE:1,BH:1,IL:1,IQ:1,IR:1,JO:1,KW:1,LB:1,OM:1,PS:1,QA:1,SA:1,SY:1,TR:1,YE:1,EG:1,
     /* 호주·뉴질랜드와 오세아니아 전체(섬나라 포함)는 호주와 같은 구간 B */
@@ -564,6 +564,8 @@
   };
   /* 남아시아는 1,900원 구간 C */
   var PRICE_REGION_C_SOUTH_ASIA = { IN:1, PK:1, BD:1, NP:1, BT:1, LK:1, MV:1, AF:1 };
+  /* 멕시코·중미·카리브·남미는 1,900원 구간 C */
+  var PRICE_REGION_C_LATIN = { MX:1,BZ:1,CR:1,SV:1,GT:1,HN:1,NI:1,PA:1,AI:1,AG:1,AW:1,BS:1,BB:1,BQ:1,VG:1,KY:1,CU:1,CW:1,DM:1,DO:1,GD:1,GP:1,HT:1,JM:1,MQ:1,MS:1,PR:1,BL:1,KN:1,LC:1,MF:1,VC:1,SX:1,TT:1,TC:1,VI:1,AR:1,BO:1,BR:1,CL:1,CO:1,EC:1,FK:1,GF:1,GY:1,PY:1,PE:1,SR:1,UY:1,VE:1 };
   var PRICE_FUTURE = {
     A: { personal: [3900, 39000], teahouse: [15900, 159000], maker: [27900, 279000] },
     B: { personal: [5900, 59000], teahouse: [20900, 209000], maker: [35900, 359000] },
@@ -578,7 +580,7 @@
   function priceRegionOf(country) {
     var c = String(country || "").toUpperCase();
     if (PRICE_REGION_A[c]) return "A";
-    if (PRICE_REGION_C_SOUTH_ASIA[c]) return "C";
+    if (PRICE_REGION_C_SOUTH_ASIA[c] || PRICE_REGION_C_LATIN[c]) return "C";
     if (PRICE_REGION_B[c]) return "B";
     return "C";
   }
