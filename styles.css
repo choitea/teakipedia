@@ -3480,7 +3480,6 @@ html[lang="zh-TW"] .quiz-q {
   margin: 0 0 12px;
   padding: 12px;
   border-radius: 14px;
-  border: 1px solid var(--amber-light);
   background: var(--paper-2);
 }
 .comm-sitemap-head {
