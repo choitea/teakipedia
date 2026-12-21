@@ -1537,6 +1537,8 @@
       /* 잠금 중 예약 재생이 이미 시작된 경우 — 다시 틀지 않고 이어받습니다 */
       alarmScheduled = false;
       alarmRinging = true;
+      alarmRingStartedAt = Date.now();
+      startKeepAlive();
       renderAlarmStop();
     } else {
       playChime(true);
@@ -1595,6 +1597,14 @@
   var keepAliveAudio = null;
   var keepAliveOsc = null;
   var keepAliveGain = null;
+  /* 완료음 출력을 <audio> 미디어 재생으로 내보내기 위한 노드들.
+     Web Audio만으로는 잠금 상태에서 1초쯤 울리다 컨텍스트가 멈출 수 있어
+     (2026-12-22 CHOI 기기 확인), 실제 미디어 재생으로 인정받게 합니다 */
+  var alarmOut = null;
+  var alarmStreamDest = null;
+  var alarmOutFallback = false;
+  var alarmWatchdog = null;
+  var alarmRingStartedAt = 0;
 
   /* 동그라미 안 알람 끄기 버튼은 알람이 울릴 때만 보입니다 */
   function renderAlarmStop() {
@@ -1654,6 +1664,7 @@
     alarmRinging = false;
     alarmScheduled = false;
     alarmStartsAt = 0;
+    alarmRingStartedAt = 0;
     stopKeepAlive();
     if (alarmLoopTimer) {
       window.clearInterval(alarmLoopTimer);
@@ -1676,9 +1687,95 @@
      루프를 재생하고 Media Session으로 잠금화면에 타이머를 표시합니다.
      안드로이드 크롬/TWA는 재생 중인 미디어가 있으면 페이지를 얼리지
      않아 예약된 완료음이 잠금 상태에서도 울립니다. */
+  /* 완료음·keep-alive를 하나의 출력 노드로 모아 <audio> 요소로 재생합니다.
+     안드로이드 크롬/TWA는 재생 중인 미디어가 있을 때만 잠금·백그라운드에서
+     페이지를 얼리지 않으므로, Web Audio를 MediaStream으로 내보내 실제
+     미디어 재생 상태로 만듭니다. 지원하지 않거나 재생이 거부되면 기존처럼
+     스피커(destination)로 직접 냅니다. */
+  function audioOutNode() {
+    if (!timer.audio) return null;
+    if (alarmOut) return alarmOut;
+    var ctx = timer.audio;
+    alarmOut = ctx.createGain();
+    alarmOut.gain.value = 1;
+    var isIOS = /(iPhone|iPad|iPod)/.test(navigator.userAgent || "");
+    try {
+      if (!isIOS && ctx.createMediaStreamDestination) {
+        alarmStreamDest = ctx.createMediaStreamDestination();
+        alarmOut.connect(alarmStreamDest);
+        if (!keepAliveAudio) keepAliveAudio = new Audio();
+        keepAliveAudio.srcObject = alarmStreamDest.stream;
+        keepAliveAudio.volume = 1;
+      } else {
+        alarmOut.connect(ctx.destination);
+        alarmOutFallback = true;
+      }
+    } catch (e) {
+      try { alarmOut.connect(ctx.destination); alarmOutFallback = true; } catch (e2) {}
+    }
+    try {
+      ctx.onstatechange = function () {
+        if ((timer.running || alarmRinging || alarmScheduled) && ctx.state === "suspended") {
+          var pr = ctx.resume();
+          if (pr && pr.catch) pr.catch(function () {});
+        }
+      };
+    } catch (e) {}
+    return alarmOut;
+  }
+
+  function playKeepAliveAudio() {
+    if (!keepAliveAudio || !keepAliveAudio.paused) return;
+    /* 스피커 직접 출력으로 폴백한 뒤에는 미디어 요소를 다시 틀지 않습니다(중복 재생 방지) */
+    if (alarmOutFallback && alarmStreamDest) return;
+    try {
+      var pr = keepAliveAudio.play();
+      if (pr && pr.catch) {
+        pr.catch(function (err) {
+          /* 자동재생 거부면 미디어 경로를 포기하고 스피커로 직접 냅니다.
+             일시정지로 중단된 경우(AbortError)는 다음 재생에서 회복됩니다 */
+          if (err && err.name === "NotAllowedError" && alarmOut && timer.audio && !alarmOutFallback) {
+            try { alarmOut.connect(timer.audio.destination); alarmOutFallback = true; } catch (e) {}
+          }
+        });
+      }
+    } catch (e) {}
+  }
+
+  /* 잠금 중 시스템이 오디오를 멈춰도 되살리는 감시 타이머.
+     미디어가 재생 중이면 페이지가 얼지 않아 이 타이머도 계속 돕니다 */
+  function startAlarmWatchdog() {
+    if (alarmWatchdog) return;
+    alarmWatchdog = window.setInterval(function () {
+      if (!timer.running && !alarmRinging && !alarmScheduled) {
+        stopAlarmWatchdog();
+        return;
+      }
+      try {
+        if (timer.audio && timer.audio.state === "suspended") {
+          var pr = timer.audio.resume();
+          if (pr && pr.catch) pr.catch(function () {});
+        }
+        playKeepAliveAudio();
+        if ("mediaSession" in navigator && navigator.mediaSession.playbackState !== "playing") {
+          navigator.mediaSession.playbackState = "playing";
+        }
+      } catch (e) {}
+      if (timer.running) tick();
+    }, 1000);
+  }
+  function stopAlarmWatchdog() {
+    if (alarmWatchdog) {
+      window.clearInterval(alarmWatchdog);
+      alarmWatchdog = null;
+    }
+  }
+
   function startKeepAlive() {
     try {
+      if (timer.audio) audioOutNode();
       if (!keepAliveAudio) {
+        /* Web Audio가 없을 때만 쓰는 무음 루프 폴백 */
         var sr = 8000, n = sr / 2;
         var buf = new ArrayBuffer(44 + n * 2);
         var v = new DataView(buf);
@@ -1693,8 +1790,7 @@
         keepAliveAudio.loop = true;
         keepAliveAudio.volume = 0.01;
       }
-      var pr = keepAliveAudio.play();
-      if (pr && pr.catch) pr.catch(function () {});
+      playKeepAliveAudio();
       if ("mediaSession" in navigator) {
         try {
           navigator.mediaSession.metadata = new MediaMetadata({
@@ -1702,28 +1798,45 @@
             artist: "TEAKIPEDIA"
           });
           navigator.mediaSession.playbackState = "playing";
+          /* 시스템이 알림·오디오 포커스 회수로 pause를 보내도 알람을 끄지
+             않습니다. 예전에는 이 pause가 알람을 멈춰 잠금 상태에서
+             1초만 울리고 사라졌습니다. 알람은 알림을 눌러 앱에서 끕니다 */
           navigator.mediaSession.setActionHandler("pause", function () {
-            if (alarmRinging) stopTimerAlarm();
-            else if (timer.running) pauseTimer();
+            if (alarmRinging || timer.running) {
+              window.setTimeout(function () {
+                if (alarmRinging || timer.running) startKeepAlive();
+              }, 800);
+            }
           });
           navigator.mediaSession.setActionHandler("stop", function () {
-            if (alarmRinging) stopTimerAlarm();
+            if (document.hidden && (alarmRinging || timer.running)) {
+              window.setTimeout(function () {
+                if (alarmRinging || timer.running) startKeepAlive();
+              }, 800);
+            } else if (alarmRinging) stopTimerAlarm();
             else if (timer.running) pauseTimer();
+          });
+          navigator.mediaSession.setActionHandler("play", function () {
+            startKeepAlive();
           });
         } catch (e) {}
       }
-      /* Web Audio 컨텍스트도 함께 살려 둡니다 */
+      /* 들리지 않는 낮은 주파수 신호를 계속 흘려 미디어 재생이
+         무음으로 판정되어 멈추지 않게 합니다 */
       if (timer.audio && !keepAliveOsc) {
         keepAliveOsc = timer.audio.createOscillator();
+        keepAliveOsc.frequency.value = 25;
         keepAliveGain = timer.audio.createGain();
-        keepAliveGain.gain.value = 0.00001;
+        keepAliveGain.gain.value = 0.008;
         keepAliveOsc.connect(keepAliveGain);
-        keepAliveGain.connect(timer.audio.destination);
+        keepAliveGain.connect(audioOutNode() || timer.audio.destination);
         keepAliveOsc.start();
       }
+      startAlarmWatchdog();
     } catch (e) {}
   }
   function stopKeepAlive() {
+    stopAlarmWatchdog();
     try {
       if (keepAliveAudio) keepAliveAudio.pause();
       if (keepAliveOsc) { try { keepAliveOsc.stop(); } catch (e) {} keepAliveOsc = null; }
@@ -1755,7 +1868,7 @@
         source.loop = true;
         gain.gain.setValueAtTime(1, when);
         source.connect(gain);
-        gain.connect(ctx.destination);
+        gain.connect(audioOutNode() || ctx.destination);
         alarmSource = source;
         alarmGain = gain;
         alarmScheduled = true;
@@ -1776,6 +1889,9 @@
       var opts = {
         body: title,
         tag: "teakipedia-timer",
+        /* 알림음이 오디오 포커스를 빼앗아 울리던 알람을 끊지 않게 합니다.
+           소리는 완료 알람 자체가 냅니다 */
+        silent: true,
         renotify: true,
         requireInteraction: true,
         vibrate: [200, 100, 200, 100, 200],
@@ -1807,6 +1923,7 @@
       if (!AC) return;
       if (!timer.audio) timer.audio = new AC();
       if (timer.audio.state === "suspended") timer.audio.resume();
+      audioOutNode();
       loadTimerAlarm();
     } catch (e) {}
   }
@@ -1821,6 +1938,8 @@
       if (!timer.audio) timer.audio = new AC();
       var ctx = timer.audio;
       if (ctx.state === "suspended") ctx.resume();
+      audioOutNode();
+      startKeepAlive();
       var now = ctx.currentTime + 0.03;
 
       if (alarmBuffer) {
@@ -1831,15 +1950,17 @@
         source.loop = !!long;
         gain.gain.setValueAtTime(1, now);
         source.connect(gain);
-        gain.connect(ctx.destination);
+        gain.connect(audioOutNode() || ctx.destination);
         alarmSource = source;
         alarmGain = gain;
         if (long) {
           alarmRinging = true;
+          alarmRingStartedAt = Date.now();
           renderAlarmStop();
         }
         source.onended = function () {
           if (alarmSource === source) alarmSource = null;
+          if (!long && !timer.running && !alarmRinging) stopKeepAlive();
         };
         source.start(now);
         if (!long) {
@@ -1853,6 +1974,7 @@
       if (!allowFallback) {
         if (long) {
           alarmRinging = true;
+          alarmRingStartedAt = Date.now();
           renderAlarmStop();
         }
         loadTimerAlarm().then(function (buffer) {
@@ -1873,7 +1995,7 @@
       alarmGain = ctx.createGain();
       alarmGain.gain.setValueAtTime(1, now);
       out.connect(alarmGain);
-      alarmGain.connect(ctx.destination);
+      alarmGain.connect(audioOutNode() || ctx.destination);
 
       function bell(freq, start, peak, dur) {
         var osc = ctx.createOscillator();
@@ -1915,6 +2037,7 @@
 
       if (long) {
         alarmRinging = true;
+        alarmRingStartedAt = Date.now();
         renderAlarmStop();
         playPhrase(now, 16);
         playPhrase(now + 16 * STEP + 0.4, 16);
@@ -1927,6 +2050,9 @@
         }, (16 * STEP + 0.4) * 2 * 1000);
       } else {
         playPhrase(now, 8);
+        window.setTimeout(function () {
+          if (!timer.running && !alarmRinging) stopKeepAlive();
+        }, 7000);
       }
     } catch (e) {}
   }
@@ -2010,9 +2136,13 @@
     });
 
     document.addEventListener("visibilitychange", function () {
-      if (!document.hidden && timer.running) {
+      if (!document.hidden && (timer.running || alarmRinging)) {
+        if (timer.audio && timer.audio.state === "suspended") {
+          var pr = timer.audio.resume();
+          if (pr && pr.catch) pr.catch(function () {});
+        }
         startKeepAlive();
-        tick();
+        if (timer.running) tick();
         /* 화면이 다시 켜지면 Wake Lock을 다시 잡아 타이머 중 화면 꺼짐을 막습니다 */
         requestWakeLock();
       }
