@@ -1678,10 +1678,13 @@
   }
 
   function planBoxHtml(plan) {
-    /* 등급 설명 최종 문구 (2026-12-20 CHOI): 다우 7줄·다실 3줄·다원 5줄 */
+    /* 등급 설명 최종 문구: 다우 8줄(찻잎 1:1 비교는 시음 기록 줄 위)·다실 3줄·다원 5줄 */
     var counts = { personal: 7, teahouse: 3, maker: 5 };
     var feats = [];
-    for (var fi = 1; fi <= (counts[plan] || 3); fi++) feats.push("member." + plan + "F" + fi);
+    for (var fi = 1; fi <= (counts[plan] || 3); fi++) {
+      if (plan === "personal" && fi === 3) feats.push("member.personalCompare");
+      feats.push("member." + plan + "F" + fi);
+    }
     return (
       '<div class="plan-box' +
       (plan === "maker" ? " biz" : "") +

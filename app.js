@@ -480,8 +480,7 @@
     return map;
   }
 
-  function sortedTeas(groupId) {
-    var list = D.teasOf(groupId).slice();
+  function sortTeaList(list) {
     var loc = NAME_LOCALE[lang] || lang || "ko";
     var keyMap = null;
     if (lang === "zh-TW" || lang === "yue") {
@@ -501,6 +500,10 @@
       return String(a.id).localeCompare(String(b.id));
     });
     return list;
+  }
+
+  function sortedTeas(groupId) {
+    return sortTeaList(D.teasOf(groupId).slice());
   }
 
   function titleFor(view) {
@@ -6415,7 +6418,7 @@
         var hay = [x.name, x.sub, x.hz, x.hs, x.rom].concat(x.alias || []).join(" ").toLowerCase();
         return hay.indexOf(q) >= 0;
       });
-      return pool.slice(0, 80);
+      return sortTeaList(pool).slice(0, 80);
     }
     var seen = {};
     pool = [];
@@ -6424,11 +6427,9 @@
         seen[x.id] = 1; pool.push(x);
       }
     };
-    relatedTeas(base).forEach(function (r) { push(r.tea); });
-    (D.teas || []).forEach(function (x) { if (x.group === base.group) push(x); });
     (D.teas || []).forEach(push);
-    /* 계열을 고르면 그 계열 전체를 보여 주고, 전체일 때는 추천 40개만. */
-    return group === "all" ? pool.slice(0, 40) : pool;
+    /* 비교 목록은 지금 언어의 차 이름순(한국어 가나다순)으로 보여 줍니다. */
+    return sortTeaList(pool);
   }
   /* 계열 필터 칩 — 백과 계열 칩과 같은 순서·개수 표기. */
   function compareChipsHtml(base) {
@@ -12186,7 +12187,82 @@
   /* ============================================================
      언어 전환 · 시작
      ============================================================ */
+  /* 언어만 바뀌고 진행상황은 그대로 — 입력값·선택·스크롤·열린 화면을
+     다시 그리기 전에 담아 두었다가 그대로 되돌립니다. */
+  function uiFieldKey(el, ix) {
+    return [el.tagName, el.type || "", el.id || "", el.name || "",
+      el.getAttribute("data-cmp-search") != null ? "cmp-search" : "", ix].join("|");
+  }
+  function snapshotUiState() {
+    var snap = { fields: [], scrolls: [], details: [], focus: null,
+      x: window.scrollX || 0, y: window.scrollY || 0 };
+    var fields = document.querySelectorAll("input, textarea, select");
+    fields.forEach(function (el, ix) {
+      if (el.type === "file" || el.type === "password") return;
+      snap.fields.push({ key: uiFieldKey(el, ix), id: el.id || "",
+        value: el.value, checked: !!el.checked });
+      if (document.activeElement === el) {
+        snap.focus = { key: uiFieldKey(el, ix), id: el.id || "",
+          start: el.selectionStart, end: el.selectionEnd };
+      }
+    });
+    var seen = {};
+    document.querySelectorAll("*").forEach(function (el) {
+      if (!el.scrollTop && !el.scrollLeft) return;
+      var base = el.id ? "#" + el.id : el.tagName + "." + String(el.className || "");
+      seen[base] = (seen[base] || 0) + 1;
+      snap.scrolls.push({ key: base + "|" + seen[base], top: el.scrollTop, left: el.scrollLeft });
+    });
+    document.querySelectorAll("details").forEach(function (el, ix) {
+      snap.details.push({ id: el.id || "", ix: ix, open: !!el.open });
+    });
+    var cmp = $("#compareModal");
+    snap.compareOpen = !!(cmp && !cmp.hidden);
+    return snap;
+  }
+  function restoreUiState(snap) {
+    if (!snap) return;
+    var fields = document.querySelectorAll("input, textarea, select");
+    var byKey = {}, byId = {};
+    fields.forEach(function (el, ix) {
+      byKey[uiFieldKey(el, ix)] = el;
+      if (el.id) byId[el.id] = el;
+    });
+    snap.fields.forEach(function (f) {
+      var el = (f.id && byId[f.id]) || byKey[f.key];
+      if (!el || el.type === "file" || el.type === "password") return;
+      if (el.type === "checkbox" || el.type === "radio") el.checked = f.checked;
+      else if (el.value !== f.value) el.value = f.value;
+    });
+    var details = document.querySelectorAll("details");
+    snap.details.forEach(function (d) {
+      var el = (d.id && document.getElementById(d.id)) || details[d.ix];
+      if (el) el.open = d.open;
+    });
+    var seen = {}, scrollByKey = {};
+    document.querySelectorAll("*").forEach(function (el) {
+      var base = el.id ? "#" + el.id : el.tagName + "." + String(el.className || "");
+      seen[base] = (seen[base] || 0) + 1;
+      scrollByKey[base + "|" + seen[base]] = el;
+    });
+    snap.scrolls.forEach(function (sc) {
+      var el = scrollByKey[sc.key];
+      if (el) { el.scrollTop = sc.top; el.scrollLeft = sc.left; }
+    });
+    try { window.scrollTo(snap.x, snap.y); } catch (e) {}
+    if (snap.focus) {
+      var fel = (snap.focus.id && byId[snap.focus.id]) || byKey[snap.focus.key];
+      if (fel) {
+        try { fel.focus({ preventScroll: true }); } catch (e) { fel.focus(); }
+        try {
+          if (snap.focus.start != null) fel.setSelectionRange(snap.focus.start, snap.focus.end);
+        } catch (e) {}
+      }
+    }
+  }
+
   function rerender() {
+    var snap = snapshotUiState();
     renderGroupChips();
     renderTeaChips();
     renderSteepRow();
@@ -12213,8 +12289,11 @@
     renderApplyMeta();
     renderBagMode();
     if (currentView === "quiz") renderQuiz();
+    /* 비교 화면이 열려 있었으면 고른 차·계열·검색어를 그대로 두고 언어만 바꿉니다 */
+    if (snap.compareOpen && compareState.baseId) renderCompare();
     document.title = titleFor(currentView);
     syncHeaderHeight();
+    restoreUiState(snap);
   }
 
   function closeLangPicker() {

@@ -29095,7 +29095,41 @@ window.TEAFaiI18N = (function () {
       "rel.anxi": "Anxi oolong çayı"
     }
   };
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98];
+  var V99 = {
+    "ko": {"member.personalCompare": "찻잎 1:1 비교 가능"},
+    "en": {"member.personalCompare": "Tea 1:1 comparison available"},
+    "zh-CN": {"member.personalCompare": "可进行茶叶一对一比较"},
+    "zh-TW": {"member.personalCompare": "可進行茶葉一對一比較"},
+    "ja": {"member.personalCompare": "お茶1対1比較が可能"},
+    "hi": {"member.personalCompare": "चाय 1:1 तुलना उपलब्ध"},
+    "si": {"member.personalCompare": "තේ 1:1 සැසඳීම ලබා ගත හැකිය"},
+    "vi": {"member.personalCompare": "Có thể so sánh trà 1:1"},
+    "th": {"member.personalCompare": "เปรียบเทียบชา 1:1 ได้"},
+    "my": {"member.personalCompare": "လက်ဖက်ရည် 1:1 နှိုင်းယှဉ်နိုင်သည်"},
+    "km": {"member.personalCompare": "អាចប្រៀបធៀបតែ 1:1 បាន"},
+    "ind": {"member.personalCompare": "Perbandingan teh 1:1 tersedia"},
+    "ms": {"member.personalCompare": "Perbandingan teh 1:1 tersedia"},
+    "tl": {"member.personalCompare": "Available ang paghahambing ng tsaa 1:1"},
+    "bn": {"member.personalCompare": "চা 1:1 তুলনা করা যায়"},
+    "ar": {"member.personalCompare": "مقارنة الشاي 1:1 متاحة"},
+    "he": {"member.personalCompare": "השוואת תה 1:1 זמינה"},
+    "tur": {"member.personalCompare": "Çay 1:1 karşılaştırması kullanılabilir"},
+    "mn": {"member.personalCompare": "Цай 1:1 харьцуулалт боломжтой"},
+    "sw": {"member.personalCompare": "Ulinganisho wa chai 1:1 unapatikana"},
+    "fr": {"member.personalCompare": "Comparaison de thés 1:1 disponible"},
+    "es": {"member.personalCompare": "Comparación de té 1:1 disponible"},
+    "pt": {"member.personalCompare": "Comparação de chá 1:1 disponível"},
+    "ru": {"member.personalCompare": "Сравнение чая 1:1 доступно"},
+    "it": {"member.personalCompare": "Confronto tè 1:1 disponibile"},
+    "de": {"member.personalCompare": "Tee-Vergleich 1:1 verfügbar"},
+    "nl": {"member.personalCompare": "Theevergelijking 1:1 beschikbaar"},
+    "pl": {"member.personalCompare": "Porównanie herbaty 1:1 dostępne"},
+    "sv": {"member.personalCompare": "Tejämförelse 1:1 tillgänglig"},
+    "da": {"member.personalCompare": "Tesammenligning 1:1 tilgængelig"},
+    "fi": {"member.personalCompare": "Teen vertailu 1:1 käytettävissä"}
+  };
+  var YUE62 = {"member.personalCompare": "可以做茶葉一對一比較"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99];
 
 
   /* ============================================================
@@ -30120,6 +30154,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE59) merged[k] = YUE59[k];
       for (k in YUE60) merged[k] = YUE60[k];
       for (k in YUE61) merged[k] = YUE61[k];
+      for (k in YUE62) merged[k] = YUE62[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
