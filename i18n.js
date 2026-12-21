@@ -28674,7 +28674,45 @@ window.TEAFaiI18N = (function () {
 
   var YUE53 = {"member.makerF3": "如果有網頁同標誌，可以刊登喺頁腳嘅網頁地圖（撳標誌就會去嗰個網頁）", "member.makerF4": "可免費用智能相機，每日15次，搜尋茶百科資料庫、茶包、成品及翻譯茶葉包裝"};
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89];
+  /* V90 (2026-12-21): 다원 회원 혜택 사이트맵 줄 위치 변경(32개 언어).
+     '푸터 화면'을 '커뮤니티 페이지'로 변경. 나머지 문구·순서 변경 없음. */
+  var V90 = {
+    "ko": {"member.makerF3": "사이트와 로고가 있을 경우, 사이트맵으로 커뮤니티 페이지에 게재 가능 (로고를 누르면 해당 사이트로 이동)"},
+    "en": {"member.makerF3": "If you have a website and logo, they can be listed in the community page sitemap (tapping the logo goes to your site)"},
+    "zh-CN": {"member.makerF3": "如有网站和标志，可刊登在社区页面的网站地图中（点击标志即可前往该网站）"},
+    "zh-TW": {"member.makerF3": "如有網站和標誌，可刊登在社群頁面的網站地圖中（點擊標誌即可前往該網站）"},
+    "ja": {"member.makerF3": "サイトとロゴがある場合、コミュニティページのサイトマップに掲載可能（ロゴをタップするとそのサイトへ移動）"},
+    "hi": {"member.makerF3": "यदि आपकी वेबसाइट और लोगो है, तो उन्हें समुदाय पृष्ठ के साइटमैप में प्रकाशित किया जा सकता है (लोगो दबाने पर आपकी साइट खुलती है)"},
+    "si": {"member.makerF3": "ඔබට වෙබ් අඩවියක් සහ ලාංඡනයක් ඇත්නම්, ඒවා ප්‍රජා පිටුවේ සයිට්මැප් එකේ පළ කළ හැකිය (ලාංඡනය එබූ විට ඔබේ අඩවියට යයි)"},
+    "vi": {"member.makerF3": "Nếu có trang web và logo, có thể đăng trong sơ đồ trang web ở trang cộng đồng (nhấn logo để đến trang của bạn)"},
+    "th": {"member.makerF3": "หากมีเว็บไซต์และโลโก้ สามารถลงในแผนผังเว็บไซต์ที่หน้าชุมชนได้ (แตะโลโก้เพื่อไปยังเว็บไซต์ของคุณ)"},
+    "my": {"member.makerF3": "ဝဘ်ဆိုက်နှင့် လိုဂိုရှိပါက အသိုင်းအဝိုင်း စာမျက်နှာ ဆိုက်မြေပုံတွင် ဖော်ပြနိုင်သည် (လိုဂိုကို နှိပ်လျှင် သင့်ဆိုက်သို့ သွားသည်)"},
+    "km": {"member.makerF3": "ប្រសិនបើមានគេហទំព័រ និងឡូហ្គោ អាចដាក់ក្នុងផែនទីគេហទំព័រនៅទំព័រសហគមន៍បាន (ចុចឡូហ្គោដើម្បីទៅកាន់គេហទំព័ររបស់អ្នក)"},
+    "ind": {"member.makerF3": "Jika memiliki situs web dan logo, dapat dimuat di peta situs halaman komunitas (ketuk logo untuk membuka situs Anda)"},
+    "ms": {"member.makerF3": "Jika mempunyai laman web dan logo, boleh disiarkan dalam peta laman halaman komuniti (ketik logo untuk ke laman anda)"},
+    "tl": {"member.makerF3": "Kung may website at logo, maaaring ilathala sa sitemap sa pahina ng komunidad (i-tap ang logo para pumunta sa iyong site)"},
+    "bn": {"member.makerF3": "ওয়েবসাইট ও লোগো থাকলে কমিউনিটি পেজের সাইটম্যাপে প্রকাশ করা যাবে (লোগোতে চাপ দিলে আপনার সাইটে যাবে)"},
+    "ar": {"member.makerF3": "إذا كان لديك موقع وشعار، يمكن نشرهما في خريطة الموقع بصفحة المجتمع (النقر على الشعار ينقلك إلى موقعك)"},
+    "he": {"member.makerF3": "אם יש אתר ולוגו, ניתן לפרסם אותם במפת האתר שבעמוד הקהילה (לחיצה על הלוגו מעבירה לאתר שלך)"},
+    "tur": {"member.makerF3": "Web siteniz ve logonuz varsa, topluluk sayfası site haritasında yayınlanabilir (logoya dokunmak sitenize götürür)"},
+    "mn": {"member.makerF3": "Вэбсайт болон логотой бол олон нийтийн хуудасны сайтын зураглалд нийтлэх боломжтой (лого дээр дарахад таны сайт руу орно)"},
+    "sw": {"member.makerF3": "Ukiwa na tovuti na nembo, zinaweza kuchapishwa kwenye ramani ya tovuti ya ukurasa wa jamii (kugusa nembo huenda kwenye tovuti yako)"},
+    "fr": {"member.makerF3": "Si vous avez un site web et un logo, ils peuvent être publiés dans le plan du site de la page communautaire (toucher le logo mène à votre site)"},
+    "es": {"member.makerF3": "Si tienes un sitio web y un logotipo, pueden publicarse en el mapa del sitio de la página de la comunidad (al tocar el logotipo se va a tu sitio)"},
+    "pt": {"member.makerF3": "Se tiver um site e um logotipo, podem ser publicados no mapa do site na página da comunidade (tocar no logotipo leva ao seu site)"},
+    "ru": {"member.makerF3": "Если у вас есть сайт и логотип, их можно разместить в карте сайта на странице сообщества (нажатие на логотип ведёт на ваш сайт)"},
+    "it": {"member.makerF3": "Se hai un sito web e un logo, possono essere pubblicati nella mappa del sito nella pagina della comunità (toccando il logo si va al tuo sito)"},
+    "de": {"member.makerF3": "Wenn Sie eine Website und ein Logo haben, können sie in der Sitemap auf der Community-Seite veröffentlicht werden (Tippen auf das Logo führt zu Ihrer Website)"},
+    "nl": {"member.makerF3": "Als je een website en logo hebt, kunnen ze in de sitemap op de communitypagina worden geplaatst (tik op het logo om naar je site te gaan)"},
+    "pl": {"member.makerF3": "Jeśli masz stronę internetową i logo, mogą zostać zamieszczone w mapie witryny na stronie społeczności (dotknięcie logo prowadzi do Twojej strony)"},
+    "sv": {"member.makerF3": "Om du har en webbplats och logotyp kan de publiceras i webbplatskartan på communitysidan (tryck på logotypen för att gå till din webbplats)"},
+    "da": {"member.makerF3": "Hvis du har et website og et logo, kan de udgives i sitemapet på fællesskabssiden (tryk på logoet for at gå til dit website)"},
+    "fi": {"member.makerF3": "Jos sinulla on verkkosivusto ja logo, ne voidaan julkaista yhteisösivun sivustokartassa (logoa napauttamalla pääsee sivustollesi)"}
+  };
+
+  var YUE54 = {"member.makerF3": "如果有網頁同標誌，可以刊登喺社群頁面嘅網頁地圖（撳標誌就會去嗰個網頁）"};
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90];
 
 
   /* ============================================================
@@ -29691,6 +29729,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE51) merged[k] = YUE51[k];
       for (k in YUE52) merged[k] = YUE52[k];
       for (k in YUE53) merged[k] = YUE53[k];
+      for (k in YUE54) merged[k] = YUE54[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
