@@ -9954,3 +9954,83 @@ body.modal-open .toast {
 [dir="rtl"] .reco-stat:first-child {
   border-right: 0;
 }
+
+/* 차 1:1 비교 (2026-12-21) */
+.cmp-search {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper-2);
+  color: var(--ink);
+}
+.cmp-list { display: grid; gap: 6px; }
+.cmp-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper-2);
+  text-align: left;
+}
+.cmp-item-thumb {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.cmp-item-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.cmp-glyph-sm {
+  width: 100%; height: 100%;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-weight: 700;
+}
+.cmp-item-text { display: grid; gap: 0; min-width: 0; }
+.cmp-item-text b { font-size: 13.5px; }
+.cmp-item-text small { color: var(--muted); font-size: 11.5px; }
+.cmp-empty { color: var(--muted); text-align: center; padding: 18px 0; }
+.cmp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 10px;
+  margin-bottom: 14px;
+}
+.cmp-head { text-align: center; padding: 4px 2px 8px; }
+.cmp-thumb {
+  display: inline-flex;
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  overflow: hidden;
+  align-items: center; justify-content: center;
+  margin-bottom: 6px;
+}
+.cmp-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.cmp-glyph { font-size: 26px; font-weight: 700; }
+.cmp-head b { display: block; font-size: 15px; line-height: 1.35; }
+.cmp-head p { margin: 3px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--ink-soft); }
+.cmp-label {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--amber);
+}
+.cmp-cell {
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

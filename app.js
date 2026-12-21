@@ -5165,6 +5165,13 @@
           '">' +
           esc(t("detail.reviews")) +
           "</button>") +
+      (isGroup
+        ? ""
+        : '<button class="btn btn-outline btn-block" type="button" data-compare-tea="' +
+          item.id +
+          '">' +
+          esc(t("compare.btn")) +
+          "</button>") +
       /* 기록 추가는 아래쪽 내 기록 섹션에 묻히지 않게 버튼 묶음에 둡니다.
          무료 회원은 내 기록 섹션의 잠금 카드가 그대로 안내합니다. */
       (isGroup || memberLocked()
@@ -6265,6 +6272,173 @@
   }
   document.addEventListener("click", function (e) {
     if (e.target && e.target.closest && e.target.closest("[data-member-plans]")) go("partner");
+  });
+
+  /* 차 1:1 비교 (2026-12-21 CHOI) — 다우 회원부터. 상세의 비교 버튼을
+     누르면 다른 차를 골라 향미·카페인·우림 등을 나란히 보여 줍니다. */
+  var compareState = { baseId: null, otherId: null };
+  function compareGroupName(item) {
+    if (item.groupName) return item.groupName;
+    var g = (D.groups || []).filter(function (x) { return x.id === item.group; })[0];
+    return g ? g.name : "";
+  }
+  function compareCaffeine(item) {
+    if (!item.caffeine) return "";
+    var cf = item.caffeine;
+    return cf[0] === "none" ? t("caf.none") : t("caf." + cf[0]) + " " + cf[1] + "~" + cf[2] + "mg";
+  }
+  function compareRows(a, b) {
+    var first = function (x) {
+      return (x.steeps && x.steeps[0] ? fmtDur(x.steeps[0]) : "") +
+        (x.rounds ? " · " + x.rounds : "");
+    };
+    return [
+      [t("compare.group"), compareGroupName(a), compareGroupName(b)],
+      [t("detail.sec.originLabel"), a.origin, b.origin],
+      [t("guide.ox"), a.oxidation, b.oxidation],
+      [t("detail.sec.flavor"), a.flavor, b.flavor],
+      [t("caf.label"), compareCaffeine(a), compareCaffeine(b)],
+      [t("fact.temp"), a.tempRange, b.tempRange],
+      [t("fact.leaf"), (a.leaf || "") + " / " + (a.water || ""), (b.leaf || "") + " / " + (b.water || "")],
+      [t("fact.first"), first(a), first(b)],
+      [t("detail.sec.brewPoints"), a.brewTip, b.brewTip],
+      [t("detail.sec.pairingTitle"), a.pairing, b.pairing]
+    ].filter(function (r) { return (r[1] || "").trim() || (r[2] || "").trim(); });
+  }
+  function compareHeadHtml(item) {
+    var thumb = item.photo
+      ? '<span class="cmp-thumb"><img src="' + esc(thumbSrc(item.photo)) + '" alt="" loading="lazy" width="72" height="72"' + photoStyle(item.photo) + " /></span>"
+      : '<span class="cmp-thumb cmp-glyph" style="background:' + item.accentSoft + ";color:" + item.accent + '">' + esc(item.hanja || "") + "</span>";
+    return '<div class="cmp-head">' + thumb + "<b>" + esc(item.name) + "</b>" +
+      (item.oneLine ? "<p>" + esc(item.oneLine) + "</p>" : "") + "</div>";
+  }
+  function compareTableHtml(a, b) {
+    return '<div class="cmp-grid">' + compareHeadHtml(a) + compareHeadHtml(b) +
+      compareRows(a, b).map(function (r) {
+        return '<div class="cmp-label">' + esc(r[0]) + "</div>" +
+          '<div class="cmp-cell">' + esc(r[1] || "-") + "</div>" +
+          '<div class="cmp-cell">' + esc(r[2] || "-") + "</div>";
+      }).join("") + "</div>" +
+      '<button class="btn btn-outline btn-block" type="button" data-cmp-change>' +
+      esc(t("compare.change")) + "</button>";
+  }
+  function compareCandidates(base, q) {
+    q = (q || "").trim().toLowerCase();
+    var pool;
+    if (q) {
+      pool = (D.teas || []).filter(function (x) {
+        if (x.id === base.id || x.kind === "group") return false;
+        var hay = [x.name, x.sub, x.hz, x.hs, x.rom].concat(x.alias || []).join(" ").toLowerCase();
+        return hay.indexOf(q) >= 0;
+      });
+    } else {
+      var seen = {};
+      pool = [];
+      var push = function (x) {
+        if (x && x.id !== base.id && x.kind !== "group" && !seen[x.id]) { seen[x.id] = 1; pool.push(x); }
+      };
+      relatedTeas(base).forEach(function (r) { push(r.tea); });
+      (D.teas || []).forEach(function (x) { if (x.group === base.group) push(x); });
+      (D.teas || []).forEach(push);
+    }
+    return pool.slice(0, 40);
+  }
+  function comparePickerHtml(base, q) {
+    var list = compareCandidates(base, q);
+    return '<p class="sheet-lead">' + esc(t("compare.pick")) + "</p>" +
+      '<input class="cmp-search" type="search" data-cmp-search placeholder="' +
+      esc(t("compare.searchPh")) + '" value="' + esc(q || "") + '" />' +
+      '<div class="cmp-list">' +
+      (list.length ? list.map(function (x) {
+        var thumb = x.photo
+          ? '<img src="' + esc(thumbSrc(x.photo)) + '" alt="" loading="lazy" width="40" height="40"' + photoStyle(x.photo) + " />"
+          : '<span class="cmp-glyph-sm" style="background:' + x.accentSoft + ";color:" + x.accent + '">' + esc(x.hanja || "") + "</span>";
+        var meta = [compareGroupName(x), countryName(x)].filter(Boolean).join(" · ");
+        return '<button type="button" class="cmp-item" data-cmp-pick="' + esc(x.id) + '">' +
+          '<span class="cmp-item-thumb">' + thumb + "</span>" +
+          '<span class="cmp-item-text"><b>' + esc(x.name) + "</b>" +
+          (meta ? "<small>" + esc(meta) + "</small>" : "") + "</span></button>";
+      }).join("") : '<p class="cmp-empty">' + esc(t("compare.empty")) + "</p>") +
+      "</div>";
+  }
+  function compareModal() {
+    var modal = $("#compareModal");
+    if (modal) return modal;
+    modal = document.createElement("div");
+    modal.className = "modal";
+    modal.id = "compareModal";
+    modal.innerHTML =
+      '<div class="modal-back" data-cmp-close></div>' +
+      '<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="compareTitle">' +
+        '<div class="sheet-head"><h2 id="compareTitle"></h2>' +
+        '<button class="sheet-close" type="button" data-cmp-close aria-label="">' +
+        '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>' +
+        "</button></div>" +
+        '<div class="sheet-body" data-cmp-body></div>' +
+      "</div>";
+    document.body.appendChild(modal);
+    modal.addEventListener("click", function (e) {
+      var close = e.target.closest && e.target.closest("[data-cmp-close]");
+      if (close) { closeCompare(); return; }
+      var pick = e.target.closest && e.target.closest("[data-cmp-pick]");
+      if (pick) {
+        compareState.otherId = pick.getAttribute("data-cmp-pick");
+        renderCompare();
+        return;
+      }
+      if (e.target.closest && e.target.closest("[data-cmp-change]")) {
+        compareState.otherId = null;
+        renderCompare();
+      }
+    });
+    modal.addEventListener("input", function (e) {
+      if (!e.target.matches || !e.target.matches("[data-cmp-search]")) return;
+      var base = D.byId(compareState.baseId);
+      if (!base) return;
+      var body = modal.querySelector("[data-cmp-body]");
+      var q = e.target.value;
+      body.innerHTML = comparePickerHtml(base, q);
+      var input = body.querySelector("[data-cmp-search]");
+      if (input) {
+        input.focus();
+        try { input.setSelectionRange(q.length, q.length); } catch (err) {}
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.hidden) closeCompare();
+    });
+    return modal;
+  }
+  function renderCompare() {
+    var modal = compareModal();
+    var base = D.byId(compareState.baseId);
+    if (!base) { closeCompare(); return; }
+    modal.querySelector("#compareTitle").textContent = t("compare.title");
+    modal.querySelector(".sheet-close").setAttribute("aria-label", t("comm.close"));
+    var other = compareState.otherId ? D.byId(compareState.otherId) : null;
+    modal.querySelector("[data-cmp-body]").innerHTML =
+      other ? compareTableHtml(base, other) : comparePickerHtml(base, "");
+    modal.hidden = false;
+    syncModalOpen();
+  }
+  function closeCompare() {
+    var modal = $("#compareModal");
+    if (modal) modal.hidden = true;
+    syncModalOpen();
+  }
+  function openCompare(id) {
+    if (memberLocked()) {
+      toast(t("compare.locked"));
+      go("partner");
+      return;
+    }
+    compareState.baseId = id;
+    compareState.otherId = null;
+    renderCompare();
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest && e.target.closest("[data-compare-tea]");
+    if (btn) openCompare(btn.getAttribute("data-compare-tea"));
   });
 
   /* 차 상세 안의 내 기록 섹션 — 기존 .detail 폼 그대로 */
