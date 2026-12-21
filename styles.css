@@ -1636,9 +1636,9 @@ a {
 }
 
 /* 방문 국가 국기 · 유입 플랫폼 아이콘(2026-12-14 CHOI 지시) */
-.visit-flag-img { width: 1.35em; height: 0.9em; vertical-align: -0.12em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.35); }
+.visit-flag-img { width: 1.7em; height: 1.13em; vertical-align: -0.2em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(128, 128, 128, 0.35); }
 .ref-item { white-space: nowrap; }
-.ref-ico { width: 1.15em; height: 1.15em; vertical-align: -0.22em; }
+.ref-ico { width: 1.45em; height: 1.45em; vertical-align: -0.32em; }
 .ref-ico-img { border-radius: 3px; }
 .ref-lang { font-size: 0.72em; vertical-align: 0.35em; margin-left: 1px; opacity: 0.85; }
 
