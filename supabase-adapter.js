@@ -475,16 +475,33 @@ window.TeaFaiSupabase = (function () {
     }
   }
 
+  /* 앱(TWA·홈 화면 앱) 실행인지 봅니다. 웹 접속과 앱 실행 모두 방문으로
+     세며, 앱 실행은 기존 서버 기록과 같은 패키지명으로 남겨 합산합니다
+     (2026-12-21 CHOI 지시: 방문은 웹+앱 모두 적용). */
+  function isAppLaunch() {
+    try {
+      if (document.referrer && document.referrer.indexOf("android-app://") === 0) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: minimal-ui)").matches) return true;
+      if (window.navigator && window.navigator.standalone) return true;
+    } catch (e) {}
+    return false;
+  }
+
   /* 유입 경로 도메인만 뽑습니다. 전체 URL·검색어는 기록하지 않습니다. */
   function referrerHost() {
     try {
       var r = document.referrer;
-      if (!r) return "direct";
+      if (r && r.indexOf("android-app://") === 0) return "io.github.choitea.teakipedia";
+      if (!r) return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
       var h = new URL(r).hostname.toLowerCase();
-      if (!h || h === window.location.hostname) return "direct";
+      if (!h || h === window.location.hostname) {
+        return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
+      }
       return h.slice(0, 100);
     } catch (e) {
-      return "direct";
+      return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
     }
   }
 
@@ -627,6 +644,65 @@ window.TeaFaiSupabase = (function () {
     });
   }
 
+  /* 오프라인에서 연 웹·앱 방문은 기기에 잠시 담아 두고, 연결이 돌아오면
+     서버에 올려 방문수에 합산합니다. 중복 규칙은 기존과 같아 실행 1회당
+     1건만 담습니다. */
+  var VISIT_QUEUE_KEY = "teafai.visitQueue.v1";
+  var visitFlushPromise = null;
+  function readVisitQueue() {
+    try {
+      var rows = JSON.parse(window.localStorage.getItem(VISIT_QUEUE_KEY) || "[]");
+      return Array.isArray(rows) ? rows.slice(0, 20) : [];
+    } catch (e) { return []; }
+  }
+  function writeVisitQueue(rows) {
+    try {
+      if (rows && rows.length) window.localStorage.setItem(VISIT_QUEUE_KEY, JSON.stringify(rows.slice(0, 20)));
+      else window.localStorage.removeItem(VISIT_QUEUE_KEY);
+    } catch (e) {}
+  }
+  function queueVisit(row) {
+    var rows = readVisitQueue();
+    rows.push({ lang: row.lang || null, referrer: row.referrer || "direct" });
+    writeVisitQueue(rows);
+  }
+  function postVisit(row) {
+    return request("POST", "visits", row, null, "return=minimal").then(function (res) {
+      if (res && res.ok !== false) return res;
+      if (res && res.mode === "network_error") return res;
+      /* referrer 컬럼이 아직 없으면(SQL 미실행) 국가 기록은 살려서 재시도 */
+      return request("POST", "visits", { lang: row.lang, country: row.country }, null, "return=minimal").then(function (res2) {
+        if (res2 && res2.ok === false && res2.mode !== "network_error") {
+          return request("POST", "visits", { lang: row.lang }, null, "return=minimal");
+        }
+        return res2;
+      });
+    });
+  }
+  function flushVisitQueue() {
+    if (visitFlushPromise) return visitFlushPromise;
+    var rows = readVisitQueue();
+    if (!rows.length || !isConfigured()) return Promise.resolve();
+    try { if (window.navigator && window.navigator.onLine === false) return Promise.resolve(); } catch (e) {}
+    writeVisitQueue([]);
+    var chain = Promise.resolve();
+    rows.forEach(function (queued) {
+      chain = chain.then(function () {
+        return lookupCountry().then(function (country) {
+          return postVisit({
+            lang: queued.lang || null,
+            country: country || "XX",
+            referrer: queued.referrer || "direct"
+          });
+        }).then(function (res) {
+          if (res && res.mode === "network_error") queueVisit(queued);
+        });
+      });
+    });
+    visitFlushPromise = chain.then(function () { visitFlushPromise = null; }, function () { visitFlushPromise = null; });
+    return visitFlushPromise;
+  }
+
   function recordVisit() {
     if (trackOptOut()) return Promise.resolve({ ok: true, skipped: "notrack" });
     /* 자동화 브라우저(점검 도구 등) 접속은 방문 통계에서 제외합니다 — 2026-12-09 CHOI 지시 */
@@ -635,18 +711,24 @@ window.TeaFaiSupabase = (function () {
     var lang = null;
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
     if (lang) lang = String(lang).replace(/"/g, "").slice(0, 10) || null;
-    return lookupCountry().then(function (country) {
+    /* 유입 경로는 도메인만 익명으로 기록합니다(2026-12-14 CHOI 지시).
+       웹 직접 접속은 direct, 앱(TWA) 실행은 패키지명으로 남겨 둘 다
+       같은 방문수에 합산합니다. */
+    var queued = { lang: lang, referrer: utmTag() || referrerHost() };
+    try {
+      if (window.navigator && window.navigator.onLine === false) {
+        queueVisit(queued);
+        return Promise.resolve({ ok: true, queued: "offline" });
+      }
+    } catch (e) {}
+    return flushVisitQueue().then(function () {
+      return lookupCountry();
+    }).then(function (country) {
       if (!country) country = "XX";
-      /* 유입 경로는 도메인만 익명으로 기록합니다(2026-12-14 CHOI 지시).
-         직접 접속·앱 실행·같은 사이트 안에서 온 경우는 direct. */
-      var row = { lang: lang, country: country, referrer: utmTag() || referrerHost() };
-      return request("POST", "visits", row, null, "return=minimal").then(function (res) {
-        if (res && res.ok !== false) return res;
-        /* referrer 컬럼이 아직 없으면(SQL 미실행) 국가 기록은 살려서 재시도 */
-        return request("POST", "visits", { lang: lang, country: country }, null, "return=minimal").then(function (res2) {
-          if (res2 && res2.ok === false) return request("POST", "visits", { lang: lang }, null, "return=minimal");
-          return res2;
-        });
+      var row = { lang: lang, country: country, referrer: queued.referrer };
+      return postVisit(row).then(function (res) {
+        if (res && res.mode === "network_error") queueVisit(queued);
+        return res;
       });
     });
   }
@@ -892,6 +974,16 @@ window.TeaFaiSupabase = (function () {
 
   try {
     recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); fillGiftCodeStats(); });
+    /* 오프라인 방문이 담겨 있으면 연결이 돌아올 때 올려 합산합니다. */
+    window.addEventListener("online", function () {
+      flushVisitQueue().then(function () { fillVisitStats(); fillReferrerStats(); });
+    });
+    /* 뒤로 가기 캐시에서 화면이 되살아난 경우도 새 방문으로 셉니다. */
+    window.addEventListener("pageshow", function (event) {
+      if (event && event.persisted) {
+        recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); });
+      }
+    });
   } catch (e) {}
 
   return {
