@@ -465,10 +465,14 @@ window.TeaFaiSupabase = (function () {
     try {
       var q = new URLSearchParams(window.location.search);
       var src = String(q.get("utm_source") || "").toLowerCase();
+      /* 옛 게시물 링크의 twitter는 x로, 구글검색 표기는 google로 모아 기록합니다
+         (2026-12-21 CHOI 지시: X 유입 꼬리표 twitter도 잡히게, 구글검색도 유입 경로에) */
+      var aliases = { twitter: "x", google_search: "google", "google-search": "google", googlesearch: "google" };
+      if (aliases[src]) src = aliases[src];
       var sources = ["blog", "youtube", "instagram", "threads", "x", "tiktok", "xiaohongshu", "facebook", "naver", "google", "kakao", "whatsapp", "telegram", "pinterest", "reddit", "linkedin", "douyin", "bilibili", "wechat", "line", "discord", "baidu", "weibo", "snapchat", "twitch"];
       if (sources.indexOf(src) < 0) return null;
       var content = String(q.get("utm_content") || "");
-      var contents = ["ko", "zh-TW", "zh-CN", "en"];
+      var contents = ["ko", "zh-TW", "zh-CN", "en", "ja"];
       return contents.indexOf(content) >= 0 ? src + "/" + content : src;
     } catch (e) {
       return null;
@@ -493,7 +497,13 @@ window.TeaFaiSupabase = (function () {
   function referrerHost() {
     try {
       var r = document.referrer;
-      if (r && r.indexOf("android-app://") === 0) return "io.github.choitea.teakipedia";
+      if (r && r.indexOf("android-app://") === 0) {
+        /* 구글 검색 앱에서 넘어온 경우도 구글검색 유입으로 기록합니다(2026-12-21 CHOI 지시).
+           그 밖의 앱 패키지는 티키피디아 자체로 뭉치지 않고 패키지명 그대로 남깁니다. */
+        if (r.indexOf("com.google.android.googlequicksearchbox") >= 0) return "google";
+        if (r.indexOf("io.github.choitea.teakipedia") >= 0) return "io.github.choitea.teakipedia";
+        return r.slice("android-app://".length).split("/")[0].slice(0, 100) || "direct";
+      }
       if (!r) return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
       var h = new URL(r).hostname.toLowerCase();
       if (!h || h === window.location.hostname) {
@@ -569,7 +579,7 @@ window.TeaFaiSupabase = (function () {
       ["instagram", "instagram"], ["youtube", "youtube"], ["youtu.be", "youtube"],
       ["tiktok", "tiktok"], ["xiaohongshu", "xiaohongshu"], ["rednote", "xiaohongshu"],
       ["threads", "threads"], ["facebook", "facebook"], ["fb.com", "facebook"],
-      ["blog.naver", "blog"], ["naver", "naver"], ["google", "google"],
+      ["blog.naver", "blog"], ["naver", "naver"], ["googlequicksearchbox", "google"], ["google", "google"],
       ["kakao", "kakao"], ["whatsapp", "whatsapp"], ["telegram", "telegram"], ["t.me", "telegram"],
       ["pinterest", "pinterest"], ["reddit", "reddit"], ["linkedin", "linkedin"],
       ["douyin", "douyin"], ["bilibili", "bilibili"], ["wechat", "wechat"], ["weixin", "wechat"],
