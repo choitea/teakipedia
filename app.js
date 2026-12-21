@@ -9061,7 +9061,9 @@
   /* 입점 매장 카드 틀 — 홍콩티 기준 하나로 통일 (2026-12-21 CHOI 지시).
      모든 입점 매장이 이 함수 하나로 그려지며, 구성·순서·표시 방식이 같다:
      사진(최대 5장) → 배지·영업 상태 → 이름 → 지역·가까운 역 → 소개 →
-     대표메뉴(최대 10종, 2열) → 영업시간 → 메뉴판 사진 → 오시는 길 주소 →
+     대표메뉴(최대 10종) → 영업시간 → 메뉴판 사진 → 오시는 길 주소 →
+     멤버십 화면에서는 대표메뉴 왼쪽·영업시간 오른쪽으로 좌우로 나누고,
+     오시는 길+주소는 왼쪽, 지도 아이콘은 오른쪽에 둔다.
      네이버지도·카카오맵·구글맵 아이콘 버튼 → 전화번호.
      매장별 실제 정보만 각자 것을 쓰고, 없는 정보는 그 칸만 비워 틀이 깨지지 않게 한다. */
   function shopCardHtml(shop) {
@@ -9140,6 +9142,7 @@
       "</b>" +
       (regionLine ? '<span class="sc-region">' + esc(regionLine) + "</span>" : "") +
       (desc ? '<p class="sc-desc">' + linkify(esc(desc)) + "</p>" : "") +
+      (menu.length || hasHours ? '<div class="sc-menu-hours">' : "") +
       (menu.length
         ? '<div class="sc-signature" style="grid-template-rows:auto repeat(' +
           Math.ceil(menu.length / 2) +
@@ -9159,12 +9162,17 @@
             .join("") +
           "</div>"
         : "") +
+      (hasHours
+        ? '<div class="sc-hours-block"><h4 class="sc-hours-title">' +
+          esc(t("shop.hours")) +
+          '</h4><ul class="sc-hours">' +
+          hoursRows +
+          "</ul></div>"
+        : "") +
+      (menu.length || hasHours ? "</div>" : "") +
       '<div class="sc-more" data-more="' +
       esc(shop.slug) +
       '">' +
-      (hasHours
-        ? "<h4>" + esc(t("shop.hours")) + '</h4><ul class="sc-hours">' + hoursRows + "</ul>"
-        : "") +
       (shop.hoursNote ? '<p class="sc-note">' + esc(l10n(shop.hoursNote)) + "</p>" : "") +
       (shop.menuPhoto
         ? "<h4>" +
@@ -12313,7 +12321,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1989", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1990", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-13",
+ "updated": "2026-12-21",
  "note": "최상위 파트너 홍콩티(불광점)를 파트너 목록 맨 위에 고정 노출합니다(pinned: 숫자가 클수록 위). 좌표는 카카오맵 주소 지오코딩 결과(2026-11-20), 가격·영업시간은 네이버 스마트플레이스 공개 정보 기준. 16개 언어 문구를 갖습니다. 확인되지 않은 값은 null 로 둡니다. 이 파일은 앱 껍데기 프리캐시에 넣지 않고 stale-while-revalidate 로 갱신합니다.",
  "shops": [
   {
@@ -246,79 +246,7 @@
     },
     {
      "name": {
-      "ko": "마카오 레몬 커피",
-      "en": "Macau lemon coffee",
-      "zh-CN": "澳门柠檬咖啡",
-      "zh-TW": "澳門檸檬咖啡",
-      "ja": "マカオレモンコーヒー",
-      "yue": "澳門檸檬咖啡",
-      "hi": "मकाऊ लेमन कॉफ़ी",
-      "th": "กาแฟมะนาวมาเก๊า",
-      "vi": "Cà phê chanh Ma Cao",
-      "ar": "قهوة الليمون على طريقة ماكاو",
-      "ind": "Kopi lemon Makau",
-      "tur": "Makao limonlu kahvesi",
-      "es": "Café con limón de Macao",
-      "fr": "Café citron de Macao",
-      "ms": "Kopi lemon Makau",
-      "ru": "Лимонный кофе по-макаоскому",
-      "de": "Macao-Zitronenkaffee"
-     },
-     "price": 4500,
-     "signature": false,
-     "teaId": null
-    },
-    {
-     "name": {
-      "ko": "동방미인",
-      "en": "Oriental Beauty",
-      "zh-CN": "东方美人",
-      "zh-TW": "東方美人",
-      "ja": "東方美人",
-      "yue": "東方美人",
-      "hi": "ओरिएंटल ब्यूटी",
-      "th": "ออเรียนทัล บิวตี้",
-      "vi": "Đông Phương Mỹ Nhân",
-      "ar": "الجمال الشرقي",
-      "ind": "Oriental Beauty",
-      "tur": "Oriental Beauty",
-      "es": "Oriental Beauty",
-      "fr": "Oriental Beauty",
-      "ms": "Oriental Beauty",
-      "ru": "Восточная красавица",
-      "de": "Oriental Beauty"
-     },
-     "price": 4500,
-     "signature": false,
-     "teaId": "oolong-beauty"
-    },
-    {
-     "name": {
-      "ko": "행인두부",
-      "en": "Cantonese almond pudding",
-      "zh-CN": "杏仁豆腐",
-      "zh-TW": "杏仁豆腐",
-      "ja": "杏仁豆腐",
-      "yue": "杏仁豆腐",
-      "hi": "कैंटोनीज़ बादाम पुडिंग",
-      "th": "พุดดิ้งอัลมอนด์กวางตุ้ง",
-      "vi": "Pudding hạnh nhân Quảng Đông",
-      "ar": "بودنغ اللوز الكانتوني",
-      "ind": "Puding almond Kanton",
-      "tur": "Kanton badem pudingi",
-      "es": "Pudín de almendras cantonés",
-      "fr": "Pudding cantonais aux amandes",
-      "ms": "Puding badam Kantonis",
-      "ru": "Кантонский миндальный пудинг",
-      "de": "Kantonesischer Mandelpudding"
-     },
-     "price": 5000,
-     "signature": false,
-     "teaId": null
-    },
-    {
-     "name": {
-      "ko": "생강푸딩",
+      "ko": "생강 푸딩",
       "en": "Ginger milk pudding",
       "zh-CN": "姜汁撞奶",
       "zh-TW": "薑汁撞奶",
@@ -414,7 +342,7 @@
     },
     {
      "name": {
-      "ko": "깐소새우",
+      "ko": "칠리새우",
       "en": "Sweet chili shrimp",
       "zh-CN": "干烧虾仁",
       "zh-TW": "乾燒蝦仁",
