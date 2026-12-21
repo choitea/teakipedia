@@ -73,7 +73,7 @@ window.TEAFaiDataYue = (function () {
  },
  "green-biluochun": {
   "t": {
-   "name": "碧螺春",
+   "name": "碧螺春 (洞庭)",
    "oneLine": "康熙帝改名嘅洞庭春芽名茶——捲到好似田螺咁嘅葉，開出桃同杏嘅果香，仲帶住清涼嘅甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克，水溫要低",
@@ -168,7 +168,7 @@ window.TEAFaiDataYue = (function () {
  },
  "green-jeju": {
   "t": {
-   "name": "濟州雨前",
+   "name": "雨前 (濟州)",
    "oneLine": "1979年喺濟州開始、穀雨前採嘅第一片葉——火山土同海風養出嚟嘅葉，散發清新香氣同焙香，柔和咁舒展開嚟。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",
@@ -378,7 +378,7 @@ window.TEAFaiDataYue = (function () {
  },
  "green-hadong": {
   "t": {
-   "name": "河東雨前",
+   "name": "雨前 (河東)",
    "oneLine": "由新羅時代延續到而家嘅河東，穀雨前最早嘅葉——智異山野生茶園帶嚟清新香氣、焙香同綿長鮮味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",
@@ -506,7 +506,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-tieguanyin": {
   "t": {
-   "name": "安溪鐵觀音",
+   "name": "鐵觀音 (安溪)",
    "oneLine": "安溪四大名茶之一。源自觀音岩旁邊一棵茶樹嘅安溪代表烏龍——半球形葉帶嚟蘭花同百合香、忌廉質地同回甘。",
    "oxidation": "30%",
    "ratioNote": "蓋碗110毫升配7克",
@@ -570,7 +570,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-alishan": {
   "t": {
-   "name": "阿里山高山烏龍",
+   "name": "高山烏龍 (阿里山)",
    "oneLine": "1980年代跟住高山茶熱潮擴展開嚟嘅阿里山烏龍——厚葉帶嚟蘭花、忌廉同青蘋果香，甜味清澈綿長。",
    "oxidation": "20%",
    "ratioNote": "150毫升配6克",
@@ -640,7 +640,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-pouchong": {
   "t": {
-   "name": "包種茶",
+   "name": "包種茶 (文山)",
    "oneLine": "因為以前用紙包住嚟保存香氣而得名嘅文山輕烏龍——發酵度接近綠茶，令蘭花同梔子香清澈輕盈。",
    "oxidation": "8~12%",
    "ratioNote": "150毫升配3克",
@@ -938,7 +938,7 @@ window.TEAFaiDataYue = (function () {
  },
  "black-sikkim": {
   "t": {
-   "name": "錫金泰米",
+   "name": "泰米 (錫金)",
    "oneLine": "印度第一個全境有機邦錫金唯一茶園出產嘅茶——喜馬拉雅高地綻放花香同淡淡麝香葡萄，茶身柔和。",
    "oxidation": "90%",
    "ratioNote": "200毫升配3克",
@@ -2251,7 +2251,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-huangzhi": {
  "t": {
-  "name": "黃枝香單叢",
+  "name": "單叢 (黃枝香)",
   "oneLine": "單株鳳凰單叢，梔子香係茶葉本身有嘅，唔係加花——梔子甜香同熟果味，收尾清澈。",
   "oxidation": "大約40%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2273,7 +2273,7 @@ window.TEAFaiDataYue = (function () {
 },
   "oolong-dancong-moli": {
  "t": {
-  "name": "茉莉花香單叢",
+  "name": "單叢 (茉莉花香)",
   "oneLine": "單株鳳凰單叢，茉莉花香係茶葉本身有嘅，唔係加花——茉莉花甜香同熟果味，收尾清澈。",
   "oxidation": "大約40%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2295,7 +2295,7 @@ window.TEAFaiDataYue = (function () {
 },
   "oolong-dancong-yangmei": {
  "t": {
-  "name": "楊梅香單叢",
+  "name": "單叢 (楊梅香)",
   "oneLine": "單株鳳凰單叢，楊梅香係茶葉本身有嘅，唔係加花——楊梅甜香同熟果味，收尾清澈。",
   "oxidation": "大約40%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2317,7 +2317,7 @@ window.TEAFaiDataYue = (function () {
 },
   "oolong-dancong-huangcha": {
  "t": {
-  "name": "黃茶香單叢",
+  "name": "單叢 (黃茶香)",
   "oneLine": "單株鳳凰單叢，黃茶香係茶葉本身有嘅，唔係加花——黃茶甜香同熟果味，收尾清澈。",
   "oxidation": "大約40%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2339,7 +2339,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-xingren": {
  "t": {
-  "name": "杏仁香單叢",
+  "name": "單叢 (杏仁香)",
   "oneLine": "以炒杏仁命名嘅單株鳳凰單叢——烘烤堅果香由短暫嘅苦邊轉成甜味，入口順滑。",
   "oxidation": "大約45%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2361,7 +2361,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-rougui": {
  "t": {
-  "name": "肉桂香單叢",
+  "name": "單叢 (肉桂香)",
   "oneLine": "鳳凰單叢天然帶肉桂味，同武夷肉桂品種冇關——辛香溫暖，焙火香淡淡，湯體豐厚，餘韻悠長。",
   "oxidation": "大約50%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2383,7 +2383,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-guihua": {
  "t": {
-  "name": "桂花香單叢",
+  "name": "單叢 (桂花香)",
   "oneLine": "天然香型，桂花香喺茶葉本身入面，唔同窨花烏龍——甜美花香疊住杏桃味，收尾清澈。",
   "oxidation": "大約35%",
   "ratioNote": "120毫升蓋碗配5克",
@@ -2405,7 +2405,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-zhilan": {
  "t": {
-  "name": "芝蘭香單叢",
+  "name": "單叢 (芝蘭香)",
   "oneLine": "以芝蘭香喺單叢香型入面排得幾前嘅單株茶——蘭香高雅，甜味細膩，餘韻清澈悠長。",
   "oxidation": "大約40%",
   "ratioNote": "120毫升蓋碗配5克",
@@ -2427,7 +2427,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-yelai": {
  "t": {
-  "name": "夜來香單叢",
+  "name": "單叢 (夜來香)",
   "oneLine": "甜香濃到好似夜晚開花嘅夜來香咁嘅鳳凰單叢——夜花香同蜜般餘韻，尾韻依然清澈。",
   "oxidation": "大約40%",
   "ratioNote": "120毫升蓋碗配6克",
@@ -2449,7 +2449,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-tongtian": {
  "t": {
-  "name": "通天香單叢",
+  "name": "單叢 (通天香)",
   "oneLine": "因為香氣高揚強勁、好似通天咁而得名嘅鳳凰單叢——第一泡花香就湧出嚟，明亮爽脆，收尾清澈。",
   "oxidation": "大約35%",
   "ratioNote": "120毫升蓋碗配5克",
@@ -2471,7 +2471,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-youhua": {
  "t": {
-  "name": "柚花香單叢",
+  "name": "單叢 (柚花香)",
   "oneLine": "以春天柚花清新香氣命名嘅鳳凰單叢——柚花同柑橘花香，湯體輕盈，甜味分明又清澈。",
   "oxidation": "大約35%",
   "ratioNote": "120毫升蓋碗配5克",
@@ -2559,7 +2559,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-qilai": {
  "t": {
-  "name": "奇萊山高山烏龍",
+  "name": "高山烏龍 (奇萊山)",
   "oneLine": "喺2,000米以上奇萊山雲霧入面、遲啲先畀人發現嘅台灣高山烏龍——花香清澈，口感creamy柔滑，甜味清涼。",
   "oxidation": "20%",
   "ratioNote": "150毫升配6克",
@@ -3087,7 +3087,7 @@ window.TEAFaiDataYue = (function () {
  },
  "green-sanxia-biluochun": {
   "t": {
-   "name": "三峽碧螺春",
+   "name": "碧螺春 (三峽)",
    "oneLine": "承繼江蘇洞庭碧螺春個名、台灣三峽由1940年代延續落嚟嘅綠茶——螺旋葉帶青草香同淡淡果甜。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",
@@ -3417,7 +3417,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-dayuling": {
   "t": {
-   "name": "大禹嶺高山烏龍",
+   "name": "高山烏龍 (大禹嶺)",
    "oneLine": "海拔2300米台灣最高茶區嘅厚葉——清澈花香同清涼嘅甜，喺淺金色湯色入面綻開，幾乎唔澀。",
    "oxidation": "大約20%",
    "ratioNote": "150毫升配6克",
@@ -3439,7 +3439,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-shanlinxi": {
   "t": {
-   "name": "杉林溪高山烏龍",
+   "name": "高山烏龍 (杉林溪)",
    "oneLine": "柳杉林同雲霧之間、海拔1600米嘅高山茶——清澈花香、淡淡青草氣同乾淨嘅甜，清涼咁留喺杯入面。",
    "oxidation": "大約20%",
    "ratioNote": "150毫升配6克",
@@ -3461,7 +3461,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-lishan": {
   "t": {
-   "name": "梨山高山烏龍",
+   "name": "高山烏龍 (梨山)",
    "oneLine": "晝夜溫差大、海拔2000米果園之間嘅高山茶——熟果香同花香、柔和嘅甜，由厚葉入面透出嚟。",
    "oxidation": "大約20%",
    "ratioNote": "150毫升配6克",
@@ -3549,7 +3549,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-muzha-tieguanyin": {
   "t": {
-   "name": "木柵鐵觀音",
+   "name": "鐵觀音 (木柵)",
    "oneLine": "19世紀末以嚟喺台北木柵長時間炭焙嘅鐵觀音——烤果同焦糖嘅濃甜，尾段留一絲炭香。",
    "oxidation": "大約45%",
    "ratioNote": "110毫升蓋碗配7克",
@@ -3571,7 +3571,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-dancong-milan": {
   "t": {
-   "name": "蜜蘭香單叢",
+   "name": "單叢 (蜜蘭香)",
    "oneLine": "鳳凰單叢入面最常見嘅香型，蜜香疊住蘭香——醇厚茶身托住甜香，餘韻悠長。",
    "oxidation": "大約45%",
    "ratioNote": "110毫升蓋碗配7克",
@@ -3681,7 +3681,7 @@ window.TEAFaiDataYue = (function () {
  },
  "black-lapsang-unsmoked": {
   "t": {
-   "name": "正山小種（無煙）",
+   "name": "正山小種 (無煙)",
    "oneLine": "淨係用炭火、唔燻松煙嘅正山小種——乾果、蜂蜜同花香乾淨咁原樣呈現出嚟。",
    "oxidation": "大約90%",
    "ratioNote": "150毫升配3克",
@@ -3946,7 +3946,7 @@ window.TEAFaiDataYue = (function () {
  },
  "blend-moroccan-mint": {
   "t": {
-   "name": "馬格里布（摩洛哥薄荷）",
+   "name": "馬格里布 (摩洛哥薄荷)",
    "oneLine": "中國珠茶加鮮薄荷同糖、高高舉起沖注出泡沫嘅馬格里布茶——薄荷清涼壓住濃甜，熱飲都爽口。",
    "oxidation": "大約5%（綠茶底）",
    "ratioNote": "200毫升配4克，薄荷一揸、糖隨個人口味",
@@ -5046,7 +5046,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-cuiyu": {
   "t": {
-   "name": "翠玉烏龍（台灣）",
+   "name": "翠玉烏龍 (台灣)",
    "oneLine": "台灣茶業改良場1981年命名嘅台茶13號——一開湯，檳榔花同梔子花咁嘅野花香直衝鼻端，尾巴跟住輕盈乾淨嘅甜。",
    "oxidation": "大約18%",
    "ratioNote": "150毫升配4克",
@@ -5245,7 +5245,7 @@ window.TEAFaiDataYue = (function () {
 
  "green-tamaryokucha": {
   "t": {
-   "name": "玉綠茶（嬉野）",
+   "name": "玉綠茶 (嬉野)",
    "oneLine": "佐賀嬉野嘅蒸青綠茶，茶葉唔拉直、捲成勾玉咁嘅彎——慢慢先散開，所以沖幾泡都仲有甜味。",
    "oxidation": "0%",
    "ratioNote": "150毫升配3克",
@@ -5267,7 +5267,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-maoxie": {
   "t": {
-   "name": "毛蟹（安溪）",
+   "name": "毛蟹 (安溪)",
    "oneLine": "安溪四大名茶之一，嫩芽同葉背好多白毫，葉緣鋸齒向下勾似蟹爪，所以叫「毛蟹」——茉莉咁嘅花香同清甜。",
    "oxidation": "大約20%",
    "ratioNote": "150毫升配4克",
@@ -5351,7 +5351,7 @@ window.TEAFaiDataYue = (function () {
   },
   "oolong-qingxin-baozhong": {
     "t": {
-      "name": "青心包種茶",
+      "name": "包種茶 (青心)",
       "oneLine": "用青心烏龍品種輕氧化、條形揉捻做嘅台灣包種茶——有蘭花、梔子咁清澈嘅花香。",
       "oxidation": "8–12%",
       "ratioNote": "3 g / 150 ml",
@@ -5589,7 +5589,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-queshe": {
  "t": {
-  "name": "雀舌（武夷岩茶）",
+  "name": "武夷岩茶 (雀舌)",
   "oneLine": "細而尖嘅葉、發芽好遲嘅傳統名叢武夷岩茶——係同韓國綠茶作舌唔同嘅焙火烏龍。",
   "oxidation": "50%",
   "ratioNote": "蓋碗110毫升配7克",
@@ -5629,7 +5629,7 @@ window.TEAFaiDataYue = (function () {
 },
  "oolong-dancong-jianghua": {
  "t": {
-  "name": "薑花香單叢",
+  "name": "單叢 (薑花香)",
   "oneLine": "鳳凰單叢香型之一——以好似薑花嘅清澈花香同淡淡辛感為特點。",
   "oxidation": "45%",
   "ratioNote": "蓋碗110毫升配6克",
@@ -5849,7 +5849,7 @@ window.TEAFaiDataYue = (function () {
 },
  "green-zijuan-taiwan": {
  "t": {
-  "name": "台灣紫娟綠茶",
+  "name": "紫娟綠茶 (台灣)",
   "oneLine": "喺台灣栽培雲南育成嘅紫娟品種所做嘅綠茶——紫葉、花香同果感係佢嘅特徵。",
   "oxidation": "0%",
   "ratioNote": "200毫升用3克",
@@ -5869,7 +5869,7 @@ window.TEAFaiDataYue = (function () {
 },
  "green-zijuan-yunnan": {
  "t": {
-  "name": "雲南紫娟綠茶",
+  "name": "紫娟綠茶 (雲南)",
   "oneLine": "紫娟品種嘅故鄉雲南所產嘅綠茶——紫葉嘅花香上面，疊住大葉種嘅厚實。",
   "oxidation": "0%",
   "ratioNote": "200毫升用3克",
@@ -8966,7 +8966,7 @@ window.TEAFaiDataYue = (function () {
  },
  "oolong-dancong-yulanxiang": {
   "t": {
-   "name": "玉蘭香單叢",
+   "name": "單叢 (玉蘭香)",
    "oneLine": "帶清澈玉蘭咁嘅花香嘅鳳凰單叢香型——特點係蜜甜同長餘韻。",
    "oxidation": "35%",
    "ratioNote": "蓋碗110毫升配5公克",
@@ -9306,7 +9306,7 @@ window.TEAFaiDataYue = (function () {
  },
  "black-qiyun": {
   "t": {
-   "name": "祁韻（臺茶23號）",
+   "name": "祁韻 (臺茶23號)",
    "oneLine": "由祁門系種子喺臺灣培育嘅小葉種紅茶品種——花果香同橙紅湯色係佢嘅特點。",
    "oxidation": "100%",
    "ratioNote": "200毫升配3公克",

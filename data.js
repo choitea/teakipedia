@@ -1122,7 +1122,7 @@ window.TEAFaiData = (function () {
         brewTip: "Use water around 75–85°C. Hotter water extracts catechin astringency first and masks delicate aromatics; add water to the leaves and steep briefly as the buds unfurl."
       },
       "zh-CN": {
-        name: "碧螺春",
+        name: "碧螺春 (洞庭)",
         oneLine: "以洞庭山早春嫩芽制成——条索细卷、白毫显露，花果清香为其特点。",
         oxidation: "0%",
         ratioNote: "150毫升配3克，低温是关键",
@@ -1135,7 +1135,7 @@ window.TEAFaiData = (function () {
         brewTip: "水温以75–85℃为宜。过热会使儿茶素涩感先突出，掩盖细腻香气；可先投茶后注水，观芽舒展，短时冲泡。"
       },
       "zh-TW": {
-        name: "碧螺春",
+        name: "碧螺春 (洞庭)",
         oneLine: "以洞庭山早春嫩芽製成——條索細捲、白毫顯露，花果清香為其特點。",
         oxidation: "0%",
         ratioNote: "150毫升配3公克，低溫是關鍵",
@@ -1560,7 +1560,7 @@ window.TEAFaiData = (function () {
         brewTip: "70–80 °C. Keep the first pour under 1½ minutes and it won't turn bitter."
       },
       "zh-CN": {
-        name: "济州雨前",
+        name: "雨前 (济州)",
         oneLine: "1979年始于济州、谷雨前采的第一片叶——火山土与海风孕育的叶片散发清新香气与焙香，柔和舒展。",
         oxidation: "0%",
         ratioNote: "150毫升配3克",
@@ -1573,7 +1573,7 @@ window.TEAFaiData = (function () {
         brewTip: "70~80度。第一泡不超过1分30秒就不会涩。"
       },
       "zh-TW": {
-        name: "濟州雨前",
+        name: "雨前 (濟州)",
         oneLine: "1979年始於濟州、穀雨前採的第一片葉——火山土與海風孕育的葉片散發清新香氣與焙香，柔和舒展。",
         oxidation: "0%",
         ratioNote: "150毫升配3公克",
@@ -2522,7 +2522,7 @@ window.TEAFaiData = (function () {
         "These tender pre-Guyu leaves have a delicate aroma, so freeze them in small sealed portions and finish within a month of opening. Check for the current spring harvest and Hadong origin, and buy in small amounts."
       ],
       "zh-CN": [
-        "河东雨前",
+        "雨前 (河东)",
         "新罗时代延续至今的河东，谷雨前最早的叶子——智异山野生茶园带来清新香气、焙香与绵长的鲜味。",
         "0%",
         "150毫升配3克",
@@ -2537,7 +2537,7 @@ window.TEAFaiData = (function () {
         "谷雨前的嫩叶香气细腻，建议小份密封冷冻，开封后一个月内饮用。选购时确认当年春季采制与河东产地，并少量购买。"
       ],
       "zh-TW": [
-        "河東雨前",
+        "雨前 (河東)",
         "新羅時代延續至今的河東，穀雨前最早的葉子——智異山野生茶園帶來清新香氣、焙香與綿長的鮮味。",
         "0%",
         "150毫升配3公克",
@@ -3116,7 +3116,7 @@ window.TEAFaiData = (function () {
         "Qingxiang style loses floral aroma quickly to oxygen and moisture; keep sealed and cool. Roasted tea benefits from resting, and all styles should be kept from strong odours."
       ],
       "zh-CN": [
-        "安溪铁观音",
+        "铁观音 (安溪)",
         "安溪铁观音品种制成的乌龙茶——兰花香清雅，甘甜耐泡。",
         "30%",
         "盖碗110毫升配7克",
@@ -3131,7 +3131,7 @@ window.TEAFaiData = (function () {
         "清香型怕氧气与湿气，花香易散，应密封阴凉保存；焙火型宜静置退火，并远离异味。"
       ],
       "zh-TW": [
-        "安溪鐵觀音",
+        "鐵觀音 (安溪)",
         "安溪鐵觀音品種製成的烏龍茶——蘭花香清雅，甘甜耐泡。",
         "30%",
         "蓋碗110毫升配7公克",
@@ -3416,7 +3416,7 @@ window.TEAFaiData = (function () {
         "Its fresh floral aroma is easily lost to oxygen and moisture. Keep it vacuum-sealed in the fridge, and let the sealed pack reach room temperature before opening so condensation stays off the leaf. Drink soon after opening, and when buying check the harvest season (spring or winter), cultivar and actual growing elevation."
       ],
       "zh-CN": [
-        "阿里山高山乌龙",
+        "高山乌龙 (阿里山)",
         "产于嘉义大阿里山茶区、海拔1000米以上的清香型高山乌龙——兰花般花香、清澈绵长的甘甜与低涩为其特征。",
         "20%",
         "150毫升配6克",
@@ -3431,7 +3431,7 @@ window.TEAFaiData = (function () {
         "清香易受氧气与潮气损害。应真空密封冷藏，取出时保持密封回温，以免结露。开封后尽快饮用；购买时确认采摘季节（春、冬）、品种与实际栽培海拔。"
       ],
       "zh-TW": [
-        "阿里山高山烏龍",
+        "高山烏龍 (阿里山)",
         "產於嘉義大阿里山茶區、海拔1000米以上的清香型高山烏龍——蘭花般花香、清澈綿長的甘甜與低澀為其特徵。",
         "20%",
         "150毫升配6公克",
@@ -3755,7 +3755,7 @@ window.TEAFaiData = (function () {
         brewTip: "Brew briefly at 80–85 °C. Boiling water brings out astringency before the florals, so a lower temperature lets the scent unfold."
       },
       "zh-CN": {
-        name: "文山包种茶",
+        name: "包种茶 (文山)",
         oneLine: "氧化8~12%的条形青茶——以兰花、栀子般的花香与清甜为特征。",
         oxidation: "8~12%",
         ratioNote: "150毫升配3克",
@@ -3768,7 +3768,7 @@ window.TEAFaiData = (function () {
         brewTip: "以80~85℃短泡。沸水会使涩味先于花香出现，降低水温更能看香气的展开。"
       },
       "zh-TW": {
-        name: "文山包種茶",
+        name: "包種茶 (文山)",
         oneLine: "氧化8~12%的條形青茶——以蘭花、梔子般的花香與清甜為特徵。",
         oxidation: "8~12%",
         ratioNote: "150毫升配3公克",
@@ -3870,7 +3870,7 @@ window.TEAFaiData = (function () {
     "keywords": "Qingxin Baozhong Qingxin Oolong pouchong Wenshan Pinglin Taiwan oolong 青心包種茶"
   },
   "zh-CN": {
-    "name": "青心包种茶",
+    "name": "包种茶 (青心)",
     "oneLine": "以青心乌龙品种轻氧化、条形揉捻制成的台湾包种茶——以兰花、栀子般的清澈花香为特征。",
     "oxidation": "8~12%",
     "ratioNote": "150毫升配3克",
@@ -3886,7 +3886,7 @@ window.TEAFaiData = (function () {
     "keywords": "青心包种茶 青心乌龙 包种茶 文山包种 坪林 台湾乌龙"
   },
   "zh-TW": {
-    "name": "青心包種茶",
+    "name": "包種茶 (青心)",
     "oneLine": "以青心烏龍品種輕氧化、條形揉捻製成的台灣包種茶——以蘭花、梔子般的清澈花香為特徵。",
     "oxidation": "8~12%",
     "ratioNote": "150毫升配3公克",
@@ -5127,7 +5127,7 @@ window.TEAFaiData = (function () {
         "The floral aroma's volatility and moisture are the weakness. Keep sealed, cool and dry, and check the flush and harvest year when buying."
       ],
       "zh-CN": [
-        "锡金泰米",
+        "泰米 (锡金)",
         "锡金泰米茶园的正统红茶——白花与淡麝香葡萄轻轻绽放在柔和的汤体之上。",
         "90%",
         "200毫升配3克",
@@ -5142,7 +5142,7 @@ window.TEAFaiData = (function () {
         "弱点是花香易挥发与受潮。应密封置于阴凉干燥处，购买时确认采摘季与采摘年份。"
       ],
       "zh-TW": [
-        "錫金泰米",
+        "泰米 (錫金)",
         "錫金泰米茶園的正統紅茶——白花與淡麝香葡萄輕輕綻放在柔和的湯體之上。",
         "90%",
         "200毫升配3公克",
@@ -6953,7 +6953,7 @@ window.TEAFaiData = (function () {
         "Cui Yu Tsui Yu TTES No.13 Taiwan oolong betel nut flower Mingjian"
       ],
       "zh-CN": [
-        "翠玉乌龙（台湾）",
+        "翠玉乌龙 (台湾)",
         "1981年命名为台茶13号的台湾品种茶——以槟榔花、栀子花般的浓烈花香与轻盈干净的甜味为特点。",
         "约18%",
         "150毫升配4克",
@@ -6969,7 +6969,7 @@ window.TEAFaiData = (function () {
         "翠玉 台茶13号 二九仔 台湾乌龙 槟榔花 名间"
       ],
       "zh-TW": [
-        "翠玉烏龍（台灣）",
+        "翠玉烏龍 (台灣)",
         "1981年命名為台茶13號的台灣品種茶——以檳榔花、梔子花般的濃烈花香與輕盈乾淨的甜味為特點。",
         "約18%",
         "150毫升配4公克",
@@ -8314,7 +8314,7 @@ window.TEAFaiData = (function () {
         "que she wuyi rock tea sparrow tongue famous bush floral"
       ],
       "zh-CN": [
-        "雀舌（武夷岩茶）",
+        "武夷岩茶 (雀舌)",
         "小而尖叶、发芽极晚的传统名丛武夷岩茶——是与韩国绿茶作舌不同的焙火乌龙。",
         "50%",
         "盖碗110毫升配7克",
@@ -8330,7 +8330,7 @@ window.TEAFaiData = (function () {
         "武夷岩茶 雀舌 名丛 花香 焙火"
       ],
       "zh-TW": [
-        "雀舌（武夷岩茶）",
+        "武夷岩茶 (雀舌)",
         "小而尖葉、發芽極晚的傳統名叢武夷岩茶——是與韓國綠茶作舌不同的焙火烏龍。",
         "50%",
         "蓋碗110毫升配7公克",
@@ -8474,7 +8474,7 @@ window.TEAFaiData = (function () {
         "jiang hua xiang dan cong phoenix ginger flower fragrance"
       ],
       "zh-CN": [
-        "姜花香单丛",
+        "单丛 (姜花香)",
         "凤凰单丛香型之一——以似姜花的清澈花香与淡淡辛感为特点。",
         "45%",
         "盖碗110毫升配6克",
@@ -8490,7 +8490,7 @@ window.TEAFaiData = (function () {
         "姜花香单丛 凤凰单丛 姜花香 通天香"
       ],
       "zh-TW": [
-        "薑花香單叢",
+        "單叢 (薑花香)",
         "鳳凰單叢香型之一——以似薑花的清澈花香與淡淡辛感為特點。",
         "45%",
         "蓋碗110毫升配6公克",
@@ -9354,7 +9354,7 @@ window.TEAFaiData = (function () {
         "taiwan zi juan green purple leaf anthocyanin floral"
       ],
       "zh-CN": [
-        "台湾紫娟绿茶",
+        "紫娟绿茶 (台湾)",
         "在台湾栽培云南育成的紫娟品种所制的绿茶——紫叶、花香与果感是其特征。",
         "0%",
         "200毫升配3克",
@@ -9370,7 +9370,7 @@ window.TEAFaiData = (function () {
         "台湾紫娟绿茶 紫叶 花青素 花香"
       ],
       "zh-TW": [
-        "台灣紫娟綠茶",
+        "紫娟綠茶 (台灣)",
         "在台灣栽培雲南育成的紫娟品種所製的綠茶——紫葉、花香與果感是其特徵。",
         "0%",
         "200毫升配3公克",
@@ -9434,7 +9434,7 @@ window.TEAFaiData = (function () {
         "yunnan zi juan green purple leaf anthocyanin large leaf"
       ],
       "zh-CN": [
-        "云南紫娟绿茶",
+        "紫娟绿茶 (云南)",
         "紫娟品种的故乡云南所产的绿茶——紫叶的花香之上，叠着大叶种的厚实。",
         "0%",
         "200毫升配3克",
@@ -9450,7 +9450,7 @@ window.TEAFaiData = (function () {
         "云南紫娟绿茶 紫叶 花青素 大叶种"
       ],
       "zh-TW": [
-        "雲南紫娟綠茶",
+        "紫娟綠茶 (雲南)",
         "紫娟品種的故鄉雲南所產的綠茶——紫葉的花香之上，疊著大葉種的厚實。",
         "0%",
         "200毫升配3公克",
@@ -21717,7 +21717,7 @@ window.TEAFaiData = (function () {
         "yulanxiang dancong phoenix magnolia floral guangdong"
       ],
       "zh-CN": [
-        "玉兰香单丛",
+        "单丛 (玉兰香)",
         "带清澈玉兰般花香的凤凰单丛香型——以蜜甜与长余韵为特点。",
         "35%",
         "盖碗110毫升配5克",
@@ -21733,7 +21733,7 @@ window.TEAFaiData = (function () {
         "玉兰香单丛 凤凰单丛 玉兰香 花香 广东"
       ],
       "zh-TW": [
-        "玉蘭香單叢",
+        "單叢 (玉蘭香)",
         "帶清澈玉蘭般花香的鳳凰單叢香型——以蜜甜與長餘韻為特點。",
         "35%",
         "蓋碗110毫升配5公克",
@@ -23077,7 +23077,7 @@ window.TEAFaiData = (function () {
         "qiyun taiwan tea 23 yuchi black tea qimen"
       ],
       "zh-CN": [
-        "祁韵（台茶23号）",
+        "祁韵 (台茶23号)",
         "由祁门系种子在台湾培育的小叶种红茶品种——花果香与橙红汤色为其特点。",
         "100%",
         "200毫升配3克",
@@ -23093,7 +23093,7 @@ window.TEAFaiData = (function () {
         "祁韵 台茶23号 台湾 红茶 鱼池 祁门"
       ],
       "zh-TW": [
-        "祁韻（臺茶23號）",
+        "祁韻 (臺茶23號)",
         "由祁門系種子在臺灣培育的小葉種紅茶品種——花果香與橙紅湯色為其特點。",
         "100%",
         "200毫升配3公克",
@@ -28030,7 +28030,7 @@ window.TEAFaiData = (function () {
       "keywords": "Sanxia Biluochun Taiwan New Taipei green tea spiral"
     },
     "zh-CN": {
-      "name": "三峡碧螺春",
+      "name": "碧螺春 (三峡)",
       "oneLine": "以台湾三峡青心柑仔制成的螺形炒青绿茶——具清鲜青草香与绿豆般甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
@@ -28046,7 +28046,7 @@ window.TEAFaiData = (function () {
       "keywords": "三峡碧螺春 台湾 新北 绿茶 螺形"
     },
     "zh-TW": {
-      "name": "三峽碧螺春",
+      "name": "碧螺春 (三峽)",
       "oneLine": "以台灣三峽青心柑仔製成的螺形炒青綠茶——具清鮮青草香與綠豆般甘甜。",
       "oxidation": "0%",
       "ratioNote": "150毫升配3克",
@@ -29878,7 +29878,7 @@ window.TEAFaiData = (function () {
       "keywords": "Dayuling high mountain oolong Taiwan 2300 m"
     },
     "zh-CN": {
-      "name": "大禹岭高山乌龙",
+      "name": "高山乌龙 (大禹岭)",
       "oneLine": "以海拔2200米以上高冷地的青心乌龙制成的球形乌龙——清澈花香与清凉甘甜为其特征。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
@@ -29894,7 +29894,7 @@ window.TEAFaiData = (function () {
       "keywords": "大禹岭 高山乌龙 台湾 海拔2300"
     },
     "zh-TW": {
-      "name": "大禹嶺高山烏龍",
+      "name": "高山烏龍 (大禹嶺)",
       "oneLine": "以海拔2200米以上高冷地的青心烏龍製成的球形烏龍——清澈花香與清涼甘甜為其特徵。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
@@ -29994,7 +29994,7 @@ window.TEAFaiData = (function () {
       "keywords": "Shanlinxi oolong Taiwan Zhushan high mountain"
     },
     "zh-CN": {
-      "name": "杉林溪高山乌龙",
+      "name": "高山乌龙 (杉林溪)",
       "oneLine": "以柳杉林与云雾之间高山产区的青心乌龙制成的球形乌龙——清澈花香与干净甘甜为其特征。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
@@ -30010,7 +30010,7 @@ window.TEAFaiData = (function () {
       "keywords": "杉林溪 高山乌龙 台湾 竹山"
     },
     "zh-TW": {
-      "name": "杉林溪高山烏龍",
+      "name": "高山烏龍 (杉林溪)",
       "oneLine": "以柳杉林與雲霧之間高山產區的青心烏龍製成的球形烏龍——清澈花香與乾淨甘甜為其特徵。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
@@ -30227,7 +30227,7 @@ window.TEAFaiData = (function () {
       "keywords": "Lishan oolong Taiwan Taichung Heping fruit"
     },
     "zh-CN": {
-      "name": "梨山高山乌龙",
+      "name": "高山乌龙 (梨山)",
       "oneLine": "台中和平梨山的青心乌龙高山茶——轻氧化带来花香、果香与清甜。",
       "oxidation": "约20%",
       "ratioNote": "150毫升配6克",
@@ -30243,7 +30243,7 @@ window.TEAFaiData = (function () {
       "keywords": "梨山 高山乌龙 台湾 和平 果园"
     },
     "zh-TW": {
-      "name": "梨山高山烏龍",
+      "name": "高山烏龍 (梨山)",
       "oneLine": "臺中和平梨山的青心烏龍高山茶——輕氧化帶來花香、果香與清甜。",
       "oxidation": "約20%",
       "ratioNote": "150毫升配6克",
@@ -30926,7 +30926,7 @@ window.TEAFaiData = (function () {
       "keywords": "Muzha Tieguanyin Taipei charcoal baked oolong"
     },
     "zh-CN": {
-      "name": "木栅铁观音",
+      "name": "铁观音 (木栅)",
       "oneLine": "台北木栅反复炭焙的铁观音——烤果与焦糖的浓甜之后喉韵悠长。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
@@ -30942,7 +30942,7 @@ window.TEAFaiData = (function () {
       "keywords": "木栅铁观音 台北 炭焙 乌龙"
     },
     "zh-TW": {
-      "name": "木柵鐵觀音",
+      "name": "鐵觀音 (木柵)",
       "oneLine": "臺北木柵反覆炭焙的鐵觀音——烤果與焦糖的濃甜之後喉韻悠長。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
@@ -31041,7 +31041,7 @@ window.TEAFaiData = (function () {
       "keywords": "Mi Lan Xiang dancong Phoenix oolong Chaozhou honey orchid"
     },
     "zh-CN": {
-      "name": "蜜兰香单丛",
+      "name": "单丛 (蜜兰香)",
       "oneLine": "凤凰单丛种植最广的香型——兰香叠于蜜般甘甜之上，回甘悠长。",
       "oxidation": "约45%",
       "ratioNote": "110毫升盖碗配7克",
@@ -31057,7 +31057,7 @@ window.TEAFaiData = (function () {
       "keywords": "蜜兰香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
-      "name": "蜜蘭香單叢",
+      "name": "單叢 (蜜蘭香)",
       "oneLine": "鳳凰單叢種植最廣的香型——蘭香疊於蜜般甘甜之上，回甘悠長。",
       "oxidation": "約45%",
       "ratioNote": "110毫升蓋碗配7克",
@@ -31623,7 +31623,7 @@ window.TEAFaiData = (function () {
       "keywords": "Zhengshan Xiaozhong unsmoked Lapsang Wuyi black tea"
     },
     "zh-CN": {
-      "name": "正山小种（无烟）",
+      "name": "正山小种 (无烟)",
       "oneLine": "桐木关正山小种除去松烟的无烟红茶——干果、蜂蜜与花香干净呈现。",
       "oxidation": "约90%",
       "ratioNote": "150毫升配3克",
@@ -31639,7 +31639,7 @@ window.TEAFaiData = (function () {
       "keywords": "正山小种 无烟 武夷山 红茶"
     },
     "zh-TW": {
-      "name": "正山小種（無煙）",
+      "name": "正山小種 (無煙)",
       "oneLine": "桐木關正山小種除去松煙的無煙紅茶——乾果、蜂蜜與花香乾淨呈現。",
       "oxidation": "約90%",
       "ratioNote": "150毫升配3克",
@@ -33253,7 +33253,7 @@ window.TEAFaiData = (function () {
       "keywords": "Moroccan mint tea gunpowder Maghreb spearmint"
     },
     "zh-CN": {
-      "name": "马格里布（摩洛哥薄荷）",
+      "name": "马格里布 (摩洛哥薄荷)",
       "oneLine": "马格里布薄荷茶：中国珠茶加鲜薄荷与糖，高冲起泡——薄荷清凉压住浓甜，热饮也爽口。",
       "oxidation": "约5%（绿茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖随口味",
@@ -33269,7 +33269,7 @@ window.TEAFaiData = (function () {
       "keywords": "摩洛哥薄荷茶 珠茶 马格里布 薄荷"
     },
     "zh-TW": {
-      "name": "馬格里布（摩洛哥薄荷）",
+      "name": "馬格里布 (摩洛哥薄荷)",
       "oneLine": "馬格里布薄荷茶：中國珠茶加鮮薄荷與糖，高沖起泡——薄荷清涼壓住濃甜，熱飲也爽口。",
       "oxidation": "約5%（綠茶坯）",
       "ratioNote": "200毫升配4克，薄荷一把、糖隨口味",
@@ -34520,7 +34520,7 @@ window.TEAFaiData = (function () {
       "keywords": "Qilai high mountain oolong Taiwan gaoshan Hualien"
     },
     "zh-CN": {
-      "name": "奇莱山高山乌龙",
+      "name": "高山乌龙 (奇莱山)",
       "oneLine": "台湾奇莱山一带海拔1400~2060米的高山乌龙——清扬花香与清凉甘甜为其特点。",
       "oxidation": "20%",
       "ratioNote": "150毫升配6克",
@@ -34536,7 +34536,7 @@ window.TEAFaiData = (function () {
       "keywords": "奇莱山 高山乌龙 台湾 花莲"
     },
     "zh-TW": {
-      "name": "奇萊山高山烏龍",
+      "name": "高山烏龍 (奇萊山)",
       "oneLine": "臺灣奇萊山一帶海拔1,400~2——060公尺的高山烏龍，清揚花香與清涼甘甜為其特點。",
       "oxidation": "20%",
       "ratioNote": "150毫升配6公克",
@@ -36376,7 +36376,7 @@ window.TEAFaiData = (function () {
       "keywords": "Xingren Xiang dancong Phoenix oolong Chaozhou almond"
     },
     "zh-CN": {
-      "name": "杏仁香单丛",
+      "name": "单丛 (杏仁香)",
       "oneLine": "因香似烤杏仁得名的凤凰单丛香型——不加杏仁，坚果醇香出自茶叶本身。",
       "oxidation": "约45%",
       "ratioNote": "120毫升盖碗配6克",
@@ -36392,7 +36392,7 @@ window.TEAFaiData = (function () {
       "keywords": "杏仁香 单丛 潮州 凤凰 乌龙 润喉"
     },
     "zh-TW": {
-      "name": "杏仁香單叢",
+      "name": "單叢 (杏仁香)",
       "oneLine": "因香似烤杏仁得名的鳳凰單叢香型——不加杏仁，堅果醇香出自茶葉本身。",
       "oxidation": "約45%",
       "ratioNote": "120毫升蓋碗配6克",
@@ -36494,7 +36494,7 @@ window.TEAFaiData = (function () {
       "keywords": "Rougui Xiang dancong Phoenix oolong Chaozhou cinnamon"
     },
     "zh-CN": {
-      "name": "肉桂香单丛",
+      "name": "单丛 (肉桂香)",
       "oneLine": "因香似肉桂暖香得名的凤凰单丛香型——不加桂皮，与武夷肉桂亦是两种茶。",
       "oxidation": "约50%",
       "ratioNote": "120毫升盖碗配6克",
@@ -36510,7 +36510,7 @@ window.TEAFaiData = (function () {
       "keywords": "肉桂香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
-      "name": "肉桂香單叢",
+      "name": "單叢 (肉桂香)",
       "oneLine": "因香似肉桂暖香得名的鳳凰單叢香型——不加桂皮，與武夷肉桂亦是兩種茶。",
       "oxidation": "約50%",
       "ratioNote": "120毫升蓋碗配6克",
@@ -36612,7 +36612,7 @@ window.TEAFaiData = (function () {
       "keywords": "Guihua Xiang dancong Phoenix oolong Chaozhou osmanthus"
     },
     "zh-CN": {
-      "name": "桂花香单丛",
+      "name": "单丛 (桂花香)",
       "oneLine": "因香似桂花得名的凤凰单丛香型——不加花朵，甜美花香出自茶叶本身。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
@@ -36628,7 +36628,7 @@ window.TEAFaiData = (function () {
       "keywords": "桂花香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
-      "name": "桂花香單叢",
+      "name": "單叢 (桂花香)",
       "oneLine": "因香似桂花得名的鳳凰單叢香型——不加花朵，甜美花香出自茶葉本身。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
@@ -36730,7 +36730,7 @@ window.TEAFaiData = (function () {
       "keywords": "Zhilan Xiang dancong Phoenix oolong Chaozhou orchid"
     },
     "zh-CN": {
-      "name": "芝兰香单丛",
+      "name": "单丛 (芝兰香)",
       "oneLine": "因香似芝兰得名的凤凰单丛香型——不掺兰花，清雅花香出自茶叶本身。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配5克",
@@ -36746,7 +36746,7 @@ window.TEAFaiData = (function () {
       "keywords": "芝兰香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
-      "name": "芝蘭香單叢",
+      "name": "單叢 (芝蘭香)",
       "oneLine": "因香似芝蘭得名的鳳凰單叢香型——不摻蘭花，清雅花香出自茶葉本身。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配5克",
@@ -36848,7 +36848,7 @@ window.TEAFaiData = (function () {
       "keywords": "Yelai Xiang dancong Phoenix oolong Chaozhou night flower"
     },
     "zh-CN": {
-      "name": "夜来香单丛",
+      "name": "单丛 (夜来香)",
       "oneLine": "因甜香似入夜转浓的夜来香得名的凤凰单丛香型——不掺花朵，浓郁甜香出自茶叶本身。",
       "oxidation": "约40%",
       "ratioNote": "120毫升盖碗配6克",
@@ -36864,7 +36864,7 @@ window.TEAFaiData = (function () {
       "keywords": "夜来香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
-      "name": "夜來香單叢",
+      "name": "單叢 (夜來香)",
       "oneLine": "因甜香似入夜轉濃的夜來香得名的鳳凰單叢香型——不摻花朵，濃郁甜香出自茶葉本身。",
       "oxidation": "約40%",
       "ratioNote": "120毫升蓋碗配6克",
@@ -36966,7 +36966,7 @@ window.TEAFaiData = (function () {
       "keywords": "Tongtian Xiang dancong Phoenix oolong Chaozhou high aroma"
     },
     "zh-CN": {
-      "name": "通天香单丛",
+      "name": "单丛 (通天香)",
       "oneLine": "归入姜花香型的凤凰单丛——名字来自香气比喻而非添加材料，以高扬花香与清澈甘甜为特点。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
@@ -36982,7 +36982,7 @@ window.TEAFaiData = (function () {
       "keywords": "通天香 单丛 潮州 凤凰 乌龙 高香"
     },
     "zh-TW": {
-      "name": "通天香單叢",
+      "name": "單叢 (通天香)",
       "oneLine": "歸入薑花香型的鳳凰單叢——名字來自香氣比喻而非添加材料，以高揚花香與清澈甘甜為特點。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
@@ -37084,7 +37084,7 @@ window.TEAFaiData = (function () {
       "keywords": "Youhua Xiang dancong Phoenix oolong Chaozhou pomelo blossom"
     },
     "zh-CN": {
-      "name": "柚花香单丛",
+      "name": "单丛 (柚花香)",
       "oneLine": "因香似柚花得名的凤凰单丛，并未加入花朵——以明亮的柑橘花香与分明甘甜为特点。",
       "oxidation": "约35%",
       "ratioNote": "120毫升盖碗配5克",
@@ -37100,7 +37100,7 @@ window.TEAFaiData = (function () {
       "keywords": "柚花香 单丛 潮州 凤凰 乌龙"
     },
     "zh-TW": {
-      "name": "柚花香單叢",
+      "name": "單叢 (柚花香)",
       "oneLine": "因香似柚花得名的鳳凰單叢，並未加入花朵——以明亮的柑橘花香與分明甘甜為特點。",
       "oxidation": "約35%",
       "ratioNote": "120毫升蓋碗配5克",
