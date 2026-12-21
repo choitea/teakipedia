@@ -2,7 +2,7 @@
    (온라인일 때는 네트워크를 먼저 보고, 새 파일이 오면 캐시를 갱신합니다.
     data/ 아래 파트너·추천 데이터는 캐시를 먼저 주고 뒤에서 갱신하는
     stale-while-revalidate 로 두어, 앱을 다시 설치하지 않아도 내용이 바뀝니다) */
-var CACHE = "teafai-v1988";
+var CACHE = "teafai-v1989";
 var DATA_PREFIX = "data/";
 /* 배포로 CACHE가 바뀌어도 지우지 않는 런타임 캐시 — 언어팩·지연 로딩 파일이
    배포마다 다시 받아지지 않게 따로 둡니다 */
@@ -11,7 +11,7 @@ var ASSETS = [
   "./",
   "./index.html",
   "./offline.html",
-  "./styles.css?v=1193",
+  "./styles.css?v=1194",
   "./manifest.webmanifest",
   "./icons/logo_tea_mark.svg"
 ];
@@ -24,7 +24,7 @@ var MIGRATE = [
   "./data.js?v=1972",
   "./sensory.js?v=4",
   "./features.js?v=1036",
-  "./app.js?v=1262"
+  "./app.js?v=1263"
 ];
 
 self.addEventListener("install", function (event) {
@@ -199,8 +199,8 @@ self.addEventListener("fetch", function (event) {
     return;
   }
 
-  // 첫 화면(껍데기)은 앱처럼 캐시에서 바로 띄우고, 새 껍데기는 뒤에서
-  // 받아 다음 진입 때 적용합니다. 보던 화면이 스스로 새로고침되지는 않습니다.
+  // 첫 화면(껍데기)은 온라인일 때 네트워크를 먼저 봐서 웹과 앱이 같은
+  // 최신 화면을 보여 줍니다. 오프라인이면 캐시된 껍데기로 엽니다.
   var scopePath = new URL(self.registration.scope).pathname;
   if (
     req.mode === "navigate" &&
@@ -222,17 +222,7 @@ self.addEventListener("fetch", function (event) {
                 return shell || caches.match("./offline.html");
               });
             });
-          if (hit) {
-            event.waitUntil(fresh);
-            return hit;
-          }
-          return caches.match("./index.html").then(function (shell) {
-            if (shell) {
-              event.waitUntil(fresh);
-              return shell;
-            }
-            return fresh;
-          });
+          return fresh;
         });
       })
     );
