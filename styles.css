@@ -2637,7 +2637,7 @@ html[lang="zh-TW"] .quiz-q {
 
 .sc-addr-row {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;
   gap: 16px;
   margin-top: 10px;
 }
@@ -2655,6 +2655,12 @@ html[lang="zh-TW"] .quiz-q {
   margin-top: 0;
   margin-left: auto;
   flex: 0 0 auto;
+  align-self: stretch;
+  align-items: stretch;
+}
+
+.sc-addr-row .sc-maplink {
+  justify-content: space-between;
 }
 
 .sc-maps {
