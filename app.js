@@ -5296,13 +5296,9 @@
     box.hidden = false;
     box.innerHTML =
       (full
-        ? '<div class="begin-heads"><div class="begin-head"><h2>' +
-          esc(t("begin.title")) +
-          "</h2><p>" +
+        ? '<div class="begin-heads"><div class="begin-head"><p>' +
           esc(t("begin.sub")) +
-          '</p></div><div class="begin-head"><h2>' +
-          esc(t("begin.examTitle")) +
-          "</h2><p>" +
+          '</p></div><div class="begin-head"><p>' +
           esc(t("begin.examSub")) +
           "</p></div></div>"
         : "") +
