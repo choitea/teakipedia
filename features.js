@@ -553,7 +553,7 @@
      C 구간에 둡니다. */
   var PRICE_REGION_A = { KR: 1, CN: 1, JP: 1, TW: 1, HK: 1, MO: 1, SG: 1 };
   var PRICE_REGION_B = {
-    /* 유럽 전 국가·영토 */
+    /* 유럽 전 국가·영토 — 러시아·동유럽 포함 유럽 전체는 유럽 가격(구간 B) */
     AL:1,AD:1,AM:1,AT:1,AZ:1,AX:1,BY:1,BE:1,BA:1,BG:1,HR:1,CY:1,CZ:1,DK:1,EE:1,FI:1,FO:1,FR:1,GE:1,DE:1,GI:1,GR:1,HU:1,IS:1,IE:1,IM:1,JE:1,GG:1,IT:1,LV:1,LI:1,LT:1,LU:1,MT:1,MD:1,MC:1,ME:1,NL:1,MK:1,NO:1,PL:1,PT:1,RO:1,RU:1,SM:1,RS:1,SK:1,SI:1,ES:1,SE:1,CH:1,UA:1,GB:1,UK:1,VA:1,SJ:1,XK:1,EU:1,FX:1,IC:1,EA:1,
     /* 북미: 미국·캐나다·멕시코·그린란드·중앙아메리카·카리브 전 국가·영토 */
     US:1,CA:1,MX:1,GL:1,BM:1,PM:1,BZ:1,CR:1,SV:1,GT:1,HN:1,NI:1,PA:1,AI:1,AG:1,AW:1,BS:1,BB:1,BQ:1,VG:1,KY:1,CU:1,CW:1,DM:1,DO:1,GD:1,GP:1,HT:1,JM:1,MQ:1,MS:1,PR:1,BL:1,KN:1,LC:1,MF:1,VC:1,SX:1,TT:1,TC:1,VI:1,GU:1,MP:1,AS:1,UM:1,
