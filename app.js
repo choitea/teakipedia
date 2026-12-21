@@ -349,6 +349,72 @@
     }
   }
 
+  /* 모달이 하나라도 열려 있으면 body.modal-open 으로 배경 스크롤을 잠급니다.
+     모달마다 직접 클래스를 떼면 겹쳐 열린 다른 모달까지 풀리므로, 실제 열린
+     모달(.modal·언어/테마/글자 선택 화면·종료 안내)이 있는지 보고 맞춥니다.
+     features.js 의 스마트렌즈 모달처럼 다른 파일이 여닫는 경우도 잡도록
+     hidden·style·class 변화를 지켜봅니다. 토스트가 모달 뒤에 가리는 것은
+     z-index(CSS) 쪽에서 맞춥니다. */
+  function syncModalOpen() {
+    if (!document.body) return;
+    var nodes = document.querySelectorAll(".modal, .lang-picker, #exitArmed");
+    var open = false;
+    for (var i = 0; i < nodes.length; i++) {
+      if (!nodes[i].hidden && nodes[i].style.display !== "none") { open = true; break; }
+    }
+    if (document.body.classList.contains("modal-open") !== open)
+      document.body.classList.toggle("modal-open", open);
+  }
+  var modalSyncQueued = false;
+  function queueModalSync() {
+    if (modalSyncQueued) return;
+    modalSyncQueued = true;
+    var run = function () { modalSyncQueued = false; syncModalOpen(); };
+    if (window.requestAnimationFrame) window.requestAnimationFrame(run);
+    else window.setTimeout(run, 0);
+  }
+  if (window.MutationObserver && document.body) {
+    new MutationObserver(queueModalSync).observe(document.body, {
+      subtree: true, childList: true, attributes: true,
+      attributeFilter: ["hidden", "style", "class"]
+    });
+  }
+
+  /* 키보드가 올라오면 입력칸과 그 폼의 제출 버튼이 가리지 않게 끌어올립니다.
+     제출 버튼이 입력칸 가까이 있는데 화면(visualViewport) 아래로 밀렸으면
+     버튼까지, 멀면 입력칸을 가운데로 스크롤합니다. */
+  function scrollFieldAboveKeyboard(el) {
+    if (!el || document.activeElement !== el) return;
+    var scope = el.closest ? el.closest(".modal, .lang-picker, form") : null;
+    if (!scope) return;
+    var vvH = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    var submit = scope.querySelector('button[type="submit"], input[type="submit"]');
+    var target = el, block = "center";
+    if (submit && submit !== el) {
+      var sr = submit.getBoundingClientRect();
+      var er = el.getBoundingClientRect();
+      if (sr.bottom > vvH && sr.top - er.bottom < vvH * 0.5) { target = submit; block = "end"; }
+    }
+    try { target.scrollIntoView({ block: block, behavior: "smooth" }); }
+    catch (e) { target.scrollIntoView(); }
+  }
+  document.addEventListener("focusin", function (e) {
+    var el = e.target;
+    if (!el || !/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName || "")) return;
+    if (el.type === "checkbox" || el.type === "radio" || el.type === "file" || el.type === "hidden") return;
+    if (!el.closest || !el.closest(".modal, .lang-picker, form")) return;
+    window.setTimeout(function () { scrollFieldAboveKeyboard(el); }, 350);
+  });
+  if (window.visualViewport && window.visualViewport.addEventListener) {
+    var lastVvH = window.visualViewport.height;
+    window.visualViewport.addEventListener("resize", function () {
+      var h = window.visualViewport.height;
+      var shrank = h < lastVvH - 80; /* 키보드가 올라온 경우만 */
+      lastVvH = h;
+      if (shrank) scrollFieldAboveKeyboard(document.activeElement);
+    });
+  }
+
   var toastTimer = null;
   function toast(msg) {
     var node = $("#toast");
@@ -1304,12 +1370,12 @@
     var view = timerView();
     wrap.innerHTML = "";
     if (view.isBag) {
-      var one = document.createElement("button");
-      one.type = "button";
+      /* 티백은 한 번만 우려 고를 포가 없으므로 버튼이 아닌 표시로 둡니다
+         (눌러도 반응 없는 죽은 버튼 방지). 다시 우리기는 시작 버튼이 맡습니다. */
+      var one = document.createElement("div");
       one.className = "steep-btn bag";
       one.setAttribute("aria-pressed", "true");
       one.innerHTML = "<b>" + esc(t("bag.tabBag")) + "</b><span>" + esc(fmtDur(baseSeconds())) + "</span>";
-      one.addEventListener("click", function () {});
       wrap.appendChild(one);
       wrap.className = "steep-row one";
       return;
@@ -3982,7 +4048,7 @@
   function hideExitArmed() {
     var el = $("#exitArmed");
     if (el) { el.hidden = true; el.style.display = "none"; }
-    if (!exitDialogOpen) document.body.classList.remove("modal-open");
+    syncModalOpen();
   }
   function showExitArmed() {
     var el = $("#exitArmed");
@@ -4010,7 +4076,7 @@
     el.querySelector("#exitStay").textContent = exitText("stay");
     el.hidden = false;
     el.style.display = "flex";
-    document.body.classList.add("modal-open");
+    syncModalOpen();
   }
   function exitStep() {
     if (!exitConfirmed || exitSteps > 100) return;
@@ -4056,7 +4122,7 @@
   function closeExitDialog() {
     var modal = $("#exitModal");
     if (modal) modal.hidden = true;
-    document.body.classList.remove("modal-open");
+    syncModalOpen();
     exitDialogOpen = false;
   }
   function showExitDialog() {
@@ -4105,7 +4171,7 @@
     modal.querySelector("[data-exit-cancel].btn").textContent = exitText("cancel");
     modal.querySelector("#exitLeave").textContent = exitText("leave");
     modal.hidden = false;
-    document.body.classList.add("modal-open");
+    syncModalOpen();
     exitDialogOpen = true;
   }
   function exitResume() {
@@ -4367,7 +4433,7 @@
       canvas.height = 10;
       var ctx = canvas.getContext("2d");
       var fontStack = '"Pretendard Variable", Pretendard, "Noto Sans KR", "Noto Sans CJK KR", sans-serif';
-      var rtl = lang === "ar";
+      var rtl = lang === "ar" || lang === "he";
 
       /* 먼저 줄바꿈을 재서 전체 높이를 정합니다 — 품종명부터 연관 차종까지
          세로로 길게 이어지는 이미지입니다 (2026-12-14 CHOI) */
@@ -9061,7 +9127,7 @@
   /* 입점 매장 카드 틀 — 홍콩티 기준 하나로 통일 (2026-12-21 CHOI 지시).
      모든 입점 매장이 이 함수 하나로 그려지며, 구성·순서·표시 방식이 같다:
      사진(최대 5장) → 배지·영업 상태 → 이름 → 지역·가까운 역 → 소개 →
-     대표메뉴(최대 10종) → 영업시간 → 메뉴판 사진 → 오시는 길 주소 →
+     대표메뉴(최대 7종 — 영업시간 7줄과 줄을 맞춤) → 영업시간 → 메뉴판 사진 → 오시는 길 주소 →
      멤버십 화면에서는 대표메뉴 왼쪽·영업시간 오른쪽으로 좌우로 나누고,
      오시는 길+주소는 왼쪽, 지도 아이콘은 오른쪽에 둔다.
      네이버지도·카카오맵·구글맵 아이콘 버튼 → 전화번호.
@@ -9071,7 +9137,7 @@
     var stateText = st.key ? t("shop." + st.key, st.time ? { time: st.time } : null) : "";
     var stateCls = st.key === "open" ? " is-open" : "";
     var name = l10n(shop.name);
-    var menu = (shop.menus || []).slice(0, 10);
+    var menu = (shop.menus || []).slice(0, 7); /* 대표메뉴는 코드에서 7종까지만 표시 */
     var phone = shop.phone || null;
     var regionLine = [l10n(shop.region), l10n(shop.near)].filter(Boolean).join(" · ");
     var desc = l10n(shop.desc);
@@ -9144,9 +9210,8 @@
       (desc ? '<p class="sc-desc">' + linkify(esc(desc)) + "</p>" : "") +
       (menu.length || hasHours ? '<div class="sc-menu-hours">' : "") +
       (menu.length
-        ? '<div class="sc-signature" style="grid-template-rows:auto repeat(' +
-          Math.ceil(menu.length / 2) +
-          ',auto)"><h4 class="sc-menu-title">' +
+        ? /* 배치는 인라인 스타일 없이 CSS 하나로 통일합니다(홈·멤버십 같은 틀) */
+          '<div class="sc-signature"><h4 class="sc-menu-title">' +
           esc(t("shop.menu")) +
           "</h4>" +
           menu
@@ -9236,7 +9301,7 @@
   }
 
   /* 이 차를 메뉴에 두거나 판매하는 파트너 티룸.
-     대표메뉴 10종에 다 담기지 않는 판매 차종은 shops.json 의 teaIds 로 잇습니다. */
+     대표메뉴 7종에 다 담기지 않는 판매 차종은 shops.json 의 teaIds 로 잇습니다. */
   function shopsForTea(teaId) {
     return (PARTNER.shops || []).filter(function (shop) {
       return (
@@ -10281,79 +10346,6 @@
   /* ============================================================
      7. 커뮤니티 — 로컬 저장 + Supabase 어댑터
      ============================================================ */
-  var SEED_POSTS = [
-    {
-      id: "seed-1",
-      seed: true,
-      type: "review",
-      teaId: "blend-earlgrey",
-      teaName: "얼 그레이",
-      nickname: "베르가못",
-      yue: { teaName: "伯爵茶", nickname: "佛手柑", body: "96度沖3分鐘。加奶之前先飲一啖，佛手柑香即刻標上嚟。第二泡沖4分鐘就啱啱好。" },
-      body: "96도에서 3분. 우유를 넣기 전에 한 모금 마셔 보니 베르가못이 확 올라옵니다. 두 번째 우리는 4분이 딱이었어요.",
-      likes: 14,
-      helpful: 9,
-      createdAt: Date.parse("2026-11-20T21:10:00+09:00"),
-      lang: "ko"
-    },
-    {
-      id: "seed-2",
-      seed: true,
-      type: "bag",
-      bagId: "twinings-earl-grey",
-      teaName: "트와이닝스 얼 그레이",
-      nickname: "주전자",
-      yue: { teaName: "Twinings 伯爵茶", nickname: "茶壺", body: "公司茶水房日日飲嘅茶包。95度飲水機水沖3分鐘，香已經夠。加奶會有啲淋，我多數淨飲。" },
-      body: "회사 탕비실에서 늘 마시는 티백. 95도 정수기 물에 3분 두면 향이 충분합니다. 우유를 넣으면 조금 눅눅해져서 저는 맨잔으로 마십니다.",
-      likes: 8,
-      helpful: 6,
-      createdAt: Date.parse("2026-11-19T09:35:00+09:00"),
-      lang: "ko"
-    },
-    {
-      id: "seed-3",
-      seed: true,
-      type: "question",
-      teaId: null,
-      teaName: "",
-      nickname: "첫잔",
-      yue: { teaName: "", nickname: "第一杯", body: "話綠茶要70度沖，但我冇溫度計。滾水倒去另一個杯一次，大約會係幾多度？" },
-      body: "녹차를 70도에서 우리라고 하는데 온도계가 없습니다. 끓인 물을 다른 컵에 한 번 옮기면 대략 몇 도쯤 될까요?",
-      likes: 5,
-      helpful: 11,
-      createdAt: Date.parse("2026-11-18T18:20:00+09:00"),
-      lang: "ko"
-    },
-    {
-      id: "seed-4",
-      seed: true,
-      type: "bag",
-      bagId: "osulloc-sejak",
-      teaName: "오설록 세작 20입",
-      nickname: "제주바람",
-      yue: { teaName: "Osulloc 細雀 20包", nickname: "濟州風", body: "70度1分30秒，跟到足，冇澀味，仲留低果仁般嘅甜。茶包都有啲似原葉茶嘅質感。" },
-      body: "70도 1분 30초, 정확히 지켰더니 떫지 않고 견과 같은 단맛이 남습니다. 티백인데도 잎차 같은 결이 있어요.",
-      likes: 21,
-      helpful: 13,
-      createdAt: Date.parse("2026-11-17T14:05:00+09:00"),
-      lang: "ko"
-    },
-    {
-      id: "seed-5",
-      seed: true,
-      type: "review",
-      teaId: "green-hojicha",
-      teaName: "호지차",
-      nickname: "저녁차",
-      yue: { teaName: "焙茶", nickname: "夜晚茶", body: "90度1分30秒。咖啡因低，夜晚飲都瞓得着。加少少奶，焙香更出。" },
-      body: "90도에서 1분 30초. 카페인이 낮아 밤에 마셔도 잠이 잘 옵니다. 우유를 조금 넣으면 고소함이 더 살아나요.",
-      likes: 6,
-      helpful: 4,
-      createdAt: Date.parse("2026-11-15T22:40:00+09:00"),
-      lang: "ko"
-    }
-  ];
-
   function loadPosts() {
     var raw = storeGet(POSTS_KEY, []);
     return Array.isArray(raw) ? raw : [];
@@ -10558,7 +10550,7 @@
   }
 
   function allPosts() {
-    return SEED_POSTS.concat(remotePosts)
+    return remotePosts.slice()
       .concat(loadPosts())
       .sort(function (a, b) {
         return (b.createdAt || 0) - (a.createdAt || 0);
@@ -10626,7 +10618,7 @@
     var react = loadReactions()[p.id] || {};
     var likeN = (p.likes || 0) + (react.like ? 1 : 0);
     var helpN = (p.helpful || 0) + (react.help ? 1 : 0);
-    /* 예시 글은 광동어 문구를 따로 갖고 있습니다(직접 쓴 글은 그대로) */
+    /* 광동어 문구를 따로 가진 글은 그 문구를 씁니다(직접 쓴 글은 그대로) */
     var yv = lang === "yue" && p.yue ? p.yue : null;
     function pv(field, fallback) {
       return (yv && yv[field]) || fallback || "";
@@ -10667,9 +10659,7 @@
       "</span>" +
       (p.type === "notice"
         ? '<span class="post-badge notice">' + esc(t("comm.noticeBadge")) + "</span>"
-        : p.seed
-          ? '<span class="post-badge">' + esc(t("comm.sample")) + "</span>"
-          : p.remote
+        : p.remote
             ? ""
             : '<span class="post-badge mine">' + esc(t("comm.mine")) + "</span>") +
       "</div>" +
@@ -10754,7 +10744,7 @@
   /* 비구독 회원이면 커뮤니티 본문을 숨기고 잠금 안내를 보여 줍니다 */
   function renderCommunityGate() {
     var locked = communityLocked();
-    ["commLead", "commRules", "commDemoNote", "commFilterChips", "commTeaFilter", "postList", "commHiddenNote"].forEach(function (id) {
+    ["commLead", "commRules", "commFilterChips", "commTeaFilter", "postList", "commHiddenNote"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.hidden = locked;
     });
@@ -10838,18 +10828,9 @@
           return p.type !== "notice";
         })
       );
+    /* 데모 안내는 삭제했습니다(2026-12-21 CHOI 승인). 예전 마크업이 남아 있어도 숨깁니다. */
     var note = $("#commDemoNote");
-    if (note) {
-      var server = window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured();
-      note.innerHTML =
-        "<b>" +
-        esc(t("comm.demoTitle")) +
-        "</b><span>" +
-        esc(t("comm.demoBody")) +
-        "</span><em>" +
-        esc(server ? t("comm.server") : t("comm.local")) +
-        "</em>";
-    }
+    if (note) { note.hidden = true; note.innerHTML = ""; }
     if (!posts.length) {
       list.innerHTML = '<div class="empty">' + esc(t("comm.empty")) + "</div>";
       renderHiddenNote(hiddenIds);
@@ -11071,7 +11052,7 @@
     if (!modal) return;
     renderReportSheet();
     modal.hidden = false;
-    document.body.classList.add("modal-open");
+    syncModalOpen();
     var first = $("#reportReasons .report-reason");
     if (first) first.focus();
   }
@@ -11080,7 +11061,7 @@
     var modal = $("#reportModal");
     if (!modal) return;
     modal.hidden = true;
-    document.body.classList.remove("modal-open");
+    syncModalOpen();
     commState.reportId = null;
     if (commState.reportFocus && commState.reportFocus.focus) {
       try {
@@ -11518,7 +11499,7 @@
     }
     renderApplyMeta();
     modal.hidden = false;
-    document.body.classList.add("modal-open");
+    syncModalOpen();
     var body = $("#applyBody");
     if (body) body.scrollTop = 0;
     var sheet = $(".sheet", modal);
@@ -11532,7 +11513,7 @@
     var modal = $("#applyModal");
     if (!modal) return;
     modal.hidden = true;
-    document.body.classList.remove("modal-open");
+    syncModalOpen();
   }
 
   function applyFormState() {
@@ -12010,6 +11991,7 @@
   function closeLangPicker() {
     var p = $("#langPicker");
     if (p) p.hidden = true;
+    syncModalOpen();
   }
 
   function pickLang(code) {
@@ -12077,6 +12059,7 @@
   function closeThemePicker() {
     var p = $("#themePicker");
     if (p) p.hidden = true;
+    syncModalOpen();
   }
 
   function pickTheme(next) {
@@ -12144,6 +12127,7 @@
   function closeFontPicker() {
     var p = $("#fontPicker");
     if (p) p.hidden = true;
+    syncModalOpen();
   }
 
   function pickFont(next) {
@@ -12171,6 +12155,14 @@
     }
   }
 
+  /* 아랍어·히브리어는 오른쪽에서 왼쪽으로 읽습니다.
+     i18n 의 setDocumentLang 은 아랍어만 잡으므로 여기서 두 언어를 모두 맞춥니다. */
+  function applyDir() {
+    try {
+      document.documentElement.dir = lang === "ar" || lang === "he" ? "rtl" : "ltr";
+    } catch (e) {}
+  }
+
   function setLang(next) {
     var picked = L.normalize(next);
     if (!picked || picked === lang) return;
@@ -12178,12 +12170,13 @@
     L.save(lang);
     L.applyStatic(lang);
     L.setDocumentLang(lang);
+    applyDir();
     D.use(lang);
     L.mountSwitcher($("#langSwitch"), lang, setLang);
     syncLangUI();
     rerender();
     /* 방문 통계 하단 문구도 새 언어로 다시 채웁니다 */
-    try { if (window.TeaFaiSupabase && window.TeaFaiSupabase.fillVisitStats) window.TeaFaiSupabase.fillVisitStats(); } catch (e) {}
+    try { if (window.TeaFaiSupabase) { if (window.TeaFaiSupabase.fillVisitStats) window.TeaFaiSupabase.fillVisitStats(); if (window.TeaFaiSupabase.fillReferrerStats) window.TeaFaiSupabase.fillReferrerStats(); } } catch (e) {}
     renderBanners();
     syncHeaderHeight();
     /* 추가 언어팩이 필요한 언어면 받아온 뒤 번역으로 다시 그립니다 */
@@ -12193,6 +12186,7 @@
   function init() {
     L.applyStatic(lang);
     L.setDocumentLang(lang);
+    applyDir();
     D.use(lang);
     L.mountSwitcher($("#langSwitch"), lang, setLang);
     syncLangUI();
@@ -12204,6 +12198,7 @@
       langOpenBtn.addEventListener("click", function () {
         var p = $("#langPicker");
         if (p) p.hidden = false;
+        syncModalOpen();
       });
     var langBackBtn = $("#langPickerBack");
     if (langBackBtn) langBackBtn.addEventListener("click", closeLangPicker);
@@ -12214,6 +12209,7 @@
       themeOpenBtn.addEventListener("click", function () {
         var p = $("#themePicker");
         if (p) p.hidden = false;
+        syncModalOpen();
       });
     var themeBackBtn = $("#themePickerBack");
     if (themeBackBtn) themeBackBtn.addEventListener("click", closeThemePicker);
@@ -12224,6 +12220,7 @@
       fontOpenBtn.addEventListener("click", function () {
         var p = $("#fontPicker");
         if (p) p.hidden = false;
+        syncModalOpen();
       });
     var fontBackBtn = $("#fontPickerBack");
     if (fontBackBtn) fontBackBtn.addEventListener("click", closeFontPicker);

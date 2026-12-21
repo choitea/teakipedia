@@ -192,7 +192,7 @@
         match: allText(it.title) + " " + allText(it.name) + " " + allText(it.badge),
         sub: "",
         price: it.price_krw || null,
-        /* 다원 회원 상품은 쿠팡이 아니라 회원이 올린 판매 링크로 바로 나갑니다 */
+        /* 다원 상품은 쿠팡이 아니라 회원이 올린 판매 링크로 바로 나갑니다 */
         url: it.vendor === "maker" || cok ? String(it.url) : googleShopUrl(enTitle(it.title)),
         google: it.vendor !== "maker" && !cok,
         maker: it.maker || null,
@@ -431,117 +431,253 @@
   /* ---------------- 사진으로 차 찾기 (Google Vision) ----------------
      사진은 기기에서 축소·EXIF 제거 후 Supabase Edge Function 프록시로만
      보내고 저장하지 않습니다. API 키는 서버 비밀값에만 있습니다.
-     키가 아직 없으면 함수가 not_configured를 돌려주고 "준비 중" 안내가
-     나옵니다. */
+     설정 누락·서버 오류·네트워크 실패는 모두 오류 상태(error)로
+     떨어져 다시 시도 안내가 나옵니다. */
   var CAM_I18N = {
-    ko:{prep:"사진 인식은 준비 중이에요.",tip:"포장의 글자·라벨·로고가 잘 보이게 찍어주세요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 무료 회원 하루 1회, 다우 회원 5회, 다실 회원 10회, 다원 회원 15회까지 쓸 수 있어요.",remain:"오늘 남은 횟수: {n}회",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?",trans:"내 언어로 번역",similar:"비슷한 차 선택",apiUsage:"API 무료사용 {used} / 무료잔여 {remain}",transUsage:"번역 무료사용 {used}자 / 무료잔여 {remain}자"},
-    en:{prep:"Photo recognition is being prepared.",tip:"Please take the photo so the text, label, and logo on the package are clearly visible.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition limits: Free 1/day, Tea Friend 5/day, Tea House 10/day, Maker 15/day.",remain:"Remaining today: {n}",ocr:"Text read from the photo",cand:"Is this the tea?",trans:"Translated for you",similar:"Similar teas",apiUsage:"API free used {used} / free left {remain}",transUsage:"Translation free used {used} chars / free left {remain} chars"},
-    "zh-CN":{prep:"照片识别正在准备中。",tip:"请拍摄时让包装上的文字、标签和标志清晰可见。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别次数：免费会员每天1次，个人会员5次，茶馆会员10次，制茶会员15次。",remain:"今天剩余次数：{n}次",ocr:"从照片中读取的文字",cand:"是这款茶吗？",trans:"译成你的语言",similar:"相似的茶",apiUsage:"API 免费已用 {used} / 免费剩余 {remain}",transUsage:"翻译免费已用 {used} 字 / 免费剩余 {remain} 字"},
-    "zh-TW":{prep:"照片辨識正在準備中。",tip:"請拍攝時讓包裝上的文字、標籤和標誌清晰可見。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識次數：免費會員每天1次，個人會員5次，茶館會員10次，製茶會員15次。",remain:"今天剩餘次數：{n}次",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？",trans:"譯成你的語言",similar:"相似的茶",apiUsage:"API 免費已用 {used} / 免費剩餘 {remain}",transUsage:"翻譯免費已用 {used} 字 / 免費剩餘 {remain} 字"},
-    ja:{prep:"写真認識は準備中です。",tip:"パッケージの文字・ラベル・ロゴがはっきり見えるように撮影してください。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は無料会員1日1回、個人会員5回、茶館会員10回、メーカー会員15回まで使えます。",remain:"本日の残り回数：{n}回",ocr:"写真から読み取った文字",cand:"このお茶ですか？",trans:"あなたの言語に翻訳",similar:"似ているお茶",apiUsage:"API無料使用 {used} / 無料残り {remain}",transUsage:"翻訳無料使用 {used}文字 / 無料残り {remain}文字"},
-    yue:{prep:"相片辨識準備緊。",tip:"影相嗰陣，請令包裝上面嘅文字、標籤同標誌清晰可見。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識次數：免費會員每日1次，個人會員5次，茶館會員10次，製茶會員15次。",remain:"今日剩餘次數：{n}次",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？",trans:"譯做你嘅語言",similar:"相似嘅茶",apiUsage:"API 免費已用 {used} / 免費剩餘 {remain}",transUsage:"翻譯免費已用 {used} 字 / 免費剩餘 {remain} 字"},
-    hi:{prep:"फ़ोटो पहचान तैयार की जा रही है।",tip:"कृपया फ़ोटो ऐसे लें कि पैकेज पर लिखा टेक्स्ट, लेबल और लोगो साफ़ दिखे।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान सीमा: मुफ़्त सदस्य 1/दिन, व्यक्तिगत सदस्य 5/दिन, चायघर सदस्य 10/दिन, निर्माता सदस्य 15/दिन।",remain:"आज शेष: {n} बार",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?",trans:"आपकी भाषा में अनुवाद",similar:"मिलती-जुलती चाय",apiUsage:"API मुफ़्त उपयोग {used} / मुफ़्त शेष {remain}",transUsage:"अनुवाद मुफ़्त उपयोग {used} अक्षर / मुफ़्त शेष {remain} अक्षर"},
-    th:{prep:"การจดจำภาพกำลังเตรียมอยู่",tip:"โปรดถ่ายภาพให้เห็นตัวอักษร ฉลาก และโลโก้บนบรรจุภัณฑ์ชัดเจน",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ โควตาการจดจำภาพ: สมาชิกฟรี 1 ครั้ง/วัน สมาชิกส่วนบุคคล 5 ครั้ง/วัน สมาชิกร้านชา 10 ครั้ง/วัน สมาชิกผู้ผลิต 15 ครั้ง/วัน",remain:"เหลือวันนี้: {n} ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?",trans:"แปลเป็นภาษาของคุณ",similar:"ชาที่คล้ายกัน",apiUsage:"API ใช้ฟรีแล้ว {used} / ฟรีคงเหลือ {remain}",transUsage:"แปลใช้ฟรีแล้ว {used} ตัวอักษร / ฟรีคงเหลือ {remain} ตัวอักษร"},
-    vi:{prep:"Nhận diện ảnh đang được chuẩn bị.",tip:"Hãy chụp sao cho chữ, nhãn và logo trên bao bì hiện rõ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Giới hạn nhận diện ảnh: thành viên miễn phí 1 lần/ngày, thành viên cá nhân 5 lần/ngày, thành viên quán trà 10 lần/ngày, thành viên nhà sản xuất 15 lần/ngày.",remain:"Còn lại hôm nay: {n} lần",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?",trans:"Dịch sang ngôn ngữ của bạn",similar:"Trà tương tự",apiUsage:"API đã dùng miễn phí {used} / miễn phí còn lại {remain}",transUsage:"Dịch đã dùng miễn phí {used} ký tự / miễn phí còn lại {remain} ký tự"},
-    ar:{prep:"التعرف على الصور قيد التحضير.",tip:"يرجى التقاط الصورة بحيث يظهر النص والملصق والشعار على العبوة بوضوح.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. حدود التعرف على الصور: العضو المجاني مرة واحدة يوميًا، العضو الشخصي 5 مرات، عضو بيت الشاي 10 مرة، عضو الصانع 15 مرة.",remain:"المتبقي اليوم: {n} مرة",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟",trans:"مترجم إلى لغتك",similar:"شاي مشابه",apiUsage:"API المجاني المستخدم {used} / المجاني المتبقي {remain}",transUsage:"الترجمة المجانية المستخدمة {used} حرفًا / المجاني المتبقي {remain} حرفًا"},
-    ind:{prep:"Pengenalan foto sedang disiapkan.",tip:"Ambil foto agar teks, label, dan logo pada kemasan terlihat jelas.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Batas pengenalan foto: anggota gratis 1 kali/hari, anggota personal 5 kali/hari, anggota kedai teh 10 kali/hari, anggota produsen 15 kali/hari.",remain:"Sisa hari ini: {n} kali",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?",trans:"Diterjemahkan ke bahasamu",similar:"Teh serupa",apiUsage:"API gratis terpakai {used} / gratis tersisa {remain}",transUsage:"Terjemahan gratis terpakai {used} karakter / gratis tersisa {remain} karakter"},
-    tur:{prep:"Fotoğraf tanıma hazırlanıyor.",tip:"Lütfen fotoğrafı, ambalajdaki yazı, etiket ve logo net görünecek şekilde çekin.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma sınırları: ücretsiz üye günde 1, kişisel üye 5, çay evi üyesi 10, üretici üye 15.",remain:"Bugün kalan: {n} hak",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?",trans:"Dilinde çeviri",similar:"Benzer çaylar",apiUsage:"API ücretsiz kullanılan {used} / ücretsiz kalan {remain}",transUsage:"Çeviri ücretsiz kullanılan {used} karakter / ücretsiz kalan {remain} karakter"},
-    es:{prep:"El reconocimiento de fotos se está preparando.",tip:"Toma la foto de modo que el texto, la etiqueta y el logotipo del envase se vean con claridad.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Límites de reconocimiento: miembro gratuito 1/día, miembro personal 5/día, casa de té 10/día, productor 15/día.",remain:"Restantes hoy: {n}",ocr:"Texto leído de la foto",cand:"¿Es este té?",trans:"Traducido a tu idioma",similar:"Tés similares",apiUsage:"API gratuito usado {used} / gratuito restante {remain}",transUsage:"Traducción gratuita usada {used} caracteres / gratuito restante {remain} caracteres"},
-    fr:{prep:"La reconnaissance photo est en préparation.",tip:"Prenez la photo de façon à ce que le texte, l'étiquette et le logo de l'emballage soient bien visibles.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Limites de reconnaissance : membre gratuit 1/jour, membre personnel 5/jour, maison de thé 10/jour, producteur 15/jour.",remain:"Restant aujourd'hui : {n}",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?",trans:"Traduit dans votre langue",similar:"Thés similaires",apiUsage:"API gratuit utilisé {used} / gratuit restant {remain}",transUsage:"Traduction gratuite utilisée {used} caractères / gratuit restant {remain} caractères"},
-    ms:{prep:"Pengecaman foto sedang disediakan.",tip:"Ambil foto supaya teks, label dan logo pada bungkusan kelihatan jelas.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Had pengecaman foto: ahli percuma 1 kali/hari, ahli peribadi 5 kali/hari, ahli rumah teh 10 kali/hari, ahli pengeluar 15 kali/hari.",remain:"Baki hari ini: {n} kali",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?",trans:"Diterjemah ke bahasa anda",similar:"Teh yang serupa",apiUsage:"API percuma digunakan {used} / percuma berbaki {remain}",transUsage:"Terjemahan percuma digunakan {used} aksara / percuma berbaki {remain} aksara"},
-    de:{prep:"Die Fotoerkennung wird vorbereitet.",tip:"Bitte fotografieren Sie so, dass Text, Etikett und Logo auf der Verpackung gut sichtbar sind.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Limits der Fotoerkennung: kostenloses Mitglied 1/Tag, persönliches Mitglied 5/Tag, Teehaus-Mitglied 10/Tag, Hersteller-Mitglied 15/Tag.",remain:"Heute übrig: {n}",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?",trans:"In Ihre Sprache übersetzt",similar:"Ähnliche Tees",apiUsage:"API kostenlos genutzt {used} / kostenlos übrig {remain}",transUsage:"Übersetzung kostenlos genutzt {used} Zeichen / kostenlos übrig {remain} Zeichen"},
-    ru:{prep:"Распознавание по фото готовится.",tip:"Сфотографируйте так, чтобы текст, этикетка и логотип на упаковке были хорошо видны.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Лимиты распознавания: бесплатный участник — 1 раз в день, личный участник — 5 раз, чайный дом — 10, производитель — 15.",remain:"Осталось сегодня: {n}",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?",trans:"Перевод на ваш язык",similar:"Похожие чаи",apiUsage:"API бесплатно использовано {used} / бесплатно осталось {remain}",transUsage:"Перевод бесплатно использовано {used} символов / бесплатно осталось {remain} символов"},
-    pt:{prep:"O reconhecimento de fotos está sendo preparado.",tip:"Tire a foto de forma que o texto, o rótulo e o logotipo da embalagem fiquem bem visíveis.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Limites de reconhecimento: membro gratuito 1/dia, membro pessoal 5/dia, casa de chá 10/dia, produtor 15/dia.",remain:"Restantes hoje: {n}",ocr:"Texto lido da foto",cand:"É este chá?",trans:"Traduzido para o seu idioma",similar:"Chás semelhantes",apiUsage:"API gratuito usado {used} / gratuito restante {remain}",transUsage:"Tradução gratuita usada {used} caracteres / gratuito restante {remain} caracteres"},
-    pl:{prep:"Rozpoznawanie zdjęć jest w przygotowaniu.",tip:"Zrób zdjęcie tak, aby tekst, etykieta i logo na opakowaniu były wyraźnie widoczne.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Limity rozpoznawania: członek bezpłatny 1 dziennie, członek osobisty 5 dziennie, herbaciarnia 10 dziennie, producent 15 dziennie.",remain:"Pozostało dziś: {n}",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?",trans:"Przetłumaczono na twój język",similar:"Podobne herbaty",apiUsage:"API bezpłatnie użyto {used} / bezpłatnie pozostało {remain}",transUsage:"Tłumaczenie bezpłatnie użyto {used} znaków / bezpłatnie pozostało {remain} znaków"},
-    nl:{prep:"Fotoherkenning wordt voorbereid.",tip:"Maak de foto zo dat de tekst, het etiket en het logo op de verpakking goed zichtbaar zijn.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Limieten voor fotoherkenning: gratis lid 1 per dag, persoonlijk lid 5 per dag, theehuis-lid 10 per dag, producent-lid 15 per dag.",remain:"Vandaag over: {n}",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?",trans:"Vertaald naar jouw taal",similar:"Vergelijkbare theeën",apiUsage:"API gratis gebruikt {used} / gratis over {remain}",transUsage:"Vertaling gratis gebruikt {used} tekens / gratis over {remain} tekens"},
-    mn:{prep:"Зураг таних функц бэлтгэгдэж байна.",tip:"Савлагаан дээрх бичиг, шошго, лого тодорхой харагдахаар зураг аваарай.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних хязгаар: үнэгүй гишүүн өдөрт 1, хувийн гишүүн 5, цайны газар 10, үйлдвэрлэгч 15.",remain:"Өнөөдөр үлдсэн: {n}",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?",trans:"Таны хэл рүү орчуулсан",similar:"Төстэй цайнууд",apiUsage:"API үнэгүй ашигласан {used} / үнэгүй үлдсэн {remain}",transUsage:"Орчуулга үнэгүй ашигласан {used} тэмдэгт / үнэгүй үлдсэн {remain} тэмдэгт"},
-    my:{prep:"ဓာတ်ပုံမှတ်မိခြင်းကို ပြင်ဆင်နေပါသည်။",tip:"ထုပ်ပိုးမှုပေါ်ရှိ စာသား၊ တံဆိပ်နှင့် လိုဂိုတို့ ရှင်းလင်းစွာ မြင်ရအောင် ဓာတ်ပုံရိုက်ပါ။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိမှု ကန့်သတ်ချက်- အခမဲ့အသင်းဝင် တစ်နေ့ ၁ ကြိမ်၊ ကိုယ်ပိုင်အသင်းဝင် ၅ ကြိမ်၊ လက်ဖက်ရည်ဆိုင် အသင်းဝင် ၁၀ ကြိမ်၊ ထုတ်လုပ်သူ အသင်းဝင် ၁၅ ကြိမ်။",remain:"ယနေ့ ကျန်ရှိသည်: {n} ကြိမ်",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?",trans:"သင့်ဘာသာသို့ ဘာသာပြန်ပြီး",similar:"ဆင်တူသော လက်ဖက်ရည်များ",apiUsage:"API အခမဲ့ သုံးပြီး {used} / အခမဲ့ ကျန် {remain}",transUsage:"ဘာသာပြန် အခမဲ့ သုံးပြီး {used} လုံး / အခမဲ့ ကျန် {remain} လုံး"},
-    km:{prep:"ការស្គាល់រូបថតកំពុងរៀបចំ។",tip:"សូមថតរូបឱ្យអក្សរ ស្លាក និងនិមិត្តសញ្ញានៅលើកញ្ចប់មើលឃើញច្បាស់។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួន ៥ ដង/ថ្ងៃ ហាងតែ ១០ ដង/ថ្ងៃ អ្នកផលិត ១៥ ដង/ថ្ងៃ។",remain:"នៅសល់ថ្ងៃនេះ៖ {n} ដង",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?",trans:"បកប្រែជាភាសារបស់អ្នក",similar:"តែស្រដៀងគ្នា",apiUsage:"API ប្រើឥតគិតថ្លៃហើយ {used} / ឥតគិតថ្លៃនៅសល់ {remain}",transUsage:"បកប្រែប្រើឥតគិតថ្លៃហើយ {used} តួអក្សរ / ឥតគិតថ្លៃនៅសល់ {remain} តួអក្សរ"},
-    da:{prep:"Fotogenkendelse er under forberedelse.",tip:"Tag billedet, så teksten, etiketten og logoet på pakken er tydeligt synlige.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag, tehus-medlem 10/dag, producent-medlem 15/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?",trans:"Oversat til dit sprog",similar:"Lignende teer",apiUsage:"API gratis brugt {used} / gratis tilbage {remain}",transUsage:"Oversættelse gratis brugt {used} tegn / gratis tilbage {remain} tegn"},
-    fi:{prep:"Kuvantunnistus on valmisteilla.",tip:"Ota kuva niin, että pakkauksen teksti, etiketti ja logo näkyvät selvästi.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä, teehuonejäsen 10/päivä, valmistajajäsen 15/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?",trans:"Käännetty kielellesi",similar:"Samankaltaiset teet",apiUsage:"API ilmaiseksi käytetty {used} / ilmaiseksi jäljellä {remain}",transUsage:"Käännös ilmaiseksi käytetty {used} merkkiä / ilmaiseksi jäljellä {remain} merkkiä"},
-    it:{prep:"Il riconoscimento fotografico è in preparazione.",tip:"Scatta la foto in modo che testo, etichetta e logo sulla confezione siano ben visibili.",limit:"Hai esaurito il limite di riconoscimento fotografico di oggi. Riprova domani.",privacy:"La foto viene usata solo per il riconoscimento e non viene salvata. Limiti di riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno, sala da tè 10/giorno, produttore 15/giorno.",remain:"Rimanenti oggi: {n}",ocr:"Testo letto dalla foto",cand:"È questo il tè?",trans:"Tradotto nella tua lingua",similar:"Tè simili",apiUsage:"API gratuito usato {used} / gratuito rimasto {remain}",transUsage:"Traduzione gratuita usata {used} caratteri / gratuito rimasto {remain} caratteri"},
-    sv:{prep:"Fotigenkänning förbereds.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag, tehusmedlem 10/dag, tillverkarmedlem 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?",trans:"Översatt till ditt språk",similar:"Liknande teer",apiUsage:"API gratis använt {used} / gratis kvar {remain}",transUsage:"Översättning gratis använt {used} tecken / gratis kvar {remain} tecken"},
-    he:{prep:"זיהוי התמונות בהכנה.",tip:"צלמו כך שהטקסט, התווית והלוגו על האריזה ייראו בבירור.",limit:"השתמשתם במכסת זיהוי התמונות להיום. נסו שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. מכסות זיהוי תמונות: חבר חינמי 1 ביום, חבר אישי 5 ביום, בית תה 10 ביום, יצרן 15 ביום.",remain:"נותר היום: {n}",ocr:"טקסט שנקרא מהתמונה",cand:"זה התה?",trans:"מתורגם לשפה שלך",similar:"תה דומה",apiUsage:"API חינמי בשימוש {used} / חינמי נותר {remain}",transUsage:"תרגום חינמי בשימוש {used} תווים / חינמי נותר {remain} תווים"},
-    tl:{prep:"Inihahanda ang pagkilala sa larawan.",tip:"Kunan ang larawan nang malinaw na nakikita ang teksto, label, at logo sa pakete.",limit:"Naubos mo na ang limitasyon sa pagkilala ng larawan ngayon. Subukan ulit bukas.",privacy:"Ginagamit ang larawan para lamang sa pagkilala at hindi iniimbak. Limitasyon: libreng miyembro 1/araw, personal na miyembro 5/araw, bahay-tsaa 10/araw, gumagawa 15/araw.",remain:"Natitira ngayon: {n}",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?",trans:"Isinalin sa iyong wika",similar:"Magkatulad na tsaa",apiUsage:"API libreng nagamit {used} / libreng natitira {remain}",transUsage:"Pagsasalin libreng nagamit {used} karakter / libreng natitira {remain} karakter"},
-    sw:{prep:"Utambuzi wa picha unaandaliwa.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku, nyumba ya chai 10/siku, mtengenezaji 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?",trans:"Imetafsiriwa kwa lugha yako",similar:"Chai zinazofanana",apiUsage:"API bure imetumika {used} / bure imesalia {remain}",transUsage:"Tafsiri bure imetumika herufi {used} / bure imesalia herufi {remain}"},
-    si:{"cand":"මෙය එම තේ වර්ගයද?","limit":"ඔබ අද ඡායාරූප හඳුනා ගැනීමේ සීමාව භාවිතා කර ඇත. කරුණාකර හෙට නැවත උත්සාහ කරන්න.","ocr":"ඡායාරූපයෙන් කියවූ පෙළ","prep":"ඡායාරූප හඳුනා ගැනීම සූදානම් කරමින් පවතී.","privacy":"ඔබේ ඡායාරූපය හඳුනා ගැනීම සඳහා පමණක් භාවිතා කරන අතර ගබඩා නොකෙරේ. ඡායාරූප හඳුනා ගැනීමේ සීමා: නොමිලේ දිනකට 1, තේ මිතුරා දිනකට 5, තේ ශාලාව දිනකට 10, තේ වත්ත දිනකට 15.","remain":"අද ඉතිරි: {n}","tip":"කරුණාකර ඇසුරුමේ පෙළ, ලේබලය සහ ලාංඡනය පැහැදිලිව පෙනෙන පරිදි ඡායාරූපය ගන්න.",trans:"ඔබේ භාෂාවට පරිවර්තනය කර ඇත",similar:"සමාන තේ වර්ග",apiUsage:"API නොමිලේ භාවිතා කළ {used} / නොමිලේ ඉතිරි {remain}",transUsage:"පරිවර්තනය නොමිලේ භාවිතා කළ අක්ෂර {used} / නොමිලේ ඉතිරි අක්ෂර {remain}"},
-    bn:{"prep":"ছবি শনাক্তকরণ প্রস্তুত করা হচ্ছে।","tip":"অনুগ্রহ করে এমনভাবে ছবি তুলুন যাতে প্যাকেজের লেখা, লেবেল ও লোগো স্পষ্ট দেখা যায়।","limit":"আজকের ছবি শনাক্তকরণের সীমা শেষ হয়ে গেছে। অনুগ্রহ করে আগামীকাল আবার চেষ্টা করুন।","privacy":"আপনার ছবি শুধু শনাক্তকরণের জন্যই ব্যবহৃত হয় এবং সংরক্ষণ করা হয় না। ছবি শনাক্তকরণের সীমা: ফ্রি প্রতিদিন 1 বার, চা বন্ধু প্রতিদিন 5 বার, চা-ঘর প্রতিদিন 10 বার, নির্মাতা প্রতিদিন 15 বার।","remain":"আজ বাকি: {n}","ocr":"ছবি থেকে পড়া লেখা","cand":"এটাই কি সেই চা?",trans:"আপনার ভাষায় অনুবাদ করা হয়েছে",similar:"একই ধরনের চা",apiUsage:"API ফ্রি ব্যবহৃত {used} / ফ্রি বাকি {remain}",transUsage:"অনুবাদ ফ্রি ব্যবহৃত {used} অক্ষর / ফ্রি বাকি {remain} অক্ষর"}
+    ko:{error:"사진 인식에 실패했어요. 연결을 확인하고 잠시 후 다시 시도해 주세요.",tip:"포장의 글자·라벨·로고가 잘 보이게 찍어주세요.",limit:"오늘 사진 인식 횟수를 다 썼어요. 내일 다시 이용해 주세요.",privacy:"사진은 인식에만 쓰이고 저장되지 않아요. 사진 인식은 비구독 회원 하루 1회, 다우 5회, 다실 10회, 다원 15회까지 쓸 수 있어요.",remain:"오늘 남은 횟수: {n}회",ocr:"사진에서 읽은 글자",cand:"이 차가 맞나요?",trans:"내 언어로 번역",similar:"비슷한 차 선택",apiUsage:"API 무료사용 {used} / 무료잔여 {remain}",transUsage:"번역 무료사용 {used}자 / 무료잔여 {remain}자"},
+    en:{error:"Photo recognition failed. Check your connection and try again in a moment.",tip:"Please take the photo so the text, label, and logo on the package are clearly visible.",limit:"You have used today's photo recognition limit. Please try again tomorrow.",privacy:"Your photo is used only for recognition and is not stored. Photo recognition limits: Free 1/day, 다우 5/day, 다실 10/day, 다원 15/day.",remain:"Remaining today: {n}",ocr:"Text read from the photo",cand:"Is this the tea?",trans:"Translated for you",similar:"Similar teas",apiUsage:"API free used {used} / free left {remain}",transUsage:"Translation free used {used} chars / free left {remain} chars"},
+    "zh-CN":{error:"照片识别失败。请检查网络连接，稍后再试。",tip:"请拍摄时让包装上的文字、标签和标志清晰可见。",limit:"今天的照片识别次数已用完，请明天再试。",privacy:"照片仅用于识别，不会保存。照片识别次数：免费会员每天1次，다우5次，다실10次，다원15次。",remain:"今天剩余次数：{n}次",ocr:"从照片中读取的文字",cand:"是这款茶吗？",trans:"译成你的语言",similar:"相似的茶",apiUsage:"API 免费已用 {used} / 免费剩余 {remain}",transUsage:"翻译免费已用 {used} 字 / 免费剩余 {remain} 字"},
+    "zh-TW":{error:"照片辨識失敗。請檢查網路連線，稍後再試。",tip:"請拍攝時讓包裝上的文字、標籤和標誌清晰可見。",limit:"今天的照片辨識次數已用完，請明天再試。",privacy:"照片僅用於辨識，不會保存。照片辨識次數：免費會員每天1次，다우5次，다실10次，다원15次。",remain:"今天剩餘次數：{n}次",ocr:"從照片中讀取的文字",cand:"是這款茶嗎？",trans:"譯成你的語言",similar:"相似的茶",apiUsage:"API 免費已用 {used} / 免費剩餘 {remain}",transUsage:"翻譯免費已用 {used} 字 / 免費剩餘 {remain} 字"},
+    ja:{error:"写真認識に失敗しました。接続を確認して、しばらくしてからもう一度お試しください。",tip:"パッケージの文字・ラベル・ロゴがはっきり見えるように撮影してください。",limit:"本日の写真認識の回数を使い切りました。明日またお試しください。",privacy:"写真は認識にのみ使われ、保存されません。写真認識は無料会員1日1回、다우5回、다실10回、다원15回まで使えます。",remain:"本日の残り回数：{n}回",ocr:"写真から読み取った文字",cand:"このお茶ですか？",trans:"あなたの言語に翻訳",similar:"似ているお茶",apiUsage:"API無料使用 {used} / 無料残り {remain}",transUsage:"翻訳無料使用 {used}文字 / 無料残り {remain}文字"},
+    yue:{error:"相片辨識失敗。請檢查網絡連接，稍後再試。",tip:"影相嗰陣，請令包裝上面嘅文字、標籤同標誌清晰可見。",limit:"今日相片辨識次數用完喇，聽日再試啦。",privacy:"相片只會用嚟辨識，唔會儲存。相片辨識次數：免費會員每日1次，다우5次，다실10次，다원15次。",remain:"今日剩餘次數：{n}次",ocr:"由相片讀到嘅文字",cand:"係呢款茶嗎？",trans:"譯做你嘅語言",similar:"相似嘅茶",apiUsage:"API 免費已用 {used} / 免費剩餘 {remain}",transUsage:"翻譯免費已用 {used} 字 / 免費剩餘 {remain} 字"},
+    hi:{error:"फ़ोटो पहचान विफल रही। अपना कनेक्शन जाँचें और कुछ देर बाद फिर कोशिश करें।",tip:"कृपया फ़ोटो ऐसे लें कि पैकेज पर लिखा टेक्स्ट, लेबल और लोगो साफ़ दिखे।",limit:"आज की फ़ोटो पहचान सीमा पूरी हो गई है। कल फिर कोशिश करें।",privacy:"फ़ोटो केवल पहचान के लिए उपयोग होती है, सहेजी नहीं जाती। फ़ोटो पहचान सीमा: मुफ़्त सदस्य 1/दिन, 다우 5/दिन, 다실 10/दिन, 다원 15/दिन।",remain:"आज शेष: {n} बार",ocr:"फ़ोटो से पढ़ा गया पाठ",cand:"क्या यह वही चाय है?",trans:"आपकी भाषा में अनुवाद",similar:"मिलती-जुलती चाय",apiUsage:"API मुफ़्त उपयोग {used} / मुफ़्त शेष {remain}",transUsage:"अनुवाद मुफ़्त उपयोग {used} अक्षर / मुफ़्त शेष {remain} अक्षर"},
+    th:{error:"การจดจำภาพล้มเหลว โปรดตรวจสอบการเชื่อมต่อและลองอีกครั้งในอีกสักครู่",tip:"โปรดถ่ายภาพให้เห็นตัวอักษร ฉลาก และโลโก้บนบรรจุภัณฑ์ชัดเจน",limit:"ใช้โควตาการจดจำภาพวันนี้ครบแล้ว โปรดลองใหม่พรุ่งนี้",privacy:"ภาพใช้เพื่อการจดจำเท่านั้นและไม่ถูกเก็บไว้ โควตาการจดจำภาพ: สมาชิกฟรี 1 ครั้ง/วัน 다우 5 ครั้ง/วัน 다실 10 ครั้ง/วัน 다원 15 ครั้ง/วัน",remain:"เหลือวันนี้: {n} ครั้ง",ocr:"ข้อความที่อ่านจากภาพ",cand:"ใช่ชานี้หรือไม่?",trans:"แปลเป็นภาษาของคุณ",similar:"ชาที่คล้ายกัน",apiUsage:"API ใช้ฟรีแล้ว {used} / ฟรีคงเหลือ {remain}",transUsage:"แปลใช้ฟรีแล้ว {used} ตัวอักษร / ฟรีคงเหลือ {remain} ตัวอักษร"},
+    vi:{error:"Nhận diện ảnh thất bại. Hãy kiểm tra kết nối và thử lại sau ít phút.",tip:"Hãy chụp sao cho chữ, nhãn và logo trên bao bì hiện rõ.",limit:"Bạn đã dùng hết lượt nhận diện ảnh hôm nay. Hãy thử lại vào ngày mai.",privacy:"Ảnh chỉ dùng để nhận diện và không được lưu. Giới hạn nhận diện ảnh: thành viên miễn phí 1 lần/ngày, 다우 5 lần/ngày, 다실 10 lần/ngày, 다원 15 lần/ngày.",remain:"Còn lại hôm nay: {n} lần",ocr:"Chữ đọc được từ ảnh",cand:"Có phải loại trà này không?",trans:"Dịch sang ngôn ngữ của bạn",similar:"Trà tương tự",apiUsage:"API đã dùng miễn phí {used} / miễn phí còn lại {remain}",transUsage:"Dịch đã dùng miễn phí {used} ký tự / miễn phí còn lại {remain} ký tự"},
+    ar:{error:"فشل التعرف على الصور. تحقق من اتصالك وحاول مرة أخرى بعد قليل.",tip:"يرجى التقاط الصورة بحيث يظهر النص والملصق والشعار على العبوة بوضوح.",limit:"لقد استخدمت حد التعرف على الصور اليوم. حاول مرة أخرى غدًا.",privacy:"تُستخدم الصورة للتعرف فقط ولا تُحفظ. حدود التعرف على الصور: العضو المجاني مرة واحدة يوميًا، 다우 5 مرات، 다실 10 مرة، 다원 15 مرة.",remain:"المتبقي اليوم: {n} مرة",ocr:"النص المقروء من الصورة",cand:"هل هذا هو الشاي؟",trans:"مترجم إلى لغتك",similar:"شاي مشابه",apiUsage:"API المجاني المستخدم {used} / المجاني المتبقي {remain}",transUsage:"الترجمة المجانية المستخدمة {used} حرفًا / المجاني المتبقي {remain} حرفًا"},
+    ind:{error:"Pengenalan foto gagal. Periksa koneksi Anda dan coba lagi sebentar lagi.",tip:"Ambil foto agar teks, label, dan logo pada kemasan terlihat jelas.",limit:"Batas pengenalan foto hari ini sudah habis. Coba lagi besok.",privacy:"Foto hanya digunakan untuk pengenalan dan tidak disimpan. Batas pengenalan foto: anggota gratis 1 kali/hari, 다우 5 kali/hari, 다실 10 kali/hari, 다원 15 kali/hari.",remain:"Sisa hari ini: {n} kali",ocr:"Teks yang dibaca dari foto",cand:"Apakah ini tehnya?",trans:"Diterjemahkan ke bahasamu",similar:"Teh serupa",apiUsage:"API gratis terpakai {used} / gratis tersisa {remain}",transUsage:"Terjemahan gratis terpakai {used} karakter / gratis tersisa {remain} karakter"},
+    tur:{error:"Fotoğraf tanıma başarısız oldu. Bağlantınızı kontrol edip kısa süre sonra tekrar deneyin.",tip:"Lütfen fotoğrafı, ambalajdaki yazı, etiket ve logo net görünecek şekilde çekin.",limit:"Bugünkü fotoğraf tanıma hakkınız doldu. Yarın tekrar deneyin.",privacy:"Fotoğraf yalnızca tanıma için kullanılır, saklanmaz. Fotoğraf tanıma sınırları: ücretsiz üye günde 1, 다우 5, 다실 10, 다원 15.",remain:"Bugün kalan: {n} hak",ocr:"Fotoğraftan okunan metin",cand:"Bu çay mı?",trans:"Dilinde çeviri",similar:"Benzer çaylar",apiUsage:"API ücretsiz kullanılan {used} / ücretsiz kalan {remain}",transUsage:"Çeviri ücretsiz kullanılan {used} karakter / ücretsiz kalan {remain} karakter"},
+    es:{error:"El reconocimiento de fotos falló. Comprueba tu conexión e inténtalo de nuevo en un momento.",tip:"Toma la foto de modo que el texto, la etiqueta y el logotipo del envase se vean con claridad.",limit:"Has agotado el límite de reconocimiento de hoy. Inténtalo mañana.",privacy:"La foto solo se usa para reconocer y no se guarda. Límites de reconocimiento: miembro gratuito 1/día, 다우 5/día, 다실 10/día, 다원 15/día.",remain:"Restantes hoy: {n}",ocr:"Texto leído de la foto",cand:"¿Es este té?",trans:"Traducido a tu idioma",similar:"Tés similares",apiUsage:"API gratuito usado {used} / gratuito restante {remain}",transUsage:"Traducción gratuita usada {used} caracteres / gratuito restante {remain} caracteres"},
+    fr:{error:"La reconnaissance photo a échoué. Vérifiez votre connexion et réessayez dans un instant.",tip:"Prenez la photo de façon à ce que le texte, l'étiquette et le logo de l'emballage soient bien visibles.",limit:"Vous avez atteint la limite de reconnaissance du jour. Réessayez demain.",privacy:"La photo sert uniquement à la reconnaissance et n'est pas conservée. Limites de reconnaissance : membre gratuit 1/jour, 다우 5/jour, 다실 10/jour, 다원 15/jour.",remain:"Restant aujourd'hui : {n}",ocr:"Texte lu sur la photo",cand:"Est-ce ce thé ?",trans:"Traduit dans votre langue",similar:"Thés similaires",apiUsage:"API gratuit utilisé {used} / gratuit restant {remain}",transUsage:"Traduction gratuite utilisée {used} caractères / gratuit restant {remain} caractères"},
+    ms:{error:"Pengecaman foto gagal. Semak sambungan anda dan cuba lagi sebentar lagi.",tip:"Ambil foto supaya teks, label dan logo pada bungkusan kelihatan jelas.",limit:"Had pengecaman foto hari ini telah habis. Cuba lagi esok.",privacy:"Foto hanya digunakan untuk pengecaman dan tidak disimpan. Had pengecaman foto: ahli percuma 1 kali/hari, 다우 5 kali/hari, 다실 10 kali/hari, 다원 15 kali/hari.",remain:"Baki hari ini: {n} kali",ocr:"Teks yang dibaca daripada foto",cand:"Adakah ini tehnya?",trans:"Diterjemah ke bahasa anda",similar:"Teh yang serupa",apiUsage:"API percuma digunakan {used} / percuma berbaki {remain}",transUsage:"Terjemahan percuma digunakan {used} aksara / percuma berbaki {remain} aksara"},
+    de:{error:"Die Fotoerkennung ist fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es gleich noch einmal.",tip:"Bitte fotografieren Sie so, dass Text, Etikett und Logo auf der Verpackung gut sichtbar sind.",limit:"Das heutige Limit für die Fotoerkennung ist erreicht. Bitte morgen erneut versuchen.",privacy:"Das Foto wird nur zur Erkennung verwendet und nicht gespeichert. Limits der Fotoerkennung: kostenloses Mitglied 1/Tag, 다우 5/Tag, 다실 10/Tag, 다원 15/Tag.",remain:"Heute übrig: {n}",ocr:"Aus dem Foto gelesener Text",cand:"Ist es dieser Tee?",trans:"In Ihre Sprache übersetzt",similar:"Ähnliche Tees",apiUsage:"API kostenlos genutzt {used} / kostenlos übrig {remain}",transUsage:"Übersetzung kostenlos genutzt {used} Zeichen / kostenlos übrig {remain} Zeichen"},
+    ru:{error:"Распознавание по фото не удалось. Проверьте соединение и попробуйте ещё раз через минуту.",tip:"Сфотографируйте так, чтобы текст, этикетка и логотип на упаковке были хорошо видны.",limit:"Дневной лимит распознавания исчерпан. Попробуйте завтра.",privacy:"Фото используется только для распознавания и не сохраняется. Лимиты распознавания: бесплатный участник — 1 раз в день, 다우 — 5 раз, 다실 — 10, 다원 — 15.",remain:"Осталось сегодня: {n}",ocr:"Текст, прочитанный с фото",cand:"Это этот чай?",trans:"Перевод на ваш язык",similar:"Похожие чаи",apiUsage:"API бесплатно использовано {used} / бесплатно осталось {remain}",transUsage:"Перевод бесплатно использовано {used} символов / бесплатно осталось {remain} символов"},
+    pt:{error:"O reconhecimento de fotos falhou. Verifique sua conexão e tente novamente em instantes.",tip:"Tire a foto de forma que o texto, o rótulo e o logotipo da embalagem fiquem bem visíveis.",limit:"Você atingiu o limite de reconhecimento de hoje. Tente amanhã.",privacy:"A foto é usada apenas para reconhecimento e não é salva. Limites de reconhecimento: membro gratuito 1/dia, 다우 5/dia, 다실 10/dia, 다원 15/dia.",remain:"Restantes hoje: {n}",ocr:"Texto lido da foto",cand:"É este chá?",trans:"Traduzido para o seu idioma",similar:"Chás semelhantes",apiUsage:"API gratuito usado {used} / gratuito restante {remain}",transUsage:"Tradução gratuita usada {used} caracteres / gratuito restante {remain} caracteres"},
+    pl:{error:"Rozpoznawanie zdjęć nie powiodło się. Sprawdź połączenie i spróbuj ponownie za chwilę.",tip:"Zrób zdjęcie tak, aby tekst, etykieta i logo na opakowaniu były wyraźnie widoczne.",limit:"Wykorzystano dzisiejszy limit rozpoznawania zdjęć. Spróbuj jutro.",privacy:"Zdjęcie służy tylko do rozpoznawania i nie jest zapisywane. Limity rozpoznawania: członek bezpłatny 1 dziennie, 다우 5 dziennie, 다실 10 dziennie, 다원 15 dziennie.",remain:"Pozostało dziś: {n}",ocr:"Tekst odczytany ze zdjęcia",cand:"Czy to ta herbata?",trans:"Przetłumaczono na twój język",similar:"Podobne herbaty",apiUsage:"API bezpłatnie użyto {used} / bezpłatnie pozostało {remain}",transUsage:"Tłumaczenie bezpłatnie użyto {used} znaków / bezpłatnie pozostało {remain} znaków"},
+    nl:{error:"Fotoherkenning is mislukt. Controleer je verbinding en probeer het zo opnieuw.",tip:"Maak de foto zo dat de tekst, het etiket en het logo op de verpakking goed zichtbaar zijn.",limit:"Je hebt de limiet voor fotoherkenning van vandaag bereikt. Probeer het morgen opnieuw.",privacy:"De foto wordt alleen voor herkenning gebruikt en niet opgeslagen. Limieten voor fotoherkenning: gratis lid 1 per dag, 다우 5 per dag, 다실 10 per dag, 다원 15 per dag.",remain:"Vandaag over: {n}",ocr:"Tekst gelezen van de foto",cand:"Is dit de thee?",trans:"Vertaald naar jouw taal",similar:"Vergelijkbare theeën",apiUsage:"API gratis gebruikt {used} / gratis over {remain}",transUsage:"Vertaling gratis gebruikt {used} tekens / gratis over {remain} tekens"},
+    mn:{error:"Зураг таних амжилтгүй боллоо. Холболтоо шалгаад хэсэг хугацааны дараа дахин оролдоно уу.",tip:"Савлагаан дээрх бичиг, шошго, лого тодорхой харагдахаар зураг аваарай.",limit:"Өнөөдрийн зураг таних хязгаар дууслаа. Маргааш дахин оролдоно уу.",privacy:"Зураг зөвхөн танихад хэрэглэгдэж, хадгалагдахгүй. Зураг таних хязгаар: үнэгүй гишүүн өдөрт 1, 다우 5, 다실 10, 다원 15.",remain:"Өнөөдөр үлдсэн: {n}",ocr:"Зургаас уншсан текст",cand:"Энэ цай мөн үү?",trans:"Таны хэл рүү орчуулсан",similar:"Төстэй цайнууд",apiUsage:"API үнэгүй ашигласан {used} / үнэгүй үлдсэн {remain}",transUsage:"Орчуулга үнэгүй ашигласан {used} тэмдэгт / үнэгүй үлдсэн {remain} тэмдэгт"},
+    my:{error:"ဓာတ်ပုံမှတ်မိခြင်း မအောင်မြင်ပါ။ ချိတ်ဆက်မှုကို စစ်ဆေးပြီး ခဏအကြာတွင် ပြန်ကြိုးစားပါ။",tip:"ထုပ်ပိုးမှုပေါ်ရှိ စာသား၊ တံဆိပ်နှင့် လိုဂိုတို့ ရှင်းလင်းစွာ မြင်ရအောင် ဓာတ်ပုံရိုက်ပါ။",limit:"ယနေ့ ဓာတ်ပုံမှတ်မိမှု အကြိမ်ရေ ကုန်သွားပါပြီ။ မနက်ဖြန် ပြန်ကြိုးစားပါ။",privacy:"ဓာတ်ပုံကို မှတ်မိရန်အတွက်သာ သုံးပြီး သိမ်းမထားပါ။ ဓာတ်ပုံမှတ်မိမှု ကန့်သတ်ချက်- အခမဲ့အသင်းဝင် တစ်နေ့ ၁ ကြိမ်၊ 다우 ၅ ကြိမ်၊ 다실 ၁၀ ကြိမ်၊ 다원 ၁၅ ကြိမ်။",remain:"ယနေ့ ကျန်ရှိသည်: {n} ကြိမ်",ocr:"ဓာတ်ပုံမှ ဖတ်ရသော စာသား",cand:"ဒီလက်ဖက်ရည် ဟုတ်ပါသလား?",trans:"သင့်ဘာသာသို့ ဘာသာပြန်ပြီး",similar:"ဆင်တူသော လက်ဖက်ရည်များ",apiUsage:"API အခမဲ့ သုံးပြီး {used} / အခမဲ့ ကျန် {remain}",transUsage:"ဘာသာပြန် အခမဲ့ သုံးပြီး {used} လုံး / အခမဲ့ ကျန် {remain} လုံး"},
+    km:{error:"ការស្គាល់រូបថតបានបរាជ័យ។ សូមពិនិត្យការតភ្ជាប់ ហើយសាកល្បងម្តងទៀតក្នុងពេលបន្តិចទៀត។",tip:"សូមថតរូបឱ្យអក្សរ ស្លាក និងនិមិត្តសញ្ញានៅលើកញ្ចប់មើលឃើញច្បាស់។",limit:"អ្នកបានប្រើអស់ចំនួនស្គាល់រូបថតថ្ងៃនេះហើយ។ សូមសាកល្បងម្តងទៀតនៅថ្ងៃស្អែក។",privacy:"រូបថតប្រើសម្រាប់តែការស្គាល់ប៉ុណ្ណោះ ហើយមិនត្រូវបានរក្សាទុកទេ។ ដែនកំណត់ស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ 다우 ៥ ដង/ថ្ងៃ 다실 ១០ ដង/ថ្ងៃ 다원 ១៥ ដង/ថ្ងៃ។",remain:"នៅសល់ថ្ងៃនេះ៖ {n} ដង",ocr:"អត្ថបទដែលអានពីរូបថត",cand:"តើនេះជាតែនេះមែនទេ?",trans:"បកប្រែជាភាសារបស់អ្នក",similar:"តែស្រដៀងគ្នា",apiUsage:"API ប្រើឥតគិតថ្លៃហើយ {used} / ឥតគិតថ្លៃនៅសល់ {remain}",transUsage:"បកប្រែប្រើឥតគិតថ្លៃហើយ {used} តួអក្សរ / ឥតគិតថ្លៃនៅសល់ {remain} តួអក្សរ"},
+    da:{error:"Fotogenkendelsen mislykkedes. Kontrollér din forbindelse, og prøv igen om lidt.",tip:"Tag billedet, så teksten, etiketten og logoet på pakken er tydeligt synlige.",limit:"Du har brugt dagens grænse for fotogenkendelse. Prøv igen i morgen.",privacy:"Fotoet bruges kun til genkendelse og gemmes ikke. Grænser for fotogenkendelse: gratis medlem 1/dag, 다우 5/dag, 다실 10/dag, 다원-medlem 15/dag.",remain:"Tilbage i dag: {n}",ocr:"Tekst læst fra fotoet",cand:"Er det denne te?",trans:"Oversat til dit sprog",similar:"Lignende teer",apiUsage:"API gratis brugt {used} / gratis tilbage {remain}",transUsage:"Oversættelse gratis brugt {used} tegn / gratis tilbage {remain} tegn"},
+    fi:{error:"Kuvantunnistus epäonnistui. Tarkista yhteytesi ja yritä hetken kuluttua uudelleen.",tip:"Ota kuva niin, että pakkauksen teksti, etiketti ja logo näkyvät selvästi.",limit:"Olet käyttänyt tämän päivän kuvantunnistusrajan. Yritä uudelleen huomenna.",privacy:"Kuvaa käytetään vain tunnistukseen eikä sitä tallenneta. Kuvantunnistuksen rajat: ilmaisjäsen 1/päivä, 다우 5/päivä, 다실 10/päivä, 다원 15/päivä.",remain:"Jäljellä tänään: {n}",ocr:"Kuvasta luettu teksti",cand:"Onko tämä se tee?",trans:"Käännetty kielellesi",similar:"Samankaltaiset teet",apiUsage:"API ilmaiseksi käytetty {used} / ilmaiseksi jäljellä {remain}",transUsage:"Käännös ilmaiseksi käytetty {used} merkkiä / ilmaiseksi jäljellä {remain} merkkiä"},
+    it:{error:"Il riconoscimento fotografico non è riuscito. Controlla la connessione e riprova tra poco.",tip:"Scatta la foto in modo che testo, etichetta e logo sulla confezione siano ben visibili.",limit:"Hai esaurito il limite di riconoscimento fotografico di oggi. Riprova domani.",privacy:"La foto viene usata solo per il riconoscimento e non viene salvata. Limiti di riconoscimento fotografico: membro gratuito 1/giorno, 다우 5/giorno, 다실 10/giorno, 다원 15/giorno.",remain:"Rimanenti oggi: {n}",ocr:"Testo letto dalla foto",cand:"È questo il tè?",trans:"Tradotto nella tua lingua",similar:"Tè simili",apiUsage:"API gratuito usato {used} / gratuito rimasto {remain}",transUsage:"Traduzione gratuita usata {used} caratteri / gratuito rimasto {remain} caratteri"},
+    sv:{error:"Fotigenkänningen misslyckades. Kontrollera anslutningen och försök igen om en stund.",tip:"Ta bilden så att texten, etiketten och logotypen på förpackningen syns tydligt.",limit:"Du har använt dagens gräns för fotigenkänning. Försök igen i morgon.",privacy:"Fotot används bara för igenkänning och sparas inte. Gränser för fotigenkänning: gratismedlem 1/dag, 다우 5/dag, 다실 10/dag, 다원 15/dag.",remain:"Kvar idag: {n}",ocr:"Text läst från fotot",cand:"Är det detta te?",trans:"Översatt till ditt språk",similar:"Liknande teer",apiUsage:"API gratis använt {used} / gratis kvar {remain}",transUsage:"Översättning gratis använt {used} tecken / gratis kvar {remain} tecken"},
+    he:{error:"זיהוי התמונות נכשל. בדקו את החיבור ונסו שוב בעוד רגע.",tip:"צלמו כך שהטקסט, התווית והלוגו על האריזה ייראו בבירור.",limit:"השתמשתם במכסת זיהוי התמונות להיום. נסו שוב מחר.",privacy:"התמונה משמשת לזיהוי בלבד ואינה נשמרת. מכסות זיהוי תמונות: חבר חינמי 1 ביום, 다우 5 ביום, 다실 10 ביום, 다원 15 ביום.",remain:"נותר היום: {n}",ocr:"טקסט שנקרא מהתמונה",cand:"זה התה?",trans:"מתורגם לשפה שלך",similar:"תה דומה",apiUsage:"API חינמי בשימוש {used} / חינמי נותר {remain}",transUsage:"תרגום חינמי בשימוש {used} תווים / חינמי נותר {remain} תווים"},
+    tl:{error:"Nabigo ang pagkilala sa larawan. Suriin ang iyong koneksyon at subukang muli mamaya.",tip:"Kunan ang larawan nang malinaw na nakikita ang teksto, label, at logo sa pakete.",limit:"Naubos mo na ang limitasyon sa pagkilala ng larawan ngayon. Subukan ulit bukas.",privacy:"Ginagamit ang larawan para lamang sa pagkilala at hindi iniimbak. Limitasyon: libreng miyembro 1/araw, 다우 5/araw, 다실 10/araw, 다원 15/araw.",remain:"Natitira ngayon: {n}",ocr:"Tekstong nabasa mula sa larawan",cand:"Ito ba ang tsaa?",trans:"Isinalin sa iyong wika",similar:"Magkatulad na tsaa",apiUsage:"API libreng nagamit {used} / libreng natitira {remain}",transUsage:"Pagsasalin libreng nagamit {used} karakter / libreng natitira {remain} karakter"},
+    sw:{error:"Utambuzi wa picha umeshindwa. Angalia muunganisho wako na ujaribu tena baada ya muda mfupi.",tip:"Piga picha ili maandishi, lebo na nembo kwenye kifungashio vionekane wazi.",limit:"Umetumia kikomo cha utambuzi wa picha cha leo. Jaribu tena kesho.",privacy:"Picha hutumika kwa utambuzi pekee na haihifadhiwi. Vikomo: mwanachama wa bure 1/siku, 다우 5/siku, 다실 10/siku, 다원 15/siku.",remain:"Imesalia leo: {n}",ocr:"Maandishi yaliyosomwa kutoka pichani",cand:"Je, hii ndiyo chai?",trans:"Imetafsiriwa kwa lugha yako",similar:"Chai zinazofanana",apiUsage:"API bure imetumika {used} / bure imesalia {remain}",transUsage:"Tafsiri bure imetumika herufi {used} / bure imesalia herufi {remain}"},
+    si:{"cand":"මෙය එම තේ වර්ගයද?","limit":"ඔබ අද ඡායාරූප හඳුනා ගැනීමේ සීමාව භාවිතා කර ඇත. කරුණාකර හෙට නැවත උත්සාහ කරන්න.","ocr":"ඡායාරූපයෙන් කියවූ පෙළ",error:"ඡායාරූප හඳුනා ගැනීම අසාර්ථක විය. ඔබේ සම්බන්ධතාව පරීක්ෂා කර මොහොතකින් නැවත උත්සාහ කරන්න.","privacy":"ඔබේ ඡායාරූපය හඳුනා ගැනීම සඳහා පමණක් භාවිතා කරන අතර ගබඩා නොකෙරේ. ඡායාරූප හඳුනා ගැනීමේ සීමා: නොමිලේ දිනකට 1, 다우 දිනකට 5, 다실 දිනකට 10, 다원 දිනකට 15.","remain":"අද ඉතිරි: {n}","tip":"කරුණාකර ඇසුරුමේ පෙළ, ලේබලය සහ ලාංඡනය පැහැදිලිව පෙනෙන පරිදි ඡායාරූපය ගන්න.",trans:"ඔබේ භාෂාවට පරිවර්තනය කර ඇත",similar:"සමාන තේ වර්ග",apiUsage:"API නොමිලේ භාවිතා කළ {used} / නොමිලේ ඉතිරි {remain}",transUsage:"පරිවර්තනය නොමිලේ භාවිතා කළ අක්ෂර {used} / නොමිලේ ඉතිරි අක්ෂර {remain}"},
+    bn:{error:"ছবি শনাক্তকরণ ব্যর্থ হয়েছে। সংযোগ পরীক্ষা করে কিছুক্ষণ পরে আবার চেষ্টা করুন।","tip":"অনুগ্রহ করে এমনভাবে ছবি তুলুন যাতে প্যাকেজের লেখা, লেবেল ও লোগো স্পষ্ট দেখা যায়।","limit":"আজকের ছবি শনাক্তকরণের সীমা শেষ হয়ে গেছে। অনুগ্রহ করে আগামীকাল আবার চেষ্টা করুন।","privacy":"আপনার ছবি শুধু শনাক্তকরণের জন্যই ব্যবহৃত হয় এবং সংরক্ষণ করা হয় না। ছবি শনাক্তকরণের সীমা: ফ্রি প্রতিদিন 1 বার, 다우 প্রতিদিন 5 বার, 다실 প্রতিদিন 10 বার, 다원 প্রতিদিন 15 বার।","remain":"আজ বাকি: {n}","ocr":"ছবি থেকে পড়া লেখা","cand":"এটাই কি সেই চা?",trans:"আপনার ভাষায় অনুবাদ করা হয়েছে",similar:"একই ধরনের চা",apiUsage:"API ফ্রি ব্যবহৃত {used} / ফ্রি বাকি {remain}",transUsage:"অনুবাদ ফ্রি ব্যবহৃত {used} অক্ষর / ফ্রি বাকি {remain} অক্ষর"}
   };
   /* 사진 인식 무료 안내 — 무료 하루 1회, 다우부터 하루 5회 */
   var CAM_LOCK_I18N = {
-    ko:{title:"무료 회원은 하루 1회 쓸 수 있어요",body:"사진 인식은 무료 회원 하루 1회, 다우 회원부터 하루 5회까지 쓸 수 있어요."},
-    en:{title:"Free members get 1 use a day",body:"Photo recognition is free once a day; Tea Friend members get 5 uses a day."},
-    "zh-CN":{title:"免费会员每天可用1次",body:"照片识别免费会员每天1次，个人会员每天5次。"},
-    "zh-TW":{title:"免費會員每天可用1次",body:"照片辨識免費會員每天1次，個人會員每天5次。"},
-    ja:{title:"無料会員は1日1回使えます",body:"写真認識は無料会員1日1回、個人会員から1日5回まで使えます。"},
-    yue:{title:"免費會員每日可以用1次",body:"相片辨識免費會員每日1次，個人會員每日5次。"},
-    hi:{title:"मुफ़्त सदस्य दिन में 1 बार उपयोग कर सकते हैं",body:"फ़ोटो पहचान मुफ़्त सदस्यों के लिए दिन में 1 बार, व्यक्तिगत सदस्यों के लिए दिन में 5 बार है।"},
-    th:{title:"สมาชิกฟรีใช้ได้วันละ 1 ครั้ง",body:"การจดจำภาพ สมาชิกฟรีวันละ 1 ครั้ง สมาชิกส่วนบุคคลวันละ 5 ครั้ง"},
-    vi:{title:"Thành viên miễn phí dùng 1 lần mỗi ngày",body:"Nhận diện ảnh: thành viên miễn phí 1 lần/ngày, thành viên cá nhân 5 lần/ngày."},
-    ar:{title:"الأعضاء المجانيون مرة واحدة يوميًا",body:"التعرف على الصور مرة واحدة يوميًا للأعضاء المجانيين، و5 مرات يوميًا للأعضاء الشخصيين."},
-    ind:{title:"Anggota gratis 1 kali sehari",body:"Pengenalan foto: anggota gratis 1 kali/hari, anggota personal 5 kali/hari."},
-    tur:{title:"Ücretsiz üyeler günde 1 kez kullanabilir",body:"Fotoğraf tanıma ücretsiz üyeler için günde 1, kişisel üyeler için günde 5 kezdir."},
-    es:{title:"Los miembros gratuitos tienen 1 uso al día",body:"Reconocimiento de fotos: miembro gratuito 1/día, miembro personal 5/día."},
-    fr:{title:"Les membres gratuits ont 1 usage par jour",body:"Reconnaissance photo : membre gratuit 1/jour, membre personnel 5/jour."},
-    ms:{title:"Ahli percuma 1 kali sehari",body:"Pengecaman foto: ahli percuma 1 kali/hari, ahli peribadi 5 kali/hari."},
-    de:{title:"Kostenlose Mitglieder 1-mal pro Tag",body:"Fotoerkennung: kostenloses Mitglied 1/Tag, persönliches Mitglied 5/Tag."},
-    ru:{title:"Бесплатным участникам — 1 раз в день",body:"Распознавание по фото: бесплатный участник — 1 раз в день, личный — 5 раз в день."},
-    pt:{title:"Membros gratuitos têm 1 uso por dia",body:"Reconhecimento de fotos: membro gratuito 1/dia, membro pessoal 5/dia."},
-    pl:{title:"Członkowie bezpłatni 1 raz dziennie",body:"Rozpoznawanie zdjęć: członek bezpłatny 1 dziennie, członek osobisty 5 dziennie."},
-    nl:{title:"Gratis leden 1 keer per dag",body:"Fotoherkenning: gratis lid 1 per dag, persoonlijk lid 5 per dag."},
-    mn:{title:"Үнэгүй гишүүд өдөрт 1 удаа",body:"Зураг таних: үнэгүй гишүүн өдөрт 1, хувийн гишүүн өдөрт 5 удаа."},
-    my:{title:"အခမဲ့အသင်းဝင်များ တစ်နေ့ ၁ ကြိမ် သုံးနိုင်သည်",body:"ဓာတ်ပုံမှတ်မိခြင်း- အခမဲ့အသင်းဝင် တစ်နေ့ ၁ ကြိမ်၊ ကိုယ်ပိုင်အသင်းဝင် တစ်နေ့ ၅ ကြိမ်။"},
-    km:{title:"សមាជិកឥតគិតថ្លៃប្រើបាន ១ ដងក្នុងមួយថ្ងៃ",body:"ការស្គាល់រូបថត៖ សមាជិកឥតគិតថ្លៃ ១ ដង/ថ្ងៃ សមាជិកផ្ទាល់ខ្លួន ៥ ដង/ថ្ងៃ។"},
-    da:{title:"Gratis medlemmer får 1 brug om dagen",body:"Fotogenkendelse: gratis medlem 1/dag, personligt medlem 5/dag."},
-    fi:{title:"Ilmaisjäsenet saavat 1 käyttökerran päivässä",body:"Kuvantunnistus: ilmaisjäsen 1/päivä, henkilöjäsen 5/päivä."},
-    it:{title:"I membri gratuiti hanno 1 utilizzo al giorno",body:"Riconoscimento fotografico: membro gratuito 1/giorno, membro personale 5/giorno."},
-    sv:{title:"Gratismedlemmar får 1 användning per dag",body:"Fotigenkänning: gratismedlem 1/dag, personlig medlem 5/dag."},
-    he:{title:"חברים חינמיים מקבלים שימוש אחד ביום",body:"זיהוי תמונות: חבר חינמי פעם ביום, חבר אישי 5 פעמים ביום."},
-    tl:{title:"Ang libreng miyembro ay may 1 gamit bawat araw",body:"Pagkilala sa larawan: libreng miyembro 1/araw, personal na miyembro 5/araw."},
-    sw:{title:"Wanachama wa bure hupata matumizi 1 kwa siku",body:"Utambuzi wa picha: mwanachama wa bure 1/siku, mwanachama binafsi 5/siku."},
-    si:{"body":"ඡායාරූප හඳුනා ගැනීම දිනකට එක් වරක් නොමිලේය; තේ මිතුරා සාමාජිකයන්ට දිනකට 5 වතාවක් ලැබේ.","title":"නොමිලේ සාමාජිකයන්ට දිනකට 1 වතාවක් ලැබේ"},
-    bn:{"title":"ফ্রি সদস্যরা প্রতিদিন 1 বার ব্যবহার করতে পারেন","body":"ছবি শনাক্তকরণ প্রতিদিন একবার ফ্রি; চা বন্ধু সদস্যরা প্রতিদিন 5 বার ব্যবহার করতে পারেন।"}
+    ko:{title:"비구독 회원은 하루 1회 쓸 수 있어요"},
+    en:{title:"Free members get 1 use a day"},
+    "zh-CN":{title:"免费会员每天可用1次"},
+    "zh-TW":{title:"免費會員每天可用1次"},
+    ja:{title:"無料会員は1日1回使えます"},
+    yue:{title:"免費會員每日可以用1次"},
+    hi:{title:"मुफ़्त सदस्य दिन में 1 बार उपयोग कर सकते हैं"},
+    th:{title:"สมาชิกฟรีใช้ได้วันละ 1 ครั้ง"},
+    vi:{title:"Thành viên miễn phí dùng 1 lần mỗi ngày"},
+    ar:{title:"الأعضاء المجانيون مرة واحدة يوميًا"},
+    ind:{title:"Anggota gratis 1 kali sehari"},
+    tur:{title:"Ücretsiz üyeler günde 1 kez kullanabilir"},
+    es:{title:"Los miembros gratuitos tienen 1 uso al día"},
+    fr:{title:"Les membres gratuits ont 1 usage par jour"},
+    ms:{title:"Ahli percuma 1 kali sehari"},
+    de:{title:"Kostenlose Mitglieder 1-mal pro Tag"},
+    ru:{title:"Бесплатным участникам — 1 раз в день"},
+    pt:{title:"Membros gratuitos têm 1 uso por dia"},
+    pl:{title:"Członkowie bezpłatni 1 raz dziennie"},
+    nl:{title:"Gratis leden 1 keer per dag"},
+    mn:{title:"Үнэгүй гишүүд өдөрт 1 удаа"},
+    my:{title:"အခမဲ့အသင်းဝင်များ တစ်နေ့ ၁ ကြိမ် သုံးနိုင်သည်"},
+    km:{title:"សមាជិកឥតគិតថ្លៃប្រើបាន ១ ដងក្នុងមួយថ្ងៃ"},
+    da:{title:"Gratis medlemmer får 1 brug om dagen"},
+    fi:{title:"Ilmaisjäsenet saavat 1 käyttökerran päivässä"},
+    it:{title:"I membri gratuiti hanno 1 utilizzo al giorno"},
+    sv:{title:"Gratismedlemmar får 1 användning per dag"},
+    he:{title:"חברים חינמיים מקבלים שימוש אחד ביום"},
+    tl:{title:"Ang libreng miyembro ay may 1 gamit bawat araw"},
+    sw:{title:"Wanachama wa bure hupata matumizi 1 kwa siku"},
+    si:{claim2:"ඡායාරූප හඳුනා ගැනීම දිනකට එක් වරක් නොමිලේය; 다우 සාමාජිකයන්ට දිනකට 5 වතාවක් ලැබේ.","title":"නොමිලේ සාමාජිකයන්ට දිනකට 1 වතාවක් ලැබේ"},
+    bn:{"title":"ফ্রি সদস্যরা প্রতিদিন 1 বার ব্যবহার করতে পারেন","body":"ছবি শনাক্তকরণ প্রতিদিন একবার ফ্রি; 다우 সদস্যরা প্রতিদিন 5 বার ব্যবহার করতে পারেন।"}
   };
 
-  /* 구독료 인상 안내 (2027-02-01 인상, 2026-12-14 CHOI 확정) — 인상 전 가입자는
-     구독 유지 동안 지금 가격 유지. 가격 자체는 바꾸지 않음. */
+  /* 구독료 인상 안내 (2027-02-01 지역별 인상, CHOI 확정) — 등급명은 전 언어
+     다우·다실·다원 동일 표기, 가격만 국가 구간별로 다릅니다. 접속 국가
+     구간 가격을 크게, 다른 구간은 작게 안내합니다. 인상 전 가입자는 구독
+     유지 동안 지금 가격 유지. */
   var EARLY_PRICE_I18N = {
-    ko:{claim:"먼저 선점하세요",body:"2027년 2월 1일부로 구독료가 소폭 인상됩니다. 지금은 프로모션 기간이오니 미리 선점하세요! 다우 월 3,900원(연 39,000원), 다실 월 15,900원(연 159,000원), 다원 월 27,900원(연 279,000원)으로 바뀌며, 지금 구독하시면 구독을 유지하는 동안 지금 가격 그대로 이용하실 수 있어요."},
-    en:{claim:"Lock in this price",body:"Subscription prices rise slightly on February 1, 2027: Personal ₩3,900/month (₩39,000/year), Tea house ₩15,900/month (₩159,000/year), Maker ₩27,900/month (₩279,000/year). Subscribe now and keep today's price for as long as your subscription stays active. Lock it in early!"},
-    "zh-CN":{claim:"先锁定价格",body:"2027年2月1日起订阅费小幅上调：个人会员每月 3,900 韩元（每年 39,000 韩元），茶馆会员每月 15,900 韩元（每年 159,000 韩元），厂商会员每月 27,900 韩元（每年 279,000 韩元）。现在订阅，只要保持订阅，就能一直按现在的价格使用。请提前锁定！"},
-    "zh-TW":{claim:"先鎖定價格",body:"2027年2月1日起訂閱費小幅上調：個人會員每月 3,900 韓元（每年 39,000 韓元），茶館會員每月 15,900 韓元（每年 159,000 韓元），廠商會員每月 27,900 韓元（每年 279,000 韓元）。現在訂閱，只要保持訂閱，就能一直按現在的價格使用。請提前鎖定！"},
-    ja:{claim:"今の価格を確保",body:"現在の価格はリリース記念価格です。通常料金に上がる前に加入すれば、購読を続ける間、今の価格のまま利用できます。お早めに確保してください。"},
-    yue:{claim:"先鎖定價錢",body:"2027年2月1號起訂閱費會小幅上調：個人會員每月 3,900 韓圜（每年 39,000 韓圜），茶館會員每月 15,900 韓圜（每年 159,000 韓圜），廠商會員每月 27,900 韓圜（每年 279,000 韓圜）。而家訂閱，只要保持訂閱，就可以一直用而家嘅價錢。快啲先鎖定啦！"},
-    hi:{claim:"कीमत पहले लॉक करें",body:"ये लॉन्च कीमतें हैं। नियमित कीमतें लागू होने से पहले जुड़ें और जब तक आपकी सदस्यता चालू रहे, आज की कीमत बनाए रखें। पहले ही लॉक कर लें।"},
-    th:{claim:"ล็อกราคานี้ไว้ก่อน",body:"นี่คือราคาฉลองเปิดตัว สมัครก่อนราคาปกติจะมีผล และใช้ราคาเดิมต่อไปตราบใดที่ยังสมัครสมาชิกอยู่ ล็อกไว้ก่อนเลย"},
-    vi:{claim:"Giữ giá này ngay",body:"Đây là giá ra mắt. Đăng ký trước khi giá chính thức áp dụng và giữ nguyên giá hôm nay chừng nào bạn còn duy trì gói đăng ký. Hãy giữ chỗ sớm."},
-    ar:{claim:"احجز هذا السعر",body:"هذه أسعار الإطلاق. اشترك قبل أن تسري الأسعار العادية واحتفظ بسعر اليوم طوال فترة استمرار اشتراكك. احجزه مبكرًا."},
-    ind:{claim:"Kunci harga ini",body:"Ini harga peluncuran. Bergabunglah sebelum harga reguler berlaku dan pertahankan harga hari ini selama langganan Anda tetap aktif. Kunci lebih awal."},
-    tur:{claim:"Bu fiyatı sabitleyin",body:"Bunlar lansman fiyatlarıdır. Normal fiyatlar yürürlüğe girmeden katılın ve aboneliğiniz sürdükçe bugünkü fiyatı koruyun. Erken sabitleyin."},
-    es:{claim:"Asegura este precio",body:"Estos son precios de lanzamiento. Únete antes de que entren en vigor los precios regulares y mantén el precio de hoy mientras tu suscripción siga activa. Asegúralo pronto."},
-    fr:{claim:"Bloquez ce prix",body:"Ce sont les prix de lancement. Rejoignez-nous avant l'entrée en vigueur des prix réguliers et gardez le prix d'aujourd'hui tant que votre abonnement reste actif. Bloquez-le tôt."},
-    ms:{claim:"Kunci harga ini",body:"Ini harga pelancaran. Sertai sebelum harga biasa berkuat kuasa dan kekalkan harga hari ini selagi langganan anda aktif. Kuncinya awal-awal."},
-    de:{claim:"Preis jetzt sichern",body:"Dies sind Einführungspreise. Treten Sie bei, bevor die regulären Preise gelten, und behalten Sie den heutigen Preis, solange Ihr Abonnement aktiv bleibt. Sichern Sie ihn sich früh."},
-    ru:{claim:"Зафиксируйте цену",body:"Это стартовые цены. Подключитесь до вступления в силу обычных цен и сохраняйте сегодняшнюю цену, пока подписка активна. Зафиксируйте её заранее."},
-    pt:{claim:"Garanta este preço",body:"Estes são preços de lançamento. Assine antes que os preços regulares entrem em vigor e mantenha o preço de hoje enquanto sua assinatura estiver ativa. Garanta cedo."},
-    pl:{claim:"Zablokuj tę cenę",body:"To ceny na start. Dołącz, zanim zaczną obowiązywać ceny regularne, i zachowaj dzisiejszą cenę, dopóki subskrypcja jest aktywna. Zablokuj ją wcześniej."},
-    nl:{claim:"Leg deze prijs vast",body:"Dit zijn introductieprijzen. Word lid voordat de reguliere prijzen ingaan en behoud de prijs van vandaag zolang je abonnement actief blijft. Leg hem vroeg vast."},
-    mn:{claim:"Энэ үнийг баталгаажуул",body:"Эдгээр нь нээлтийн үнэ юм. Ердийн үнэ хүчин төгөлдөр болохоос өмнө нэгдэж, захиалга идэвхтэй байх хугацаанд өнөөдрийн үнийг хадгална уу. Эрт баталгаажуулаарай."},
-    my:{claim:"ဤစျေးနှုန်းကို ကြိုတင်သော့ခတ်ပါ",body:"ဒါတွေက စတင်မိတ်ဆက်စျေးနှုန်းတွေပါ။ ပုံမှန်စျေးနှုန်းများ အသက်မဝင်ခင် ပါဝင်ပြီး စာရင်းသွင်းမှု ဆက်လက်တည်ရှိနေသမျှ ယနေ့စျေးနှုန်းကို ထိန်းထားပါ။ ကြိုတင်သော့ခတ်ပါ။"},
-    km:{claim:"ចាក់សោតម្លៃនេះ",body:"នេះជាតម្លៃបើកដំណើរការ។ ចូលរួមមុនពេលតម្លៃធម្មតាមានប្រសិទ្ធភាព ហើយរក្សាតម្លៃថ្ងៃនេះដរាបណាការជាវរបស់អ្នកនៅសកម្ម។ ចាក់សោវាឱ្យបានឆាប់។"},
-    da:{claim:"Lås denne pris fast",body:"Dette er lanceringpriser. Bliv medlem, før de almindelige priser træder i kraft, og behold dagens pris, så længe dit abonnement er aktivt. Lås den fast tidligt."},
-    fi:{claim:"Lukitse tämä hinta",body:"Nämä ovat lanseeraushintoja. Liity ennen kuin normaalihinnat tulevat voimaan ja pidä tämän päivän hinta niin kauan kuin tilauksesi on voimassa. Lukitse se ajoissa."},
-    it:{claim:"Blocca questo prezzo",body:"Questi sono prezzi di lancio. Iscriviti prima che entrino in vigore i prezzi regolari e mantieni il prezzo di oggi finché il tuo abbonamento resta attivo. Bloccalo in anticipo."},
-    sv:{claim:"Lås detta pris",body:"Detta är lanseringspriser. Gå med innan de ordinarie priserna börjar gälla och behåll dagens pris så länge din prenumeration är aktiv. Lås det tidigt."},
-    he:{claim:"נעלו את המחיר הזה",body:"אלה מחירי השקה. הצטרפו לפני שהמחירים הרגילים ייכנסו לתוקף ושמרו על המחיר של היום כל עוד המנוי שלכם פעיל. נעלו אותו מוקדם."},
-    tl:{claim:"I-lock ang presyong ito",body:"Ito ay mga presyo sa paglulunsad. Sumali bago magkabisa ang regular na presyo at panatilihin ang presyo ngayon habang aktibo ang iyong subscription. I-lock ito nang maaga."},
-    sw:{claim:"Funga bei hii",body:"Hizi ni bei za uzinduzi. Jiunge kabla bei za kawaida hazijaanza kutumika na uendelee na bei ya leo maadamu usajili wako unaendelea. Ifunge mapema."},
-    si:{"body":"දායකත්ව මිල ගණන් 2027 පෙබරවාරි 1 වන දින තරමක් ඉහළ යයි: පුද්ගලික මාසයකට ₩3,900 (වසරකට ₩39,000), තේ ශාලාව මාසයකට ₩15,900 (වසරකට ₩159,000), තේ වත්ත මාසයකට ₩27,900 (වසරකට ₩279,000). දැන් දායක වී ඔබේ දායකත්වය ක්‍රියාත්මකව පවතින තාක් අද මිල තබා ගන්න. එය කලින් තහවුරු කර ගන්න!","claim":"මෙම මිල තහවුරු කර ගන්න"},
+    ko:{claim:"먼저 선점하세요"},
+    en:{claim:"Lock in this price"},
+    "zh-CN":{claim:"先锁定价格"},
+    "zh-TW":{claim:"先鎖定價格"},
+    ja:{claim:"今の価格を確保"},
+    yue:{claim:"先鎖定價錢"},
+    hi:{claim:"कीमत पहले लॉक करें"},
+    th:{claim:"ล็อกราคานี้ไว้ก่อน"},
+    vi:{claim:"Giữ giá này ngay"},
+    ar:{claim:"احجز هذا السعر"},
+    ind:{claim:"Kunci harga ini"},
+    tur:{claim:"Bu fiyatı sabitleyin"},
+    es:{claim:"Asegura este precio"},
+    fr:{claim:"Bloquez ce prix"},
+    ms:{claim:"Kunci harga ini"},
+    de:{claim:"Preis jetzt sichern"},
+    ru:{claim:"Зафиксируйте цену"},
+    pt:{claim:"Garanta este preço"},
+    pl:{claim:"Zablokuj tę cenę"},
+    nl:{claim:"Leg deze prijs vast"},
+    mn:{claim:"Энэ үнийг баталгаажуул"},
+    my:{claim:"ဤစျေးနှုန်းကို ကြိုတင်သော့ခတ်ပါ"},
+    km:{claim:"ចាក់សោតម្លៃនេះ"},
+    da:{claim:"Lås denne pris fast"},
+    fi:{claim:"Lukitse tämä hinta"},
+    it:{claim:"Blocca questo prezzo"},
+    sv:{claim:"Lås detta pris"},
+    he:{claim:"נעלו את המחיר הזה"},
+    tl:{claim:"I-lock ang presyong ito"},
+    sw:{claim:"Funga bei hii"},
+    si:{claim:"මෙම මිල තහවුරු කර ගන්න"},
     bn:{"claim":"এই দামটি নিশ্চিত করুন","body":"2027 সালের 1 ফেব্রুয়ারি থেকে সাবস্ক্রিপশনের দাম সামান্য বাড়বে: ব্যক্তিগত ₩3,900/মাস (₩39,000/বছর), চা-ঘর ₩15,900/মাস (₩159,000/বছর), নির্মাতা ₩27,900/মাস (₩279,000/বছর)। এখনই সাবস্ক্রাইব করুন এবং আপনার সাবস্ক্রিপশন সক্রিয় থাকা পর্যন্ত আজকের দামই ধরে রাখুন। আগেভাগেই নিশ্চিত করুন!"}
   };
   function earlyPriceT(key) {
     var pack = EARLY_PRICE_I18N[lang()] || EARLY_PRICE_I18N.en;
     return pack[key] || EARLY_PRICE_I18N.en[key] || key;
+  }
+
+  /* 지역별 가격 구간 (2027-02-01부터) — A: 한국·중국·일본·대만·홍콩·
+     마카오·싱가포르, B: 북미(중앙아메리카·카리브 포함)·유럽 전 국가·
+     호주·뉴질랜드·중동 전 국가, C: 그 밖의 모든 국가(기본값).
+     호주(AU)·뉴질랜드(NZ)는 B 구간입니다. 이집트는 아프리카로 보아
+     C 구간에 둡니다. */
+  var PRICE_REGION_A = { KR: 1, CN: 1, JP: 1, TW: 1, HK: 1, MO: 1, SG: 1 };
+  var PRICE_REGION_B = {
+    /* 유럽 전 국가·영토 */
+    AL:1,AD:1,AM:1,AT:1,AZ:1,AX:1,BY:1,BE:1,BA:1,BG:1,HR:1,CY:1,CZ:1,DK:1,EE:1,FI:1,FO:1,FR:1,GE:1,DE:1,GI:1,GR:1,HU:1,IS:1,IE:1,IM:1,JE:1,GG:1,IT:1,LV:1,LI:1,LT:1,LU:1,MT:1,MD:1,MC:1,ME:1,NL:1,MK:1,NO:1,PL:1,PT:1,RO:1,RU:1,SM:1,RS:1,SK:1,SI:1,ES:1,SE:1,CH:1,UA:1,GB:1,UK:1,VA:1,SJ:1,XK:1,EU:1,FX:1,IC:1,EA:1,
+    /* 북미: 미국·캐나다·멕시코·그린란드·중앙아메리카·카리브 전 국가·영토 */
+    US:1,CA:1,MX:1,GL:1,BM:1,PM:1,BZ:1,CR:1,SV:1,GT:1,HN:1,NI:1,PA:1,AI:1,AG:1,AW:1,BS:1,BB:1,BQ:1,VG:1,KY:1,CU:1,CW:1,DM:1,DO:1,GD:1,GP:1,HT:1,JM:1,MQ:1,MS:1,PR:1,BL:1,KN:1,LC:1,MF:1,VC:1,SX:1,TT:1,TC:1,VI:1,GU:1,MP:1,AS:1,UM:1,
+    /* 중동 전 국가 (키프로스·튀르키예 포함) */
+    AE:1,BH:1,IL:1,IQ:1,IR:1,JO:1,KW:1,LB:1,OM:1,PS:1,QA:1,SA:1,SY:1,TR:1,YE:1,
+    /* 호주·뉴질랜드와 그 영토 */
+    AU:1,NZ:1,CX:1,CC:1,NF:1,CK:1,NU:1,TK:1
+  };
+  var PRICE_FUTURE = {
+    A: { personal: [3900, 39000], teahouse: [15900, 159000], maker: [27900, 279000] },
+    B: { personal: [5900, 59000], teahouse: [20900, 209000], maker: [35900, 359000] },
+    C: { personal: [1900, 19000], teahouse: [11900, 119000], maker: [21900, 219000] }
+  };
+  var TIER_NAME = { personal: "다우", teahouse: "다실", maker: "다원" };
+  var REGION_I18N = {"ko": ["접속 국가 기준", "다른 지역", "북미·유럽·호주·뉴질랜드·중동", "그 밖의 지역(동남아·중앙아시아·서남아시아·몽골·아프리카·남미 등)", "지금 구독하면 구독을 유지하는 동안 현재 가격이 그대로 유지됩니다.", "국가는 기기 시간대·언어로 추정한 값입니다. 실제 결제 가격은 Google Play의 국가 설정을 따릅니다.", "{date}부터"], "en": ["For your country", "Other regions", "North America · Europe · Australia · New Zealand · Middle East", "All other regions (Southeast, Central and Southwest Asia, Mongolia, Africa, South America, etc.)", "Subscribe now and today's price stays for as long as your subscription remains active.", "Your country is estimated from your device time zone and language; the actual price follows your Google Play country.", "From {date}"], "zh-CN": ["按您所在的国家", "其他地区", "北美·欧洲·澳大利亚·新西兰·中东", "其他所有地区（东南亚、中亚、西南亚、蒙古、非洲、南美等）", "现在订阅，只要保持订阅，就能一直按现在的价格使用。", "国家是根据设备时区和语言估算的；实际价格以 Google Play 的国家设置为准。", "自{date}起"], "zh-TW": ["依您所在的國家", "其他地區", "北美·歐洲·澳洲·紐西蘭·中東", "其他所有地區（東南亞、中亞、西南亞、蒙古、非洲、南美等）", "現在訂閱，只要保持訂閱，就能一直按現在的價格使用。", "國家是依裝置時區和語言估算；實際價格以 Google Play 的國家設定為準。", "自{date}起"], "ja": ["お住まいの国向け", "その他の地域", "北米・ヨーロッパ・オーストラリア・ニュージーランド・中東", "その他のすべての地域（東南アジア・中央アジア・南西アジア・モンゴル・アフリカ・南米など）", "今加入すれば、購読を続ける間、今の価格のまま利用できます。", "国は端末のタイムゾーンと言語からの推定です。実際の価格は Google Play の国設定に従います。", "{date}から"], "yue": ["按你所在國家", "其他地區", "北美·歐洲·澳洲·紐西蘭·中東", "其他所有地區（東南亞、中亞、西南亞、蒙古、非洲、南美等）", "而家訂閱，只要保持訂閱，就可以一直用而家嘅價錢。", "國家係按裝置時區同語言估算；實際價錢以 Google Play 嘅國家設定為準。", "由{date}起"], "hi": ["आपके देश के लिए", "अन्य क्षेत्र", "उत्तरी अमेरिका · यूरोप · ऑस्ट्रेलिया · न्यूज़ीलैंड · मध्य पूर्व", "अन्य सभी क्षेत्र (दक्षिण-पूर्व, मध्य और दक्षिण-पश्चिम एशिया, मंगोलिया, अफ्रीका, दक्षिण अमेरिका आदि)", "अभी सदस्यता लें और जब तक आपकी सदस्यता चालू रहे, आज की कीमत बनी रहेगी।", "देश आपके डिवाइस के समय क्षेत्र और भाषा से अनुमानित है; वास्तविक कीमत आपके Google Play देश के अनुसार होगी।", "{date} से"], "si": ["ඔබේ රට සඳහා", "වෙනත් ප්‍රදේශ", "උතුරු ඇමරිකාව · යුරෝපය · ඕස්ට්‍රේලියාව · නවසීලන්තය · මැද පෙරදිග", "වෙනත් සියලු ප්‍රදේශ (අග්නිදිග, මධ්‍යම සහ නිරිතදිග ආසියාව, මොංගෝලියාව, අප්‍රිකාව, දකුණු ඇමරිකාව ආදිය)", "දැන් දායක වී ඔබේ දායකත්වය ක්‍රියාත්මකව පවතින තාක් අද මිල තබා ගන්න.", "රට ඔබේ උපාංගයේ වේලා කලාපය සහ භාෂාවෙන් ඇස්තමේන්තු කර ඇත; සැබෑ මිල ඔබේ Google Play රට අනුව වේ.", "{date} සිට"], "vi": ["Cho quốc gia của bạn", "Khu vực khác", "Bắc Mỹ · Châu Âu · Úc · New Zealand · Trung Đông", "Mọi khu vực còn lại (Đông Nam Á, Trung Á, Tây Nam Á, Mông Cổ, Châu Phi, Nam Mỹ, v.v.)", "Đăng ký ngay và giữ nguyên giá hôm nay chừng nào bạn còn duy trì gói đăng ký.", "Quốc gia được ước tính từ múi giờ và ngôn ngữ của thiết bị; giá thực tế theo quốc gia Google Play của bạn.", "Từ {date}"], "th": ["สำหรับประเทศของคุณ", "ภูมิภาคอื่น", "อเมริกาเหนือ · ยุโรป · ออสเตรเลีย · นิวซีแลนด์ · ตะวันออกกลาง", "ภูมิภาคอื่นทั้งหมด (เอเชียตะวันออกเฉียงใต้ เอเชียกลางและตะวันตกเฉียงใต้ มองโกเลีย แอฟริกา อเมริกาใต้ ฯลฯ)", "สมัครตอนนี้และใช้ราคาเดิมต่อไปตราบใดที่ยังสมัครสมาชิกอยู่", "ประเทศประเมินจากเขตเวลาและภาษาของอุปกรณ์ ราคาจริงเป็นไปตามประเทศ Google Play ของคุณ", "ตั้งแต่ {date}"], "my": ["သင့်နိုင်ငံအတွက်", "အခြားဒေသများ", "မြောက်အမေရိက · ဥရောပ · ဩစတြေးလျ · နယူးဇီလန် · အရှေ့အလယ်ပိုင်း", "အခြားဒေသအားလုံး (အရှေ့တောင်အာရှ၊ အလယ်ပိုင်းနှင့် အနောက်တောင်အာရှ၊ မွန်ဂိုလီးယား၊ အာဖရိက၊ တောင်အမေရိက စသည်)", "ယခု စာရင်းသွင်းပြီး စာရင်းသွင်းမှု ဆက်လက်တည်ရှိနေသမျှ ယနေ့စျေးနှုန်းကို ထိန်းထားပါ။", "နိုင်ငံကို သင့်စက်၏ အချိန်ဇုန်နှင့် ဘာသာစကားမှ ခန့်မှန်းထားသည်; အမှန်တကယ်စျေးနှုန်းက သင်၏ Google Play နိုင်ငံအတိုင်း ဖြစ်သည်။", "{date} မှစ၍"], "km": ["សម្រាប់ប្រទេសរបស់អ្នក", "តំបន់ផ្សេងទៀត", "អាមេរិកខាងជើង · អឺរ៉ុប · អូស្ត្រាលី · នូវែលសេឡង់ · មជ្ឈិមបូព៌ា", "តំបន់ផ្សេងទៀតទាំងអស់ (អាស៊ីអាគ្នេយ៍ អាស៊ីកណ្តាល និងនិរតី ម៉ុងហ្គោលី អាហ្វ្រិក អាមេរិកខាងត្បូង ល។)", "ជាវឥឡូវនេះ ហើយរក្សាតម្លៃថ្ងៃនេះដរាបណាការជាវរបស់អ្នកនៅសកម្ម។", "ប្រទេសត្រូវបានប៉ាន់ស្មានពីតំបន់ពេលវេលា និងភាសានៃឧបករណ៍របស់អ្នក; តម្លៃពិតអនុវត្តតាមប្រទេស Google Play របស់អ្នក។", "ចាប់ពី {date}"], "ind": ["Untuk negara Anda", "Wilayah lain", "Amerika Utara · Eropa · Australia · Selandia Baru · Timur Tengah", "Semua wilayah lain (Asia Tenggara, Tengah dan Barat Daya, Mongolia, Afrika, Amerika Selatan, dll.)", "Berlangganan sekarang dan pertahankan harga hari ini selama langganan Anda tetap aktif.", "Negara diperkirakan dari zona waktu dan bahasa perangkat Anda; harga sebenarnya mengikuti negara Google Play Anda.", "Mulai {date}"], "ms": ["Untuk negara anda", "Kawasan lain", "Amerika Utara · Eropah · Australia · New Zealand · Timur Tengah", "Semua kawasan lain (Asia Tenggara, Tengah dan Barat Daya, Mongolia, Afrika, Amerika Selatan, dll.)", "Langgan sekarang dan kekalkan harga hari ini selagi langganan anda aktif.", "Negara dianggarkan daripada zon waktu dan bahasa peranti anda; harga sebenar mengikut negara Google Play anda.", "Mulai {date}"], "tl": ["Para sa iyong bansa", "Ibang rehiyon", "Hilagang Amerika · Europa · Australia · New Zealand · Gitnang Silangan", "Lahat ng ibang rehiyon (Timog-Silangang, Gitna at Timog-Kanlurang Asya, Mongolia, Africa, Timog Amerika, atbp.)", "Mag-subscribe ngayon at panatilihin ang presyo ngayon habang aktibo ang iyong subscription.", "Tinatantya ang bansa mula sa time zone at wika ng iyong device; ang aktuwal na presyo ay ayon sa iyong Google Play country.", "Mula {date}"], "bn": ["আপনার দেশের জন্য", "অন্যান্য অঞ্চল", "উত্তর আমেরিকা · ইউরোপ · অস্ট্রেলিয়া · নিউজিল্যান্ড · মধ্যপ্রাচ্য", "অন্য সব অঞ্চল (দক্ষিণ-পূর্ব, মধ্য ও দক্ষিণ-পশ্চিম এশিয়া, মঙ্গোলিয়া, আফ্রিকা, দক্ষিণ আমেরিকা ইত্যাদি)", "এখনই সাবস্ক্রাইব করুন এবং আপনার সাবস্ক্রিপশন সক্রিয় থাকা পর্যন্ত আজকের দামই ধরে রাখুন।", "দেশটি আপনার ডিভাইসের টাইম জোন ও ভাষা থেকে অনুমান করা; আসল দাম আপনার Google Play দেশ অনুযায়ী হবে।", "{date} থেকে"], "ar": ["لبلدك", "مناطق أخرى", "أمريكا الشمالية · أوروبا · أستراليا · نيوزيلندا · الشرق الأوسط", "جميع المناطق الأخرى (جنوب شرق ووسط وجنوب غرب آسيا ومنغوليا وأفريقيا وأمريكا الجنوبية وغيرها)", "اشترك الآن واحتفظ بسعر اليوم طوال فترة استمرار اشتراكك.", "يُقدَّر البلد من المنطقة الزمنية ولغة جهازك؛ والسعر الفعلي يتبع بلد Google Play الخاص بك.", "اعتبارًا من {date}"], "he": ["למדינה שלכם", "אזורים אחרים", "צפון אמריקה · אירופה · אוסטרליה · ניו זילנד · המזרח התיכון", "כל האזורים האחרים (דרום-מזרח, מרכז ודרום-מערב אסיה, מונגוליה, אפריקה, דרום אמריקה ועוד)", "הצטרפו עכשיו ושמרו על המחיר של היום כל עוד המנוי שלכם פעיל.", "המדינה מוערכת מאזור הזמן והשפה של המכשיר; המחיר בפועל לפי מדינת Google Play שלכם.", "החל מ-{date}"], "tur": ["Ülkeniz için", "Diğer bölgeler", "Kuzey Amerika · Avrupa · Avustralya · Yeni Zelanda · Orta Doğu", "Diğer tüm bölgeler (Güneydoğu, Orta ve Güneybatı Asya, Moğolistan, Afrika, Güney Amerika vb.)", "Şimdi abone olun ve aboneliğiniz sürdükçe bugünkü fiyatı koruyun.", "Ülke, cihazınızın saat dilimi ve dilinden tahmin edilir; gerçek fiyat Google Play ülkenize göre belirlenir.", "{date} tarihinden itibaren"], "mn": ["Таны улсад", "Бусад бүс нутаг", "Хойд Америк · Европ · Австрали · Шинэ Зеланд · Ойрх Дорнод", "Бусад бүх бүс (Зүүн Өмнөд, Төв, Баруун Өмнөд Ази, Монгол, Африк, Өмнөд Америк гэх мэт)", "Одоо захиалж, захиалга идэвхтэй байх хугацаанд өнөөдрийн үнийг хадгална уу.", "Улсыг төхөөрөмжийн цагийн бүс, хэлнээс таамагласан; бодит үнэ Google Play-ийн улсаас хамаарна.", "{date}-ээс"], "sw": ["Kwa nchi yako", "Maeneo mengine", "Amerika Kaskazini · Ulaya · Australia · New Zealand · Mashariki ya Kati", "Maeneo mengine yote (Asia ya Kusini-Mashariki, Kati na Kusini-Magharibi, Mongolia, Afrika, Amerika Kusini, n.k.)", "Jiunge sasa na uendelee na bei ya leo maadamu usajili wako unaendelea.", "Nchi inakadiriwa kutoka ukanda wa saa na lugha ya kifaa chako; bei halisi hufuata nchi yako ya Google Play.", "Kuanzia {date}"], "fr": ["Pour votre pays", "Autres régions", "Amérique du Nord · Europe · Australie · Nouvelle-Zélande · Moyen-Orient", "Toutes les autres régions (Asie du Sud-Est, centrale et du Sud-Ouest, Mongolie, Afrique, Amérique du Sud, etc.)", "Abonnez-vous maintenant et gardez le prix d'aujourd'hui tant que votre abonnement reste actif.", "Le pays est estimé à partir du fuseau horaire et de la langue de votre appareil ; le prix réel suit votre pays Google Play.", "À partir du {date}"], "es": ["Para tu país", "Otras regiones", "América del Norte · Europa · Australia · Nueva Zelanda · Oriente Medio", "Todas las demás regiones (Sudeste, Asia Central y Sudoccidental, Mongolia, África, América del Sur, etc.)", "Suscríbete ahora y mantén el precio de hoy mientras tu suscripción siga activa.", "El país se estima por la zona horaria y el idioma de tu dispositivo; el precio real sigue tu país de Google Play.", "Desde el {date}"], "pt": ["Para o seu país", "Outras regiões", "América do Norte · Europa · Austrália · Nova Zelândia · Oriente Médio", "Todas as outras regiões (Sudeste, Ásia Central e Sudoeste, Mongólia, África, América do Sul, etc.)", "Assine agora e mantenha o preço de hoje enquanto sua assinatura estiver ativa.", "O país é estimado pelo fuso horário e idioma do seu aparelho; o preço real segue seu país do Google Play.", "A partir de {date}"], "ru": ["Для вашей страны", "Другие регионы", "Северная Америка · Европа · Австралия · Новая Зеландия · Ближний Восток", "Все остальные регионы (Юго-Восточная, Центральная и Юго-Западная Азия, Монголия, Африка, Южная Америка и др.)", "Подключитесь сейчас и сохраняйте сегодняшнюю цену, пока подписка активна.", "Страна определена по часовому поясу и языку устройства; фактическая цена зависит от страны Google Play.", "С {date}"], "it": ["Per il tuo paese", "Altre regioni", "Nord America · Europa · Australia · Nuova Zelanda · Medio Oriente", "Tutte le altre regioni (Sud-est, Asia centrale e sud-occidentale, Mongolia, Africa, Sud America, ecc.)", "Iscriviti ora e mantieni il prezzo di oggi finché il tuo abbonamento resta attivo.", "Il paese è stimato dal fuso orario e dalla lingua del dispositivo; il prezzo effettivo segue il tuo paese Google Play.", "Dal {date}"], "de": ["Für Ihr Land", "Andere Regionen", "Nordamerika · Europa · Australien · Neuseeland · Naher Osten", "Alle anderen Regionen (Südost-, Zentral- und Südwestasien, Mongolei, Afrika, Südamerika usw.)", "Abonnieren Sie jetzt und behalten Sie den heutigen Preis, solange Ihr Abonnement aktiv bleibt.", "Das Land wird aus Zeitzone und Sprache Ihres Geräts geschätzt; der tatsächliche Preis richtet sich nach Ihrem Google Play-Land.", "Ab {date}"], "nl": ["Voor jouw land", "Andere regio's", "Noord-Amerika · Europa · Australië · Nieuw-Zeeland · Midden-Oosten", "Alle andere regio's (Zuidoost-, Centraal- en Zuidwest-Azië, Mongolië, Afrika, Zuid-Amerika, enz.)", "Abonneer je nu en behoud de prijs van vandaag zolang je abonnement actief blijft.", "Het land wordt geschat op basis van tijdzone en taal van je apparaat; de echte prijs volgt je Google Play-land.", "Vanaf {date}"], "pl": ["Dla Twojego kraju", "Inne regiony", "Ameryka Północna · Europa · Australia · Nowa Zelandia · Bliski Wschód", "Wszystkie pozostałe regiony (Azja Południowo-Wschodnia, Środkowa i Południowo-Zachodnia, Mongolia, Afryka, Ameryka Południowa itd.)", "Subskrybuj teraz i zachowaj dzisiejszą cenę, dopóki subskrypcja jest aktywna.", "Kraj jest szacowany na podstawie strefy czasowej i języka urządzenia; rzeczywista cena zależy od kraju Google Play.", "Od {date}"], "sv": ["För ditt land", "Andra regioner", "Nordamerika · Europa · Australien · Nya Zeeland · Mellanöstern", "Alla andra regioner (Sydost-, Central- och Sydvästasien, Mongoliet, Afrika, Sydamerika m.m.)", "Prenumerera nu och behåll dagens pris så länge din prenumeration är aktiv.", "Landet uppskattas från enhetens tidszon och språk; det verkliga priset följer ditt Google Play-land.", "Från {date}"], "da": ["Til dit land", "Andre regioner", "Nordamerika · Europa · Australien · New Zealand · Mellemøsten", "Alle andre regioner (Sydøst-, Central- og Sydvestasien, Mongoliet, Afrika, Sydamerika m.m.)", "Abonnér nu, og behold dagens pris, så længe dit abonnement er aktivt.", "Landet anslås ud fra enhedens tidszone og sprog; den faktiske pris følger dit Google Play-land.", "Fra {date}"], "fi": ["Maallesi", "Muut alueet", "Pohjois-Amerikka · Eurooppa · Australia · Uusi-Seelanti · Lähi-itä", "Kaikki muut alueet (Kaakkois-, Keski- ja Lounais-Aasia, Mongolia, Afrikka, Etelä-Amerikka jne.)", "Tilaa nyt ja pidä tämän päivän hinta niin kauan kuin tilauksesi on voimassa.", "Maa arvioidaan laitteen aikavyöhykkeestä ja kielestä; todellinen hinta määräytyy Google Play -maasi mukaan.", "Alkaen {date}"]};
+  function regionT(idx) {
+    var pack = REGION_I18N[lang()] || REGION_I18N.en;
+    return pack[idx] || REGION_I18N.en[idx] || "";
+  }
+  function priceRegionOf(country) {
+    var c = String(country || "").toUpperCase();
+    if (PRICE_REGION_A[c]) return "A";
+    if (PRICE_REGION_B[c]) return "B";
+    return "C";
+  }
+  /* 접속 국가 판정 우선순위: 1) 방문 통계 국가 조회가 노출돼 있으면 재사용
+     (lookupCountry), 2) 기기 시간대, 3) 브라우저 언어의 국가 코드,
+     4) 앱 언어 대표 국가. 2~4는 추정이라 안내 문구를 함께 보여 줍니다. */
+  var priceCountryCache = null;
+  var priceCountryTriedLookup = false;
+  function priceCountryInfo() {
+    if (priceCountryCache) return priceCountryCache;
+    var est = estimateCountry();
+    priceCountryCache = { code: est.code || "", region: est.region || priceRegionOf(est.code), estimated: true };
+    return priceCountryCache;
+  }
+  function refreshPriceCountry() {
+    if (priceCountryTriedLookup) return;
+    priceCountryTriedLookup = true;
+    try {
+      var cached = window.localStorage.getItem("teafai.country.v1");
+      if (cached) {
+        var parsed = JSON.parse(cached);
+        var cc = String((parsed && parsed.c) || parsed || "").toUpperCase();
+        if (/^[A-Z]{2}$/.test(cc) && parsed && Date.now() - Number(parsed.ts || 0) < 2592000000) {
+          priceCountryCache = { code: cc, region: priceRegionOf(cc), estimated: false };
+          return;
+        }
+      }
+    } catch (e) {}
+    var S = window.TeaFaiSupabase;
+    if (!S || typeof S.lookupCountry !== "function") return;
+    try {
+      S.lookupCountry().then(function (country) {
+        var c = String(country || "").toUpperCase();
+        if (!/^[A-Z]{2}$/.test(c)) return;
+        var before = priceCountryCache && priceCountryCache.region;
+        priceCountryCache = { code: c, region: priceRegionOf(c), estimated: false };
+        try { window.localStorage.setItem("teafai.country.v1", JSON.stringify({ c: c, ts: Date.now() })); } catch (e) {}
+        if (before !== priceCountryCache.region && document.getElementById("memberPanel")) renderMemberPanel();
+      }).catch(function () {});
+    } catch (e) {}
+  }
+  function localeOf() {
+    return (window.TEAFaiI18N && window.TEAFaiI18N.LOCALE && window.TEAFaiI18N.LOCALE[lang()]) || lang();
+  }
+  function countryName(code) {
+    if (!code) return "";
+    try {
+      var dn = new Intl.DisplayNames([localeOf()], { type: "region" });
+      return dn.of(code) || code;
+    } catch (e) { return code; }
+  }
+  function regionLabel(region) {
+    if (region === "A") {
+      return ["KR", "CN", "JP", "TW", "HK", "MO", "SG"].map(countryName).join("·");
+    }
+    return regionT(region === "B" ? 2 : 3);
+  }
+  function priceText(plan, amount, annual) {
+    var tpl = t("member." + plan + (annual ? "PriceAnnual" : "Price"));
+    var m = tpl.match(/[0-9][0-9., ]*[0-9]|[0-9]/);
+    if (!m) return "₩" + amount.toLocaleString("en-US");
+    var token = m[0];
+    var sep = token.indexOf(".") >= 0 && token.indexOf(",") < 0 ? "." : token.indexOf(" ") >= 0 ? " " : ",";
+    var grouped = String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+    return tpl.replace(token, grouped);
+  }
+  function futureFromText() {
+    var date = "2027-02-01";
+    try {
+      date = new Intl.DateTimeFormat(localeOf(), { year: "numeric", month: "long", day: "numeric", calendar: "gregory", numberingSystem: "latn" }).format(new Date(2027, 1, 1));
+    } catch (e) {}
+    return regionT(6).replace("{date}", date);
+  }
+  function regionPricesText(region) {
+    return ["personal", "teahouse", "maker"].map(function (plan) {
+      var p = PRICE_FUTURE[region][plan];
+      return TIER_NAME[plan] + " " + priceText(plan, p[0], false) + " (" + priceText(plan, p[1], true) + ")";
+    }).join(" · ");
+  }
+  /* 등급 카드 안: 현재가를 크게(pb-price), 접속 국가 구간의 2027 가격을
+     그다음 크기로 보여 줍니다. */
+  function planFutureLine(plan) {
+    var info = priceCountryInfo();
+    var annual = typeof billingPeriod !== "undefined" && billingPeriod === "annual";
+    var amount = PRICE_FUTURE[info.region][plan][annual ? 1 : 0];
+    return '<div style="font-size:.92em;font-weight:700;opacity:.88;margin:2px 0 6px">' +
+      esc(futureFromText() + " " + priceText(plan, amount, annual)) + "</div>";
+  }
+  /* 인상 안내 카드: 접속 국가 구간을 크게·굵게, 다른 구간은 작게. */
+  function earlyPriceHtml() {
+    refreshPriceCountry();
+    var info = priceCountryInfo();
+    var others = ["A", "B", "C"].filter(function (r) { return r !== info.region; });
+    var html = '<p style="font-size:1.08em;font-weight:800;line-height:1.55;margin:6px 0">' +
+      esc(regionT(0) + (info.code ? " (" + countryName(info.code) + ")" : "") + " · " + regionLabel(info.region) + " — " + futureFromText() + ": " + regionPricesText(info.region)) + "</p>";
+    others.forEach(function (r) {
+      html += '<p style="font-size:.82em;opacity:.82;line-height:1.5;margin:4px 0">' +
+        esc(regionT(1) + " — " + regionLabel(r) + ": " + regionPricesText(r)) + "</p>";
+    });
+    html += '<p style="font-size:.82em;opacity:.82;line-height:1.5;margin:6px 0 0">' +
+      esc(regionT(4) + (info.estimated ? " " + regionT(5) : "")) + "</p>";
+    return html;
   }
   function camLockT(key) {
     var pack = CAM_LOCK_I18N[lang()] || CAM_LOCK_I18N.en;
@@ -858,9 +994,9 @@
       return Promise.resolve({ state: "limit" });
     }
     var cfg = window.SUPABASE_CONFIG;
-    if (!cfg || !cfg.url || !cfg.anonKey) return Promise.resolve({ state: "prep" });
+    if (!cfg || !cfg.url || !cfg.anonKey) return Promise.resolve({ state: "error" });
     return camShrink(file).then(function (b64) {
-      if (!b64) return { state: "prep" };
+      if (!b64) return { state: "error" };
       var ctrl = ("AbortController" in window) ? new AbortController() : null;
       var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 20000) : null;
       return fetch(String(cfg.url).replace(/\/+$/, "") + "/functions/v1/recognize-tea", {
@@ -874,9 +1010,9 @@
         signal: ctrl ? ctrl.signal : undefined
       }).then(function (res) {
         if (timer) clearTimeout(timer);
-        if (!res.ok) return { state: "prep" };
+        if (!res.ok) return { state: "error" };
         return res.json().then(function (data) {
-          if (!data || !data.ok) return { state: "prep" };
+          if (!data || !data.ok) return { state: "error" };
           camCountUp();
           apiUsageRecord();
           var transChars = (data.translations || []).reduce(function (sum, x) {
@@ -894,7 +1030,7 @@
         });
       }).catch(function () {
         if (timer) clearTimeout(timer);
-        return { state: "prep" };
+        return { state: "error" };
       });
     });
   }
@@ -975,7 +1111,7 @@
     if (lensState.cam) {
       var cam = lensState.cam;
       if (cam.state === "locked") html += "";
-      else if (cam.state === "prep") html += '<p class="lens-empty">' + esc(camT("prep")) + "</p>" +
+      else if (cam.state === "error") html += '<p class="lens-empty">' + esc(camT("error")) + "</p>" +
         '<button class="lens-btn" type="button" data-cam-request style="margin-top:8px">' +
         esc(t("req.btn")) + "</button>";
       else if (cam.state === "limit") html += '<p class="lens-empty">' + esc(camT("limit")) + "</p>";
@@ -1261,7 +1397,7 @@
 
     Promise.all([
       detect().catch(function () { return null; }),
-      camRecognize(file).catch(function () { return { state: "prep" }; })
+      camRecognize(file).catch(function () { return { state: "error" }; })
     ]).then(function (res) {
       var code = res[0];
       if (code) {
@@ -1315,7 +1451,7 @@
   }
 
   /* ---------------- 회원 등급 3단계 ----------------
-     개인(1,900) ⊂ 찻집(11,900) ⊂ 제조사(21,900) — 위 등급은 아래 등급의 기능을 모두 포함합니다.
+     다우(1,900) ⊂ 다실(11,900) ⊂ 다원(21,900) — 위 등급은 아래 등급의 기능을 모두 포함합니다.
      결제는 Google Play 인앱 정기구독 상품으로 엽니다. */
   var MEMBER_KEY = "teafai.member.v1";
   /* 회원 게이팅 활성화 스위치 — Play Console에 구독 상품 3개를 등록·활성화한 뒤
@@ -1364,15 +1500,15 @@
   function rank() {
     return memberState().rank || 0;
   }
-  /* 다우 회원 이상 — 파트너 목록·지도 열람 */
+  /* 다우 이상 — 파트너 목록·지도 열람 */
   function unlocked() {
     return rank() >= 1;
   }
-  /* 다실 회원 이상 — 매장 정보·메뉴 업로드 */
+  /* 다실 이상 — 매장 정보·메뉴 업로드 */
   function canUploadShop() {
     return rank() >= 2;
   }
-  /* 다원 회원 — 자사 제품 업로드 */
+  /* 다원 — 자사 제품 업로드 */
   function shopPhotoMax() {
     return canUploadProduct() ? 5 : 3;
   }
@@ -1392,17 +1528,35 @@
     }
   }
 
-  /* 헤더 버전 배지 — 웹에서 앱 버전을 직접 읽을 수 없어 결제 서비스
-     사용 가능 여부로 판정합니다.
-       결제 서비스 가능 = Play Billing이 들어간 1.2.6 이상
-       결제 서비스 불가 = 1.2.3 이하 구버전 앱 또는 일반 브라우저
+  /* 헤더 버전 배지 — 앱 버전을 직접 읽을 수 없어 결제 서비스 사용
+     가능 여부로 판정합니다.
+       결제 서비스 가능 = Play Billing이 들어간 1.2.6 이상 앱
+       결제 서비스 불가 + 앱(TWA) = 1.2.3 이하 구버전 앱
+       결제 서비스 불가 + 일반 웹 = 배지를 아예 숨깁니다 (CHOI 지시).
+         웹에 옛 앱 버전(1.2.3)이 뜨던 문제의 수정입니다.
      새 빌드가 나오면 아래 두 숫자만 바꾸면 됩니다. */
   var VERSION_WITH_BILLING = "1.2.6";
   var VERSION_WITHOUT_BILLING = "1.2.3";
-  var versionIsLatest = null; /* null = 판정 전(배지 숨김), true = 최신, false = 구버전 */
+  var versionIsLatest = null; /* null = 판정 전(배지 숨김), true = 최신, false = 구버전/웹 */
+  function isAppLaunch() {
+    try {
+      if (document.referrer && document.referrer.indexOf("android-app://") === 0) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: fullscreen)").matches) return true;
+      if (window.matchMedia && window.matchMedia("(display-mode: minimal-ui)").matches) return true;
+      if (window.navigator && window.navigator.standalone) return true;
+    } catch (e) {}
+    return false;
+  }
   function paintVersionBadge() {
     var el = document.getElementById("brandVersion");
     if (!el || versionIsLatest === null) return;
+    if (!versionIsLatest && !isAppLaunch()) {
+      el.hidden = true;
+      el.textContent = "";
+      el.removeAttribute("aria-label");
+      return;
+    }
     var version = versionIsLatest ? VERSION_WITH_BILLING : VERSION_WITHOUT_BILLING;
     var label = versionIsLatest ? version + " (" + t("brand.latest") + ")" : version;
     el.textContent = label;
@@ -1525,7 +1679,9 @@
       esc(t("member." + plan)) +
       '</b><span class="pb-price">' +
       esc(t("member." + plan + (billingPeriod === "annual" ? "PriceAnnual" : "Price"))) +
-      '</span></div><span class="pb-claim">' +
+      '</span></div>' +
+      planFutureLine(plan) +
+      '<span class="pb-claim">' +
       esc(earlyPriceT("claim")) +
       "</span>" +
       (billingPeriod === "annual"
@@ -1549,7 +1705,7 @@
   }
 
   /* 소유자 전용 잠금 해제: 헤더 브랜드를 5번 연속 탭하면 코드 입력창이 열리고,
-     코드가 맞으면 이 기기에서 다원 회원(전 권한)으로 고정됩니다.
+     코드가 맞으면 이 기기에서 다원(전 권한)으로 고정됩니다.
      checkPurchases는 구매가 있을 때만 상태를 쓰므로 소유자 상태를 덮지 않습니다. */
   (function ownerUnlock() {
     try {
@@ -1577,7 +1733,7 @@
               window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code }));
             } catch (e) {}
             storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
-            if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원 회원으로 고정됩니다.");
+            if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원으로 고정됩니다.");
             renderMemberPanel();
             if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
           } else if (typeof toast === "function") {
@@ -1592,8 +1748,8 @@
      보여 줍니다. 켜지면 파트너 목록이 잠기고 요금제에 구독 버튼이 붙습니다. */
 
   /* 소유자 전용 등급 테스트: 관리자 코드 인증된 기기에서만 회원 패널에
-     버튼이 보이고, 누를 때마다 비구독 회원 → 다우 회원 → 다실 회원 → 다원 회원 순으로
-     로컬 등급이 바뀝니다. 결제 창·잠금 동작 테스트용이며, 다원 회원으로
+     버튼이 보이고, 누를 때마다 비구독 회원 → 다우 → 다실 → 다원 순으로
+     로컬 등급이 바뀝니다. 결제 창·잠금 동작 테스트용이며, 다원으로
      돌아오면 소유자 고정 상태로 복원됩니다. 일반 사용자에게는 안 보입니다. */
   function isOwnerDevice() {
     try {
@@ -1604,7 +1760,7 @@
     return st.source === "owner" || st.source === "owner-test";
   }
   var GRADE_TEST_ORDER = ["none", "personal", "teahouse", "maker"];
-  var GRADE_TEST_LABEL = { none: "비구독 회원", personal: "다우 회원", teahouse: "다실 회원", maker: "다원 회원" };
+  var GRADE_TEST_LABEL = { none: "비구독 회원", personal: "다우", teahouse: "다실", maker: "다원" };
   function gradeTestHtml() {
     if (!isOwnerDevice()) return "";
     var cur = memberState().plan;
@@ -1648,7 +1804,7 @@
 
   /* 소유자 기기는 처음 한 번 비구독(무료) 상태로 시작해 잠금·구독 버튼·
      결제 창을 바로 테스트할 수 있게 합니다. 등급 테스트 버튼으로 바꾼
-     등급은 그대로 유지되며, 다원 회원으로 되돌리면 소유자 고정으로 복원됩니다. */
+     등급은 그대로 유지되며, 다원으로 되돌리면 소유자 고정으로 복원됩니다. */
   function applyGradeTestDefault() {
     if (!isOwnerDevice()) return;
     var flag = null;
@@ -1663,7 +1819,7 @@
   }
 
   /* 테스터 증정 코드 — 코드 원문은 넣지 않고 SHA-256 해시만 대조합니다.
-     맞는 코드를 넣으면 이 기기에서 다우(개인) 회원 권한이 켜집니다. */
+     맞는 코드를 넣으면 이 기기에서 다우 회원 권한이 켜집니다. */
   var TESTER_GIFT_CODE_HASH = "0c2e466deb5e9102b50a78ce123d42bd598b5416152f82af60d91a1081995c53";
   /* 개인별 1주일 코드 — 원문은 넣지 않고 SHA-256 해시와 만료 시각만 둡니다.
      발송 시점에 개인 코드 해시를 채우며, 만료 뒤에는 코드 적용과 권한이 모두 끝납니다. */
@@ -1731,97 +1887,97 @@
   var GIFT_CODE_TEXT = {
     "ko": [
       "증정 코드",
-      "받은 코드를 입력하면 다우 회원 권한이 켜집니다.",
+      "받은 코드를 입력하면 다우 권한이 켜집니다.",
       "코드",
       "코드 적용",
       "코드를 확인하지 못했습니다.",
       "코드가 맞지 않습니다.",
-      "다우 회원 권한이 켜졌습니다."
+      "다우 권한이 켜졌습니다."
     ],
     "en": [
       "Gift code",
-      "Enter your code to unlock Tea Friend membership.",
+      "Enter your code to unlock 다우 membership.",
       "Code",
       "Apply code",
       "Could not verify the code.",
       "That code is not valid.",
-      "Tea Friend membership is unlocked."
+      "다우 membership is unlocked."
     ],
     "zh-CN": [
       "赠送代码",
-      "输入您收到的代码，即可开通个人会员权限。",
+      "输入您收到的代码，即可开通다우权限。",
       "代码",
       "应用代码",
       "无法验证该代码。",
       "该代码不正确。",
-      "个人会员权限已开通。"
+      "다우权限已开通。"
     ],
     "zh-TW": [
       "贈送代碼",
-      "輸入您收到的代碼，即可開通個人會員權限。",
+      "輸入您收到的代碼，即可開通다우權限。",
       "代碼",
       "套用代碼",
       "無法驗證該代碼。",
       "該代碼不正確。",
-      "個人會員權限已開通。"
+      "다우權限已開通。"
     ],
     "ja": [
       "ギフトコード",
-      "受け取ったコードを入力すると、個人会員権限が有効になります。",
+      "受け取ったコードを入力すると、다우権限が有効になります。",
       "コード",
       "コードを適用",
       "コードを確認できませんでした。",
       "コードが正しくありません。",
-      "個人会員権限が有効になりました。"
+      "다우権限が有効になりました。"
     ],
     "yue": [
       "贈送代碼",
-      "輸入收到嘅代碼，就可以開通個人會員權限。",
+      "輸入收到嘅代碼，就可以開通다우權限。",
       "代碼",
       "套用代碼",
       "驗證唔到個代碼。",
       "個代碼唔啱。",
-      "個人會員權限已經開通。"
+      "다우權限已經開通。"
     ],
     "hi": [
       "उपहार कोड",
-      "अपना कोड दर्ज करें और व्यक्तिगत सदस्यता चालू करें।",
+      "अपना कोड दर्ज करें और 다우 चालू करें।",
       "कोड",
       "कोड लागू करें",
       "कोड सत्यापित नहीं हो सका।",
       "यह कोड सही नहीं है।",
-      "व्यक्तिगत सदस्यता चालू हो गई है।"
+      "다우 चालू हो गई है।"
     ],
     "th": [
       "รหัสของขวัญ",
-      "ป้อนรหัสที่ได้รับเพื่อเปิดสิทธิ์สมาชิกส่วนบุคคล",
+      "ป้อนรหัสที่ได้รับเพื่อเปิดสิทธิ์다우",
       "รหัส",
       "ใช้รหัส",
       "ไม่สามารถตรวจสอบรหัสได้",
       "รหัสไม่ถูกต้อง",
-      "เปิดสิทธิ์สมาชิกส่วนบุคคลแล้ว"
+      "เปิดสิทธิ์다우แล้ว"
     ],
     "vi": [
       "Mã quà tặng",
-      "Nhập mã bạn đã nhận để mở quyền thành viên cá nhân.",
+      "Nhập mã bạn đã nhận để mở quyền 다우.",
       "Mã",
       "Áp dụng mã",
       "Không thể xác minh mã.",
       "Mã không đúng.",
-      "Đã mở quyền thành viên cá nhân."
+      "Đã mở quyền 다우."
     ],
     "ar": [
       "رمز الهدية",
-      "أدخل الرمز الذي تلقيته لتفعيل عضوية الأفراد.",
+      "أدخل الرمز الذي تلقيته لتفعيل 다우.",
       "الرمز",
       "تطبيق الرمز",
       "تعذّر التحقق من الرمز.",
       "هذا الرمز غير صحيح.",
-      "تم تفعيل عضوية الأفراد."
+      "تم تفعيل 다우."
     ],
     "ind": [
       "Kode hadiah",
-      "Masukkan kode yang Anda terima untuk mengaktifkan keanggotaan pribadi.",
+      "Masukkan kode yang Anda terima untuk mengaktifkan 다우.",
       "Kode",
       "Terapkan kode",
       "Kode tidak dapat diverifikasi.",
@@ -1830,52 +1986,52 @@
     ],
     "de": [
       "Geschenkcode",
-      "Geben Sie Ihren Code ein, um die persönliche Mitgliedschaft freizuschalten.",
+      "Geben Sie Ihren Code ein, um die 다우 freizuschalten.",
       "Code",
       "Code anwenden",
       "Der Code konnte nicht überprüft werden.",
       "Dieser Code ist ungültig.",
-      "Die persönliche Mitgliedschaft ist freigeschaltet."
+      "Die 다우 ist freigeschaltet."
     ],
     "tur": [
       "Hediye kodu",
-      "Kişisel üyeliği açmak için aldığınız kodu girin.",
+      "다우 açmak için aldığınız kodu girin.",
       "Kod",
       "Kodu uygula",
       "Kod doğrulanamadı.",
       "Bu kod geçerli değil.",
-      "Kişisel üyelik açıldı."
+      "다우 açıldı."
     ],
     "it": [
       "Codice regalo",
-      "Inserisci il codice ricevuto per attivare l'abbonamento personale.",
+      "Inserisci il codice ricevuto per attivare l'다우.",
       "Codice",
       "Applica codice",
       "Impossibile verificare il codice.",
       "Questo codice non è valido.",
-      "Abbonamento personale attivato."
+      "다우 attivato."
     ],
     "es": [
       "Código de regalo",
-      "Introduce el código recibido para activar la membresía personal.",
+      "Introduce el código recibido para activar la 다우.",
       "Código",
       "Aplicar código",
       "No se pudo verificar el código.",
       "Ese código no es válido.",
-      "La membresía personal está activada."
+      "La 다우 está activada."
     ],
     "fr": [
       "Code cadeau",
-      "Saisissez le code reçu pour activer l'abonnement personnel.",
+      "Saisissez le code reçu pour activer l'다우.",
       "Code",
       "Appliquer le code",
       "Impossible de vérifier le code.",
       "Ce code n'est pas valide.",
-      "L'abonnement personnel est activé."
+      "L'다우 est activé."
     ],
     "ms": [
       "Kod hadiah",
-      "Masukkan kod yang anda terima untuk mengaktifkan keahlian peribadi.",
+      "Masukkan kod yang anda terima untuk mengaktifkan 다우.",
       "Kod",
       "Gunakan kod",
       "Kod tidak dapat disahkan.",
@@ -1884,123 +2040,123 @@
     ],
     "ru": [
       "Подарочный код",
-      "Введите полученный код, чтобы включить личное членство.",
+      "Введите полученный код, чтобы включить 다우.",
       "Код",
       "Применить код",
       "Не удалось проверить код.",
       "Этот код недействителен.",
-      "Личное членство включено."
+      "다우 включено."
     ],
     "pt": [
       "Código de presente",
-      "Insira o código recebido para ativar a assinatura pessoal.",
+      "Insira o código recebido para ativar a 다우.",
       "Código",
       "Aplicar código",
       "Não foi possível verificar o código.",
       "Esse código não é válido.",
-      "A assinatura pessoal foi ativada."
+      "A 다우 foi ativada."
     ],
     "pl": [
       "Kod podarunkowy",
-      "Wpisz otrzymany kod, aby włączyć członkostwo osobiste.",
+      "Wpisz otrzymany kod, aby włączyć 다우.",
       "Kod",
       "Zastosuj kod",
       "Nie udało się zweryfikować kodu.",
       "Ten kod jest nieprawidłowy.",
-      "Członkostwo osobiste zostało włączone."
+      "다우 zostało włączone."
     ],
     "nl": [
       "Cadeauboncode",
-      "Voer de ontvangen code in om het persoonlijke lidmaatschap te activeren.",
+      "Voer de ontvangen code in om het 다우 te activeren.",
       "Code",
       "Code toepassen",
       "De code kon niet worden geverifieerd.",
       "Deze code is ongeldig.",
-      "Het persoonlijke lidmaatschap is geactiveerd."
+      "Het 다우 is geactiveerd."
     ],
     "mn": [
       "Бэлгийн код",
-      "Хувийн гишүүнчлэлийг идэвхжүүлэхийн тулд хүлээн авсан кодоо оруулна уу.",
+      "다우 идэвхжүүлэхийн тулд хүлээн авсан кодоо оруулна уу.",
       "Код",
       "Код хэрэглэх",
       "Кодыг шалгаж чадсангүй.",
       "Энэ код буруу байна.",
-      "Хувийн гишүүнчлэл идэвхжлээ."
+      "다우 идэвхжлээ."
     ],
     "my": [
       "လက်ဆောင်ကုဒ်",
-      "ကိုယ်ပိုင်အဖွဲ့ဝင်ခွင့် ဖွင့်ရန် ရရှိထားသော ကုဒ်ကို ထည့်ပါ။",
+      "다우 ဖွင့်ရန် ရရှိထားသော ကုဒ်ကို ထည့်ပါ။",
       "ကုဒ်",
       "ကုဒ်အသုံးပြုရန်",
       "ကုဒ်ကို စစ်ဆေး၍မရပါ။",
       "ဤကုဒ် မမှန်ပါ။",
-      "ကိုယ်ပိုင်အဖွဲ့ဝင်ခွင့် ဖွင့်ပြီးပါပြီ။"
+      "다우 ဖွင့်ပြီးပါပြီ။"
     ],
     "km": [
       "លេខកូដអំណោយ",
-      "បញ្ចូលលេខកូដដែលអ្នកបានទទួល ដើម្បីបើកសិទ្ធិសមាជិកផ្ទាល់ខ្លួន។",
+      "បញ្ចូលលេខកូដដែលអ្នកបានទទួល ដើម្បីបើក다우។",
       "លេខកូដ",
       "អនុវត្តលេខកូដ",
       "មិនអាចផ្ទៀងផ្ទាត់លេខកូដបានទេ។",
       "លេខកូដនេះមិនត្រឹមត្រូវទេ។",
-      "សិទ្ធិសមាជិកផ្ទាល់ខ្លួនត្រូវបានបើកហើយ។"
+      "다우ត្រូវបានបើកហើយ។"
     ],
     "da": [
       "Gavekode",
-      "Indtast den modtagne kode for at aktivere personligt medlemskab.",
+      "Indtast den modtagne kode for at aktivere 다우.",
       "Kode",
       "Brug kode",
       "Koden kunne ikke verificeres.",
       "Koden er ugyldig.",
-      "Personligt medlemskab er aktiveret."
+      "다우 er aktiveret."
     ],
     "fi": [
       "Lahjakoodi",
-      "Syötä saamasi koodi aktivoidaksesi henkilökohtaisen jäsenyyden.",
+      "Syötä saamasi koodi aktivoidaksesi 다우.",
       "Koodi",
       "Käytä koodia",
       "Koodia ei voitu vahvistaa.",
       "Koodi ei ole kelvollinen.",
-      "Henkilökohtainen jäsenyys on aktivoitu."
+      "다우 on aktivoitu."
     ],
     "sv": [
       "Presentkod",
-      "Ange koden du fått för att aktivera personligt medlemskap.",
+      "Ange koden du fått för att aktivera 다우skap.",
       "Kod",
       "Använd kod",
       "Koden kunde inte verifieras.",
       "Koden är ogiltig.",
-      "Personligt medlemskap är aktiverat."
+      "다우 är aktiverat."
     ],
     "he": [
       "קוד מתנה",
-      "הזינו את הקוד שקיבלתם כדי להפעיל חברות אישית.",
+      "הזינו את הקוד שקיבלתם כדי להפעיל 다우.",
       "קוד",
       "הפעלת קוד",
       "לא ניתן היה לאמת את הקוד.",
       "הקוד אינו תקף.",
-      "החברות האישית הופעלה."
+      "다우 הופעלה."
     ],
     "tl": [
       "Gift code",
-      "Ilagay ang code na natanggap mo upang i-activate ang personal na membership.",
+      "Ilagay ang code na natanggap mo upang i-activate ang 다우.",
       "Code",
       "Gamitin ang code",
       "Hindi ma-verify ang code.",
       "Hindi wasto ang code.",
-      "Na-activate na ang personal na membership."
+      "Na-activate na ang 다우."
     ],
     "sw": [
       "Msimbo wa zawadi",
-      "Weka msimbo uliopokea ili kuamilisha uanachama wa kibinafsi.",
+      "Weka msimbo uliopokea ili kuamilisha 다우.",
       "Msimbo",
       "Tumia msimbo",
       "Msimbo haukuweza kuthibitishwa.",
       "Msimbo si sahihi.",
-      "Uanachama wa kibinafsi umeamilishwa."
+      "다우 umeamilishwa."
     ],
-    "si": ["තෑගි කේතය","තේ මිතුරා සාමාජිකත්වය අගුළු හැරීමට ඔබේ කේතය ඇතුළත් කරන්න.","කේතය","කේතය යොදන්න","කේතය තහවුරු කළ නොහැකි විය.","එම කේතය වලංගු නැත.","තේ මිතුරා සාමාජිකත්වය අගුළු හැර ඇත."],
-    "bn": ["উপহার কোড","চা বন্ধু সদস্যপদ আনলক করতে আপনার কোডটি লিখুন।","কোড","কোড প্রয়োগ করুন","কোডটি যাচাই করা যায়নি।","এই কোডটি বৈধ নয়।","চা বন্ধু সদস্যপদ আনলক হয়েছে।"]
+    "si": ["තෑගි කේතය","다우 සාමාජිකත්වය අගුළු හැරීමට ඔබේ කේතය ඇතුළත් කරන්න.","කේතය","කේතය යොදන්න","කේතය තහවුරු කළ නොහැකි විය.","එම කේතය වලංගු නැත.","다우 සාමාජිකත්වය අගුළු හැර ඇත."],
+    "bn": ["উপহার কোড","다우 সদস্যপদ আনলক করতে আপনার কোডটি লিখুন।","কোড","কোড প্রয়োগ করুন","কোডটি যাচাই করা যায়নি।","এই কোডটি বৈধ নয়।","다우 সদস্যপদ আনলক হয়েছে।"]
   };
   function giftCodeText(index) {
     var texts = GIFT_CODE_TEXT[lang()] || GIFT_CODE_TEXT.en;
@@ -2151,9 +2307,9 @@
       "</div>" +
       '<div class="lock-card" style="margin-top:12px"><h3>' +
       esc(earlyPriceT("claim")) +
-      "</h3><p>" +
-      esc(earlyPriceT("body")) +
-      "</p></div>" +
+      "</h3>" +
+      earlyPriceHtml() +
+      "</div>" +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-ghost btn-block" type="button" id="memberRestore">' +
           esc(t("member.restore")) +
@@ -2199,7 +2355,7 @@
     renderPartnerMap();
   }
 
-  /* ---------------- 다실 회원 · 다원 회원 업로드 ---------------- */
+  /* ---------------- 다실 · 다원 업로드 ---------------- */
   function renderUploads() {
     var mount = $("#bizMount");
     if (!mount) return;
@@ -2786,35 +2942,188 @@
   }
 
   /* 사용자 국가 추정 — 위치 권한 없이 기기 시간대·언어 지역으로 판단합니다.
-     구독자의 국가에 입점 파트너가 있으면 그 국가 지도를 먼저 보여 줍니다. */
+     구독자의 국가에 입점 파트너가 있으면 그 국가 지도를 먼저 보여 주고,
+     멤버십 가격 구간(A/B/C) 판정에도 같은 추정을 씁니다. 시간대 접두사로
+     구간을 먼저 가릅니다: Europe/*는 전부 B, Australia/*·뉴질랜드는 B,
+     Africa/*·그 밖의 Asia/*·남미 시간대는 C가 기본값입니다. */
   var TZ_COUNTRY = {
+    /* 구간 A */
     "Asia/Seoul": "KR", "Asia/Shanghai": "CN", "Asia/Chongqing": "CN",
-    "Asia/Taipei": "TW", "Asia/Hong_Kong": "HK", "Asia/Tokyo": "JP",
-    "Asia/Kolkata": "IN", "Asia/Calcutta": "IN", "Asia/Colombo": "LK", "Asia/Dhaka": "BD", "Asia/Bangkok": "TH",
+    "Asia/Harbin": "CN", "Asia/Urumqi": "CN", "Asia/Kashgar": "CN",
+    "Asia/Taipei": "TW", "Asia/Hong_Kong": "HK", "Asia/Macau": "MO",
+    "Asia/Macao": "MO", "Asia/Singapore": "SG", "Asia/Tokyo": "JP",
+    /* 중동·캅카스 (구간 B) */
+    "Asia/Dubai": "AE", "Asia/Qatar": "QA", "Asia/Riyadh": "SA",
+    "Asia/Kuwait": "KW", "Asia/Muscat": "OM", "Asia/Bahrain": "BH",
+    "Asia/Aden": "YE", "Asia/Baghdad": "IQ", "Asia/Tehran": "IR",
+    "Asia/Jerusalem": "IL", "Asia/Tel_Aviv": "IL", "Asia/Gaza": "PS",
+    "Asia/Hebron": "PS", "Asia/Amman": "JO", "Asia/Beirut": "LB",
+    "Asia/Damascus": "SY", "Asia/Nicosia": "CY", "Asia/Famagusta": "CY",
+    "Europe/Istanbul": "TR", "Asia/Istanbul": "TR", "Asia/Tbilisi": "GE",
+    "Asia/Yerevan": "AM", "Asia/Baku": "AZ",
+    /* 러시아 아시아 시간대 (유럽 국가로 보아 구간 B) */
+    "Asia/Yekaterinburg": "RU", "Asia/Omsk": "RU", "Asia/Novosibirsk": "RU",
+    "Asia/Barnaul": "RU", "Asia/Tomsk": "RU", "Asia/Novokuznetsk": "RU",
+    "Asia/Krasnoyarsk": "RU", "Asia/Irkutsk": "RU", "Asia/Chita": "RU",
+    "Asia/Yakutsk": "RU", "Asia/Khandyga": "RU", "Asia/Vladivostok": "RU",
+    "Asia/Ust-Nera": "RU", "Asia/Magadan": "RU", "Asia/Sakhalin": "RU",
+    "Asia/Srednekolymsk": "RU", "Asia/Kamchatka": "RU", "Asia/Anadyr": "RU",
+    /* 유럽 (구간 B) */
+    "Europe/Amsterdam": "NL", "Europe/Andorra": "AD", "Europe/Athens": "GR",
+    "Europe/Belgrade": "RS", "Europe/Berlin": "DE", "Europe/Bratislava": "SK",
+    "Europe/Brussels": "BE", "Europe/Bucharest": "RO", "Europe/Budapest": "HU",
+    "Europe/Busingen": "DE", "Europe/Chisinau": "MD", "Europe/Copenhagen": "DK",
+    "Europe/Dublin": "IE", "Europe/Gibraltar": "GI", "Europe/Guernsey": "GG",
+    "Europe/Helsinki": "FI", "Europe/Isle_of_Man": "IM", "Europe/Jersey": "JE",
+    "Europe/Kaliningrad": "RU", "Europe/Kyiv": "UA", "Europe/Kiev": "UA",
+    "Europe/Lisbon": "PT", "Europe/Ljubljana": "SI", "Europe/London": "GB",
+    "Europe/Luxembourg": "LU", "Europe/Madrid": "ES", "Europe/Malta": "MT",
+    "Europe/Mariehamn": "AX", "Europe/Minsk": "BY", "Europe/Monaco": "MC",
+    "Europe/Moscow": "RU", "Europe/Nicosia": "CY", "Europe/Oslo": "NO",
+    "Europe/Paris": "FR", "Europe/Podgorica": "ME", "Europe/Prague": "CZ",
+    "Europe/Riga": "LV", "Europe/Rome": "IT", "Europe/Samara": "RU",
+    "Europe/San_Marino": "SM", "Europe/Sarajevo": "BA", "Europe/Saratov": "RU",
+    "Europe/Simferopol": "UA", "Europe/Skopje": "MK", "Europe/Sofia": "BG",
+    "Europe/Stockholm": "SE", "Europe/Tallinn": "EE", "Europe/Tirana": "AL",
+    "Europe/Ulyanovsk": "RU", "Europe/Vaduz": "LI", "Europe/Vatican": "VA",
+    "Europe/Vienna": "AT", "Europe/Vilnius": "LT", "Europe/Volgograd": "RU",
+    "Europe/Warsaw": "PL", "Europe/Zagreb": "HR", "Europe/Zurich": "CH",
+    "Europe/Astrakhan": "RU", "Europe/Kirov": "RU", "Arctic/Longyearbyen": "NO",
+    "Atlantic/Reykjavik": "IS", "Atlantic/Faroe": "FO", "Atlantic/Azores": "PT",
+    "Atlantic/Madeira": "PT", "Atlantic/Canary": "ES", "Atlantic/Bermuda": "BM",
+    /* 북미·중앙아메리카·카리브 (구간 B) */
+    "America/New_York": "US", "America/Chicago": "US", "America/Denver": "US",
+    "America/Phoenix": "US", "America/Los_Angeles": "US", "America/Anchorage": "US",
+    "America/Honolulu": "US", "America/Detroit": "US", "America/Boise": "US",
+    "America/Juneau": "US", "America/Sitka": "US", "America/Nome": "US",
+    "America/Yakutat": "US", "America/Menominee": "US", "America/Toronto": "CA",
+    "America/Vancouver": "CA", "America/Winnipeg": "CA", "America/Edmonton": "CA",
+    "America/Halifax": "CA", "America/St_Johns": "CA", "America/Regina": "CA",
+    "America/Whitehorse": "CA", "America/Yellowknife": "CA", "America/Iqaluit": "CA",
+    "America/Rankin_Inlet": "CA", "America/Resolute": "CA", "America/Atikokan": "CA",
+    "America/Blanc-Sablon": "CA", "America/Creston": "CA", "America/Dawson": "CA",
+    "America/Dawson_Creek": "CA", "America/Fort_Nelson": "CA", "America/Inuvik": "CA",
+    "America/Moncton": "CA", "America/Swift_Current": "CA", "America/Mexico_City": "MX",
+    "America/Cancun": "MX", "America/Merida": "MX", "America/Monterrey": "MX",
+    "America/Matamoros": "MX", "America/Mazatlan": "MX", "America/Chihuahua": "MX",
+    "America/Ciudad_Juarez": "MX", "America/Hermosillo": "MX", "America/Tijuana": "MX",
+    "America/Bahia_Banderas": "MX", "America/Guatemala": "GT", "America/Belize": "BZ",
+    "America/Tegucigalpa": "HN", "America/El_Salvador": "SV", "America/Managua": "NI",
+    "America/Costa_Rica": "CR", "America/Panama": "PA", "America/Havana": "CU",
+    "America/Santo_Domingo": "DO", "America/Port-au-Prince": "HT", "America/Jamaica": "JM",
+    "America/Nassau": "BS", "America/Puerto_Rico": "PR", "America/St_Thomas": "VI",
+    "America/Barbados": "BB", "America/Port_of_Spain": "TT", "America/Antigua": "AG",
+    "America/Aruba": "AW", "America/Curacao": "CW", "America/Dominica": "DM",
+    "America/Grenada": "GD", "America/Guadeloupe": "GP", "America/Martinique": "MQ",
+    "America/Montserrat": "MS", "America/St_Barthelemy": "BL", "America/St_Kitts": "KN",
+    "America/St_Lucia": "LC", "America/St_Vincent": "VC", "America/Marigot": "MF",
+    "America/Lower_Princes": "SX", "America/Kralendijk": "BQ", "America/Grand_Turk": "TC",
+    "America/Anguilla": "AI", "America/Tortola": "VG", "America/Cayman": "KY",
+    "America/Nuuk": "GL", "America/Godthab": "GL", "America/Danmarkshavn": "GL",
+    "America/Scoresbysund": "GL", "America/Thule": "GL", "America/Miquelon": "PM",
+    /* 호주·뉴질랜드 (구간 B) */
+    "Australia/Sydney": "AU", "Australia/Melbourne": "AU", "Australia/Brisbane": "AU",
+    "Australia/Perth": "AU", "Australia/Adelaide": "AU", "Australia/Hobart": "AU",
+    "Australia/Darwin": "AU", "Australia/Canberra": "AU", "Australia/Lindeman": "AU",
+    "Australia/Lord_Howe": "AU", "Australia/Eucla": "AU", "Australia/Broken_Hill": "AU",
+    "Pacific/Auckland": "NZ", "Pacific/Chatham": "NZ", "Pacific/Norfolk": "NF",
+    "Pacific/Rarotonga": "CK", "Pacific/Niue": "NU", "Pacific/Fakaofo": "TK",
+    "Indian/Christmas": "CX", "Indian/Cocos": "CC",
+    "Pacific/Guam": "GU", "Pacific/Saipan": "MP", "Pacific/Pago_Pago": "AS",
+    /* 남미 (구간 C) */
+    "America/Sao_Paulo": "BR", "America/Bahia": "BR", "America/Belem": "BR",
+    "America/Fortaleza": "BR", "America/Maceio": "BR", "America/Recife": "BR",
+    "America/Araguaina": "BR", "America/Manaus": "BR", "America/Cuiaba": "BR",
+    "America/Campo_Grande": "BR", "America/Porto_Velho": "BR", "America/Boa_Vista": "BR",
+    "America/Rio_Branco": "BR", "America/Eirunepe": "BR", "America/Santarem": "BR",
+    "America/Noronha": "BR", "America/Santiago": "CL", "America/Punta_Arenas": "CL",
+    "America/Lima": "PE", "America/Bogota": "CO", "America/Caracas": "VE",
+    "America/Guayaquil": "EC", "Pacific/Galapagos": "EC", "America/La_Paz": "BO",
+    "America/Asuncion": "PY", "America/Montevideo": "UY", "America/Guyana": "GY",
+    "America/Paramaribo": "SR", "America/Cayenne": "GF", "Atlantic/Stanley": "FK",
+    /* 아시아 그 밖 (구간 C) */
+    "Asia/Pyongyang": "KP", "Asia/Kabul": "AF", "Asia/Almaty": "KZ",
+    "Asia/Aqtobe": "KZ", "Asia/Aqtau": "KZ", "Asia/Atyrau": "KZ", "Asia/Oral": "KZ",
+    "Asia/Qyzylorda": "KZ", "Asia/Qostanay": "KZ", "Asia/Tashkent": "UZ",
+    "Asia/Samarkand": "UZ", "Asia/Ashgabat": "TM", "Asia/Bishkek": "KG",
+    "Asia/Dushanbe": "TJ", "Asia/Ulaanbaatar": "MN", "Asia/Hovd": "MN",
+    "Asia/Choibalsan": "MN", "Asia/Karachi": "PK", "Asia/Dhaka": "BD",
+    "Asia/Kathmandu": "NP", "Asia/Colombo": "LK", "Asia/Thimphu": "BT",
+    "Asia/Kolkata": "IN", "Asia/Calcutta": "IN", "Asia/Bangkok": "TH",
     "Asia/Ho_Chi_Minh": "VN", "Asia/Saigon": "VN", "Asia/Jakarta": "ID",
-    "Asia/Kuala_Lumpur": "MY", "Asia/Singapore": "SG", "Asia/Manila": "PH",
-    "Asia/Dubai": "AE", "Europe/Istanbul": "TR", "Asia/Istanbul": "TR",
-    "Europe/Madrid": "ES", "Europe/Paris": "FR", "Europe/Moscow": "RU",
-    "Europe/London": "GB", "Europe/Berlin": "DE", "America/New_York": "US",
-    "America/Chicago": "US", "America/Denver": "US", "America/Los_Angeles": "US",
-    "America/Anchorage": "US", "Pacific/Honolulu": "US", "America/Toronto": "CA",
-    "America/Vancouver": "CA", "America/Mexico_City": "MX",
-    "America/Sao_Paulo": "BR", "Australia/Sydney": "AU", "Australia/Perth": "AU",
-    "Pacific/Auckland": "NZ"
+    "Asia/Makassar": "ID", "Asia/Jayapura": "ID", "Asia/Pontianak": "ID",
+    "Asia/Kuala_Lumpur": "MY", "Asia/Kuching": "MY", "Asia/Manila": "PH",
+    "Asia/Brunei": "BN", "Asia/Dili": "TL", "Asia/Phnom_Penh": "KH",
+    "Asia/Vientiane": "LA", "Asia/Yangon": "MM", "Asia/Rangoon": "MM",
+    /* 아프리카·인도양·태평양 그 밖 (구간 C) */
+    "Africa/Cairo": "EG", "Africa/Lagos": "NG", "Africa/Nairobi": "KE",
+    "Africa/Johannesburg": "ZA", "Africa/Casablanca": "MA", "Africa/Algiers": "DZ",
+    "Africa/Tunis": "TN", "Africa/Tripoli": "LY", "Africa/Khartoum": "SD",
+    "Africa/Addis_Ababa": "ET", "Africa/Dar_es_Salaam": "TZ", "Africa/Kampala": "UG",
+    "Africa/Accra": "GH", "Africa/Abidjan": "CI", "Africa/Dakar": "SN",
+    "Africa/Luanda": "AO", "Africa/Maputo": "MZ", "Africa/Harare": "ZW",
+    "Africa/Lusaka": "ZM", "Africa/Windhoek": "NA", "Africa/Gaborone": "BW",
+    "Africa/Kinshasa": "CD", "Africa/Lubumbashi": "CD", "Africa/Brazzaville": "CG",
+    "Africa/Douala": "CM", "Africa/Bamako": "ML", "Africa/Ouagadougou": "BF",
+    "Africa/Niamey": "NE", "Africa/Ndjamena": "TD", "Africa/Mogadishu": "SO",
+    "Africa/Djibouti": "DJ", "Africa/Asmara": "ER", "Africa/Juba": "SS",
+    "Africa/Bangui": "CF", "Africa/Libreville": "GA", "Africa/Malabo": "GQ",
+    "Africa/Sao_Tome": "ST", "Africa/Conakry": "GN", "Africa/Freetown": "SL",
+    "Africa/Monrovia": "LR", "Africa/Bissau": "GW", "Africa/Banjul": "GM",
+    "Africa/Nouakchott": "MR", "Africa/El_Aaiun": "EH", "Africa/Ceuta": "ES",
+    "Africa/Maseru": "LS", "Africa/Mbabane": "SZ", "Africa/Blantyre": "MW",
+    "Africa/Antananarivo": "MG", "Africa/Bujumbura": "BI", "Africa/Kigali": "RW",
+    "Africa/Lome": "TG", "Africa/Porto-Novo": "BJ", "Africa/Praia": "CV",
+    "Indian/Mauritius": "MU", "Indian/Mahe": "SC", "Indian/Comoro": "KM",
+    "Indian/Mayotte": "YT", "Indian/Reunion": "RE", "Indian/Maldives": "MV",
+    "Indian/Chagos": "IO", "Indian/Antananarivo": "MG", "Indian/Kerguelen": "TF",
+    "Atlantic/St_Helena": "SH", "Atlantic/Cape_Verde": "CV", "Atlantic/Sao_Tome": "ST",
+    "Atlantic/South_Georgia": "GS", "Pacific/Fiji": "FJ", "Pacific/Port_Moresby": "PG",
+    "Pacific/Noumea": "NC", "Pacific/Tahiti": "PF", "Pacific/Apia": "WS",
+    "Pacific/Tongatapu": "TO", "Pacific/Efate": "VU", "Pacific/Guadalcanal": "SB",
+    "Pacific/Tarawa": "KI", "Pacific/Majuro": "MH", "Pacific/Palau": "PW",
+    "Pacific/Chuuk": "FM", "Pacific/Pohnpei": "FM", "Pacific/Kosrae": "FM",
+    "Pacific/Nauru": "NR", "Pacific/Funafuti": "TV", "Pacific/Wallis": "WF",
+    "Pacific/Marquesas": "PF", "Pacific/Gambier": "PF", "Pacific/Easter": "CL",
+    "Pacific/Kanton": "KI", "Pacific/Kiritimati": "KI", "Pacific/Bougainville": "PG"
   };
-  function userCountry() {
+  var LANG_COUNTRY = {
+    ko: "KR", en: "US", "zh-CN": "CN", "zh-TW": "TW", ja: "JP", yue: "HK",
+    hi: "IN", si: "LK", vi: "VN", th: "TH", my: "MM", km: "KH", ind: "ID",
+    ms: "MY", tl: "PH", bn: "BD", ar: "SA", he: "IL", tur: "TR", mn: "MN",
+    sw: "KE", fr: "FR", es: "ES", pt: "PT", ru: "RU", it: "IT", de: "DE",
+    nl: "NL", pl: "PL", sv: "SE", da: "DK", fi: "FI"
+  };
+  function estimateCountry() {
     try {
       var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-      if (TZ_COUNTRY[tz]) return TZ_COUNTRY[tz];
-      if (tz.indexOf("America/") === 0) return "US";
-      if (tz.indexOf("Australia/") === 0) return "AU";
+      if (TZ_COUNTRY[tz]) return { code: TZ_COUNTRY[tz] };
+      if (tz.indexOf("Europe/") === 0) return { code: "EU", region: "B" };
+      if (tz.indexOf("Australia/") === 0) return { code: "AU" };
+      if (tz.indexOf("America/Argentina/") === 0) return { code: "AR" };
+      if (tz.indexOf("America/Indiana/") === 0 || tz.indexOf("America/Kentucky/") === 0 ||
+          tz.indexOf("America/North_Dakota/") === 0) return { code: "US" };
+      /* 남미 시간대는 위에 전수 열거했으므로 남은 America/*는 북미·카리브 */
+      if (tz.indexOf("America/") === 0) return { code: "", region: "B" };
+      if (tz.indexOf("Africa/") === 0 || tz.indexOf("Asia/") === 0 ||
+          tz.indexOf("Indian/") === 0 || tz.indexOf("Pacific/") === 0 ||
+          tz.indexOf("Atlantic/") === 0 || tz.indexOf("Antarctica/") === 0)
+        return { code: "", region: "C" };
     } catch (e) {}
     try {
-      var loc = navigator.language || "";
-      var parts = loc.split("-");
-      if (parts.length > 1) return parts[parts.length - 1].toUpperCase();
+      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language];
+      for (var i = 0; i < langs.length; i++) {
+        var parts = String(langs[i] || "").split(/[-_]/);
+        for (var j = 1; j < parts.length; j++) {
+          var c = parts[j].toUpperCase();
+          if (/^[A-Z]{2}$/.test(c) && c !== "ZZ") return { code: c };
+        }
+      }
     } catch (e) {}
-    return "";
+    return { code: LANG_COUNTRY[lang()] || "" };
+  }
+  function userCountry() {
+    return estimateCountry().code || "";
   }
 
   function loadLeaflet() {

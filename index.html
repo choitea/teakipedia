@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1196" />
+    <link rel="stylesheet" href="styles.css?v=1197" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -625,7 +625,7 @@
         <div class="view-head" style="margin-bottom: 12px">
           <p class="eyebrow" data-i18n="partner.kicker">Membership</p>
           <h1 id="partnerTitle" data-i18n="partner.title">멤버십</h1>
-          <p data-i18n="partner.lead">티키피디아와 함께하는 찻집입니다. 대표 파트너 홍콩티는 모두에게 열려 있고, 전체 목록과 지도는 다우 회원부터 볼 수 있습니다.</p>
+          <p data-i18n="partner.lead">티키피디아와 함께하는 찻집입니다. 대표 파트너 홍콩티는 모두에게 열려 있고, 전체 목록과 지도는 다우부터 볼 수 있습니다.</p>
           <p class="partner-free" data-i18n="partner.freeLine">대표 파트너 홍콩티는 모두에게 열려 있습니다</p>
         </div>
 
@@ -669,7 +669,7 @@
         <div id="adSlotPartner" class="ad-slot" hidden></div>
         <div class="partner-apply">
           <button class="btn btn-dark btn-block" type="button" data-apply-open data-i18n="apply.title">내 매장 입점 신청</button>
-          <p class="member-note" data-i18n="partner.applyNote">입점 신청은 무료입니다. 매장 노출·관리는 다실 회원부터입니다.</p>
+          <p class="member-note" data-i18n="partner.applyNote">입점 신청은 무료입니다. 매장 노출·관리는 다실부터입니다.</p>
         </div>
 
         <div id="memberPanel"></div>
@@ -733,7 +733,6 @@
           </div>
         </form>
 
-        <div class="demo-note" id="commDemoNote"></div>
         <div class="chip-row" id="commFilterChips" role="group" aria-label="글 필터" data-i18n-aria="a11y.filter"></div>
         <div class="comm-tea-filter" id="commTeaFilter" hidden></div>
         <div id="adSlotCommunity" class="ad-slot" hidden></div>
@@ -755,7 +754,7 @@
         <div id="quizBody"></div>
       </section>
 
-      <!-- ───────── 차 지식 퀴즈 (다우 회원부터) ───────── -->
+      <!-- ───────── 차 지식 퀴즈 (다우부터) ───────── -->
       <section class="view" id="view-exam" aria-label="차 지식 퀴즈" data-i18n-aria="exam.title">
         <div class="quiz-top">
           <button class="quiz-back" type="button" id="examBack" aria-label="차 백과로 돌아가기" data-i18n-aria="exam.toGuide">
@@ -780,22 +779,43 @@
       </section>
 
       <div class="app-footer global-footer">
-        <div class="footer-date"><strong class="footer-date-value" style="font-variant-numeric:tabular-nums"></strong> <small class="footer-date-zone">대한민국 표준시 기준</small></div>
+        <div class="footer-date"><strong class="footer-date-value" style="font-variant-numeric:tabular-nums"></strong> <small class="footer-date-zone" data-i18n="footer.kst">대한민국 표준시 기준</small></div>
         <script>
           (function () {
+            /* 푸터 날짜·요일은 선택한 32개 언어 로캘로, 시각은 대한민국
+               표준시(Asia/Seoul) 기준으로 표시합니다. 언어 전환 시 저장된
+               언어를 매초 다시 읽어 곧바로 바뀝니다. */
             var el = document.querySelector(".footer-date-value");
-            var fmt = new Intl.DateTimeFormat("ko-KR", {
-              timeZone: "Asia/Seoul",
-              year: "numeric",
-              month: "2-digit",
-              day: "2-digit",
-              weekday: "long",
-              hour: "2-digit",
-              minute: "2-digit",
-              second: "2-digit",
-              hourCycle: "h23"
-            });
+            var LOCALE = { ko: "ko-KR", en: "en-US", "zh-CN": "zh-CN", "zh-TW": "zh-TW", ja: "ja-JP", yue: "zh-HK", hi: "hi-IN", si: "si-LK", th: "th-TH", vi: "vi-VN", ar: "ar-SA", ind: "id-ID", de: "de-DE", tur: "tr-TR", it: "it-IT", es: "es-ES", fr: "fr-FR", ms: "ms-MY", ru: "ru-RU", pt: "pt-BR", pl: "pl-PL", nl: "nl-NL", mn: "mn-MN", my: "my-MM", km: "km-KH", da: "da-DK", fi: "fi-FI", sv: "sv-SE", he: "he-IL", tl: "tl-PH", sw: "sw-KE", bn: "bn-BD" };
+            var fmt = null, fmtLang = null;
+            function currentLang() {
+              try {
+                var raw = window.localStorage.getItem("teafai.lang.v1");
+                if (raw) {
+                  try { raw = JSON.parse(raw); } catch (e) {}
+                  if (LOCALE[raw]) return raw;
+                }
+              } catch (e) {}
+              return "ko";
+            }
             function tick() {
+              var lang = currentLang();
+              if (lang !== fmtLang) {
+                fmtLang = lang;
+                fmt = new Intl.DateTimeFormat(LOCALE[lang], {
+                  timeZone: "Asia/Seoul",
+                  year: "numeric",
+                  month: "2-digit",
+                  day: "2-digit",
+                  weekday: "long",
+                  hour: "2-digit",
+                  minute: "2-digit",
+                  second: "2-digit",
+                  hourCycle: "h23",
+                  calendar: "gregory",
+                  numberingSystem: "latn"
+                });
+              }
               var value = {};
               fmt.formatToParts(new Date()).forEach(function (part) { value[part.type] = part.value; });
               el.textContent =
@@ -813,7 +833,7 @@
         <div class="gift-code-stats" hidden></div>
         <a class="privacy-link" href="privacy.html" data-i18n="privacy.link">개인정보처리방침</a>
         <div class="biz-contact"><span data-i18n="footer.biz">비즈니스 문의</span>: <a href="mailto:teakipedia@gmail.com">teakipedia@gmail.com</a></div>
-        <div class="biz-contact">© 2026 티키피디아 TEAKIPEDIA. All Rights Reserved.</div>
+        <div class="biz-contact">© 2026 <span data-i18n="brand.name">티키피디아</span>. <span data-i18n="footer.rights">모든 권리 보유.</span></div>
       </div>
     </main>
 
@@ -916,7 +936,7 @@
             </div>
             <div class="field">
               <label for="applyBizCert" data-i18n="apply.bizCert">사업자등록증</label>
-              <p class="field-hint" data-i18n="apply.bizCertHint">찻집·제조사 입점 신청 시 사업자등록증 사진이나 PDF를 올려 주세요.</p>
+              <p class="field-hint" data-i18n="apply.bizCertHint">다실·다원 입점 신청 시 사업자등록증 사진이나 PDF를 올려 주세요.</p>
               <input type="file" id="applyBizCert" accept="image/*,.pdf" />
               <div class="cert-preview" id="applyCertPreview" hidden></div>
             </div>
@@ -1064,12 +1084,12 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1223"),
+            load("i18n.js?v=1224"),
             load("data.js?v=1972")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1264");
+              return load("app.js?v=1265");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
@@ -1084,9 +1104,9 @@
                 font.href = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css";
                 document.head.appendChild(font);
                 Promise.all([
-                  load("supabase-adapter.js?v=1175"),
+                  load("supabase-adapter.js?v=1176"),
                   load("sensory.js?v=4"),
-                  load("features.js?v=1036")
+                  load("features.js?v=1037")
                 ]).then(function () {
                   if (window.TeaFaiApp && window.TeaFaiApp.loadMarkCounts) window.TeaFaiApp.loadMarkCounts();
                   if (window.TeaFaiApp && window.TeaFaiApp.refreshSensory) window.TeaFaiApp.refreshSensory();

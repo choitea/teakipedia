@@ -449,9 +449,14 @@ a {
   color: var(--paper);
 }
 
+/* 고스트 버튼 기본값은 밝은 배경 기준입니다. 커뮤니티 사진 첨부·지우기,
+   멤버십 구매 확인, 티백 상세 이동처럼 밝은 카드 위에 놓이는 곳이 대부분이라
+   크림색 글자면 라이트 모드에서 보이지 않습니다. 어두운 카드(.reco) 안에서는
+   아래 .reco .btn-ghost 가 크림색으로 되돌립니다. */
 .btn-ghost {
-  border: 1px solid rgba(247, 243, 235, 0.24);
-  color: #f3ede1;
+  border: 1px solid var(--line);
+  background: var(--paper-2);
+  color: var(--ink-soft);
 }
 
 .btn-outline {
@@ -465,6 +470,8 @@ a {
 }
 
 .reco .btn-ghost {
+  border-color: rgba(247, 243, 235, 0.24);
+  background: transparent;
   color: rgba(247, 243, 235, 0.85);
 }
 
@@ -9019,4 +9026,905 @@ img[data-save-photo] {
     max-width: none;
     width: 100%;
   }
+}
+
+/* ============================================================
+   UI 점검 수정 (2026-12-21) — 항목 2·3·7·8·11·12·13·15 + 가격 표기 + RTL
+   기존 규칙을 지우지 않고 파일 끝에서 덮어씁니다. 이웃 기능이 함께
+   사라지지 않게, 바꾸는 셀렉터만 명시합니다.
+   ============================================================ */
+
+/* ---------- 3. 펼친 차 카드 전체 폭 (메이슨리 무효화 방지) ----------
+   넓은 화면 메이슨리는 JS가 카드마다 position:absolute·열 폭·transform을
+   인라인으로 넣어서 grid-column:1/-1 전체 폭 규칙이 먹지 않았습니다.
+   펼친 카드가 있는 동안만 메이슨리 절대 배치를 풀고 그리드로 되돌립니다.
+   카드를 닫으면 :has가 풀려 메이슨리가 그대로 재개됩니다(JS 수정 불필요).
+   계열(is-group) 카드만으로는 풀지 않습니다 — 목록에 늘 있어 메이슨리가
+   상시 꺼지기 때문입니다. */
+@media (min-width: 900px) {
+  #teaList.masonry:has(> .tea-card.open) {
+    display: grid;
+    height: auto !important;
+    gap: 16px;
+    align-items: start;
+  }
+
+  .mode-grid2 #teaList.masonry:has(> .tea-card.open) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mode-grid3 #teaList.masonry:has(> .tea-card.open) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #teaList.masonry:has(> .tea-card.open) > * {
+    position: static !important;
+    width: auto !important;
+    transform: none !important;
+    margin-top: 0;
+  }
+
+  /* 저장·공유 아이콘의 기준점이 카드여야 하므로 카드만 relative 유지 */
+  #teaList.masonry:has(> .tea-card.open) > .tea-card {
+    position: relative !important;
+  }
+
+  #teaList.masonry:has(> .tea-card.open) > .tea-card.open,
+  #teaList.masonry:has(> .tea-card.open) > .tea-card.is-group,
+  #teaList.masonry:has(> .tea-card.open) > .group-head,
+  #teaList.masonry:has(> .tea-card.open) > .ad-slot,
+  #teaList.masonry:has(> .tea-card.open) > .empty {
+    grid-column: 1 / -1;
+  }
+}
+
+/* 태블릿(600~899px) 그리드에서도 펼친 카드는 전체 폭 */
+@media (min-width: 600px) and (max-width: 899px) {
+  .mode-grid #teaList .tea-card.open,
+  .mode-grid #teaList .tea-card.is-group {
+    grid-column: 1 / -1;
+    width: auto;
+  }
+}
+
+/* ---------- 7. 태블릿 세로 600~899px ----------
+   폰 레이아웃이 그대로 늘어나 파트너 사진이 과대해지고 타이머·퀴즈·
+   멤버십·내 기록이 전체 폭으로 늘어지던 구간입니다. */
+@media (min-width: 600px) and (max-width: 899px) {
+  .view {
+    padding-inline: 24px;
+  }
+
+  .guide-sticky,
+  .store-sticky {
+    margin-inline: -24px;
+    padding-inline: 24px;
+  }
+
+  .chip-row {
+    margin-inline: -24px;
+    padding-inline: 24px;
+  }
+
+  .guide-sticky .chip-row,
+  .store-sticky .chip-row {
+    margin-inline: 0;
+    padding-inline: 2px;
+  }
+
+  /* 파트너 사진: 전체 폭 카드에서 16/10이면 높이가 500px를 넘습니다 */
+  .shop-card .sc-photo {
+    height: min(300px, 42vw);
+    aspect-ratio: auto;
+  }
+
+  .shop-card .sc-photo-thumb {
+    height: min(150px, 22vw);
+    aspect-ratio: auto;
+  }
+
+  .shop-card .sc-menu-photo {
+    max-height: 340px;
+    object-fit: contain;
+    background: var(--paper-2);
+  }
+
+  #partnerPinned.shop-row,
+  #partnerShops.shop-row {
+    max-width: 720px;
+    margin-inline: auto;
+  }
+
+  /* 타이머: 조작부·설명을 가운데 640px로 모읍니다 */
+  #view-timer .view-head,
+  #view-timer .bag-mode,
+  #view-timer .steep-row,
+  #view-timer .adjust-row,
+  #view-timer .timer-actions,
+  #view-timer .done-extra,
+  #view-timer .steep-note,
+  #view-timer .panel {
+    max-width: 640px;
+    margin-inline: auto;
+  }
+
+  /* 퀴즈(취향·지식)·내 기록 */
+  #view-quiz .quiz-top,
+  #quizBody,
+  #view-exam .quiz-top,
+  #examBody,
+  #view-records .quiz-top,
+  #recordsBody {
+    max-width: 640px;
+    margin-inline: auto;
+  }
+
+  /* 멤버십 */
+  #memberPanel {
+    max-width: 720px;
+    margin-inline: auto;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 899px) {
+  /* 멤버십 등급 카드 3장을 나란히 (900px 이상과 같은 배치) */
+  .plan-grid.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ---------- 8. 글자 크기 확대(body zoom 1.15/1.3) 충돌 ----------
+   확대하면 실효 레이아웃 폭이 줄어 320px 기기에서는 246px까지 좁아집니다.
+   고정 px 폭 요소가 넘치지 않게 비율·최대폭으로 바꿉니다. */
+.ring {
+  width: min(258px, 100%);
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
+
+.ring-tea {
+  max-width: min(200px, 78%);
+  overflow-wrap: anywhere;
+}
+
+.alarm-stop-btn {
+  bottom: 11%;
+  max-width: 86%;
+  white-space: normal;
+  line-height: 1.3;
+  min-height: 40px;
+}
+
+.timer-stage {
+  min-width: 0;
+}
+
+/* 모달 시트: vh는 zoom 배율만큼 커져 화면을 넘으므로 배율로 나눕니다 */
+.sheet {
+  max-height: 92dvh;
+}
+
+html[data-font="large"] .sheet {
+  max-height: calc(92dvh / 1.15);
+}
+
+html[data-font="xlarge"] .sheet {
+  max-height: calc(92dvh / 1.3);
+}
+
+.sheet-head h2 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- 11. 긴 번역 잘림 + 15. 작은 터치·작은 글자 (탭바) ---------- */
+.viewport {
+  padding-bottom: calc(98px + var(--safe-bottom));
+}
+
+.tabbar {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) 64px repeat(3, minmax(0, 1fr));
+}
+
+.tab {
+  min-width: 0;
+  min-height: 54px;
+  justify-content: center;
+  padding: 7px 2px 6px;
+  font-size: 11px;
+  line-height: 1.15;
+}
+
+.tab span {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.topnav .tab {
+  min-height: 40px;
+  white-space: normal;
+  text-align: center;
+}
+
+@media (max-width: 374px) {
+  .tabbar {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) 54px repeat(3, minmax(0, 1fr));
+  }
+
+  .tab {
+    font-size: 10.5px;
+  }
+
+  .tab svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* 버튼: 고정 높이에서 긴 번역이 넘치지 않게 최소 높이로 */
+.btn {
+  height: auto;
+  min-height: 46px;
+  padding-block: 8px;
+  line-height: 1.3;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.form-row .btn,
+.member-actions .btn,
+.qr-actions .btn {
+  min-width: 0;
+}
+
+.timer-actions .btn-primary,
+.timer-actions .btn-dark {
+  height: auto;
+  min-height: 52px;
+  min-width: 0;
+}
+
+/* 타이머 초기화: 92px 고정 폭에 긴 번역이 갇히지 않게 */
+.timer-actions .btn-outline {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 92px;
+  max-width: 45%;
+  height: auto;
+  min-height: 52px;
+  padding-inline: 12px;
+}
+
+.tea-more .btn,
+.qr-actions .btn {
+  height: auto;
+  min-height: 48px;
+}
+
+.rec-form-btns .btn,
+.tea-more .my-record .btn {
+  height: auto;
+  min-height: 44px;
+}
+
+.ar-actions .btn {
+  height: auto;
+  min-height: 40px;
+}
+
+/* 퀴즈 결과·선택지 */
+.qr-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.qr-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.qr-stat b,
+.qr-stat span,
+.qr-id b,
+.qr-native,
+.qr-group {
+  overflow-wrap: anywhere;
+}
+
+.quiz-opt,
+.exam-opt {
+  min-height: 48px;
+  overflow-wrap: anywhere;
+}
+
+.exam-result-btns {
+  flex-wrap: wrap;
+}
+
+.exam-result-btns .btn {
+  flex: 1 1 150px;
+  min-width: 0;
+}
+
+/* 차 이름: 닫힌 그리드 카드는 두 줄까지, 펼친 카드는 전부 보여 줍니다 */
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-title b {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  white-space: normal;
+  overflow: hidden;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}
+
+.tea-card.open .tea-title b,
+.tea-card.is-group .tea-title b {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+}
+
+.tea-title span,
+.tea-country,
+.tea-fact span,
+.tea-fact b {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}
+
+.tea-fact span {
+  font-size: 10.5px;
+}
+
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-meta {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+  font-size: 10px;
+}
+
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-country {
+  font-size: 10.5px;
+}
+
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-fact span {
+  font-size: 9.5px;
+}
+
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-fact b {
+  font-size: 11px;
+}
+
+.mode-grid .store-list .store-body b {
+  font-size: 11.5px;
+  overflow-wrap: anywhere;
+}
+
+.mode-grid .store-list .store-sub {
+  font-size: 10px;
+}
+
+.mode-grid .store-list .store-cta {
+  font-size: 10.5px;
+}
+
+/* ---------- 12. 모달 배경 스크롤 잠금 + 토스트 가림 ----------
+   전제: JS가 모달을 열 때 body에 .modal-open을 붙이고 닫을 때 뗍니다.
+   토스트(z 60)가 모달(80)·언어/테마/글자 선택화면(120) 뒤에 가려지던 것을
+   그 위(200)로 올리고, 긴 문구는 줄바꿈해 잘리지 않게 합니다. */
+html:has(> body.modal-open),
+body.modal-open {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.modal,
+.lang-picker {
+  overscroll-behavior: contain;
+}
+
+.sheet-body,
+.lang-picker-list {
+  overscroll-behavior: contain;
+}
+
+.toast {
+  z-index: 200;
+  bottom: calc(112px + var(--safe-bottom));
+  width: max-content;
+  max-width: calc(100% - 32px);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+  border-radius: 16px;
+  font-size: 13px;
+}
+
+body.modal-open .toast {
+  bottom: calc(24px + var(--safe-bottom));
+}
+
+/* ---------- 13. 대표메뉴/영업시간 배치 통일 (홈·멤버십 공통) ----------
+   기존 좌우 배치는 #partnerPinned/#partnerShops에만 있어 홈 카드
+   (#shopHome)는 메뉴 2열·영업시간 아래로 따로 놀았습니다. 카드가 어디에
+   있든 대표메뉴 왼쪽·영업시간 오른쪽, 오시는 길 왼쪽·지도 아이콘 오른쪽으로
+   같은 틀을 씁니다. 인라인 grid-template-rows는 !important로 덮습니다. */
+.shop-card .sc-menu-hours,
+#shopHome .shop-card .sc-menu-hours,
+#partnerPinned .sc-menu-hours,
+#partnerShops .sc-menu-hours {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+}
+
+.shop-card .sc-menu-hours:has(> :only-child) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.shop-card .sc-signature,
+#shopHome .shop-card .sc-signature,
+#partnerPinned .sc-signature,
+#partnerShops .sc-signature {
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: none !important;
+  grid-auto-flow: row;
+  gap: 0;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  min-width: 0;
+}
+
+.shop-card .sc-menu-title,
+.shop-card .sc-hours-title {
+  margin: 0 0 3px;
+  min-height: 1.4em;
+  font-size: 10.5px;
+  overflow-wrap: anywhere;
+}
+
+.shop-card .sc-menu-item,
+#shopHome .shop-card .sc-menu-item,
+#partnerPinned .sc-menu-item,
+#partnerShops .sc-menu-item {
+  padding: 3px 0;
+  font-size: 11.8px;
+  line-height: 1.45;
+  border-bottom: 1px solid rgba(229, 221, 203, 0.6);
+}
+
+.shop-card .sc-menu-item:last-child {
+  border-bottom: 0;
+}
+
+.shop-card .sc-menu-item > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.shop-card .sc-menu-item b {
+  flex: 0 0 auto;
+}
+
+.shop-card .sc-hours-block,
+#shopHome .shop-card .sc-hours-block,
+#partnerPinned .sc-hours-block,
+#partnerShops .sc-hours-block {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  min-width: 0;
+}
+
+.shop-card .sc-hours li {
+  line-height: 1.45;
+}
+
+.shop-card .sc-hours li > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.shop-card .sc-addr-row {
+  align-items: stretch;
+}
+
+.shop-card .sc-maplink {
+  min-width: 44px;
+  min-height: 44px;
+  justify-content: flex-start;
+}
+
+@media (max-width: 380px) {
+  .shop-card .sc-menu-hours {
+    gap: 10px;
+  }
+
+  .shop-card .sc-menu-item,
+  .shop-card .sc-hours li {
+    font-size: 11.5px;
+  }
+}
+
+/* ---------- 15. 작은 터치 영역·작은 글자 ----------
+   최소 터치 40px. 카드 저장·공유(30~34px), 커뮤니티 반응(약 25px),
+   닫기·뒤로가기·삭제 등 아이콘 버튼을 함께 올립니다. */
+.tea-save,
+.tea-share,
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save,
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-share {
+  width: 40px;
+  height: 40px;
+}
+
+.tea-card.open .tea-save {
+  right: 60px;
+}
+
+.tea-head {
+  padding-right: 58px;
+}
+
+.tea-card.open .tea-head {
+  padding-right: 108px;
+}
+
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+  padding-right: 0;
+}
+
+@media (min-width: 900px) {
+  .tea-card:not(.open) .tea-save {
+    right: 60px;
+  }
+
+  .tea-card:not(.open) .tea-head {
+    padding-right: 108px;
+  }
+
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save {
+    left: 12px;
+    right: auto;
+  }
+
+  .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+    padding-right: 0;
+  }
+}
+
+.re-btn,
+.post-report {
+  min-height: 40px;
+  padding: 8px 12px;
+  font-size: 12.5px;
+  line-height: 1.3;
+}
+
+.re-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+}
+
+.sheet-close,
+.quiz-back,
+.note-del,
+.lang-picker-back {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+}
+
+.theme-open,
+.font-open {
+  width: 40px;
+  height: 40px;
+}
+
+.lang-open {
+  width: 46px;
+  height: 40px;
+}
+
+.rec-act {
+  min-width: 40px;
+  min-height: 40px;
+  padding: 8px 10px;
+  font-size: 12.5px;
+}
+
+.news-page {
+  min-width: 40px;
+  height: 40px;
+}
+
+.radar-score-btn {
+  min-height: 40px;
+}
+
+.seg-btn {
+  height: auto;
+  min-height: 40px;
+  padding-block: 6px;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.adjust-btn {
+  height: 40px;
+  min-width: 46px;
+}
+
+.chip {
+  min-height: 40px;
+}
+
+.guide-sticky .chip-row.wrap .chip {
+  min-height: 40px;
+}
+
+/* 스위치는 보이는 크기 그대로, 누르는 영역만 위아래로 넓힙니다 */
+.switch::before {
+  content: "";
+  position: absolute;
+  inset: -7px 0;
+}
+
+.sc-badge {
+  font-size: 10.5px;
+}
+
+.member-note {
+  font-size: 11.5px;
+}
+
+.plan-box ul {
+  font-size: 12px;
+}
+
+/* ---------- 멤버십 가격 표기 (features 담당 사용 클래스) ----------
+   접속 국가 가격: .price-main (크게) / 다른 지역 안내: .price-region-note (작게)
+   예) <span class="pb-price price-main">₩1,900<span class="price-period">/월</span></span>
+       <span class="price-region-note">다른 지역 <span class="price-region-amount">₩3,900/월</span></span>
+   .price-region-note는 .pb-top 아래 형제로 두는 것을 권장합니다. */
+.price-main,
+.pb-price.price-main,
+.plan-head em.price-main {
+  display: inline-block;
+  flex: 0 1 auto;
+  min-width: 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-align: end;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-main .price-amount {
+  font-size: 1.1em;
+  font-weight: 800;
+}
+
+.price-main .price-period {
+  margin-inline-start: 2px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.price-region-note {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-region-note .price-region-amount {
+  font-weight: 700;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+/* ---------- RTL (아랍어·히브리어, html[dir="rtl"]) ----------
+   flex/grid는 자동으로 뒤집히므로, 물리 좌우(left/right·margin-left 등)로
+   고정된 것만 뒤집습니다. */
+[dir="rtl"] .tea-main,
+[dir="rtl"] .rel-card,
+[dir="rtl"] .subject-result,
+[dir="rtl"] .quiz-banner,
+[dir="rtl"] .quiz-opt,
+[dir="rtl"] .qrs-item,
+[dir="rtl"] .bag-main,
+[dir="rtl"] .apply-bar,
+[dir="rtl"] .report-reason,
+[dir="rtl"] .quiz-strip,
+[dir="rtl"] .plan-grid,
+[dir="rtl"] .culture-card,
+[dir="rtl"] .lang-row,
+[dir="rtl"] .begin-quiz,
+[dir="rtl"] .exam-opt,
+[dir="rtl"] .course-item,
+[dir="rtl"] .news-row,
+[dir="rtl"] .gloss-entry,
+[dir="rtl"] .today-main,
+[dir="rtl"] .radar-score-name {
+  text-align: right;
+}
+
+[dir="rtl"] .brand-name em {
+  margin-left: 0;
+  margin-right: 6px;
+}
+
+[dir="rtl"] .reco::after {
+  right: auto;
+  left: -6px;
+}
+
+[dir="rtl"] .banner-title {
+  padding-right: 0;
+  padding-left: 34px;
+}
+
+[dir="rtl"] .banner-play {
+  right: auto;
+  left: 12px;
+}
+
+/* 카드 저장·공유: 저장/공유 자리를 좌우로 뒤집습니다 */
+[dir="rtl"] .tea-save {
+  left: auto;
+  right: 12px;
+}
+
+[dir="rtl"] .tea-share {
+  right: auto;
+  left: 12px;
+}
+
+[dir="rtl"] .tea-card.open .tea-save {
+  right: auto;
+  left: 60px;
+}
+
+[dir="rtl"] .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save {
+  left: auto;
+  right: 8px;
+}
+
+[dir="rtl"] .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-share {
+  right: auto;
+  left: 8px;
+}
+
+[dir="rtl"] .tea-head {
+  padding-right: 0;
+  padding-left: 58px;
+}
+
+[dir="rtl"] .tea-card.open .tea-head {
+  padding-right: 0;
+  padding-left: 108px;
+}
+
+[dir="rtl"] .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+  padding-left: 0;
+}
+
+@media (min-width: 900px) {
+  [dir="rtl"] .tea-card:not(.open) .tea-save {
+    right: auto;
+    left: 60px;
+  }
+
+  [dir="rtl"] .tea-card:not(.open) .tea-head {
+    padding-right: 0;
+    padding-left: 108px;
+  }
+
+  [dir="rtl"] .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-save {
+    left: auto;
+    right: 12px;
+  }
+
+  [dir="rtl"] .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
+    padding-left: 0;
+  }
+}
+
+[dir="rtl"] .mark-dots {
+  left: auto;
+  right: 5px;
+}
+
+[dir="rtl"] .ad-badge {
+  right: auto;
+  left: 8px;
+}
+
+[dir="rtl"] .qr-badge {
+  left: auto;
+  right: 16px;
+}
+
+[dir="rtl"] .plan-on {
+  right: auto;
+  left: 12px;
+}
+
+[dir="rtl"] .note-del {
+  right: auto;
+  left: 8px;
+}
+
+/* 오른쪽 끝으로 밀던 margin-left:auto → 반대쪽으로 */
+[dir="rtl"] .note-date,
+[dir="rtl"] .post-badge,
+[dir="rtl"] .ma-date,
+[dir="rtl"] .re-btn.del,
+[dir="rtl"] .rec-actions,
+[dir="rtl"] .lang-row-check,
+[dir="rtl"] .sc-addr-row .sc-maps,
+[dir="rtl"] .store-sticky .lens-actions,
+[dir="rtl"] .theme-open,
+[dir="rtl"] .font-open {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+[dir="rtl"] .app-header .lang-open {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+/* 스위치 손잡이·뒤로가기 화살표 방향 */
+[dir="rtl"] .switch::after {
+  left: auto;
+  right: 3px;
+}
+
+[dir="rtl"] .switch[aria-checked="true"]::after {
+  transform: translateX(-19px);
+}
+
+[dir="rtl"] .quiz-back svg,
+[dir="rtl"] .lang-picker-back svg {
+  transform: none;
+}
+
+/* 목록 들여쓰기·테두리 */
+[dir="rtl"] .plan-box ul,
+[dir="rtl"] .plan-card ul {
+  padding-left: 0;
+  padding-right: 15px;
+}
+
+[dir="rtl"] .reco-stat {
+  border-left: 0;
+  border-right: 1px solid rgba(247, 243, 235, 0.12);
+}
+
+[dir="rtl"] .reco-stat:first-child {
+  border-right: 0;
 }

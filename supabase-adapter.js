@@ -633,13 +633,13 @@ window.TeaFaiSupabase = (function () {
       var expected = null;
       if (res && res.ok && res.data) expected = sumKnown(res.data.today_by_country, res.data.today);
       return Promise.all([
-        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입 경로", expected),
-        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입 경로")
+        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", footerLabel("footer.referrerToday","오늘 유입 경로"), expected),
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", footerLabel("footer.referrerTotal","누적 유입 경로"))
       ]);
     }).catch(function () {
       return Promise.all([
-        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", "오늘 유입 경로"),
-        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", "누적 유입 경로")
+        fillReferrerLine("rpc/referrer_stats", ".referrer-stats", footerLabel("footer.referrerToday","오늘 유입 경로")),
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", footerLabel("footer.referrerTotal","누적 유입 경로"))
       ]);
     });
   }
@@ -745,6 +745,15 @@ window.TeaFaiSupabase = (function () {
     th: ["เข้าชมทั้งหมด", "วันนี้"], ms: ["Jumlah lawatan", "Hari ini"],
     de: ["Besuche gesamt", "Heute"]
   };
+  function footerLabel(key, fallback) {
+    try {
+      if (window.TEAFaiI18N && typeof window.TEAFaiI18N.t === "function") {
+        var v = window.TEAFaiI18N.t(currentLang(), key);
+        if (v && v !== key) return v;
+      }
+    } catch (e) {}
+    return fallback;
+  }
   function currentLang() {
     var lang = null;
     try { lang = window.localStorage.getItem("teafai.lang.v1"); } catch (e) {}
@@ -900,7 +909,7 @@ window.TeaFaiSupabase = (function () {
     if (!isConfigured()) return Promise.resolve();
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
       if (!res || !res.ok || !res.data) throw new Error("v2");
-      var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
+      var lab = [footerLabel("footer.visitTotal", (VISIT_LABEL[currentLang()]||VISIT_LABEL.en)[0]), footerLabel("footer.visitToday", (VISIT_LABEL[currentLang()]||VISIT_LABEL.en)[1])];
       var html = statRow(lab[1], sumKnown(res.data.today_by_country, res.data.today).toLocaleString(), countrySuffix(res.data.today_by_country)) +
         statRow(lab[0], sumKnown(res.data.total_by_country, res.data.total).toLocaleString(), countrySuffix(res.data.total_by_country));
       var els = document.querySelectorAll(".visit-stats");
@@ -908,7 +917,7 @@ window.TeaFaiSupabase = (function () {
     }).catch(function () {
       return request("POST", "rpc/visit_stats", {}, null, "return=representation").then(function (res) {
         if (!res || !res.ok || !res.data) return;
-        var lab = VISIT_LABEL[currentLang()] || VISIT_LABEL.en;
+        var lab = [footerLabel("footer.visitTotal", (VISIT_LABEL[currentLang()]||VISIT_LABEL.en)[0]), footerLabel("footer.visitToday", (VISIT_LABEL[currentLang()]||VISIT_LABEL.en)[1])];
         var html = statRow(lab[1], Number(res.data.today || 0).toLocaleString(), "") +
           statRow(lab[0], Number(res.data.total || 0).toLocaleString(), "");
         var els = document.querySelectorAll(".visit-stats");
@@ -991,6 +1000,8 @@ window.TeaFaiSupabase = (function () {
     mode: mode,
     recordVisit: recordVisit,
     fillVisitStats: fillVisitStats,
+    fillReferrerStats: fillReferrerStats,
+    lookupCountry: lookupCountry,
     submitPost: submitPost,
     fetchPosts: fetchPosts,
     submitReport: submitReport,
