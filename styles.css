@@ -10095,3 +10095,6 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
   grid-column: 1 / -1;
   margin: 4px 0 0; font-size: 12px; color: var(--muted);
 }
+
+/* 차 비교 계열 필터 칩 (2026-12-21) */
+.cmp-chips { margin-bottom: 10px; }

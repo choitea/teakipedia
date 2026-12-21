@@ -6282,7 +6282,7 @@
 
   /* 차 1:1 비교 (2026-12-21 CHOI) — 다우 회원부터. 상세의 비교 버튼을
      누르면 다른 차를 골라 향미·카페인·우림 등을 나란히 보여 줍니다. */
-  var compareState = { baseId: null, otherId: null };
+  var compareState = { baseId: null, otherId: null, group: "all", q: "" };
   function compareGroupName(item) {
     if (item.groupName) return item.groupName;
     var g = (D.groups || []).filter(function (x) { return x.id === item.group; })[0];
@@ -6406,30 +6406,59 @@
   }
   function compareCandidates(base, q) {
     q = (q || "").trim().toLowerCase();
+    var group = compareState.group || "all";
+    var inGroup = function (x) { return group === "all" || x.group === group; };
     var pool;
     if (q) {
       pool = (D.teas || []).filter(function (x) {
-        if (x.id === base.id || x.kind === "group") return false;
+        if (x.id === base.id || x.kind === "group" || !inGroup(x)) return false;
         var hay = [x.name, x.sub, x.hz, x.hs, x.rom].concat(x.alias || []).join(" ").toLowerCase();
         return hay.indexOf(q) >= 0;
       });
-    } else {
-      var seen = {};
-      pool = [];
-      var push = function (x) {
-        if (x && x.id !== base.id && x.kind !== "group" && !seen[x.id]) { seen[x.id] = 1; pool.push(x); }
-      };
-      relatedTeas(base).forEach(function (r) { push(r.tea); });
-      (D.teas || []).forEach(function (x) { if (x.group === base.group) push(x); });
-      (D.teas || []).forEach(push);
+      return pool.slice(0, 80);
     }
-    return pool.slice(0, 40);
+    var seen = {};
+    pool = [];
+    var push = function (x) {
+      if (x && x.id !== base.id && x.kind !== "group" && inGroup(x) && !seen[x.id]) {
+        seen[x.id] = 1; pool.push(x);
+      }
+    };
+    relatedTeas(base).forEach(function (r) { push(r.tea); });
+    (D.teas || []).forEach(function (x) { if (x.group === base.group) push(x); });
+    (D.teas || []).forEach(push);
+    /* 계열을 고르면 그 계열 전체를 보여 주고, 전체일 때는 추천 40개만. */
+    return group === "all" ? pool.slice(0, 40) : pool;
+  }
+  /* 계열 필터 칩 — 백과 계열 칩과 같은 순서·개수 표기. */
+  function compareChipsHtml(base) {
+    var countOf = function (gid) {
+      return (D.teas || []).filter(function (x) {
+        return x.id !== base.id && x.kind !== "group" && (gid === "all" || x.group === gid);
+      }).length;
+    };
+    var items = [{ id: "all", name: t("guide.all") }].concat(
+      orderedGroups().map(function (g) { return { id: g.id, name: g.name }; })
+    );
+    var etcIx = items.findIndex(function (item) { return item.id === "etc"; });
+    var everydayIx = items.findIndex(function (item) { return item.id === "everyday"; });
+    if (etcIx >= 0 && everydayIx >= 0) {
+      var tmp = items[etcIx];
+      items[etcIx] = items[everydayIx];
+      items[everydayIx] = tmp;
+    }
+    return '<div class="chip-row wrap cmp-chips">' + items.map(function (item) {
+      return '<button type="button" class="chip small" data-cmp-group="' + esc(item.id) +
+        '" aria-pressed="' + (compareState.group === item.id) + '">' +
+        esc(item.name) + " (" + countOf(item.id) + ")</button>";
+    }).join("") + "</div>";
   }
   function comparePickerHtml(base, q) {
     var list = compareCandidates(base, q);
     return '<p class="sheet-lead">' + esc(t("compare.pick")) + "</p>" +
       '<input class="cmp-search" type="search" data-cmp-search placeholder="' +
       esc(t("compare.searchPh")) + '" value="' + esc(q || "") + '" />' +
+      compareChipsHtml(base) +
       '<div class="cmp-list">' +
       (list.length ? list.map(function (x) {
         var thumb = x.photo
@@ -6462,6 +6491,12 @@
     modal.addEventListener("click", function (e) {
       var close = e.target.closest && e.target.closest("[data-cmp-close]");
       if (close) { closeCompare(); return; }
+      var chip = e.target.closest && e.target.closest("[data-cmp-group]");
+      if (chip) {
+        compareState.group = chip.getAttribute("data-cmp-group");
+        renderCompare();
+        return;
+      }
       var pick = e.target.closest && e.target.closest("[data-cmp-pick]");
       if (pick) {
         compareState.otherId = pick.getAttribute("data-cmp-pick");
@@ -6479,6 +6514,7 @@
       if (!base) return;
       var body = modal.querySelector("[data-cmp-body]");
       var q = e.target.value;
+      compareState.q = q;
       body.innerHTML = comparePickerHtml(base, q);
       var input = body.querySelector("[data-cmp-search]");
       if (input) {
@@ -6499,7 +6535,7 @@
     modal.querySelector(".sheet-close").setAttribute("aria-label", t("comm.close"));
     var other = compareState.otherId ? D.byId(compareState.otherId) : null;
     modal.querySelector("[data-cmp-body]").innerHTML =
-      other ? compareTableHtml(base, other) : comparePickerHtml(base, "");
+      other ? compareTableHtml(base, other) : comparePickerHtml(base, compareState.q || "");
     modal.hidden = false;
     syncModalOpen();
   }
@@ -6516,6 +6552,8 @@
     }
     compareState.baseId = id;
     compareState.otherId = null;
+    compareState.group = "all";
+    compareState.q = "";
     renderCompare();
   }
   document.addEventListener("click", function (e) {
