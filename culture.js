@@ -23103,7 +23103,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-pairing",
   "img": "images/culture/basics-pairing.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [],
   "summary": {
    "ar": "شاي قابض للطعام الدسم، وشاي أسود قوي للحلويات: مبادئ المرافقة وتركيبات يُفضّل تجنّبها.",
