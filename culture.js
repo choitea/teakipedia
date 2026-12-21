@@ -18334,7 +18334,7 @@ window.TEAFaiCulture = [
   "cat": "basics",
   "id": "basics-world-milk-tea",
   "img": "images/culture/basics-world-milk-tea.svg",
-  "imgCredit": "Photo: Pexels",
+  "imgCredit": "Source: TEAKIPEDIA",
   "related": [
    "blend-hongkong",
    "blend-masala",
