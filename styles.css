@@ -10264,3 +10264,24 @@ html, body {
   max-width: 100vw;
   box-sizing: border-box;
 }
+
+/* ---------- 좌우 여백 동일 (2026-12-22 CHOI) ----------
+   글자 확대(zoom 1.15/1.3)에서는 헤더·본문의 폭이 자동 계산에
+   맡겨지면 화면 폭보다 좁게 잡혀 왼쪽 여백은 그대로인데 오른쪽
+   여백만 넓어졌습니다(CHOI 기기 실측 왼쪽 약 20px, 오른쪽 약
+   75px). 확대 배율로 나눈 화면 폭을 명시해 확대 후 실제 폭이
+   화면 폭과 정확히 같아지게 합니다. 그러면 본문 안쪽 좌우
+   패딩(8px)이 양쪽에 똑같이 남습니다. 하단 메뉴바(확대 제외)와
+   확정 문구·본문 내용은 건드리지 않습니다. */
+@media (max-width: 899px) {
+  html[data-font="large"] .app-header,
+  html[data-font="large"] .viewport {
+    width: calc(100vw / 1.15);
+    max-width: calc(100vw / 1.15);
+  }
+  html[data-font="xlarge"] .app-header,
+  html[data-font="xlarge"] .viewport {
+    width: calc(100vw / 1.3);
+    max-width: calc(100vw / 1.3);
+  }
+}
