@@ -10242,3 +10242,25 @@ img {
   will-change: transform;
   backface-visibility: hidden;
 }
+
+/* ---------- 첫 화면 확대 느낌 교정 (2026-12-22 CHOI) ----------
+   UI 최적화에서 모바일 입력 글자를 일괄 16px로 올려 검색창 글자가
+   종전 14px보다 커져 첫 화면이 약간 확대돼 보였습니다. 검색·폼
+   입력은 원래 크기로 되돌리고, 가로 넘침으로 오른쪽 버튼이 잘려
+   확대돼 보이는 것도 막습니다. 글자 크기 A 설정(large/xlarge)은
+   그대로 존중합니다. */
+@media (max-width: 899px) {
+  input, select, textarea {
+    font-size: 14px;
+  }
+  .search-box input {
+    font-size: 14px;
+  }
+}
+html, body {
+  overflow-x: clip;
+}
+.app-header {
+  max-width: 100vw;
+  box-sizing: border-box;
+}
