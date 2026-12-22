@@ -767,9 +767,7 @@
       glossTerms().length +
       '</span><span class="course-txt"><b>' +
       esc(t("gloss.open")) +
-      "</b><span>" +
-      esc(t("gloss.count", { n: glossTerms().length })) +
-      '</span></span></button></section><section class="gq-col"><h2 class="culture-cat gq-title">' +
+      '</b></span></button></section><section class="gq-col"><h2 class="culture-cat gq-title">' +
       esc(t("begin.examCta")) +
       '</h2><p class="course-sub gq-lead">' +
       esc(t("begin.examSub")) +

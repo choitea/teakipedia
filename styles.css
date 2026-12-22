@@ -7034,6 +7034,11 @@ h3 {
     grid-row: span 3;
     grid-template-rows: subgrid;
   }
+
+  /* 두 버튼(전체 용어 보기·퀴즈 풀어 보기) 줄 높이 동일 */
+  .gloss-quiz-duo .gq-btn {
+    height: 100%;
+  }
 }
 
 .gloss-quiz-duo .gq-title {
