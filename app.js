@@ -762,12 +762,16 @@
       esc(t("gloss.title")) +
       '</h2><p class="course-sub">' +
       esc(t("gloss.lead")) +
-      '</p><div class="course-list"><button type="button" class="course-item" id="glossEntry"><span class="course-num">' +
+      '</p><div class="course-list gloss-duo"><button type="button" class="course-item" id="glossEntry"><span class="course-num">' +
       glossTerms().length +
       '</span><span class="course-txt"><b>' +
       esc(t("gloss.open")) +
       "</b><span>" +
       esc(t("gloss.count", { n: glossTerms().length })) +
+      '</span></span></button><button type="button" class="course-item" id="cultureExam"><span class="course-num" aria-hidden="true">✎</span><span class="course-txt"><b>' +
+      esc(t("begin.examCta")) +
+      "</b><span>" +
+      esc(t("begin.examSub")) +
       "</span></span></button></div>";
     /* 카드 순서는 culture.js 배열 순서 그대로(2열 왼쪽·오른쪽 번갈아) */
     var merged = arts.slice();
@@ -807,6 +811,8 @@
         renderCulture();
         window.scrollTo(0, 0);
       });
+    var cultureExam = $("#cultureExam", listEl);
+    if (cultureExam) cultureExam.addEventListener("click", openExam);
     $$("[data-news-row]", listEl).forEach(function (btn) {
       btn.addEventListener("click", function () {
         var id = btn.getAttribute("data-news-row");
@@ -5667,7 +5673,7 @@
     );
   }
 
-  /* 차 백과 첫머리 — 나에게 맞는 차 10문항 + 차 퀴즈 진입만 (오늘의 차·입문추천은 삭제 유지) */
+  /* 차 백과 첫머리 — 나에게 맞는 차 10문항만 오른쪽(원래 퀴즈 자리)에 (오늘의 차·입문추천은 삭제 유지) */
   function renderBeginner() {
     var box = $("#beginnerBox");
     if (!box) return;
@@ -5678,26 +5684,18 @@
     box.hidden = false;
     box.innerHTML =
       (full
-        ? '<div class="begin-heads"><div class="begin-head"><p>' +
+        ? '<div class="begin-heads"><div class="begin-head"></div><div class="begin-head"><p>' +
           esc(t("begin.sub")) +
-          '</p></div><div class="begin-head"><p>' +
-          esc(t("begin.examSub")) +
           "</p></div></div>"
         : "") +
-      '<div class="begin-duo">' +
+      '<div class="begin-duo"><div class="begin-spacer" aria-hidden="true"></div>' +
       '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
       esc(t("begin.quizCta")) +
-      "</b></span>" +
-      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-      '<button type="button" class="begin-quiz begin-exam" id="beginExam"><span class="qs-spark" aria-hidden="true">✎</span><span class="qs-text"><b>' +
-      esc(t("begin.examCta")) +
       "</b></span>" +
       '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
       "</div>";
     var q = $("#beginQuiz", box);
     if (q) q.addEventListener("click", openQuiz);
-    var qe = $("#beginExam", box);
-    if (qe) qe.addEventListener("click", openExam);
   }
 
 

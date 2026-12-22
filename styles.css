@@ -6988,6 +6988,22 @@ h3 {
   font-size: 13.5px;
 }
 
+/* 취향 테스트는 원래 퀴즈 자리(오른쪽)에, 왼쪽은 빈 칸 (2026-12-22 CHOI) */
+.begin-duo .begin-spacer {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 차 문화: 용어사전·차 지식 퀴즈 2열 (2026-12-22 CHOI) */
+.course-list.gloss-duo {
+  flex-direction: row;
+}
+
+.course-list.gloss-duo .course-item {
+  flex: 1;
+  min-width: 0;
+}
+
 /* ───────── 차 지식 퀴즈 ───────── */
 .exam-card {
   max-width: 560px;
