@@ -10160,3 +10160,18 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
 #view-timer .timer-tea-item[aria-pressed="true"] .cmp-item-text small { color: inherit; opacity: 0.72; }
 #view-timer #teaChips .empty { grid-column: 1 / -1; padding: 18px; }
 #view-timer #teaChips .timer-more { grid-column: 1 / -1; justify-self: center; }
+
+/* ---------- 하단 메뉴바 항상 고정 (2026-12-22 CHOI) ----------
+   고정이 풀려 반만 보이던 것을 막습니다. 브라우저 도구모음·글자 확대
+   때문에 보이는 화면 아래로 밀리면 app.js가 실측해 --tabbar-shift만큼
+   끌어올립니다. PC·태블릿(900px 이상)은 상단 내비게이션이라 제외합니다. */
+@media (max-width: 899px) {
+  .tabbar {
+    position: fixed;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transform: translateY(var(--tabbar-shift, 0px));
+  }
+}

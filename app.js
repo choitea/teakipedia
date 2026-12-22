@@ -415,6 +415,51 @@
     });
   }
 
+  /* 하단 메뉴바 고정 보정 (2026-12-22 CHOI: 고정이 풀려 반만 보임).
+     position:fixed bottom:0 이어도 브라우저 도구모음·글자 확대(body zoom)
+     때문에 실제 보이는 화면(visualViewport) 아래로 밀릴 수 있어,
+     실측한 만큼만 위로 끌어올려 항상 화면 맨 아래에 붙입니다.
+     키보드가 올라온 경우(밀림이 큼)는 입력칸을 가리지 않게 그대로 둡니다. */
+  var tabbarShift = 0;
+  var tabbarSyncQueued = false;
+  function syncTabbar() {
+    tabbarSyncQueued = false;
+    var bar = document.querySelector(".tabbar");
+    if (!bar) return;
+    if (window.innerWidth >= 900) { /* PC·태블릿은 상단 내비게이션 */
+      if (tabbarShift) { tabbarShift = 0; bar.style.setProperty("--tabbar-shift", "0px"); }
+      return;
+    }
+    var vv = window.visualViewport;
+    var visualBottom = vv ? vv.offsetTop + vv.height : window.innerHeight;
+    var overshoot = bar.getBoundingClientRect().bottom - visualBottom;
+    if (overshoot > 140) { /* 키보드 등: 메뉴바를 끌어올리지 않음 */
+      if (tabbarShift) { tabbarShift = 0; bar.style.setProperty("--tabbar-shift", "0px"); }
+      return;
+    }
+    if (Math.abs(overshoot) <= 0.5) return;
+    var zoom = parseFloat(document.body && document.body.style.zoom) || 1;
+    tabbarShift -= overshoot / zoom;
+    if (tabbarShift > 0) tabbarShift = 0;
+    if (tabbarShift < -140) tabbarShift = -140;
+    bar.style.setProperty("--tabbar-shift", tabbarShift + "px");
+  }
+  function queueTabbarSync() {
+    if (tabbarSyncQueued) return;
+    tabbarSyncQueued = true;
+    if (window.requestAnimationFrame) window.requestAnimationFrame(syncTabbar);
+    else window.setTimeout(syncTabbar, 0);
+  }
+  window.addEventListener("resize", queueTabbarSync);
+  window.addEventListener("orientationchange", queueTabbarSync);
+  window.addEventListener("scroll", queueTabbarSync, { passive: true });
+  if (window.visualViewport && window.visualViewport.addEventListener) {
+    window.visualViewport.addEventListener("resize", queueTabbarSync);
+    window.visualViewport.addEventListener("scroll", queueTabbarSync);
+  }
+  queueTabbarSync();
+  window.setTimeout(queueTabbarSync, 350);
+
   var toastTimer = null;
   function toast(msg) {
     var node = $("#toast");
@@ -12809,6 +12854,7 @@
     document.documentElement.setAttribute("data-font", fontPref);
     if (document.body) document.body.style.zoom = fontMode().scale;
     renderFontRows();
+    if (typeof queueTabbarSync === "function") queueTabbarSync();
   }
 
   function renderFontRows() {
