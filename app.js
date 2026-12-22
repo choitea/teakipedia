@@ -757,22 +757,25 @@
     var out = "";
     out += newsSectionHtml();
     out += '<div id="adSlotCulture" class="ad-slot" hidden></div>';
+    /* 용어사전·차 지식 퀴즈 2열: 제목·설명·버튼 줄 맞춤 (2026-12-22 CHOI 손그림) */
     out +=
-      '<h2 class="culture-cat">' +
+      '<div class="gloss-quiz-duo"><section class="gq-col"><h2 class="culture-cat gq-title">' +
       esc(t("gloss.title")) +
-      '</h2><p class="course-sub">' +
+      '</h2><p class="course-sub gq-lead">' +
       esc(t("gloss.lead")) +
-      '</p><div class="course-list gloss-duo"><button type="button" class="course-item" id="glossEntry"><span class="course-num">' +
+      '</p><button type="button" class="course-item gq-btn" id="glossEntry"><span class="course-num">' +
       glossTerms().length +
       '</span><span class="course-txt"><b>' +
       esc(t("gloss.open")) +
       "</b><span>" +
       esc(t("gloss.count", { n: glossTerms().length })) +
-      '</span></span></button><button type="button" class="course-item" id="cultureExam"><span class="course-num" aria-hidden="true">✎</span><span class="course-txt"><b>' +
+      '</span></span></button></section><section class="gq-col"><h2 class="culture-cat gq-title">' +
       esc(t("begin.examCta")) +
-      "</b><span>" +
+      '</h2><p class="course-sub gq-lead">' +
       esc(t("begin.examSub")) +
-      "</span></span></button></div>";
+      '</p><button type="button" class="course-item gq-btn" id="cultureExam"><span class="course-num" aria-hidden="true">?</span><span class="course-txt"><b>' +
+      esc(t("exam.open")) +
+      "</b></span></button></section></div>";
     /* 카드 순서는 culture.js 배열 순서 그대로(2열 왼쪽·오른쪽 번갈아) */
     var merged = arts.slice();
     if (merged.length) {
