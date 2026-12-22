@@ -10227,3 +10227,18 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- 위·아래 메뉴 고정 (2026-12-22 CHOI) ----------
+   위 메뉴(브랜드 헤더 + 검색·카테고리 칩)와 아래 메뉴(하단 탭바)만
+   고정합니다. 검색·칩 블록은 이미 position:sticky 로 헤더 아래에
+   붙어 있지만, 자체 합성 레이어가 없어 스크롤할 때 본문 다시
+   그리기에 끌려다니며 흔들렸습니다(하단 메뉴바와 같은 증상).
+   하단 메뉴바처럼 합성 레이어로 올려 스크롤 중에도 제자리에
+   붙어 있게 합니다. 본문·카드·문구는 건드리지 않습니다. */
+.app-header,
+.guide-sticky,
+.store-sticky {
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+}
