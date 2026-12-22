@@ -897,7 +897,7 @@ window.TEAFaiI18N = (function () {
       "pv.desc":
         "Teakipedia 应用的隐私政策。本应用无需注册；社区贴文、茶馆入驻申请与厂商商品登记会经 HTTPS 加密发送到服务器，品茶笔记与应用设定只保存在设备浏览器中。",
       "pv.back": "返回应用",
-      "pv.kicker": "Privacy Policy",
+      "pv.kicker": "隐私政策",
       "pv.h1": "茶基百科 隐私政策",
       "pv.lead":
         'Teakipedia 是一款包含茶百科、冲泡计时、品茶笔记、茶馆查找与社区的应用。<span class="key">无需注册与登录，仅使用应用不会收集个人信息。</span>只有您主动按下“发送”的内容（社区贴文、茶馆入驻申请、厂商商品登记）会经加密保存到服务器；品茶笔记与应用设定只留在本机。 统计访问次数时，服务器仅记录语言设置和访问时间，不包含可识别个人身份的信息。',
@@ -996,7 +996,7 @@ window.TEAFaiI18N = (function () {
       "pv.desc":
         "Teakipedia 應用的隱私權政策。本應用無需註冊；社群貼文、茶館入駐申請與廠商商品登記會經 HTTPS 加密送到伺服器，品茶筆記與應用設定只保存在裝置瀏覽器中。",
       "pv.back": "返回應用",
-      "pv.kicker": "Privacy Policy",
+      "pv.kicker": "隱私權政策",
       "pv.h1": "茶基百科 隱私權政策",
       "pv.lead":
         'Teakipedia 是一款包含茶百科、沖泡計時、品茶筆記、茶館查找與社群的應用。<span class="key">無需註冊與登入，僅使用應用不會收集個人資訊。</span>只有您主動按下「送出」的內容（社群貼文、茶館入駐申請、廠商商品登記）會經加密保存到伺服器；品茶筆記與應用設定只留在本機。 統計訪問次數時，伺服器僅記錄語言設定和訪問時間，不包含可識別個人身份的資訊。',
@@ -3277,7 +3277,7 @@ window.TEAFaiI18N = (function () {
     "pv.title": "私隱政策 — 茶基百科",
     "pv.desc": "茶基百科應用嘅私隱政策。呢個應用唔使註冊；社群貼文、茶館入駐申請同廠商商品登記會經 HTTPS 加密送去伺服器，品茶筆記同應用設定就淨係存喺部機嘅瀏覽器。",
     "pv.back": "返去應用",
-    "pv.kicker": "Privacy Policy",
+    "pv.kicker": "私隱政策",
     "pv.h1": "茶基百科 私隱政策",
     "pv.lead": "茶基百科係一個有茶百科、沖泡計時、品茶筆記、搵茶館同社群嘅應用。<span class=\"key\">唔使註冊同登入，淨係開應用唔會收集你嘅個人資料。</span>只有你主動撳「送出」嘅內容（社群貼文、茶館入駐申請、廠商商品登記）先會加密存去伺服器；品茶筆記同應用設定淨係留喺部機。 統計訪問次數嗰陣，伺服器只會記錄語言設定同訪問時間，唔包含可以識別個人身份嘅資訊。",
     "pv.metaDate": "生效日 2026年12月4日",
@@ -29269,7 +29269,9 @@ window.TEAFaiI18N = (function () {
     "fi": {"exam.open": "Tee tietovisa"}
   };
   var YUE62 = {"member.personalCompare": "可以做茶葉一對一比較"};
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101, V102, V103];
+  var V104 = {"ko": {"comm.flavorEval": "향미 평가", "a11y.markFilter": "내 표시 필터", "comm.subjectSearchAria": "차·티백 검색"}, "en": {"comm.flavorEval": "Flavor profile", "a11y.markFilter": "My mark filter", "comm.subjectSearchAria": "Search tea or tea bags"}, "zh-CN": {"comm.flavorEval": "风味评价", "a11y.markFilter": "我的标记筛选", "comm.subjectSearchAria": "搜索茶·茶包"}, "zh-TW": {"comm.flavorEval": "風味評價", "a11y.markFilter": "我的標記篩選", "comm.subjectSearchAria": "搜尋茶·茶包"}, "ja": {"comm.flavorEval": "風味評価", "a11y.markFilter": "マイ表示フィルター", "comm.subjectSearchAria": "お茶・ティーバッグ検索"}, "hi": {"comm.flavorEval": "स्वाद प्रोफ़ाइल", "a11y.markFilter": "मेरा मार्क फ़िल्टर", "comm.subjectSearchAria": "चाय·टी बैग खोजें"}, "si": {"comm.flavorEval": "රස පැතිකඩ", "a11y.markFilter": "මගේ සලකුණු පෙරහන", "comm.subjectSearchAria": "තේ·තේ බෑග් සොයන්න"}, "vi": {"comm.flavorEval": "Đánh giá hương vị", "a11y.markFilter": "Bộ lọc dấu của tôi", "comm.subjectSearchAria": "Tìm trà·túi trà"}, "th": {"comm.flavorEval": "การประเมินรสชาติ", "a11y.markFilter": "ตัวกรองเครื่องหมายของฉัน", "comm.subjectSearchAria": "ค้นหาชา·ถุงชา"}, "my": {"comm.flavorEval": "အရသာအကဲဖြတ်ချက်", "a11y.markFilter": "ကျွန်ုပ်၏ အမှတ်အသား စစ်ထုတ်မှု", "comm.subjectSearchAria": "လက်ဖက်ရည်·လက်ဖက်ခြောက်အိတ် ရှာရန်"}, "km": {"comm.flavorEval": "ការវាយតម្លៃរសជាតិ", "a11y.markFilter": "តម្រងសញ្ញារបស់ខ្ញុំ", "comm.subjectSearchAria": "ស្វែងរកតែ·ថង់តែ"}, "ind": {"comm.flavorEval": "Profil rasa", "a11y.markFilter": "Filter tanda saya", "comm.subjectSearchAria": "Cari teh·kantong teh"}, "ms": {"comm.flavorEval": "Profil perisa", "a11y.markFilter": "Penapis tanda saya", "comm.subjectSearchAria": "Cari teh·uncang teh"}, "tl": {"comm.flavorEval": "Profile ng lasa", "a11y.markFilter": "Filter ng aking marka", "comm.subjectSearchAria": "Maghanap ng tsaa·tea bag"}, "bn": {"comm.flavorEval": "স্বাদ-সুগন্ধের প্রোফাইল", "a11y.markFilter": "আমার চিহ্ন ফিল্টার", "comm.subjectSearchAria": "চা·টি ব্যাগ খুঁজুন"}, "ar": {"comm.flavorEval": "تقييم النكهة", "a11y.markFilter": "مرشح علاماتي", "comm.subjectSearchAria": "بحث الشاي·أكياس الشاي"}, "he": {"comm.flavorEval": "פרופיל טעם", "a11y.markFilter": "מסנן הסימונים שלי", "comm.subjectSearchAria": "חיפוש תה·שקיות תה"}, "tur": {"comm.flavorEval": "Lezzet profili", "a11y.markFilter": "İşaret filtrem", "comm.subjectSearchAria": "Çay·poşet çay ara"}, "mn": {"comm.flavorEval": "Амтны үнэлгээ", "a11y.markFilter": "Миний тэмдэглэгээний шүүлтүүр", "comm.subjectSearchAria": "Цай·цайны уут хайх"}, "sw": {"comm.flavorEval": "Wasifu wa ladha", "a11y.markFilter": "Kichujio cha alama zangu", "comm.subjectSearchAria": "Tafuta chai·mifuko ya chai"}, "fr": {"comm.flavorEval": "Profil de saveur", "a11y.markFilter": "Filtre de mes marques", "comm.subjectSearchAria": "Rechercher thé·sachets de thé"}, "es": {"comm.flavorEval": "Perfil de sabor", "a11y.markFilter": "Filtro de mis marcas", "comm.subjectSearchAria": "Buscar té·bolsitas de té"}, "pt": {"comm.flavorEval": "Perfil de sabor", "a11y.markFilter": "Filtro das minhas marcas", "comm.subjectSearchAria": "Pesquisar chá·saquinhos de chá"}, "ru": {"comm.flavorEval": "Вкусовой профиль", "a11y.markFilter": "Фильтр моих отметок", "comm.subjectSearchAria": "Поиск чая·чайных пакетиков"}, "it": {"comm.flavorEval": "Profilo di gusto", "a11y.markFilter": "Filtro dei miei contrassegni", "comm.subjectSearchAria": "Cerca tè·bustine di tè"}, "de": {"comm.flavorEval": "Geschmacksprofil", "a11y.markFilter": "Filter meiner Markierungen", "comm.subjectSearchAria": "Tee·Teebeutel suchen"}, "nl": {"comm.flavorEval": "Smaakprofiel", "a11y.markFilter": "Filter van mijn markeringen", "comm.subjectSearchAria": "Zoek thee·theezakjes"}, "pl": {"comm.flavorEval": "Profil smaku", "a11y.markFilter": "Filtr moich oznaczeń", "comm.subjectSearchAria": "Szukaj herbaty·torebek herbaty"}, "sv": {"comm.flavorEval": "Smakprofil", "a11y.markFilter": "Filter för mina markeringar", "comm.subjectSearchAria": "Sök te·tepåsar"}, "da": {"comm.flavorEval": "Smagsprofil", "a11y.markFilter": "Filter for mine markeringer", "comm.subjectSearchAria": "Søg te·teposer"}, "fi": {"comm.flavorEval": "Makuprofiili", "a11y.markFilter": "Omien merkintöjeni suodatin", "comm.subjectSearchAria": "Hae teetä·teepusseja"}};
+  var YUE63 = {"comm.flavorEval": "風味評價", "a11y.markFilter": "我嘅標記篩選", "comm.subjectSearchAria": "搜尋茶·茶包"};
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101, V102, V103, V104];
 
 
   /* ============================================================
@@ -30295,6 +30297,7 @@ window.TEAFaiI18N = (function () {
       for (k in YUE60) merged[k] = YUE60[k];
       for (k in YUE61) merged[k] = YUE61[k];
       for (k in YUE62) merged[k] = YUE62[k];
+      for (k in YUE63) merged[k] = YUE63[k];
       merged["lang.name"] = "廣東話";
     }
     /* 번체 사전에 남은 간체자(晒 등)를 번체로, 광동어는 구어체로 맞춥니다 */
@@ -30382,6 +30385,18 @@ window.TEAFaiI18N = (function () {
           "aria",
           nodes[i].getAttribute("data-i18n-aria"),
           nodes[i].getAttribute("aria-label") || ""
+        )
+      );
+    }
+    nodes = root.querySelectorAll("[data-i18n-title]");
+    for (i = 0; i < nodes.length; i++) {
+      nodes[i].setAttribute(
+        "title",
+        pickValue(
+          nodes[i],
+          "title",
+          nodes[i].getAttribute("data-i18n-title"),
+          nodes[i].getAttribute("title") || ""
         )
       );
     }

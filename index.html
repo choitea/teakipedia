@@ -351,7 +351,7 @@
         <button class="tab" type="button" data-view="guide" aria-current="page"><span data-i18n="tab.guide">차 백과</span></button>
         <button class="tab" type="button" data-view="culture"><span data-i18n="tab.culture">차 문화</span></button>
         <button class="tab" type="button" data-view="timer"><span data-i18n="tab.timer">타이머</span></button>
-        <button class="tab lens-nav-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" aria-expanded="false"><svg width="22" height="22" aria-hidden="true"><use href="#ic-camera" /></svg></button>
+        <button class="tab lens-nav-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" data-i18n-title="lens.title" aria-expanded="false"><svg width="22" height="22" aria-hidden="true"><use href="#ic-camera" /></svg></button>
         <button class="tab" type="button" data-view="store"><span data-i18n="tab.store">스토어</span></button>
         <button class="tab" type="button" data-view="community"><span data-i18n="tab.community">커뮤니티</span></button>
         <button class="tab" type="button" data-view="partner"><span data-i18n="tab.partner">멤버십</span></button>
@@ -438,7 +438,7 @@
             <!-- 계열 버튼은 가로 스크롤 없이 여러 줄로 한눈에 보입니다 -->
             <div class="chip-row wrap" id="filterChips" role="group" aria-label="차류 필터" data-i18n-aria="a11y.filter"></div>
             <!-- 내 보유·위시리스트·마셔봄만 보기 -->
-            <div class="chip-row wrap mark-chips" id="markChips" role="group" aria-label="내 표시 필터"></div>
+            <div class="chip-row wrap mark-chips" id="markChips" role="group" aria-label="내 표시 필터" data-i18n-aria="a11y.markFilter"></div>
           </div>
 
           <!-- 티백: 검색 · 브랜드/향미 · 차종/카페인 칩 -->
@@ -709,12 +709,12 @@
           </div>
           <div class="field">
             <label for="postSubject" data-i18n="comm.subject">차·티백</label>
-            <input type="search" id="postSubjectSearch" class="subject-search" placeholder="차·티백 검색 또는 직접 입력" data-i18n-ph="comm.subjectSearchPh" aria-label="차·티백 검색" autocomplete="off" />
+            <input type="search" id="postSubjectSearch" class="subject-search" placeholder="차·티백 검색 또는 직접 입력" data-i18n-ph="comm.subjectSearchPh" aria-label="차·티백 검색" data-i18n-aria="comm.subjectSearchAria" autocomplete="off" />
             <div id="postSubjectResults" class="subject-results" hidden></div>
             <select id="postSubject"></select>
           </div>
           <div class="field" id="postFlavorField">
-            <label>향미 평가</label>
+            <label data-i18n="comm.flavorEval">향미 평가</label>
             <div id="postFlavorChips"></div>
           </div>
           <div class="field">
@@ -875,7 +875,7 @@
       <button class="tab" type="button" data-view="timer">
         <svg><use href="#ic-timer" /></svg><span data-i18n="tab.timer">타이머</span>
       </button>
-      <button class="lens-center-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" aria-expanded="false">
+      <button class="lens-center-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" data-i18n-title="lens.title" aria-expanded="false">
         <span class="lens-center-circle"><svg aria-hidden="true"><use href="#ic-camera" /></svg></span>
       </button>
       <button class="tab" type="button" data-view="store">
@@ -1112,7 +1112,7 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1246"),
+            load("i18n.js?v=1247"),
             load("data.js?v=1973")
           ])
             .then(function (ok) {
