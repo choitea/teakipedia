@@ -10162,9 +10162,13 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
 #view-timer #teaChips .timer-more { grid-column: 1 / -1; justify-self: center; }
 
 /* ---------- 하단 메뉴바 항상 고정 (2026-12-22 CHOI) ----------
-   고정이 풀려 반만 보이던 것을 막습니다. 브라우저 도구모음·글자 확대
-   때문에 보이는 화면 아래로 밀리면 app.js가 실측해 --tabbar-shift만큼
-   끌어올립니다. PC·태블릿(900px 이상)은 상단 내비게이션이라 제외합니다. */
+   메뉴바는 transform 보정 없이 화면 맨 아래에 고정합니다. 스크롤 중
+   visualViewport 실측으로 끌어올리던 방식은 바가 떠서 콘텐츠가 아래로
+   비치고 겹쳐 보여 제거했습니다.
+   글자 확대(body zoom 1.15/1.3)에서는 고정 바 너비가 화면을 넘어
+   오른쪽 메뉴(멤버십)가 잘리므로, 바에만 역배율을 적용해 화면 폭
+   안에 7개 메뉴가 모두 들어가게 합니다. PC·태블릿(900px 이상)은
+   상단 내비게이션이라 제외합니다. */
 @media (max-width: 899px) {
   .tabbar {
     position: fixed;
@@ -10172,6 +10176,11 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
     left: 0;
     right: 0;
     bottom: 0;
-    transform: translateY(var(--tabbar-shift, 0px));
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    transform: none;
   }
+  html[data-font="large"] .tabbar { zoom: 0.869565; }
+  html[data-font="xlarge"] .tabbar { zoom: 0.769231; }
 }
