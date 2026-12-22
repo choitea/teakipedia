@@ -172,7 +172,8 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { files: ["reading.js", "reading-i18n.js", "reading-i18n-zh.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] }
+    reading: { files: ["reading.js", "reading-i18n.js", "reading-i18n-zh.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
+    deep: { file: "deep.js", global: "TEAFaiDeep" }
   };
   var lazyState = {};
   var lazyWaiters = {};
@@ -661,7 +662,7 @@
       var glossElL = $("#glossaryPanel");
       if (glossElL) glossElL.hidden = true;
       listEl.innerHTML = lazyPlaceholderHtml(false);
-      ensureLazyAll(["culture", "glossary"], function () {
+      ensureLazyAll(["culture", "glossary", "deep"], function () {
         if (currentView === "culture") renderCulture();
       }, function () {
         if (currentView !== "culture") return;
@@ -718,6 +719,14 @@
         });
         html += "</div>";
       });
+      /* 2026-12-22 CHOI 지시: 차 상식 카드 32종 심화 — 카드별 심화 문단과
+         실용 문단을 deep.js(32개 언어)에서 이어 붙입니다. 다른 화면은 건드리지 않습니다. */
+      var dp = (window.TEAFaiDeep && (window.TEAFaiDeep[lang] || window.TEAFaiDeep.en)) || null;
+      if (dp && dp.cards && dp.cards[art.id]) {
+        html += '<div class="culture-sec"><h3>' + esc(dp.title) + "</h3>";
+        html += "<p>" + esc(dp.cards[art.id]) + "</p>";
+        html += "</div>";
+      }
       var rel = (art.related || []).filter(function (id) {
         return !!D.byId(id);
       });
