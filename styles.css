@@ -10179,11 +10179,19 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
     width: 100%;
     max-width: 100%;
     box-sizing: border-box;
-    transform: none;
+    /* 자체 합성 레이어로 올려 스크롤 중 본문 다시 그리기에
+       끌려다니지 않게 합니다(안드로이드 크롬 고정 바 흔들림 방지). */
+    transform: translateZ(0);
+    will-change: transform;
+    backface-visibility: hidden;
   }
-  html[data-font="large"] .tabbar { zoom: 0.869565; }
-  html[data-font="xlarge"] .tabbar { zoom: 0.769231; }
 }
+/* 글자 확대는 메뉴바를 빼고 적용합니다. body 전체에 zoom을 걸면
+   고정 메뉴바까지 확대 좌표계에 들어가 스크롤할 때 바가 흔들리고
+   오른쪽 메뉴가 잘렸습니다. 메뉴바만 확대 밖에 두면 바는 화면
+   맨 아래에 그대로 붙어 있고, 나머지 화면 크기는 종전과 같습니다. */
+html[data-font="large"] body > *:not(.tabbar) { zoom: 1.15; }
+html[data-font="xlarge"] body > *:not(.tabbar) { zoom: 1.3; }
 
 /* ---------- UI 최적화 (2026-12-22, 문구 무변경) ----------
    키보드 포커스 표시, 터치 지연·iOS 입력 확대 방지,
