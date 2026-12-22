@@ -2386,15 +2386,16 @@
   function syncHeaderHeight() {
     var header = $(".app-header");
     if (!header || typeof header.getBoundingClientRect !== "function") return;
-    /* 글자 크기 확대(zoom) 상태에서는 실측 높이에 확대 배율이 이미
-       포함돼 있습니다. 그 값을 그대로 CSS 변수에 넣으면 sticky top 과
-       본문 여백이 한 번 더 확대돼 헤더 아래에 빈 띠가 생기므로,
-       배율로 나눈 원래 높이로 되돌려 넣습니다. */
+    /* 헤더 자체는 글자 확대에서 빠져 있어 실측 높이가 보통 글자일
+       때와 같습니다. 다만 이 값을 쓰는 본문 여백과 sticky top 은
+       확대되는 본문 안에 있어, 배율로 나눈 값을 넣어야 확대 후
+       실제 위치가 헤더 바로 아래에 맞습니다. 반올림하면 아주
+       크게에서 1px 가까이 어긋나므로 소수 그대로 넣습니다. */
     var zoom = 1;
     var df = document.documentElement.getAttribute("data-font");
     if (df === "large") zoom = 1.15;
     else if (df === "xlarge") zoom = 1.3;
-    var h = Math.round(header.getBoundingClientRect().height / zoom);
+    var h = header.getBoundingClientRect().height / zoom;
     if (!h || h <= 0) return;
     var root = document.documentElement;
     if (root && root.style && typeof root.style.setProperty === "function") {
@@ -12806,8 +12807,9 @@
 
   function applyFont() {
     document.documentElement.setAttribute("data-font", fontPref);
-    /* 확대는 CSS가 메뉴바를 빼고 적용합니다(styles.css data-font 규칙).
-       body 전체 zoom은 고정 메뉴바를 흔들게 해 쓰지 않습니다. */
+    /* 확대는 CSS가 위·아래 메뉴바를 빼고 적용합니다(styles.css
+       data-font 규칙). body 전체 zoom은 고정 메뉴바를 흔들게 해
+       쓰지 않습니다. */
     if (document.body) document.body.style.zoom = "";
     renderFontRows();
   }
