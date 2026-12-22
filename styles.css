@@ -6976,7 +6976,7 @@ h3 {
   font-weight: 600;
 }
 
-/* 입문 박스: 취향 테스트 설명·버튼을 왼쪽 칸에 줄 맞춰, 오른쪽은 빈 칸 */
+/* 입문 박스: 설명 왼쪽·취향 테스트 버튼 오른쪽, 높이 맞춤 (2026-12-22 CHOI) */
 .begin-duo {
   display: flex;
   gap: 9px;
@@ -6993,7 +6993,21 @@ h3 {
   font-size: 13.5px;
 }
 
-/* 취향 테스트는 왼쪽 칸에, 오른쪽은 빈 칸 (2026-12-22 CHOI) */
+.begin-duo {
+  align-items: stretch;
+}
+
+.begin-duo .begin-head {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.begin-duo .begin-head p {
+  margin: 0;
+}
+
 .begin-duo .begin-spacer {
   flex: 1;
   min-width: 0;

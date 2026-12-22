@@ -5673,7 +5673,7 @@
     );
   }
 
-  /* 차 백과 첫머리 — 나에게 맞는 차 10문항 설명·버튼을 왼쪽 칸에 줄 맞춰 (오늘의 차·입문추천은 삭제 유지) */
+  /* 차 백과 첫머리 — 나에게 맞는 차 10문항 설명은 왼쪽, 취향 테스트 버튼은 오른쪽, 높이 맞춤 (오늘의 차·입문추천은 삭제 유지) */
   function renderBeginner() {
     var box = $("#beginnerBox");
     if (!box) return;
@@ -5682,18 +5682,18 @@
     var full =
       guideState.tab === "leaf" && !guideState.q.trim() && !guideState.mark;
     box.hidden = false;
-    box.innerHTML =
-      (full
-        ? '<div class="begin-heads"><div class="begin-head"><p>' +
-          esc(t("begin.sub")) +
-          '</p></div><div class="begin-head"></div></div>'
-        : "") +
-      '<div class="begin-duo">' +
+    var tasteBtn =
       '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
       esc(t("begin.quizCta")) +
       "</b></span>" +
-      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>' +
-      '<div class="begin-spacer" aria-hidden="true"></div></div>';
+      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>';
+    box.innerHTML =
+      '<div class="begin-duo">' +
+      (full
+        ? '<div class="begin-head"><p>' + esc(t("begin.sub")) + "</p></div>"
+        : '<div class="begin-spacer" aria-hidden="true"></div>') +
+      tasteBtn +
+      "</div>";
     var q = $("#beginQuiz", box);
     if (q) q.addEventListener("click", openQuiz);
   }
