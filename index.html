@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1226" />
+    <link rel="stylesheet" href="styles.css?v=1227" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -417,7 +417,7 @@
               <div class="search-box">
                 <svg><use href="#ic-search" /></svg>
                 <input
-                  type="search"
+                  type="search" enterkeyhint="search"
                   id="searchInput"
                   placeholder="차 이름, 향, 산지, 나라로 찾기"
                   data-i18n-ph="guide.searchLeaf"
@@ -447,7 +447,7 @@
               <div class="search-box">
                 <svg><use href="#ic-search" /></svg>
                 <input
-                  type="search"
+                  type="search" enterkeyhint="search"
                   id="bagSearchInput"
                   placeholder="티백 이름·브랜드·향으로 찾기"
                   data-i18n-ph="guide.searchBag"
@@ -526,7 +526,7 @@
           <div class="search-box">
             <svg><use href="#ic-search" /></svg>
             <input
-              type="search"
+              type="search" enterkeyhint="search"
               id="timerSearchInput"
               placeholder="차 이름, 향, 산지, 나라로 찾기"
               data-i18n-ph="guide.searchLeaf"
@@ -615,7 +615,7 @@
             <div class="search-box">
               <svg><use href="#ic-search" /></svg>
               <input
-                type="search"
+                type="search" enterkeyhint="search"
                 id="storeSearchInput"
                 placeholder="차 이름·브랜드·다구로 찾기"
                 data-i18n-ph="store.search"
@@ -665,7 +665,7 @@
           <div class="search-box" id="partnerSearchBox">
             <svg><use href="#ic-search" /></svg>
             <input
-              type="search"
+              type="search" enterkeyhint="search"
               id="cafeSearchInput"
               placeholder="매장명, 지역·역, 대표 차로 찾기"
               data-i18n-ph="partner.search"
@@ -709,7 +709,7 @@
           </div>
           <div class="field">
             <label for="postSubject" data-i18n="comm.subject">차·티백</label>
-            <input type="search" id="postSubjectSearch" class="subject-search" placeholder="차·티백 검색 또는 직접 입력" data-i18n-ph="comm.subjectSearchPh" aria-label="차·티백 검색" data-i18n-aria="comm.subjectSearchAria" autocomplete="off" />
+            <input type="search" enterkeyhint="search" id="postSubjectSearch" class="subject-search" placeholder="차·티백 검색 또는 직접 입력" data-i18n-ph="comm.subjectSearchPh" aria-label="차·티백 검색" data-i18n-aria="comm.subjectSearchAria" autocomplete="off" />
             <div id="postSubjectResults" class="subject-results" hidden></div>
             <select id="postSubject"></select>
           </div>
@@ -1117,7 +1117,7 @@
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1294");
+              return load("app.js?v=1295");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }

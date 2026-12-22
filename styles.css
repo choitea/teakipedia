@@ -10,7 +10,7 @@
   --paper-3: #f1ebdd;
   --ink: #243e32;
   --ink-soft: #42584c;
-  --muted: #8b8371;
+  --muted: #6e6552;
   --line: #e5ddcb;
   --amber: #b97a3d;
   --amber-light: #d9a66a;
@@ -954,7 +954,8 @@ a {
 }
 
 .search-box input::placeholder {
-  color: #a9a294;
+  color: var(--muted);
+  opacity: 1;
 }
 
 .tea-card {
@@ -7479,7 +7480,7 @@ h3 {
   --paper-3: #29332b;
   --ink: #ede6d4;
   --ink-soft: #c9c1ab;
-  --muted: #9c9480;
+  --muted: #b3aa95;
   --line: #39443b;
   --amber: #d69f57;
   --amber-light: #e7c084;
@@ -10372,4 +10373,27 @@ html[data-font="xlarge"] .store-sticky {
   zoom: calc(1 / 1.3);
   top: calc(var(--guide-top) * 1.3 - 1px);
   margin-inline: calc(-8px * 1.3);
+}
+
+/* ---------- UI 5가지 개선 (2026-12-22 CHOI) ----------
+   2) 차 문화 본문 사진·커뮤니티 사진 자리 예약: 사진이 늦게
+      떠도 아래 글이 밀리지 않게 비율을 미리 잡습니다. 원본이
+      잘리지 않게 contain 으로 둡니다.
+   3) 흐린 보조 글자 대비: --muted 를 한 단계 진하게(밝은 테마)/
+      밝게(다크 테마) 바꿨습니다(위 변수 정의).
+   4) 한국어 줄바꿈: 어절 중간에서 끊기지 않게 keep-all.
+      긴 단어는 overflow-wrap 으로 넘침을 막습니다. */
+.culture-photo {
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: var(--paper-3);
+}
+.post-img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--paper-3);
+}
+html[lang="ko"] body {
+  word-break: keep-all;
+  overflow-wrap: break-word;
 }

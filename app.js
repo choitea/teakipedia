@@ -510,8 +510,11 @@
     return t("title." + view);
   }
 
-  function go(view) {
+  var viewScrollY = {};
+  function go(view, restoreScroll) {
     if (VIEWS.indexOf(view) < 0) return;
+    /* 탭을 오갈 때 보던 자리를 잃지 않게 화면별 스크롤 위치를 기억합니다 */
+    viewScrollY[currentView] = window.scrollY || 0;
     currentView = view;
     $$(".view").forEach(function (sec) {
       sec.classList.toggle("active", sec.id === "view-" + view);
@@ -524,7 +527,7 @@
       else tab.removeAttribute("aria-current");
     });
     document.title = titleFor(view);
-    window.scrollTo(0, 0);
+    window.scrollTo(0, restoreScroll ? (viewScrollY[view] || 0) : 0);
     if (view === "partner") {
       renderMemberPanel();
       renderPartnerShops();
@@ -538,11 +541,17 @@
     }
     if (view === "records") renderRecords();
     if (view === "timer") unlockAudio();
+    if (restoreScroll && viewScrollY[view]) {
+      var restoreY = viewScrollY[view];
+      window.requestAnimationFrame(function () {
+        if (currentView === view) window.scrollTo(0, restoreY);
+      });
+    }
   }
 
   $$(".tab").forEach(function (tab) {
     tab.addEventListener("click", function () {
-      go(tab.getAttribute("data-view"));
+      go(tab.getAttribute("data-view"), true);
     });
   });
 
@@ -930,7 +939,7 @@
       esc(t("gloss.lead")) +
       "</p>" +
       '<div class="search-row"><div class="search-box"><svg><use href="#ic-search"/></svg>' +
-      '<input type="search" id="glossSearch" placeholder="' +
+      '<input type="search" enterkeyhint="search" id="glossSearch" placeholder="' +
       esc(t("gloss.searchPh")) +
       '" autocomplete="off"></div>' +
       '<label class="field-inline sort-inline"><span>' +
@@ -6820,7 +6829,7 @@
   function comparePickerHtml(base, q) {
     var list = compareCandidates(base, q);
     return '<p class="sheet-lead">' + esc(t("compare.pick")) + "</p>" +
-      '<input class="cmp-search" type="search" data-cmp-search placeholder="' +
+      '<input class="cmp-search" type="search" enterkeyhint="search" data-cmp-search placeholder="' +
       esc(t("compare.searchPh")) + '" value="' + esc(q || "") + '" />' +
       compareChipsHtml(base) +
       '<div class="cmp-list">' +
@@ -12849,6 +12858,7 @@
   function applyDir() {
     try {
       document.documentElement.dir = lang === "ar" || lang === "he" ? "rtl" : "ltr";
+      document.documentElement.lang = lang;
     } catch (e) {}
   }
 
