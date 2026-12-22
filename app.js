@@ -763,9 +763,7 @@
       esc(t("gloss.title")) +
       '</h2><p class="course-sub gq-lead">' +
       esc(t("gloss.lead")) +
-      '</p><button type="button" class="course-item gq-btn" id="glossEntry"><span class="course-num">' +
-      glossTerms().length +
-      '</span><span class="course-txt"><b>' +
+      '</p><button type="button" class="course-item gq-btn" id="glossEntry"><span class="course-num" aria-hidden="true"><svg width="16" height="16"><use href="#ic-book"/></svg></span><span class="course-txt"><b>' +
       esc(t("gloss.open")) +
       '</b></span></button></section><section class="gq-col"><h2 class="culture-cat gq-title">' +
       esc(t("begin.examCta")) +
