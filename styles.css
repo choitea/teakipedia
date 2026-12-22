@@ -10144,5 +10144,19 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
 
 /* ---------- 우림 타이머: 백과식 검색 + 카테고리 칩 (2026-12-22 CHOI) ---------- */
 #view-timer .search-row { margin-bottom: 8px; }
-#view-timer #groupChips { margin-bottom: 6px; }
-#view-timer #teaChips .empty { flex: 1 1 100%; padding: 18px; }
+#view-timer #groupChips { margin-bottom: 8px; }
+/* 대분류 버튼 밑 찻잎 사진 목록: 비교 목록처럼 사진+이름 2열 (2026-12-22 CHOI) */
+#view-timer .timer-tea-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 6px;
+}
+#view-timer .timer-tea-item[aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+#view-timer .timer-tea-item[aria-pressed="true"] .cmp-item-text small { color: inherit; opacity: 0.72; }
+#view-timer #teaChips .empty { grid-column: 1 / -1; padding: 18px; }
+#view-timer #teaChips .timer-more { grid-column: 1 / -1; justify-self: center; }

@@ -1353,16 +1353,18 @@
       if (current) shown.push(current);
     }
     shown.forEach(function (tea) {
+      /* 대분류 버튼 밑 사진 목록 — 비교 후보 목록과 같은 사진+이름 카드, 2열 */
       var btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "chip small";
+      btn.className = "cmp-item timer-tea-item";
       btn.setAttribute("aria-pressed", String(tea.id === timer.teaId));
+      var thumb = tea.photo
+        ? '<img data-save-photo="' + esc(tea.id) + '" src="' + esc(thumbSrc(tea.photo)) + '" alt="" loading="lazy" decoding="async" width="40" height="40"' + photoStyle(tea.photo) + " />"
+        : '<span class="cmp-glyph-sm" style="background:' + tea.accentSoft + ";color:" + tea.accent + '">' + esc(tea.hanja || "") + "</span>";
       btn.innerHTML =
-        "<span>" +
-        esc(tea.name) +
-        "</span><span style='opacity:.55;font-size:11px'>" +
-        esc(tea.temp) +
-        "℃</span>";
+        '<span class="cmp-item-thumb">' + thumb + "</span>" +
+        '<span class="cmp-item-text"><b>' + esc(tea.name) + "</b>" +
+        "<small>" + esc(tea.temp) + "℃</small></span>";
       btn.addEventListener("click", function () {
         setTimerTea(tea.id, 1, true);
       });
@@ -1372,7 +1374,7 @@
     if (rest > 0) {
       var more = document.createElement("button");
       more.type = "button";
-      more.className = "chip small";
+      more.className = "chip small timer-more";
       more.id = "timerMoreChips";
       more.textContent = t("timer.more", { n: rest });
       more.addEventListener("click", function () {
