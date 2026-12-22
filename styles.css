@@ -10184,3 +10184,38 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
   html[data-font="large"] .tabbar { zoom: 0.869565; }
   html[data-font="xlarge"] .tabbar { zoom: 0.769231; }
 }
+
+/* ---------- UI 최적화 (2026-12-22, 문구 무변경) ----------
+   키보드 포커스 표시, 터치 지연·iOS 입력 확대 방지,
+   고정 헤더/메뉴바에 가리지 않는 스크롤 여백. */
+html {
+  scroll-padding-top: calc(62px + var(--safe-top));
+  scroll-padding-bottom: calc(84px + var(--safe-bottom));
+}
+button, a, [role="button"], input, select, textarea, label {
+  touch-action: manipulation;
+}
+:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+::selection {
+  background: var(--amber-soft);
+}
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+@media (max-width: 899px) {
+  input, select, textarea {
+    font-size: max(16px, 1em);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
