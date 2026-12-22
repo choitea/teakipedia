@@ -6927,14 +6927,19 @@ h3 {
 
 /* ---------- 입문 동선 · 추천 · 차 문화 코스 ---------- */
 #beginnerBox {
-  margin-top: 14px;
+  margin-top: 10px;
+}
+
+/* 취향 테스트 아래 찻잎 목록을 위로 올려 붙입니다 (2026-12-22 CHOI) */
+#beginnerBox:not([hidden]) + #teaList {
+  margin-top: 0 !important;
 }
 
 .begin-head p {
   font-size: 13px;
   font-weight: 700;
   color: var(--muted);
-  margin: 0 0 10px;
+  margin: 0 0 8px;
 }
 
 /* 입문 박스 제목도 버튼과 같은 좌우 2분할 (2026-12-04 CHOI) */
@@ -6971,11 +6976,11 @@ h3 {
   font-weight: 600;
 }
 
-/* 입문 박스: 취향 테스트(좌) · 지식 퀴즈(우) 좌우 2분할 */
+/* 입문 박스: 취향 테스트 설명·버튼을 왼쪽 칸에 줄 맞춰, 오른쪽은 빈 칸 */
 .begin-duo {
   display: flex;
   gap: 9px;
-  margin: 0 0 12px;
+  margin: 0 0 4px;
 }
 
 .begin-duo .begin-quiz {
@@ -6988,7 +6993,7 @@ h3 {
   font-size: 13.5px;
 }
 
-/* 취향 테스트는 원래 퀴즈 자리(오른쪽)에, 왼쪽은 빈 칸 (2026-12-22 CHOI) */
+/* 취향 테스트는 왼쪽 칸에, 오른쪽은 빈 칸 (2026-12-22 CHOI) */
 .begin-duo .begin-spacer {
   flex: 1;
   min-width: 0;
