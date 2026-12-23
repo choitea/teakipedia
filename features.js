@@ -1578,13 +1578,14 @@
   function validAppVersion(value) {
     return /^\d+\.\d+\.\d+$/.test(String(value || "")) ? String(value) : "";
   }
+  var launchAppVersionParam = "";
   var launchAppVersion = (function () {
-    if (!isAppLaunch()) return "";
     var version = "";
     try {
       var url = new URL(window.location.href);
       version = validAppVersion(url.searchParams.get("appVersion"));
       if (version) {
+        launchAppVersionParam = version;
         try { window.localStorage.setItem(APP_VERSION_KEY, version); } catch (e) {}
         /* 공유 주소에 앱 버전이 남지 않게 쿼리만 지웁니다. 해시 화면은 유지. */
         url.searchParams.delete("appVersion");
@@ -1592,6 +1593,7 @@
         return version;
       }
     } catch (e) {}
+    if (!isAppLaunch()) return "";
     try {
       return validAppVersion(window.localStorage.getItem(APP_VERSION_KEY));
     } catch (e) {
@@ -1605,7 +1607,7 @@
     if (!version && billingAvailable && window.location.hostname === "teakipedia.wiki") {
       version = CURRENT_APP_VERSION;
     }
-    if (!isAppLaunch() || !version) {
+    if ((!isAppLaunch() && !launchAppVersionParam) || !version) {
       el.hidden = true;
       el.textContent = "";
       el.removeAttribute("aria-label");
