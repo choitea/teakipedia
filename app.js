@@ -1084,6 +1084,8 @@
     commState.type = "question";
     commState.teaId = null;
     commState.filter = "all";
+    commState.formOpen = true;
+    if (o.photoDataUrl) commState.photoOpen = true;
     pendingReqPhoto = o.photoDataUrl
       ? { name: "tea-request.jpg", size: 0, type: "image/jpeg", dataUrl: o.photoDataUrl }
       : null;
@@ -1093,6 +1095,7 @@
     renderPostList();
     var form = $("#postForm");
     if (form) form.hidden = false;
+    updatePostPreview();
     var subjEl = $("#postSubject");
     if (subjEl) subjEl.value = "";
     var subjSearchEl = $("#postSubjectSearch");
@@ -10153,7 +10156,9 @@
   var FEATURE = { bags: null, cafes: null, plans: null };
   var bagState = { q: "", brand: "all", type: "all", tag: "all", caffeine: "all", open: null, sort: "name" };
   var cafeState = { q: "", region: "all", tag: "all", open: null };
-  var commState = { filter: "all", type: "review", flavors: [], radar: null, reportId: null, reportReason: "spam", reportFocus: null, teaId: null };
+  var commState = { filter: "all", type: "review", flavors: [], radar: null, reportId: null, reportReason: "spam", reportFocus: null, teaId: null,
+    openId: null, formOpen: false, flavorOpen: false, photoOpen: false,
+    comments: {}, commentCounts: null, reactionCounts: null, countsState: "idle" };
   var applyState = { plan: null, tags: [], result: null };
   var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
 
@@ -11089,6 +11094,7 @@
   function applyNicknameLock() {
     var input = $("#postNick");
     if (!input) return;
+    var nickField = $("#postNickField");
     var fixed = effectiveNickname();
     if (fixed) {
       input.value = fixed;
@@ -11098,6 +11104,150 @@
       input.readOnly = false;
       input.classList.remove("nick-fixed");
     }
+    /* 닉네임은 처음 한 번만 묻고, 정해진 뒤에는 입력란을 숨깁니다 */
+    if (nickField) nickField.hidden = !!fixed;
+  }
+
+  /* ---------- 댓글·추천 (서버 표 + 기기 기록) ----------
+     서버 표(supabase/community_comments_reactions.sql)가 아직 없으면
+     기기 기록만으로 동작하고, 표가 생기면 같은 코드로 서버와 합쳐집니다. */
+  var COMMENTS_KEY = "teafai.comments.v1";
+  var DEVICE_KEY = "teafai.device.v1";
+  function commDeviceId() {
+    var v = storeGet(DEVICE_KEY, "");
+    if (!v || String(v).length < 16) {
+      v = "d" + Date.now().toString(36) + Math.random().toString(36).slice(2, 14) +
+        Math.random().toString(36).slice(2, 10);
+      storeSet(DEVICE_KEY, v);
+    }
+    return String(v);
+  }
+  function loadLocalComments() {
+    var v = storeGet(COMMENTS_KEY, []);
+    return Array.isArray(v) ? v : [];
+  }
+  function saveLocalComments(list) {
+    storeSet(COMMENTS_KEY, list.slice(-500));
+  }
+  function commentsFor(postId) {
+    var byId = {};
+    (commState.comments[postId] || []).forEach(function (c) { byId[c.id] = c; });
+    loadLocalComments().forEach(function (c) {
+      if (c.postId === postId && !byId[c.id]) byId[c.id] = c;
+    });
+    return Object.keys(byId).map(function (k) { return byId[k]; })
+      .sort(function (a, b) { return (a.createdAt || 0) - (b.createdAt || 0); });
+  }
+  function commentCountFor(postId) {
+    var local = commentsFor(postId).length;
+    if (commState.commentCounts && commState.commentCounts[postId] != null)
+      return Math.max(local, commState.commentCounts[postId]);
+    return local;
+  }
+  function supaReady(fn) {
+    var S = window.TeaFaiSupabase;
+    return S && typeof S[fn] === "function" && S.isConfigured && S.isConfigured() ? S : null;
+  }
+  function loadCommCounts() {
+    if (commState.countsState !== "idle") return;
+    var S = supaReady("fetchCommentCounts");
+    if (!S) { commState.countsState = "done"; return; }
+    commState.countsState = "loading";
+    Promise.all([
+      S.fetchCommentCounts().catch(function () { return null; }),
+      supaReady("fetchReactionCounts") ? S.fetchReactionCounts().catch(function () { return null; }) : null
+    ]).then(function (res) {
+      commState.countsState = "done";
+      var changed = false;
+      if (res[0] && res[0].ok && Array.isArray(res[0].data)) {
+        commState.commentCounts = {};
+        res[0].data.forEach(function (r) {
+          commState.commentCounts[String(r.post_client_id)] = Number(r.n || 0);
+        });
+        changed = true;
+      }
+      if (res[1] && res[1].ok && Array.isArray(res[1].data)) {
+        commState.reactionCounts = {};
+        res[1].data.forEach(function (r) {
+          var id = String(r.post_client_id);
+          if (!commState.reactionCounts[id]) commState.reactionCounts[id] = { like: 0, help: 0 };
+          commState.reactionCounts[id][r.kind === "help" ? "help" : "like"] = Number(r.n || 0);
+        });
+        changed = true;
+        syncLocalReactions();
+      }
+      if (changed && currentView === "community") renderPostList();
+    });
+  }
+  /* 표가 생기기 전에 기기에만 눌러 둔 추천을 서버로 한 번 올려 맞춥니다 */
+  function syncLocalReactions() {
+    var S = supaReady("setReaction");
+    if (!S || storeGet("teafai.reactions.synced.v1", false)) return;
+    var map = loadReactions();
+    var jobs = [];
+    Object.keys(map).forEach(function (id) {
+      ["like", "help"].forEach(function (kind) {
+        if (map[id] && map[id][kind])
+          jobs.push(S.setReaction(id, kind, commDeviceId(), true).catch(function () { return null; }));
+      });
+    });
+    Promise.all(jobs).then(function (res) {
+      if (res.every(function (r) { return r && r.ok; })) {
+        storeSet("teafai.reactions.synced.v1", true);
+        commState.countsState = "idle";
+        commState.reactionCounts = null;
+        loadCommCounts();
+      }
+    });
+  }
+  function loadComments(postId) {
+    var S = supaReady("fetchComments");
+    if (!S) return;
+    S.fetchComments(postId).then(function (res) {
+      if (res && res.ok && Array.isArray(res.data)) {
+        commState.comments[postId] = res.data.map(function (r) {
+          return {
+            id: String(r.client_id || ""), postId: String(r.post_client_id || postId),
+            nickname: r.nickname || "", body: r.body || "", lang: r.lang || "",
+            createdAt: r.created_at ? Date.parse(r.created_at) : 0, remote: true
+          };
+        }).filter(function (c) { return c.id; });
+        if (commState.commentCounts)
+          commState.commentCounts[postId] = Math.max(
+            commState.commentCounts[postId] || 0, commState.comments[postId].length);
+        if (currentView === "community" && commState.openId === postId) renderPostList();
+      }
+    }).catch(function () {});
+  }
+  function reactionCountFor(post, kind, react) {
+    if (commState.reactionCounts) {
+      var c = commState.reactionCounts[post.id];
+      return c ? Number(c[kind] || 0) : 0;
+    }
+    return (kind === "like" ? post.likes || 0 : post.helpful || 0) + (react[kind] ? 1 : 0);
+  }
+  function commentsHtml(p) {
+    var list = commentsFor(p.id);
+    var nick = effectiveNickname();
+    var items = list.length
+      ? list.map(function (c) {
+          var mine = loadLocalComments().some(function (x) { return x.id === c.id; });
+          return '<li class="comm-comment"><div class="comm-comment-head"><b>' + esc(c.nickname) +
+            '</b><span>' + esc(c.createdAt ? L.fmtDateTime(lang, c.createdAt) : "") + "</span>" +
+            (!c.seed && (isOwnerDevice() || mine)
+              ? '<button class="comm-comment-del" type="button" data-comment-del="' + esc(c.id) +
+                '" data-post-id="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
+              : "") +
+            '</div><p>' + esc(c.body).replace(/\n/g, "<br />") + "</p></li>";
+        }).join("")
+      : '<li class="comm-comment-empty">' + esc(t("comm.commentEmpty")) + "</li>";
+    return '<div class="comm-comments"><h3>' + esc(t("comm.comment")) + " " + list.length + "</h3>" +
+      '<ul class="comm-comment-list">' + items + "</ul>" +
+      '<form class="comm-comment-form" data-comment-form="' + esc(p.id) + '">' +
+      (nick ? "" : '<input type="text" maxlength="20" data-comment-nick placeholder="' + esc(t("comm.nickPh")) + '" aria-label="' + esc(t("comm.nick")) + '" />') +
+      '<textarea maxlength="300" rows="2" data-comment-body placeholder="' + esc(t("comm.commentPh")) +
+      '" aria-label="' + esc(t("comm.comment")) + '"></textarea>' +
+      '<button class="btn btn-dark comm-comment-submit" type="submit">' + esc(t("comm.commentSubmit")) + "</button></form></div>";
   }
 
   /* 이 기기에서 쓴 글의 id 목록 — 서버 사본만 남은 내 글을 알아보려고 남깁니다 */
@@ -11272,14 +11422,17 @@
 
   function postHtml(p, radarGroup) {
     var react = loadReactions()[p.id] || {};
-    var likeN = (p.likes || 0) + (react.like ? 1 : 0);
-    var helpN = (p.helpful || 0) + (react.help ? 1 : 0);
+    var likeN = reactionCountFor(p, "like", react);
+    var helpN = reactionCountFor(p, "help", react);
+    var open = commState.openId === p.id;
     /* 광동어 문구를 따로 가진 글은 그 문구를 씁니다(직접 쓴 글은 그대로) */
     var yv = lang === "yue" && p.yue ? p.yue : null;
     function pv(field, fallback) {
       return (yv && yv[field]) || fallback || "";
     }
     var subject = pv("teaName", p.teaName);
+    var bodyText = pv("body", p.body);
+    var firstLine = String(bodyText || "").split("\n")[0];
     var photoSrc = "";
     if (p.imagePath && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.postPhotoUrl === "function")
       photoSrc = window.TeaFaiSupabase.postPhotoUrl(p.imagePath);
@@ -11300,69 +11453,61 @@
     } else {
       radarBlock = "";
     }
+    var detail = "";
+    if (open) {
+      detail =
+        '<div class="post-detail" id="post-detail-' + esc(p.id) + '">' +
+        (subject ? '<b class="post-subject">' + esc(subject) + "</b>" : "") +
+        '<p class="post-body">' + esc(bodyText).replace(/\n/g, "<br />") + "</p>" +
+        (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
+        radarBlock +
+        '<div class="post-foot"><span class="post-nick">' + esc(pv("nickname", p.nickname)) +
+        '</span><span class="post-date">' +
+        esc(p.createdAt ? L.fmtDateTime(lang, p.createdAt) : "") +
+        '</span></div><div class="post-actions">' +
+        '<button class="re-btn' + (react.like ? " on" : "") +
+        '" type="button" data-react="like" data-id="' + esc(p.id) +
+        '" aria-pressed="' + (!!react.like) +
+        '"><svg width="14" height="14"><use href="#ic-heart"/></svg><span>' +
+        esc(t("comm.like")) + " " + likeN + "</span></button>" +
+        '<button class="re-btn' + (react.help ? " on" : "") +
+        '" type="button" data-react="help" data-id="' + esc(p.id) +
+        '" aria-pressed="' + (!!react.help) +
+        '"><svg width="14" height="14"><use href="#ic-thumb"/></svg><span>' +
+        esc(t("comm.helpful")) + " " + helpN + "</span></button>" +
+        '<span class="re-btn comm-comment-count"><svg width="14" height="14"><use href="#ic-chat"/></svg><span>' +
+        esc(t("comm.comment")) + " " + commentCountFor(p.id) + "</span></span>" +
+        '<button class="post-report" type="button" data-report data-id="' + esc(p.id) +
+        '" aria-label="' + esc(t("comm.reportAria", { nick: pv("nickname", p.nickname) })) + '">' +
+        esc(t("comm.report")) + "</button>" +
+        (!p.seed && (isOwnerDevice() || isMyPost(p))
+          ? '<button class="re-btn del" type="button" data-post-del="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
+          : "") +
+        "</div>" + commentsHtml(p) + "</div>";
+    }
     return (
-      '<article class="post' +
+      '<article class="post news' +
       (p.type === "notice" ? " notice" : "") +
-      '" data-post="' +
-      esc(p.id) +
-      '" data-post-id="' +
-      esc(p.id) +
-      '">' +
-      '<div class="post-top"><span class="post-type ' +
-      esc(p.type) +
-      '">' +
-      esc(postTypeLabel(p.type)) +
-      "</span>" +
-      (p.type === "notice"
-        ? '<span class="post-badge notice">' + esc(t("comm.noticeBadge")) + "</span>"
-        : p.remote
-            ? ""
-            : '<span class="post-badge mine">' + esc(t("comm.mine")) + "</span>") +
-      "</div>" +
-      (subject ? '<b class="post-subject">' + esc(subject) + "</b>" : "") +
-      '<p class="post-body">' +
-      esc(pv("body", p.body)).replace(/\n/g, "<br />") +
-      "</p>" +
-      radarBlock +
-      (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
-      '<div class="post-foot"><span class="post-nick">' +
-      esc(pv("nickname", p.nickname)) +
-      "</span><span class=\"post-date\">" +
-      esc(p.createdAt ? L.fmtDateTime(lang, p.createdAt) : "") +
-      '</span></div><div class="post-actions">' +
-      '<button class="re-btn' +
-      (react.like ? " on" : "") +
-      '" type="button" data-react="like" data-id="' +
-      esc(p.id) +
-      '" aria-pressed="' +
-      (!!react.like) +
-      '"><svg width="14" height="14"><use href="#ic-heart"/></svg><span>' +
-      esc(t("comm.like")) +
-      " " +
-      likeN +
-      "</span></button>" +
-      '<button class="re-btn' +
-      (react.help ? " on" : "") +
-      '" type="button" data-react="help" data-id="' +
-      esc(p.id) +
-      '" aria-pressed="' +
-      (!!react.help) +
-      '"><svg width="14" height="14"><use href="#ic-thumb"/></svg><span>' +
-      esc(t("comm.helpful")) +
-      " " +
-      helpN +
-      "</span></button>" +
-      '<button class="post-report" type="button" data-report data-id="' +
-      esc(p.id) +
-      '" aria-label="' +
-      esc(t("comm.reportAria", { nick: pv("nickname", p.nickname) })) +
-      '">' +
-      esc(t("comm.report")) +
-      "</button>" +
-      (!p.seed && (isOwnerDevice() || isMyPost(p))
-        ? '<button class="re-btn del" type="button" data-post-del="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
+      (open ? " open" : "") +
+      '" data-post="' + esc(p.id) + '" data-post-id="' + esc(p.id) + '">' +
+      '<button class="post-line" type="button" data-post-toggle="' + esc(p.id) +
+      '" aria-expanded="' + open + '" aria-controls="post-detail-' + esc(p.id) +
+      '" aria-label="' + esc(t(open ? "comm.collapsePost" : "comm.expandPost")) + '">' +
+      '<span class="post-type ' + esc(p.type) + '">[' + esc(postTypeLabel(p.type)) + "]</span>" +
+      '<span class="post-line-main">' +
+      (subject ? '<b class="post-line-subject">' + esc(subject) + "</b>" : "") +
+      '<span class="post-line-body">' + esc(firstLine) + "</span></span>" +
+      (photoSrc
+        ? '<span class="post-photo-mark" role="img" aria-label="' + esc(t("comm.hasPhoto")) +
+          '"><svg width="15" height="15" aria-hidden="true"><use href="#ic-camera"/></svg></span>'
         : "") +
-      "</div></article>"
+      '<span class="post-line-meta"><span class="post-line-nick">' + esc(pv("nickname", p.nickname)) +
+      '</span><span class="post-line-date">' +
+      esc(p.createdAt ? L.fmtDate(lang, new Date(p.createdAt)) : "") +
+      '</span><span class="post-line-comments"><svg width="13" height="13" aria-hidden="true"><use href="#ic-chat"/></svg>' +
+      commentCountFor(p.id) + "</span></span>" +
+      '<svg class="post-line-caret" width="16" height="16" aria-hidden="true"><use href="#ic-caret"/></svg>' +
+      "</button>" + detail + "</article>"
     );
   }
 
@@ -11373,13 +11518,14 @@
     var items = [
       { id: "all", name: t("comm.filterAll") },
       { id: "review", name: t("comm.filterReview") },
-      { id: "question", name: t("comm.filterQ") }
+      { id: "question", name: t("comm.filterQ") },
+      { id: "notice", name: t("comm.filterNotice") }
     ];
     wrap.innerHTML = "";
     items.forEach(function (item) {
       var btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "chip small";
+      btn.className = "chip small comm-filter-" + item.id;
       btn.setAttribute("aria-pressed", String(commState.filter === item.id));
       btn.textContent = item.name;
       btn.addEventListener("click", function () {
@@ -11405,8 +11551,13 @@
       if (el) el.hidden = locked;
     });
     var form = $("#postForm");
-    /* 글쓰기·시음 리뷰 쓰기 줄을 없앴으므로 아래 폼을 바로 보여 줍니다. */
-    if (form) form.hidden = locked;
+    /* 평소에는 한 줄 글쓰기 바만 보이고, 누르면 폼이 펼쳐집니다 */
+    if (form) form.hidden = locked || !commState.formOpen;
+    var writeBar = $("#postWriteBar");
+    if (writeBar) {
+      writeBar.hidden = locked;
+      writeBar.setAttribute("aria-expanded", String(!locked && commState.formOpen));
+    }
     var mount = $("#commLock");
     if (!mount) return locked;
     if (!locked) {
@@ -11452,6 +11603,7 @@
     commState.filter = "review";
     commState.type = "review";
     commState.teaId = id;
+    commState.formOpen = true;
     go("community");
     renderCommFilters();
     renderCommRecordsEntry();
@@ -11466,11 +11618,13 @@
     var list = $("#postList");
     if (!list) return;
     loadRemotePosts();
+    loadCommCounts();
     var hiddenIds = loadHidden();
     var posts = allPosts().filter(function (p) {
       if (isPostHidden(p.id, hiddenIds)) return false;
       if (commState.teaId) return p.teaId === commState.teaId && p.type === "review";
-      if (p.type === "notice") return true; /* 공지는 필터와 무관하게 항상 보입니다 */
+      if (commState.filter === "notice") return p.type === "notice";
+      if (p.type === "notice") return true; /* 공지는 맨 위에 고정해 항상 보입니다 */
       return commState.filter === "all" || p.type === commState.filter;
     });
     renderCommTeaFilter();
@@ -11578,6 +11732,7 @@
             sel.value = btn.getAttribute("data-subject-value");
             if (search) search.value = btn.getAttribute("data-subject-label") || "";
             results.hidden = true;
+            updatePostPreview();
           });
         });
         var customBtn = results.querySelector("[data-subject-custom]");
@@ -11587,10 +11742,27 @@
             sel.value = "";
             if (search) search.value = rawName;
             results.hidden = true;
+            updatePostPreview();
           });
         }
       }
     }
+  }
+
+  /* 한 줄 미리보기 + 본문 글자수 — 목록 한 줄과 같은 모양으로 보여 줍니다 */
+  function updatePostPreview() {
+    var bodyEl = $("#postBody");
+    var count = $("#postCharCount");
+    if (count) count.textContent = (bodyEl ? bodyEl.value.length : 0) + " / 300";
+    var prev = $("#postPreview");
+    if (!prev) return;
+    var sel = $("#postSubject");
+    var picked = sel && sel.value && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex] : null;
+    var search = $("#postSubjectSearch");
+    var subject = picked ? picked.textContent : search ? search.value.trim() : "";
+    var first = bodyEl ? String(bodyEl.value || "").split("\n")[0].trim() : "";
+    prev.textContent = t("comm.preview") + ": [" + postTypeLabel(commState.type) + "] " +
+      (subject ? subject + " " : "") + first;
   }
 
   function renderPostForm() {
@@ -11619,10 +11791,23 @@
       typeWrap.appendChild(btn);
     });
 
-    /* 향미 평가표 — 내 기록과 같은 6각형 레이더 2개 */
+    /* 향미 평가표 — '향미 평가 추가'를 눌렀을 때만 펼칩니다 */
     var flavorField = $("#postFlavorField");
     if (flavorField) { var fl = flavorField.querySelector("label"); if (fl) fl.textContent = radarText(14); }
-    if (flavorField) flavorField.hidden = commState.type === "question" || commState.type === "notice";
+    var flavorUsable = commState.type !== "question" && commState.type !== "notice";
+    if (flavorField) flavorField.hidden = !flavorUsable || !commState.flavorOpen;
+    var flavorToggle = $("#postFlavorToggle");
+    if (flavorToggle) {
+      flavorToggle.hidden = !flavorUsable;
+      flavorToggle.setAttribute("aria-expanded", String(flavorUsable && commState.flavorOpen));
+      var ftl = $("#postFlavorToggleLabel");
+      if (ftl) ftl.textContent = t(commState.flavorOpen ? "comm.hideFlavor" : "comm.addFlavor");
+    }
+    var photoField = $("#postPhotoField");
+    if (photoField) photoField.hidden = !commState.photoOpen;
+    var photoToggle = $("#postPhotoToggle");
+    if (photoToggle) photoToggle.setAttribute("aria-expanded", String(commState.photoOpen));
+    updatePostPreview();
     var flavorWrap = $("#postFlavorChips");
     if (flavorWrap) {
       if (flavorWrap.querySelector("[data-radar-wrap]")) commState.radar = readRadar(flavorWrap);
@@ -11747,6 +11932,30 @@
 
   function bindCommunity() {
     var form = $("#postForm");
+    var writeBar = $("#postWriteBar");
+    if (writeBar) writeBar.addEventListener("click", function () {
+      commState.formOpen = !commState.formOpen;
+      renderCommunityGate();
+      renderPostForm();
+      if (commState.formOpen) {
+        var bodyEl = $("#postBody");
+        if (bodyEl) bodyEl.focus();
+      }
+    });
+    var flavorToggle = $("#postFlavorToggle");
+    if (flavorToggle) flavorToggle.addEventListener("click", function () {
+      commState.flavorOpen = !commState.flavorOpen;
+      renderPostForm();
+    });
+    var photoToggle = $("#postPhotoToggle");
+    if (photoToggle) photoToggle.addEventListener("click", function () {
+      commState.photoOpen = !commState.photoOpen;
+      renderPostForm();
+    });
+    var bodyInput = $("#postBody");
+    if (bodyInput) bodyInput.addEventListener("input", updatePostPreview);
+    var subjectSelect = $("#postSubject");
+    if (subjectSelect) subjectSelect.addEventListener("change", updatePostPreview);
     /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */
     var photoInput = $("#postPhotoInput");
     var postPhoto = null;
@@ -11789,6 +11998,8 @@
             if (prev) prev.hidden = false;
             var nm = $("#postPhotoName");
             if (nm) nm.textContent = file.name;
+            commState.photoOpen = true;
+            renderPostForm();
           } catch (e) {
             clearPostPhoto();
             toast(t("comm.photoBad"));
@@ -11878,6 +12089,13 @@
           $("#postSubjectSearch").value = "";
           commState.flavors = [];
           commState.radar = null;
+          commState.formOpen = false;
+          commState.flavorOpen = false;
+          commState.photoOpen = false;
+          commState.filter = "all";
+          commState.teaId = null;
+          commState.openId = post.id;
+          renderCommFilters();
           var fw = $("#postFlavorChips"); if (fw) fw.innerHTML = "";
           renderPostForm();
           renderPostList();
@@ -11905,6 +12123,38 @@
     var list = $("#postList");
     if (list) {
       list.addEventListener("click", function (e) {
+        var toggleBtn = e.target.closest ? e.target.closest("[data-post-toggle]") : null;
+        if (toggleBtn) {
+          var tid = toggleBtn.getAttribute("data-post-toggle");
+          commState.openId = commState.openId === tid ? null : tid;
+          renderPostList();
+          if (commState.openId) loadComments(tid);
+          return;
+        }
+        var cDelBtn = e.target.closest ? e.target.closest("[data-comment-del]") : null;
+        if (cDelBtn) {
+          var cid = cDelBtn.getAttribute("data-comment-del");
+          var cpid = cDelBtn.getAttribute("data-post-id");
+          saveLocalComments(loadLocalComments().filter(function (c) { return c.id !== cid; }));
+          if (commState.comments[cpid])
+            commState.comments[cpid] = commState.comments[cpid].filter(function (c) { return c.id !== cid; });
+          if (commState.commentCounts && commState.commentCounts[cpid] > 0)
+            commState.commentCounts[cpid]--;
+          var CS = supaReady("adminDeleteComment");
+          if (CS && isOwnerDevice()) {
+            var ccode = ownerCodeStored();
+            if (!ccode) {
+              ccode = (window.prompt(t("comm.adminCodeAsk")) || "").trim();
+              if (ccode) {
+                try { window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: ccode })); } catch (err) {}
+              }
+            }
+            if (ccode) CS.adminDeleteComment(cid, ccode).catch(function () {});
+          }
+          renderPostList();
+          toast(t("comm.deleted"));
+          return;
+        }
         var repBtn = e.target.closest ? e.target.closest("[data-report]") : null;
         if (repBtn) {
           openReport(repBtn.getAttribute("data-id"), repBtn);
@@ -11919,7 +12169,25 @@
           if (kind === "like") map[id].like = !map[id].like;
           else map[id].help = !map[id].help;
           saveReactions(map);
+          var on = !!map[id][kind];
+          if (commState.reactionCounts) {
+            if (!commState.reactionCounts[id]) commState.reactionCounts[id] = { like: 0, help: 0 };
+            commState.reactionCounts[id][kind] = Math.max(
+              0, commState.reactionCounts[id][kind] + (on ? 1 : -1));
+          }
           renderPostList();
+          var RS = supaReady("setReaction");
+          if (RS) {
+            RS.setReaction(id, kind, commDeviceId(), on).then(function (res) {
+              if (res && res.ok && res.data) {
+                if (!commState.reactionCounts) commState.reactionCounts = {};
+                commState.reactionCounts[id] = {
+                  like: Number(res.data.like || 0), help: Number(res.data.help || 0)
+                };
+                if (currentView === "community") renderPostList();
+              }
+            }).catch(function () {});
+          }
           return;
         }
         var delBtn = e.target.closest ? e.target.closest("[data-post-del]") : null;
@@ -11967,6 +12235,45 @@
           }
           renderPostList();
           toast(wasRemote && !isOwnerDevice() ? t("comm.deleteLocalOnly") : t("comm.deleted"));
+        }
+      });
+      list.addEventListener("submit", function (e) {
+        var cform = e.target.closest ? e.target.closest("[data-comment-form]") : null;
+        if (!cform) return;
+        e.preventDefault();
+        var postId = cform.getAttribute("data-comment-form");
+        var nickEl = cform.querySelector("[data-comment-nick]");
+        var bodyEl = cform.querySelector("[data-comment-body]");
+        var nick = effectiveNickname() || (nickEl ? nickEl.value.trim() : "");
+        var body = bodyEl ? bodyEl.value.trim() : "";
+        if (!nick || !body) {
+          toast(t("comm.commentRequired"));
+          return;
+        }
+        if (!isOwnerDevice() && !savedNickname()) {
+          storeSet("teafai.nickname.v1", nick.slice(0, 20));
+          applyNicknameLock();
+        }
+        var comment = {
+          id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 8),
+          postId: postId,
+          nickname: nick.slice(0, 20),
+          body: body.slice(0, 300),
+          lang: lang,
+          createdAt: Date.now()
+        };
+        var locals = loadLocalComments();
+        locals.push(comment);
+        saveLocalComments(locals);
+        if (commState.commentCounts)
+          commState.commentCounts[postId] = (commState.commentCounts[postId] || 0) + 1;
+        renderPostList();
+        toast(t("comm.commentPosted"));
+        var SS = supaReady("submitComment");
+        if (SS) {
+          SS.submitComment(comment).then(function (res) {
+            if (res && res.ok) loadComments(postId);
+          }).catch(function () {});
         }
       });
     }

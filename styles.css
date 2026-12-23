@@ -10498,3 +10498,173 @@ html[lang="ko"] body {
   font-size: 14px;
   line-height: 1.45;
 }
+
+/* ---------- 커뮤니티 뉴스형 목록 (2026-12-24) ---------- */
+.comm-write-bar {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 52px;
+  margin: 0 0 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper-2);
+  color: var(--muted);
+  font-size: 14px;
+  text-align: left;
+  box-shadow: var(--shadow);
+}
+.comm-write-bar[hidden] { display: none; }
+.comm-write-bar svg { color: var(--amber); flex: 0 0 auto; }
+#postForm { margin-bottom: 14px; }
+.comm-body-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 7px;
+}
+.comm-preview {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.comm-char-count {
+  flex: 0 0 auto;
+  font-size: 11.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.comm-optional-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 13px;
+}
+.comm-optional-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 48px;
+  padding: 10px 16px;
+}
+#commFilterChips .chip { min-height: 48px; }
+#commFilterChips .comm-filter-review[aria-pressed="true"] { background: #7a5227; border-color: #7a5227; }
+#commFilterChips .comm-filter-question[aria-pressed="true"] { background: #3f5a6b; border-color: #3f5a6b; }
+#commFilterChips .comm-filter-notice[aria-pressed="true"] { background: var(--amber); border-color: var(--amber); }
+
+.post.news { padding: 0; overflow: hidden; }
+.post.news + .post.news { margin-top: 8px; }
+.post-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 52px;
+  padding: 9px 12px;
+  text-align: left;
+}
+.post-line .post-type { flex: 0 0 auto; }
+.post-line-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.post-line-subject {
+  flex: 0 0 auto;
+  max-width: 42%;
+  min-width: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.post-line-body {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.post-photo-mark { flex: 0 0 auto; display: inline-flex; color: var(--amber); }
+.post-line-meta {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 96px;
+}
+.post-line-nick {
+  font-weight: 600;
+  color: var(--ink-soft);
+  max-width: 96px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.post-line-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.post-line-comments { display: inline-flex; align-items: center; gap: 3px; }
+.post-line-caret { flex: 0 0 auto; color: var(--muted); transition: transform 0.18s; }
+.post.news.open .post-line-caret { transform: rotate(180deg); }
+.post-detail {
+  padding: 2px 15px 13px;
+  border-top: 1px dashed var(--line);
+}
+.post-detail .post-subject { margin-top: 10px; }
+.post-detail .re-btn, .post-detail .post-report { min-height: 48px; padding: 8px 13px; }
+.comm-comment-count { cursor: default; }
+.comm-comments { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+.comm-comments h3 { margin: 0 0 9px; font-size: 13px; color: var(--ink); }
+.comm-comment-list { list-style: none; margin: 0; padding: 0; }
+.comm-comment { padding: 8px 0; border-bottom: 1px dashed var(--line); }
+.comm-comment-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.comm-comment-head b { color: var(--ink-soft); font-size: 12.5px; }
+.comm-comment-del {
+  margin-left: auto;
+  min-height: 48px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.comm-comment p { margin: 3px 0 0; font-size: 13px; line-height: 1.65; color: var(--ink-soft); overflow-wrap: anywhere; }
+.comm-comment-empty { padding: 6px 0; font-size: 12.5px; color: var(--muted); }
+.comm-comment-form { display: grid; gap: 8px; margin-top: 12px; }
+.comm-comment-form input[type="text"],
+.comm-comment-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 12px;
+  padding: 11px 12px;
+  font-size: 14px;
+  outline: none;
+  resize: vertical;
+}
+.comm-comment-submit { min-height: 48px; justify-self: end; padding: 10px 20px; }
+@media (min-width: 900px) {
+  #postList .post.news.open { grid-column: 1 / -1; }
+}

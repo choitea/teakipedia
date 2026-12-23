@@ -1091,6 +1091,43 @@ window.TeaFaiSupabase = (function () {
     return request("POST", "rpc/tea_mark_counts", {}, null, "return=representation");
   }
 
+  /* ---------- 커뮤니티 댓글·추천 ----------
+     표·함수는 supabase/community_comments_reactions.sql 로 만듭니다.
+     아직 적용 전이면 실패를 돌려주고 앱은 기기 기록으로 계속 동작합니다. */
+  function fetchComments(postId) {
+    return request("POST", "rpc/list_community_comments",
+      { p_post: String(postId || "") }, null, "return=representation");
+  }
+  function submitComment(comment) {
+    var c = comment || {};
+    return request("POST", "rpc/add_community_comment", {
+      p_client_id: String(c.id || ""),
+      p_post: String(c.postId || ""),
+      p_nickname: String(c.nickname || "").slice(0, 20),
+      p_body: String(c.body || "").slice(0, 300),
+      p_lang: String(c.lang || "ko")
+    }, null, "return=representation");
+  }
+  function fetchCommentCounts() {
+    return request("POST", "rpc/community_comment_counts", {}, null, "return=representation");
+  }
+  function adminDeleteComment(clientId, code) {
+    return request("POST", "rpc/admin_delete_comment",
+      { p_client_id: String(clientId || ""), p_code: String(code || "") },
+      null, "return=representation");
+  }
+  function setReaction(postId, kind, device, on) {
+    return request("POST", "rpc/set_community_reaction", {
+      p_post: String(postId || ""),
+      p_kind: kind === "help" ? "help" : "like",
+      p_device: String(device || ""),
+      p_on: !!on
+    }, null, "return=representation");
+  }
+  function fetchReactionCounts() {
+    return request("POST", "rpc/community_reaction_counts", {}, null, "return=representation");
+  }
+
   /* ---------- 증정 코드 사용 익명 건수 ----------
      코드 해시(이미 앱 파일에 공개된 값)와 종류만 기록합니다(supabase/gift_code_uses.sql).
      이메일·기기 정보는 보내지 않으며, 같은 코드는 해시가 같아 1건으로만 셉니다.
@@ -1147,6 +1184,12 @@ window.TeaFaiSupabase = (function () {
     setTeaMark: setTeaMark,
     fetchTeaMarkCounts: fetchTeaMarkCounts,
     recordGiftCodeUse: recordGiftCodeUse,
+    fetchComments: fetchComments,
+    submitComment: submitComment,
+    fetchCommentCounts: fetchCommentCounts,
+    adminDeleteComment: adminDeleteComment,
+    setReaction: setReaction,
+    fetchReactionCounts: fetchReactionCounts,
     checkAdminCode: checkAdminCode,
     adminDeletePost: adminDeletePost,
     postRow: postRow,
