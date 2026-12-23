@@ -1526,7 +1526,10 @@
     return rank() >= 3;
   }
 
-  /* Google Play 디지털 상품 서비스 어댑터 — 안드로이드 앱(TWA)에서만 열립니다. */
+  /* Google Play 디지털 상품 서비스 어댑터 — 검증된 TWA 오리진에서만 열립니다.
+     도메인을 바꾼 직후 옛 앱(옛 오리진 기준)이 새 오리진으로 리다이렉트되면
+     이 서비스가 열리지 않으며, 웹 코드만으로는 옛 앱에 새 오리진을 신뢰하게
+     만들 수 없습니다. 새 호스트로 빌드한 앱이 배포돼야 결제가 복구됩니다. */
   function playService() {
     if (!("getDigitalGoodsService" in window)) return Promise.resolve(null);
     try {
@@ -1537,17 +1540,31 @@
       return Promise.resolve(null);
     }
   }
+  /* 앱을 막 연 직후에는 결제 서비스 연결이 늦을 수 있어, 구독 버튼을 눌렀을
+     때만 한 번 더 확인합니다. 오리진이 맞지 않는 옛 앱에서는 두 번 모두
+     실패하므로 아래 Play 스토어 업데이트 안내로 이어집니다. */
+  function playServiceWithRetry() {
+    return playService().then(function (service) {
+      if (service) return service;
+      return new Promise(function (resolve) {
+        window.setTimeout(function () {
+          playService().then(resolve);
+        }, 700);
+      });
+    });
+  }
 
-  /* 헤더 버전 배지 — 앱 버전을 직접 읽을 수 없어 결제 서비스 사용
-     가능 여부로 판정합니다.
-       결제 서비스 가능 = Play Billing이 들어간 1.2.6 이상 앱
-       결제 서비스 불가 + 앱(TWA) = 1.2.3 이하 구버전 앱
-       결제 서비스 불가 + 일반 웹 = 배지를 아예 숨깁니다 (CHOI 지시).
-         웹에 옛 앱 버전(1.2.3)이 뜨던 문제의 수정입니다.
-     새 빌드가 나오면 아래 두 숫자만 바꾸면 됩니다. */
-  var VERSION_WITH_BILLING = "1.2.6";
-  var VERSION_WITHOUT_BILLING = "1.2.3";
-  var versionIsLatest = null; /* null = 판정 전(배지 숨김), true = 최신, false = 구버전/웹 */
+  /* 헤더 버전 배지 — 결제 가능 여부를 앱 버전으로 오인하지 않습니다.
+       - 1.2.7부터 앱 시작 URL의 appVersion 값을 읽어 실제 빌드 버전을 표시
+       - appVersion이 없어도 새 오리진에서 결제가 열리면 1.2.7 앱으로 판정
+       - 결제가 안 열리면 버전을 단정하지 않고 배지를 숨김
+         (도메인 전환 뒤 1.2.6 앱이 1.2.3으로 보이던 오표시 수정)
+       - 일반 웹에서는 항상 숨김 (CHOI 지시)
+     새 빌드를 낼 때는 CURRENT_APP_VERSION과 TWA startUrl의 appVersion을
+     함께 올립니다. */
+  var CURRENT_APP_VERSION = "1.2.7";
+  var APP_VERSION_KEY = "teafai.appVersion.v1";
+  var billingAvailable = null; /* null = 판정 전, true/false = 결제 서비스 결과 */
   function isAppLaunch() {
     try {
       if (document.referrer && document.referrer.indexOf("android-app://") === 0) return true;
@@ -1558,24 +1575,53 @@
     } catch (e) {}
     return false;
   }
+  function validAppVersion(value) {
+    return /^\d+\.\d+\.\d+$/.test(String(value || "")) ? String(value) : "";
+  }
+  var launchAppVersion = (function () {
+    if (!isAppLaunch()) return "";
+    var version = "";
+    try {
+      var url = new URL(window.location.href);
+      version = validAppVersion(url.searchParams.get("appVersion"));
+      if (version) {
+        try { window.localStorage.setItem(APP_VERSION_KEY, version); } catch (e) {}
+        /* 공유 주소에 앱 버전이 남지 않게 쿼리만 지웁니다. 해시 화면은 유지. */
+        url.searchParams.delete("appVersion");
+        window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
+        return version;
+      }
+    } catch (e) {}
+    try {
+      return validAppVersion(window.localStorage.getItem(APP_VERSION_KEY));
+    } catch (e) {
+      return "";
+    }
+  })();
   function paintVersionBadge() {
     var el = document.getElementById("brandVersion");
-    if (!el || versionIsLatest === null) return;
-    if (!versionIsLatest && !isAppLaunch()) {
+    if (!el) return;
+    var version = launchAppVersion;
+    if (!version && billingAvailable && window.location.hostname === "teakipedia.wiki") {
+      version = CURRENT_APP_VERSION;
+    }
+    if (!isAppLaunch() || !version) {
       el.hidden = true;
       el.textContent = "";
       el.removeAttribute("aria-label");
       return;
     }
-    var version = versionIsLatest ? VERSION_WITH_BILLING : VERSION_WITHOUT_BILLING;
-    var label = versionIsLatest ? version + " (" + t("brand.latest") + ")" : version;
+    var label = version === CURRENT_APP_VERSION
+      ? version + " (" + t("brand.latest") + ")"
+      : version;
     el.textContent = label;
     el.setAttribute("aria-label", label);
     el.hidden = false;
   }
   function renderVersionBadge() {
+    paintVersionBadge();
     playService().then(function (service) {
-      versionIsLatest = !!service;
+      billingAvailable = !!service;
       paintVersionBadge();
     });
   }
@@ -1627,9 +1673,19 @@
         if (bridge()) A.renderPartnerShops();
         return;
       }
-      playService().then(function (service) {
+      playServiceWithRetry().then(function (service) {
         if (!service) {
           toast(t("member.playMissing"));
+          /* 옛 호스트 앱이 새 도메인으로 넘어온 상태에서는 웹에서 결제를
+             열 수 없습니다. Play 스토어에서 새 호스트 앱으로 업데이트하도록
+             안내합니다. 새 앱(appVersion 있음)에서 일시적으로 실패한 경우는
+             스토어로 보내지 않고 안내만 보여 줍니다. */
+          if (!launchAppVersion) {
+            window.setTimeout(function () {
+              window.location.href =
+                "https://play.google.com/store/apps/details?id=io.github.choitea.teakipedia";
+            }, 900);
+          }
           return;
         }
         /* Digital Goods API + PaymentRequest로 Play 구독 결제 창을 엽니다.
