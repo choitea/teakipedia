@@ -1053,7 +1053,7 @@ window.TeaFaiSupabase = (function () {
     }
     return s;
   }
-  /* 방문수(오늘·누적, 국가별)는 모든 방문자에게 공개합니다(2026-12-23 CHOI 지시). 코드 사용 건수만 관리자 전용입니다. */
+  /* 방문수(오늘·누적, 국가별)는 모든 방문자에게 공개합니다(2026-12-23 CHOI 지시). */
   function fillVisitStats() {
     if (!isConfigured()) return Promise.resolve();
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
@@ -1104,34 +1104,13 @@ window.TeaFaiSupabase = (function () {
       "return=minimal"
     ).catch(function () { return { ok: false }; });
   }
-  /* 건수는 관리자 코드 대조를 통과할 때만 서버가 돌려줍니다. */
-  function giftCodeUseCounts(code) {
-    return request("POST", "rpc/gift_code_use_counts", { p_code: String(code || "") }, null, "return=representation");
-  }
-  function fillGiftCodeStats() {
-    if (!isConfigured() || !isOwnerDeviceLocal()) return Promise.resolve();
-    var code = null;
-    try {
-      var raw = window.localStorage.getItem("teafai.owner.v1");
-      if (raw) code = JSON.parse(raw).code || null;
-    } catch (e) {}
-    if (!code) return Promise.resolve();
-    return giftCodeUseCounts(code).then(function (res) {
-      if (!res || !res.ok || !res.data) return;
-      var html = "코드 사용 " + Number(res.data.week || 0).toLocaleString() + "/36" +
-        (Number(res.data.gift || 0) > 0 ? " (공용 " + Number(res.data.gift).toLocaleString() + ")" : "");
-      var els = document.querySelectorAll(".gift-code-stats");
-      for (var i = 0; i < els.length; i++) { els[i].innerHTML = html; els[i].hidden = false; }
-    }).catch(function () {});
-  }
-
   /* 화면에 현재 저장 위치를 알려 줄 문구용 */
   function mode() {
     return isConfigured() ? "server" : "local";
   }
 
   try {
-    recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); fillGiftCodeStats(); });
+    recordVisit().then(function () { fillVisitStats(); fillReferrerStats(); });
     /* 오프라인 방문이 담겨 있으면 연결이 돌아올 때 올려 합산합니다. */
     window.addEventListener("online", function () {
       flushVisitQueue().then(function () { fillVisitStats(); fillReferrerStats(); });
@@ -1168,7 +1147,6 @@ window.TeaFaiSupabase = (function () {
     setTeaMark: setTeaMark,
     fetchTeaMarkCounts: fetchTeaMarkCounts,
     recordGiftCodeUse: recordGiftCodeUse,
-    giftCodeUseCounts: giftCodeUseCounts,
     checkAdminCode: checkAdminCode,
     adminDeletePost: adminDeletePost,
     postRow: postRow,
