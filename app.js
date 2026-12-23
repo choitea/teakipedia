@@ -172,7 +172,7 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { files: ["reading.js", "reading-i18n.js", "reading-i18n-zh.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
+    reading: { files: ["reading.js", "reading-i18n.js", "reading-i18n-zh.js", "green-reading.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
     deep: { file: "deep.js", global: "TEAFaiDeep" }
   };
   var lazyState = {};
@@ -13027,7 +13027,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1990", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1991", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
