@@ -10471,3 +10471,30 @@ html[lang="ko"] body {
   color: var(--muted);
   overflow-wrap: anywhere;
 }
+
+/* 차 상세(펼친 카드)의 물 온도·잎·물·포다·카페인: 4열 대신 한 줄씩
+   (2026-12-24 CHOI — 글자가 길면 4열에서 잘 안 보임). 목록 카드는 그대로 둡니다. */
+.tea-card.open .tea-facts {
+  flex-direction: column;
+  gap: 0;
+  margin-top: 13px;
+}
+.tea-card.open .tea-fact {
+  display: grid;
+  grid-template-columns: minmax(64px, 34%) 1fr;
+  column-gap: 14px;
+  align-items: baseline;
+  padding: 6px 0;
+  border-top: 1px solid var(--line);
+}
+.tea-card.open .tea-fact:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.tea-card.open .tea-fact span {
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+}
+.tea-card.open .tea-fact b {
+  font-size: 14px;
+  line-height: 1.45;
+}
