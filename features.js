@@ -1777,6 +1777,48 @@
   /* 소유자 전용 잠금 해제: 헤더 브랜드를 5번 연속 탭하면 코드 입력창이 열리고,
      코드가 맞으면 이 기기에서 다원(전 권한)으로 고정됩니다.
      checkPurchases는 구매가 있을 때만 상태를 쓰므로 소유자 상태를 덮지 않습니다. */
+  /* 관리자 인증은 도메인별 localStorage에 남습니다. 도메인을 바꾸면
+     (choitea.github.io → teakipedia.wiki) 옛 인증이 새 도메인에서
+     보이지 않아 내 권한 스위치가 사라져 보입니다. 그래서 회원 패널
+     아래에 작은 관리자 로그인 진입점을 두고, 한 번 다시 인증하면
+     스위치가 바로 돌아오게 합니다. 코드는 서버에서 확인합니다. */
+  function markOwnerDevice(code) {
+    try {
+      window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code }));
+    } catch (e) {}
+    try {
+      /* localStorage가 지워져도 관리자 기기 표시가 남도록 쿠키에도 둡니다.
+         코드 원문은 쿠키에 넣지 않습니다. */
+      document.cookie =
+        "teafai_owner=1; Max-Age=315360000; Path=/; SameSite=Lax" +
+        (window.location.protocol === "https:" ? "; Secure" : "");
+    } catch (e) {}
+    try {
+      /* 다음 실행 때 applyGradeTestDefault가 다원을 무료로 내리지 않게 합니다. */
+      window.localStorage.setItem("teafai.gradeTest.v1", JSON.stringify({ plan: "maker" }));
+    } catch (e) {}
+  }
+  function promptOwnerUnlock() {
+    var code = window.prompt("관리자 코드를 입력하세요");
+    if (!code) return;
+    code = code.trim();
+    var S = window.TeaFaiSupabase;
+    if (!S || typeof S.checkAdminCode !== "function") {
+      if (typeof toast === "function") toast("서버에 연결할 수 없어 관리자 확인을 못 했습니다.");
+      return;
+    }
+    S.checkAdminCode(code).then(function (ok) {
+      if (ok) {
+        markOwnerDevice(code);
+        storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
+        if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원으로 고정됩니다.");
+        renderMemberPanel();
+        if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
+      } else if (typeof toast === "function") {
+        toast("코드가 맞지 않습니다.");
+      }
+    });
+  }
   (function ownerUnlock() {
     try {
       var brand = document.querySelector(".brand");
@@ -1789,27 +1831,7 @@
         last = now;
         if (taps < 5) return;
         taps = 0;
-        var code = window.prompt("관리자 코드를 입력하세요");
-        if (!code) return;
-        code = code.trim();
-        var S = window.TeaFaiSupabase;
-        if (!S || typeof S.checkAdminCode !== "function") {
-          if (typeof toast === "function") toast("서버에 연결할 수 없어 관리자 확인을 못 했습니다.");
-          return;
-        }
-        S.checkAdminCode(code).then(function (ok) {
-          if (ok) {
-            try {
-              window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code }));
-            } catch (e) {}
-            storeSet(MEMBER_KEY, { plan: "maker", sku: null, since: Date.now(), source: "owner" });
-            if (typeof toast === "function") toast("관리자 권한이 켜졌습니다 — 다원으로 고정됩니다.");
-            renderMemberPanel();
-            if (bridge() && bridge().renderPartnerShops) bridge().renderPartnerShops();
-          } else if (typeof toast === "function") {
-            toast("코드가 맞지 않습니다.");
-          }
-        });
+        promptOwnerUnlock();
       });
     } catch (e) {}
   })();
@@ -1826,13 +1848,25 @@
       var raw = window.localStorage.getItem("teafai.owner.v1");
       if (raw && JSON.parse(raw).code) return true;
     } catch (e) {}
+    try {
+      if (/(?:^|;\s*)teafai_owner=1(?:;|$)/.test(document.cookie || "")) return true;
+    } catch (e) {}
     var st = memberState();
     return st.source === "owner" || st.source === "owner-test";
   }
   var GRADE_TEST_ORDER = ["none", "personal", "teahouse", "maker"];
   var GRADE_TEST_LABEL = { none: "비구독 회원", personal: "다우", teahouse: "다실", maker: "다원" };
   function gradeTestHtml() {
-    if (!isOwnerDevice()) return "";
+    if (!isOwnerDevice()) {
+      /* 도메인 변경 등으로 관리자 인증이 이 도메인에 없을 때의 복구 진입점.
+         코드 확인을 통과해야만 내 권한 스위치가 나타납니다. */
+      return (
+        '<p class="member-note" style="text-align:center;margin-top:12px">' +
+        '<button type="button" data-owner-login style="background:none;border:0;padding:6px 10px;' +
+        'font:inherit;font-size:12px;color:inherit;opacity:.55;text-decoration:underline;cursor:pointer">' +
+        "관리자 로그인</button></p>"
+      );
+    }
     var cur = memberState().plan;
     return (
       '<div class="lock-card" style="margin-top:12px"><h3>내 권한 스위치 (소유자 전용)</h3>' +
@@ -1850,6 +1884,8 @@
     );
   }
   function bindGradeTest(box) {
+    var loginBtn = box.querySelector("[data-owner-login]");
+    if (loginBtn) loginBtn.addEventListener("click", promptOwnerUnlock);
     var btns = box.querySelectorAll("[data-grade-test]");
     Array.prototype.forEach.call(btns, function (btn) {
     btn.addEventListener("click", function () {
