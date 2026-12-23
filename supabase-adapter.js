@@ -1053,6 +1053,7 @@ window.TeaFaiSupabase = (function () {
     }
     return s;
   }
+  /* 방문수(오늘·누적, 국가별)는 모든 방문자에게 공개합니다(2026-12-23 CHOI 지시). 코드 사용 건수만 관리자 전용입니다. */
   function fillVisitStats() {
     if (!isConfigured()) return Promise.resolve();
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {

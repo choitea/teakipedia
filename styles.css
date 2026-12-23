@@ -1619,7 +1619,7 @@ a {
   opacity: 1;
 }
 
-/* 유입 경로(관리자 기기에서만 채워짐) — 방문 통계 바로 밑 */
+/* 유입 경로(모든 방문자에게 공개, 2026-12-23 CHOI 지시) — 방문 통계 바로 밑 */
 .referrer-stats,
 .referrer-stats-total {
   margin-top: 2px;
