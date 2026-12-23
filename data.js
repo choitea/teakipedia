@@ -4,7 +4,7 @@
    · 《찻잎의 시간, 오늘의 한 잔》 (최티) — 1~6장, 부록 1·2
    · 《최초의 가향 홍차 — 얼그레이의 모든 것》 (최티) — 1~6장, 부록 1·2
    책에 적힌 수치와 서술만 옮겨 정리했습니다. 없는 값은 만들지 않았습니다.
-   · 계열 9종 · 품종 554종을 32개 언어로 수록
+   · 계열 9종 · 품종 555종을 32개 언어로 수록
    ============================================================ */
 window.TEAFaiData = (function () {
   "use strict";
@@ -6619,6 +6619,107 @@ window.TEAFaiData = (function () {
       en: ["Rooibos", "A drink of oxidised Cederberg shrub leaves from South Africa — marked by soft sweetness and low astringency.", "None · caffeine-free", "3 g to 200 ml", "2 infusions", "95 °C for 5 minutes; it never turns bitter.", "The Cederberg in South Africa is its home, with EU protected designation of origin since 2021.", "Vanilla, fig and honey-like soft sweetness with little astringency.", "Milk tea, iced tea, desserts.", "Steeping beyond five minutes at 95 °C does not turn it astringent; milk makes a milk tea.", "Its gentle sweetness and soft woody aroma pair well with baked goods like cookies and pound cake, and as a milk tea it matches chocolate desserts too. Strongly sour food can sit at odds with its sweetness.", null, "Fine leaves absorb surrounding smells, so seal them somewhere dry and cool."],
       "zh-CN": ["路易波士", "南非塞德伯格灌木叶氧化制成的饮品——特征是柔和甜味与少涩感。", "不发酵 · 无咖啡因", "200毫升配3克", "2泡", "95度泡5分钟，泡久了也不苦。", "南非塞德伯格山地为故乡，2021年获欧盟原产地名称保护。", "香草、无花果、蜂蜜般的柔和甜味扩散，涩感少。", "奶茶、冰茶、甜点。", "95℃浸泡5分钟以上也不涩；加奶成奶茶。", "温和的甘甜与柔和的木质香气与饼干、磅蛋糕等烘焙点心很搭配，做成奶茶时也配巧克力甜点。酸味强烈的食物可能与它的甘甜不协调。", null, "细叶易吸收周围气味，应密封置于干燥阴凉处。"],
       "zh-TW": ["路易波士", "南非塞德伯格灌木葉氧化製成的飲品——特征是柔和甜味與少澀感。", "不發酵 · 無咖啡因", "200毫升配3公克", "2泡", "95度泡5分鐘，泡久了也不苦。", "南非塞德伯格山地為故鄉，2021年獲歐盟原產地名稱保護。", "香草、無花果、蜂蜜般的柔和甜味擴散，澀感少。", "奶茶、冰茶、甜點。", "95℃浸泡5分鐘以上也不澀；加奶成奶茶。", "溫和的甜味與柔和的木質香氣，與餅乾、磅蛋糕等烘焙點心很搭；做成奶茶時也適合巧克力甜點。酸味強的食物可能與它的甜味不合。", null, "細葉易吸收周圍氣味，應密封置於乾燥陰涼處。"]
+    },
+    {
+          "id": "herb-green-rooibos",
+          "alias": [
+                "그린 루이보스차",
+                "Green Rooibos",
+                "绿路易波士茶"
+          ],
+          "group": "everyday",
+          "h": "綠",
+          "hz": "綠路易波士",
+          "hs": "绿路易波士",
+          "rom": "Green Rooibos",
+          "sub": "Groen Rooibos",
+          "ox": 0,
+          "x": {
+                "ko": [
+                      "잎을 잘게 자른 뒤 열이나 증기로 빠르게 말려 산화를 멈추고 녹색을 지킵니다.",
+                      "2021년 유럽연합 원산지 명칭 보호를 받아 루이보스 이름과 산지가 제도로 묶였습니다."
+                ],
+                "en": [
+                      "Leaves are cut and dried quickly with heat or steam to halt oxidation and keep the green colour.",
+                      "Protected designation of origin in the EU in 2021 tied the rooibos name and place by institution."
+                ],
+                "zh-CN": [
+                      "叶子切碎后以热或蒸汽快速干燥，停止氧化并保持绿色。",
+                      "2021年获欧盟原产地名称保护，路易波士名称与产地由制度相连。"
+                ],
+                "zh-TW": [
+                      "葉子切碎後以熱或蒸汽快速乾燥，停止氧化並保持綠色。",
+                      "2021年獲歐盟原產地名稱保護，路易波士名稱與產地由制度相連。"
+                ],
+                "ja": [
+                      "葉を細かく切り、熱や蒸気で素早く乾かして酸化を止め、緑色を保ちます。",
+                      "2021年にEUの原産地名称保護を受け、ルイボスの名前と産地が制度で結ばれました。"
+                ]
+          },
+          "ko": {
+                "name": "그린 루이보스",
+                "oneLine": "남아프리카 세데르버흐 관목 잎을 산화시키지 않고 만든 음료 — 신선한 풀 향과 옅은 단맛이 특징입니다.",
+                "oxidation": "무산화 · 카페인 없음",
+                "ratioNote": "200ml에 3g",
+                "rounds": "2회",
+                "steepBasis": "90℃에서 5분. 레드 루이보스보다 부드럽습니다.",
+                "origin": "남아프리카 세데르버흐 산지가 본고장이며, 루이보스는 2021년 유럽연합 원산지 명칭 보호를 받았습니다.",
+                "flavor": "신선한 풀과 건초 향에 옅은 꿀 단맛이 겹칩니다. 레드 루이보스보다 맑고 덜 달며 떫음은 적습니다.",
+                "pairing": "신선한 풀 향은 가벼운 샐러드, 흰살생선찜, 레몬 디저트와 잘 어울리고, 음식 사이 입안을 산뜻하게 정리해 줍니다. 강한 향신료나 날카로운 신맛은 섬세한 풀 향을 덮을 수 있습니다.",
+                "brewTip": "90℃에서 약 5분 우려 드세요. 냉침도 잘 어울리고 레몬이나 민트를 곁들여도 좋습니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배에 모아 나누며 향의 변화를 즐기세요. 달여 마셔야 하는 뿌리·곡물·과일은 전차 방식이 더 잘 맞습니다.",
+                "keep": "구입: 식용 재료와 원산지, 제조일을 확인하고, 완전히 마르고 색과 향이 살아 있으며 곰팡이나 이물질이 없는 것을 소량부터 고르세요. 보관: 가는 잎은 주변 냄새를 흡수하기 쉬우므로 건조하고 서늘하며 어두운 곳에 밀봉하세요. 녹색은 빛과 공기에 바래기 쉽습니다.",
+                "process": "신선한 침엽 모양 잎을 자른 뒤 열이나 증기로 빠르게 말려 산화를 멈추므로, 붉게 변하지 않고 녹색을 유지합니다.",
+                "story": "그린 루이보스는 같은 아스팔라투스 리네아리스(Aspalathus linearis) 관목에서 만드는 레드 루이보스의 무산화 버전입니다. 비교적 새로운 상품 형태로, 가공만으로 색과 풍미가 어떻게 달라지는지 보여줍니다.",
+                "keywords": "그린 루이보스 무산화 카페인 없음 세데르버흐 아스팔라틴"
+          },
+          "en": {
+                "name": "Green Rooibos",
+                "oneLine": "An unoxidised drink of Cederberg shrub leaves from South Africa — fresh, grassy and lightly sweet.",
+                "oxidation": "None · caffeine-free",
+                "ratioNote": "3 g to 200 ml",
+                "rounds": "2 infusions",
+                "steepBasis": "90 °C for 5 minutes; gentler than red rooibos.",
+                "origin": "The Cederberg in South Africa is its home, with EU protected designation of origin for rooibos since 2021.",
+                "flavor": "Fresh grass and hay with light honey sweetness; cleaner and less sweet than red rooibos, with little astringency.",
+                "pairing": "Its fresh grassy aroma suits light salads, steamed fish and lemon desserts, and it refreshes the palate between bites. Strong spices or sharp sourness can cover its delicate green notes.",
+                "brewTip": "Steep at 90 °C for about five minutes; it also cold-brews well and takes lemon or mint. Gongfu style: use a small pot or gaiwan with plenty of leaf, infuse briefly several times and gather in a fairness pitcher to share, enjoying how the aroma changes; roots, grains and fruits that need simmering suit decoction better.",
+                "keep": "Buying: check the edible ingredient, origin and production date, and choose a small amount first that is fully dry with living colour and aroma and no mould or foreign matter. Storage: fine leaves absorb surrounding smells, so seal them somewhere dry, cool and dark; the green colour fades with light and air.",
+                "process": "Fresh needle-like leaves are cut and dried quickly with heat or steam to halt oxidation, so they stay green instead of turning red.",
+                "story": "Green rooibos is the unoxidised counterpart of red rooibos from the same Aspalathus linearis shrub; it is a newer commercial style that shows how processing alone changes colour and flavour.",
+                "keywords": "green rooibos unoxidised caffeine-free Cederberg aspalathin"
+          },
+          "zh-CN": {
+                "name": "绿路易波士",
+                "oneLine": "南非塞德伯格灌木叶未经氧化制成的饮品 — 清新草香，带淡淡甜味。",
+                "oxidation": "无氧化 · 无咖啡因",
+                "ratioNote": "200ml用3g",
+                "rounds": "2泡",
+                "steepBasis": "90℃泡5分钟；比红路易波士更柔和。",
+                "origin": "南非塞德伯格是其故乡，路易波士自2021年起受欧盟原产地名称保护。",
+                "flavor": "新鲜青草与干草香，带淡淡蜂蜜甜味；比红路易波士更清爽、甜度更低，涩感很少。",
+                "pairing": "清新的草香适合清淡沙拉、清蒸鱼和柠檬甜点，也能在进食间清爽口腔。浓烈香料或尖锐酸味会掩盖其细腻的绿色气息。",
+                "brewTip": "以90℃冲泡约五分钟；也适合冷泡，可加柠檬或薄荷。工夫茶式：用小壶或盖碗多放茶叶，短时间多次冲泡，汇入公道杯分享，品味香气变化；需要煎煮的根、谷物和水果更适合煎茶方式。",
+                "keep": "购买：确认可食用原料、产地和生产日期，先少量选购完全干燥、色香鲜活、无霉变和异物的产品。保存：细叶易吸收周围气味，应密封放在干燥、阴凉、避光处；绿色遇光和空气易褪色。",
+                "process": "新鲜针状叶切碎后以热力或蒸汽快速干燥以停止氧化，因此保持绿色而不变红。",
+                "story": "绿路易波士是同一线叶阿斯巴拉图斯（Aspalathus linearis）灌木所制红路易波士的未氧化版本；这是较新的商品形态，显示仅加工方式便能改变颜色与风味。",
+                "keywords": "绿路易波士 未氧化 无咖啡因 塞德伯格 阿斯帕拉汀"
+          },
+          "zh-TW": {
+                "name": "綠路易波士",
+                "oneLine": "南非塞德伯格灌木葉未經氧化製成的飲品 — 清新草香，帶淡淡甜味。",
+                "oxidation": "無氧化 · 無咖啡因",
+                "ratioNote": "200ml用3g",
+                "rounds": "2泡",
+                "steepBasis": "90℃泡5分鐘；比紅路易波士更柔和。",
+                "origin": "南非塞德伯格是其故鄉，路易波士自2021年起受歐盟原產地名稱保護。",
+                "flavor": "新鮮青草與乾草香，帶淡淡蜂蜜甜味；比紅路易波士更清爽、甜度更低，澀感很少。",
+                "pairing": "清新的草香適合清淡沙拉、清蒸魚和檸檬甜點，也能在進食間清爽口腔。濃烈香料或尖銳酸味會掩蓋其細膩的綠色氣息。",
+                "brewTip": "以90℃沖泡約五分鐘；也適合冷泡，可加檸檬或薄荷。工夫茶式：用小壺或蓋碗多放茶葉，短時間多次沖泡，匯入公道杯分享，品味香氣變化；需要煎煮的根、穀物和水果更適合煎茶方式。",
+                "keep": "購買：確認可食用原料、產地和生產日期，先少量選購完全乾燥、色香鮮活、無霉變和異物的產品。保存：細葉易吸收周圍氣味，應密封放在乾燥、陰涼、避光處；綠色遇光和空氣易褪色。",
+                "process": "新鮮針狀葉切碎後以熱力或蒸汽快速乾燥以停止氧化，因此保持綠色而不變紅。",
+                "story": "綠路易波士是同一線葉阿斯巴拉圖斯（Aspalathus linearis）灌木所製紅路易波士的未氧化版本；這是較新的商品形態，顯示僅加工方式便能改變顏色與風味。",
+                "keywords": "綠路易波士 未氧化 無咖啡因 塞德伯格 阿斯帕拉汀"
+          }
     },
     {
       id: "herb-mate",
@@ -26089,6 +26190,7 @@ window.TEAFaiData = (function () {
     "herb-balloonflower": "t-night a-herb b-medium k-crisp k-grain s-hot w-quick c-none m-cozy",
     "herb-mugwort": "t-afternoon a-herb a-roast b-medium k-crisp k-grain s-hot w-quick c-none",
     "herb-rooibos": "t-night a-roast a-malt b-medium k-sweet k-grain s-hot s-milk w-quick p-dessert c-none m-cozy m-calm",
+    "herb-green-rooibos": "t-afternoon a-herb b-light k-sweet s-hot s-iced w-quick c-none m-calm m-refresh",
     "herb-mate": "t-morning a-roast a-herb b-medium k-crisp k-grain s-hot w-gongfu c-high m-energy",
     /* 허브차 */
     "herb-chamomile": "t-night a-floral a-herb b-light k-sweet s-hot w-quick p-dessert c-none m-calm m-cozy",
@@ -26496,6 +26598,7 @@ window.TEAFaiData = (function () {
     "herb-redginseng": ["none", 0, 0],
     "herb-reishi": ["none", 0, 0],
     "herb-rooibos": ["none", 0, 0],
+    "herb-green-rooibos": ["none", 0, 0],
     "herb-sipjeondaebotang": ["none", 0, 0],
     "herb-ssanghwa": ["none", 0, 0],
     "herb-swordbean": ["none", 0, 0],
@@ -52224,6 +52327,7 @@ window.TEAFaiData = (function () {
   "herb-peppermint": {"f":"herb-peppermint.svg","m":"exact"},
   "herb-hibiscus": {"f":"herb-hibiscus.svg","m":"exact"},
   "herb-rooibos": {"f":"herb-rooibos.svg","m":"exact"},
+   "herb-green-rooibos": {"f":"herb-green-rooibos.svg","m":"exact"},
   "herb-mate": {"f":"herb-mate.svg","m":"exact"},
   "herb-lavender": {"f":"herb-lavender.svg","m":"exact"},
   "herb-lemongrass": {"f":"herb-lemongrass.svg","m":"exact"},
@@ -55420,6 +55524,15 @@ window.TEAFaiData = (function () {
     "code": "eg"
   },
   "herb-rooibos": {
+    "ko": "남아프리카공화국",
+    "en": "South Africa",
+    "zh-CN": "南非",
+    "zh-TW": "南非",
+    "yue": "南非",
+    "ja": "南アフリカ",
+    "code": "za"
+  },
+   "herb-green-rooibos": {
     "ko": "남아프리카공화국",
     "en": "South Africa",
     "zh-CN": "南非",
