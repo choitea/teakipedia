@@ -10744,7 +10744,10 @@ html[lang="ko"] body {
 .comm-edit-btns { display: flex; gap: 8px; justify-content: flex-end; }
 .comm-edit-btns .btn { min-height: 48px; padding: 10px 20px; }
 @media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
-  #postList .post.news.open { grid-column: 1 / -1; }
+  /* 웹 2열 목록에서 펼친 글과 공지는 오른쪽 끝까지 한 줄로 닿습니다
+     (2026-12-24 CHOI: 펼치지 않은 공지도 오른쪽까지, 폰은 그대로) */
+  #postList .post.news.open,
+  #postList .post.news.notice { grid-column: 1 / -1; }
 }
 
 .app-download-qr { text-align: center; margin: 14px 0 4px; }
