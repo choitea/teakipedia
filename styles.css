@@ -10711,8 +10711,9 @@ html[lang="ko"] body {
 /* ---------- 글자 크기 5단계 · 메뉴바 글자도 함께 확대 (2026-12-24 CHOI) ----------
    단계 간격을 종전 0.15의 3배인 0.45로 올려 1·1.45·1.9·2.35·2.8배.
    중간(3단계) 본문 14px×1.9=26.6px로 가바 녹차 카드 제목 27px와
-   같은 크기가 됩니다. 메뉴바 글자·아이콘은 상한을 둬 큰 단계에서도
-   오른쪽 메뉴가 잘리지 않게 합니다(하단 메뉴 중간 단계 27px). */
+   같은 크기가 됩니다. 메뉴 폰트(상단·하단)는 단계와 상관없이
+   지금 크기로 고정하고, 내용 글자만 커집니다(2026-12-24 CHOI 정정).
+   하단 메뉴는 가바 녹차 제목 크기 27px·아이콘 40px로 고정합니다. */
    본문은 위 zoom 규칙으로, 위 메뉴바(브랜드·상단 메뉴)와 아래
    메뉴바(하단 탭)는 글자 크기에 같은 배율을 곱해 함께 커집니다.
    고정 바 자체에 zoom을 걸면 폭이 화면을 넘어 오른쪽 메뉴가
@@ -10724,26 +10725,26 @@ html[data-font="large"] { --font-scale: 1.45; }
 html[data-font="xlarge"] { --font-scale: 1.9; }
 html[data-font="xxlarge"] { --font-scale: 2.35; }
 html[data-font="xxxlarge"] { --font-scale: 2.8; }
-.app-header .brand-name { font-size: min(calc(16.5px * var(--font-scale, 1)), 19px); }
-.app-header .brand-name em { font-size: min(calc(10px * var(--font-scale, 1)), 12px); }
-.app-header .brand-version { font-size: min(calc(10px * var(--font-scale, 1)), 11px); }
-.app-header .font-open-glyph { font-size: min(calc(15px * var(--font-scale, 1)), 18px); }
-.app-header .lang-btn { font-size: min(calc(11.5px * var(--font-scale, 1)), 14px); }
-.topnav .tab { font-size: min(calc(13.5px * var(--font-scale, 1)), 20px); }
-.tabbar .tab { font-size: min(calc(18px * var(--font-scale, 1)), 27px); font-weight: 700; }
-.tabbar .tab svg { width: min(calc(30px * var(--font-scale, 1)), 40px); height: min(calc(30px * var(--font-scale, 1)), 40px); }
+.app-header .brand-name { font-size: 16.5px; }
+.app-header .brand-name em { font-size: 10px; }
+.app-header .brand-version { font-size: 10px; }
+.app-header .font-open-glyph { font-size: 15px; }
+.app-header .lang-btn { font-size: 11.5px; }
+.topnav .tab { font-size: 13.5px; }
+.tabbar .tab { font-size: 27px; font-weight: 700; }
+.tabbar .tab svg { width: 40px; height: 40px; }
 @media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
-  .app-header .brand-name { font-size: min(calc(18px * var(--font-scale, 1)), 24px); }
-  .app-header .brand-name em { font-size: calc(9.5px * var(--font-scale, 1)); }
+  .app-header .brand-name { font-size: 18px; }
+  .app-header .brand-name em { font-size: 9.5px; }
 }
 @media (max-width: 430px) {
-  .app-header .brand-name { font-size: min(calc(14px * var(--font-scale, 1)), 19px); }
-  .app-header .lang-btn { font-size: calc(9.5px * var(--font-scale, 1)); }
+  .app-header .brand-name { font-size: 14px; }
+  .app-header .lang-btn { font-size: 9.5px; }
 }
 @media (max-width: 374px) {
-  .app-header .brand-name { font-size: min(calc(15px * var(--font-scale, 1)), 18px); }
-  .tabbar .tab { font-size: min(calc(16px * var(--font-scale, 1)), 24px); }
-  .tabbar .tab svg { width: min(calc(26px * var(--font-scale, 1)), 36px); height: min(calc(26px * var(--font-scale, 1)), 36px); }
+  .app-header .brand-name { font-size: 15px; }
+  .tabbar .tab { font-size: 24px; }
+  .tabbar .tab svg { width: 36px; height: 36px; }
 }
 /* 큰 단계에서는 헤더를 두 줄로 접어 브랜드·버튼이 겹치지 않게 합니다 */
 @media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
@@ -10922,4 +10923,22 @@ html { overscroll-behavior: none; }
   overflow: hidden;
   overflow-wrap: anywhere;
   text-align: center;
+}
+
+/* ---------- 메뉴 폰트 고정 · 내용만 확대 (2026-12-24 CHOI 정정) ----------
+   글자 단계를 바꿔도 상단 헤더·상단 메뉴·하단 메뉴 글자와 아이콘은
+   그대로 두고, 차 백과 등 내용 글자(본문 zoom)만 커집니다. */
+@media (max-width: 899px),
+       (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  html[data-font] .app-header .brand-name { font-size: 16.5px; }
+  html[data-font] .app-header .brand-version { font-size: 10px; padding: 4px 7px; }
+  html[data-font] .app-header .font-open-glyph { font-size: 15px; }
+  html[data-font] .app-header .brand-name em { display: inline; }
+}
+@media (max-width: 430px) {
+  html[data-font] .app-header .brand-name { font-size: 14px; }
+}
+@media (max-width: 380px) {
+  html[data-font] .app-header .brand-name em { display: none; }
 }
