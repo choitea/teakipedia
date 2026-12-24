@@ -12964,7 +12964,32 @@
     });
   }
 
+  /* 검색·카테고리 블록 접기 (2026-12-24 CHOI) — 상태는 기기에 기억합니다 */
+  var GUIDE_BAR_KEY = "teafai.guidebar.v1";
+  function applyGuideBar(collapsed) {
+    var sticky = $("#guideSticky");
+    var btn = $("#guideCollapseBtn");
+    if (!sticky || !btn) return;
+    sticky.classList.toggle("collapsed", !!collapsed);
+    btn.setAttribute("aria-expanded", String(!collapsed));
+    var label = t(collapsed ? "guide.expandBar" : "guide.collapseBar");
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
+  }
+  function initGuideBar() {
+    var btn = $("#guideCollapseBtn");
+    if (!btn) return;
+    applyGuideBar(storeGet(GUIDE_BAR_KEY, false) === true);
+    btn.addEventListener("click", function () {
+      var sticky = $("#guideSticky");
+      var next = !(sticky && sticky.classList.contains("collapsed"));
+      storeSet(GUIDE_BAR_KEY, next);
+      applyGuideBar(next);
+    });
+  }
+
   function initGuideTabs() {
+    initGuideBar();
     $$("[data-guide-tab]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         openGuideTab(btn.getAttribute("data-guide-tab"));
@@ -13410,6 +13435,7 @@
     /* 방문 통계 하단 문구도 새 언어로 다시 채웁니다 */
     try { if (window.TeaFaiSupabase) { if (window.TeaFaiSupabase.fillVisitStats) window.TeaFaiSupabase.fillVisitStats(); if (window.TeaFaiSupabase.fillReferrerStats) window.TeaFaiSupabase.fillReferrerStats(); } } catch (e) {}
     renderBanners();
+    applyGuideBar(storeGet(GUIDE_BAR_KEY, false) === true);
     syncHeaderHeight();
     /* 추가 언어팩이 필요한 언어면 받아온 뒤 번역으로 다시 그립니다 */
     loadPackAndRefresh(lang);
