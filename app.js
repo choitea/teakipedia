@@ -5920,7 +5920,19 @@
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
         scheduleTeaMasonry();
-        /* 차 이름을 눌러 펼칠 때 화면을 자동으로 옮기지 않습니다 (2026-12-17 CHOI). */
+        /* 넓은 화면(웹)에서는 펼치는 순간 메이슨리가 그리드로 바뀌어
+           카드가 한참 아래로 밀리므로, 펼친 카드를 화면 위쪽으로
+           옮겨 상세가 바로 보이게 합니다 (2026-12-25 CHOI).
+           좁은 화면은 기존대로 화면을 옮기지 않습니다. */
+        if (window.matchMedia && window.matchMedia("(min-width: 900px)").matches) {
+          window.requestAnimationFrame(function () {
+            var sticky = $("#guideSticky");
+            var offset = sticky ? sticky.getBoundingClientRect().bottom : 0;
+            var y = card.getBoundingClientRect().top +
+              (window.scrollY || window.pageYOffset || 0) - offset - 12;
+            window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+          });
+        }
       });
     });
     $$("[data-save-card]", list).forEach(function (btn) {
