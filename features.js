@@ -541,6 +541,46 @@
     si:{"body":"දැන් දායක වී ඔබේ දායකත්වය ක්‍රියාත්මකව පවතින තාක් අද මිල තබා ගන්න. එය කලින් තහවුරු කර ගන්න!","claim":"මෙම මිල තහවුරු කර ගන්න"},
     bn:{"claim":"এই দামটি নিশ্চিত করুন","body":"এখনই সাবস্ক্রাইব করুন এবং আপনার সাবস্ক্রিপশন সক্রিয় থাকা পর্যন্ত আজকের দামই ধরে রাখুন। আগেভাগেই নিশ্চিত করুন!"}
   };
+
+  /* 등급 카드와 선점 박스 사이 감사 문구 (2026-12-24 CHOI) */
+  var SUPPORT_THANKS_I18N = {
+    "ko": "구독은 제작자에게 큰 힘이 됩니다. 차(TEA)를 사랑하는 여러분, 감사드립니다.",
+    "en": "Your subscription is a great support to the creator. Thank you to everyone who loves tea (TEA).",
+    "zh-CN": "您的订阅是对创作者的莫大支持。感谢每一位热爱茶（TEA）的朋友。",
+    "zh-TW": "您的訂閱是對創作者的莫大支持。感謝每一位熱愛茶（TEA）的朋友。",
+    "ja": "ご購読は制作者にとって大きな力になります。お茶（TEA）を愛する皆さま、ありがとうございます。",
+    "yue": "你嘅訂閱對創作者嚟講係好大嘅支持。多謝每一位愛茶（TEA）嘅朋友。",
+    "hi": "आपकी सदस्यता निर्माता के लिए बहुत बड़ा सहारा है। चाय (TEA) से प्रेम करने वाले आप सभी का धन्यवाद।",
+    "th": "การสมัครสมาชิกของคุณเป็นกำลังใจอย่างมากแก่ผู้สร้าง ขอบคุณทุกท่านที่รักชา (TEA)",
+    "vi": "Việc đăng ký của bạn là nguồn động viên lớn đối với người tạo ra ứng dụng. Xin cảm ơn tất cả những ai yêu trà (TEA).",
+    "ar": "اشتراككم دعم كبير للمبدع. شكرًا لكل من يحب الشاي (TEA).",
+    "ind": "Langganan Anda adalah dukungan besar bagi pembuatnya. Terima kasih kepada semua yang mencintai teh (TEA).",
+    "tur": "Aboneliğiniz, yapımcı için büyük bir destektir. Çayı (TEA) seven herkese teşekkür ederiz.",
+    "es": "Tu suscripción es un gran apoyo para el creador. Gracias a todos los que aman el té (TEA).",
+    "fr": "Votre abonnement est un grand soutien pour le créateur. Merci à toutes celles et ceux qui aiment le thé (TEA).",
+    "ms": "Langganan anda adalah sokongan besar kepada pencipta. Terima kasih kepada semua yang menyayangi teh (TEA).",
+    "de": "Ihr Abonnement ist eine große Unterstützung für den Ersteller. Vielen Dank an alle, die Tee (TEA) lieben.",
+    "ru": "Ваша подписка — большая поддержка для создателя. Спасибо всем, кто любит чай (TEA).",
+    "pt": "A sua assinatura é um grande apoio para o criador. Obrigado a todos que amam chá (TEA).",
+    "pl": "Twoja subskrypcja to ogromne wsparcie dla twórcy. Dziękujemy wszystkim, którzy kochają herbatę (TEA).",
+    "nl": "Je abonnement is een grote steun voor de maker. Bedankt aan iedereen die van thee (TEA) houdt.",
+    "mn": "Таны захиалга бүтээгчид маш их дэмжлэг болдог. Цайнд (TEA) дуртай хүн бүрт баярлалаа.",
+    "my": "သင်၏ စာရင်းသွင်းမှုသည် ဖန်တီးသူအတွက် ကြီးမားသော အထောက်အပံ့ဖြစ်ပါသည်။ လက်ဖက်ရည် (TEA) ကို ချစ်မြတ်နိုးသူအားလုံးကို ကျေးဇူးတင်ပါသည်။",
+    "km": "ការជាវរបស់អ្នកគឺជាការគាំទ្រដ៏ធំសម្រាប់អ្នកបង្កើត។ សូមអរគុណដល់អ្នកទាំងអស់ដែលស្រឡាញ់តែ (TEA)។",
+    "da": "Dit abonnement er en stor støtte for skaberen. Tak til alle, der elsker te (TEA).",
+    "fi": "Tilauksesi on suuri tuki tekijälle. Kiitos kaikille, jotka rakastavat teetä (TEA).",
+    "it": "Il tuo abbonamento è un grande sostegno per il creatore. Grazie a tutti coloro che amano il tè (TEA).",
+    "sv": "Din prenumeration är ett stort stöd för skaparen. Tack till alla som älskar te (TEA).",
+    "he": "המנוי שלכם הוא תמיכה גדולה ליוצר. תודה לכל מי שאוהב תה (TEA).",
+    "tl": "Ang iyong subscription ay malaking suporta sa gumawa. Salamat sa lahat ng nagmamahal sa tsaa (TEA).",
+    "sw": "Usajili wako ni msaada mkubwa kwa mtengenezaji. Asanteni wote mnaopenda chai (TEA).",
+    "si": "ඔබේ දායකත්වය නිර්මාතෘට විශාල ශක්තියකි. තේ (TEA) වලට ආදරය කරන ඔබ සැමට ස්තුතියි.",
+    "bn": "আপনার সাবস্ক্রিপশন নির্মাতার জন্য অনেক বড় সহায়। চা (TEA) ভালোবাসেন এমন সকলকে ধন্যবাদ।"
+};
+  function supportThanksT() {
+    return SUPPORT_THANKS_I18N[lang()] || SUPPORT_THANKS_I18N.en;
+  }
+
   function earlyPriceT(key) {
     var pack = EARLY_PRICE_I18N[lang()] || EARLY_PRICE_I18N.en;
     return pack[key] || EARLY_PRICE_I18N.en[key] || key;
@@ -2463,6 +2503,9 @@
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
+      '<p class="member-thanks" style="text-align:center;font-size:15px;line-height:1.6;margin:16px 8px 4px">' +
+      esc(supportThanksT()) +
+      "</p>" +
       '<div class="lock-card" style="margin-top:12px"><h3>' +
       esc(earlyPriceT("claim")) +
       "</h3>" +
