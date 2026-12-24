@@ -10784,3 +10784,34 @@ html[data-font="xxxlarge"] { --font-scale: 1.6; }
   }
   .viewport { padding-bottom: calc(98px + var(--safe-bottom)); }
 }
+
+/* ---------- 폰 상단 메뉴 자리 고정 (2026-12-24 CHOI) ----------
+   길쭉한 폰에서 스크롤할 때 브라우저 주소창이 접혔다 펴지며
+   상단 메뉴가 왔다갔다 했습니다. 헤더를 화면 맨 위에 못 박고
+   자체 합성 레이어로 올려 본문 다시 그리기에 끌려다니지 않게
+   하며, 화면 끝에서 튕기는 오버스크롤도 막습니다.
+   하단 메뉴바도 같은 방식으로 맨 아래에 고정합니다. */
+html { overscroll-behavior: none; }
+@media (max-width: 899px),
+       (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  .app-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    z-index: 60;
+    transform: translateZ(0);
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  .guide-sticky,
+  .store-sticky {
+    transform: translateZ(0);
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+}

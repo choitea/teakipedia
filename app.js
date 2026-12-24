@@ -2426,6 +2426,12 @@
     else if (df === "xxxlarge") zoom = 1.6;
     var h = header.getBoundingClientRect().height / zoom;
     if (!h || h <= 0) return;
+    /* 폰 브라우저 주소창이 접혔다 펴질 때 resize가 연달아 오고
+       실측값이 1px 안팎으로 흔들려 상단 메뉴(검색·칩 블록)가
+       왔다갔다 했습니다. 의미 있는 변화(0.5px 초과)일 때만
+       반영해 자리를 고정합니다. */
+    if (syncHeaderHeight._last && Math.abs(syncHeaderHeight._last - h) <= 0.5) return;
+    syncHeaderHeight._last = h;
     var root = document.documentElement;
     if (root && root.style && typeof root.style.setProperty === "function") {
       root.style.setProperty("--guide-top", h + "px");
@@ -13507,7 +13513,14 @@
 
     document.title = titleFor(currentView);
     syncHeaderHeight();
-    window.addEventListener("resize", syncHeaderHeight);
+    /* 주소창 접힘 같은 높이만 바뀌는 resize에서는 헤더 높이를
+       다시 재지 않습니다. 폭이 바뀔 때(회전·창 크기)만 다시 잽니다. */
+    var lastWinW = window.innerWidth;
+    window.addEventListener("resize", function () {
+      if (Math.abs(window.innerWidth - lastWinW) <= 1) return;
+      lastWinW = window.innerWidth;
+      syncHeaderHeight();
+    });
 
     function routeHash(h) {
       if (h === "quiz") {
