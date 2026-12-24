@@ -10301,7 +10301,7 @@
      starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
   var BANNERS_KEY = "teafai.banners.v1";
   /* 광고판 복원 (2026-12-24 CHOI 지시 "광고판도 이제 넣어").
-     자리는 스토어·파트너·타이머 3곳만 쓴다. 가격 월 59,000원·6개월 295,000원. */
+     자리는 스토어·파트너·타이머·커뮤니티 4곳을 쓴다. 가격 월 59,000원·6개월 295,000원. */
   var BANNERS_ENABLED = true;
   var BANNERS = null;
   var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità", sw: "Tangazo", my: "ကြော်ငြာ", km: "ផ្សាយពាណិជ្ជកម្ម", mn: "Зар", tl: "Patastas", pt: "Anúncio", he: "מודעה", de: "Werbung", sv: "Annons", da: "Annonce", nl: "Advertentie", pl: "Reklama", fi: "Mainos", si: "වෙළඳ දැන්වීම", bn: "বিজ্ঞাপন" };
@@ -10369,7 +10369,7 @@
     var today = new Date();
     var t = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
     return BANNERS.banners.filter(function (b) {
-      if (!b || !b.img) return false;
+      if (!b || (!b.img && !b.txt)) return false;
       if ((b.placement || "store") !== place) return false;
       if (b.starts && t < b.starts) return false;
       if (b.ends && t > b.ends) return false;
@@ -10385,7 +10385,7 @@
       });
       return;
     }
-    [["#adSlotStore", "store"], ["#adSlotPartner", "partner"], ["#adSlotTimer", "timer"]].forEach(function (pair) {
+    [["#adSlotStore", "store"], ["#adSlotPartner", "partner"], ["#adSlotTimer", "timer"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
       var list = activeBanners(pair[1]);
