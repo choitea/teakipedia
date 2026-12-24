@@ -10726,7 +10726,8 @@ html[data-font="xxxlarge"] { --font-scale: 1.6; }
 .app-header .font-open-glyph { font-size: calc(15px * var(--font-scale, 1)); }
 .app-header .lang-btn { font-size: calc(11.5px * var(--font-scale, 1)); }
 .topnav .tab { font-size: calc(13.5px * var(--font-scale, 1)); }
-.tabbar .tab { font-size: calc(15px * var(--font-scale, 1)); font-weight: 600; }
+.tabbar .tab { font-size: calc(18px * var(--font-scale, 1)); font-weight: 700; }
+.tabbar .tab svg { width: calc(30px * var(--font-scale, 1)); height: calc(30px * var(--font-scale, 1)); }
 @media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .app-header .brand-name { font-size: calc(18px * var(--font-scale, 1)); }
   .app-header .brand-name em { font-size: calc(9.5px * var(--font-scale, 1)); }
@@ -10737,7 +10738,8 @@ html[data-font="xxxlarge"] { --font-scale: 1.6; }
 }
 @media (max-width: 374px) {
   .app-header .brand-name { font-size: calc(15px * var(--font-scale, 1)); }
-  .tabbar .tab { font-size: calc(13.5px * var(--font-scale, 1)); }
+  .tabbar .tab { font-size: calc(16px * var(--font-scale, 1)); }
+  .tabbar .tab svg { width: calc(26px * var(--font-scale, 1)); height: calc(26px * var(--font-scale, 1)); }
 }
 /* 큰 단계에서는 헤더를 두 줄로 접어 브랜드·버튼이 겹치지 않게 합니다 */
 @media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
