@@ -11101,8 +11101,8 @@ html { overscroll-behavior: none; }
   html[data-font] .app-header .lang-open-flag { width: 30px; height: 20px; }
 }
 
-/* 새로고침 버튼 (2026-12-24 CHOI) — 접기 버튼 왼쪽, 같은 모양·고정 크기 */
-.guide-sticky #markChips { padding-inline-end: 106px; }
+/* 새로고침 버튼 (2026-12-24 CHOI) — 헤더로 이동해 아래 규칙이 크기를 정합니다 */
+.guide-sticky #markChips { padding-inline-end: 54px; }
 .guide-refresh-btn {
   position: absolute;
   inset-inline-end: 60px;
@@ -11580,4 +11580,67 @@ html { overscroll-behavior: none; }
   height: calc(44px * min(1.3, var(--font-scale, 1)) / var(--font-scale, 1));
   font-size: calc(13px * min(1.3, var(--font-scale, 1)) / var(--font-scale, 1));
   border-radius: calc(12px * min(1.3, var(--font-scale, 1)) / var(--font-scale, 1));
+}
+
+/* ---------- 새로고침 버튼 헤더 이동 (2026-12-24 CHOI) ----------
+   차 백과 화면 오른쪽 위 새로고침 버튼을 헤더 빈 공간(버전 배지와
+   달 아이콘 사이)으로 옮기고, 옆 아이콘(달·A·언어)과 같은 줄·같은
+   크기의 동그라미로 줄을 맞춥니다. 접기 버튼은 지금 자리 그대로이고,
+   헤더 높이·로고·버전 배지·달·A·언어 버튼 크기는 바꾸지 않습니다.
+   버튼은 차 백과 화면에서만 보이며(app.js가 hidden 토글), 다른
+   화면에서는 달 버튼의 자동 여백이 원래대로 돌아갑니다. */
+.app-header .guide-refresh-btn {
+  position: static;
+  width: 34px;
+  height: 34px;
+  margin-left: auto;
+  flex: none;
+  background: rgba(255, 255, 255, 0.65);
+  color: var(--ink-soft);
+}
+:root[data-theme="dark"] .app-header .guide-refresh-btn {
+  background: rgba(255, 255, 255, 0.07);
+}
+.app-header .guide-refresh-btn[hidden] { display: none; }
+.app-header .guide-refresh-btn svg { width: 18px; height: 18px; display: block; }
+.app-header.guide-refresh-on .theme-open { margin-left: 8px; }
+html[dir="rtl"] .app-header .guide-refresh-btn { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .app-header.guide-refresh-on .theme-open { margin-left: 0; margin-right: 8px; }
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
+  .app-header .guide-refresh-btn { width: 40px; height: 40px; }
+  .app-header .guide-refresh-btn svg { width: 20px; height: 20px; }
+}
+@media (max-width: 899px),
+       (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  html[data-font] .app-header .guide-refresh-btn { width: 54px; height: 54px; }
+  html[data-font] .app-header .guide-refresh-btn svg { width: 26px; height: 26px; }
+  html[data-font] .app-header.guide-refresh-on .theme-open { margin-left: 0; }
+  html[dir="rtl"][data-font] .app-header.guide-refresh-on .theme-open { margin-left: 0; margin-right: 0; }
+}
+@media (max-width: 430px) {
+  html[data-font] .app-header .guide-refresh-btn { width: 40px; height: 40px; }
+  html[data-font] .app-header .guide-refresh-btn svg { width: 20px; height: 20px; }
+}
+@media (max-width: 380px) {
+  html[data-font] .app-header .guide-refresh-btn { width: 36px; height: 36px; }
+  html[data-font] .app-header .guide-refresh-btn svg { width: 19px; height: 19px; }
+}
+@media (min-width: 394px) and (max-width: 430px) {
+  html[data-font] .app-header .guide-refresh-btn { width: 42px; height: 42px; }
+  html[data-font] .app-header .guide-refresh-btn svg { width: 21px; height: 21px; }
+}
+/* 길쭉한 폰·노트: 헤더 아이콘이 화면 폭 비례(9.8vw)인 구간에서만 같게
+   (폭 430px 이하 길쭉한 폰은 고정 크기 규칙이 아이콘 크기를 정합니다) */
+@media (min-width: 431px) and (max-aspect-ratio: 47/100),
+       (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  html:root .app-header .guide-refresh-btn {
+    width: 9.8vw;
+    height: 9.8vw;
+    flex: none;
+  }
+  html:root .app-header .guide-refresh-btn svg { width: 4.49vw; height: 4.49vw; }
+  html:root .app-header.guide-refresh-on .theme-open { margin-left: 0.82vw; }
+  html:root[dir="rtl"] .app-header .guide-refresh-btn { margin-left: 0; margin-right: auto; }
+  html:root[dir="rtl"] .app-header.guide-refresh-on .theme-open { margin-left: 0; margin-right: 0.82vw; }
 }
