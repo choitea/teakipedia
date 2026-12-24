@@ -9838,7 +9838,18 @@
       esc(name) +
       "</b>" +
       (regionLine ? '<span class="sc-region">' + esc(regionLine) + "</span>" : "") +
-      (desc ? '<p class="sc-desc">' + linkify(esc(desc)) + "</p>" : "") +
+      /* 소개 오른쪽 빈 공간에 자세히 버튼 — 모든 파트너 카드 공통 구조.
+         나중에 매장을 2열로 배치해도 카드마다 같은 틀로 접고 펼칩니다. */
+      '<div class="sc-desc-row">' +
+      (desc ? '<p class="sc-desc">' + linkify(esc(desc)) + "</p>" : '<p class="sc-desc"></p>') +
+      '<button type="button" class="sc-detail-btn" data-detail="' +
+      esc(shop.slug) +
+      '" aria-expanded="false">' +
+      esc(t("shop.detail")) +
+      "</button></div>" +
+      '<div class="sc-detail" data-detail-panel="' +
+      esc(shop.slug) +
+      '" hidden>' +
       (menu.length || hasHours ? '<div class="sc-menu-hours">' : "") +
       (menu.length
         ? /* 배치는 인라인 스타일 없이 CSS 하나로 통일합니다(홈·멤버십 같은 틀) */
@@ -9912,12 +9923,27 @@
           "</a></p>"
         : "") +
       "</div>" +
+      "</div>" +
       "</article>"
     );
   }
 
-  /* 자세히 버튼 없이 매장 내용을 항상 펼쳐 보여 줍니다 (2026-12-20 CHOI 지시) */
-  function bindShop(root) {}
+  /* 자세히 버튼으로 대표 메뉴·영업시간·메뉴판·오시는 길을 접고 펼칩니다
+     (2026-12-24 CHOI 지시, 모든 파트너 카드 공통) */
+  function bindShop(root) {
+    if (!root) return;
+    root.querySelectorAll(".sc-detail-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var card = btn.closest(".shop-card");
+        var panel = card && card.querySelector(".sc-detail");
+        if (!panel) return;
+        var open = panel.hidden;
+        panel.hidden = !open;
+        btn.setAttribute("aria-expanded", String(open));
+        btn.textContent = open ? t("shop.collapse") : t("shop.detail");
+      });
+    });
+  }
 
   function renderHomeShops() {
     var head = $("#shopHead");

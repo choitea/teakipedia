@@ -2489,6 +2489,43 @@ html[lang="zh-TW"] .quiz-q {
   overflow-wrap: anywhere;
 }
 
+/* 소개 오른쪽 빈 공간의 자세히 버튼 — 모든 파트너 카드 공통 */
+.sc-desc-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.sc-desc-row .sc-desc {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.sc-detail-btn {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper-2);
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sc-detail-btn::after {
+  content: " ▾";
+}
+
+.sc-detail-btn[aria-expanded="true"]::after {
+  content: " ▴";
+}
+
+.sc-detail[hidden] {
+  display: none;
+}
+
 .sc-desc {
   margin: 2px 0 0;
   font-size: 12px;
