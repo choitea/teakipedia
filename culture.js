@@ -4,789 +4,6 @@ window.TEAFaiCulture = [
   "body": {
    "ar": [
     {
-     "h": "ما معنى yanghu",
-     "p": "يصف Yanghu (養壺) التغيّر التدريجي في اللون واللمعان مع استخدام إبريق شاي زيشا غير المزجّج ومسحه لفترة طويلة. وعندما يلين الإحساس الجاف الخشن للإبريق الجديد ليصبح لمعانًا هادئًا، كثيرًا ما يقول الناس إن طبقة patina قد تشكّلت. وتدّعي القصص أيضًا أن الماء الساخن العادي المصبوب في إبريق جرى الاعتناء به جيدًا يمكن أن يحمل رائحة الشاي. لا يعني yanghu ترك أوراق مستعملة أو طبقة سميكة من الأوساخ في الإبريق. بعد الاستخدام، ينبغي إزالة الأوراق وشطف الإبريق وترك الغطاء مفتوحًا ليجف."
-    },
-    {
-     "h": "ما الذي يبقى فعلًا على السطح",
-     "p": "استخلص باحثون في تايوان الغشاء المقاوم للماء من أباريق زيشا وzhuni المستخدمة لشاي أولونغ وشاي أولونغ المعتّق وحلّلوه بواسطة كروماتوغرافيا الغاز-مطياف الكتلة. وتكوّن الغشاء أساسًا من الأحماض الدهنية والهيدروكربونات الخطية، وكان غنيًا خصوصًا بحمض البالمتيك وحمض الستياريك. وبمقارنة الأحماض الدهنية أيضًا في الأوراق الطازجة والشاي المصنّع ومنقوع الشاي وبخاره، خلص الباحثون إلى أن معظم الغشاء جاء من مواد محبة للدهون في الشاي. وبعبارة أخرى، يمكن لأثر مادي من الشاي أن يبقى فعلًا على إبريق مستخدم جيدًا."
-    },
-    {
-     "h": "لماذا يظهر اللمعان",
-     "p": "يحتوي جسم زيشا المحروق على مسام دقيقة بأحجام مختلفة. ومع تراكم المواد المحبة للدهون من الشاي على السطح وقربه، يمكن للمسح المتكرر باليد أو القماش أن يجعل ذلك السطح أكثر تساويًا، فيتشتت الضوء أقل ويظهر كلمعان ناعم. غير أن بنية المسام تختلف بحسب الطين ودرجة حرارة الحرق، فلا تتغير كل أباريق زيشا بالمعدل نفسه. اللمعان المُجبر بالزيت ليس مثل أثر الاستخدام؛ وينبغي التعامل مع اللزوجة أو الرائحة الكريهة بوصفها تلوثًا لا تربية."
-    },
-    {
-     "h": "هل يجب أن يخدم إبريق واحد شايًا واحدًا فقط؟",
-     "p": "تهدف عادة إبريق واحد لشاي واحد إلى تقليل اختلاط الروائح. والدليل على بقاء المواد المحبة للدهون على السطح لا يُظهر بحد ذاته مقدار انتقال رائحة الشاي السابق إلى الشاي التالي. وقد يجعل التناوب بين شاي قوي الرائحة وشاي رقيق الفرق ملحوظًا، لكن لا يوجد دليل كافٍ للقول إن استخدام أنواع شاي متشابهة في الإبريق نفسه محظور علميًا. وفصل أنواع الشاي ذات الروائح المختلفة جدًا فقط هو أيضًا خيار عملي، بحسب عدد الأباريق وأنواع الشاي التي تستخدمها."
-    },
-    {
-     "h": "بين العلم والرومانسية",
-     "p": "الدليل الحالي واضح في نقطة واحدة: يمكن لمواد من الشاي أن تتراكم على سطح إبريق زيشا مستخدم منذ زمن طويل، ويفسّر ذلك التغيّر جزءًا من اللمعان. ولم يُظهر بعد أن الغشاء يحسّن النكهة بالضرورة أو يحفظ رائحة معينة لفترة طويلة. لذلك يُفهم yanghu على أفضل وجه بوصفه ثقافة يتداخل فيها أثر يمكن ملاحظته علميًا مع رومانسية الوقت الممضي معًا. إن النقع كثيرًا والشطف بنظافة والتجفيف الشامل سيربّي الإبريق بصورة أكثر دوامًا من محاولة إجبار لونه."
-    }
-   ],
-   "bn": [
-    {
-     "h": "Yanghu বলতে কী বোঝায়",
-     "p": "Yanghu (養壺) বলতে গ্লেজবিহীন জিশা চায়ের পাত্র দীর্ঘ সময় ধরে ব্যবহার ও মোছার ফলে রং ও উজ্জ্বলতার ধীরে ধীরে পরিবর্তনকে বোঝায়। নতুন পাত্রের শুষ্ক, রুক্ষ অনুভূতি নরম হয়ে শান্ত ঔজ্জ্বল্যে পরিণত হলে লোকেরা প্রায়ই বলে প্যাটিনা তৈরি হয়েছে। গল্পে আরও বলা হয়, ভালোভাবে যত্ন নেওয়া পাত্রে সাধারণ গরম পানি ঢাললেও চায়ের সুবাস আসতে পারে। Yanghu মানে ব্যবহৃত পাতা বা পুরু ময়লার স্তর পাত্রে রেখে দেওয়া নয়। ব্যবহারের পর পাতা ফেলে দিতে হবে, পাত্র ধুয়ে নিতে হবে এবং শুকানোর জন্য ঢাকনা খোলা রাখতে হবে।"
-    },
-    {
-     "h": "পৃষ্ঠে আসলে যা থেকে যায়",
-     "p": "তাইওয়ানের গবেষকরা ওলং চা ও পুরনো ওলং চায়ের জন্য ব্যবহৃত জিশা ও ঝুনি পাত্র থেকে পানিরোধী পাতলা স্তর সংগ্রহ করে গ্যাস ক্রোমাটোগ্রাফি-ম্যাস স্পেকট্রোমেট্রি দিয়ে বিশ্লেষণ করেন। স্তরটি মূলত ফ্যাটি অ্যাসিড ও লিনিয়ার হাইড্রোকার্বন দিয়ে গঠিত ছিল, বিশেষ করে পালমিটিক অ্যাসিড ও স্টিয়ারিক অ্যাসিডে সমৃদ্ধ। তাজা পাতা, তৈরি চা, চায়ের লিকার ও তার বাষ্পে ফ্যাটি অ্যাসিডের তুলনা করেও গবেষকরা সিদ্ধান্তে পৌঁছান যে স্তরের বেশির ভাগই চায়ের লাইপোফিলিক পদার্থ থেকে এসেছে। অর্থাৎ, ভালোভাবে ব্যবহৃত পাত্রে চায়ের বস্তুগত চিহ্ন সত্যিই থেকে যেতে পারে।"
-    },
-    {
-     "h": "উজ্জ্বলতা কেন তৈরি হয়",
-     "p": "পোড়ানো জিশা কাঠামোতে বিভিন্ন আকারের সূক্ষ্ম ছিদ্র থাকে। চায়ের লাইপোফিলিক পদার্থ পৃষ্ঠে ও তার কাছাকাছি জমতে থাকলে হাত বা কাপড় দিয়ে বারবার মোছা সেই পৃষ্ঠকে আরও সমান করতে পারে, ফলে আলো কম ছড়িয়ে পড়ে এবং নরম উজ্জ্বলতা হিসেবে দেখা যায়। তবে ছিদ্রের গঠন মাটি ও পোড়ানোর তাপমাত্রা অনুযায়ী ভিন্ন হয়, তাই সব জিশা পাত্র একই গতিতে বদলায় না। তেল দিয়ে জোর করে তৈরি উজ্জ্বলতা ব্যবহারের চিহ্নের মতো নয়; আঠালোভাব বা খারাপ গন্ধকে যত্ন নয়, দূষণ হিসেবে দেখা উচিত।"
-    },
-    {
-     "h": "একটি পাত্র কি শুধু একটি চায়ের জন্যই হতে হবে?",
-     "p": "এক পাত্রে এক চা-এর রীতি সুবাস মিশে যাওয়া কমানোর জন্য। পৃষ্ঠে লাইপোফিলিক পদার্থ থেকে যায়—এই প্রমাণ নিজে থেকে দেখায় না আগের চায়ের সুবাস পরের চায়ে কতটা যায়। তীব্র সুবাসের চা ও সূক্ষ্ম চা পালাক্রমে ব্যবহার করলে পার্থক্য বোঝা যেতে পারে, কিন্তু একই ধরনের চা একই পাত্রে ব্যবহার বিজ্ঞানসম্মতভাবে নিষিদ্ধ বলার মতো যথেষ্ট প্রমাণ নেই। শুধু খুব ভিন্ন সুবাসের চা আলাদা রাখাও একটি বাস্তবসম্মত পছন্দ, যা নির্ভর করে আপনি কতগুলো পাত্র ও চা ব্যবহার করেন তার ওপর।"
-    },
-    {
-     "h": "বিজ্ঞান ও রোমান্সের মাঝখানে",
-     "p": "বর্তমান প্রমাণ একটি বিষয়ে স্পষ্ট: দীর্ঘদিন ব্যবহৃত জিশা পাত্রের পৃষ্ঠে চায়ের পদার্থ জমতে পারে এবং সেই পরিবর্তন উজ্জ্বলতার একটি অংশ ব্যাখ্যা করে। এটি এখনো দেখায়নি যে স্তরটি অবশ্যই স্বাদ উন্নত করে বা নির্দিষ্ট সুবাস দীর্ঘদিন ধরে রাখে। তাই yanghu-কে এমন সংস্কৃতি হিসেবে বোঝাই সবচেয়ে ভালো যেখানে বিজ্ঞানসম্মতভাবে পর্যবেক্ষণযোগ্য চিহ্ন একসঙ্গে কাটানো সময়ের রোমান্সের সঙ্গে মিশে থাকে। ঘন ঘন চা বানানো, পরিষ্কারভাবে ধোয়া ও ভালোভাবে শুকানো রং জোর করে আনার চেষ্টার চেয়ে পাত্রের যত্ন বেশি স্থায়ীভাবে করবে।"
-    }
-   ],
-   "da": [
-    {
-     "h": "Hvad yanghu betyder",
-     "p": "Yanghu (養壺) beskriver den gradvise ændring i farve og glans, når en uglaseret zisha-tekande bruges og tørres af over lang tid. Når den tørre, ru fornemmelse af en ny kande blødgøres til en rolig glans, siger man ofte, at der er dannet en patina. Historier hævder også, at rent varmt vand hældt i en velindarbejdet kande kan bære en tearoma. Yanghu betyder ikke at efterlade brugte blade eller et tykt lag snavs i kanden. Efter brug bør bladene fjernes, kanden skylles, og låget efterlades åbent, så den kan tørre."
-    },
-    {
-     "h": "Hvad der faktisk forbliver på overfladen",
-     "p": "Forskere i Taiwan udvandt den vandafvisende film fra zisha- og zhuni-kander, der var brugt til oolong-te og lagret oolong-te, og analyserede den med gaskromatografi-massespektrometri. Filmen bestod hovedsageligt af fedtsyrer og lineære kulbrinter og var særligt rig på palmitinsyre og stearinsyre. Ved også at sammenligne fedtsyrerne i friske blade, fremstillet te, infusionen og dens damp konkluderede forskerne, at en stor del af filmen kom fra lipofile stoffer i teen. Med andre ord kan et materielt spor af te virkelig forblive på en meget brugt kande."
-    },
-    {
-     "h": "Hvorfor glansen udvikler sig",
-     "p": "Et brændt zisha-legeme indeholder fine porer af forskellige størrelser. Når lipofile stoffer fra te samler sig på og nær overfladen, kan gentagen aftørring med hånd eller klud gøre overfladen mere jævn, så lyset spredes mindre og fremstår som en blød glans. Porestrukturen varierer dog med ler og brændingstemperatur, så ikke alle zisha-kander ændrer sig i samme tempo. En glans tvunget frem med olie er ikke det samme som et brugsspor; klæbrighed eller en fremmed lugt bør betragtes som forurening, ikke indarbejdning."
-    },
-    {
-     "h": "Skal én kande kun tjene én te?",
-     "p": "Skikken med én kande til én te har til formål at mindske blandingen af aromaer. Bevis for, at lipofile stoffer forbliver på overfladen, viser i sig selv ikke, hvor meget aroma fra en tidligere te der overføres til den næste. At veksle mellem en stærkt duftende te og en delikat te kan gøre en forskel mærkbar, men der er ikke tilstrækkelige beviser for at sige, at brug af lignende teer i samme kande er videnskabeligt forbudt. Kun at adskille teer med meget forskellige aromaer er også et praktisk valg, afhængigt af hvor mange kander og teer du bruger."
-    },
-    {
-     "h": "Mellem videnskab og romantik",
-     "p": "De nuværende beviser er klare på ét punkt: stoffer fra te kan samle sig på overfladen af en længe brugt zisha-kande, og den ændring forklarer en del af glansen. De har endnu ikke vist, at filmen nødvendigvis forbedrer smagen eller bevarer en bestemt aroma i lang tid. Yanghu forstås derfor bedst som en kultur, hvor et videnskabeligt observerbart spor overlapper med romantikken ved tid tilbragt sammen. At brygge ofte, skylle rent og tørre grundigt vil indarbejde en kande mere varigt end at forsøge at tvinge dens farve frem."
-    }
-   ],
-   "de": [
-    {
-     "h": "Was Yanghu bedeutet",
-     "p": "Yanghu (養壺) bezeichnet die allmähliche Veränderung von Farbe und Glanz, wenn eine unglasierte Zisha-Kanne über lange Zeit benutzt und abgewischt wird. Wenn sich das trockene, raue Gefühl einer neuen Kanne zu einem ruhigen Glanz mildert, sagt man oft, es habe sich eine Patina gebildet. Es wird auch erzählt, dass reines heißes Wasser in einer gut eingearbeiteten Kanne ein Teearoma tragen könne. Yanghu bedeutet nicht, verbrauchte Blätter oder eine dicke Schmutzschicht in der Kanne zu lassen. Nach dem Gebrauch sollten die Blätter entfernt, die Kanne ausgespült und der Deckel zum Trocknen offen gelassen werden."
-    },
-    {
-     "h": "Was tatsächlich auf der Oberfläche bleibt",
-     "p": "Forscher in Taiwan extrahierten den wasserabweisenden Film von Zisha- und Zhuni-Kannen, die für Oolong-Tee und gereiften Oolong-Tee verwendet worden waren, und analysierten ihn mittels Gaschromatographie-Massenspektrometrie. Der Film bestand hauptsächlich aus Fettsäuren und linearen Kohlenwasserstoffen und war besonders reich an Palmitinsäure und Stearinsäure. Durch den Vergleich der Fettsäuren in frischen Blättern, hergestelltem Tee, dem Aufguss und dessen Dampf kamen die Forscher zu dem Schluss, dass ein Großteil des Films aus lipophilen Stoffen des Tees stammte. Mit anderen Worten: Eine materielle Spur des Tees kann tatsächlich auf einer viel benutzten Kanne zurückbleiben."
-    },
-    {
-     "h": "Warum der Glanz entsteht",
-     "p": "Ein gebrannter Zisha-Scherben enthält feine Poren unterschiedlicher Größe. Wenn sich lipophile Stoffe aus dem Tee auf und nahe der Oberfläche ansammeln, kann wiederholtes Abwischen mit Hand oder Tuch diese Oberfläche gleichmäßiger machen, sodass Licht weniger gestreut wird und als sanfter Glanz erscheint. Die Porenstruktur variiert jedoch je nach Ton und Brenntemperatur, sodass sich nicht jede Zisha-Kanne gleich schnell verändert. Ein mit Öl erzwungener Glanz ist nicht dasselbe wie eine Gebrauchsspur; Klebrigkeit oder ein Fremdgeruch sollten als Verunreinigung, nicht als Einarbeitung, behandelt werden."
-    },
-    {
-     "h": "Muss eine Kanne nur einem Tee dienen?",
-     "p": "Der Brauch, eine Kanne für einen Tee zu verwenden, soll die Vermischung von Aromen verringern. Der Nachweis, dass lipophile Stoffe auf der Oberfläche zurückbleiben, zeigt für sich allein nicht, wie viel Aroma eines vorherigen Tees auf den nächsten übergeht. Der Wechsel zwischen einem stark duftenden und einem feinen Tee kann einen Unterschied spürbar machen, aber es gibt nicht genügend Belege dafür, dass die Verwendung ähnlicher Tees in derselben Kanne wissenschaftlich verboten wäre. Nur Tees mit sehr unterschiedlichen Aromen zu trennen, ist ebenfalls eine praktische Wahl, je nachdem, wie viele Kannen und Tees man verwendet."
-    },
-    {
-     "h": "Zwischen Wissenschaft und Romantik",
-     "p": "Die gegenwärtigen Belege sind in einem Punkt klar: Stoffe aus Tee können sich auf der Oberfläche einer lange benutzten Zisha-Kanne ansammeln, und diese Veränderung erklärt einen Teil des Glanzes. Sie haben noch nicht gezeigt, dass der Film den Geschmack notwendigerweise verbessert oder ein bestimmtes Aroma lange bewahrt. Yanghu lässt sich daher am besten als eine Kultur verstehen, in der eine wissenschaftlich beobachtbare Spur mit der Romantik der gemeinsam verbrachten Zeit zusammentrifft. Häufiges Aufbrühen, sauberes Ausspülen und gründliches Trocknen werden eine Kanne dauerhafter einarbeiten als der Versuch, ihre Farbe zu erzwingen."
-    }
-   ],
-   "en": [
-    {
-     "h": "What yanghu means",
-     "p": "Yanghu (養壺) describes the gradual change in colour and sheen as an unglazed zisha teapot is used and wiped over a long period. When the dry, rough feel of a new pot softens into a quiet lustre, people often say a patina has formed. Stories also claim that plain hot water poured into a well-seasoned pot can carry a tea aroma. Yanghu does not mean leaving spent leaves or a thick layer of grime in the pot. After use, the leaves should be removed, the pot rinsed, and the lid left open so it can dry."
-    },
-    {
-     "h": "What actually remains on the surface",
-     "p": "Researchers in Taiwan extracted the water-resistant film from zisha and zhuni pots used for oolong tea and aged oolong tea and analysed it by gas chromatography-mass spectrometry. The film consisted mainly of fatty acids and linear hydrocarbons, particularly rich in palmitic acid and stearic acid. By also comparing the fatty acids in fresh leaves, manufactured tea, the infusion and its vapour, the researchers concluded that much of the film came from lipophilic substances in the tea. In other words, a material trace of tea really can remain on a well-used pot."
-    },
-    {
-     "h": "Why the sheen develops",
-     "p": "A fired zisha body contains fine pores of different sizes. As lipophilic substances from tea accumulate on and near the surface, repeated wiping by hand or cloth can make that surface more even, so light scatters less and appears as a soft sheen. Pore structure varies with clay and firing temperature, however, so not every zisha pot changes at the same rate. A shine forced with oil is not the same as a trace of use; stickiness or an off odour should be treated as contamination, not seasoning."
-    },
-    {
-     "h": "Must one pot serve only one tea?",
-     "p": "The custom of one pot for one tea is intended to reduce the mixing of aromas. Evidence that lipophilic substances remain on the surface does not by itself show how much aroma from a previous tea transfers to the next one. Alternating a strongly scented tea with a delicate one may make a difference noticeable, but there is not enough evidence to say that using similar teas in the same pot is scientifically forbidden. Separating only teas with very different aromas is also a practical choice, depending on how many pots and teas you use."
-    },
-    {
-     "h": "Between science and romance",
-     "p": "The current evidence is clear on one point: substances from tea can accumulate on the surface of a long-used zisha pot, and that change explains part of the sheen. It has not yet shown that the film necessarily improves flavour or preserves a particular aroma for a long time. Yanghu is therefore best understood as a culture where a scientifically observable trace overlaps with the romance of time spent together. Brewing often, rinsing cleanly and drying thoroughly will season a pot more lastingly than trying to force its colour."
-    }
-   ],
-   "es": [
-    {
-     "h": "Qué significa yanghu",
-     "p": "Yanghu (養壺) describe el cambio gradual de color y brillo cuando una tetera de zisha sin esmaltar se usa y se limpia durante un largo periodo. Cuando la sensación seca y áspera de una tetera nueva se suaviza hasta un lustre discreto, a menudo se dice que se ha formado una pátina. También se cuenta que el agua caliente sola vertida en una tetera bien curada puede llevar aroma a té. Yanghu no significa dejar hojas usadas ni una gruesa capa de suciedad en la tetera. Después de usarla, hay que retirar las hojas, enjuagar la tetera y dejar la tapa abierta para que se seque."
-    },
-    {
-     "h": "Qué permanece realmente en la superficie",
-     "p": "Investigadores en Taiwán extrajeron la película resistente al agua de teteras de zisha y zhuni usadas para té oolong y té oolong añejado y la analizaron mediante cromatografía de gases-espectrometría de masas. La película consistía principalmente en ácidos grasos e hidrocarburos lineales, especialmente rica en ácido palmítico y ácido esteárico. Al comparar también los ácidos grasos de las hojas frescas, el té manufacturado, la infusión y su vapor, los investigadores concluyeron que gran parte de la película procedía de sustancias lipofílicas del té. En otras palabras, una huella material del té realmente puede permanecer en una tetera muy usada."
-    },
-    {
-     "h": "Por qué se desarrolla el brillo",
-     "p": "Un cuerpo de zisha cocido contiene poros finos de distintos tamaños. A medida que las sustancias lipofílicas del té se acumulan en la superficie y cerca de ella, limpiar repetidamente con la mano o un paño puede hacer esa superficie más uniforme, de modo que la luz se dispersa menos y aparece como un brillo suave. Sin embargo, la estructura de los poros varía según la arcilla y la temperatura de cocción, por lo que no todas las teteras de zisha cambian al mismo ritmo. Un brillo forzado con aceite no es lo mismo que una huella de uso; la pegajosidad o un mal olor deben tratarse como contaminación, no como curado."
-    },
-    {
-     "h": "¿Debe una tetera servir solo para un té?",
-     "p": "La costumbre de una tetera para un té pretende reducir la mezcla de aromas. La evidencia de que sustancias lipofílicas permanecen en la superficie no muestra por sí sola cuánto aroma de un té anterior se transfiere al siguiente. Alternar un té muy aromático con uno delicado puede hacer perceptible una diferencia, pero no hay evidencia suficiente para decir que usar tés similares en la misma tetera esté científicamente prohibido. Separar solo los tés con aromas muy diferentes también es una elección práctica, según cuántas teteras y tés uses."
-    },
-    {
-     "h": "Entre la ciencia y el romanticismo",
-     "p": "La evidencia actual es clara en un punto: sustancias del té pueden acumularse en la superficie de una tetera de zisha usada durante mucho tiempo, y ese cambio explica parte del brillo. Aún no ha demostrado que la película mejore necesariamente el sabor o conserve un aroma particular durante mucho tiempo. Por tanto, el yanghu se entiende mejor como una cultura donde una huella científicamente observable se superpone con el romanticismo del tiempo compartido. Infusionar a menudo, enjuagar limpiamente y secar bien curará una tetera de forma más duradera que intentar forzar su color."
-    }
-   ],
-   "fi": [
-    {
-     "h": "Mitä yanghu tarkoittaa",
-     "p": "Yanghu (養壺) kuvaa värin ja kiillon asteittaista muutosta, kun lasittamatonta zisha-teekannua käytetään ja pyyhitään pitkään. Kun uuden kannun kuiva, karkea tuntuma pehmenee rauhalliseksi kiilloksi, sanotaan usein, että patinaa on muodostunut. Tarinoissa väitetään myös, että hyvin sisäänajettuun kannuun kaadettu puhdas kuuma vesi voi kantaa teen aromia. Yanghu ei tarkoita käytettyjen lehtien tai paksun likakerroksen jättämistä kannuun. Käytön jälkeen lehdet tulisi poistaa, kannu huuhdella ja kansi jättää auki, jotta se voi kuivua."
-    },
-    {
-     "h": "Mitä pinnalle todella jää",
-     "p": "Taiwanilaiset tutkijat uuttivat vettä hylkivän kalvon zisha- ja zhuni-kannuista, joita oli käytetty oolong-teehen ja kypsytettyyn oolong-teehen, ja analysoivat sen kaasukromatografia-massaspektrometrialla. Kalvo koostui pääasiassa rasvahapoista ja lineaarisista hiilivedyistä ja oli erityisen runsas palmitiinihapon ja steariinihapon suhteen. Vertaamalla myös tuoreiden lehtien, valmistetun teen, haudukkeen ja sen höyryn rasvahappoja tutkijat päättelivät, että suuri osa kalvosta oli peräisin teen lipofiilisista aineista. Toisin sanoen teen aineellinen jälki voi todella jäädä paljon käytettyyn kannuun."
-    },
-    {
-     "h": "Miksi kiilto kehittyy",
-     "p": "Poltettu zisha-runko sisältää erikokoisia hienoja huokosia. Kun teen lipofiiliset aineet kerääntyvät pinnalle ja sen lähelle, toistuva pyyhkiminen kädellä tai liinalla voi tehdä pinnasta tasaisemman, jolloin valo siroaa vähemmän ja näkyy pehmeänä kiiltona. Huokosrakenne kuitenkin vaihtelee saven ja polttolämpötilan mukaan, joten kaikki zisha-kannut eivät muutu samalla nopeudella. Öljyllä pakotettu kiilto ei ole sama kuin käytön jälki; tahmeutta tai vierasta hajua tulisi pitää likaantumisena, ei sisäänajona."
-    },
-    {
-     "h": "Pitääkö yhden kannun palvella vain yhtä teetä?",
-     "p": "Yhden kannun yhden teen tapa on tarkoitettu vähentämään aromien sekoittumista. Todiste siitä, että lipofiiliset aineet jäävät pinnalle, ei itsessään osoita, kuinka paljon edellisen teen aromia siirtyy seuraavaan. Voimakkaasti tuoksuvan teen ja hienovaraisen teen vuorottelu voi tehdä eron huomattavaksi, mutta ei ole riittävästi todisteita sanoa, että samankaltaisten teiden käyttö samassa kannussa olisi tieteellisesti kiellettyä. Vain hyvin erilaisten aromien teiden erottaminen on myös käytännöllinen valinta riippuen siitä, kuinka monta kannua ja teetä käytät."
-    },
-    {
-     "h": "Tieteen ja romantiikan välillä",
-     "p": "Nykyiset todisteet ovat selkeitä yhdessä asiassa: teen aineet voivat kerääntyä pitkään käytetyn zisha-kannun pinnalle, ja tämä muutos selittää osan kiillosta. Ne eivät ole vielä osoittaneet, että kalvo välttämättä parantaa makua tai säilyttää tietyn aromin pitkään. Yanghu ymmärretään siksi parhaiten kulttuurina, jossa tieteellisesti havaittava jälki limittyy yhdessä vietetyn ajan romantiikan kanssa. Usein hauduttaminen, puhtaasti huuhteleminen ja perusteellinen kuivaaminen ajavat kannun sisään kestävämmmin kuin sen värin pakottaminen."
-    }
-   ],
-   "fr": [
-    {
-     "h": "Ce que signifie yanghu",
-     "p": "Le yanghu (養壺) décrit le changement progressif de couleur et d'éclat lorsqu'une théière en zisha non émaillée est utilisée et essuyée pendant une longue période. Quand la sensation sèche et rugueuse d'une théière neuve s'adoucit en un lustre discret, on dit souvent qu'une patine s'est formée. On raconte aussi que de l'eau chaude nature versée dans une théière bien culottée peut porter un arôme de thé. Le yanghu ne signifie pas laisser des feuilles usagées ou une épaisse couche de crasse dans la théière. Après usage, il faut retirer les feuilles, rincer la théière et laisser le couvercle ouvert pour qu'elle sèche."
-    },
-    {
-     "h": "Ce qui reste réellement à la surface",
-     "p": "Des chercheurs à Taïwan ont extrait le film résistant à l'eau de théières en zisha et en zhuni utilisées pour du thé oolong et du thé oolong vieilli et l'ont analysé par chromatographie en phase gazeuse-spectrométrie de masse. Le film était constitué principalement d'acides gras et d'hydrocarbures linéaires, particulièrement riche en acide palmitique et en acide stéarique. En comparant aussi les acides gras des feuilles fraîches, du thé manufacturé, de l'infusion et de sa vapeur, les chercheurs ont conclu qu'une grande partie du film provenait de substances lipophiles du thé. Autrement dit, une trace matérielle du thé peut réellement rester sur une théière bien utilisée."
-    },
-    {
-     "h": "Pourquoi l'éclat se développe",
-     "p": "Un corps en zisha cuit contient de fins pores de tailles différentes. À mesure que les substances lipophiles du thé s'accumulent à la surface et près de celle-ci, des essuyages répétés à la main ou au chiffon peuvent rendre cette surface plus régulière, de sorte que la lumière se diffuse moins et apparaît comme un éclat doux. La structure des pores varie toutefois selon l'argile et la température de cuisson, si bien que toutes les théières en zisha ne changent pas au même rythme. Un brillant forcé à l'huile n'est pas la même chose qu'une trace d'usage ; un aspect collant ou une mauvaise odeur doit être traité comme une contamination, non comme un culottage."
-    },
-    {
-     "h": "Une théière doit-elle servir à un seul thé ?",
-     "p": "La coutume d'une théière pour un thé vise à réduire le mélange des arômes. La preuve que des substances lipophiles restent à la surface ne montre pas à elle seule quelle quantité d'arôme d'un thé précédent passe au suivant. Alterner un thé fortement parfumé et un thé délicat peut rendre une différence perceptible, mais il n'y a pas assez de preuves pour dire qu'utiliser des thés semblables dans la même théière est scientifiquement interdit. Ne séparer que les thés aux arômes très différents est aussi un choix pratique, selon le nombre de théières et de thés que vous utilisez."
-    },
-    {
-     "h": "Entre science et romantisme",
-     "p": "Les preuves actuelles sont claires sur un point : des substances du thé peuvent s'accumuler à la surface d'une théière en zisha utilisée longtemps, et ce changement explique une partie de l'éclat. Elles n'ont pas encore montré que le film améliore nécessairement la saveur ou conserve un arôme particulier pendant longtemps. Le yanghu se comprend donc mieux comme une culture où une trace scientifiquement observable se superpose au romantisme du temps passé ensemble. Infuser souvent, rincer proprement et sécher soigneusement culottera une théière plus durablement qu'essayer de forcer sa couleur."
-    }
-   ],
-   "he": [
-    {
-     "h": "מה פירוש yanghu",
-     "p": "Yanghu (養壺) מתאר את השינוי ההדרגתי בצבע ובברק כאשר קנקן תה זישה לא מזוגג משמש ומנוגב לאורך זמן רב. כאשר התחושה היבשה והמחוספסת של קנקן חדש מתרככת לברק שקט, אנשים אומרים לעיתים קרובות שנוצרה פטינה. סיפורים גם טוענים שמים חמים רגילים שנמזגים לקנקן מטופח היטב יכולים לשאת ניחוח תה. Yanghu אינו פירושו להשאיר עלים משומשים או שכבת לכלוך עבה בקנקן. לאחר השימוש יש להוציא את העלים, לשטוף את הקנקן ולהשאיר את המכסה פתוח כדי שיתייבש."
-    },
-    {
-     "h": "מה באמת נשאר על פני השטח",
-     "p": "חוקרים בטאיוואן מיצו את הקרום העמיד במים מקנקני זישה ו-zhuni ששימשו לתה אולונג ותה אולונג מיושן וניתחו אותו בכרומטוגרפיית גז-ספקטרומטריית מסות. הקרום הורכב בעיקר מחומצות שומן ופחמימנים לינאריים, ועשיר במיוחד בחומצה פלמיטית ובחומצה סטארית. בהשוואת חומצות השומן גם בעלים טריים, בתה מעובד, בחליטה ובאדיה, הסיקו החוקרים שרוב הקרום בא מחומרים ליפופיליים בתה. במילים אחרות, עקבה חומרית של תה באמת יכולה להישאר על קנקן בשימוש טוב."
-    },
-    {
-     "h": "מדוע הברק מתפתח",
-     "p": "גוף זישה שרוף מכיל נקבוביות עדינות בגדלים שונים. ככל שחומרים ליפופיליים מן התה מצטברים על פני השטח וסמוך להם, ניגוב חוזר ביד או במטלית יכול להפוך את פני השטח לאחידים יותר, כך שהאור מתפזר פחות ומופיע כברק רך. עם זאת, מבנה הנקבוביות משתנה לפי החימר וטמפרטורת השריפה, ולכן לא כל קנקני הזישה משתנים באותו קצב. ברק שנכפה בשמן אינו כמו עקבת שימוש; דביקות או ריח רע יש לראות כזיהום, לא כטיפוח."
-    },
-    {
-     "h": "האם קנקן אחד חייב לשרת רק תה אחד?",
-     "p": "מנהג קנקן אחד לתה אחד נועד להפחית ערבוב ניחוחות. ראיה שחומרים ליפופיליים נשארים על פני השטח אינה מראה כשלעצמה כמה ניחוח מן התה הקודם עובר לתה הבא. חילופין בין תה בעל ניחוח חזק לתה עדין עשויים להפוך הבדל למורגש, אך אין די ראיות לומר ששימוש בתה דומה באותו קנקן אסור מבחינה מדעית. הפרדה רק של תה בעל ניחוחות שונים מאוד היא גם בחירה מעשית, בהתאם למספר הקנקנים והתה שאתה משתמש בהם."
-    },
-    {
-     "h": "בין מדע לרומנטיקה",
-     "p": "הראיות הנוכחיות ברורות בנקודה אחת: חומרים מן התה יכולים להצטבר על פני השטח של קנקן זישה בשימוש ממושך, ושינוי זה מסביר חלק מן הברק. הן עדיין לא הראו שהקרום בהכרח משפר טעם או שומר ניחוח מסוים לאורך זמן. לכן yanghu מובן בצורה הטובה ביותר כתרבות שבה עקבה הניתנת לצפייה מדעית חופפת לרומנטיקה של זמן שבילה יחד. חליטה תכופה, שטיפה נקייה וייבוש יסודי יטפחו קנקן לאורך זמן יותר מניסיון לכפות את צבעו."
-    }
-   ],
-   "hi": [
-    {
-     "h": "यांगहू क्या है",
-     "p": "यांगहू (養壺) का अर्थ है बिना ग्लेज़ वाली ज़िशा चायदानी को लंबे समय तक उपयोग और पोंछते रहने से उसकी सतह के रंग और चमक में धीरे-धीरे होने वाला परिवर्तन। जब नई चायदानी का सूखा और खुरदरा एहसास घटता है और हल्की चमक आ जाती है, तो अक्सर कहा जाता है कि उस पर पातिना बन गया है। यह भी कहा जाता है कि अच्छी तरह साधी गई चायदानी में केवल सादा गर्म पानी डालने पर भी चाय की सुगंध आ सकती है। लेकिन यांगहू का मतलब चाय की पत्तियों के अवशेष या गंदगी की मोटी परत छोड़ना नहीं है। उपयोग के बाद पत्तियाँ निकालना, चायदानी को धोना और ढक्कन खोलकर सुखाना मूल देखभाल का हिस्सा है।"
-    },
-    {
-     "h": "सतह पर वास्तव में क्या रहता है",
-     "p": "ताइवान के शोधकर्ताओं ने ऊलोंग चाय और पुरानी ऊलोंग चाय बनाने में उपयोग हुई ज़िशा और झूनी चायदानी की सतह से जल-प्रतिरोधी परत निकाली और गैस क्रोमैटोग्राफी-मास स्पेक्ट्रोमेट्री से उसका विश्लेषण किया। परत में मुख्यतः वसा अम्ल और सीधी शृंखला वाले हाइड्रोकार्बन मिले, विशेष रूप से पाल्मिटिक अम्ल और स्टीयरिक अम्ल प्रचुर थे। शोधकर्ताओं ने ताज़ी पत्तियों, तैयार चाय, बनी हुई चाय और उसकी भाप के वसा अम्ल संघटन की भी तुलना की और माना कि परत का बड़ा हिस्सा चाय से आए वसा में घुलनशील पदार्थों से बना था। अर्थात लंबे समय तक उपयोग हुई चायदानी की सतह पर चाय का निशान पदार्थ के रूप में रह सकता है, यह प्रयोग से पुष्ट होता है।"
-    },
-    {
-     "h": "चमक क्यों बनती है",
-     "p": "ज़िशा मिट्टी से पके शरीर में अलग-अलग आकार के सूक्ष्म छिद्र बिखरे होते हैं। चाय के वसा में घुलनशील पदार्थ सतह और छिद्रों के पास धीरे-धीरे जमा होते हैं, और हाथ या कपड़े से बार-बार पोंछने का घर्षण सतह को अधिक समतल करता है, तो प्रकाश कम बिखरता है और हल्की चमक दिख सकती है। लेकिन छिद्रों का आकार और मात्रा मिट्टी और पकाने के तापमान के अनुसार बदलती है, इसलिए हर ज़िशा चायदानी एक ही गति से नहीं बदलती। तेल लगाकर जबरन बनाई गई चमक उपयोग के निशान जैसी नहीं होती; यदि चिपचिपापन या गंध रह जाए तो उसे यांगहू नहीं, संदूषण मानना चाहिए।"
-    },
-    {
-     "h": "क्या एक चायदानी, एक चाय का नियम ज़रूरी है",
-     "p": "एक चायदानी में केवल एक प्रकार की चाय बनाने का प्रचलन सुगंधों के मिश्रण को कम करने के लिए है। केवल इस शोध से कि वसा में घुलनशील पदार्थ सतह पर रहते हैं, यह नहीं जाना जा सकता कि पिछली चाय की सुगंध अगली चाय में कितनी जाएगी। तेज़ सुगंध वाली और नाज़ुक चाय बारी-बारी से बनाने पर अंतर महसूस हो सकता है, लेकिन यह कहने के लिए पर्याप्त आधार नहीं है कि समान श्रेणी की चाय उसी चायदानी में बनाना वैज्ञानिक रूप से वर्जित है। चायदानी की संख्या और पी जाने वाली चाय की विविधता के अनुसार, केवल बहुत अलग सुगंध वाली चायों को अलग रखना भी व्यावहारिक विकल्प है।"
-    },
-    {
-     "h": "विज्ञान और रोमांस के बीच",
-     "p": "वर्तमान प्रमाण जो कहते हैं वह स्पष्ट है: लंबे समय तक उपयोग हुई ज़िशा चायदानी की सतह पर चाय से आए पदार्थ जमा हो सकते हैं, और यह परिवर्तन चमक के एक हिस्से को समझाता है। लेकिन यह निष्कर्ष अभी नहीं निकला है कि वह परत चाय का स्वाद निश्चित रूप से बेहतर करती है या किसी विशेष सुगंध को लंबे समय तक बनाए रखती है। इसलिए यांगहू को ऐसी संस्कृति समझना अधिक सही है जिसमें विज्ञान से समझाया जा सकने वाला निशान और साथ बिताए समय को महत्व देने वाला रोमांस दोनों जुड़े हैं। जबरन रंग लाने की कोशिश से बेहतर है बार-बार चाय बनाना, साफ़ धोना और अच्छी तरह सुखाना; यही सबसे लंबे समय तक चलने वाली साधना है।"
-    }
-   ],
-   "ind": [
-    {
-     "h": "Apa arti yanghu",
-     "p": "Yanghu (養壺) menggambarkan perubahan warna dan kilau secara bertahap saat teko zisha tanpa glasir digunakan dan dilap dalam jangka waktu lama. Ketika rasa kering dan kasar pada teko baru melunak menjadi kilau yang tenang, orang sering mengatakan patina telah terbentuk. Cerita juga mengklaim bahwa air panas biasa yang dituangkan ke dalam teko yang terawat baik dapat membawa aroma teh. Yanghu tidak berarti membiarkan daun bekas atau lapisan kotoran tebal di dalam teko. Setelah digunakan, daun harus dibuang, teko dibilas, dan tutup dibiarkan terbuka agar dapat kering."
-    },
-    {
-     "h": "Apa yang sebenarnya tertinggal di permukaan",
-     "p": "Para peneliti di Taiwan mengekstrak lapisan tipis tahan air dari teko zisha dan zhuni yang digunakan untuk teh oolong dan teh oolong tua, lalu menganalisisnya dengan kromatografi gas-spektrometri massa. Lapisan itu terutama terdiri atas asam lemak dan hidrokarbon linear, terutama kaya akan asam palmitat dan asam stearat. Dengan juga membandingkan asam lemak dalam daun segar, teh jadi, seduhan, dan uapnya, para peneliti menyimpulkan bahwa sebagian besar lapisan itu berasal dari zat lipofilik dalam teh. Dengan kata lain, jejak material teh benar-benar dapat tertinggal pada teko yang sering digunakan."
-    },
-    {
-     "h": "Mengapa kilau berkembang",
-     "p": "Badan zisha yang dibakar mengandung pori-pori halus dengan berbagai ukuran. Saat zat lipofilik dari teh terakumulasi di permukaan dan di dekatnya, pengelapan berulang dengan tangan atau kain dapat membuat permukaan itu lebih rata, sehingga cahaya lebih sedikit menyebar dan tampak sebagai kilau lembut. Namun, struktur pori bervariasi menurut tanah liat dan suhu pembakaran, sehingga tidak semua teko zisha berubah dengan kecepatan yang sama. Kilau yang dipaksakan dengan minyak tidak sama dengan jejak penggunaan; rasa lengket atau bau tidak sedap harus dianggap sebagai kontaminasi, bukan perawatan."
-    },
-    {
-     "h": "Haruskah satu teko hanya untuk satu teh?",
-     "p": "Kebiasaan satu teko untuk satu teh dimaksudkan untuk mengurangi pencampuran aroma. Bukti bahwa zat lipofilik tertinggal di permukaan dengan sendirinya tidak menunjukkan seberapa banyak aroma dari teh sebelumnya berpindah ke teh berikutnya. Bergantian menggunakan teh beraroma kuat dengan teh yang lembut dapat membuat perbedaan terasa, tetapi tidak ada cukup bukti untuk mengatakan bahwa menggunakan teh serupa dalam teko yang sama dilarang secara ilmiah. Memisahkan hanya teh dengan aroma yang sangat berbeda juga merupakan pilihan praktis, tergantung pada berapa banyak teko dan teh yang Anda gunakan."
-    },
-    {
-     "h": "Antara sains dan romansa",
-     "p": "Bukti saat ini jelas dalam satu hal: zat dari teh dapat terakumulasi di permukaan teko zisha yang lama digunakan, dan perubahan itu menjelaskan sebagian kilau. Bukti itu belum menunjukkan bahwa lapisan tersebut pasti memperbaiki rasa atau mempertahankan aroma tertentu untuk waktu lama. Karena itu, yanghu paling baik dipahami sebagai budaya tempat jejak yang dapat diamati secara ilmiah tumpang tindih dengan romansa waktu yang dihabiskan bersama. Sering menyeduh, membilas hingga bersih, dan mengeringkan secara menyeluruh akan merawat teko lebih tahan lama daripada mencoba memaksakan warnanya."
-    }
-   ],
-   "it": [
-    {
-     "h": "Che cosa significa yanghu",
-     "p": "Yanghu (養壺) descrive il graduale cambiamento di colore e lucentezza quando una teiera in zisha non smaltata viene usata e strofinata per un lungo periodo. Quando la sensazione secca e ruvida di una teiera nuova si ammorbidisce in un lustro discreto, si dice spesso che si è formata una patina. Si racconta anche che l'acqua calda semplice versata in una teiera ben stagionata possa portare un aroma di tè. Yanghu non significa lasciare foglie usate o uno spesso strato di sporcizia nella teiera. Dopo l'uso, le foglie vanno rimosse, la teiera risciacquata e il coperchio lasciato aperto perché si asciughi."
-    },
-    {
-     "h": "Che cosa resta davvero sulla superficie",
-     "p": "Ricercatori a Taiwan hanno estratto il film resistente all'acqua da teiere in zisha e zhuni usate per tè oolong e tè oolong invecchiato e lo hanno analizzato mediante gascromatografia-spettrometria di massa. Il film era costituito principalmente da acidi grassi e idrocarburi lineari, particolarmente ricco di acido palmitico e acido stearico. Confrontando anche gli acidi grassi nelle foglie fresche, nel tè lavorato, nell'infusione e nel suo vapore, i ricercatori hanno concluso che gran parte del film proveniva da sostanze lipofile del tè. In altre parole, una traccia materiale del tè può davvero restare su una teiera ben usata."
-    },
-    {
-     "h": "Perché si sviluppa la lucentezza",
-     "p": "Un corpo in zisha cotto contiene pori fini di dimensioni diverse. Man mano che le sostanze lipofile del tè si accumulano sulla superficie e vicino a essa, strofinare ripetutamente con la mano o un panno può rendere quella superficie più uniforme, così la luce si diffonde meno e appare come una lucentezza morbida. La struttura dei pori varia però con l'argilla e la temperatura di cottura, quindi non ogni teiera in zisha cambia allo stesso ritmo. Una lucentezza forzata con olio non è la stessa cosa di una traccia d'uso; appiccicosità o cattivo odore vanno trattati come contaminazione, non come stagionatura."
-    },
-    {
-     "h": "Una teiera deve servire per un solo tè?",
-     "p": "L'usanza di una teiera per un tè mira a ridurre la mescolanza degli aromi. La prova che sostanze lipofile restano sulla superficie non mostra da sola quanto aroma di un tè precedente si trasferisca al successivo. Alternare un tè fortemente profumato con uno delicato può rendere percepibile una differenza, ma non ci sono prove sufficienti per dire che usare tè simili nella stessa teiera sia scientificamente vietato. Separare solo i tè con aromi molto diversi è anche una scelta pratica, a seconda di quante teiere e tè usi."
-    },
-    {
-     "h": "Tra scienza e romanticismo",
-     "p": "Le prove attuali sono chiare su un punto: sostanze del tè possono accumularsi sulla superficie di una teiera in zisha usata a lungo, e quel cambiamento spiega parte della lucentezza. Non hanno ancora mostrato che il film migliori necessariamente il sapore o conservi un particolare aroma a lungo. Lo yanghu si comprende quindi meglio come una cultura in cui una traccia scientificamente osservabile si sovrappone al romanticismo del tempo trascorso insieme. Infondere spesso, risciacquare pulitamente e asciugare a fondo stagionerà una teiera in modo più duraturo che cercare di forzarne il colore."
-    }
-   ],
-   "ja": [
-    {
-     "h": "養壺とは何か",
-     "p": "養壺（ようこ）は、釉薬をかけていない紫砂壺を長く使い、拭き続けることで、表面の色と光沢が少しずつ変わっていく過程を指します。新しい壺の乾いたざらつきが和らぎ、穏やかなつやが出てくると、包漿（ほうしょう）が生まれたと言われます。よく育った壺に白湯だけを注いでも茶の香りがするという話も伝わっています。ただし養壺は、茶殻や厚い汚れを残しておくことではありません。使った後は茶葉を捨て、すすいで、蓋を開けて乾かすという基本の手入れが伴います。"
-    },
-    {
-     "h": "表面に実際に残るもの",
-     "p": "台湾の研究者は、烏龍茶と熟成烏龍茶を淹れた紫砂壺と朱泥壺の表面にある撥水性の皮膜を抽出し、ガスクロマトグラフィー質量分析で調べました。皮膜からは主に脂肪酸と直鎖状炭化水素が確認され、とりわけパルミチン酸とステアリン酸が豊富でした。研究者は茶葉、乾燥した茶、淹れた茶とその蒸気の脂肪酸組成も比較し、皮膜の相当部分が茶由来の脂溶性物質であると考えました。つまり、長く使った壺の表面に茶の痕跡が物質として残ることは、実験で確認されています。"
-    },
-    {
-     "h": "光沢はなぜ生まれるのか",
-     "p": "紫砂の土で焼いた本体には、大きさの異なる微細な気孔が散らばっています。茶の脂溶性物質が表面や気孔の近くに少しずつ積もり、手や布で繰り返し拭く摩擦が表面を均一にすると、光が散乱しにくくなり、穏やかな光沢として見えることがあります。ただし気孔の形や量は土と焼成温度によって異なるため、すべての紫砂壺が同じ速さで変化するわけではありません。油を塗って無理に出した光沢は使用の痕跡とは異なり、べたつきやにおいが残れば、養壺ではなく汚染と見るべきです。"
-    },
-    {
-     "h": "一壺一茶は必ず守るべきか",
-     "p": "一つの壺には一種類の茶だけを使うという一壺一茶は、香りが混ざることを減らそうとする習慣です。表面に脂溶性物質が残るという研究だけでは、前の茶の香りが次の茶にどれほど移るかは分かりません。香りの強い茶と繊細な茶を交互に淹れれば違いを感じることはあっても、近い系統の茶を同じ壺で淹れることまで科学的に禁じられていると言う根拠は不十分です。壺の数や飲む茶の幅に合わせて、香りの差が大きい茶だけを分ける方法も現実的な選択です。"
-    },
-    {
-     "h": "科学とロマンのあいだで",
-     "p": "現在の根拠が示すことは明確です。長く使った紫砂壺の表面には茶由来の物質が積もり得て、その変化が光沢の一部を説明します。しかし、その皮膜が茶の味を必ず良くしたり、特定の香りを長く保ったりするという結論はまだ出ていません。ですから養壺は、科学で説明できる痕跡と、共に過ごした時間に意味を見いだすロマンが重なった文化と見るのが正確です。無理に色を出そうとするより、よく淹れ、きれいにすすぎ、十分に乾かすことが、最も長く続く育て方です。"
-    }
-   ],
-   "km": [
-    {
-     "h": "Yanghu មានន័យដូចម្តេច",
-     "p": "Yanghu (養壺) ពិពណ៌នាអំពីការផ្លាស់ប្តូរបន្តិចម្តងៗនៃពណ៌ និងភាពរលោង នៅពេលប៉ាន់តែ zisha ដែលគ្មានស្រទាប់រលោងត្រូវបានប្រើប្រាស់ និងជូតក្នុងរយៈពេលយូរ។ នៅពេលអារម្មណ៍ស្ងួត និងគ្រើមនៃប៉ាន់ថ្មីទន់ចុះទៅជាភាពរលោងស្ងប់ មនុស្សតែងតែនិយាយថា patina បានកើតឡើង។ រឿងរ៉ាវក៏អះអាងដែរថា ទឹកក្តៅធម្មតាដែលចាក់ចូលក្នុងប៉ាន់ដែលបានបណ្តុះយ៉ាងល្អ អាចមានក្លិនតែ។ Yanghu មិនមានន័យថាទុកស្លឹកតែដែលប្រើរួច ឬស្រទាប់កខ្វក់ក្រាស់នៅក្នុងប៉ាន់នោះទេ។ បន្ទាប់ពីប្រើ ស្លឹកគួរត្រូវយកចេញ ប៉ាន់គួរលាងសម្អាត ហើយគម្របគួរទុកបើក ដើម្បីឱ្យវាស្ងួត។"
-    },
-    {
-     "h": "អ្វីដែលនៅសល់ពិតប្រាកដលើផ្ទៃ",
-     "p": "អ្នកស្រាវជ្រាវនៅតៃវ៉ាន់បានចម្រាញ់ស្រទាប់ស្តើងដែលធន់នឹងទឹកពីប៉ាន់ zisha និង zhuni ដែលប្រើសម្រាប់តែ oolong និងតែ oolong ចាស់ ហើយបានវិភាគវាដោយ gas chromatography-mass spectrometry។ ស្រទាប់ស្តើងនោះមានអាស៊ីតខ្លាញ់ និងអ៊ីដ្រូកាបូនត្រង់ជាចម្បង ជាពិសេសសម្បូរទៅដោយអាស៊ីត palmitic និងអាស៊ីត stearic។ ដោយប្រៀបធៀបអាស៊ីតខ្លាញ់នៅក្នុងស្លឹកស្រស់ តែដែលផលិតរួច ទឹកតែដែលឆុង និងចំហាយរបស់វាផងដែរ អ្នកស្រាវជ្រាវបានសន្និដ្ឋានថា ស្រទាប់ស្តើងភាគច្រើនមកពីសារធាតុ lipophilic នៅក្នុងតែ។ និយាយម្យ៉ាងទៀត ស្នាមសម្ភារៈនៃតែពិតជាអាចនៅសល់លើប៉ាន់ដែលប្រើបានល្អ។"
-    },
-    {
-     "h": "ហេតុអ្វីបានជាភាពរលោងកើតឡើង",
-     "p": "តួ zisha ដែលដុតរួចមានរន្ធតូចៗទំហំខុសៗគ្នា។ នៅពេលសារធាតុ lipophilic ពីតែកកកុញលើផ្ទៃ និងនៅជិតផ្ទៃ ការជូតម្តងហើយម្តងទៀតដោយដៃ ឬក្រណាត់អាចធ្វើឱ្យផ្ទៃនោះរាបស្មើជាងមុន ដូច្នេះពន្លឺខ្ចាត់ខ្ចាយតិចជាង ហើយមើលទៅជាភាពរលោងទន់។ ទោះយ៉ាងណា រចនាសម្ព័ន្ធរន្ធប្រែប្រួលតាមដីឥដ្ឋ និងសីតុណ្ហភាពដុត ដូច្នេះមិនមែនប៉ាន់ zisha ទាំងអស់ផ្លាស់ប្តូរក្នុងអត្រាដូចគ្នាទេ។ ភាពរលោងដែលបង្ខំដោយប្រេងមិនដូចគ្នានឹងស្នាមនៃការប្រើប្រាស់ទេ។ ភាពស្អិត ឬក្លិនមិនល្អគួរត្រូវចាត់ទុកជាការបំពុល មិនមែនជាការបណ្តុះទេ។"
-    },
-    {
-     "h": "តើប៉ាន់មួយត្រូវបម្រើតែតែមួយមុខទេឬ?",
-     "p": "ទម្លាប់ប៉ាន់មួយសម្រាប់តែមួយមានគោលបំណងកាត់បន្ថយការលាយបញ្ចូលគ្នានៃក្លិន។ ភស្តុតាងដែលថាសារធាតុ lipophilic នៅសល់លើផ្ទៃ មិនបង្ហាញដោយខ្លួនឯងថា ក្លិនពីតែមុនផ្ទេរទៅតែបន្ទាប់ប៉ុន្មាននោះទេ។ ការឆ្លាស់គ្នារវាងតែដែលមានក្លិនខ្លាំង និងតែដែលឆ្ងាញ់ល្អិតល្អន់ អាចធ្វើឱ្យភាពខុសគ្នាគួរឱ្យកត់សម្គាល់ ប៉ុន្តែគ្មានភស្តុតាងគ្រប់គ្រាន់ដើម្បីនិយាយថា ការប្រើតែស្រដៀងគ្នាក្នុងប៉ាន់តែមួយត្រូវបានហាមឃាត់តាមវិទ្យាសាស្ត្រទេ។ ការបំបែកតែតែដែលមានក្លិនខុសគ្នាខ្លាំងក៏ជាជម្រើសជាក់ស្តែងផងដែរ អាស្រ័យលើចំនួនប៉ាន់ និងតែដែលអ្នកប្រើ។"
-    },
-    {
-     "h": "រវាងវិទ្យាសាស្ត្រ និងភាពរ៉ូមែនទិក",
-     "p": "ភស្តុតាងបច្ចុប្បន្នច្បាស់លាស់លើចំណុចមួយ៖ សារធាតុពីតែអាចកកកុញលើផ្ទៃប៉ាន់ zisha ដែលប្រើយូរ ហើយការផ្លាស់ប្តូរនោះពន្យល់ផ្នែកមួយនៃភាពរលោង។ វានៅមិនទាន់បង្ហាញថា ស្រទាប់ស្តើងនោះចាំបាច់ធ្វើឱ្យរសជាតិប្រសើរឡើង ឬរក្សាក្លិនជាក់លាក់ណាមួយក្នុងរយៈពេលយូរនោះទេ។ ដូច្នេះ Yanghu ត្រូវបានយល់ល្អបំផុតថាជាវប្បធម៌មួយដែលស្នាមដែលអាចសង្កេតតាមវិទ្យាសាស្ត្រត្រួតលើភាពរ៉ូមែនទិកនៃពេលវេលាដែលបានចំណាយជាមួយគ្នា។ ការឆុងញឹកញាប់ ការលាងសម្អាត និងការសម្ងួតឱ្យបានហ្មត់ចត់នឹងបណ្តុះប៉ាន់បានយូរអង្វែងជាងការព្យាយាមបង្ខំពណ៌របស់វា។"
-    }
-   ],
-   "ko": [
-    {
-     "h": "양호란 무엇인가",
-     "p": "양호(養壺)는 유약을 바르지 않은 자사호를 오래 사용하고 닦으며 표면의 색과 광택이 조금씩 변하는 과정을 가리킵니다. 새 호의 건조하고 거친 느낌이 줄고 은은한 윤기가 생기면 흔히 포장(包漿)이 생겼다고 말합니다. 잘 길들인 호에 맹물만 부어도 차향이 난다는 이야기도 전해집니다. 다만 양호는 찻잎 찌꺼기나 두꺼운 때를 남겨 두는 일이 아닙니다. 사용한 뒤에는 잎을 비우고 헹궈 뚜껑을 열어 말리는 기본 관리가 함께 가야 합니다."
-    },
-    {
-     "h": "표면에 실제로 남는 것",
-     "p": "대만 연구진은 우롱차와 숙성 우롱차를 우려낸 자사호와 주니호 표면의 방수성 피막을 추출해 기체 크로마토그래피-질량분석으로 살펴봤습니다. 피막에서는 지방산과 직쇄형 탄화수소가 주로 확인됐고, 특히 팔미트산과 스테아르산이 풍부했습니다. 연구진은 찻잎, 건조한 차, 우린 차와 그 증기의 지방산 조성도 비교해, 피막의 상당 부분이 차에서 온 지용성 물질이라고 보았습니다. 즉 오래 쓴 호의 표면에 차의 흔적이 물질로 남는다는 점은 실험으로 확인됩니다."
-    },
-    {
-     "h": "광택은 왜 생기는가",
-     "p": "자사 흙으로 구운 몸체에는 크기가 다른 미세한 기공이 흩어져 있습니다. 차의 지용성 물질이 표면과 기공 가까이에 조금씩 쌓이고, 손과 천으로 반복해 닦는 마찰이 표면을 고르게 하면 빛이 덜 흩어져 은은한 광택으로 보일 수 있습니다. 다만 기공의 모양과 양은 흙과 소성 온도에 따라 달라지므로 모든 자사호가 같은 속도로 변하지는 않습니다. 기름을 발라 억지로 번들거리게 만든 광택은 사용 흔적과 다르며, 끈적임이나 냄새가 남으면 양호가 아니라 오염으로 보아야 합니다."
-    },
-    {
-     "h": "일호일차는 꼭 지켜야 하는가",
-     "p": "한 호에는 한 종류의 차만 쓰라는 일호일차는 향이 섞이는 일을 줄이려는 관습입니다. 표면에 지용성 물질이 남는다는 연구만으로 이전 차의 향이 다음 차에 얼마나 옮겨 가는지는 알 수 없습니다. 향이 강한 차와 섬세한 차를 번갈아 쓰면 차이가 느껴질 수 있지만, 비슷한 계열의 차를 같은 호에 쓰는 일까지 과학적으로 금지된다고 말할 근거는 부족합니다. 호의 수와 마시는 차의 폭에 맞춰, 향 차이가 큰 차만 나누는 방식도 현실적인 선택입니다."
-    },
-    {
-     "h": "과학과 낭만 사이에서",
-     "p": "현재 근거가 말해 주는 것은 분명합니다. 오래 사용한 자사호 표면에는 차에서 온 물질이 쌓일 수 있고, 그 변화가 광택의 일부를 설명합니다. 그러나 그 피막이 차맛을 반드시 좋게 만들거나 특정 향을 오래 보존한다는 결론은 아직 나오지 않았습니다. 그래서 양호는 과학으로 설명되는 흔적과, 함께한 시간에 의미를 두는 낭만이 겹친 문화라고 보는 편이 정확합니다. 억지로 색을 내기보다 자주 우리고, 깨끗이 헹구고, 충분히 말리는 일이 가장 오래가는 길들이기입니다."
-    }
-   ],
-   "mn": [
-    {
-     "h": "Yanghu гэж юу вэ",
-     "p": "Yanghu (養壺) гэдэг нь паалангүй зиша цайны савыг удаан хэрэглэж, арчих явцад өнгө, гялбаа нь аажмаар өөрчлөгдөхийг хэлнэ. Шинэ савны хуурай, барзгар мэдрэмж зөөлөрч, намуун гялбаа үүсэхэд ихэвчлэн патина үүссэн гэж ярьдаг. Сайн дассан саванд энгийн халуун ус хийхэд ч цайны үнэр гарч болно гэсэн яриа ч бий. Yanghu гэдэг нь хэрэглэсэн навч эсвэл зузаан бохирдлыг саванд үлдээх явдал биш. Хэрэглэсний дараа навчийг гаргаж, савыг зайлж, хатахын тулд тагийг нь нээлттэй орхих хэрэгтэй."
-    },
-    {
-     "h": "Гадаргуу дээр үнэхээр юу үлддэг вэ",
-     "p": "Тайванийн судлаачид оолонг цай болон хөгширсөн оолонг цайнд хэрэглэсэн зиша, жуни савнуудаас усанд тэсвэртэй хальсыг ялган авч, хийн хроматографи-масс спектрометрээр шинжилсэн. Хальс нь голчлон тосны хүчлүүд болон шугаман нүүрсустөрөгчдөөс бүрдэж, ялангуяа пальмитины хүчил, стеарины хүчлээр баялаг байв. Шинэ навч, боловсруулсан цай, ханд болон түүний уур дахь тосны хүчлүүдийг мөн харьцуулж, хальсны ихэнх хэсэг нь цай дахь липофил бодисуудаас гаралтай гэж судлаачид дүгнэсэн. Өөрөөр хэлбэл, сайн хэрэглэсэн саван дээр цайны материаллаг ул мөр үнэхээр үлдэж болно."
-    },
-    {
-     "h": "Гялбаа яагаад үүсдэг вэ",
-     "p": "Шатаасан зиша биед өөр өөр хэмжээтэй нарийн сүвэрхэг нүхнүүд байдаг. Цайнаас гаралтай липофил бодисууд гадаргуу болон түүний ойролцоо хуримтлагдах тусам гар эсвэл даавуугаар давтан арчих нь тэр гадаргууг жигд болгож, гэрэл бага сарнин зөөлөн гялбаа мэт харагдаж болно. Гэвч сүвэрхэг бүтэц нь шавар болон шатаах температураас хамаарч өөрчлөгддөг тул зиша сав бүр ижил хурдаар өөрчлөгддөггүй. Тос түрхэж хүчээр гаргасан гялбаа нь хэрэглээний ул мөртэй ижил биш; наалдамхай байдал эсвэл эвгүй үнэр байвал дасгалт бус бохирдол гэж үзэх хэрэгтэй."
-    },
-    {
-     "h": "Нэг савыг зөвхөн нэг цайнд зориулах ёстой юу?",
-     "p": "Нэг саванд нэг цай гэсэн заншил нь үнэр холилдохыг багасгах зорилготой. Липофил бодисууд гадаргуу дээр үлддэг гэсэн нотолгоо нь дангаараа өмнөх цайны үнэр дараагийнх руу хэр зэрэг шилждэгийг харуулдаггүй. Хүчтэй үнэртэй цайг нарийн цайтай ээлжлэн хэрэглэхэд ялгаа мэдрэгдэж болох ч, ижил төстэй цайг нэг саванд хэрэглэхийг шинжлэх ухаанаар хориглосон гэж хэлэх хангалттай нотолгоо байхгүй. Зөвхөн үнэр нь маш өөр цайнуудыг салгах нь таны сав, цайны тооноос хамаарсан практик сонголт ч байж болно."
-    },
-    {
-     "h": "Шинжлэх ухаан ба романтизмын хооронд",
-     "p": "Одоогийн нотолгоо нэг зүйл дээр тодорхой байна: цайнаас гаралтай бодисууд удаан хэрэглэсэн зиша савны гадаргуу дээр хуримтлагдаж болох бөгөөд тэр өөрчлөлт нь гялбааны нэг хэсгийг тайлбарладаг. Гэвч хальс нь амтыг заавал сайжруулдаг эсвэл тодорхой үнэрийг удаан хадгалдгийг хараахан харуулаагүй. Тиймээс Yanghu-г шинжлэх ухаанаар ажиглагдах ул мөр, хамт өнгөрүүлсэн цаг хугацааны романтизмтай давхцдаг соёл гэж ойлгох нь зүйтэй. Ойр ойрхон хандах, цэвэрхэн зайлах, сайтар хатаах нь өнгийг нь хүчээр гаргахаас илүү удаан дасгадаг."
-    }
-   ],
-   "ms": [
-    {
-     "h": "Maksud yanghu",
-     "p": "Yanghu (養壺) menerangkan perubahan warna dan kilauan secara beransur-ansur apabila teko zisha tanpa sayu digunakan dan dilap dalam tempoh yang lama. Apabila rasa kering dan kasar teko baharu menjadi lembut kepada kilauan yang tenang, orang sering mengatakan patina telah terbentuk. Cerita juga mendakwa bahawa air panas biasa yang dituang ke dalam teko yang dijaga dengan baik boleh membawa aroma teh. Yanghu tidak bermakna meninggalkan daun terpakai atau lapisan kotoran yang tebal di dalam teko. Selepas digunakan, daun hendaklah dikeluarkan, teko dibilas, dan penutup dibiarkan terbuka supaya ia boleh kering."
-    },
-    {
-     "h": "Apa yang sebenarnya kekal pada permukaan",
-     "p": "Penyelidik di Taiwan mengekstrak lapisan nipis kalis air daripada teko zisha dan zhuni yang digunakan untuk teh oolong dan teh oolong lama serta menganalisisnya dengan kromatografi gas-spektrometri jisim. Lapisan itu terdiri terutamanya daripada asid lemak dan hidrokarbon linear, terutamanya kaya dengan asid palmitik dan asid stearik. Dengan membandingkan juga asid lemak dalam daun segar, teh siap, bancuhan dan wapnya, penyelidik menyimpulkan bahawa sebahagian besar lapisan itu berasal daripada bahan lipofilik dalam teh. Dengan kata lain, kesan bahan teh benar-benar boleh kekal pada teko yang kerap digunakan."
-    },
-    {
-     "h": "Mengapa kilauan terbentuk",
-     "p": "Badan zisha yang dibakar mengandungi liang halus pelbagai saiz. Apabila bahan lipofilik daripada teh terkumpul pada dan berhampiran permukaan, pengelapan berulang dengan tangan atau kain boleh menjadikan permukaan itu lebih sekata, jadi cahaya kurang berselerak dan kelihatan sebagai kilauan lembut. Walau bagaimanapun, struktur liang berbeza mengikut tanah liat dan suhu pembakaran, jadi tidak semua teko zisha berubah pada kadar yang sama. Kilauan yang dipaksa dengan minyak tidak sama dengan kesan penggunaan; rasa melekit atau bau yang tidak menyenangkan hendaklah dianggap sebagai pencemaran, bukan penjagaan."
-    },
-    {
-     "h": "Perlukah satu teko hanya untuk satu teh?",
-     "p": "Adat satu teko untuk satu teh bertujuan mengurangkan percampuran aroma. Bukti bahawa bahan lipofilik kekal pada permukaan dengan sendirinya tidak menunjukkan berapa banyak aroma daripada teh sebelumnya berpindah kepada teh seterusnya. Bergilir-gilir antara teh yang beraroma kuat dengan teh yang halus boleh menjadikan perbezaan ketara, tetapi tiada bukti yang cukup untuk mengatakan bahawa menggunakan teh yang serupa dalam teko yang sama dilarang secara saintifik. Mengasingkan hanya teh yang aromanya sangat berbeza juga merupakan pilihan praktikal, bergantung pada bilangan teko dan teh yang anda gunakan."
-    },
-    {
-     "h": "Antara sains dan romantik",
-     "p": "Bukti semasa jelas dalam satu perkara: bahan daripada teh boleh terkumpul pada permukaan teko zisha yang lama digunakan, dan perubahan itu menerangkan sebahagian kilauan. Ia belum menunjukkan bahawa lapisan itu semestinya memperbaiki rasa atau mengekalkan aroma tertentu untuk tempoh yang lama. Oleh itu, yanghu paling baik difahami sebagai budaya tempat kesan yang boleh diperhatikan secara saintifik bertindih dengan romantik masa yang diluangkan bersama. Kerap membancuh, membilas dengan bersih dan mengeringkan dengan teliti akan menjaga teko dengan lebih berkekalan daripada cuba memaksa warnanya."
-    }
-   ],
-   "my": [
-    {
-     "h": "Yanghu ဆိုတာ ဘာလဲ",
-     "p": "Yanghu (養壺) ဆိုသည်မှာ အပေါ်ယံ အရောင်တင် မလိမ်းထားသော ဇီရှာ လက်ဖက်ရည်အိုးကို ကြာရှည်စွာ အသုံးပြု၍ သုတ်လာသည်နှင့်အမျှ အရောင်နှင့် တောက်ပမှု တဖြည်းဖြည်း ပြောင်းလဲလာခြင်းကို ဆိုလိုသည်။ အိုးအသစ်၏ ခြောက်သွေ့ ကြမ်းတမ်းသော အထိအတွေ့ ပျော့ပျောင်းလာပြီး တိတ်ဆိတ်သော တောက်ပမှု ပေါ်လာသောအခါ အလွှာ (patina) ဖြစ်ပေါ်လာပြီဟု မကြာခဏ ဆိုကြသည်။ ကောင်းစွာ မွေးမြူထားသော အိုးထဲသို့ ရေနွေးသက်သက် လောင်းထည့်လျှင်ပင် လက်ဖက်ရည် ရနံ့ ရနိုင်သည်ဟု ဇာတ်လမ်းများလည်း ရှိသည်။ Yanghu ဆိုသည်မှာ သုံးပြီးသား လက်ဖက်ရွက်များ သို့မဟုတ် အညစ်အကြေး အထူကြီးကို အိုးထဲတွင် ထားခဲ့ခြင်းကို မဆိုလိုပါ။ အသုံးပြုပြီးနောက် အရွက်များကို ဖယ်ရှားကာ အိုးကို ဆေးကြောပြီး ခြောက်သွေ့နိုင်ရန် အဖုံးကို ဖွင့်ထားသင့်သည်။"
-    },
-    {
-     "h": "မျက်နှာပြင်ပေါ်တွင် အမှန်တကယ် ကျန်ရစ်သည်မှာ",
-     "p": "ထိုင်ဝမ်မှ သုတေသီများသည် ဥလုံ လက်ဖက်ရည်နှင့် အိုဟောင်းသော ဥလုံ လက်ဖက်ရည်အတွက် အသုံးပြုခဲ့သော ဇီရှာအိုးနှင့် ကျူးနီအိုးများမှ ရေစိုခံသော အလွှာပါးကို ထုတ်ယူ၍ ဓာတ်ငွေ့ ခရိုမာတိုဂရပ်ဖီ-မက်စ် စပက်ထရိုမက်ထရီ (gas chromatography-mass spectrometry) ဖြင့် ခွဲခြမ်းစိတ်ဖြာခဲ့သည်။ ထိုအလွှာပါးတွင် အဓိကအားဖြင့် ဖက်တီးအက်ဆစ်များနှင့် မျဉ်းဖြောင့် ဟိုက်ဒရိုကာဗွန်များ ပါဝင်ပြီး အထူးသဖြင့် ပါလ်မီတစ်အက်ဆစ်နှင့် စတီယာရစ်အက်ဆစ် ကြွယ်ဝသည်။ လတ်ဆတ်သော အရွက်များ၊ ထုတ်လုပ်ပြီးသား လက်ဖက်ခြောက်၊ ဖျော်ထားသော လက်ဖက်ရည်နှင့် ၎င်း၏ အငွေ့တို့ရှိ ဖက်တီးအက်ဆစ် ဖွဲ့စည်းမှုများကိုပါ နှိုင်းယှဉ်ခြင်းဖြင့် သုတေသီများသည် အလွှာပါး အများစုမှာ လက်ဖက်ရည်မှ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများမှ လာသည်ဟု ကောက်ချက်ချခဲ့သည်။ တစ်နည်းဆိုရသော် ကောင်းစွာ အသုံးပြုထားသော အိုးပေါ်တွင် လက်ဖက်ရည်၏ ပစ္စည်းဆိုင်ရာ အကြွင်းအကျန် အမှန်တကယ် ကျန်ရစ်နိုင်သည်။"
-    },
-    {
-     "h": "တောက်ပမှုက ဘာကြောင့် ဖြစ်ပေါ်လာသလဲ",
-     "p": "မီးဖုတ်ထားသော ဇီရှာ ကိုယ်ထည်တွင် အရွယ်အစား အမျိုးမျိုးရှိသော သေးငယ်သော အပေါက်များ ပါရှိသည်။ လက်ဖက်ရည်မှ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများသည် မျက်နှာပြင်ပေါ်နှင့် အနီးအနားတွင် စုပုံလာသည်နှင့်အမျှ လက်ဖြင့်ဖြစ်စေ အဝတ်ဖြင့်ဖြစ်စေ ထပ်ခါထပ်ခါ သုတ်ခြင်းက ထိုမျက်နှာပြင်ကို ပိုမို ညီညာစေနိုင်သဖြင့် အလင်းပြန့်ကျဲမှု နည်းလာပြီး ပျော့ပျောင်းသော တောက်ပမှုအဖြစ် မြင်ရသည်။ သို့သော် အပေါက်ဖွဲ့စည်းပုံသည် မြေစေ့နှင့် မီးဖုတ်သည့် အပူချိန်အလိုက် ကွဲပြားသဖြင့် ဇီရှာအိုး အားလုံးသည် နှုန်းတူစွာ ပြောင်းလဲခြင်း မရှိပါ။ ဆီဖြင့် အတင်းအကျပ် ဖန်တီးထားသော တောက်ပမှုသည် အသုံးပြုမှု အကြွင်းအကျန်နှင့် မတူပါ။ စေးကပ်မှု သို့မဟုတ် အနံ့ဆိုး ရှိပါက မွေးမြူခြင်းအဖြစ် မဟုတ်ဘဲ ညစ်ညမ်းမှုအဖြစ် သတ်မှတ်သင့်သည်။"
-    },
-    {
-     "h": "အိုးတစ်လုံးသည် လက်ဖက်ရည် တစ်မျိုးတည်းအတွက်သာ ဖြစ်ရမည်လား",
-     "p": "အိုးတစ်လုံး လက်ဖက်ရည်တစ်မျိုး ဓလေ့သည် ရနံ့များ ရောနှောမှုကို လျှော့ချရန် ရည်ရွယ်သည်။ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများ မျက်နှာပြင်ပေါ်တွင် ကျန်ရစ်ကြောင်း သက်သေပြခြင်းတစ်ခုတည်းဖြင့် ယခင်လက်ဖက်ရည်မှ ရနံ့ မည်မျှ နောက်လက်ဖက်ရည်သို့ ကူးပြောင်းသွားသည်ကို မပြပါ။ ရနံ့ ပြင်းသော လက်ဖက်ရည်နှင့် နူးညံ့သော လက်ဖက်ရည်ကို အလှည့်ကျ အသုံးပြုခြင်းက ကွာခြားမှုကို သိသာစေနိုင်သော်လည်း ဆင်တူသော လက်ဖက်ရည်များကို အိုးတစ်လုံးတည်းတွင် အသုံးပြုခြင်းသည် သိပ္ပံနည်းကျ တားမြစ်ထားသည်ဟု ဆိုရန် သက်သေ မလုံလောက်ပါ။ ရနံ့ အလွန်ကွာခြားသော လက်ဖက်ရည်များကိုသာ ခွဲခြားထားခြင်းသည်လည်း သင် အသုံးပြုသော အိုးနှင့် လက်ဖက်ရည် အရေအတွက်အပေါ် မူတည်၍ လက်တွေ့ကျသော ရွေးချယ်မှု ဖြစ်သည်။"
-    },
-    {
-     "h": "သိပ္ပံနှင့် ရိုမန်းတစ်ဆန်မှုကြားတွင်",
-     "p": "လက်ရှိ သက်သေအထောက်အထားများက တစ်ချက်တွင် ရှင်းလင်းသည်။ ကြာရှည်စွာ အသုံးပြုထားသော ဇီရှာအိုး၏ မျက်နှာပြင်ပေါ်တွင် လက်ဖက်ရည်မှ ပစ္စည်းများ စုပုံနိုင်ပြီး ထိုပြောင်းလဲမှုက တောက်ပမှု၏ တစ်စိတ်တစ်ပိုင်းကို ရှင်းပြသည်။ ထိုအလွှာပါးက အရသာကို မလွဲမသွေ ကောင်းမွန်စေသည် သို့မဟုတ် ရနံ့တစ်ခုခုကို ကြာရှည်စွာ ထိန်းသိမ်းထားသည်ဟုမူ မပြနိုင်သေးပါ။ ထို့ကြောင့် Yanghu ကို သိပ္ပံနည်းကျ လေ့လာတွေ့ရှိနိုင်သော အကြွင်းအကျန်နှင့် အတူကုန်ဆုံးခဲ့သော အချိန်၏ ရိုမန်းတစ်ဆန်မှု ထပ်နေသော ယဉ်ကျေးမှုတစ်ခုအဖြစ် နားလည်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ မကြာခဏ ဖျော်ခြင်း၊ သန့်ရှင်းစွာ ဆေးကြောခြင်းနှင့် သေချာစွာ ခြောက်သွေ့စေခြင်းသည် အရောင်ကို အတင်းအကျပ် ဖန်တီးရန် ကြိုးစားခြင်းထက် အိုးကို ပိုမို ကြာရှည်စွာ မွေးမြူပေးလိမ့်မည်။"
-    }
-   ],
-   "nl": [
-    {
-     "h": "Wat yanghu betekent",
-     "p": "Yanghu (養壺) beschrijft de geleidelijke verandering van kleur en glans wanneer een ongeglazuurde zisha-theepot gedurende lange tijd wordt gebruikt en afgeveegd. Wanneer het droge, ruwe gevoel van een nieuwe pot verzacht tot een rustige glans, zegt men vaak dat er een patina is ontstaan. Verhalen beweren ook dat zuiver heet water in een goed ingewerkte pot een theearoma kan dragen. Yanghu betekent niet dat gebruikte bladeren of een dikke laag vuil in de pot worden achtergelaten. Na gebruik moeten de bladeren worden verwijderd, de pot worden omgespoeld en het deksel open worden gelaten om te drogen."
-    },
-    {
-     "h": "Wat er werkelijk op het oppervlak achterblijft",
-     "p": "Onderzoekers in Taiwan extraheerden de waterafstotende film van zisha- en zhuni-potten die waren gebruikt voor oolongthee en gerijpte oolongthee en analyseerden die met gaschromatografie-massaspectrometrie. De film bestond voornamelijk uit vetzuren en lineaire koolwaterstoffen en was bijzonder rijk aan palmitinezuur en stearinezuur. Door ook de vetzuren in verse bladeren, vervaardigde thee, het aftreksel en de damp daarvan te vergelijken, concludeerden de onderzoekers dat een groot deel van de film afkomstig was van lipofiele stoffen in de thee. Met andere woorden: een materieel spoor van thee kan werkelijk op een veelgebruikte pot achterblijven."
-    },
-    {
-     "h": "Waarom de glans ontstaat",
-     "p": "Een gebakken zisha-lichaam bevat fijne poriën van verschillende grootte. Wanneer lipofiele stoffen uit thee zich op en nabij het oppervlak ophopen, kan herhaaldelijk afvegen met hand of doek dat oppervlak gelijkmatiger maken, zodat licht minder wordt verstrooid en als een zachte glans verschijnt. De poriënstructuur varieert echter met klei en baktemperatuur, zodat niet elke zisha-pot even snel verandert. Een met olie geforceerde glans is niet hetzelfde als een gebruiksspoor; kleverigheid of een vreemde geur moet als verontreiniging worden beschouwd, niet als inwerken."
-    },
-    {
-     "h": "Moet één pot slechts één thee dienen?",
-     "p": "Het gebruik van één pot voor één thee is bedoeld om het mengen van aroma's te verminderen. Bewijs dat lipofiele stoffen op het oppervlak achterblijven, toont op zichzelf niet aan hoeveel aroma van een vorige thee naar de volgende overgaat. Afwisselen tussen een sterk geurende thee en een delicate thee kan een verschil merkbaar maken, maar er is niet genoeg bewijs om te zeggen dat het gebruik van vergelijkbare theeën in dezelfde pot wetenschappelijk verboden is. Alleen theeën met zeer verschillende aroma's scheiden is ook een praktische keuze, afhankelijk van hoeveel potten en theeën u gebruikt."
-    },
-    {
-     "h": "Tussen wetenschap en romantiek",
-     "p": "Het huidige bewijs is op één punt duidelijk: stoffen uit thee kunnen zich ophopen op het oppervlak van een lang gebruikte zisha-pot, en die verandering verklaart een deel van de glans. Het heeft nog niet aangetoond dat de film de smaak noodzakelijkerwijs verbetert of een bepaald aroma lange tijd bewaart. Yanghu kan daarom het best worden begrepen als een cultuur waarin een wetenschappelijk waarneembaar spoor overlapt met de romantiek van samen doorgebrachte tijd. Vaak zetten, schoon omspoelen en grondig drogen zullen een pot duurzamer inwerken dan proberen de kleur te forceren."
-    }
-   ],
-   "pl": [
-    {
-     "h": "Co oznacza yanghu",
-     "p": "Yanghu (養壺) opisuje stopniową zmianę koloru i połysku, gdy nieglazurowany czajnik zisha jest przez długi czas używany i przecierany. Gdy suche, szorstkie odczucie nowego czajnika łagodnieje w spokojny połysk, często mówi się, że powstała patyna. Opowieści głoszą także, że czysta gorąca woda wlana do dobrze wypracowanego czajnika może nieść aromat herbaty. Yanghu nie oznacza pozostawiania zużytych liści ani grubej warstwy brudu w czajniku. Po użyciu liście należy usunąć, czajnik wypłukać, a pokrywkę pozostawić otwartą, aby mógł wyschnąć."
-    },
-    {
-     "h": "Co naprawdę pozostaje na powierzchni",
-     "p": "Badacze na Tajwanie wyekstrahowali wodoodporną błonę z czajników zisha i zhuni używanych do herbaty oolong i dojrzewanej herbaty oolong oraz przeanalizowali ją metodą chromatografii gazowej sprzężonej ze spektrometrią mas. Błona składała się głównie z kwasów tłuszczowych i liniowych węglowodorów i była szczególnie bogata w kwas palmitynowy i kwas stearynowy. Porównując także kwasy tłuszczowe w świeżych liściach, wytworzonej herbacie, naparze i jego parze, badacze doszli do wniosku, że znaczna część błony pochodziła z lipofilowych substancji w herbacie. Innymi słowy, materialny ślad herbaty naprawdę może pozostać na często używanym czajniku."
-    },
-    {
-     "h": "Dlaczego pojawia się połysk",
-     "p": "Wypalony korpus zisha zawiera drobne pory różnej wielkości. Gdy lipofilowe substancje z herbaty gromadzą się na powierzchni i w jej pobliżu, wielokrotne przecieranie ręką lub ściereczką może wyrównać tę powierzchnię, dzięki czemu światło mniej się rozprasza i ukazuje się jako delikatny połysk. Struktura porów różni się jednak w zależności od gliny i temperatury wypału, więc nie każdy czajnik zisha zmienia się w tym samym tempie. Połysk wymuszony olejem nie jest tym samym co ślad użytkowania; lepkość lub obcy zapach należy traktować jako zanieczyszczenie, a nie wypracowanie."
-    },
-    {
-     "h": "Czy jeden czajnik musi służyć tylko jednej herbacie?",
-     "p": "Zwyczaj jednego czajnika do jednej herbaty ma ograniczać mieszanie aromatów. Dowód, że lipofilowe substancje pozostają na powierzchni, sam w sobie nie pokazuje, ile aromatu poprzedniej herbaty przechodzi do następnej. Naprzemienne używanie herbaty o silnym zapachu i delikatnej może sprawić, że różnica będzie zauważalna, ale nie ma wystarczających dowodów, by twierdzić, że używanie podobnych herbat w tym samym czajniku jest naukowo zakazane. Oddzielanie tylko herbat o bardzo odmiennych aromatach jest również praktycznym wyborem, zależnym od liczby używanych czajników i herbat."
-    },
-    {
-     "h": "Między nauką a romantyzmem",
-     "p": "Obecne dowody są jasne w jednym punkcie: substancje z herbaty mogą gromadzić się na powierzchni długo używanego czajnika zisha, a ta zmiana wyjaśnia część połysku. Nie wykazały jeszcze, że błona koniecznie poprawia smak lub długo zachowuje określony aromat. Yanghu najlepiej zatem rozumieć jako kulturę, w której naukowo obserwowalny ślad nakłada się na romantyzm wspólnie spędzonego czasu. Częste parzenie, czyste płukanie i dokładne suszenie wypracują czajnik trwalej niż próba wymuszenia jego koloru."
-    }
-   ],
-   "pt": [
-    {
-     "h": "O que significa yanghu",
-     "p": "Yanghu (養壺) descreve a mudança gradual de cor e brilho quando um bule de zisha sem esmalte é usado e limpo por um longo período. Quando a sensação seca e áspera de um bule novo suaviza até um lustro discreto, muitas vezes diz-se que se formou uma pátina. Também se conta que água quente pura vertida num bule bem curado pode carregar aroma de chá. Yanghu não significa deixar folhas usadas ou uma camada espessa de sujidade no bule. Depois de usar, as folhas devem ser retiradas, o bule enxaguado e a tampa deixada aberta para secar."
-    },
-    {
-     "h": "O que realmente permanece na superfície",
-     "p": "Pesquisadores em Taiwan extraíram o filme resistente à água de bules de zisha e zhuni usados para chá oolong e chá oolong envelhecido e analisaram-no por cromatografia gasosa-espectrometria de massa. O filme consistia principalmente em ácidos graxos e hidrocarbonetos lineares, particularmente rico em ácido palmítico e ácido esteárico. Ao comparar também os ácidos graxos das folhas frescas, do chá manufaturado, da infusão e do seu vapor, os pesquisadores concluíram que grande parte do filme vinha de substâncias lipofílicas do chá. Em outras palavras, uma marca material do chá pode realmente permanecer num bule bem usado."
-    },
-    {
-     "h": "Por que o brilho se desenvolve",
-     "p": "Um corpo de zisha cozido contém poros finos de diferentes tamanhos. À medida que substâncias lipofílicas do chá se acumulam na superfície e perto dela, limpar repetidamente com a mão ou um pano pode tornar essa superfície mais uniforme, de modo que a luz se dispersa menos e aparece como um brilho suave. No entanto, a estrutura dos poros varia com a argila e a temperatura de cozedura, por isso nem todos os bules de zisha mudam ao mesmo ritmo. Um brilho forçado com óleo não é o mesmo que uma marca de uso; pegajosidade ou mau odor devem ser tratados como contaminação, não como cura."
-    },
-    {
-     "h": "Um bule deve servir apenas para um chá?",
-     "p": "O costume de um bule para um chá destina-se a reduzir a mistura de aromas. A evidência de que substâncias lipofílicas permanecem na superfície não mostra por si só quanto aroma de um chá anterior se transfere para o seguinte. Alternar um chá fortemente aromático com um delicado pode tornar uma diferença perceptível, mas não há evidência suficiente para dizer que usar chás semelhantes no mesmo bule é cientificamente proibido. Separar apenas chás com aromas muito diferentes também é uma escolha prática, dependendo de quantos bules e chás você usa."
-    },
-    {
-     "h": "Entre a ciência e o romantismo",
-     "p": "A evidência atual é clara num ponto: substâncias do chá podem acumular-se na superfície de um bule de zisha usado por muito tempo, e essa mudança explica parte do brilho. Ainda não mostrou que o filme melhora necessariamente o sabor ou preserva um aroma particular por muito tempo. Yanghu é, portanto, melhor entendido como uma cultura onde uma marca cientificamente observável se sobrepõe ao romantismo do tempo passado juntos. Infundir muitas vezes, enxaguar limpamente e secar bem curará um bule de forma mais duradoura do que tentar forçar a sua cor."
-    }
-   ],
-   "ru": [
-    {
-     "h": "Что означает янху",
-     "p": "Янху (養壺) описывает постепенное изменение цвета и блеска, когда неглазурованный чайник из цзыша долго используют и протирают. Когда сухое и шероховатое ощущение нового чайника смягчается до тихого блеска, часто говорят, что образовалась патина. Также рассказывают, что обычная горячая вода, налитая в хорошо наработанный чайник, может нести аромат чая. Янху не означает оставлять в чайнике использованные листья или толстый слой грязи. После использования листья следует удалить, чайник ополоснуть и оставить крышку открытой, чтобы он высох."
-    },
-    {
-     "h": "Что действительно остаётся на поверхности",
-     "p": "Исследователи на Тайване извлекли водостойкую плёнку из чайников из цзыша и чжуни, использовавшихся для чая улун и выдержанного чая улун, и проанализировали её методом газовой хроматографии-масс-спектрометрии. Плёнка состояла главным образом из жирных кислот и линейных углеводородов и была особенно богата пальмитиновой кислотой и стеариновой кислотой. Сравнив также жирные кислоты в свежих листьях, готовом чае, настое и его паре, исследователи пришли к выводу, что большая часть плёнки происходит от липофильных веществ чая. Иными словами, материальный след чая действительно может оставаться на хорошо использованном чайнике."
-    },
-    {
-     "h": "Почему появляется блеск",
-     "p": "Обожжённое тело из цзыша содержит тонкие поры разного размера. По мере накопления липофильных веществ из чая на поверхности и вблизи неё многократное протирание рукой или тканью может сделать эту поверхность ровнее, так что свет рассеивается меньше и выглядит как мягкий блеск. Однако структура пор зависит от глины и температуры обжига, поэтому не каждый чайник из цзыша изменяется с одинаковой скоростью. Блеск, форсированный маслом, — не то же самое, что след использования; липкость или неприятный запах следует считать загрязнением, а не наработкой."
-    },
-    {
-     "h": "Должен ли один чайник служить только одному чаю?",
-     "p": "Обычай «один чайник — один чай» призван уменьшать смешивание ароматов. Доказательство того, что липофильные вещества остаются на поверхности, само по себе не показывает, сколько аромата предыдущего чая переходит к следующему. Чередование сильно ароматизированного чая с деликатным может сделать разницу заметной, но недостаточно доказательств, чтобы утверждать, что использование похожих чаёв в одном чайнике научно запрещено. Разделять только чаи с очень разными ароматами — тоже практичный выбор, в зависимости от того, сколько у вас чайников и чаёв."
-    },
-    {
-     "h": "Между наукой и романтикой",
-     "p": "Текущие данные ясны в одном: вещества из чая могут накапливаться на поверхности долго используемого чайника из цзыша, и это изменение объясняет часть блеска. Они пока не показали, что плёнка обязательно улучшает вкус или долго сохраняет определённый аромат. Поэтому янху лучше понимать как культуру, где научно наблюдаемый след перекрывается с романтикой совместно проведённого времени. Часто заваривать, чисто ополаскивать и тщательно сушить будет нарабатывать чайник долговечнее, чем пытаться форсировать его цвет."
-    }
-   ],
-   "si": [
-    {
-     "h": "යැංහූ යනු කුමක්ද",
-     "p": "යැංහූ (養壺) යනු ඔප නොදැමූ සිෂා තේ පෝච්චියක් දිගු කලක් භාවිත කර පිසදමන විට එහි මතුපිට වර්ණය සහ දිලිසීම ක්‍රමයෙන් වෙනස් වන ක්‍රියාවලියයි. අලුත් පෝච්චියේ වියළි, රළු ගතිය අඩු වී මෘදු දිලිසීමක් ඇති වූ විට බොහෝ විට පැටිනාවක් සෑදුණු බව කියනු ලැබේ. හොඳින් හුරු කළ පෝච්චියකට නිකම් උණු වතුර දැමූ විටත් තේ සුවඳ එන බවට කතාද තිබේ. එහෙත් යැංහූ යනු තේ කොළ ඉතිරි හෝ ඝන කුණු තට්ටුවක් තබා ගැනීම නොවේ. භාවිතයෙන් පසු කොළ ඉවත් කර, සෝදා, පියන ඇර වියළීමට තැබීම මූලික රැකබලා ගැනීමයි."
-    },
-    {
-     "h": "මතුපිට ඇත්තටම රැඳෙන්නේ කුමක්ද",
-     "p": "තායිවාන පර්යේෂකයින් ඌලොං තේ සහ පැරණි ඌලොං තේ සාදා ඇති සිෂා සහ ෂුනි තේ පෝච්චිවල මතුපිට ඇති ජලයට ඔරොත්තු දෙන පටලය වෙන් කර, වායු වර්ණලේඛ-ස්කන්ධ වර්ණාවලීක්ෂණයෙන් විශ්ලේෂණය කළහ. පටලයේ ප්‍රධාන වශයෙන් මේද අම්ල සහ සරල දාම හයිඩ්‍රොකාබන හමු වූ අතර, විශේෂයෙන් පාල්මිටික් අම්ලය සහ ස්ටියරික් අම්ලය බහුල විය. පර්යේෂකයින් තේ කොළ, වියළි තේ, සාදාගත් තේ සහ එහි වාෂ්පයේ මේද අම්ල සංයුතියද සංසන්දනය කර, පටලයෙන් සැලකිය යුතු කොටසක් තේවලින් ආ මේදයේ දියවන ද්‍රව්‍ය බව සැලකූහ. එනම්, දිගු කලක් භාවිත කළ පෝච්චියක මතුපිට තේ සලකුණ ද්‍රව්‍යයක් ලෙස රැඳෙන බව පරීක්ෂණයෙන් තහවුරු වේ."
-    },
-    {
-     "h": "දිලිසීම ඇති වන්නේ ඇයි",
-     "p": "සිෂා මැටියෙන් පුළුස්සන ලද ශරීරය තුළ විවිධ ප්‍රමාණවල සියුම් සිදුරු විසිරී තිබේ. තේවල මේදයේ දියවන ද්‍රව්‍ය මතුපිට සහ සිදුරු ආසන්නයේ ක්‍රමයෙන් එකතු වී, අතින් හෝ රෙද්දෙන් නැවත නැවත පිසදැමීමේ ඝර්ෂණයෙන් මතුපිට සමතලා වන විට, ආලෝකය අඩුවෙන් විසිරී මෘදු දිලිසීමක් ලෙස පෙනිය හැකිය. එහෙත් සිදුරුවල හැඩය සහ ප්‍රමාණය මැටිය සහ පුළුස්සන උෂ්ණත්වය අනුව වෙනස් වන නිසා සියලුම සිෂා පෝච්චි එකම වේගයෙන් වෙනස් නොවේ. තෙල් ගා බලහත්කාරයෙන් ඇති කරන දිලිසීම භාවිත සලකුණට සමාන නොවේ; ඇලෙන ගතියක් හෝ ගඳක් ඉතිරි වේ නම් එය යැංහූ නොව දූෂණය ලෙස සැලකිය යුතුය."
-    },
-    {
-     "h": "එක් පෝච්චියකට එක් තේ වර්ගයක්ම අවශ්‍යද",
-     "p": "එක් පෝච්චියක එක් තේ වර්ගයක් පමණක් සාදන සිරිත සුවඳ මිශ්‍ර වීම අඩු කිරීමටය. මේදයේ දියවන ද්‍රව්‍ය මතුපිට රැඳෙන බවට ඇති පර්යේෂණයෙන් පමණක්, පෙර තේ එකේ සුවඳ ඊළඟ තේ එකට කොපමණ යයිදැයි දැනගත නොහැකිය. තද සුවඳක් ඇති තේ සහ සියුම් තේ මාරුවෙන් මාරුවට සාදන විට වෙනසක් දැනිය හැකි වුවත්, සමාන වර්ගවල තේ එකම පෝච්චියේ සාදීම විද්‍යාත්මකව තහනම් යැයි කීමට ප්‍රමාණවත් පදනමක් නැත. පෝච්චි ගණන සහ බොන තේ වර්ග ප්‍රමාණය අනුව, සුවඳෙහි විශාල වෙනසක් ඇති තේ පමණක් වෙන් කිරීමද ප්‍රායෝගික තේරීමකි."
-    },
-    {
-     "h": "විද්‍යාව සහ ආදර හැඟීම අතර",
-     "p": "වත්මන් සාක්ෂි කියන දෙය පැහැදිලිය: දිගු කලක් භාවිත කළ සිෂා තේ පෝච්චියක මතුපිට තේවලින් ආ ද්‍රව්‍ය එකතු විය හැකි අතර, එම වෙනස දිලිසීමෙන් කොටසක් පැහැදිලි කරයි. එහෙත් එම පටලය තේ රසය අනිවාර්යයෙන්ම හොඳ කරන බවට හෝ යම් සුවඳක් දිගු කලක් රැකගන්නා බවට තවම නිගමනයක් නැත. එබැවින් යැංහූ යනු විද්‍යාවෙන් පැහැදිලි කළ හැකි සලකුණක් සහ එකට ගත කළ කාලයට වටිනාකමක් දෙන ආදර හැඟීමක් එක් වූ සංස්කෘතියක් ලෙස සැලකීම වඩා නිවැරදිය. බලහත්කාරයෙන් වර්ණය ඇති කිරීමට උත්සාහ කරනවාට වඩා නිතර තේ සෑදීම, පිරිසිදුව සේදීම සහ හොඳින් වියළීම දිගු කල් පවතින හුරු කිරීමයි."
-    }
-   ],
-   "sv": [
-    {
-     "h": "Vad yanghu betyder",
-     "p": "Yanghu (養壺) beskriver den gradvisa förändringen i färg och glans när en oglaserad zisha-tekanna används och torkas av under lång tid. När den torra, sträva känslan hos en ny kanna mjuknar till en stilla lyster säger man ofta att en patina har bildats. Berättelser hävdar också att rent hett vatten som hälls i en väl inarbetad kanna kan bära en tearom. Yanghu innebär inte att lämna använda blad eller ett tjockt lager smuts i kannan. Efter användning bör bladen tas bort, kannan sköljas och locket lämnas öppet så att den kan torka."
-    },
-    {
-     "h": "Vad som faktiskt finns kvar på ytan",
-     "p": "Forskare i Taiwan extraherade den vattenavvisande filmen från zisha- och zhuni-kannor som använts för oolongte och lagrat oolongte och analyserade den med gaskromatografi-masspektrometri. Filmen bestod huvudsakligen av fettsyror och linjära kolväten och var särskilt rik på palmitinsyra och stearinsyra. Genom att också jämföra fettsyrorna i färska blad, tillverkat te, infusionen och dess ånga drog forskarna slutsatsen att en stor del av filmen kom från lipofila ämnen i teet. Med andra ord kan ett materiellt spår av te verkligen finnas kvar på en välanvänd kanna."
-    },
-    {
-     "h": "Varför glansen utvecklas",
-     "p": "En bränd zisha-kropp innehåller fina porer av olika storlekar. När lipofila ämnen från te samlas på och nära ytan kan upprepad avtorkning med hand eller duk göra ytan jämnare, så att ljuset sprids mindre och framträder som en mjuk glans. Porstrukturen varierar dock med lera och bränningstemperatur, så alla zisha-kannor förändras inte i samma takt. En glans som tvingas fram med olja är inte samma sak som ett användningsspår; klibbighet eller en främmande lukt bör betraktas som förorening, inte inarbetning."
-    },
-    {
-     "h": "Måste en kanna bara tjäna ett te?",
-     "p": "Seden med en kanna för ett te är avsedd att minska blandningen av aromer. Bevis för att lipofila ämnen finns kvar på ytan visar i sig inte hur mycket arom från ett tidigare te som överförs till nästa. Att växla mellan ett starkt doftande te och ett delikat te kan göra en skillnad märkbar, men det finns inte tillräckliga bevis för att säga att användning av liknande teer i samma kanna är vetenskapligt förbjuden. Att bara skilja teer med mycket olika aromer är också ett praktiskt val, beroende på hur många kannor och teer du använder."
-    },
-    {
-     "h": "Mellan vetenskap och romantik",
-     "p": "De nuvarande bevisen är tydliga på en punkt: ämnen från te kan samlas på ytan av en länge använd zisha-kanna, och den förändringen förklarar en del av glansen. De har ännu inte visat att filmen nödvändigtvis förbättrar smaken eller bevarar en viss arom under lång tid. Yanghu förstås därför bäst som en kultur där ett vetenskapligt observerbart spår överlappar med romantiken i tid som tillbringats tillsammans. Att brygga ofta, skölja rent och torka noggrant kommer att arbeta in en kanna mer varaktigt än att försöka tvinga fram dess färg."
-    }
-   ],
-   "sw": [
-    {
-     "h": "Yanghu inamaanisha nini",
-     "p": "Yanghu (養壺) inaelezea mabadiliko ya polepole ya rangi na mng'ao birika la zisha lisilo na glaze linapotumika na kufutwa kwa muda mrefu. Hisia kavu na yenye ukwaru ya birika jipya inapopungua na kuwa mng'ao mtulivu, watu mara nyingi husema patina imeundika. Hadithi pia hudai kuwa maji moto ya kawaida yakimwagwa kwenye birika lililolelewa vizuri yanaweza kubeba harufu ya chai. Yanghu haimaanishi kuacha majani yaliyotumika au tabaka nene la uchafu ndani ya birika. Baada ya kutumia, majani yanapaswa kuondolewa, birika kusafishwa kwa maji, na mfuniko kuachwa wazi ili likauke."
-    },
-    {
-     "h": "Nini hubaki juu ya uso kweli",
-     "p": "Watafiti huko Taiwan walitoa filamu inayostahimili maji kutoka kwenye mabirika ya zisha na zhuni yaliyotumika kwa chai ya oolong na chai ya oolong iliyozeeka na kuichambua kwa kromatografia ya gesi-spektrometria ya misa. Filamu ilikuwa hasa asidi za mafuta na hidrokaboni za mstari, hasa tajiri kwa asidi ya palmitic na asidi ya stearic. Kwa kulinganisha pia asidi za mafuta katika majani mabichi, chai iliyotengenezwa, mchuzi na mvuke wake, watafiti walihitimisha kuwa sehemu kubwa ya filamu ilitokana na vitu vya lipophilic katika chai. Kwa maneno mengine, alama ya kimaada ya chai inaweza kweli kubaki kwenye birika lililotumika sana."
-    },
-    {
-     "h": "Kwa nini mng'ao hutokea",
-     "p": "Mwili wa zisha uliochomwa una vinyweleo vidogo vya ukubwa tofauti. Vitu vya lipophilic kutoka kwenye chai vinapokusanyika juu na karibu na uso, kufuta mara kwa mara kwa mkono au kitambaa kunaweza kufanya uso huo kuwa sawa zaidi, hivyo mwanga hutawanyika kidogo na huonekana kama mng'ao laini. Hata hivyo muundo wa vinyweleo hutofautiana kulingana na udongo na joto la uchomaji, hivyo si kila birika la zisha hubadilika kwa kasi sawa. Mng'ao unaolazimishwa kwa mafuta si sawa na alama ya matumizi; unata au harufu mbaya inapaswa kuchukuliwa kama uchafuzi, si uleaji."
-    },
-    {
-     "h": "Je, birika moja litumike kwa chai moja tu?",
-     "p": "Desturi ya birika moja kwa chai moja inalenga kupunguza kuchanganyika kwa harufu. Ushahidi kwamba vitu vya lipophilic hubaki juu ya uso hauonyeshi peke yake ni kiasi gani harufu kutoka chai iliyotangulia huhamia kwenye inayofuata. Kubadilisha chai yenye harufu kali na chai nyororo kunaweza kufanya tofauti ionekane, lakini hakuna ushahidi wa kutosha kusema kuwa kutumia chai zinazofanana kwenye birika lile lile kumekatazwa kisayansi. Kutenganisha tu chai zenye harufu tofauti sana pia ni chaguo la vitendo, kulingana na idadi ya mabirika na chai unazotumia."
-    },
-    {
-     "h": "Kati ya sayansi na mapenzi",
-     "p": "Ushahidi wa sasa uko wazi katika jambo moja: vitu kutoka kwenye chai vinaweza kukusanyika juu ya uso wa birika la zisha lililotumika kwa muda mrefu, na mabadiliko hayo huelezea sehemu ya mng'ao. Bado haujaonyesha kuwa filamu lazima huboresha ladha au huhifadhi harufu fulani kwa muda mrefu. Kwa hiyo Yanghu inaeleweka vyema kama utamaduni ambapo alama inayoonekana kisayansi huingiliana na mapenzi ya muda uliotumiwa pamoja. Kutengeneza chai mara nyingi, kusafisha vizuri na kukausha kabisa kutalea birika kwa kudumu zaidi kuliko kujaribu kulazimisha rangi yake."
-    }
-   ],
-   "th": [
-    {
-     "h": "หยั่งหูคืออะไร",
-     "p": "หยั่งหู (養壺) หมายถึงกระบวนการที่กาน้ำชาจื่อซาแบบไม่เคลือบถูกใช้และเช็ดเป็นเวลานาน จนสีและความเงาบนผิวค่อย ๆ เปลี่ยนไป เมื่อความรู้สึกแห้งและหยาบของกาใหม่ลดลงและเกิดความเงาอย่างนุ่มนวล ผู้คนมักกล่าวว่าเกิดชั้นพาทินาขึ้นแล้ว ยังมีเรื่องเล่าว่าเพียงเทน้ำร้อนเปล่า ๆ ลงในกาที่เลี้ยงไว้ดี ก็อาจได้กลิ่นชา อย่างไรก็ตาม หยั่งหูไม่ได้หมายถึงการทิ้งกากใบชาหรือคราบสกปรกหนา ๆ ไว้ หลังใช้ควรเทใบชาออก ล้างให้สะอาด และเปิดฝาไว้ให้แห้ง ซึ่งเป็นวิธีดูแลพื้นฐาน"
-    },
-    {
-     "h": "สิ่งที่ตกค้างบนผิวจริง ๆ",
-     "p": "นักวิจัยในไต้หวันสกัดชั้นฟิล์มกันน้ำบนผิวกาน้ำชาจื่อซาและกาจูนีที่ใช้ชงชาอู่หลงและชาอู่หลงบ่มเก่า แล้ววิเคราะห์ด้วยแก๊สโครมาโทกราฟี-แมสสเปกโทรเมตรี ในฟิล์มพบกรดไขมันและไฮโดรคาร์บอนสายตรงเป็นหลัก โดยเฉพาะกรดปาล์มิติกและกรดสเตียริกมีมาก นักวิจัยยังเปรียบเทียบองค์ประกอบกรดไขมันในใบชา ชาแห้ง น้ำชาและไอน้ำของมัน และเห็นว่าฟิล์มส่วนใหญ่มาจากสารที่ละลายในไขมันของชา กล่าวคือ ร่องรอยของชาสามารถตกค้างในรูปของสารบนผิวกาที่ใช้มานานได้จริง ซึ่งได้รับการยืนยันจากการทดลอง"
-    },
-    {
-     "h": "เหตุใดจึงเกิดความเงา",
-     "p": "ตัวกาที่เผาจากดินจื่อซามีรูพรุนละเอียดขนาดต่าง ๆ กระจายอยู่ สารที่ละลายในไขมันของชาค่อย ๆ สะสมบนผิวและใกล้รูพรุน และการเช็ดซ้ำ ๆ ด้วยมือหรือผ้าทำให้ผิวสม่ำเสมอขึ้น แสงจึงกระเจิงน้อยลงและอาจเห็นเป็นความเงาอย่างนุ่มนวล อย่างไรก็ตาม รูปร่างและปริมาณของรูพรุนแตกต่างกันตามดินและอุณหภูมิการเผา ดังนั้นกาจื่อซาทุกใบไม่ได้เปลี่ยนในอัตราเดียวกัน ความเงาที่บังคับให้เกิดด้วยการทาน้ำมันต่างจากร่องรอยการใช้งาน หากยังมีความเหนียวหรือกลิ่นผิดปกติ ควรถือว่าเป็นสิ่งปนเปื้อน ไม่ใช่หยั่งหู"
-    },
-    {
-     "h": "หนึ่งกาหนึ่งชาจำเป็นต้องปฏิบัติหรือไม่",
-     "p": "ธรรมเนียมหนึ่งกาใช้ชงชาเพียงชนิดเดียวมีไว้เพื่อลดการปะปนของกลิ่น เพียงงานวิจัยที่ว่าสารละลายในไขมันตกค้างบนผิว ยังไม่อาจรู้ว่ากลิ่นของชาก่อนหน้าจะถ่ายไปยังชาถัดไปมากเพียงใด เมื่อชงชากลิ่นแรงสลับกับชาที่ละเอียดอ่อน อาจรู้สึกถึงความแตกต่างได้ แต่ไม่มีหลักฐานเพียงพอที่จะกล่าวว่าการชงชาประเภทใกล้เคียงกันในกาเดียวกันเป็นสิ่งต้องห้ามทางวิทยาศาสตร์ ตามจำนวนกาและขอบเขตของชาที่ดื่ม การแยกเฉพาะชาที่กลิ่นต่างกันมากก็เป็นทางเลือกที่ปฏิบัติได้จริงเช่นกัน"
-    },
-    {
-     "h": "ระหว่างวิทยาศาสตร์กับความโรแมนติก",
-     "p": "หลักฐานปัจจุบันกล่าวไว้ชัดเจนว่า บนผิวกาน้ำชาจื่อซาที่ใช้มานาน สารจากชาสามารถสะสมได้ และการเปลี่ยนแปลงนั้นอธิบายความเงาได้ส่วนหนึ่ง อย่างไรก็ตาม ยังไม่มีข้อสรุปว่าฟิล์มนั้นจะทำให้รสชาติดีขึ้นอย่างแน่นอน หรือรักษากลิ่นเฉพาะไว้ได้นาน ดังนั้น การเข้าใจหยั่งหูว่าเป็นวัฒนธรรมที่ร่องรอยซึ่งอธิบายได้ด้วยวิทยาศาสตร์ซ้อนทับกับความโรแมนติกที่ให้คุณค่ากับเวลาที่อยู่ร่วมกัน จึงถูกต้องกว่า แทนที่จะพยายามบังคับให้กาเปลี่ยนสี การชงชาบ่อย ๆ ล้างให้สะอาด และทำให้แห้งอย่างเพียงพอ คือวิธีเลี้ยงกาที่ยั่งยืนที่สุด"
-    }
-   ],
-   "tl": [
-    {
-     "h": "Ano ang ibig sabihin ng yanghu",
-     "p": "Inilalarawan ng yanghu (養壺) ang unti-unting pagbabago ng kulay at kintab habang ang isang walang-glaze na zisha teapot ay ginagamit at pinupunasan sa mahabang panahon. Kapag ang tuyo at magaspang na pakiramdam ng bagong teapot ay lumambot tungo sa tahimik na kintab, madalas sabihin ng mga tao na nabuo na ang patina. Sinasabi rin sa mga kuwento na ang karaniwang mainit na tubig na ibinuhos sa isang mahusay na naalagaang teapot ay maaaring magdala ng aroma ng tsaa. Hindi ibig sabihin ng yanghu na iwan ang mga nagamit na dahon o makapal na patong ng dumi sa teapot. Pagkatapos gamitin, dapat alisin ang mga dahon, banlawan ang teapot, at iwang bukas ang takip upang matuyo ito."
-    },
-    {
-     "h": "Ano ang tunay na nananatili sa ibabaw",
-     "p": "Kinuha ng mga mananaliksik sa Taiwan ang manipis na patong na hindi tinatablan ng tubig mula sa mga zisha at zhuni teapot na ginamit para sa oolong tea at lumang oolong tea at sinuri ito sa pamamagitan ng gas chromatography-mass spectrometry. Ang patong ay binubuo pangunahin ng fatty acids at linear hydrocarbons, lalo na mayaman sa palmitic acid at stearic acid. Sa paghahambing din ng fatty acids sa sariwang dahon, naprosesong tsaa, timpla at singaw nito, napagpasyahan ng mga mananaliksik na karamihan sa patong ay nagmula sa mga lipophilic na sangkap sa tsaa. Sa madaling salita, ang materyal na bakas ng tsaa ay tunay na maaaring manatili sa isang madalas gamiting teapot."
-    },
-    {
-     "h": "Bakit nabubuo ang kintab",
-     "p": "Ang nilutong katawan ng zisha ay naglalaman ng pinong mga butas na iba-iba ang laki. Habang naiipon sa ibabaw at malapit dito ang mga lipophilic na sangkap mula sa tsaa, ang paulit-ulit na pagpunas gamit ang kamay o tela ay maaaring gawing mas pantay ang ibabaw na iyon, kaya mas kaunti ang pagkakalat ng liwanag at lumilitaw ito bilang malambot na kintab. Gayunpaman, nag-iiba ang istruktura ng butas ayon sa luad at temperatura ng pagluluto, kaya hindi lahat ng zisha teapot ay nagbabago sa parehong bilis. Ang kintab na pinilit gamit ang langis ay hindi katulad ng bakas ng paggamit; ang pagkalagkit o masamang amoy ay dapat ituring na kontaminasyon, hindi pag-aalaga."
-    },
-    {
-     "h": "Dapat bang isang teapot ay para lamang sa isang tsaa?",
-     "p": "Ang kaugaliang isang teapot para sa isang tsaa ay nilayong bawasan ang paghahalo ng mga aroma. Ang ebidensiya na nananatili sa ibabaw ang mga lipophilic na sangkap ay hindi sa sarili nito nagpapakita kung gaano karaming aroma mula sa nakaraang tsaa ang lumilipat sa susunod. Ang pagpapalitan ng matapang ang amoy na tsaa at maselang tsaa ay maaaring gawing kapansin-pansin ang pagkakaiba, ngunit walang sapat na ebidensiya upang sabihing ipinagbabawal sa agham ang paggamit ng magkakatulad na tsaa sa parehong teapot. Ang paghihiwalay lamang ng mga tsaa na lubhang magkaiba ang aroma ay praktikal ding pagpipilian, depende sa kung ilang teapot at tsaa ang ginagamit mo."
-    },
-    {
-     "h": "Sa pagitan ng agham at romansa",
-     "p": "Malinaw ang kasalukuyang ebidensiya sa isang punto: maaaring maipon sa ibabaw ng matagal nang ginagamit na zisha teapot ang mga sangkap mula sa tsaa, at ipinaliliwanag ng pagbabagong iyon ang bahagi ng kintab. Hindi pa nito ipinakikita na tiyak na pinabubuti ng patong ang lasa o pinananatili ang isang partikular na aroma sa mahabang panahon. Kaya ang yanghu ay pinakamainam na unawain bilang isang kultura kung saan ang bakas na maaaring obserbahan sa agham ay sumasapaw sa romansa ng panahong magkasama. Ang madalas na pagtimpla, malinis na pagbanlaw at masusing pagpapatuyo ay mag-aalaga ng teapot nang mas matagal kaysa sa pagtatangkang pilitin ang kulay nito."
-    }
-   ],
-   "tur": [
-    {
-     "h": "Yanghu ne demektir",
-     "p": "Yanghu (養壺), sırsız bir zisha demliğinin uzun süre kullanılıp silinmesiyle renginin ve parlaklığının yavaş yavaş değişmesini anlatır. Yeni bir demliğin kuru ve pürüzlü hissi yumuşayıp sessiz bir parlaklığa dönüştüğünde, çoğu zaman bir patina oluştuğu söylenir. İyi terbiye edilmiş bir demliğe sade sıcak su döküldüğünde bile çay aroması taşıyabileceği de anlatılır. Yanghu, kullanılmış yaprakları ya da kalın bir kir tabakasını demliğin içinde bırakmak demek değildir. Kullanımdan sonra yapraklar çıkarılmalı, demlik durulanmalı ve kuruması için kapağı açık bırakılmalıdır."
-    },
-    {
-     "h": "Yüzeyde gerçekten ne kalır",
-     "p": "Tayvan'daki araştırmacılar, oolong çayı ve yıllanmış oolong çayı için kullanılan zisha ve zhuni demliklerden suya dayanıklı filmi çıkarıp gaz kromatografisi-kütle spektrometrisiyle inceledi. Film esas olarak yağ asitlerinden ve doğrusal hidrokarbonlardan oluşuyordu ve özellikle palmitik asit ile stearik asit bakımından zengindi. Taze yapraklardaki, işlenmiş çaydaki, demlemedeki ve buharındaki yağ asitlerini de karşılaştıran araştırmacılar, filmin büyük kısmının çaydaki lipofilik maddelerden geldiği sonucuna vardı. Yani iyi kullanılmış bir demliğin üzerinde çaya ait maddesel bir iz gerçekten kalabilir."
-    },
-    {
-     "h": "Parlaklık neden oluşur",
-     "p": "Pişirilmiş bir zisha gövde, farklı büyüklüklerde ince gözenekler içerir. Çaydan gelen lipofilik maddeler yüzeyde ve yüzeye yakın yerlerde biriktikçe, elle ya da bezle tekrar tekrar silmek o yüzeyi daha düzgün hâle getirebilir; böylece ışık daha az dağılır ve yumuşak bir parlaklık olarak görünür. Ancak gözenek yapısı kile ve pişirme sıcaklığına göre değişir, bu yüzden her zisha demlik aynı hızda değişmez. Yağ sürerek zorla elde edilen bir parlaklık, kullanım iziyle aynı şey değildir; yapışkanlık ya da kötü koku, terbiye değil kirlilik olarak görülmelidir."
-    },
-    {
-     "h": "Bir demlik yalnızca tek bir çaya mı ayrılmalı?",
-     "p": "Bir demliğe tek çay ayırma geleneği, aromaların karışmasını azaltmayı amaçlar. Lipofilik maddelerin yüzeyde kaldığına dair kanıt, tek başına önceki çayın aromasının sonrakine ne kadar geçtiğini göstermez. Güçlü kokulu bir çayla narin bir çayı dönüşümlü kullanmak farkı hissettirebilir, ancak benzer çayları aynı demlikte kullanmanın bilimsel olarak yasak olduğunu söyleyecek yeterli kanıt yoktur. Yalnızca aromaları çok farklı çayları ayırmak da, kaç demliğiniz ve çayınız olduğuna bağlı olarak pratik bir seçimdir."
-    },
-    {
-     "h": "Bilim ile romantizm arasında",
-     "p": "Mevcut kanıtlar bir noktada açıktır: çaydan gelen maddeler uzun süre kullanılan bir zisha demliğin yüzeyinde birikebilir ve bu değişim parlaklığın bir kısmını açıklar. Ancak filmin lezzeti mutlaka iyileştirdiğini ya da belirli bir aromayı uzun süre koruduğunu henüz göstermemiştir. Bu yüzden Yanghu, bilimsel olarak gözlenebilen bir izin, birlikte geçirilen zamanın romantizmiyle örtüştüğü bir kültür olarak anlaşılmalıdır. Sık sık demlemek, temizce durulamak ve iyice kurutmak, rengini zorlamaya çalışmaktan daha kalıcı biçimde terbiye eder."
-    }
-   ],
-   "vi": [
-    {
-     "h": "Dưỡng hồ là gì",
-     "p": "Dưỡng hồ (養壺) là quá trình sử dụng và lau chùi lâu dài một ấm tử sa không tráng men, khiến màu sắc và độ bóng trên bề mặt dần thay đổi. Khi cảm giác khô và thô ráp của ấm mới giảm đi và xuất hiện độ bóng dịu, người ta thường nói ấm đã hình thành lớp bao tương. Cũng có câu chuyện rằng chỉ rót nước nóng không vào một ấm được dưỡng tốt cũng có thể ngửi thấy hương trà. Tuy nhiên, dưỡng hồ không có nghĩa là để lại bã trà hay một lớp bẩn dày. Sau khi dùng, cần đổ bỏ lá trà, tráng sạch và mở nắp để ấm khô; đó là cách chăm sóc cơ bản."
-    },
-    {
-     "h": "Thứ thực sự còn lại trên bề mặt",
-     "p": "Các nhà nghiên cứu ở Đài Loan đã chiết xuất lớp màng chống nước trên bề mặt ấm tử sa và ấm chu nê dùng để pha trà ô long và trà ô long ủ lâu năm, rồi phân tích bằng sắc ký khí - khối phổ. Trong màng chủ yếu phát hiện axit béo và hydrocarbon mạch thẳng, đặc biệt giàu axit palmitic và axit stearic. Các nhà nghiên cứu cũng so sánh thành phần axit béo trong lá trà, trà khô, nước trà và hơi của nó, và cho rằng phần lớn màng đến từ các chất tan trong chất béo của trà. Nói cách khác, dấu vết của trà thực sự có thể còn lại dưới dạng vật chất trên bề mặt ấm dùng lâu, điều này đã được thí nghiệm xác nhận."
-    },
-    {
-     "h": "Vì sao độ bóng hình thành",
-     "p": "Thân ấm nung bằng đất tử sa có những lỗ rỗng rất nhỏ với kích thước khác nhau phân bố rải rác. Các chất tan trong chất béo của trà dần tích tụ trên bề mặt và gần các lỗ rỗng, đồng thời ma sát khi lau đi lau lại bằng tay hoặc khăn làm bề mặt đều hơn, ánh sáng ít bị tán xạ hơn và có thể trông thành độ bóng dịu. Tuy nhiên, hình dạng và lượng lỗ rỗng thay đổi theo đất và nhiệt độ nung, nên không phải mọi ấm tử sa đều thay đổi với cùng tốc độ. Độ bóng do bôi dầu ép tạo ra khác với dấu vết sử dụng; nếu còn cảm giác dính hoặc mùi lạ thì nên xem đó là ô nhiễm, không phải dưỡng hồ."
-    },
-    {
-     "h": "Một ấm một trà có nhất thiết phải tuân theo không",
-     "p": "Tập quán một ấm chỉ pha một loại trà là để giảm sự pha trộn hương thơm. Chỉ từ nghiên cứu rằng các chất tan trong chất béo còn lại trên bề mặt thì chưa thể biết hương của loại trà trước sẽ chuyển sang loại trà tiếp theo bao nhiêu. Khi pha luân phiên trà hương mạnh với trà tinh tế, người uống có thể cảm nhận được sự khác biệt, nhưng chưa có đủ cơ sở để nói rằng pha các loại trà tương tự trong cùng một ấm là bị cấm về mặt khoa học. Tùy số ấm và phạm vi các loại trà thường uống, chỉ tách riêng những loại trà có hương khác biệt rất lớn cũng là lựa chọn thực tế."
-    },
-    {
-     "h": "Giữa khoa học và lãng mạn",
-     "p": "Bằng chứng hiện tại nói rõ một điều: trên bề mặt ấm tử sa dùng lâu, các chất từ trà có thể tích tụ, và sự thay đổi ấy giải thích một phần độ bóng. Tuy nhiên, vẫn chưa có kết luận rằng lớp màng ấy nhất định làm vị trà ngon hơn hoặc giữ được một hương thơm cụ thể trong thời gian dài. Vì vậy, hiểu dưỡng hồ là một văn hóa trong đó dấu vết có thể giải thích bằng khoa học chồng lên sự lãng mạn coi trọng thời gian đã cùng nhau trải qua thì chính xác hơn. Thay vì cố ép ấm đổi màu, pha trà thường xuyên, tráng sạch và để khô kỹ mới là cách dưỡng bền lâu nhất."
-    }
-   ],
-   "yue": [
-    {
-     "h": "養壺即係咩",
-     "p": "養壺係指長時間用同抹一隻冇上釉嘅紫砂壺，令佢表面嘅顏色同光澤慢慢變。隻新壺嗰種乾同粗糙嘅感覺少咗，出現柔和嘅光澤嗰陣，人哋通常會話佢生咗包漿。亦都有講法話，一隻養得好嘅壺，就算淨係倒入清水，都會聞到茶香。不過養壺唔係要留低茶渣或者厚厚一層污糟嘢。用完之後要倒走啲茶葉、沖洗乾淨，再打開壺蓋俾佢乾，呢啲基本保養要一齊做。"
-    },
-    {
-     "h": "表面真係留低啲咩",
-     "p": "台灣研究人員抽取咗用嚟沖烏龍茶同陳年烏龍茶嘅紫砂壺同朱泥壺表面嗰層防水薄膜，再用氣相色譜-質譜法去分析。薄膜入面主要驗到脂肪酸同直鏈烴，尤其係棕櫚酸同硬脂酸好豐富。研究人員仲比較咗茶葉、乾茶、沖好嘅茶同埋佢嘅蒸氣入面嘅脂肪酸組成，認為薄膜好大一部分係嚟自茶入面嘅脂溶性物質。即係話，用得耐嘅壺，表面真係會以物質嘅形式留低茶嘅痕跡，呢點已經有實驗證實。"
-    },
-    {
-     "h": "點解會有光澤",
-     "p": "用紫砂泥燒成嘅壺身入面，散佈住大細唔同嘅微細氣孔。茶嘅脂溶性物質慢慢積喺表面同氣孔附近，再加上成日用手同布抹，摩擦令表面變得平均啲，光冇咁容易散開，望落就可能有柔和嘅光澤。不過氣孔嘅形狀同數量會因為泥料同燒成溫度而唔同，所以唔係所有紫砂壺都變得一樣咁快。搽油夾硬整出嚟嘅油亮，同用出嚟嘅痕跡唔同；如果有黐手感或者有異味，應該當係污染，唔係養壺。"
-    },
-    {
-     "h": "一壺一茶係咪一定要跟",
-     "p": "一隻壺淨係沖一種茶嘅「一壺一茶」，係為咗減少香氣撈埋一齊而有嘅習慣。淨係靠脂溶性物質會留喺表面呢個研究，仲未知前一種茶嘅香氣會過幾多去下一種茶。如果輪住沖香氣好勁嘅茶同好細膩嘅茶，可能會感覺到分別；但係冇足夠證據話，用同一隻壺沖相近種類嘅茶，喺科學上係唔准嘅。按返自己有幾多隻壺、平時飲幾多種茶，淨係分開啲香氣差好遠嘅茶，亦都係好實際嘅做法。"
-    },
-    {
-     "h": "喺科學同浪漫之間",
-     "p": "而家嘅證據講得好清楚：用得耐嘅紫砂壺，表面會積到嚟自茶嘅物質，呢種變化可以解釋到一部分光澤。但係，嗰層薄膜係咪一定會令茶味變好，或者可以長時間保住某種香氣，而家仲未有結論。所以，將養壺睇成一種文化會準確啲：入面既有科學解釋到嘅痕跡，亦都有珍惜一齊相處時間嘅浪漫。與其夾硬整到隻壺變色，不如成日沖、沖洗乾淨、同埋俾佢充分乾透，呢個先係最長久嘅養壺方法。"
-    }
-   ],
-   "zh-CN": [
-    {
-     "h": "什么是养壶",
-     "p": "养壶（養壺）是指长期使用和擦拭未施釉的紫砂壶，使其表面颜色和光泽逐渐发生变化的过程。当新壶干燥粗糙的感觉减弱，出现温润的光泽时，人们常说形成了包浆。也有说法称，在养得好的壶里只倒入清水，也能闻到茶香。不过，养壶并不意味着把茶渣或厚厚的污垢留在壶里。使用后应倒出茶叶、冲洗干净，并打开壶盖晾干，这是基本养护。"
-    },
-    {
-     "h": "表面实际残留的是什么",
-     "p": "台湾研究人员提取了用于冲泡乌龙茶和陈年乌龙茶的紫砂壶与朱泥壶表面的防水性薄膜，并用气相色谱-质谱法进行了分析。薄膜中主要检出了脂肪酸和直链烃，其中棕榈酸和硬脂酸尤其丰富。研究人员还比较了茶叶、干茶、茶汤及其蒸气的脂肪酸组成，认为薄膜的很大一部分来自茶中的脂溶性物质。也就是说，长期使用的壶表面确实会以物质形式留下茶的痕迹，这一点已得到实验确认。"
-    },
-    {
-     "h": "光泽为何产生",
-     "p": "用紫砂泥烧制的壶身中散布着大小不一的微细气孔。茶中的脂溶性物质在表面和气孔附近逐渐积累，再加上手和布反复擦拭的摩擦使表面变得更均匀，光线散射减少，便可能呈现出温润的光泽。不过，气孔的形状和数量会随泥料和烧成温度而不同，因此并非所有紫砂壶都以相同速度变化。涂油强行造成的油亮与使用痕迹不同；如果出现黏腻感或异味，应视为污染，而不是养壶。"
-    },
-    {
-     "h": "一壶一茶必须遵守吗",
-     "p": "一壶只泡一种茶的“一壶一茶”，是为减少香气混杂而形成的习惯。仅凭脂溶性物质会残留在表面的研究，还无法知道前一种茶的香气会有多少转移到下一种茶中。交替冲泡香气浓烈的茶和细腻的茶时，可能会感到差异，但没有足够依据说在同一把壶里冲泡相近类别的茶在科学上是被禁止的。根据壶的数量和常喝茶的范围，只把香气差异很大的茶分开使用，也是现实的选择。"
-    },
-    {
-     "h": "在科学与浪漫之间",
-     "p": "目前的证据所说明的很明确：长期使用的紫砂壶表面会积累来自茶的物质，这种变化可以解释一部分光泽。然而，尚未得出该薄膜必然能改善茶味、或能长期保存某种特定香气的结论。因此，把养壶理解为一种文化更为准确：其中既有可由科学解释的痕迹，也有珍视相伴时光的浪漫。与其强行让壶变色，不如经常冲泡、冲洗干净并充分晾干，这才是最持久的养护方式。"
-    }
-   ],
-   "zh-TW": [
-    {
-     "h": "什麼是養壺",
-     "p": "養壺是指長期使用和擦拭未施釉的紫砂壺，使其表面顏色和光澤逐漸發生變化的過程。當新壺乾燥粗糙的感覺減弱，出現溫潤的光澤時，人們常說形成了包漿。也有說法稱，在養得好的壺裡只倒入清水，也能聞到茶香。不過，養壺並不意味著把茶渣或厚厚的污垢留在壺裡。使用後應倒出茶葉、沖洗乾淨，並打開壺蓋晾乾，這是基本養護。"
-    },
-    {
-     "h": "表面實際殘留的是什麼",
-     "p": "台灣研究人員萃取了用於沖泡烏龍茶和陳年烏龍茶的紫砂壺與朱泥壺表面的防水性薄膜，並以氣相層析-質譜法進行分析。薄膜中主要檢出了脂肪酸和直鏈烴，其中棕櫚酸和硬脂酸尤其豐富。研究人員還比較了茶葉、乾茶、茶湯及其蒸氣的脂肪酸組成，認為薄膜的很大一部分來自茶中的脂溶性物質。也就是說，長期使用的壺表面確實會以物質形式留下茶的痕跡，這一點已得到實驗確認。"
-    },
-    {
-     "h": "光澤為何產生",
-     "p": "以紫砂泥燒製的壺身中散布著大小不一的微細氣孔。茶中的脂溶性物質在表面和氣孔附近逐漸積累，再加上手和布反覆擦拭的摩擦使表面變得更均勻，光線散射減少，便可能呈現出溫潤的光澤。不過，氣孔的形狀和數量會隨泥料和燒成溫度而不同，因此並非所有紫砂壺都以相同速度變化。塗油強行造成的油亮與使用痕跡不同；如果出現黏膩感或異味，應視為污染，而不是養壺。"
-    },
-    {
-     "h": "一壺一茶必須遵守嗎",
-     "p": "一壺只泡一種茶的「一壺一茶」，是為減少香氣混雜而形成的習慣。僅憑脂溶性物質會殘留在表面的研究，還無法知道前一種茶的香氣會有多少轉移到下一種茶中。交替沖泡香氣濃烈的茶和細膩的茶時，可能會感到差異，但沒有足夠依據說在同一把壺裡沖泡相近類別的茶在科學上是被禁止的。根據壺的數量和常喝茶的範圍，只把香氣差異很大的茶分開使用，也是現實的選擇。"
-    },
-    {
-     "h": "在科學與浪漫之間",
-     "p": "目前的證據所說明的很明確：長期使用的紫砂壺表面會積累來自茶的物質，這種變化可以解釋一部分光澤。然而，尚未得出該薄膜必然能改善茶味、或能長期保存某種特定香氣的結論。因此，把養壺理解為一種文化更為準確：其中既有可由科學解釋的痕跡，也有珍視相伴時光的浪漫。與其強行讓壺變色，不如經常沖泡、沖洗乾淨並充分晾乾，這才是最持久的養護方式。"
-    }
-   ]
-  },
-  "cat": "basics",
-  "id": "basics-yanghu",
-  "img": "images/culture/basics-yanghu.svg",
-  "related": [
-   "oolong-tieguanyin",
-   "dark-shou"
-  ],
-  "summary": {
-   "ar": "Yanghu (養壺) هو التغيّر التدريجي في اللون واللمعان مع استخدام إبريق شاي زيشا غير المزجّج ومسحه بمرور الوقت. تؤكد الأبحاث أن المواد المحبة للدهون من الشاي يمكن أن تبقى على السطح، لكنها لا تثبت بعد مقدار تحسين ذلك الأثر للنقع التالي.",
-   "bn": "Yanghu (養壺) হলো গ্লেজবিহীন জিশা চায়ের পাত্র সময়ের সঙ্গে ব্যবহার ও মোছার ফলে রং ও উজ্জ্বলতার ধীরে ধীরে পরিবর্তন। গবেষণা নিশ্চিত করে যে চায়ের লাইপোফিলিক পদার্থ পৃষ্ঠে থেকে যেতে পারে, কিন্তু সেই চিহ্ন পরের চা-কে কতটা উন্নত করে তা এখনো প্রমাণ করে না।",
-   "da": "Yanghu er den gradvise ændring i farve og glans, når en uglaseret zisha-tekande bruges og tørres af over lang tid. Forskning bekræfter, at lipofile stoffer fra te kan forblive på overfladen, men beviser endnu ikke, hvor meget dette spor forbedrer den næste brygning.",
-   "de": "Yanghu ist die allmähliche Veränderung von Farbe und Glanz, wenn eine unglasierte Zisha-Kanne über lange Zeit benutzt und abgewischt wird. Die Forschung bestätigt, dass lipophile Stoffe aus Tee auf der Oberfläche zurückbleiben können, beweist aber noch nicht, wie sehr diese Spur den nächsten Aufguss verbessert.",
-   "en": "Yanghu is the gradual change in colour and sheen as an unglazed zisha teapot is used and wiped over time. Research confirms that lipophilic substances from tea can remain on the surface, but it does not yet prove how much that trace improves the next brew.",
-   "es": "El yanghu (養壺) es el cambio gradual de color y brillo de una tetera de zisha sin esmaltar a medida que se usa y se limpia con el tiempo. La investigación confirma que sustancias lipofílicas del té pueden permanecer en la superficie, pero aún no prueba cuánto mejora esa huella la siguiente infusión.",
-   "fi": "Yanghu on värin ja kiillon asteittainen muutos, kun lasittamatonta zisha-teekannua käytetään ja pyyhitään pitkään. Tutkimus vahvistaa, että teen lipofiiliset aineet voivat jäädä pinnalle, mutta ei vielä todista, kuinka paljon tämä jälki parantaa seuraavaa haudutusta.",
-   "fr": "Le yanghu (養壺) est le changement progressif de couleur et d'éclat d'une théière en zisha non émaillée à mesure qu'elle est utilisée et essuyée au fil du temps. La recherche confirme que des substances lipophiles du thé peuvent rester à la surface, mais elle ne prouve pas encore dans quelle mesure cette trace améliore l'infusion suivante.",
-   "he": "Yanghu (養壺) הוא השינוי ההדרגתי בצבע ובברק כאשר קנקן תה זישה לא מזוגג משמש ומנוגב לאורך זמן. מחקר מאשר שחומרים ליפופיליים מן התה יכולים להישאר על פני השטח, אך הוא עדיין אינו מוכיח עד כמה העקבה הזו משפרת את החליטה הבאה.",
-   "hi": "यांगहू वह प्रक्रिया है जिसमें लंबे समय तक चाय बनाने से ज़िशा चायदानी की सतह पर धीरे-धीरे चमक और निशान जमा होते हैं। शोध बताता है कि चाय से आए वसा में घुलनशील पदार्थ सचमुच सतह पर रह सकते हैं, लेकिन यह निशान अगली चाय का स्वाद कितना बेहतर करता है, यह अभी निश्चित रूप से नहीं कहा जा सकता।",
-   "ind": "Yanghu (養壺) adalah perubahan warna dan kilau secara bertahap saat teko zisha tanpa glasir digunakan dan dilap dari waktu ke waktu. Penelitian mengonfirmasi bahwa zat lipofilik dari teh dapat tertinggal di permukaan, tetapi belum membuktikan seberapa besar jejak itu memperbaiki seduhan berikutnya.",
-   "it": "Lo yanghu (養壺) è il graduale cambiamento di colore e lucentezza di una teiera in zisha non smaltata man mano che viene usata e strofinata nel tempo. La ricerca conferma che sostanze lipofile del tè possono restare sulla superficie, ma non prova ancora quanto quella traccia migliori l'infusione successiva.",
-   "ja": "養壺とは、長くお茶を淹れるうちに紫砂壺の表面に光沢と痕跡が少しずつ積み重なっていく過程です。茶由来の脂溶性物質が実際に残ることを示す研究はありますが、その痕跡が次の一杯の味をどれほど良くするのかは、まだ断定できません。",
-   "km": "Yanghu (養壺) គឺជាការផ្លាស់ប្តូរបន្តិចម្តងៗនៃពណ៌ និងភាពរលោង នៅពេលប៉ាន់តែ zisha ដែលគ្មានស្រទាប់រលោងត្រូវបានប្រើប្រាស់ និងជូតតាមពេលវេលា។ ការស្រាវជ្រាវបញ្ជាក់ថា សារធាតុ lipophilic ពីតែអាចនៅសល់លើផ្ទៃ ប៉ុន្តែវានៅមិនទាន់បង្ហាញថា ស្នាមនោះធ្វើឱ្យតែដែលឆុងបន្ទាប់ប្រសើរឡើងប៉ុន្មាននោះទេ។",
-   "ko": "양호는 오래 우려내며 자사호 표면에 광택과 흔적이 쌓이는 과정입니다. 차에서 온 지용성 물질이 실제로 남는다는 연구는 있지만, 그 흔적이 다음 차의 맛을 얼마나 좋게 하는지는 아직 단정할 수 없습니다.",
-   "mn": "Yanghu (養壺) гэдэг нь паалангүй зиша цайны савыг удаан хэрэглэж арчих явцад өнгө, гялбаа нь аажмаар өөрчлөгдөх явдал юм. Судалгаагаар цайнаас гаралтай липофил бодисууд гадаргуу дээр үлдэж болохыг баталсан ч, тэр ул мөр дараагийн хандыг хэр зэрэг сайжруулдгийг хараахан нотлоогүй байна.",
-   "ms": "Yanghu (養壺) ialah perubahan warna dan kilauan secara beransur-ansur apabila teko zisha tanpa sayu digunakan dan dilap dari semasa ke semasa. Penyelidikan mengesahkan bahawa bahan lipofilik daripada teh boleh kekal pada permukaan, tetapi ia belum membuktikan sejauh mana kesan itu memperbaiki bancuhan seterusnya.",
-   "my": "Yanghu (養壺) ဆိုသည်မှာ အပေါ်ယံ အရောင်တင် မလိမ်းထားသော ဇီရှာ လက်ဖက်ရည်အိုးကို ကြာရှည်စွာ အသုံးပြု၍ သုတ်လာသည်နှင့်အမျှ အရောင်နှင့် တောက်ပမှု တဖြည်းဖြည်း ပြောင်းလဲလာခြင်း ဖြစ်သည်။ လက်ဖက်ရည်မှ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများ မျက်နှာပြင်ပေါ်တွင် ကျန်ရစ်နိုင်ကြောင်း သုတေသနက အတည်ပြုထားသော်လည်း ထိုအကြွင်းအကျန်က နောက်တစ်ကြိမ် ဖျော်သောလက်ဖက်ရည်ကို မည်မျှ ကောင်းမွန်စေသည်ကိုမူ မသက်သေပြနိုင်သေးပါ။",
-   "nl": "Yanghu is de geleidelijke verandering van kleur en glans wanneer een ongeglazuurde zisha-theepot gedurende lange tijd wordt gebruikt en afgeveegd. Onderzoek bevestigt dat lipofiele stoffen uit thee op het oppervlak kunnen achterblijven, maar bewijst nog niet in hoeverre dat spoor de volgende zetting verbetert.",
-   "pl": "Yanghu to stopniowa zmiana koloru i połysku, gdy nieglazurowany czajnik zisha jest przez długi czas używany i przecierany. Badania potwierdzają, że lipofilowe substancje z herbaty mogą pozostawać na powierzchni, ale nie dowodzą jeszcze, w jakim stopniu ten ślad poprawia kolejny napar.",
-   "pt": "Yanghu (養壺) é a mudança gradual de cor e brilho de um bule de zisha sem esmalte à medida que é usado e limpo ao longo do tempo. A pesquisa confirma que substâncias lipofílicas do chá podem permanecer na superfície, mas ainda não prova quanto essa marca melhora a infusão seguinte.",
-   "ru": "Янху (養壺) — это постепенное изменение цвета и блеска неглазурованного чайника из цзыша по мере его использования и протирания со временем. Исследования подтверждают, что липофильные вещества из чая могут оставаться на поверхности, но пока не доказывают, насколько этот след улучшает следующий настой.",
-   "si": "යැංහූ යනු දිගු කලක් තේ සාදන විට සිෂා තේ පෝච්චියේ මතුපිට ක්‍රමයෙන් දිලිසීමක් සහ සලකුණු එකතු වන ක්‍රියාවලියයි. තේවලින් එන මේදයේ දියවන ද්‍රව්‍ය ඇත්තටම මතුපිට රැඳෙන බව පර්යේෂණවලින් පෙනුණත්, එම සලකුණ ඊළඟ තේ එකේ රසය කොපමණ හොඳ කරයිද යන්න තවම නිශ්චිතව කිව නොහැකිය.",
-   "sv": "Yanghu är den gradvisa förändringen i färg och glans när en oglaserad zisha-tekanna används och torkas av under lång tid. Forskning bekräftar att lipofila ämnen från te kan finnas kvar på ytan, men bevisar ännu inte hur mycket det spåret förbättrar nästa bryggning.",
-   "sw": "Yanghu (養壺) ni mabadiliko ya polepole ya rangi na mng'ao birika la zisha lisilo na glaze linapotumika na kufutwa kwa muda. Utafiti unathibitisha kuwa vitu vya lipophilic kutoka kwenye chai vinaweza kubaki juu ya uso, lakini bado haujaithibitisha ni kiasi gani alama hiyo huboresha mchuzi unaofuata.",
-   "th": "หยั่งหูคือกระบวนการที่ผิวของกาน้ำชาจื่อซาค่อย ๆ เกิดความเงาและร่องรอยสะสมเมื่อชงชาเป็นเวลานาน งานวิจัยแสดงว่าสารที่ละลายในไขมันจากชาสามารถตกค้างบนผิวได้จริง แต่ร่องรอยนั้นทำให้ชาครั้งต่อไปรสชาติดีขึ้นมากเพียงใด ยังสรุปอย่างแน่นอนไม่ได้",
-   "tl": "Ang yanghu (養壺) ay ang unti-unting pagbabago ng kulay at kintab habang ang isang walang-glaze na zisha teapot ay ginagamit at pinupunasan sa paglipas ng panahon. Kinukumpirma ng pananaliksik na maaaring manatili sa ibabaw ang mga lipophilic na sangkap mula sa tsaa, ngunit hindi pa nito pinatutunayan kung gaano pinabubuti ng bakas na iyon ang susunod na timpla.",
-   "tur": "Yanghu (養壺), sırsız bir zisha demliğinin zamanla kullanılıp silinmesiyle renginin ve parlaklığının yavaş yavaş değişmesidir. Araştırmalar, çaydan gelen lipofilik maddelerin yüzeyde kalabildiğini doğruluyor; ancak bu izin sonraki demlemeyi ne kadar iyileştirdiğini henüz kanıtlamıyor.",
-   "vi": "Dưỡng hồ là quá trình bề mặt ấm tử sa dần hình thành độ bóng và dấu vết khi pha trà trong thời gian dài. Nghiên cứu cho thấy các chất tan trong chất béo từ trà thực sự có thể còn lại trên bề mặt, nhưng dấu vết ấy làm ấm trà tiếp theo ngon hơn đến mức nào thì hiện vẫn chưa thể khẳng định.",
-   "yue": "養壺就係長年沖茶嘅時候，紫砂壺表面慢慢出現光澤，同埋留低痕跡嘅過程。有研究話茶入面嘅脂溶性物質真係會留喺表面，不過呢啲痕跡可以令下一泡茶好飲幾多，而家仲未可以斷定。",
-   "zh-CN": "养壶是在长期泡茶过程中，紫砂壶表面逐渐形成光泽并留下痕迹的过程。研究表明，茶中的脂溶性物质确实会残留在表面，但这种痕迹能在多大程度上改善下一泡茶的味道，目前还不能断定。",
-   "zh-TW": "養壺是在長期泡茶過程中，紫砂壺表面逐漸形成光澤並留下痕跡的過程。研究顯示，茶中的脂溶性物質確實會殘留在表面，但這種痕跡能在多大程度上改善下一泡茶的味道，目前還不能斷定。"
-  },
-  "title": {
-   "ar": "تربية إبريق شاي زيشا (養壺) - علم أم رومانسية؟",
-   "bn": "জিশা চায়ের পাত্রের যত্ন (養壺) - বিজ্ঞান নাকি রোমান্স?",
-   "da": "At indarbejde en zisha-tekande gennem yanghu - Videnskab eller romantik?",
-   "de": "Eine Zisha-Kanne durch Yanghu einarbeiten - Wissenschaft oder Romantik?",
-   "en": "Seasoning a Zisha Teapot - Science or Romance?",
-   "es": "Curar una tetera de zisha (Yanghu) - ¿Ciencia o romanticismo?",
-   "fi": "Zisha-teekannun sisäänajo yanghun avulla - Tiedettä vai romantiikkaa?",
-   "fr": "Culotter une théière en zisha (Yanghu) - Science ou romantisme ?",
-   "he": "טיפוח קנקן תה זישה (養壺) - מדע או רומנטיקה?",
-   "hi": "ज़िशा चायदानी को साधना, यांगहू - विज्ञान है या रोमांस",
-   "ind": "Merawat Teko Zisha - Sains atau Romansa?",
-   "it": "Stagionare una teiera in zisha (Yanghu) - Scienza o romanticismo?",
-   "ja": "紫砂壺を育てる養壺 - 科学か、ロマンか",
-   "km": "ការបណ្តុះប៉ាន់តែ Zisha - វិទ្យាសាស្ត្រ ឬ ភាពរ៉ូមែនទិក?",
-   "ko": "자사호를 길들이는 양호 - 과학일까, 낭만일까",
-   "mn": "Зиша цайны савыг дасгах нь (Yanghu) - Шинжлэх ухаан уу, романтик уу?",
-   "ms": "Menjaga Teko Zisha - Sains atau Romantik?",
-   "my": "ဇီရှာ လက်ဖက်ရည်အိုးကို မွေးမြူခြင်း (養壺) - သိပ္ပံလား၊ ရိုမန်းတစ်ဆန်မှုလား?",
-   "nl": "Een zisha-theepot inwerken door yanghu - Wetenschap of romantiek?",
-   "pl": "Pielęgnacja czajnika zisha zwana yanghu - Nauka czy romantyzm?",
-   "pt": "Curar um bule de zisha (Yanghu) - Ciência ou romantismo?",
-   "ru": "Наработка чайника из цзыша (янху) - наука или романтика?",
-   "si": "සිෂා තේ පෝච්චිය හුරු කිරීම, යැංහූ - විද්‍යාවද, ආදර හැඟීමද",
-   "sv": "Att arbeta in en zisha-tekanna genom yanghu - Vetenskap eller romantik?",
-   "sw": "Kulea Birika la Zisha (Yanghu) - Sayansi au Mapenzi?",
-   "th": "หยั่งหู การเลี้ยงกาจื่อซา - วิทยาศาสตร์หรือความโรแมนติก",
-   "tl": "Pag-aalaga ng Zisha Teapot - Agham o Romansa?",
-   "tur": "Zisha Demliğini Terbiye Etmek (Yanghu) - Bilim mi, Romantizm mi?",
-   "vi": "Dưỡng hồ, nuôi ấm tử sa - Khoa học hay lãng mạn",
-   "yue": "養紫砂壺嘅養壺 - 係科學，定係浪漫",
-   "zh-CN": "养紫砂壶的养壶 - 是科学，还是浪漫",
-   "zh-TW": "養紫砂壺的養壺 - 是科學，還是浪漫"
-  }
- },
- {
-  "body": {
-   "ar": [
-    {
      "h": "كلها من النبتة نفسها",
      "p": "الشايات التي تبدو مختلفة تمامًا — الشاي الأخضر والشاي الأسود والأولونغ — تبدأ كلها من المكان نفسه: أوراق نوع واحد، كاميليا سينينسيس. الصنف والتربة وموسم القطف كلها تشكّل النكهة، لكن ما يقرر نوع الشاي الذي تصبحه الورقة هو أساسًا كيفية معالجتها بعد الحصاد."
     },
@@ -9981,6 +9198,789 @@ window.TEAFaiCulture = [
    "yue": "茶同健康 — 唔誇張地讀懂",
    "si": "තේ සහ සෞඛ්‍යය — අතිශයෝක්තියකින් තොරව ප්‍රකාශ කියවීම",
    "bn": "চা ও স্বাস্থ্য — অতিরঞ্জন ছাড়া দাবি পড়া"
+  }
+ },
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "ما معنى yanghu",
+     "p": "يصف Yanghu (養壺) التغيّر التدريجي في اللون واللمعان مع استخدام إبريق شاي زيشا غير المزجّج ومسحه لفترة طويلة. وعندما يلين الإحساس الجاف الخشن للإبريق الجديد ليصبح لمعانًا هادئًا، كثيرًا ما يقول الناس إن طبقة patina قد تشكّلت. وتدّعي القصص أيضًا أن الماء الساخن العادي المصبوب في إبريق جرى الاعتناء به جيدًا يمكن أن يحمل رائحة الشاي. لا يعني yanghu ترك أوراق مستعملة أو طبقة سميكة من الأوساخ في الإبريق. بعد الاستخدام، ينبغي إزالة الأوراق وشطف الإبريق وترك الغطاء مفتوحًا ليجف."
+    },
+    {
+     "h": "ما الذي يبقى فعلًا على السطح",
+     "p": "استخلص باحثون في تايوان الغشاء المقاوم للماء من أباريق زيشا وzhuni المستخدمة لشاي أولونغ وشاي أولونغ المعتّق وحلّلوه بواسطة كروماتوغرافيا الغاز-مطياف الكتلة. وتكوّن الغشاء أساسًا من الأحماض الدهنية والهيدروكربونات الخطية، وكان غنيًا خصوصًا بحمض البالمتيك وحمض الستياريك. وبمقارنة الأحماض الدهنية أيضًا في الأوراق الطازجة والشاي المصنّع ومنقوع الشاي وبخاره، خلص الباحثون إلى أن معظم الغشاء جاء من مواد محبة للدهون في الشاي. وبعبارة أخرى، يمكن لأثر مادي من الشاي أن يبقى فعلًا على إبريق مستخدم جيدًا."
+    },
+    {
+     "h": "لماذا يظهر اللمعان",
+     "p": "يحتوي جسم زيشا المحروق على مسام دقيقة بأحجام مختلفة. ومع تراكم المواد المحبة للدهون من الشاي على السطح وقربه، يمكن للمسح المتكرر باليد أو القماش أن يجعل ذلك السطح أكثر تساويًا، فيتشتت الضوء أقل ويظهر كلمعان ناعم. غير أن بنية المسام تختلف بحسب الطين ودرجة حرارة الحرق، فلا تتغير كل أباريق زيشا بالمعدل نفسه. اللمعان المُجبر بالزيت ليس مثل أثر الاستخدام؛ وينبغي التعامل مع اللزوجة أو الرائحة الكريهة بوصفها تلوثًا لا تربية."
+    },
+    {
+     "h": "هل يجب أن يخدم إبريق واحد شايًا واحدًا فقط؟",
+     "p": "تهدف عادة إبريق واحد لشاي واحد إلى تقليل اختلاط الروائح. والدليل على بقاء المواد المحبة للدهون على السطح لا يُظهر بحد ذاته مقدار انتقال رائحة الشاي السابق إلى الشاي التالي. وقد يجعل التناوب بين شاي قوي الرائحة وشاي رقيق الفرق ملحوظًا، لكن لا يوجد دليل كافٍ للقول إن استخدام أنواع شاي متشابهة في الإبريق نفسه محظور علميًا. وفصل أنواع الشاي ذات الروائح المختلفة جدًا فقط هو أيضًا خيار عملي، بحسب عدد الأباريق وأنواع الشاي التي تستخدمها."
+    },
+    {
+     "h": "بين العلم والرومانسية",
+     "p": "الدليل الحالي واضح في نقطة واحدة: يمكن لمواد من الشاي أن تتراكم على سطح إبريق زيشا مستخدم منذ زمن طويل، ويفسّر ذلك التغيّر جزءًا من اللمعان. ولم يُظهر بعد أن الغشاء يحسّن النكهة بالضرورة أو يحفظ رائحة معينة لفترة طويلة. لذلك يُفهم yanghu على أفضل وجه بوصفه ثقافة يتداخل فيها أثر يمكن ملاحظته علميًا مع رومانسية الوقت الممضي معًا. إن النقع كثيرًا والشطف بنظافة والتجفيف الشامل سيربّي الإبريق بصورة أكثر دوامًا من محاولة إجبار لونه."
+    }
+   ],
+   "bn": [
+    {
+     "h": "Yanghu বলতে কী বোঝায়",
+     "p": "Yanghu (養壺) বলতে গ্লেজবিহীন জিশা চায়ের পাত্র দীর্ঘ সময় ধরে ব্যবহার ও মোছার ফলে রং ও উজ্জ্বলতার ধীরে ধীরে পরিবর্তনকে বোঝায়। নতুন পাত্রের শুষ্ক, রুক্ষ অনুভূতি নরম হয়ে শান্ত ঔজ্জ্বল্যে পরিণত হলে লোকেরা প্রায়ই বলে প্যাটিনা তৈরি হয়েছে। গল্পে আরও বলা হয়, ভালোভাবে যত্ন নেওয়া পাত্রে সাধারণ গরম পানি ঢাললেও চায়ের সুবাস আসতে পারে। Yanghu মানে ব্যবহৃত পাতা বা পুরু ময়লার স্তর পাত্রে রেখে দেওয়া নয়। ব্যবহারের পর পাতা ফেলে দিতে হবে, পাত্র ধুয়ে নিতে হবে এবং শুকানোর জন্য ঢাকনা খোলা রাখতে হবে।"
+    },
+    {
+     "h": "পৃষ্ঠে আসলে যা থেকে যায়",
+     "p": "তাইওয়ানের গবেষকরা ওলং চা ও পুরনো ওলং চায়ের জন্য ব্যবহৃত জিশা ও ঝুনি পাত্র থেকে পানিরোধী পাতলা স্তর সংগ্রহ করে গ্যাস ক্রোমাটোগ্রাফি-ম্যাস স্পেকট্রোমেট্রি দিয়ে বিশ্লেষণ করেন। স্তরটি মূলত ফ্যাটি অ্যাসিড ও লিনিয়ার হাইড্রোকার্বন দিয়ে গঠিত ছিল, বিশেষ করে পালমিটিক অ্যাসিড ও স্টিয়ারিক অ্যাসিডে সমৃদ্ধ। তাজা পাতা, তৈরি চা, চায়ের লিকার ও তার বাষ্পে ফ্যাটি অ্যাসিডের তুলনা করেও গবেষকরা সিদ্ধান্তে পৌঁছান যে স্তরের বেশির ভাগই চায়ের লাইপোফিলিক পদার্থ থেকে এসেছে। অর্থাৎ, ভালোভাবে ব্যবহৃত পাত্রে চায়ের বস্তুগত চিহ্ন সত্যিই থেকে যেতে পারে।"
+    },
+    {
+     "h": "উজ্জ্বলতা কেন তৈরি হয়",
+     "p": "পোড়ানো জিশা কাঠামোতে বিভিন্ন আকারের সূক্ষ্ম ছিদ্র থাকে। চায়ের লাইপোফিলিক পদার্থ পৃষ্ঠে ও তার কাছাকাছি জমতে থাকলে হাত বা কাপড় দিয়ে বারবার মোছা সেই পৃষ্ঠকে আরও সমান করতে পারে, ফলে আলো কম ছড়িয়ে পড়ে এবং নরম উজ্জ্বলতা হিসেবে দেখা যায়। তবে ছিদ্রের গঠন মাটি ও পোড়ানোর তাপমাত্রা অনুযায়ী ভিন্ন হয়, তাই সব জিশা পাত্র একই গতিতে বদলায় না। তেল দিয়ে জোর করে তৈরি উজ্জ্বলতা ব্যবহারের চিহ্নের মতো নয়; আঠালোভাব বা খারাপ গন্ধকে যত্ন নয়, দূষণ হিসেবে দেখা উচিত।"
+    },
+    {
+     "h": "একটি পাত্র কি শুধু একটি চায়ের জন্যই হতে হবে?",
+     "p": "এক পাত্রে এক চা-এর রীতি সুবাস মিশে যাওয়া কমানোর জন্য। পৃষ্ঠে লাইপোফিলিক পদার্থ থেকে যায়—এই প্রমাণ নিজে থেকে দেখায় না আগের চায়ের সুবাস পরের চায়ে কতটা যায়। তীব্র সুবাসের চা ও সূক্ষ্ম চা পালাক্রমে ব্যবহার করলে পার্থক্য বোঝা যেতে পারে, কিন্তু একই ধরনের চা একই পাত্রে ব্যবহার বিজ্ঞানসম্মতভাবে নিষিদ্ধ বলার মতো যথেষ্ট প্রমাণ নেই। শুধু খুব ভিন্ন সুবাসের চা আলাদা রাখাও একটি বাস্তবসম্মত পছন্দ, যা নির্ভর করে আপনি কতগুলো পাত্র ও চা ব্যবহার করেন তার ওপর।"
+    },
+    {
+     "h": "বিজ্ঞান ও রোমান্সের মাঝখানে",
+     "p": "বর্তমান প্রমাণ একটি বিষয়ে স্পষ্ট: দীর্ঘদিন ব্যবহৃত জিশা পাত্রের পৃষ্ঠে চায়ের পদার্থ জমতে পারে এবং সেই পরিবর্তন উজ্জ্বলতার একটি অংশ ব্যাখ্যা করে। এটি এখনো দেখায়নি যে স্তরটি অবশ্যই স্বাদ উন্নত করে বা নির্দিষ্ট সুবাস দীর্ঘদিন ধরে রাখে। তাই yanghu-কে এমন সংস্কৃতি হিসেবে বোঝাই সবচেয়ে ভালো যেখানে বিজ্ঞানসম্মতভাবে পর্যবেক্ষণযোগ্য চিহ্ন একসঙ্গে কাটানো সময়ের রোমান্সের সঙ্গে মিশে থাকে। ঘন ঘন চা বানানো, পরিষ্কারভাবে ধোয়া ও ভালোভাবে শুকানো রং জোর করে আনার চেষ্টার চেয়ে পাত্রের যত্ন বেশি স্থায়ীভাবে করবে।"
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvad yanghu betyder",
+     "p": "Yanghu (養壺) beskriver den gradvise ændring i farve og glans, når en uglaseret zisha-tekande bruges og tørres af over lang tid. Når den tørre, ru fornemmelse af en ny kande blødgøres til en rolig glans, siger man ofte, at der er dannet en patina. Historier hævder også, at rent varmt vand hældt i en velindarbejdet kande kan bære en tearoma. Yanghu betyder ikke at efterlade brugte blade eller et tykt lag snavs i kanden. Efter brug bør bladene fjernes, kanden skylles, og låget efterlades åbent, så den kan tørre."
+    },
+    {
+     "h": "Hvad der faktisk forbliver på overfladen",
+     "p": "Forskere i Taiwan udvandt den vandafvisende film fra zisha- og zhuni-kander, der var brugt til oolong-te og lagret oolong-te, og analyserede den med gaskromatografi-massespektrometri. Filmen bestod hovedsageligt af fedtsyrer og lineære kulbrinter og var særligt rig på palmitinsyre og stearinsyre. Ved også at sammenligne fedtsyrerne i friske blade, fremstillet te, infusionen og dens damp konkluderede forskerne, at en stor del af filmen kom fra lipofile stoffer i teen. Med andre ord kan et materielt spor af te virkelig forblive på en meget brugt kande."
+    },
+    {
+     "h": "Hvorfor glansen udvikler sig",
+     "p": "Et brændt zisha-legeme indeholder fine porer af forskellige størrelser. Når lipofile stoffer fra te samler sig på og nær overfladen, kan gentagen aftørring med hånd eller klud gøre overfladen mere jævn, så lyset spredes mindre og fremstår som en blød glans. Porestrukturen varierer dog med ler og brændingstemperatur, så ikke alle zisha-kander ændrer sig i samme tempo. En glans tvunget frem med olie er ikke det samme som et brugsspor; klæbrighed eller en fremmed lugt bør betragtes som forurening, ikke indarbejdning."
+    },
+    {
+     "h": "Skal én kande kun tjene én te?",
+     "p": "Skikken med én kande til én te har til formål at mindske blandingen af aromaer. Bevis for, at lipofile stoffer forbliver på overfladen, viser i sig selv ikke, hvor meget aroma fra en tidligere te der overføres til den næste. At veksle mellem en stærkt duftende te og en delikat te kan gøre en forskel mærkbar, men der er ikke tilstrækkelige beviser for at sige, at brug af lignende teer i samme kande er videnskabeligt forbudt. Kun at adskille teer med meget forskellige aromaer er også et praktisk valg, afhængigt af hvor mange kander og teer du bruger."
+    },
+    {
+     "h": "Mellem videnskab og romantik",
+     "p": "De nuværende beviser er klare på ét punkt: stoffer fra te kan samle sig på overfladen af en længe brugt zisha-kande, og den ændring forklarer en del af glansen. De har endnu ikke vist, at filmen nødvendigvis forbedrer smagen eller bevarer en bestemt aroma i lang tid. Yanghu forstås derfor bedst som en kultur, hvor et videnskabeligt observerbart spor overlapper med romantikken ved tid tilbragt sammen. At brygge ofte, skylle rent og tørre grundigt vil indarbejde en kande mere varigt end at forsøge at tvinge dens farve frem."
+    }
+   ],
+   "de": [
+    {
+     "h": "Was Yanghu bedeutet",
+     "p": "Yanghu (養壺) bezeichnet die allmähliche Veränderung von Farbe und Glanz, wenn eine unglasierte Zisha-Kanne über lange Zeit benutzt und abgewischt wird. Wenn sich das trockene, raue Gefühl einer neuen Kanne zu einem ruhigen Glanz mildert, sagt man oft, es habe sich eine Patina gebildet. Es wird auch erzählt, dass reines heißes Wasser in einer gut eingearbeiteten Kanne ein Teearoma tragen könne. Yanghu bedeutet nicht, verbrauchte Blätter oder eine dicke Schmutzschicht in der Kanne zu lassen. Nach dem Gebrauch sollten die Blätter entfernt, die Kanne ausgespült und der Deckel zum Trocknen offen gelassen werden."
+    },
+    {
+     "h": "Was tatsächlich auf der Oberfläche bleibt",
+     "p": "Forscher in Taiwan extrahierten den wasserabweisenden Film von Zisha- und Zhuni-Kannen, die für Oolong-Tee und gereiften Oolong-Tee verwendet worden waren, und analysierten ihn mittels Gaschromatographie-Massenspektrometrie. Der Film bestand hauptsächlich aus Fettsäuren und linearen Kohlenwasserstoffen und war besonders reich an Palmitinsäure und Stearinsäure. Durch den Vergleich der Fettsäuren in frischen Blättern, hergestelltem Tee, dem Aufguss und dessen Dampf kamen die Forscher zu dem Schluss, dass ein Großteil des Films aus lipophilen Stoffen des Tees stammte. Mit anderen Worten: Eine materielle Spur des Tees kann tatsächlich auf einer viel benutzten Kanne zurückbleiben."
+    },
+    {
+     "h": "Warum der Glanz entsteht",
+     "p": "Ein gebrannter Zisha-Scherben enthält feine Poren unterschiedlicher Größe. Wenn sich lipophile Stoffe aus dem Tee auf und nahe der Oberfläche ansammeln, kann wiederholtes Abwischen mit Hand oder Tuch diese Oberfläche gleichmäßiger machen, sodass Licht weniger gestreut wird und als sanfter Glanz erscheint. Die Porenstruktur variiert jedoch je nach Ton und Brenntemperatur, sodass sich nicht jede Zisha-Kanne gleich schnell verändert. Ein mit Öl erzwungener Glanz ist nicht dasselbe wie eine Gebrauchsspur; Klebrigkeit oder ein Fremdgeruch sollten als Verunreinigung, nicht als Einarbeitung, behandelt werden."
+    },
+    {
+     "h": "Muss eine Kanne nur einem Tee dienen?",
+     "p": "Der Brauch, eine Kanne für einen Tee zu verwenden, soll die Vermischung von Aromen verringern. Der Nachweis, dass lipophile Stoffe auf der Oberfläche zurückbleiben, zeigt für sich allein nicht, wie viel Aroma eines vorherigen Tees auf den nächsten übergeht. Der Wechsel zwischen einem stark duftenden und einem feinen Tee kann einen Unterschied spürbar machen, aber es gibt nicht genügend Belege dafür, dass die Verwendung ähnlicher Tees in derselben Kanne wissenschaftlich verboten wäre. Nur Tees mit sehr unterschiedlichen Aromen zu trennen, ist ebenfalls eine praktische Wahl, je nachdem, wie viele Kannen und Tees man verwendet."
+    },
+    {
+     "h": "Zwischen Wissenschaft und Romantik",
+     "p": "Die gegenwärtigen Belege sind in einem Punkt klar: Stoffe aus Tee können sich auf der Oberfläche einer lange benutzten Zisha-Kanne ansammeln, und diese Veränderung erklärt einen Teil des Glanzes. Sie haben noch nicht gezeigt, dass der Film den Geschmack notwendigerweise verbessert oder ein bestimmtes Aroma lange bewahrt. Yanghu lässt sich daher am besten als eine Kultur verstehen, in der eine wissenschaftlich beobachtbare Spur mit der Romantik der gemeinsam verbrachten Zeit zusammentrifft. Häufiges Aufbrühen, sauberes Ausspülen und gründliches Trocknen werden eine Kanne dauerhafter einarbeiten als der Versuch, ihre Farbe zu erzwingen."
+    }
+   ],
+   "en": [
+    {
+     "h": "What yanghu means",
+     "p": "Yanghu (養壺) describes the gradual change in colour and sheen as an unglazed zisha teapot is used and wiped over a long period. When the dry, rough feel of a new pot softens into a quiet lustre, people often say a patina has formed. Stories also claim that plain hot water poured into a well-seasoned pot can carry a tea aroma. Yanghu does not mean leaving spent leaves or a thick layer of grime in the pot. After use, the leaves should be removed, the pot rinsed, and the lid left open so it can dry."
+    },
+    {
+     "h": "What actually remains on the surface",
+     "p": "Researchers in Taiwan extracted the water-resistant film from zisha and zhuni pots used for oolong tea and aged oolong tea and analysed it by gas chromatography-mass spectrometry. The film consisted mainly of fatty acids and linear hydrocarbons, particularly rich in palmitic acid and stearic acid. By also comparing the fatty acids in fresh leaves, manufactured tea, the infusion and its vapour, the researchers concluded that much of the film came from lipophilic substances in the tea. In other words, a material trace of tea really can remain on a well-used pot."
+    },
+    {
+     "h": "Why the sheen develops",
+     "p": "A fired zisha body contains fine pores of different sizes. As lipophilic substances from tea accumulate on and near the surface, repeated wiping by hand or cloth can make that surface more even, so light scatters less and appears as a soft sheen. Pore structure varies with clay and firing temperature, however, so not every zisha pot changes at the same rate. A shine forced with oil is not the same as a trace of use; stickiness or an off odour should be treated as contamination, not seasoning."
+    },
+    {
+     "h": "Must one pot serve only one tea?",
+     "p": "The custom of one pot for one tea is intended to reduce the mixing of aromas. Evidence that lipophilic substances remain on the surface does not by itself show how much aroma from a previous tea transfers to the next one. Alternating a strongly scented tea with a delicate one may make a difference noticeable, but there is not enough evidence to say that using similar teas in the same pot is scientifically forbidden. Separating only teas with very different aromas is also a practical choice, depending on how many pots and teas you use."
+    },
+    {
+     "h": "Between science and romance",
+     "p": "The current evidence is clear on one point: substances from tea can accumulate on the surface of a long-used zisha pot, and that change explains part of the sheen. It has not yet shown that the film necessarily improves flavour or preserves a particular aroma for a long time. Yanghu is therefore best understood as a culture where a scientifically observable trace overlaps with the romance of time spent together. Brewing often, rinsing cleanly and drying thoroughly will season a pot more lastingly than trying to force its colour."
+    }
+   ],
+   "es": [
+    {
+     "h": "Qué significa yanghu",
+     "p": "Yanghu (養壺) describe el cambio gradual de color y brillo cuando una tetera de zisha sin esmaltar se usa y se limpia durante un largo periodo. Cuando la sensación seca y áspera de una tetera nueva se suaviza hasta un lustre discreto, a menudo se dice que se ha formado una pátina. También se cuenta que el agua caliente sola vertida en una tetera bien curada puede llevar aroma a té. Yanghu no significa dejar hojas usadas ni una gruesa capa de suciedad en la tetera. Después de usarla, hay que retirar las hojas, enjuagar la tetera y dejar la tapa abierta para que se seque."
+    },
+    {
+     "h": "Qué permanece realmente en la superficie",
+     "p": "Investigadores en Taiwán extrajeron la película resistente al agua de teteras de zisha y zhuni usadas para té oolong y té oolong añejado y la analizaron mediante cromatografía de gases-espectrometría de masas. La película consistía principalmente en ácidos grasos e hidrocarburos lineales, especialmente rica en ácido palmítico y ácido esteárico. Al comparar también los ácidos grasos de las hojas frescas, el té manufacturado, la infusión y su vapor, los investigadores concluyeron que gran parte de la película procedía de sustancias lipofílicas del té. En otras palabras, una huella material del té realmente puede permanecer en una tetera muy usada."
+    },
+    {
+     "h": "Por qué se desarrolla el brillo",
+     "p": "Un cuerpo de zisha cocido contiene poros finos de distintos tamaños. A medida que las sustancias lipofílicas del té se acumulan en la superficie y cerca de ella, limpiar repetidamente con la mano o un paño puede hacer esa superficie más uniforme, de modo que la luz se dispersa menos y aparece como un brillo suave. Sin embargo, la estructura de los poros varía según la arcilla y la temperatura de cocción, por lo que no todas las teteras de zisha cambian al mismo ritmo. Un brillo forzado con aceite no es lo mismo que una huella de uso; la pegajosidad o un mal olor deben tratarse como contaminación, no como curado."
+    },
+    {
+     "h": "¿Debe una tetera servir solo para un té?",
+     "p": "La costumbre de una tetera para un té pretende reducir la mezcla de aromas. La evidencia de que sustancias lipofílicas permanecen en la superficie no muestra por sí sola cuánto aroma de un té anterior se transfiere al siguiente. Alternar un té muy aromático con uno delicado puede hacer perceptible una diferencia, pero no hay evidencia suficiente para decir que usar tés similares en la misma tetera esté científicamente prohibido. Separar solo los tés con aromas muy diferentes también es una elección práctica, según cuántas teteras y tés uses."
+    },
+    {
+     "h": "Entre la ciencia y el romanticismo",
+     "p": "La evidencia actual es clara en un punto: sustancias del té pueden acumularse en la superficie de una tetera de zisha usada durante mucho tiempo, y ese cambio explica parte del brillo. Aún no ha demostrado que la película mejore necesariamente el sabor o conserve un aroma particular durante mucho tiempo. Por tanto, el yanghu se entiende mejor como una cultura donde una huella científicamente observable se superpone con el romanticismo del tiempo compartido. Infusionar a menudo, enjuagar limpiamente y secar bien curará una tetera de forma más duradera que intentar forzar su color."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mitä yanghu tarkoittaa",
+     "p": "Yanghu (養壺) kuvaa värin ja kiillon asteittaista muutosta, kun lasittamatonta zisha-teekannua käytetään ja pyyhitään pitkään. Kun uuden kannun kuiva, karkea tuntuma pehmenee rauhalliseksi kiilloksi, sanotaan usein, että patinaa on muodostunut. Tarinoissa väitetään myös, että hyvin sisäänajettuun kannuun kaadettu puhdas kuuma vesi voi kantaa teen aromia. Yanghu ei tarkoita käytettyjen lehtien tai paksun likakerroksen jättämistä kannuun. Käytön jälkeen lehdet tulisi poistaa, kannu huuhdella ja kansi jättää auki, jotta se voi kuivua."
+    },
+    {
+     "h": "Mitä pinnalle todella jää",
+     "p": "Taiwanilaiset tutkijat uuttivat vettä hylkivän kalvon zisha- ja zhuni-kannuista, joita oli käytetty oolong-teehen ja kypsytettyyn oolong-teehen, ja analysoivat sen kaasukromatografia-massaspektrometrialla. Kalvo koostui pääasiassa rasvahapoista ja lineaarisista hiilivedyistä ja oli erityisen runsas palmitiinihapon ja steariinihapon suhteen. Vertaamalla myös tuoreiden lehtien, valmistetun teen, haudukkeen ja sen höyryn rasvahappoja tutkijat päättelivät, että suuri osa kalvosta oli peräisin teen lipofiilisista aineista. Toisin sanoen teen aineellinen jälki voi todella jäädä paljon käytettyyn kannuun."
+    },
+    {
+     "h": "Miksi kiilto kehittyy",
+     "p": "Poltettu zisha-runko sisältää erikokoisia hienoja huokosia. Kun teen lipofiiliset aineet kerääntyvät pinnalle ja sen lähelle, toistuva pyyhkiminen kädellä tai liinalla voi tehdä pinnasta tasaisemman, jolloin valo siroaa vähemmän ja näkyy pehmeänä kiiltona. Huokosrakenne kuitenkin vaihtelee saven ja polttolämpötilan mukaan, joten kaikki zisha-kannut eivät muutu samalla nopeudella. Öljyllä pakotettu kiilto ei ole sama kuin käytön jälki; tahmeutta tai vierasta hajua tulisi pitää likaantumisena, ei sisäänajona."
+    },
+    {
+     "h": "Pitääkö yhden kannun palvella vain yhtä teetä?",
+     "p": "Yhden kannun yhden teen tapa on tarkoitettu vähentämään aromien sekoittumista. Todiste siitä, että lipofiiliset aineet jäävät pinnalle, ei itsessään osoita, kuinka paljon edellisen teen aromia siirtyy seuraavaan. Voimakkaasti tuoksuvan teen ja hienovaraisen teen vuorottelu voi tehdä eron huomattavaksi, mutta ei ole riittävästi todisteita sanoa, että samankaltaisten teiden käyttö samassa kannussa olisi tieteellisesti kiellettyä. Vain hyvin erilaisten aromien teiden erottaminen on myös käytännöllinen valinta riippuen siitä, kuinka monta kannua ja teetä käytät."
+    },
+    {
+     "h": "Tieteen ja romantiikan välillä",
+     "p": "Nykyiset todisteet ovat selkeitä yhdessä asiassa: teen aineet voivat kerääntyä pitkään käytetyn zisha-kannun pinnalle, ja tämä muutos selittää osan kiillosta. Ne eivät ole vielä osoittaneet, että kalvo välttämättä parantaa makua tai säilyttää tietyn aromin pitkään. Yanghu ymmärretään siksi parhaiten kulttuurina, jossa tieteellisesti havaittava jälki limittyy yhdessä vietetyn ajan romantiikan kanssa. Usein hauduttaminen, puhtaasti huuhteleminen ja perusteellinen kuivaaminen ajavat kannun sisään kestävämmmin kuin sen värin pakottaminen."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Ce que signifie yanghu",
+     "p": "Le yanghu (養壺) décrit le changement progressif de couleur et d'éclat lorsqu'une théière en zisha non émaillée est utilisée et essuyée pendant une longue période. Quand la sensation sèche et rugueuse d'une théière neuve s'adoucit en un lustre discret, on dit souvent qu'une patine s'est formée. On raconte aussi que de l'eau chaude nature versée dans une théière bien culottée peut porter un arôme de thé. Le yanghu ne signifie pas laisser des feuilles usagées ou une épaisse couche de crasse dans la théière. Après usage, il faut retirer les feuilles, rincer la théière et laisser le couvercle ouvert pour qu'elle sèche."
+    },
+    {
+     "h": "Ce qui reste réellement à la surface",
+     "p": "Des chercheurs à Taïwan ont extrait le film résistant à l'eau de théières en zisha et en zhuni utilisées pour du thé oolong et du thé oolong vieilli et l'ont analysé par chromatographie en phase gazeuse-spectrométrie de masse. Le film était constitué principalement d'acides gras et d'hydrocarbures linéaires, particulièrement riche en acide palmitique et en acide stéarique. En comparant aussi les acides gras des feuilles fraîches, du thé manufacturé, de l'infusion et de sa vapeur, les chercheurs ont conclu qu'une grande partie du film provenait de substances lipophiles du thé. Autrement dit, une trace matérielle du thé peut réellement rester sur une théière bien utilisée."
+    },
+    {
+     "h": "Pourquoi l'éclat se développe",
+     "p": "Un corps en zisha cuit contient de fins pores de tailles différentes. À mesure que les substances lipophiles du thé s'accumulent à la surface et près de celle-ci, des essuyages répétés à la main ou au chiffon peuvent rendre cette surface plus régulière, de sorte que la lumière se diffuse moins et apparaît comme un éclat doux. La structure des pores varie toutefois selon l'argile et la température de cuisson, si bien que toutes les théières en zisha ne changent pas au même rythme. Un brillant forcé à l'huile n'est pas la même chose qu'une trace d'usage ; un aspect collant ou une mauvaise odeur doit être traité comme une contamination, non comme un culottage."
+    },
+    {
+     "h": "Une théière doit-elle servir à un seul thé ?",
+     "p": "La coutume d'une théière pour un thé vise à réduire le mélange des arômes. La preuve que des substances lipophiles restent à la surface ne montre pas à elle seule quelle quantité d'arôme d'un thé précédent passe au suivant. Alterner un thé fortement parfumé et un thé délicat peut rendre une différence perceptible, mais il n'y a pas assez de preuves pour dire qu'utiliser des thés semblables dans la même théière est scientifiquement interdit. Ne séparer que les thés aux arômes très différents est aussi un choix pratique, selon le nombre de théières et de thés que vous utilisez."
+    },
+    {
+     "h": "Entre science et romantisme",
+     "p": "Les preuves actuelles sont claires sur un point : des substances du thé peuvent s'accumuler à la surface d'une théière en zisha utilisée longtemps, et ce changement explique une partie de l'éclat. Elles n'ont pas encore montré que le film améliore nécessairement la saveur ou conserve un arôme particulier pendant longtemps. Le yanghu se comprend donc mieux comme une culture où une trace scientifiquement observable se superpose au romantisme du temps passé ensemble. Infuser souvent, rincer proprement et sécher soigneusement culottera une théière plus durablement qu'essayer de forcer sa couleur."
+    }
+   ],
+   "he": [
+    {
+     "h": "מה פירוש yanghu",
+     "p": "Yanghu (養壺) מתאר את השינוי ההדרגתי בצבע ובברק כאשר קנקן תה זישה לא מזוגג משמש ומנוגב לאורך זמן רב. כאשר התחושה היבשה והמחוספסת של קנקן חדש מתרככת לברק שקט, אנשים אומרים לעיתים קרובות שנוצרה פטינה. סיפורים גם טוענים שמים חמים רגילים שנמזגים לקנקן מטופח היטב יכולים לשאת ניחוח תה. Yanghu אינו פירושו להשאיר עלים משומשים או שכבת לכלוך עבה בקנקן. לאחר השימוש יש להוציא את העלים, לשטוף את הקנקן ולהשאיר את המכסה פתוח כדי שיתייבש."
+    },
+    {
+     "h": "מה באמת נשאר על פני השטח",
+     "p": "חוקרים בטאיוואן מיצו את הקרום העמיד במים מקנקני זישה ו-zhuni ששימשו לתה אולונג ותה אולונג מיושן וניתחו אותו בכרומטוגרפיית גז-ספקטרומטריית מסות. הקרום הורכב בעיקר מחומצות שומן ופחמימנים לינאריים, ועשיר במיוחד בחומצה פלמיטית ובחומצה סטארית. בהשוואת חומצות השומן גם בעלים טריים, בתה מעובד, בחליטה ובאדיה, הסיקו החוקרים שרוב הקרום בא מחומרים ליפופיליים בתה. במילים אחרות, עקבה חומרית של תה באמת יכולה להישאר על קנקן בשימוש טוב."
+    },
+    {
+     "h": "מדוע הברק מתפתח",
+     "p": "גוף זישה שרוף מכיל נקבוביות עדינות בגדלים שונים. ככל שחומרים ליפופיליים מן התה מצטברים על פני השטח וסמוך להם, ניגוב חוזר ביד או במטלית יכול להפוך את פני השטח לאחידים יותר, כך שהאור מתפזר פחות ומופיע כברק רך. עם זאת, מבנה הנקבוביות משתנה לפי החימר וטמפרטורת השריפה, ולכן לא כל קנקני הזישה משתנים באותו קצב. ברק שנכפה בשמן אינו כמו עקבת שימוש; דביקות או ריח רע יש לראות כזיהום, לא כטיפוח."
+    },
+    {
+     "h": "האם קנקן אחד חייב לשרת רק תה אחד?",
+     "p": "מנהג קנקן אחד לתה אחד נועד להפחית ערבוב ניחוחות. ראיה שחומרים ליפופיליים נשארים על פני השטח אינה מראה כשלעצמה כמה ניחוח מן התה הקודם עובר לתה הבא. חילופין בין תה בעל ניחוח חזק לתה עדין עשויים להפוך הבדל למורגש, אך אין די ראיות לומר ששימוש בתה דומה באותו קנקן אסור מבחינה מדעית. הפרדה רק של תה בעל ניחוחות שונים מאוד היא גם בחירה מעשית, בהתאם למספר הקנקנים והתה שאתה משתמש בהם."
+    },
+    {
+     "h": "בין מדע לרומנטיקה",
+     "p": "הראיות הנוכחיות ברורות בנקודה אחת: חומרים מן התה יכולים להצטבר על פני השטח של קנקן זישה בשימוש ממושך, ושינוי זה מסביר חלק מן הברק. הן עדיין לא הראו שהקרום בהכרח משפר טעם או שומר ניחוח מסוים לאורך זמן. לכן yanghu מובן בצורה הטובה ביותר כתרבות שבה עקבה הניתנת לצפייה מדעית חופפת לרומנטיקה של זמן שבילה יחד. חליטה תכופה, שטיפה נקייה וייבוש יסודי יטפחו קנקן לאורך זמן יותר מניסיון לכפות את צבעו."
+    }
+   ],
+   "hi": [
+    {
+     "h": "यांगहू क्या है",
+     "p": "यांगहू (養壺) का अर्थ है बिना ग्लेज़ वाली ज़िशा चायदानी को लंबे समय तक उपयोग और पोंछते रहने से उसकी सतह के रंग और चमक में धीरे-धीरे होने वाला परिवर्तन। जब नई चायदानी का सूखा और खुरदरा एहसास घटता है और हल्की चमक आ जाती है, तो अक्सर कहा जाता है कि उस पर पातिना बन गया है। यह भी कहा जाता है कि अच्छी तरह साधी गई चायदानी में केवल सादा गर्म पानी डालने पर भी चाय की सुगंध आ सकती है। लेकिन यांगहू का मतलब चाय की पत्तियों के अवशेष या गंदगी की मोटी परत छोड़ना नहीं है। उपयोग के बाद पत्तियाँ निकालना, चायदानी को धोना और ढक्कन खोलकर सुखाना मूल देखभाल का हिस्सा है।"
+    },
+    {
+     "h": "सतह पर वास्तव में क्या रहता है",
+     "p": "ताइवान के शोधकर्ताओं ने ऊलोंग चाय और पुरानी ऊलोंग चाय बनाने में उपयोग हुई ज़िशा और झूनी चायदानी की सतह से जल-प्रतिरोधी परत निकाली और गैस क्रोमैटोग्राफी-मास स्पेक्ट्रोमेट्री से उसका विश्लेषण किया। परत में मुख्यतः वसा अम्ल और सीधी शृंखला वाले हाइड्रोकार्बन मिले, विशेष रूप से पाल्मिटिक अम्ल और स्टीयरिक अम्ल प्रचुर थे। शोधकर्ताओं ने ताज़ी पत्तियों, तैयार चाय, बनी हुई चाय और उसकी भाप के वसा अम्ल संघटन की भी तुलना की और माना कि परत का बड़ा हिस्सा चाय से आए वसा में घुलनशील पदार्थों से बना था। अर्थात लंबे समय तक उपयोग हुई चायदानी की सतह पर चाय का निशान पदार्थ के रूप में रह सकता है, यह प्रयोग से पुष्ट होता है।"
+    },
+    {
+     "h": "चमक क्यों बनती है",
+     "p": "ज़िशा मिट्टी से पके शरीर में अलग-अलग आकार के सूक्ष्म छिद्र बिखरे होते हैं। चाय के वसा में घुलनशील पदार्थ सतह और छिद्रों के पास धीरे-धीरे जमा होते हैं, और हाथ या कपड़े से बार-बार पोंछने का घर्षण सतह को अधिक समतल करता है, तो प्रकाश कम बिखरता है और हल्की चमक दिख सकती है। लेकिन छिद्रों का आकार और मात्रा मिट्टी और पकाने के तापमान के अनुसार बदलती है, इसलिए हर ज़िशा चायदानी एक ही गति से नहीं बदलती। तेल लगाकर जबरन बनाई गई चमक उपयोग के निशान जैसी नहीं होती; यदि चिपचिपापन या गंध रह जाए तो उसे यांगहू नहीं, संदूषण मानना चाहिए।"
+    },
+    {
+     "h": "क्या एक चायदानी, एक चाय का नियम ज़रूरी है",
+     "p": "एक चायदानी में केवल एक प्रकार की चाय बनाने का प्रचलन सुगंधों के मिश्रण को कम करने के लिए है। केवल इस शोध से कि वसा में घुलनशील पदार्थ सतह पर रहते हैं, यह नहीं जाना जा सकता कि पिछली चाय की सुगंध अगली चाय में कितनी जाएगी। तेज़ सुगंध वाली और नाज़ुक चाय बारी-बारी से बनाने पर अंतर महसूस हो सकता है, लेकिन यह कहने के लिए पर्याप्त आधार नहीं है कि समान श्रेणी की चाय उसी चायदानी में बनाना वैज्ञानिक रूप से वर्जित है। चायदानी की संख्या और पी जाने वाली चाय की विविधता के अनुसार, केवल बहुत अलग सुगंध वाली चायों को अलग रखना भी व्यावहारिक विकल्प है।"
+    },
+    {
+     "h": "विज्ञान और रोमांस के बीच",
+     "p": "वर्तमान प्रमाण जो कहते हैं वह स्पष्ट है: लंबे समय तक उपयोग हुई ज़िशा चायदानी की सतह पर चाय से आए पदार्थ जमा हो सकते हैं, और यह परिवर्तन चमक के एक हिस्से को समझाता है। लेकिन यह निष्कर्ष अभी नहीं निकला है कि वह परत चाय का स्वाद निश्चित रूप से बेहतर करती है या किसी विशेष सुगंध को लंबे समय तक बनाए रखती है। इसलिए यांगहू को ऐसी संस्कृति समझना अधिक सही है जिसमें विज्ञान से समझाया जा सकने वाला निशान और साथ बिताए समय को महत्व देने वाला रोमांस दोनों जुड़े हैं। जबरन रंग लाने की कोशिश से बेहतर है बार-बार चाय बनाना, साफ़ धोना और अच्छी तरह सुखाना; यही सबसे लंबे समय तक चलने वाली साधना है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Apa arti yanghu",
+     "p": "Yanghu (養壺) menggambarkan perubahan warna dan kilau secara bertahap saat teko zisha tanpa glasir digunakan dan dilap dalam jangka waktu lama. Ketika rasa kering dan kasar pada teko baru melunak menjadi kilau yang tenang, orang sering mengatakan patina telah terbentuk. Cerita juga mengklaim bahwa air panas biasa yang dituangkan ke dalam teko yang terawat baik dapat membawa aroma teh. Yanghu tidak berarti membiarkan daun bekas atau lapisan kotoran tebal di dalam teko. Setelah digunakan, daun harus dibuang, teko dibilas, dan tutup dibiarkan terbuka agar dapat kering."
+    },
+    {
+     "h": "Apa yang sebenarnya tertinggal di permukaan",
+     "p": "Para peneliti di Taiwan mengekstrak lapisan tipis tahan air dari teko zisha dan zhuni yang digunakan untuk teh oolong dan teh oolong tua, lalu menganalisisnya dengan kromatografi gas-spektrometri massa. Lapisan itu terutama terdiri atas asam lemak dan hidrokarbon linear, terutama kaya akan asam palmitat dan asam stearat. Dengan juga membandingkan asam lemak dalam daun segar, teh jadi, seduhan, dan uapnya, para peneliti menyimpulkan bahwa sebagian besar lapisan itu berasal dari zat lipofilik dalam teh. Dengan kata lain, jejak material teh benar-benar dapat tertinggal pada teko yang sering digunakan."
+    },
+    {
+     "h": "Mengapa kilau berkembang",
+     "p": "Badan zisha yang dibakar mengandung pori-pori halus dengan berbagai ukuran. Saat zat lipofilik dari teh terakumulasi di permukaan dan di dekatnya, pengelapan berulang dengan tangan atau kain dapat membuat permukaan itu lebih rata, sehingga cahaya lebih sedikit menyebar dan tampak sebagai kilau lembut. Namun, struktur pori bervariasi menurut tanah liat dan suhu pembakaran, sehingga tidak semua teko zisha berubah dengan kecepatan yang sama. Kilau yang dipaksakan dengan minyak tidak sama dengan jejak penggunaan; rasa lengket atau bau tidak sedap harus dianggap sebagai kontaminasi, bukan perawatan."
+    },
+    {
+     "h": "Haruskah satu teko hanya untuk satu teh?",
+     "p": "Kebiasaan satu teko untuk satu teh dimaksudkan untuk mengurangi pencampuran aroma. Bukti bahwa zat lipofilik tertinggal di permukaan dengan sendirinya tidak menunjukkan seberapa banyak aroma dari teh sebelumnya berpindah ke teh berikutnya. Bergantian menggunakan teh beraroma kuat dengan teh yang lembut dapat membuat perbedaan terasa, tetapi tidak ada cukup bukti untuk mengatakan bahwa menggunakan teh serupa dalam teko yang sama dilarang secara ilmiah. Memisahkan hanya teh dengan aroma yang sangat berbeda juga merupakan pilihan praktis, tergantung pada berapa banyak teko dan teh yang Anda gunakan."
+    },
+    {
+     "h": "Antara sains dan romansa",
+     "p": "Bukti saat ini jelas dalam satu hal: zat dari teh dapat terakumulasi di permukaan teko zisha yang lama digunakan, dan perubahan itu menjelaskan sebagian kilau. Bukti itu belum menunjukkan bahwa lapisan tersebut pasti memperbaiki rasa atau mempertahankan aroma tertentu untuk waktu lama. Karena itu, yanghu paling baik dipahami sebagai budaya tempat jejak yang dapat diamati secara ilmiah tumpang tindih dengan romansa waktu yang dihabiskan bersama. Sering menyeduh, membilas hingga bersih, dan mengeringkan secara menyeluruh akan merawat teko lebih tahan lama daripada mencoba memaksakan warnanya."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cosa significa yanghu",
+     "p": "Yanghu (養壺) descrive il graduale cambiamento di colore e lucentezza quando una teiera in zisha non smaltata viene usata e strofinata per un lungo periodo. Quando la sensazione secca e ruvida di una teiera nuova si ammorbidisce in un lustro discreto, si dice spesso che si è formata una patina. Si racconta anche che l'acqua calda semplice versata in una teiera ben stagionata possa portare un aroma di tè. Yanghu non significa lasciare foglie usate o uno spesso strato di sporcizia nella teiera. Dopo l'uso, le foglie vanno rimosse, la teiera risciacquata e il coperchio lasciato aperto perché si asciughi."
+    },
+    {
+     "h": "Che cosa resta davvero sulla superficie",
+     "p": "Ricercatori a Taiwan hanno estratto il film resistente all'acqua da teiere in zisha e zhuni usate per tè oolong e tè oolong invecchiato e lo hanno analizzato mediante gascromatografia-spettrometria di massa. Il film era costituito principalmente da acidi grassi e idrocarburi lineari, particolarmente ricco di acido palmitico e acido stearico. Confrontando anche gli acidi grassi nelle foglie fresche, nel tè lavorato, nell'infusione e nel suo vapore, i ricercatori hanno concluso che gran parte del film proveniva da sostanze lipofile del tè. In altre parole, una traccia materiale del tè può davvero restare su una teiera ben usata."
+    },
+    {
+     "h": "Perché si sviluppa la lucentezza",
+     "p": "Un corpo in zisha cotto contiene pori fini di dimensioni diverse. Man mano che le sostanze lipofile del tè si accumulano sulla superficie e vicino a essa, strofinare ripetutamente con la mano o un panno può rendere quella superficie più uniforme, così la luce si diffonde meno e appare come una lucentezza morbida. La struttura dei pori varia però con l'argilla e la temperatura di cottura, quindi non ogni teiera in zisha cambia allo stesso ritmo. Una lucentezza forzata con olio non è la stessa cosa di una traccia d'uso; appiccicosità o cattivo odore vanno trattati come contaminazione, non come stagionatura."
+    },
+    {
+     "h": "Una teiera deve servire per un solo tè?",
+     "p": "L'usanza di una teiera per un tè mira a ridurre la mescolanza degli aromi. La prova che sostanze lipofile restano sulla superficie non mostra da sola quanto aroma di un tè precedente si trasferisca al successivo. Alternare un tè fortemente profumato con uno delicato può rendere percepibile una differenza, ma non ci sono prove sufficienti per dire che usare tè simili nella stessa teiera sia scientificamente vietato. Separare solo i tè con aromi molto diversi è anche una scelta pratica, a seconda di quante teiere e tè usi."
+    },
+    {
+     "h": "Tra scienza e romanticismo",
+     "p": "Le prove attuali sono chiare su un punto: sostanze del tè possono accumularsi sulla superficie di una teiera in zisha usata a lungo, e quel cambiamento spiega parte della lucentezza. Non hanno ancora mostrato che il film migliori necessariamente il sapore o conservi un particolare aroma a lungo. Lo yanghu si comprende quindi meglio come una cultura in cui una traccia scientificamente osservabile si sovrappone al romanticismo del tempo trascorso insieme. Infondere spesso, risciacquare pulitamente e asciugare a fondo stagionerà una teiera in modo più duraturo che cercare di forzarne il colore."
+    }
+   ],
+   "ja": [
+    {
+     "h": "養壺とは何か",
+     "p": "養壺（ようこ）は、釉薬をかけていない紫砂壺を長く使い、拭き続けることで、表面の色と光沢が少しずつ変わっていく過程を指します。新しい壺の乾いたざらつきが和らぎ、穏やかなつやが出てくると、包漿（ほうしょう）が生まれたと言われます。よく育った壺に白湯だけを注いでも茶の香りがするという話も伝わっています。ただし養壺は、茶殻や厚い汚れを残しておくことではありません。使った後は茶葉を捨て、すすいで、蓋を開けて乾かすという基本の手入れが伴います。"
+    },
+    {
+     "h": "表面に実際に残るもの",
+     "p": "台湾の研究者は、烏龍茶と熟成烏龍茶を淹れた紫砂壺と朱泥壺の表面にある撥水性の皮膜を抽出し、ガスクロマトグラフィー質量分析で調べました。皮膜からは主に脂肪酸と直鎖状炭化水素が確認され、とりわけパルミチン酸とステアリン酸が豊富でした。研究者は茶葉、乾燥した茶、淹れた茶とその蒸気の脂肪酸組成も比較し、皮膜の相当部分が茶由来の脂溶性物質であると考えました。つまり、長く使った壺の表面に茶の痕跡が物質として残ることは、実験で確認されています。"
+    },
+    {
+     "h": "光沢はなぜ生まれるのか",
+     "p": "紫砂の土で焼いた本体には、大きさの異なる微細な気孔が散らばっています。茶の脂溶性物質が表面や気孔の近くに少しずつ積もり、手や布で繰り返し拭く摩擦が表面を均一にすると、光が散乱しにくくなり、穏やかな光沢として見えることがあります。ただし気孔の形や量は土と焼成温度によって異なるため、すべての紫砂壺が同じ速さで変化するわけではありません。油を塗って無理に出した光沢は使用の痕跡とは異なり、べたつきやにおいが残れば、養壺ではなく汚染と見るべきです。"
+    },
+    {
+     "h": "一壺一茶は必ず守るべきか",
+     "p": "一つの壺には一種類の茶だけを使うという一壺一茶は、香りが混ざることを減らそうとする習慣です。表面に脂溶性物質が残るという研究だけでは、前の茶の香りが次の茶にどれほど移るかは分かりません。香りの強い茶と繊細な茶を交互に淹れれば違いを感じることはあっても、近い系統の茶を同じ壺で淹れることまで科学的に禁じられていると言う根拠は不十分です。壺の数や飲む茶の幅に合わせて、香りの差が大きい茶だけを分ける方法も現実的な選択です。"
+    },
+    {
+     "h": "科学とロマンのあいだで",
+     "p": "現在の根拠が示すことは明確です。長く使った紫砂壺の表面には茶由来の物質が積もり得て、その変化が光沢の一部を説明します。しかし、その皮膜が茶の味を必ず良くしたり、特定の香りを長く保ったりするという結論はまだ出ていません。ですから養壺は、科学で説明できる痕跡と、共に過ごした時間に意味を見いだすロマンが重なった文化と見るのが正確です。無理に色を出そうとするより、よく淹れ、きれいにすすぎ、十分に乾かすことが、最も長く続く育て方です。"
+    }
+   ],
+   "km": [
+    {
+     "h": "Yanghu មានន័យដូចម្តេច",
+     "p": "Yanghu (養壺) ពិពណ៌នាអំពីការផ្លាស់ប្តូរបន្តិចម្តងៗនៃពណ៌ និងភាពរលោង នៅពេលប៉ាន់តែ zisha ដែលគ្មានស្រទាប់រលោងត្រូវបានប្រើប្រាស់ និងជូតក្នុងរយៈពេលយូរ។ នៅពេលអារម្មណ៍ស្ងួត និងគ្រើមនៃប៉ាន់ថ្មីទន់ចុះទៅជាភាពរលោងស្ងប់ មនុស្សតែងតែនិយាយថា patina បានកើតឡើង។ រឿងរ៉ាវក៏អះអាងដែរថា ទឹកក្តៅធម្មតាដែលចាក់ចូលក្នុងប៉ាន់ដែលបានបណ្តុះយ៉ាងល្អ អាចមានក្លិនតែ។ Yanghu មិនមានន័យថាទុកស្លឹកតែដែលប្រើរួច ឬស្រទាប់កខ្វក់ក្រាស់នៅក្នុងប៉ាន់នោះទេ។ បន្ទាប់ពីប្រើ ស្លឹកគួរត្រូវយកចេញ ប៉ាន់គួរលាងសម្អាត ហើយគម្របគួរទុកបើក ដើម្បីឱ្យវាស្ងួត។"
+    },
+    {
+     "h": "អ្វីដែលនៅសល់ពិតប្រាកដលើផ្ទៃ",
+     "p": "អ្នកស្រាវជ្រាវនៅតៃវ៉ាន់បានចម្រាញ់ស្រទាប់ស្តើងដែលធន់នឹងទឹកពីប៉ាន់ zisha និង zhuni ដែលប្រើសម្រាប់តែ oolong និងតែ oolong ចាស់ ហើយបានវិភាគវាដោយ gas chromatography-mass spectrometry។ ស្រទាប់ស្តើងនោះមានអាស៊ីតខ្លាញ់ និងអ៊ីដ្រូកាបូនត្រង់ជាចម្បង ជាពិសេសសម្បូរទៅដោយអាស៊ីត palmitic និងអាស៊ីត stearic។ ដោយប្រៀបធៀបអាស៊ីតខ្លាញ់នៅក្នុងស្លឹកស្រស់ តែដែលផលិតរួច ទឹកតែដែលឆុង និងចំហាយរបស់វាផងដែរ អ្នកស្រាវជ្រាវបានសន្និដ្ឋានថា ស្រទាប់ស្តើងភាគច្រើនមកពីសារធាតុ lipophilic នៅក្នុងតែ។ និយាយម្យ៉ាងទៀត ស្នាមសម្ភារៈនៃតែពិតជាអាចនៅសល់លើប៉ាន់ដែលប្រើបានល្អ។"
+    },
+    {
+     "h": "ហេតុអ្វីបានជាភាពរលោងកើតឡើង",
+     "p": "តួ zisha ដែលដុតរួចមានរន្ធតូចៗទំហំខុសៗគ្នា។ នៅពេលសារធាតុ lipophilic ពីតែកកកុញលើផ្ទៃ និងនៅជិតផ្ទៃ ការជូតម្តងហើយម្តងទៀតដោយដៃ ឬក្រណាត់អាចធ្វើឱ្យផ្ទៃនោះរាបស្មើជាងមុន ដូច្នេះពន្លឺខ្ចាត់ខ្ចាយតិចជាង ហើយមើលទៅជាភាពរលោងទន់។ ទោះយ៉ាងណា រចនាសម្ព័ន្ធរន្ធប្រែប្រួលតាមដីឥដ្ឋ និងសីតុណ្ហភាពដុត ដូច្នេះមិនមែនប៉ាន់ zisha ទាំងអស់ផ្លាស់ប្តូរក្នុងអត្រាដូចគ្នាទេ។ ភាពរលោងដែលបង្ខំដោយប្រេងមិនដូចគ្នានឹងស្នាមនៃការប្រើប្រាស់ទេ។ ភាពស្អិត ឬក្លិនមិនល្អគួរត្រូវចាត់ទុកជាការបំពុល មិនមែនជាការបណ្តុះទេ។"
+    },
+    {
+     "h": "តើប៉ាន់មួយត្រូវបម្រើតែតែមួយមុខទេឬ?",
+     "p": "ទម្លាប់ប៉ាន់មួយសម្រាប់តែមួយមានគោលបំណងកាត់បន្ថយការលាយបញ្ចូលគ្នានៃក្លិន។ ភស្តុតាងដែលថាសារធាតុ lipophilic នៅសល់លើផ្ទៃ មិនបង្ហាញដោយខ្លួនឯងថា ក្លិនពីតែមុនផ្ទេរទៅតែបន្ទាប់ប៉ុន្មាននោះទេ។ ការឆ្លាស់គ្នារវាងតែដែលមានក្លិនខ្លាំង និងតែដែលឆ្ងាញ់ល្អិតល្អន់ អាចធ្វើឱ្យភាពខុសគ្នាគួរឱ្យកត់សម្គាល់ ប៉ុន្តែគ្មានភស្តុតាងគ្រប់គ្រាន់ដើម្បីនិយាយថា ការប្រើតែស្រដៀងគ្នាក្នុងប៉ាន់តែមួយត្រូវបានហាមឃាត់តាមវិទ្យាសាស្ត្រទេ។ ការបំបែកតែតែដែលមានក្លិនខុសគ្នាខ្លាំងក៏ជាជម្រើសជាក់ស្តែងផងដែរ អាស្រ័យលើចំនួនប៉ាន់ និងតែដែលអ្នកប្រើ។"
+    },
+    {
+     "h": "រវាងវិទ្យាសាស្ត្រ និងភាពរ៉ូមែនទិក",
+     "p": "ភស្តុតាងបច្ចុប្បន្នច្បាស់លាស់លើចំណុចមួយ៖ សារធាតុពីតែអាចកកកុញលើផ្ទៃប៉ាន់ zisha ដែលប្រើយូរ ហើយការផ្លាស់ប្តូរនោះពន្យល់ផ្នែកមួយនៃភាពរលោង។ វានៅមិនទាន់បង្ហាញថា ស្រទាប់ស្តើងនោះចាំបាច់ធ្វើឱ្យរសជាតិប្រសើរឡើង ឬរក្សាក្លិនជាក់លាក់ណាមួយក្នុងរយៈពេលយូរនោះទេ។ ដូច្នេះ Yanghu ត្រូវបានយល់ល្អបំផុតថាជាវប្បធម៌មួយដែលស្នាមដែលអាចសង្កេតតាមវិទ្យាសាស្ត្រត្រួតលើភាពរ៉ូមែនទិកនៃពេលវេលាដែលបានចំណាយជាមួយគ្នា។ ការឆុងញឹកញាប់ ការលាងសម្អាត និងការសម្ងួតឱ្យបានហ្មត់ចត់នឹងបណ្តុះប៉ាន់បានយូរអង្វែងជាងការព្យាយាមបង្ខំពណ៌របស់វា។"
+    }
+   ],
+   "ko": [
+    {
+     "h": "양호란 무엇인가",
+     "p": "양호(養壺)는 유약을 바르지 않은 자사호를 오래 사용하고 닦으며 표면의 색과 광택이 조금씩 변하는 과정을 가리킵니다. 새 호의 건조하고 거친 느낌이 줄고 은은한 윤기가 생기면 흔히 포장(包漿)이 생겼다고 말합니다. 잘 길들인 호에 맹물만 부어도 차향이 난다는 이야기도 전해집니다. 다만 양호는 찻잎 찌꺼기나 두꺼운 때를 남겨 두는 일이 아닙니다. 사용한 뒤에는 잎을 비우고 헹궈 뚜껑을 열어 말리는 기본 관리가 함께 가야 합니다."
+    },
+    {
+     "h": "표면에 실제로 남는 것",
+     "p": "대만 연구진은 우롱차와 숙성 우롱차를 우려낸 자사호와 주니호 표면의 방수성 피막을 추출해 기체 크로마토그래피-질량분석으로 살펴봤습니다. 피막에서는 지방산과 직쇄형 탄화수소가 주로 확인됐고, 특히 팔미트산과 스테아르산이 풍부했습니다. 연구진은 찻잎, 건조한 차, 우린 차와 그 증기의 지방산 조성도 비교해, 피막의 상당 부분이 차에서 온 지용성 물질이라고 보았습니다. 즉 오래 쓴 호의 표면에 차의 흔적이 물질로 남는다는 점은 실험으로 확인됩니다."
+    },
+    {
+     "h": "광택은 왜 생기는가",
+     "p": "자사 흙으로 구운 몸체에는 크기가 다른 미세한 기공이 흩어져 있습니다. 차의 지용성 물질이 표면과 기공 가까이에 조금씩 쌓이고, 손과 천으로 반복해 닦는 마찰이 표면을 고르게 하면 빛이 덜 흩어져 은은한 광택으로 보일 수 있습니다. 다만 기공의 모양과 양은 흙과 소성 온도에 따라 달라지므로 모든 자사호가 같은 속도로 변하지는 않습니다. 기름을 발라 억지로 번들거리게 만든 광택은 사용 흔적과 다르며, 끈적임이나 냄새가 남으면 양호가 아니라 오염으로 보아야 합니다."
+    },
+    {
+     "h": "일호일차는 꼭 지켜야 하는가",
+     "p": "한 호에는 한 종류의 차만 쓰라는 일호일차는 향이 섞이는 일을 줄이려는 관습입니다. 표면에 지용성 물질이 남는다는 연구만으로 이전 차의 향이 다음 차에 얼마나 옮겨 가는지는 알 수 없습니다. 향이 강한 차와 섬세한 차를 번갈아 쓰면 차이가 느껴질 수 있지만, 비슷한 계열의 차를 같은 호에 쓰는 일까지 과학적으로 금지된다고 말할 근거는 부족합니다. 호의 수와 마시는 차의 폭에 맞춰, 향 차이가 큰 차만 나누는 방식도 현실적인 선택입니다."
+    },
+    {
+     "h": "과학과 낭만 사이에서",
+     "p": "현재 근거가 말해 주는 것은 분명합니다. 오래 사용한 자사호 표면에는 차에서 온 물질이 쌓일 수 있고, 그 변화가 광택의 일부를 설명합니다. 그러나 그 피막이 차맛을 반드시 좋게 만들거나 특정 향을 오래 보존한다는 결론은 아직 나오지 않았습니다. 그래서 양호는 과학으로 설명되는 흔적과, 함께한 시간에 의미를 두는 낭만이 겹친 문화라고 보는 편이 정확합니다. 억지로 색을 내기보다 자주 우리고, 깨끗이 헹구고, 충분히 말리는 일이 가장 오래가는 길들이기입니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Yanghu гэж юу вэ",
+     "p": "Yanghu (養壺) гэдэг нь паалангүй зиша цайны савыг удаан хэрэглэж, арчих явцад өнгө, гялбаа нь аажмаар өөрчлөгдөхийг хэлнэ. Шинэ савны хуурай, барзгар мэдрэмж зөөлөрч, намуун гялбаа үүсэхэд ихэвчлэн патина үүссэн гэж ярьдаг. Сайн дассан саванд энгийн халуун ус хийхэд ч цайны үнэр гарч болно гэсэн яриа ч бий. Yanghu гэдэг нь хэрэглэсэн навч эсвэл зузаан бохирдлыг саванд үлдээх явдал биш. Хэрэглэсний дараа навчийг гаргаж, савыг зайлж, хатахын тулд тагийг нь нээлттэй орхих хэрэгтэй."
+    },
+    {
+     "h": "Гадаргуу дээр үнэхээр юу үлддэг вэ",
+     "p": "Тайванийн судлаачид оолонг цай болон хөгширсөн оолонг цайнд хэрэглэсэн зиша, жуни савнуудаас усанд тэсвэртэй хальсыг ялган авч, хийн хроматографи-масс спектрометрээр шинжилсэн. Хальс нь голчлон тосны хүчлүүд болон шугаман нүүрсустөрөгчдөөс бүрдэж, ялангуяа пальмитины хүчил, стеарины хүчлээр баялаг байв. Шинэ навч, боловсруулсан цай, ханд болон түүний уур дахь тосны хүчлүүдийг мөн харьцуулж, хальсны ихэнх хэсэг нь цай дахь липофил бодисуудаас гаралтай гэж судлаачид дүгнэсэн. Өөрөөр хэлбэл, сайн хэрэглэсэн саван дээр цайны материаллаг ул мөр үнэхээр үлдэж болно."
+    },
+    {
+     "h": "Гялбаа яагаад үүсдэг вэ",
+     "p": "Шатаасан зиша биед өөр өөр хэмжээтэй нарийн сүвэрхэг нүхнүүд байдаг. Цайнаас гаралтай липофил бодисууд гадаргуу болон түүний ойролцоо хуримтлагдах тусам гар эсвэл даавуугаар давтан арчих нь тэр гадаргууг жигд болгож, гэрэл бага сарнин зөөлөн гялбаа мэт харагдаж болно. Гэвч сүвэрхэг бүтэц нь шавар болон шатаах температураас хамаарч өөрчлөгддөг тул зиша сав бүр ижил хурдаар өөрчлөгддөггүй. Тос түрхэж хүчээр гаргасан гялбаа нь хэрэглээний ул мөртэй ижил биш; наалдамхай байдал эсвэл эвгүй үнэр байвал дасгалт бус бохирдол гэж үзэх хэрэгтэй."
+    },
+    {
+     "h": "Нэг савыг зөвхөн нэг цайнд зориулах ёстой юу?",
+     "p": "Нэг саванд нэг цай гэсэн заншил нь үнэр холилдохыг багасгах зорилготой. Липофил бодисууд гадаргуу дээр үлддэг гэсэн нотолгоо нь дангаараа өмнөх цайны үнэр дараагийнх руу хэр зэрэг шилждэгийг харуулдаггүй. Хүчтэй үнэртэй цайг нарийн цайтай ээлжлэн хэрэглэхэд ялгаа мэдрэгдэж болох ч, ижил төстэй цайг нэг саванд хэрэглэхийг шинжлэх ухаанаар хориглосон гэж хэлэх хангалттай нотолгоо байхгүй. Зөвхөн үнэр нь маш өөр цайнуудыг салгах нь таны сав, цайны тооноос хамаарсан практик сонголт ч байж болно."
+    },
+    {
+     "h": "Шинжлэх ухаан ба романтизмын хооронд",
+     "p": "Одоогийн нотолгоо нэг зүйл дээр тодорхой байна: цайнаас гаралтай бодисууд удаан хэрэглэсэн зиша савны гадаргуу дээр хуримтлагдаж болох бөгөөд тэр өөрчлөлт нь гялбааны нэг хэсгийг тайлбарладаг. Гэвч хальс нь амтыг заавал сайжруулдаг эсвэл тодорхой үнэрийг удаан хадгалдгийг хараахан харуулаагүй. Тиймээс Yanghu-г шинжлэх ухаанаар ажиглагдах ул мөр, хамт өнгөрүүлсэн цаг хугацааны романтизмтай давхцдаг соёл гэж ойлгох нь зүйтэй. Ойр ойрхон хандах, цэвэрхэн зайлах, сайтар хатаах нь өнгийг нь хүчээр гаргахаас илүү удаан дасгадаг."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Maksud yanghu",
+     "p": "Yanghu (養壺) menerangkan perubahan warna dan kilauan secara beransur-ansur apabila teko zisha tanpa sayu digunakan dan dilap dalam tempoh yang lama. Apabila rasa kering dan kasar teko baharu menjadi lembut kepada kilauan yang tenang, orang sering mengatakan patina telah terbentuk. Cerita juga mendakwa bahawa air panas biasa yang dituang ke dalam teko yang dijaga dengan baik boleh membawa aroma teh. Yanghu tidak bermakna meninggalkan daun terpakai atau lapisan kotoran yang tebal di dalam teko. Selepas digunakan, daun hendaklah dikeluarkan, teko dibilas, dan penutup dibiarkan terbuka supaya ia boleh kering."
+    },
+    {
+     "h": "Apa yang sebenarnya kekal pada permukaan",
+     "p": "Penyelidik di Taiwan mengekstrak lapisan nipis kalis air daripada teko zisha dan zhuni yang digunakan untuk teh oolong dan teh oolong lama serta menganalisisnya dengan kromatografi gas-spektrometri jisim. Lapisan itu terdiri terutamanya daripada asid lemak dan hidrokarbon linear, terutamanya kaya dengan asid palmitik dan asid stearik. Dengan membandingkan juga asid lemak dalam daun segar, teh siap, bancuhan dan wapnya, penyelidik menyimpulkan bahawa sebahagian besar lapisan itu berasal daripada bahan lipofilik dalam teh. Dengan kata lain, kesan bahan teh benar-benar boleh kekal pada teko yang kerap digunakan."
+    },
+    {
+     "h": "Mengapa kilauan terbentuk",
+     "p": "Badan zisha yang dibakar mengandungi liang halus pelbagai saiz. Apabila bahan lipofilik daripada teh terkumpul pada dan berhampiran permukaan, pengelapan berulang dengan tangan atau kain boleh menjadikan permukaan itu lebih sekata, jadi cahaya kurang berselerak dan kelihatan sebagai kilauan lembut. Walau bagaimanapun, struktur liang berbeza mengikut tanah liat dan suhu pembakaran, jadi tidak semua teko zisha berubah pada kadar yang sama. Kilauan yang dipaksa dengan minyak tidak sama dengan kesan penggunaan; rasa melekit atau bau yang tidak menyenangkan hendaklah dianggap sebagai pencemaran, bukan penjagaan."
+    },
+    {
+     "h": "Perlukah satu teko hanya untuk satu teh?",
+     "p": "Adat satu teko untuk satu teh bertujuan mengurangkan percampuran aroma. Bukti bahawa bahan lipofilik kekal pada permukaan dengan sendirinya tidak menunjukkan berapa banyak aroma daripada teh sebelumnya berpindah kepada teh seterusnya. Bergilir-gilir antara teh yang beraroma kuat dengan teh yang halus boleh menjadikan perbezaan ketara, tetapi tiada bukti yang cukup untuk mengatakan bahawa menggunakan teh yang serupa dalam teko yang sama dilarang secara saintifik. Mengasingkan hanya teh yang aromanya sangat berbeza juga merupakan pilihan praktikal, bergantung pada bilangan teko dan teh yang anda gunakan."
+    },
+    {
+     "h": "Antara sains dan romantik",
+     "p": "Bukti semasa jelas dalam satu perkara: bahan daripada teh boleh terkumpul pada permukaan teko zisha yang lama digunakan, dan perubahan itu menerangkan sebahagian kilauan. Ia belum menunjukkan bahawa lapisan itu semestinya memperbaiki rasa atau mengekalkan aroma tertentu untuk tempoh yang lama. Oleh itu, yanghu paling baik difahami sebagai budaya tempat kesan yang boleh diperhatikan secara saintifik bertindih dengan romantik masa yang diluangkan bersama. Kerap membancuh, membilas dengan bersih dan mengeringkan dengan teliti akan menjaga teko dengan lebih berkekalan daripada cuba memaksa warnanya."
+    }
+   ],
+   "my": [
+    {
+     "h": "Yanghu ဆိုတာ ဘာလဲ",
+     "p": "Yanghu (養壺) ဆိုသည်မှာ အပေါ်ယံ အရောင်တင် မလိမ်းထားသော ဇီရှာ လက်ဖက်ရည်အိုးကို ကြာရှည်စွာ အသုံးပြု၍ သုတ်လာသည်နှင့်အမျှ အရောင်နှင့် တောက်ပမှု တဖြည်းဖြည်း ပြောင်းလဲလာခြင်းကို ဆိုလိုသည်။ အိုးအသစ်၏ ခြောက်သွေ့ ကြမ်းတမ်းသော အထိအတွေ့ ပျော့ပျောင်းလာပြီး တိတ်ဆိတ်သော တောက်ပမှု ပေါ်လာသောအခါ အလွှာ (patina) ဖြစ်ပေါ်လာပြီဟု မကြာခဏ ဆိုကြသည်။ ကောင်းစွာ မွေးမြူထားသော အိုးထဲသို့ ရေနွေးသက်သက် လောင်းထည့်လျှင်ပင် လက်ဖက်ရည် ရနံ့ ရနိုင်သည်ဟု ဇာတ်လမ်းများလည်း ရှိသည်။ Yanghu ဆိုသည်မှာ သုံးပြီးသား လက်ဖက်ရွက်များ သို့မဟုတ် အညစ်အကြေး အထူကြီးကို အိုးထဲတွင် ထားခဲ့ခြင်းကို မဆိုလိုပါ။ အသုံးပြုပြီးနောက် အရွက်များကို ဖယ်ရှားကာ အိုးကို ဆေးကြောပြီး ခြောက်သွေ့နိုင်ရန် အဖုံးကို ဖွင့်ထားသင့်သည်။"
+    },
+    {
+     "h": "မျက်နှာပြင်ပေါ်တွင် အမှန်တကယ် ကျန်ရစ်သည်မှာ",
+     "p": "ထိုင်ဝမ်မှ သုတေသီများသည် ဥလုံ လက်ဖက်ရည်နှင့် အိုဟောင်းသော ဥလုံ လက်ဖက်ရည်အတွက် အသုံးပြုခဲ့သော ဇီရှာအိုးနှင့် ကျူးနီအိုးများမှ ရေစိုခံသော အလွှာပါးကို ထုတ်ယူ၍ ဓာတ်ငွေ့ ခရိုမာတိုဂရပ်ဖီ-မက်စ် စပက်ထရိုမက်ထရီ (gas chromatography-mass spectrometry) ဖြင့် ခွဲခြမ်းစိတ်ဖြာခဲ့သည်။ ထိုအလွှာပါးတွင် အဓိကအားဖြင့် ဖက်တီးအက်ဆစ်များနှင့် မျဉ်းဖြောင့် ဟိုက်ဒရိုကာဗွန်များ ပါဝင်ပြီး အထူးသဖြင့် ပါလ်မီတစ်အက်ဆစ်နှင့် စတီယာရစ်အက်ဆစ် ကြွယ်ဝသည်။ လတ်ဆတ်သော အရွက်များ၊ ထုတ်လုပ်ပြီးသား လက်ဖက်ခြောက်၊ ဖျော်ထားသော လက်ဖက်ရည်နှင့် ၎င်း၏ အငွေ့တို့ရှိ ဖက်တီးအက်ဆစ် ဖွဲ့စည်းမှုများကိုပါ နှိုင်းယှဉ်ခြင်းဖြင့် သုတေသီများသည် အလွှာပါး အများစုမှာ လက်ဖက်ရည်မှ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများမှ လာသည်ဟု ကောက်ချက်ချခဲ့သည်။ တစ်နည်းဆိုရသော် ကောင်းစွာ အသုံးပြုထားသော အိုးပေါ်တွင် လက်ဖက်ရည်၏ ပစ္စည်းဆိုင်ရာ အကြွင်းအကျန် အမှန်တကယ် ကျန်ရစ်နိုင်သည်။"
+    },
+    {
+     "h": "တောက်ပမှုက ဘာကြောင့် ဖြစ်ပေါ်လာသလဲ",
+     "p": "မီးဖုတ်ထားသော ဇီရှာ ကိုယ်ထည်တွင် အရွယ်အစား အမျိုးမျိုးရှိသော သေးငယ်သော အပေါက်များ ပါရှိသည်။ လက်ဖက်ရည်မှ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများသည် မျက်နှာပြင်ပေါ်နှင့် အနီးအနားတွင် စုပုံလာသည်နှင့်အမျှ လက်ဖြင့်ဖြစ်စေ အဝတ်ဖြင့်ဖြစ်စေ ထပ်ခါထပ်ခါ သုတ်ခြင်းက ထိုမျက်နှာပြင်ကို ပိုမို ညီညာစေနိုင်သဖြင့် အလင်းပြန့်ကျဲမှု နည်းလာပြီး ပျော့ပျောင်းသော တောက်ပမှုအဖြစ် မြင်ရသည်။ သို့သော် အပေါက်ဖွဲ့စည်းပုံသည် မြေစေ့နှင့် မီးဖုတ်သည့် အပူချိန်အလိုက် ကွဲပြားသဖြင့် ဇီရှာအိုး အားလုံးသည် နှုန်းတူစွာ ပြောင်းလဲခြင်း မရှိပါ။ ဆီဖြင့် အတင်းအကျပ် ဖန်တီးထားသော တောက်ပမှုသည် အသုံးပြုမှု အကြွင်းအကျန်နှင့် မတူပါ။ စေးကပ်မှု သို့မဟုတ် အနံ့ဆိုး ရှိပါက မွေးမြူခြင်းအဖြစ် မဟုတ်ဘဲ ညစ်ညမ်းမှုအဖြစ် သတ်မှတ်သင့်သည်။"
+    },
+    {
+     "h": "အိုးတစ်လုံးသည် လက်ဖက်ရည် တစ်မျိုးတည်းအတွက်သာ ဖြစ်ရမည်လား",
+     "p": "အိုးတစ်လုံး လက်ဖက်ရည်တစ်မျိုး ဓလေ့သည် ရနံ့များ ရောနှောမှုကို လျှော့ချရန် ရည်ရွယ်သည်။ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများ မျက်နှာပြင်ပေါ်တွင် ကျန်ရစ်ကြောင်း သက်သေပြခြင်းတစ်ခုတည်းဖြင့် ယခင်လက်ဖက်ရည်မှ ရနံ့ မည်မျှ နောက်လက်ဖက်ရည်သို့ ကူးပြောင်းသွားသည်ကို မပြပါ။ ရနံ့ ပြင်းသော လက်ဖက်ရည်နှင့် နူးညံ့သော လက်ဖက်ရည်ကို အလှည့်ကျ အသုံးပြုခြင်းက ကွာခြားမှုကို သိသာစေနိုင်သော်လည်း ဆင်တူသော လက်ဖက်ရည်များကို အိုးတစ်လုံးတည်းတွင် အသုံးပြုခြင်းသည် သိပ္ပံနည်းကျ တားမြစ်ထားသည်ဟု ဆိုရန် သက်သေ မလုံလောက်ပါ။ ရနံ့ အလွန်ကွာခြားသော လက်ဖက်ရည်များကိုသာ ခွဲခြားထားခြင်းသည်လည်း သင် အသုံးပြုသော အိုးနှင့် လက်ဖက်ရည် အရေအတွက်အပေါ် မူတည်၍ လက်တွေ့ကျသော ရွေးချယ်မှု ဖြစ်သည်။"
+    },
+    {
+     "h": "သိပ္ပံနှင့် ရိုမန်းတစ်ဆန်မှုကြားတွင်",
+     "p": "လက်ရှိ သက်သေအထောက်အထားများက တစ်ချက်တွင် ရှင်းလင်းသည်။ ကြာရှည်စွာ အသုံးပြုထားသော ဇီရှာအိုး၏ မျက်နှာပြင်ပေါ်တွင် လက်ဖက်ရည်မှ ပစ္စည်းများ စုပုံနိုင်ပြီး ထိုပြောင်းလဲမှုက တောက်ပမှု၏ တစ်စိတ်တစ်ပိုင်းကို ရှင်းပြသည်။ ထိုအလွှာပါးက အရသာကို မလွဲမသွေ ကောင်းမွန်စေသည် သို့မဟုတ် ရနံ့တစ်ခုခုကို ကြာရှည်စွာ ထိန်းသိမ်းထားသည်ဟုမူ မပြနိုင်သေးပါ။ ထို့ကြောင့် Yanghu ကို သိပ္ပံနည်းကျ လေ့လာတွေ့ရှိနိုင်သော အကြွင်းအကျန်နှင့် အတူကုန်ဆုံးခဲ့သော အချိန်၏ ရိုမန်းတစ်ဆန်မှု ထပ်နေသော ယဉ်ကျေးမှုတစ်ခုအဖြစ် နားလည်ခြင်းက အကောင်းဆုံးဖြစ်သည်။ မကြာခဏ ဖျော်ခြင်း၊ သန့်ရှင်းစွာ ဆေးကြောခြင်းနှင့် သေချာစွာ ခြောက်သွေ့စေခြင်းသည် အရောင်ကို အတင်းအကျပ် ဖန်တီးရန် ကြိုးစားခြင်းထက် အိုးကို ပိုမို ကြာရှည်စွာ မွေးမြူပေးလိမ့်မည်။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Wat yanghu betekent",
+     "p": "Yanghu (養壺) beschrijft de geleidelijke verandering van kleur en glans wanneer een ongeglazuurde zisha-theepot gedurende lange tijd wordt gebruikt en afgeveegd. Wanneer het droge, ruwe gevoel van een nieuwe pot verzacht tot een rustige glans, zegt men vaak dat er een patina is ontstaan. Verhalen beweren ook dat zuiver heet water in een goed ingewerkte pot een theearoma kan dragen. Yanghu betekent niet dat gebruikte bladeren of een dikke laag vuil in de pot worden achtergelaten. Na gebruik moeten de bladeren worden verwijderd, de pot worden omgespoeld en het deksel open worden gelaten om te drogen."
+    },
+    {
+     "h": "Wat er werkelijk op het oppervlak achterblijft",
+     "p": "Onderzoekers in Taiwan extraheerden de waterafstotende film van zisha- en zhuni-potten die waren gebruikt voor oolongthee en gerijpte oolongthee en analyseerden die met gaschromatografie-massaspectrometrie. De film bestond voornamelijk uit vetzuren en lineaire koolwaterstoffen en was bijzonder rijk aan palmitinezuur en stearinezuur. Door ook de vetzuren in verse bladeren, vervaardigde thee, het aftreksel en de damp daarvan te vergelijken, concludeerden de onderzoekers dat een groot deel van de film afkomstig was van lipofiele stoffen in de thee. Met andere woorden: een materieel spoor van thee kan werkelijk op een veelgebruikte pot achterblijven."
+    },
+    {
+     "h": "Waarom de glans ontstaat",
+     "p": "Een gebakken zisha-lichaam bevat fijne poriën van verschillende grootte. Wanneer lipofiele stoffen uit thee zich op en nabij het oppervlak ophopen, kan herhaaldelijk afvegen met hand of doek dat oppervlak gelijkmatiger maken, zodat licht minder wordt verstrooid en als een zachte glans verschijnt. De poriënstructuur varieert echter met klei en baktemperatuur, zodat niet elke zisha-pot even snel verandert. Een met olie geforceerde glans is niet hetzelfde als een gebruiksspoor; kleverigheid of een vreemde geur moet als verontreiniging worden beschouwd, niet als inwerken."
+    },
+    {
+     "h": "Moet één pot slechts één thee dienen?",
+     "p": "Het gebruik van één pot voor één thee is bedoeld om het mengen van aroma's te verminderen. Bewijs dat lipofiele stoffen op het oppervlak achterblijven, toont op zichzelf niet aan hoeveel aroma van een vorige thee naar de volgende overgaat. Afwisselen tussen een sterk geurende thee en een delicate thee kan een verschil merkbaar maken, maar er is niet genoeg bewijs om te zeggen dat het gebruik van vergelijkbare theeën in dezelfde pot wetenschappelijk verboden is. Alleen theeën met zeer verschillende aroma's scheiden is ook een praktische keuze, afhankelijk van hoeveel potten en theeën u gebruikt."
+    },
+    {
+     "h": "Tussen wetenschap en romantiek",
+     "p": "Het huidige bewijs is op één punt duidelijk: stoffen uit thee kunnen zich ophopen op het oppervlak van een lang gebruikte zisha-pot, en die verandering verklaart een deel van de glans. Het heeft nog niet aangetoond dat de film de smaak noodzakelijkerwijs verbetert of een bepaald aroma lange tijd bewaart. Yanghu kan daarom het best worden begrepen als een cultuur waarin een wetenschappelijk waarneembaar spoor overlapt met de romantiek van samen doorgebrachte tijd. Vaak zetten, schoon omspoelen en grondig drogen zullen een pot duurzamer inwerken dan proberen de kleur te forceren."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Co oznacza yanghu",
+     "p": "Yanghu (養壺) opisuje stopniową zmianę koloru i połysku, gdy nieglazurowany czajnik zisha jest przez długi czas używany i przecierany. Gdy suche, szorstkie odczucie nowego czajnika łagodnieje w spokojny połysk, często mówi się, że powstała patyna. Opowieści głoszą także, że czysta gorąca woda wlana do dobrze wypracowanego czajnika może nieść aromat herbaty. Yanghu nie oznacza pozostawiania zużytych liści ani grubej warstwy brudu w czajniku. Po użyciu liście należy usunąć, czajnik wypłukać, a pokrywkę pozostawić otwartą, aby mógł wyschnąć."
+    },
+    {
+     "h": "Co naprawdę pozostaje na powierzchni",
+     "p": "Badacze na Tajwanie wyekstrahowali wodoodporną błonę z czajników zisha i zhuni używanych do herbaty oolong i dojrzewanej herbaty oolong oraz przeanalizowali ją metodą chromatografii gazowej sprzężonej ze spektrometrią mas. Błona składała się głównie z kwasów tłuszczowych i liniowych węglowodorów i była szczególnie bogata w kwas palmitynowy i kwas stearynowy. Porównując także kwasy tłuszczowe w świeżych liściach, wytworzonej herbacie, naparze i jego parze, badacze doszli do wniosku, że znaczna część błony pochodziła z lipofilowych substancji w herbacie. Innymi słowy, materialny ślad herbaty naprawdę może pozostać na często używanym czajniku."
+    },
+    {
+     "h": "Dlaczego pojawia się połysk",
+     "p": "Wypalony korpus zisha zawiera drobne pory różnej wielkości. Gdy lipofilowe substancje z herbaty gromadzą się na powierzchni i w jej pobliżu, wielokrotne przecieranie ręką lub ściereczką może wyrównać tę powierzchnię, dzięki czemu światło mniej się rozprasza i ukazuje się jako delikatny połysk. Struktura porów różni się jednak w zależności od gliny i temperatury wypału, więc nie każdy czajnik zisha zmienia się w tym samym tempie. Połysk wymuszony olejem nie jest tym samym co ślad użytkowania; lepkość lub obcy zapach należy traktować jako zanieczyszczenie, a nie wypracowanie."
+    },
+    {
+     "h": "Czy jeden czajnik musi służyć tylko jednej herbacie?",
+     "p": "Zwyczaj jednego czajnika do jednej herbaty ma ograniczać mieszanie aromatów. Dowód, że lipofilowe substancje pozostają na powierzchni, sam w sobie nie pokazuje, ile aromatu poprzedniej herbaty przechodzi do następnej. Naprzemienne używanie herbaty o silnym zapachu i delikatnej może sprawić, że różnica będzie zauważalna, ale nie ma wystarczających dowodów, by twierdzić, że używanie podobnych herbat w tym samym czajniku jest naukowo zakazane. Oddzielanie tylko herbat o bardzo odmiennych aromatach jest również praktycznym wyborem, zależnym od liczby używanych czajników i herbat."
+    },
+    {
+     "h": "Między nauką a romantyzmem",
+     "p": "Obecne dowody są jasne w jednym punkcie: substancje z herbaty mogą gromadzić się na powierzchni długo używanego czajnika zisha, a ta zmiana wyjaśnia część połysku. Nie wykazały jeszcze, że błona koniecznie poprawia smak lub długo zachowuje określony aromat. Yanghu najlepiej zatem rozumieć jako kulturę, w której naukowo obserwowalny ślad nakłada się na romantyzm wspólnie spędzonego czasu. Częste parzenie, czyste płukanie i dokładne suszenie wypracują czajnik trwalej niż próba wymuszenia jego koloru."
+    }
+   ],
+   "pt": [
+    {
+     "h": "O que significa yanghu",
+     "p": "Yanghu (養壺) descreve a mudança gradual de cor e brilho quando um bule de zisha sem esmalte é usado e limpo por um longo período. Quando a sensação seca e áspera de um bule novo suaviza até um lustro discreto, muitas vezes diz-se que se formou uma pátina. Também se conta que água quente pura vertida num bule bem curado pode carregar aroma de chá. Yanghu não significa deixar folhas usadas ou uma camada espessa de sujidade no bule. Depois de usar, as folhas devem ser retiradas, o bule enxaguado e a tampa deixada aberta para secar."
+    },
+    {
+     "h": "O que realmente permanece na superfície",
+     "p": "Pesquisadores em Taiwan extraíram o filme resistente à água de bules de zisha e zhuni usados para chá oolong e chá oolong envelhecido e analisaram-no por cromatografia gasosa-espectrometria de massa. O filme consistia principalmente em ácidos graxos e hidrocarbonetos lineares, particularmente rico em ácido palmítico e ácido esteárico. Ao comparar também os ácidos graxos das folhas frescas, do chá manufaturado, da infusão e do seu vapor, os pesquisadores concluíram que grande parte do filme vinha de substâncias lipofílicas do chá. Em outras palavras, uma marca material do chá pode realmente permanecer num bule bem usado."
+    },
+    {
+     "h": "Por que o brilho se desenvolve",
+     "p": "Um corpo de zisha cozido contém poros finos de diferentes tamanhos. À medida que substâncias lipofílicas do chá se acumulam na superfície e perto dela, limpar repetidamente com a mão ou um pano pode tornar essa superfície mais uniforme, de modo que a luz se dispersa menos e aparece como um brilho suave. No entanto, a estrutura dos poros varia com a argila e a temperatura de cozedura, por isso nem todos os bules de zisha mudam ao mesmo ritmo. Um brilho forçado com óleo não é o mesmo que uma marca de uso; pegajosidade ou mau odor devem ser tratados como contaminação, não como cura."
+    },
+    {
+     "h": "Um bule deve servir apenas para um chá?",
+     "p": "O costume de um bule para um chá destina-se a reduzir a mistura de aromas. A evidência de que substâncias lipofílicas permanecem na superfície não mostra por si só quanto aroma de um chá anterior se transfere para o seguinte. Alternar um chá fortemente aromático com um delicado pode tornar uma diferença perceptível, mas não há evidência suficiente para dizer que usar chás semelhantes no mesmo bule é cientificamente proibido. Separar apenas chás com aromas muito diferentes também é uma escolha prática, dependendo de quantos bules e chás você usa."
+    },
+    {
+     "h": "Entre a ciência e o romantismo",
+     "p": "A evidência atual é clara num ponto: substâncias do chá podem acumular-se na superfície de um bule de zisha usado por muito tempo, e essa mudança explica parte do brilho. Ainda não mostrou que o filme melhora necessariamente o sabor ou preserva um aroma particular por muito tempo. Yanghu é, portanto, melhor entendido como uma cultura onde uma marca cientificamente observável se sobrepõe ao romantismo do tempo passado juntos. Infundir muitas vezes, enxaguar limpamente e secar bem curará um bule de forma mais duradoura do que tentar forçar a sua cor."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Что означает янху",
+     "p": "Янху (養壺) описывает постепенное изменение цвета и блеска, когда неглазурованный чайник из цзыша долго используют и протирают. Когда сухое и шероховатое ощущение нового чайника смягчается до тихого блеска, часто говорят, что образовалась патина. Также рассказывают, что обычная горячая вода, налитая в хорошо наработанный чайник, может нести аромат чая. Янху не означает оставлять в чайнике использованные листья или толстый слой грязи. После использования листья следует удалить, чайник ополоснуть и оставить крышку открытой, чтобы он высох."
+    },
+    {
+     "h": "Что действительно остаётся на поверхности",
+     "p": "Исследователи на Тайване извлекли водостойкую плёнку из чайников из цзыша и чжуни, использовавшихся для чая улун и выдержанного чая улун, и проанализировали её методом газовой хроматографии-масс-спектрометрии. Плёнка состояла главным образом из жирных кислот и линейных углеводородов и была особенно богата пальмитиновой кислотой и стеариновой кислотой. Сравнив также жирные кислоты в свежих листьях, готовом чае, настое и его паре, исследователи пришли к выводу, что большая часть плёнки происходит от липофильных веществ чая. Иными словами, материальный след чая действительно может оставаться на хорошо использованном чайнике."
+    },
+    {
+     "h": "Почему появляется блеск",
+     "p": "Обожжённое тело из цзыша содержит тонкие поры разного размера. По мере накопления липофильных веществ из чая на поверхности и вблизи неё многократное протирание рукой или тканью может сделать эту поверхность ровнее, так что свет рассеивается меньше и выглядит как мягкий блеск. Однако структура пор зависит от глины и температуры обжига, поэтому не каждый чайник из цзыша изменяется с одинаковой скоростью. Блеск, форсированный маслом, — не то же самое, что след использования; липкость или неприятный запах следует считать загрязнением, а не наработкой."
+    },
+    {
+     "h": "Должен ли один чайник служить только одному чаю?",
+     "p": "Обычай «один чайник — один чай» призван уменьшать смешивание ароматов. Доказательство того, что липофильные вещества остаются на поверхности, само по себе не показывает, сколько аромата предыдущего чая переходит к следующему. Чередование сильно ароматизированного чая с деликатным может сделать разницу заметной, но недостаточно доказательств, чтобы утверждать, что использование похожих чаёв в одном чайнике научно запрещено. Разделять только чаи с очень разными ароматами — тоже практичный выбор, в зависимости от того, сколько у вас чайников и чаёв."
+    },
+    {
+     "h": "Между наукой и романтикой",
+     "p": "Текущие данные ясны в одном: вещества из чая могут накапливаться на поверхности долго используемого чайника из цзыша, и это изменение объясняет часть блеска. Они пока не показали, что плёнка обязательно улучшает вкус или долго сохраняет определённый аромат. Поэтому янху лучше понимать как культуру, где научно наблюдаемый след перекрывается с романтикой совместно проведённого времени. Часто заваривать, чисто ополаскивать и тщательно сушить будет нарабатывать чайник долговечнее, чем пытаться форсировать его цвет."
+    }
+   ],
+   "si": [
+    {
+     "h": "යැංහූ යනු කුමක්ද",
+     "p": "යැංහූ (養壺) යනු ඔප නොදැමූ සිෂා තේ පෝච්චියක් දිගු කලක් භාවිත කර පිසදමන විට එහි මතුපිට වර්ණය සහ දිලිසීම ක්‍රමයෙන් වෙනස් වන ක්‍රියාවලියයි. අලුත් පෝච්චියේ වියළි, රළු ගතිය අඩු වී මෘදු දිලිසීමක් ඇති වූ විට බොහෝ විට පැටිනාවක් සෑදුණු බව කියනු ලැබේ. හොඳින් හුරු කළ පෝච්චියකට නිකම් උණු වතුර දැමූ විටත් තේ සුවඳ එන බවට කතාද තිබේ. එහෙත් යැංහූ යනු තේ කොළ ඉතිරි හෝ ඝන කුණු තට්ටුවක් තබා ගැනීම නොවේ. භාවිතයෙන් පසු කොළ ඉවත් කර, සෝදා, පියන ඇර වියළීමට තැබීම මූලික රැකබලා ගැනීමයි."
+    },
+    {
+     "h": "මතුපිට ඇත්තටම රැඳෙන්නේ කුමක්ද",
+     "p": "තායිවාන පර්යේෂකයින් ඌලොං තේ සහ පැරණි ඌලොං තේ සාදා ඇති සිෂා සහ ෂුනි තේ පෝච්චිවල මතුපිට ඇති ජලයට ඔරොත්තු දෙන පටලය වෙන් කර, වායු වර්ණලේඛ-ස්කන්ධ වර්ණාවලීක්ෂණයෙන් විශ්ලේෂණය කළහ. පටලයේ ප්‍රධාන වශයෙන් මේද අම්ල සහ සරල දාම හයිඩ්‍රොකාබන හමු වූ අතර, විශේෂයෙන් පාල්මිටික් අම්ලය සහ ස්ටියරික් අම්ලය බහුල විය. පර්යේෂකයින් තේ කොළ, වියළි තේ, සාදාගත් තේ සහ එහි වාෂ්පයේ මේද අම්ල සංයුතියද සංසන්දනය කර, පටලයෙන් සැලකිය යුතු කොටසක් තේවලින් ආ මේදයේ දියවන ද්‍රව්‍ය බව සැලකූහ. එනම්, දිගු කලක් භාවිත කළ පෝච්චියක මතුපිට තේ සලකුණ ද්‍රව්‍යයක් ලෙස රැඳෙන බව පරීක්ෂණයෙන් තහවුරු වේ."
+    },
+    {
+     "h": "දිලිසීම ඇති වන්නේ ඇයි",
+     "p": "සිෂා මැටියෙන් පුළුස්සන ලද ශරීරය තුළ විවිධ ප්‍රමාණවල සියුම් සිදුරු විසිරී තිබේ. තේවල මේදයේ දියවන ද්‍රව්‍ය මතුපිට සහ සිදුරු ආසන්නයේ ක්‍රමයෙන් එකතු වී, අතින් හෝ රෙද්දෙන් නැවත නැවත පිසදැමීමේ ඝර්ෂණයෙන් මතුපිට සමතලා වන විට, ආලෝකය අඩුවෙන් විසිරී මෘදු දිලිසීමක් ලෙස පෙනිය හැකිය. එහෙත් සිදුරුවල හැඩය සහ ප්‍රමාණය මැටිය සහ පුළුස්සන උෂ්ණත්වය අනුව වෙනස් වන නිසා සියලුම සිෂා පෝච්චි එකම වේගයෙන් වෙනස් නොවේ. තෙල් ගා බලහත්කාරයෙන් ඇති කරන දිලිසීම භාවිත සලකුණට සමාන නොවේ; ඇලෙන ගතියක් හෝ ගඳක් ඉතිරි වේ නම් එය යැංහූ නොව දූෂණය ලෙස සැලකිය යුතුය."
+    },
+    {
+     "h": "එක් පෝච්චියකට එක් තේ වර්ගයක්ම අවශ්‍යද",
+     "p": "එක් පෝච්චියක එක් තේ වර්ගයක් පමණක් සාදන සිරිත සුවඳ මිශ්‍ර වීම අඩු කිරීමටය. මේදයේ දියවන ද්‍රව්‍ය මතුපිට රැඳෙන බවට ඇති පර්යේෂණයෙන් පමණක්, පෙර තේ එකේ සුවඳ ඊළඟ තේ එකට කොපමණ යයිදැයි දැනගත නොහැකිය. තද සුවඳක් ඇති තේ සහ සියුම් තේ මාරුවෙන් මාරුවට සාදන විට වෙනසක් දැනිය හැකි වුවත්, සමාන වර්ගවල තේ එකම පෝච්චියේ සාදීම විද්‍යාත්මකව තහනම් යැයි කීමට ප්‍රමාණවත් පදනමක් නැත. පෝච්චි ගණන සහ බොන තේ වර්ග ප්‍රමාණය අනුව, සුවඳෙහි විශාල වෙනසක් ඇති තේ පමණක් වෙන් කිරීමද ප්‍රායෝගික තේරීමකි."
+    },
+    {
+     "h": "විද්‍යාව සහ ආදර හැඟීම අතර",
+     "p": "වත්මන් සාක්ෂි කියන දෙය පැහැදිලිය: දිගු කලක් භාවිත කළ සිෂා තේ පෝච්චියක මතුපිට තේවලින් ආ ද්‍රව්‍ය එකතු විය හැකි අතර, එම වෙනස දිලිසීමෙන් කොටසක් පැහැදිලි කරයි. එහෙත් එම පටලය තේ රසය අනිවාර්යයෙන්ම හොඳ කරන බවට හෝ යම් සුවඳක් දිගු කලක් රැකගන්නා බවට තවම නිගමනයක් නැත. එබැවින් යැංහූ යනු විද්‍යාවෙන් පැහැදිලි කළ හැකි සලකුණක් සහ එකට ගත කළ කාලයට වටිනාකමක් දෙන ආදර හැඟීමක් එක් වූ සංස්කෘතියක් ලෙස සැලකීම වඩා නිවැරදිය. බලහත්කාරයෙන් වර්ණය ඇති කිරීමට උත්සාහ කරනවාට වඩා නිතර තේ සෑදීම, පිරිසිදුව සේදීම සහ හොඳින් වියළීම දිගු කල් පවතින හුරු කිරීමයි."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Vad yanghu betyder",
+     "p": "Yanghu (養壺) beskriver den gradvisa förändringen i färg och glans när en oglaserad zisha-tekanna används och torkas av under lång tid. När den torra, sträva känslan hos en ny kanna mjuknar till en stilla lyster säger man ofta att en patina har bildats. Berättelser hävdar också att rent hett vatten som hälls i en väl inarbetad kanna kan bära en tearom. Yanghu innebär inte att lämna använda blad eller ett tjockt lager smuts i kannan. Efter användning bör bladen tas bort, kannan sköljas och locket lämnas öppet så att den kan torka."
+    },
+    {
+     "h": "Vad som faktiskt finns kvar på ytan",
+     "p": "Forskare i Taiwan extraherade den vattenavvisande filmen från zisha- och zhuni-kannor som använts för oolongte och lagrat oolongte och analyserade den med gaskromatografi-masspektrometri. Filmen bestod huvudsakligen av fettsyror och linjära kolväten och var särskilt rik på palmitinsyra och stearinsyra. Genom att också jämföra fettsyrorna i färska blad, tillverkat te, infusionen och dess ånga drog forskarna slutsatsen att en stor del av filmen kom från lipofila ämnen i teet. Med andra ord kan ett materiellt spår av te verkligen finnas kvar på en välanvänd kanna."
+    },
+    {
+     "h": "Varför glansen utvecklas",
+     "p": "En bränd zisha-kropp innehåller fina porer av olika storlekar. När lipofila ämnen från te samlas på och nära ytan kan upprepad avtorkning med hand eller duk göra ytan jämnare, så att ljuset sprids mindre och framträder som en mjuk glans. Porstrukturen varierar dock med lera och bränningstemperatur, så alla zisha-kannor förändras inte i samma takt. En glans som tvingas fram med olja är inte samma sak som ett användningsspår; klibbighet eller en främmande lukt bör betraktas som förorening, inte inarbetning."
+    },
+    {
+     "h": "Måste en kanna bara tjäna ett te?",
+     "p": "Seden med en kanna för ett te är avsedd att minska blandningen av aromer. Bevis för att lipofila ämnen finns kvar på ytan visar i sig inte hur mycket arom från ett tidigare te som överförs till nästa. Att växla mellan ett starkt doftande te och ett delikat te kan göra en skillnad märkbar, men det finns inte tillräckliga bevis för att säga att användning av liknande teer i samma kanna är vetenskapligt förbjuden. Att bara skilja teer med mycket olika aromer är också ett praktiskt val, beroende på hur många kannor och teer du använder."
+    },
+    {
+     "h": "Mellan vetenskap och romantik",
+     "p": "De nuvarande bevisen är tydliga på en punkt: ämnen från te kan samlas på ytan av en länge använd zisha-kanna, och den förändringen förklarar en del av glansen. De har ännu inte visat att filmen nödvändigtvis förbättrar smaken eller bevarar en viss arom under lång tid. Yanghu förstås därför bäst som en kultur där ett vetenskapligt observerbart spår överlappar med romantiken i tid som tillbringats tillsammans. Att brygga ofta, skölja rent och torka noggrant kommer att arbeta in en kanna mer varaktigt än att försöka tvinga fram dess färg."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Yanghu inamaanisha nini",
+     "p": "Yanghu (養壺) inaelezea mabadiliko ya polepole ya rangi na mng'ao birika la zisha lisilo na glaze linapotumika na kufutwa kwa muda mrefu. Hisia kavu na yenye ukwaru ya birika jipya inapopungua na kuwa mng'ao mtulivu, watu mara nyingi husema patina imeundika. Hadithi pia hudai kuwa maji moto ya kawaida yakimwagwa kwenye birika lililolelewa vizuri yanaweza kubeba harufu ya chai. Yanghu haimaanishi kuacha majani yaliyotumika au tabaka nene la uchafu ndani ya birika. Baada ya kutumia, majani yanapaswa kuondolewa, birika kusafishwa kwa maji, na mfuniko kuachwa wazi ili likauke."
+    },
+    {
+     "h": "Nini hubaki juu ya uso kweli",
+     "p": "Watafiti huko Taiwan walitoa filamu inayostahimili maji kutoka kwenye mabirika ya zisha na zhuni yaliyotumika kwa chai ya oolong na chai ya oolong iliyozeeka na kuichambua kwa kromatografia ya gesi-spektrometria ya misa. Filamu ilikuwa hasa asidi za mafuta na hidrokaboni za mstari, hasa tajiri kwa asidi ya palmitic na asidi ya stearic. Kwa kulinganisha pia asidi za mafuta katika majani mabichi, chai iliyotengenezwa, mchuzi na mvuke wake, watafiti walihitimisha kuwa sehemu kubwa ya filamu ilitokana na vitu vya lipophilic katika chai. Kwa maneno mengine, alama ya kimaada ya chai inaweza kweli kubaki kwenye birika lililotumika sana."
+    },
+    {
+     "h": "Kwa nini mng'ao hutokea",
+     "p": "Mwili wa zisha uliochomwa una vinyweleo vidogo vya ukubwa tofauti. Vitu vya lipophilic kutoka kwenye chai vinapokusanyika juu na karibu na uso, kufuta mara kwa mara kwa mkono au kitambaa kunaweza kufanya uso huo kuwa sawa zaidi, hivyo mwanga hutawanyika kidogo na huonekana kama mng'ao laini. Hata hivyo muundo wa vinyweleo hutofautiana kulingana na udongo na joto la uchomaji, hivyo si kila birika la zisha hubadilika kwa kasi sawa. Mng'ao unaolazimishwa kwa mafuta si sawa na alama ya matumizi; unata au harufu mbaya inapaswa kuchukuliwa kama uchafuzi, si uleaji."
+    },
+    {
+     "h": "Je, birika moja litumike kwa chai moja tu?",
+     "p": "Desturi ya birika moja kwa chai moja inalenga kupunguza kuchanganyika kwa harufu. Ushahidi kwamba vitu vya lipophilic hubaki juu ya uso hauonyeshi peke yake ni kiasi gani harufu kutoka chai iliyotangulia huhamia kwenye inayofuata. Kubadilisha chai yenye harufu kali na chai nyororo kunaweza kufanya tofauti ionekane, lakini hakuna ushahidi wa kutosha kusema kuwa kutumia chai zinazofanana kwenye birika lile lile kumekatazwa kisayansi. Kutenganisha tu chai zenye harufu tofauti sana pia ni chaguo la vitendo, kulingana na idadi ya mabirika na chai unazotumia."
+    },
+    {
+     "h": "Kati ya sayansi na mapenzi",
+     "p": "Ushahidi wa sasa uko wazi katika jambo moja: vitu kutoka kwenye chai vinaweza kukusanyika juu ya uso wa birika la zisha lililotumika kwa muda mrefu, na mabadiliko hayo huelezea sehemu ya mng'ao. Bado haujaonyesha kuwa filamu lazima huboresha ladha au huhifadhi harufu fulani kwa muda mrefu. Kwa hiyo Yanghu inaeleweka vyema kama utamaduni ambapo alama inayoonekana kisayansi huingiliana na mapenzi ya muda uliotumiwa pamoja. Kutengeneza chai mara nyingi, kusafisha vizuri na kukausha kabisa kutalea birika kwa kudumu zaidi kuliko kujaribu kulazimisha rangi yake."
+    }
+   ],
+   "th": [
+    {
+     "h": "หยั่งหูคืออะไร",
+     "p": "หยั่งหู (養壺) หมายถึงกระบวนการที่กาน้ำชาจื่อซาแบบไม่เคลือบถูกใช้และเช็ดเป็นเวลานาน จนสีและความเงาบนผิวค่อย ๆ เปลี่ยนไป เมื่อความรู้สึกแห้งและหยาบของกาใหม่ลดลงและเกิดความเงาอย่างนุ่มนวล ผู้คนมักกล่าวว่าเกิดชั้นพาทินาขึ้นแล้ว ยังมีเรื่องเล่าว่าเพียงเทน้ำร้อนเปล่า ๆ ลงในกาที่เลี้ยงไว้ดี ก็อาจได้กลิ่นชา อย่างไรก็ตาม หยั่งหูไม่ได้หมายถึงการทิ้งกากใบชาหรือคราบสกปรกหนา ๆ ไว้ หลังใช้ควรเทใบชาออก ล้างให้สะอาด และเปิดฝาไว้ให้แห้ง ซึ่งเป็นวิธีดูแลพื้นฐาน"
+    },
+    {
+     "h": "สิ่งที่ตกค้างบนผิวจริง ๆ",
+     "p": "นักวิจัยในไต้หวันสกัดชั้นฟิล์มกันน้ำบนผิวกาน้ำชาจื่อซาและกาจูนีที่ใช้ชงชาอู่หลงและชาอู่หลงบ่มเก่า แล้ววิเคราะห์ด้วยแก๊สโครมาโทกราฟี-แมสสเปกโทรเมตรี ในฟิล์มพบกรดไขมันและไฮโดรคาร์บอนสายตรงเป็นหลัก โดยเฉพาะกรดปาล์มิติกและกรดสเตียริกมีมาก นักวิจัยยังเปรียบเทียบองค์ประกอบกรดไขมันในใบชา ชาแห้ง น้ำชาและไอน้ำของมัน และเห็นว่าฟิล์มส่วนใหญ่มาจากสารที่ละลายในไขมันของชา กล่าวคือ ร่องรอยของชาสามารถตกค้างในรูปของสารบนผิวกาที่ใช้มานานได้จริง ซึ่งได้รับการยืนยันจากการทดลอง"
+    },
+    {
+     "h": "เหตุใดจึงเกิดความเงา",
+     "p": "ตัวกาที่เผาจากดินจื่อซามีรูพรุนละเอียดขนาดต่าง ๆ กระจายอยู่ สารที่ละลายในไขมันของชาค่อย ๆ สะสมบนผิวและใกล้รูพรุน และการเช็ดซ้ำ ๆ ด้วยมือหรือผ้าทำให้ผิวสม่ำเสมอขึ้น แสงจึงกระเจิงน้อยลงและอาจเห็นเป็นความเงาอย่างนุ่มนวล อย่างไรก็ตาม รูปร่างและปริมาณของรูพรุนแตกต่างกันตามดินและอุณหภูมิการเผา ดังนั้นกาจื่อซาทุกใบไม่ได้เปลี่ยนในอัตราเดียวกัน ความเงาที่บังคับให้เกิดด้วยการทาน้ำมันต่างจากร่องรอยการใช้งาน หากยังมีความเหนียวหรือกลิ่นผิดปกติ ควรถือว่าเป็นสิ่งปนเปื้อน ไม่ใช่หยั่งหู"
+    },
+    {
+     "h": "หนึ่งกาหนึ่งชาจำเป็นต้องปฏิบัติหรือไม่",
+     "p": "ธรรมเนียมหนึ่งกาใช้ชงชาเพียงชนิดเดียวมีไว้เพื่อลดการปะปนของกลิ่น เพียงงานวิจัยที่ว่าสารละลายในไขมันตกค้างบนผิว ยังไม่อาจรู้ว่ากลิ่นของชาก่อนหน้าจะถ่ายไปยังชาถัดไปมากเพียงใด เมื่อชงชากลิ่นแรงสลับกับชาที่ละเอียดอ่อน อาจรู้สึกถึงความแตกต่างได้ แต่ไม่มีหลักฐานเพียงพอที่จะกล่าวว่าการชงชาประเภทใกล้เคียงกันในกาเดียวกันเป็นสิ่งต้องห้ามทางวิทยาศาสตร์ ตามจำนวนกาและขอบเขตของชาที่ดื่ม การแยกเฉพาะชาที่กลิ่นต่างกันมากก็เป็นทางเลือกที่ปฏิบัติได้จริงเช่นกัน"
+    },
+    {
+     "h": "ระหว่างวิทยาศาสตร์กับความโรแมนติก",
+     "p": "หลักฐานปัจจุบันกล่าวไว้ชัดเจนว่า บนผิวกาน้ำชาจื่อซาที่ใช้มานาน สารจากชาสามารถสะสมได้ และการเปลี่ยนแปลงนั้นอธิบายความเงาได้ส่วนหนึ่ง อย่างไรก็ตาม ยังไม่มีข้อสรุปว่าฟิล์มนั้นจะทำให้รสชาติดีขึ้นอย่างแน่นอน หรือรักษากลิ่นเฉพาะไว้ได้นาน ดังนั้น การเข้าใจหยั่งหูว่าเป็นวัฒนธรรมที่ร่องรอยซึ่งอธิบายได้ด้วยวิทยาศาสตร์ซ้อนทับกับความโรแมนติกที่ให้คุณค่ากับเวลาที่อยู่ร่วมกัน จึงถูกต้องกว่า แทนที่จะพยายามบังคับให้กาเปลี่ยนสี การชงชาบ่อย ๆ ล้างให้สะอาด และทำให้แห้งอย่างเพียงพอ คือวิธีเลี้ยงกาที่ยั่งยืนที่สุด"
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang ibig sabihin ng yanghu",
+     "p": "Inilalarawan ng yanghu (養壺) ang unti-unting pagbabago ng kulay at kintab habang ang isang walang-glaze na zisha teapot ay ginagamit at pinupunasan sa mahabang panahon. Kapag ang tuyo at magaspang na pakiramdam ng bagong teapot ay lumambot tungo sa tahimik na kintab, madalas sabihin ng mga tao na nabuo na ang patina. Sinasabi rin sa mga kuwento na ang karaniwang mainit na tubig na ibinuhos sa isang mahusay na naalagaang teapot ay maaaring magdala ng aroma ng tsaa. Hindi ibig sabihin ng yanghu na iwan ang mga nagamit na dahon o makapal na patong ng dumi sa teapot. Pagkatapos gamitin, dapat alisin ang mga dahon, banlawan ang teapot, at iwang bukas ang takip upang matuyo ito."
+    },
+    {
+     "h": "Ano ang tunay na nananatili sa ibabaw",
+     "p": "Kinuha ng mga mananaliksik sa Taiwan ang manipis na patong na hindi tinatablan ng tubig mula sa mga zisha at zhuni teapot na ginamit para sa oolong tea at lumang oolong tea at sinuri ito sa pamamagitan ng gas chromatography-mass spectrometry. Ang patong ay binubuo pangunahin ng fatty acids at linear hydrocarbons, lalo na mayaman sa palmitic acid at stearic acid. Sa paghahambing din ng fatty acids sa sariwang dahon, naprosesong tsaa, timpla at singaw nito, napagpasyahan ng mga mananaliksik na karamihan sa patong ay nagmula sa mga lipophilic na sangkap sa tsaa. Sa madaling salita, ang materyal na bakas ng tsaa ay tunay na maaaring manatili sa isang madalas gamiting teapot."
+    },
+    {
+     "h": "Bakit nabubuo ang kintab",
+     "p": "Ang nilutong katawan ng zisha ay naglalaman ng pinong mga butas na iba-iba ang laki. Habang naiipon sa ibabaw at malapit dito ang mga lipophilic na sangkap mula sa tsaa, ang paulit-ulit na pagpunas gamit ang kamay o tela ay maaaring gawing mas pantay ang ibabaw na iyon, kaya mas kaunti ang pagkakalat ng liwanag at lumilitaw ito bilang malambot na kintab. Gayunpaman, nag-iiba ang istruktura ng butas ayon sa luad at temperatura ng pagluluto, kaya hindi lahat ng zisha teapot ay nagbabago sa parehong bilis. Ang kintab na pinilit gamit ang langis ay hindi katulad ng bakas ng paggamit; ang pagkalagkit o masamang amoy ay dapat ituring na kontaminasyon, hindi pag-aalaga."
+    },
+    {
+     "h": "Dapat bang isang teapot ay para lamang sa isang tsaa?",
+     "p": "Ang kaugaliang isang teapot para sa isang tsaa ay nilayong bawasan ang paghahalo ng mga aroma. Ang ebidensiya na nananatili sa ibabaw ang mga lipophilic na sangkap ay hindi sa sarili nito nagpapakita kung gaano karaming aroma mula sa nakaraang tsaa ang lumilipat sa susunod. Ang pagpapalitan ng matapang ang amoy na tsaa at maselang tsaa ay maaaring gawing kapansin-pansin ang pagkakaiba, ngunit walang sapat na ebidensiya upang sabihing ipinagbabawal sa agham ang paggamit ng magkakatulad na tsaa sa parehong teapot. Ang paghihiwalay lamang ng mga tsaa na lubhang magkaiba ang aroma ay praktikal ding pagpipilian, depende sa kung ilang teapot at tsaa ang ginagamit mo."
+    },
+    {
+     "h": "Sa pagitan ng agham at romansa",
+     "p": "Malinaw ang kasalukuyang ebidensiya sa isang punto: maaaring maipon sa ibabaw ng matagal nang ginagamit na zisha teapot ang mga sangkap mula sa tsaa, at ipinaliliwanag ng pagbabagong iyon ang bahagi ng kintab. Hindi pa nito ipinakikita na tiyak na pinabubuti ng patong ang lasa o pinananatili ang isang partikular na aroma sa mahabang panahon. Kaya ang yanghu ay pinakamainam na unawain bilang isang kultura kung saan ang bakas na maaaring obserbahan sa agham ay sumasapaw sa romansa ng panahong magkasama. Ang madalas na pagtimpla, malinis na pagbanlaw at masusing pagpapatuyo ay mag-aalaga ng teapot nang mas matagal kaysa sa pagtatangkang pilitin ang kulay nito."
+    }
+   ],
+   "tur": [
+    {
+     "h": "Yanghu ne demektir",
+     "p": "Yanghu (養壺), sırsız bir zisha demliğinin uzun süre kullanılıp silinmesiyle renginin ve parlaklığının yavaş yavaş değişmesini anlatır. Yeni bir demliğin kuru ve pürüzlü hissi yumuşayıp sessiz bir parlaklığa dönüştüğünde, çoğu zaman bir patina oluştuğu söylenir. İyi terbiye edilmiş bir demliğe sade sıcak su döküldüğünde bile çay aroması taşıyabileceği de anlatılır. Yanghu, kullanılmış yaprakları ya da kalın bir kir tabakasını demliğin içinde bırakmak demek değildir. Kullanımdan sonra yapraklar çıkarılmalı, demlik durulanmalı ve kuruması için kapağı açık bırakılmalıdır."
+    },
+    {
+     "h": "Yüzeyde gerçekten ne kalır",
+     "p": "Tayvan'daki araştırmacılar, oolong çayı ve yıllanmış oolong çayı için kullanılan zisha ve zhuni demliklerden suya dayanıklı filmi çıkarıp gaz kromatografisi-kütle spektrometrisiyle inceledi. Film esas olarak yağ asitlerinden ve doğrusal hidrokarbonlardan oluşuyordu ve özellikle palmitik asit ile stearik asit bakımından zengindi. Taze yapraklardaki, işlenmiş çaydaki, demlemedeki ve buharındaki yağ asitlerini de karşılaştıran araştırmacılar, filmin büyük kısmının çaydaki lipofilik maddelerden geldiği sonucuna vardı. Yani iyi kullanılmış bir demliğin üzerinde çaya ait maddesel bir iz gerçekten kalabilir."
+    },
+    {
+     "h": "Parlaklık neden oluşur",
+     "p": "Pişirilmiş bir zisha gövde, farklı büyüklüklerde ince gözenekler içerir. Çaydan gelen lipofilik maddeler yüzeyde ve yüzeye yakın yerlerde biriktikçe, elle ya da bezle tekrar tekrar silmek o yüzeyi daha düzgün hâle getirebilir; böylece ışık daha az dağılır ve yumuşak bir parlaklık olarak görünür. Ancak gözenek yapısı kile ve pişirme sıcaklığına göre değişir, bu yüzden her zisha demlik aynı hızda değişmez. Yağ sürerek zorla elde edilen bir parlaklık, kullanım iziyle aynı şey değildir; yapışkanlık ya da kötü koku, terbiye değil kirlilik olarak görülmelidir."
+    },
+    {
+     "h": "Bir demlik yalnızca tek bir çaya mı ayrılmalı?",
+     "p": "Bir demliğe tek çay ayırma geleneği, aromaların karışmasını azaltmayı amaçlar. Lipofilik maddelerin yüzeyde kaldığına dair kanıt, tek başına önceki çayın aromasının sonrakine ne kadar geçtiğini göstermez. Güçlü kokulu bir çayla narin bir çayı dönüşümlü kullanmak farkı hissettirebilir, ancak benzer çayları aynı demlikte kullanmanın bilimsel olarak yasak olduğunu söyleyecek yeterli kanıt yoktur. Yalnızca aromaları çok farklı çayları ayırmak da, kaç demliğiniz ve çayınız olduğuna bağlı olarak pratik bir seçimdir."
+    },
+    {
+     "h": "Bilim ile romantizm arasında",
+     "p": "Mevcut kanıtlar bir noktada açıktır: çaydan gelen maddeler uzun süre kullanılan bir zisha demliğin yüzeyinde birikebilir ve bu değişim parlaklığın bir kısmını açıklar. Ancak filmin lezzeti mutlaka iyileştirdiğini ya da belirli bir aromayı uzun süre koruduğunu henüz göstermemiştir. Bu yüzden Yanghu, bilimsel olarak gözlenebilen bir izin, birlikte geçirilen zamanın romantizmiyle örtüştüğü bir kültür olarak anlaşılmalıdır. Sık sık demlemek, temizce durulamak ve iyice kurutmak, rengini zorlamaya çalışmaktan daha kalıcı biçimde terbiye eder."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Dưỡng hồ là gì",
+     "p": "Dưỡng hồ (養壺) là quá trình sử dụng và lau chùi lâu dài một ấm tử sa không tráng men, khiến màu sắc và độ bóng trên bề mặt dần thay đổi. Khi cảm giác khô và thô ráp của ấm mới giảm đi và xuất hiện độ bóng dịu, người ta thường nói ấm đã hình thành lớp bao tương. Cũng có câu chuyện rằng chỉ rót nước nóng không vào một ấm được dưỡng tốt cũng có thể ngửi thấy hương trà. Tuy nhiên, dưỡng hồ không có nghĩa là để lại bã trà hay một lớp bẩn dày. Sau khi dùng, cần đổ bỏ lá trà, tráng sạch và mở nắp để ấm khô; đó là cách chăm sóc cơ bản."
+    },
+    {
+     "h": "Thứ thực sự còn lại trên bề mặt",
+     "p": "Các nhà nghiên cứu ở Đài Loan đã chiết xuất lớp màng chống nước trên bề mặt ấm tử sa và ấm chu nê dùng để pha trà ô long và trà ô long ủ lâu năm, rồi phân tích bằng sắc ký khí - khối phổ. Trong màng chủ yếu phát hiện axit béo và hydrocarbon mạch thẳng, đặc biệt giàu axit palmitic và axit stearic. Các nhà nghiên cứu cũng so sánh thành phần axit béo trong lá trà, trà khô, nước trà và hơi của nó, và cho rằng phần lớn màng đến từ các chất tan trong chất béo của trà. Nói cách khác, dấu vết của trà thực sự có thể còn lại dưới dạng vật chất trên bề mặt ấm dùng lâu, điều này đã được thí nghiệm xác nhận."
+    },
+    {
+     "h": "Vì sao độ bóng hình thành",
+     "p": "Thân ấm nung bằng đất tử sa có những lỗ rỗng rất nhỏ với kích thước khác nhau phân bố rải rác. Các chất tan trong chất béo của trà dần tích tụ trên bề mặt và gần các lỗ rỗng, đồng thời ma sát khi lau đi lau lại bằng tay hoặc khăn làm bề mặt đều hơn, ánh sáng ít bị tán xạ hơn và có thể trông thành độ bóng dịu. Tuy nhiên, hình dạng và lượng lỗ rỗng thay đổi theo đất và nhiệt độ nung, nên không phải mọi ấm tử sa đều thay đổi với cùng tốc độ. Độ bóng do bôi dầu ép tạo ra khác với dấu vết sử dụng; nếu còn cảm giác dính hoặc mùi lạ thì nên xem đó là ô nhiễm, không phải dưỡng hồ."
+    },
+    {
+     "h": "Một ấm một trà có nhất thiết phải tuân theo không",
+     "p": "Tập quán một ấm chỉ pha một loại trà là để giảm sự pha trộn hương thơm. Chỉ từ nghiên cứu rằng các chất tan trong chất béo còn lại trên bề mặt thì chưa thể biết hương của loại trà trước sẽ chuyển sang loại trà tiếp theo bao nhiêu. Khi pha luân phiên trà hương mạnh với trà tinh tế, người uống có thể cảm nhận được sự khác biệt, nhưng chưa có đủ cơ sở để nói rằng pha các loại trà tương tự trong cùng một ấm là bị cấm về mặt khoa học. Tùy số ấm và phạm vi các loại trà thường uống, chỉ tách riêng những loại trà có hương khác biệt rất lớn cũng là lựa chọn thực tế."
+    },
+    {
+     "h": "Giữa khoa học và lãng mạn",
+     "p": "Bằng chứng hiện tại nói rõ một điều: trên bề mặt ấm tử sa dùng lâu, các chất từ trà có thể tích tụ, và sự thay đổi ấy giải thích một phần độ bóng. Tuy nhiên, vẫn chưa có kết luận rằng lớp màng ấy nhất định làm vị trà ngon hơn hoặc giữ được một hương thơm cụ thể trong thời gian dài. Vì vậy, hiểu dưỡng hồ là một văn hóa trong đó dấu vết có thể giải thích bằng khoa học chồng lên sự lãng mạn coi trọng thời gian đã cùng nhau trải qua thì chính xác hơn. Thay vì cố ép ấm đổi màu, pha trà thường xuyên, tráng sạch và để khô kỹ mới là cách dưỡng bền lâu nhất."
+    }
+   ],
+   "yue": [
+    {
+     "h": "養壺即係咩",
+     "p": "養壺係指長時間用同抹一隻冇上釉嘅紫砂壺，令佢表面嘅顏色同光澤慢慢變。隻新壺嗰種乾同粗糙嘅感覺少咗，出現柔和嘅光澤嗰陣，人哋通常會話佢生咗包漿。亦都有講法話，一隻養得好嘅壺，就算淨係倒入清水，都會聞到茶香。不過養壺唔係要留低茶渣或者厚厚一層污糟嘢。用完之後要倒走啲茶葉、沖洗乾淨，再打開壺蓋俾佢乾，呢啲基本保養要一齊做。"
+    },
+    {
+     "h": "表面真係留低啲咩",
+     "p": "台灣研究人員抽取咗用嚟沖烏龍茶同陳年烏龍茶嘅紫砂壺同朱泥壺表面嗰層防水薄膜，再用氣相色譜-質譜法去分析。薄膜入面主要驗到脂肪酸同直鏈烴，尤其係棕櫚酸同硬脂酸好豐富。研究人員仲比較咗茶葉、乾茶、沖好嘅茶同埋佢嘅蒸氣入面嘅脂肪酸組成，認為薄膜好大一部分係嚟自茶入面嘅脂溶性物質。即係話，用得耐嘅壺，表面真係會以物質嘅形式留低茶嘅痕跡，呢點已經有實驗證實。"
+    },
+    {
+     "h": "點解會有光澤",
+     "p": "用紫砂泥燒成嘅壺身入面，散佈住大細唔同嘅微細氣孔。茶嘅脂溶性物質慢慢積喺表面同氣孔附近，再加上成日用手同布抹，摩擦令表面變得平均啲，光冇咁容易散開，望落就可能有柔和嘅光澤。不過氣孔嘅形狀同數量會因為泥料同燒成溫度而唔同，所以唔係所有紫砂壺都變得一樣咁快。搽油夾硬整出嚟嘅油亮，同用出嚟嘅痕跡唔同；如果有黐手感或者有異味，應該當係污染，唔係養壺。"
+    },
+    {
+     "h": "一壺一茶係咪一定要跟",
+     "p": "一隻壺淨係沖一種茶嘅「一壺一茶」，係為咗減少香氣撈埋一齊而有嘅習慣。淨係靠脂溶性物質會留喺表面呢個研究，仲未知前一種茶嘅香氣會過幾多去下一種茶。如果輪住沖香氣好勁嘅茶同好細膩嘅茶，可能會感覺到分別；但係冇足夠證據話，用同一隻壺沖相近種類嘅茶，喺科學上係唔准嘅。按返自己有幾多隻壺、平時飲幾多種茶，淨係分開啲香氣差好遠嘅茶，亦都係好實際嘅做法。"
+    },
+    {
+     "h": "喺科學同浪漫之間",
+     "p": "而家嘅證據講得好清楚：用得耐嘅紫砂壺，表面會積到嚟自茶嘅物質，呢種變化可以解釋到一部分光澤。但係，嗰層薄膜係咪一定會令茶味變好，或者可以長時間保住某種香氣，而家仲未有結論。所以，將養壺睇成一種文化會準確啲：入面既有科學解釋到嘅痕跡，亦都有珍惜一齊相處時間嘅浪漫。與其夾硬整到隻壺變色，不如成日沖、沖洗乾淨、同埋俾佢充分乾透，呢個先係最長久嘅養壺方法。"
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "什么是养壶",
+     "p": "养壶（養壺）是指长期使用和擦拭未施釉的紫砂壶，使其表面颜色和光泽逐渐发生变化的过程。当新壶干燥粗糙的感觉减弱，出现温润的光泽时，人们常说形成了包浆。也有说法称，在养得好的壶里只倒入清水，也能闻到茶香。不过，养壶并不意味着把茶渣或厚厚的污垢留在壶里。使用后应倒出茶叶、冲洗干净，并打开壶盖晾干，这是基本养护。"
+    },
+    {
+     "h": "表面实际残留的是什么",
+     "p": "台湾研究人员提取了用于冲泡乌龙茶和陈年乌龙茶的紫砂壶与朱泥壶表面的防水性薄膜，并用气相色谱-质谱法进行了分析。薄膜中主要检出了脂肪酸和直链烃，其中棕榈酸和硬脂酸尤其丰富。研究人员还比较了茶叶、干茶、茶汤及其蒸气的脂肪酸组成，认为薄膜的很大一部分来自茶中的脂溶性物质。也就是说，长期使用的壶表面确实会以物质形式留下茶的痕迹，这一点已得到实验确认。"
+    },
+    {
+     "h": "光泽为何产生",
+     "p": "用紫砂泥烧制的壶身中散布着大小不一的微细气孔。茶中的脂溶性物质在表面和气孔附近逐渐积累，再加上手和布反复擦拭的摩擦使表面变得更均匀，光线散射减少，便可能呈现出温润的光泽。不过，气孔的形状和数量会随泥料和烧成温度而不同，因此并非所有紫砂壶都以相同速度变化。涂油强行造成的油亮与使用痕迹不同；如果出现黏腻感或异味，应视为污染，而不是养壶。"
+    },
+    {
+     "h": "一壶一茶必须遵守吗",
+     "p": "一壶只泡一种茶的“一壶一茶”，是为减少香气混杂而形成的习惯。仅凭脂溶性物质会残留在表面的研究，还无法知道前一种茶的香气会有多少转移到下一种茶中。交替冲泡香气浓烈的茶和细腻的茶时，可能会感到差异，但没有足够依据说在同一把壶里冲泡相近类别的茶在科学上是被禁止的。根据壶的数量和常喝茶的范围，只把香气差异很大的茶分开使用，也是现实的选择。"
+    },
+    {
+     "h": "在科学与浪漫之间",
+     "p": "目前的证据所说明的很明确：长期使用的紫砂壶表面会积累来自茶的物质，这种变化可以解释一部分光泽。然而，尚未得出该薄膜必然能改善茶味、或能长期保存某种特定香气的结论。因此，把养壶理解为一种文化更为准确：其中既有可由科学解释的痕迹，也有珍视相伴时光的浪漫。与其强行让壶变色，不如经常冲泡、冲洗干净并充分晾干，这才是最持久的养护方式。"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "什麼是養壺",
+     "p": "養壺是指長期使用和擦拭未施釉的紫砂壺，使其表面顏色和光澤逐漸發生變化的過程。當新壺乾燥粗糙的感覺減弱，出現溫潤的光澤時，人們常說形成了包漿。也有說法稱，在養得好的壺裡只倒入清水，也能聞到茶香。不過，養壺並不意味著把茶渣或厚厚的污垢留在壺裡。使用後應倒出茶葉、沖洗乾淨，並打開壺蓋晾乾，這是基本養護。"
+    },
+    {
+     "h": "表面實際殘留的是什麼",
+     "p": "台灣研究人員萃取了用於沖泡烏龍茶和陳年烏龍茶的紫砂壺與朱泥壺表面的防水性薄膜，並以氣相層析-質譜法進行分析。薄膜中主要檢出了脂肪酸和直鏈烴，其中棕櫚酸和硬脂酸尤其豐富。研究人員還比較了茶葉、乾茶、茶湯及其蒸氣的脂肪酸組成，認為薄膜的很大一部分來自茶中的脂溶性物質。也就是說，長期使用的壺表面確實會以物質形式留下茶的痕跡，這一點已得到實驗確認。"
+    },
+    {
+     "h": "光澤為何產生",
+     "p": "以紫砂泥燒製的壺身中散布著大小不一的微細氣孔。茶中的脂溶性物質在表面和氣孔附近逐漸積累，再加上手和布反覆擦拭的摩擦使表面變得更均勻，光線散射減少，便可能呈現出溫潤的光澤。不過，氣孔的形狀和數量會隨泥料和燒成溫度而不同，因此並非所有紫砂壺都以相同速度變化。塗油強行造成的油亮與使用痕跡不同；如果出現黏膩感或異味，應視為污染，而不是養壺。"
+    },
+    {
+     "h": "一壺一茶必須遵守嗎",
+     "p": "一壺只泡一種茶的「一壺一茶」，是為減少香氣混雜而形成的習慣。僅憑脂溶性物質會殘留在表面的研究，還無法知道前一種茶的香氣會有多少轉移到下一種茶中。交替沖泡香氣濃烈的茶和細膩的茶時，可能會感到差異，但沒有足夠依據說在同一把壺裡沖泡相近類別的茶在科學上是被禁止的。根據壺的數量和常喝茶的範圍，只把香氣差異很大的茶分開使用，也是現實的選擇。"
+    },
+    {
+     "h": "在科學與浪漫之間",
+     "p": "目前的證據所說明的很明確：長期使用的紫砂壺表面會積累來自茶的物質，這種變化可以解釋一部分光澤。然而，尚未得出該薄膜必然能改善茶味、或能長期保存某種特定香氣的結論。因此，把養壺理解為一種文化更為準確：其中既有可由科學解釋的痕跡，也有珍視相伴時光的浪漫。與其強行讓壺變色，不如經常沖泡、沖洗乾淨並充分晾乾，這才是最持久的養護方式。"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-yanghu",
+  "img": "images/culture/basics-yanghu.svg",
+  "related": [
+   "oolong-tieguanyin",
+   "dark-shou"
+  ],
+  "summary": {
+   "ar": "Yanghu (養壺) هو التغيّر التدريجي في اللون واللمعان مع استخدام إبريق شاي زيشا غير المزجّج ومسحه بمرور الوقت. تؤكد الأبحاث أن المواد المحبة للدهون من الشاي يمكن أن تبقى على السطح، لكنها لا تثبت بعد مقدار تحسين ذلك الأثر للنقع التالي.",
+   "bn": "Yanghu (養壺) হলো গ্লেজবিহীন জিশা চায়ের পাত্র সময়ের সঙ্গে ব্যবহার ও মোছার ফলে রং ও উজ্জ্বলতার ধীরে ধীরে পরিবর্তন। গবেষণা নিশ্চিত করে যে চায়ের লাইপোফিলিক পদার্থ পৃষ্ঠে থেকে যেতে পারে, কিন্তু সেই চিহ্ন পরের চা-কে কতটা উন্নত করে তা এখনো প্রমাণ করে না।",
+   "da": "Yanghu er den gradvise ændring i farve og glans, når en uglaseret zisha-tekande bruges og tørres af over lang tid. Forskning bekræfter, at lipofile stoffer fra te kan forblive på overfladen, men beviser endnu ikke, hvor meget dette spor forbedrer den næste brygning.",
+   "de": "Yanghu ist die allmähliche Veränderung von Farbe und Glanz, wenn eine unglasierte Zisha-Kanne über lange Zeit benutzt und abgewischt wird. Die Forschung bestätigt, dass lipophile Stoffe aus Tee auf der Oberfläche zurückbleiben können, beweist aber noch nicht, wie sehr diese Spur den nächsten Aufguss verbessert.",
+   "en": "Yanghu is the gradual change in colour and sheen as an unglazed zisha teapot is used and wiped over time. Research confirms that lipophilic substances from tea can remain on the surface, but it does not yet prove how much that trace improves the next brew.",
+   "es": "El yanghu (養壺) es el cambio gradual de color y brillo de una tetera de zisha sin esmaltar a medida que se usa y se limpia con el tiempo. La investigación confirma que sustancias lipofílicas del té pueden permanecer en la superficie, pero aún no prueba cuánto mejora esa huella la siguiente infusión.",
+   "fi": "Yanghu on värin ja kiillon asteittainen muutos, kun lasittamatonta zisha-teekannua käytetään ja pyyhitään pitkään. Tutkimus vahvistaa, että teen lipofiiliset aineet voivat jäädä pinnalle, mutta ei vielä todista, kuinka paljon tämä jälki parantaa seuraavaa haudutusta.",
+   "fr": "Le yanghu (養壺) est le changement progressif de couleur et d'éclat d'une théière en zisha non émaillée à mesure qu'elle est utilisée et essuyée au fil du temps. La recherche confirme que des substances lipophiles du thé peuvent rester à la surface, mais elle ne prouve pas encore dans quelle mesure cette trace améliore l'infusion suivante.",
+   "he": "Yanghu (養壺) הוא השינוי ההדרגתי בצבע ובברק כאשר קנקן תה זישה לא מזוגג משמש ומנוגב לאורך זמן. מחקר מאשר שחומרים ליפופיליים מן התה יכולים להישאר על פני השטח, אך הוא עדיין אינו מוכיח עד כמה העקבה הזו משפרת את החליטה הבאה.",
+   "hi": "यांगहू वह प्रक्रिया है जिसमें लंबे समय तक चाय बनाने से ज़िशा चायदानी की सतह पर धीरे-धीरे चमक और निशान जमा होते हैं। शोध बताता है कि चाय से आए वसा में घुलनशील पदार्थ सचमुच सतह पर रह सकते हैं, लेकिन यह निशान अगली चाय का स्वाद कितना बेहतर करता है, यह अभी निश्चित रूप से नहीं कहा जा सकता।",
+   "ind": "Yanghu (養壺) adalah perubahan warna dan kilau secara bertahap saat teko zisha tanpa glasir digunakan dan dilap dari waktu ke waktu. Penelitian mengonfirmasi bahwa zat lipofilik dari teh dapat tertinggal di permukaan, tetapi belum membuktikan seberapa besar jejak itu memperbaiki seduhan berikutnya.",
+   "it": "Lo yanghu (養壺) è il graduale cambiamento di colore e lucentezza di una teiera in zisha non smaltata man mano che viene usata e strofinata nel tempo. La ricerca conferma che sostanze lipofile del tè possono restare sulla superficie, ma non prova ancora quanto quella traccia migliori l'infusione successiva.",
+   "ja": "養壺とは、長くお茶を淹れるうちに紫砂壺の表面に光沢と痕跡が少しずつ積み重なっていく過程です。茶由来の脂溶性物質が実際に残ることを示す研究はありますが、その痕跡が次の一杯の味をどれほど良くするのかは、まだ断定できません。",
+   "km": "Yanghu (養壺) គឺជាការផ្លាស់ប្តូរបន្តិចម្តងៗនៃពណ៌ និងភាពរលោង នៅពេលប៉ាន់តែ zisha ដែលគ្មានស្រទាប់រលោងត្រូវបានប្រើប្រាស់ និងជូតតាមពេលវេលា។ ការស្រាវជ្រាវបញ្ជាក់ថា សារធាតុ lipophilic ពីតែអាចនៅសល់លើផ្ទៃ ប៉ុន្តែវានៅមិនទាន់បង្ហាញថា ស្នាមនោះធ្វើឱ្យតែដែលឆុងបន្ទាប់ប្រសើរឡើងប៉ុន្មាននោះទេ។",
+   "ko": "양호는 오래 우려내며 자사호 표면에 광택과 흔적이 쌓이는 과정입니다. 차에서 온 지용성 물질이 실제로 남는다는 연구는 있지만, 그 흔적이 다음 차의 맛을 얼마나 좋게 하는지는 아직 단정할 수 없습니다.",
+   "mn": "Yanghu (養壺) гэдэг нь паалангүй зиша цайны савыг удаан хэрэглэж арчих явцад өнгө, гялбаа нь аажмаар өөрчлөгдөх явдал юм. Судалгаагаар цайнаас гаралтай липофил бодисууд гадаргуу дээр үлдэж болохыг баталсан ч, тэр ул мөр дараагийн хандыг хэр зэрэг сайжруулдгийг хараахан нотлоогүй байна.",
+   "ms": "Yanghu (養壺) ialah perubahan warna dan kilauan secara beransur-ansur apabila teko zisha tanpa sayu digunakan dan dilap dari semasa ke semasa. Penyelidikan mengesahkan bahawa bahan lipofilik daripada teh boleh kekal pada permukaan, tetapi ia belum membuktikan sejauh mana kesan itu memperbaiki bancuhan seterusnya.",
+   "my": "Yanghu (養壺) ဆိုသည်မှာ အပေါ်ယံ အရောင်တင် မလိမ်းထားသော ဇီရှာ လက်ဖက်ရည်အိုးကို ကြာရှည်စွာ အသုံးပြု၍ သုတ်လာသည်နှင့်အမျှ အရောင်နှင့် တောက်ပမှု တဖြည်းဖြည်း ပြောင်းလဲလာခြင်း ဖြစ်သည်။ လက်ဖက်ရည်မှ အဆီနှင့် ပေါင်းစပ်လွယ်သော ပစ္စည်းများ မျက်နှာပြင်ပေါ်တွင် ကျန်ရစ်နိုင်ကြောင်း သုတေသနက အတည်ပြုထားသော်လည်း ထိုအကြွင်းအကျန်က နောက်တစ်ကြိမ် ဖျော်သောလက်ဖက်ရည်ကို မည်မျှ ကောင်းမွန်စေသည်ကိုမူ မသက်သေပြနိုင်သေးပါ။",
+   "nl": "Yanghu is de geleidelijke verandering van kleur en glans wanneer een ongeglazuurde zisha-theepot gedurende lange tijd wordt gebruikt en afgeveegd. Onderzoek bevestigt dat lipofiele stoffen uit thee op het oppervlak kunnen achterblijven, maar bewijst nog niet in hoeverre dat spoor de volgende zetting verbetert.",
+   "pl": "Yanghu to stopniowa zmiana koloru i połysku, gdy nieglazurowany czajnik zisha jest przez długi czas używany i przecierany. Badania potwierdzają, że lipofilowe substancje z herbaty mogą pozostawać na powierzchni, ale nie dowodzą jeszcze, w jakim stopniu ten ślad poprawia kolejny napar.",
+   "pt": "Yanghu (養壺) é a mudança gradual de cor e brilho de um bule de zisha sem esmalte à medida que é usado e limpo ao longo do tempo. A pesquisa confirma que substâncias lipofílicas do chá podem permanecer na superfície, mas ainda não prova quanto essa marca melhora a infusão seguinte.",
+   "ru": "Янху (養壺) — это постепенное изменение цвета и блеска неглазурованного чайника из цзыша по мере его использования и протирания со временем. Исследования подтверждают, что липофильные вещества из чая могут оставаться на поверхности, но пока не доказывают, насколько этот след улучшает следующий настой.",
+   "si": "යැංහූ යනු දිගු කලක් තේ සාදන විට සිෂා තේ පෝච්චියේ මතුපිට ක්‍රමයෙන් දිලිසීමක් සහ සලකුණු එකතු වන ක්‍රියාවලියයි. තේවලින් එන මේදයේ දියවන ද්‍රව්‍ය ඇත්තටම මතුපිට රැඳෙන බව පර්යේෂණවලින් පෙනුණත්, එම සලකුණ ඊළඟ තේ එකේ රසය කොපමණ හොඳ කරයිද යන්න තවම නිශ්චිතව කිව නොහැකිය.",
+   "sv": "Yanghu är den gradvisa förändringen i färg och glans när en oglaserad zisha-tekanna används och torkas av under lång tid. Forskning bekräftar att lipofila ämnen från te kan finnas kvar på ytan, men bevisar ännu inte hur mycket det spåret förbättrar nästa bryggning.",
+   "sw": "Yanghu (養壺) ni mabadiliko ya polepole ya rangi na mng'ao birika la zisha lisilo na glaze linapotumika na kufutwa kwa muda. Utafiti unathibitisha kuwa vitu vya lipophilic kutoka kwenye chai vinaweza kubaki juu ya uso, lakini bado haujaithibitisha ni kiasi gani alama hiyo huboresha mchuzi unaofuata.",
+   "th": "หยั่งหูคือกระบวนการที่ผิวของกาน้ำชาจื่อซาค่อย ๆ เกิดความเงาและร่องรอยสะสมเมื่อชงชาเป็นเวลานาน งานวิจัยแสดงว่าสารที่ละลายในไขมันจากชาสามารถตกค้างบนผิวได้จริง แต่ร่องรอยนั้นทำให้ชาครั้งต่อไปรสชาติดีขึ้นมากเพียงใด ยังสรุปอย่างแน่นอนไม่ได้",
+   "tl": "Ang yanghu (養壺) ay ang unti-unting pagbabago ng kulay at kintab habang ang isang walang-glaze na zisha teapot ay ginagamit at pinupunasan sa paglipas ng panahon. Kinukumpirma ng pananaliksik na maaaring manatili sa ibabaw ang mga lipophilic na sangkap mula sa tsaa, ngunit hindi pa nito pinatutunayan kung gaano pinabubuti ng bakas na iyon ang susunod na timpla.",
+   "tur": "Yanghu (養壺), sırsız bir zisha demliğinin zamanla kullanılıp silinmesiyle renginin ve parlaklığının yavaş yavaş değişmesidir. Araştırmalar, çaydan gelen lipofilik maddelerin yüzeyde kalabildiğini doğruluyor; ancak bu izin sonraki demlemeyi ne kadar iyileştirdiğini henüz kanıtlamıyor.",
+   "vi": "Dưỡng hồ là quá trình bề mặt ấm tử sa dần hình thành độ bóng và dấu vết khi pha trà trong thời gian dài. Nghiên cứu cho thấy các chất tan trong chất béo từ trà thực sự có thể còn lại trên bề mặt, nhưng dấu vết ấy làm ấm trà tiếp theo ngon hơn đến mức nào thì hiện vẫn chưa thể khẳng định.",
+   "yue": "養壺就係長年沖茶嘅時候，紫砂壺表面慢慢出現光澤，同埋留低痕跡嘅過程。有研究話茶入面嘅脂溶性物質真係會留喺表面，不過呢啲痕跡可以令下一泡茶好飲幾多，而家仲未可以斷定。",
+   "zh-CN": "养壶是在长期泡茶过程中，紫砂壶表面逐渐形成光泽并留下痕迹的过程。研究表明，茶中的脂溶性物质确实会残留在表面，但这种痕迹能在多大程度上改善下一泡茶的味道，目前还不能断定。",
+   "zh-TW": "養壺是在長期泡茶過程中，紫砂壺表面逐漸形成光澤並留下痕跡的過程。研究顯示，茶中的脂溶性物質確實會殘留在表面，但這種痕跡能在多大程度上改善下一泡茶的味道，目前還不能斷定。"
+  },
+  "title": {
+   "ar": "تربية إبريق شاي زيشا (養壺) - علم أم رومانسية؟",
+   "bn": "জিশা চায়ের পাত্রের যত্ন (養壺) - বিজ্ঞান নাকি রোমান্স?",
+   "da": "At indarbejde en zisha-tekande gennem yanghu - Videnskab eller romantik?",
+   "de": "Eine Zisha-Kanne durch Yanghu einarbeiten - Wissenschaft oder Romantik?",
+   "en": "Seasoning a Zisha Teapot - Science or Romance?",
+   "es": "Curar una tetera de zisha (Yanghu) - ¿Ciencia o romanticismo?",
+   "fi": "Zisha-teekannun sisäänajo yanghun avulla - Tiedettä vai romantiikkaa?",
+   "fr": "Culotter une théière en zisha (Yanghu) - Science ou romantisme ?",
+   "he": "טיפוח קנקן תה זישה (養壺) - מדע או רומנטיקה?",
+   "hi": "ज़िशा चायदानी को साधना, यांगहू - विज्ञान है या रोमांस",
+   "ind": "Merawat Teko Zisha - Sains atau Romansa?",
+   "it": "Stagionare una teiera in zisha (Yanghu) - Scienza o romanticismo?",
+   "ja": "紫砂壺を育てる養壺 - 科学か、ロマンか",
+   "km": "ការបណ្តុះប៉ាន់តែ Zisha - វិទ្យាសាស្ត្រ ឬ ភាពរ៉ូមែនទិក?",
+   "ko": "자사호를 길들이는 양호 - 과학일까, 낭만일까",
+   "mn": "Зиша цайны савыг дасгах нь (Yanghu) - Шинжлэх ухаан уу, романтик уу?",
+   "ms": "Menjaga Teko Zisha - Sains atau Romantik?",
+   "my": "ဇီရှာ လက်ဖက်ရည်အိုးကို မွေးမြူခြင်း (養壺) - သိပ္ပံလား၊ ရိုမန်းတစ်ဆန်မှုလား?",
+   "nl": "Een zisha-theepot inwerken door yanghu - Wetenschap of romantiek?",
+   "pl": "Pielęgnacja czajnika zisha zwana yanghu - Nauka czy romantyzm?",
+   "pt": "Curar um bule de zisha (Yanghu) - Ciência ou romantismo?",
+   "ru": "Наработка чайника из цзыша (янху) - наука или романтика?",
+   "si": "සිෂා තේ පෝච්චිය හුරු කිරීම, යැංහූ - විද්‍යාවද, ආදර හැඟීමද",
+   "sv": "Att arbeta in en zisha-tekanna genom yanghu - Vetenskap eller romantik?",
+   "sw": "Kulea Birika la Zisha (Yanghu) - Sayansi au Mapenzi?",
+   "th": "หยั่งหู การเลี้ยงกาจื่อซา - วิทยาศาสตร์หรือความโรแมนติก",
+   "tl": "Pag-aalaga ng Zisha Teapot - Agham o Romansa?",
+   "tur": "Zisha Demliğini Terbiye Etmek (Yanghu) - Bilim mi, Romantizm mi?",
+   "vi": "Dưỡng hồ, nuôi ấm tử sa - Khoa học hay lãng mạn",
+   "yue": "養紫砂壺嘅養壺 - 係科學，定係浪漫",
+   "zh-CN": "养紫砂壶的养壶 - 是科学，还是浪漫",
+   "zh-TW": "養紫砂壺的養壺 - 是科學，還是浪漫"
   }
  },
  {
