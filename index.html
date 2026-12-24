@@ -40,7 +40,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1265" />
+    <link rel="stylesheet" href="styles.css?v=1266" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -664,13 +664,13 @@
             <span id="partnerCount"></span>
           </div>
 
-          <div class="chip-row wrap" id="regionChips" role="group" aria-label="지역 필터" data-i18n-aria="a11y.filter"></div>
           <div class="shop-row" id="partnerPinned"></div>
         </div>
 
         <div id="partnerMain">
           <div class="section-head sub">
             <h2 data-i18n="partner.mapTitle">지도로 보기</h2>
+            <div class="chip-row wrap" id="regionChips" role="group" aria-label="지역 필터" data-i18n-aria="a11y.filter"></div>
             <button type="button" class="chip small" id="partnerLocate" data-i18n="partner.locate">현재 위치</button>
           </div>
           <div id="partnerMap" class="partner-map" hidden></div>
