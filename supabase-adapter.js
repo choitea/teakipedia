@@ -373,6 +373,20 @@ window.TeaFaiSupabase = (function () {
     });
   }
 
+  /* ---------- 커뮤니티 본인 글 삭제 (supabase/community_own_delete.sql) ----------
+     글을 쓴 기기의 토큰 해시가 서버 등록값과 맞을 때만 지워집니다. */
+  function deleteOwnPost(clientId, token) {
+    return request(
+      "POST",
+      "rpc/delete_own_post",
+      { p_client_id: String(clientId || ""), p_token: String(token || "") },
+      null,
+      "return=representation"
+    ).then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
   /* 저장된 사진 경로(post-photos/...)를 공개 주소로 바꿉니다 */
   function postPhotoUrl(path) {
     if (!path) return "";
@@ -1165,7 +1179,24 @@ window.TeaFaiSupabase = (function () {
   function adminDeleteComment(clientId, code) {
     return request("POST", "rpc/admin_delete_comment",
       { p_client_id: String(clientId || ""), p_code: String(code || "") },
-      null, "return=representation");
+      null, "return=representation").then(function (res) {
+        return !!(res && res.ok && res.data === true);
+      });
+  }
+  /* 본인 댓글 삭제 토큰 등록·삭제 (supabase/community_own_delete.sql) */
+  function registerCommentOwner(clientId, token) {
+    return request("POST", "rpc/register_comment_owner",
+      { p_client_id: String(clientId || ""), p_token: String(token || "") },
+      null, "return=representation").then(function (res) {
+        return !!(res && res.ok && res.data === true);
+      });
+  }
+  function deleteOwnComment(clientId, token) {
+    return request("POST", "rpc/delete_own_comment",
+      { p_client_id: String(clientId || ""), p_token: String(token || "") },
+      null, "return=representation").then(function (res) {
+        return !!(res && res.ok && res.data === true);
+      });
   }
   function setReaction(postId, kind, device, on) {
     return request("POST", "rpc/set_community_reaction", {
@@ -1239,6 +1270,8 @@ window.TeaFaiSupabase = (function () {
     submitComment: submitComment,
     fetchCommentCounts: fetchCommentCounts,
     adminDeleteComment: adminDeleteComment,
+    registerCommentOwner: registerCommentOwner,
+    deleteOwnComment: deleteOwnComment,
     setReaction: setReaction,
     fetchReactionCounts: fetchReactionCounts,
     checkAdminCode: checkAdminCode,
@@ -1246,6 +1279,7 @@ window.TeaFaiSupabase = (function () {
     adminUpdatePost: adminUpdatePost,
     registerPostOwner: registerPostOwner,
     updateOwnPost: updateOwnPost,
+    deleteOwnPost: deleteOwnPost,
     postRow: postRow,
     applicationRow: applicationRow
   };

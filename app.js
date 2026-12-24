@@ -11315,14 +11315,40 @@
     var v = storeGet("teafai.posttokens.v1", {});
     return v && typeof v === "object" ? v : {};
   }
+  function makeOwnerToken() {
+    try {
+      var bytes = new Uint8Array(18);
+      window.crypto.getRandomValues(bytes);
+      var out = "e";
+      for (var i = 0; i < bytes.length; i++) out += bytes[i].toString(36);
+      return out;
+    } catch (e) {
+      return "e" + Date.now().toString(36) +
+        Math.random().toString(36).slice(2, 14) + Math.random().toString(36).slice(2, 14);
+    }
+  }
   function postEditToken(id, create) {
     var map = loadPostTokens();
     if (map[id]) return map[id];
     if (!create) return "";
-    var token = "e" + Date.now().toString(36) +
-      Math.random().toString(36).slice(2, 14) + Math.random().toString(36).slice(2, 14);
+    var token = makeOwnerToken();
     map[id] = token;
     storeSet("teafai.posttokens.v1", map);
+    return token;
+  }
+  /* 댓글 삭제 토큰 — 글과 같은 방식으로 댓글마다 비밀 토큰을 이 기기에
+     두고 서버에는 해시만 등록합니다(community_own_delete.sql). */
+  function loadCommentTokens() {
+    var v = storeGet("teafai.commenttokens.v1", {});
+    return v && typeof v === "object" ? v : {};
+  }
+  function commentToken(id, create) {
+    var map = loadCommentTokens();
+    if (map[id]) return map[id];
+    if (!create) return "";
+    var token = makeOwnerToken();
+    map[id] = token;
+    storeSet("teafai.commenttokens.v1", map);
     return token;
   }
   function isAdminPost(p) {
@@ -11344,11 +11370,18 @@
     loadMyPostIds().forEach(function (id) { ids[id] = true; });
     loadPosts().forEach(function (p) { if (p && p.id && !p.seed) ids[p.id] = true; });
     var list = Object.keys(ids);
-    if (!list.length) { postTokensClaimed = true; return; }
+    var commentIds = loadLocalComments().map(function (c) { return c.id; }).filter(Boolean);
+    if (!list.length && !commentIds.length) { postTokensClaimed = true; return; }
     postTokensClaimed = true;
-    Promise.all(list.map(function (id) {
+    var jobs = list.map(function (id) {
       return S.registerPostOwner(id, postEditToken(id, true)).catch(function () { return false; });
-    })).then(function (res) {
+    });
+    if (typeof S.registerCommentOwner === "function") {
+      commentIds.forEach(function (id) {
+        jobs.push(S.registerCommentOwner(id, commentToken(id, true)).catch(function () { return false; }));
+      });
+    }
+    Promise.all(jobs).then(function (res) {
       if (!res.every(Boolean)) postTokensClaimed = false;
     });
   }
@@ -12282,13 +12315,26 @@
         if (cDelBtn) {
           var cid = cDelBtn.getAttribute("data-comment-del");
           var cpid = cDelBtn.getAttribute("data-post-id");
-          saveLocalComments(loadLocalComments().filter(function (c) { return c.id !== cid; }));
-          if (commState.comments[cpid])
-            commState.comments[cpid] = commState.comments[cpid].filter(function (c) { return c.id !== cid; });
-          if (commState.commentCounts && commState.commentCounts[cpid] > 0)
-            commState.commentCounts[cpid]--;
-          var CS = supaReady("adminDeleteComment");
-          if (CS && isOwnerDevice()) {
+          var mineComment = loadLocalComments().some(function (c) { return c.id === cid; });
+          var cleanupComment = function () {
+            saveLocalComments(loadLocalComments().filter(function (c) { return c.id !== cid; }));
+            var ctMap = loadCommentTokens();
+            if (ctMap[cid]) { delete ctMap[cid]; storeSet("teafai.commenttokens.v1", ctMap); }
+            if (commState.comments[cpid])
+              commState.comments[cpid] = commState.comments[cpid].filter(function (c) { return c.id !== cid; });
+            if (commState.commentCounts && commState.commentCounts[cpid] > 0)
+              commState.commentCounts[cpid]--;
+            renderPostList();
+            toast(t("comm.deleted"));
+          };
+          var failComment = function () { toast(t("comm.deleteFail")); };
+          if (window.navigator && window.navigator.onLine === false) {
+            cleanupComment();
+            toast(t("comm.deleteLocalOnly"));
+            return;
+          }
+          var CS = window.TeaFaiSupabase;
+          if (isOwnerDevice() && !mineComment && CS && typeof CS.adminDeleteComment === "function") {
             var ccode = ownerCodeStored();
             if (!ccode) {
               ccode = (window.prompt(t("comm.adminCodeAsk")) || "").trim();
@@ -12296,10 +12342,24 @@
                 try { window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: ccode })); } catch (err) {}
               }
             }
-            if (ccode) CS.adminDeleteComment(cid, ccode).catch(function () {});
+            if (!ccode) { failComment(); return; }
+            CS.adminDeleteComment(cid, ccode).then(function (ok) {
+              if (ok) cleanupComment(); else failComment();
+            }).catch(failComment);
+            return;
           }
-          renderPostList();
-          toast(t("comm.deleted"));
+          if (mineComment && CS && typeof CS.deleteOwnComment === "function" &&
+              typeof CS.registerCommentOwner === "function") {
+            var ownCToken = commentToken(cid, true);
+            CS.registerCommentOwner(cid, ownCToken).then(function (registered) {
+              if (!registered) return false;
+              return CS.deleteOwnComment(cid, ownCToken);
+            }).then(function (ok) {
+              if (ok) cleanupComment(); else failComment();
+            }).catch(failComment);
+            return;
+          }
+          failComment();
           return;
         }
         var repBtn = e.target.closest ? e.target.closest("[data-report]") : null;
@@ -12355,51 +12415,65 @@
         var delBtn = e.target.closest ? e.target.closest("[data-post-del]") : null;
         if (delBtn) {
           var pid = delBtn.getAttribute("data-post-del");
-          var wasRemote = remotePosts.some(function (p) {
-            return p.id === pid;
-          });
-          savePosts(
-            loadPosts().filter(function (p) {
-              return p.id !== pid;
-            })
-          );
-          forgetMyPostId(pid);
-          var tokenMap = loadPostTokens();
-          if (tokenMap[pid]) { delete tokenMap[pid]; storeSet("teafai.posttokens.v1", tokenMap); }
-          if (commState.editId === pid) commState.editId = null;
-          hidePost(pid);
-          var map2 = loadReactions();
-          delete map2[pid];
-          saveReactions(map2);
+          var targetPost = postById(pid);
+          var minePost = targetPost ? isMyPost(targetPost) : loadMyPostIds().indexOf(pid) >= 0;
+          var cleanupPost = function () {
+            savePosts(loadPosts().filter(function (p) { return p.id !== pid; }));
+            saveLocalComments(loadLocalComments().filter(function (c) { return c.postId !== pid; }));
+            forgetMyPostId(pid);
+            var tokenMap = loadPostTokens();
+            if (tokenMap[pid]) { delete tokenMap[pid]; storeSet("teafai.posttokens.v1", tokenMap); }
+            if (commState.editId === pid) commState.editId = null;
+            if (commState.openId === pid) commState.openId = null;
+            hidePost(pid);
+            var map2 = loadReactions();
+            delete map2[pid];
+            saveReactions(map2);
+            remotePosts = remotePosts.filter(function (p) { return p.id !== pid; });
+            renderPostList();
+            toast(t("comm.deleted"));
+          };
+          var failPost = function () { toast(t("comm.deleteFail")); };
+          if (window.navigator && window.navigator.onLine === false) {
+            cleanupPost();
+            toast(t("comm.deleteLocalOnly"));
+            return;
+          }
           var S = window.TeaFaiSupabase;
-          if (wasRemote && isOwnerDevice() && S && typeof S.adminDeletePost === "function") {
+          var adminPath = isOwnerDevice() && (!minePost || (targetPost && isAdminPost(targetPost)));
+          if (adminPath && S && typeof S.adminDeletePost === "function") {
             var code = ownerCodeStored();
             if (!code) {
               code = (window.prompt(t("comm.adminCodeAsk")) || "").trim();
               if (code) {
-                try {
-                  window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code }));
-                } catch (e) {}
+                try { window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: code })); } catch (e) {}
               }
             }
-            if (code) {
-              S.adminDeletePost(pid, code).then(function (ok) {
-                if (ok) {
-                  remotePosts = remotePosts.filter(function (p) {
-                    return p.id !== pid;
-                  });
-                  renderPostList();
-                  toast(t("comm.deleted"));
-                } else {
-                  toast(t("comm.deleteFail"));
-                }
-              });
-              renderPostList();
-              return;
-            }
+            if (!code) { failPost(); return; }
+            S.adminDeletePost(pid, code).then(function (ok) {
+              if (ok) { cleanupPost(); return; }
+              /* 서버 행이 이미 없는 로컬 전용 글이면 코드 확인만으로 정리합니다 */
+              if (typeof S.checkAdminCode === "function") {
+                return S.checkAdminCode(code).then(function (valid) {
+                  if (valid) cleanupPost(); else failPost();
+                });
+              }
+              failPost();
+            }).catch(failPost);
+            return;
           }
-          renderPostList();
-          toast(wasRemote && !isOwnerDevice() ? t("comm.deleteLocalOnly") : t("comm.deleted"));
+          if (minePost && S && typeof S.deleteOwnPost === "function" &&
+              typeof S.registerPostOwner === "function") {
+            var ownToken = postEditToken(pid, true);
+            S.registerPostOwner(pid, ownToken).then(function (registered) {
+              if (!registered) return false;
+              return S.deleteOwnPost(pid, ownToken);
+            }).then(function (ok) {
+              if (ok) cleanupPost(); else failPost();
+            }).catch(failPost);
+            return;
+          }
+          failPost();
         }
       });
       list.addEventListener("submit", function (e) {
@@ -12501,8 +12575,13 @@
         toast(t("comm.commentPosted"));
         var SS = supaReady("submitComment");
         if (SS) {
+          var cToken = commentToken(comment.id, true);
           SS.submitComment(comment).then(function (res) {
-            if (res && res.ok) loadComments(postId);
+            if (res && res.ok) {
+              if (typeof SS.registerCommentOwner === "function")
+                SS.registerCommentOwner(comment.id, cToken).catch(function () {});
+              loadComments(postId);
+            }
           }).catch(function () {});
         }
       });

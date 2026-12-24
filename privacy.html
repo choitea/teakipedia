@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>개인정보처리방침 — 티키피디아(Teakipedia)</title>
-    <meta name="description" content="티키피디아(Teakipedia) 앱의 개인정보처리방침. 회원가입은 없지만, 커뮤니티 글·찻집 등록 신청·제조사 차 등록은 HTTPS로 암호화되어 서버에 저장되고, 시음 노트·앱 설정은 기기 브라우저에만 저장됩니다." />
+    <meta name="description" content="티키피디아(Teakipedia) 앱의 개인정보처리방침. 회원가입은 없지만, 커뮤니티 글·댓글·사진과 찻집 등록 신청·제조사 차 등록은 HTTPS로 암호화되어 서버에 저장되고, 스마트렌즈 사진은 인식을 위해 Google Vision으로 전송되며, 시음 노트·앱 설정은 기기 브라우저에만 저장됩니다." />
     <meta name="theme-color" content="#F7F3EB" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" type="image/png" href="icons/icon-192.png" />
@@ -344,12 +344,12 @@
         <p class="lead" data-i18n-html="pv.lead">
           티키피디아(Teakipedia)는 차 백과와 우림 타이머, 시음 노트, 찻집 찾기, 커뮤니티를 담은 앱입니다.
           <span class="key">회원가입과 로그인이 없고, 앱을 쓰는 것만으로는 개인정보를 수집하지 않습니다.</span>
-          다만 커뮤니티 글, 찻집 등록 신청, 제조사 차 등록처럼 직접 ‘보내기’를 누른 내용은 암호화되어 서버에
-          저장되고, 시음 노트와 앱 설정은 기기 안에만 남습니다. 방문 횟수를 셀 때는 언어 설정과 접속 시각만 서버에 기록되며, 개인을 식별하는 정보는 담기지 않습니다.
+          다만 커뮤니티 글·댓글·사진, 찻집 등록 신청, 제조사 차 등록처럼 직접 ‘보내기’를 누른 내용은 암호화되어 서버에
+          저장되고, 시음 노트와 앱 설정은 기기 안에만 남습니다. 스마트렌즈 사진은 인식을 위해 Google Vision으로 전송됩니다. 방문 횟수를 셀 때는 언어 설정, 접속 시각, 접속 국가, 유입 경로가 서버에 기록되며, 개인을 식별하는 정보는 담기지 않습니다.
         </p>
         <ul class="meta">
-          <li data-i18n="pv.metaDate">시행일 2026년 12월 4일</li>
-          <li data-i18n="pv.metaVersion">버전 1.5</li>
+          <li data-i18n="pv.metaDate">시행일 2026년 12월 24일</li>
+          <li data-i18n="pv.metaVersion">버전 1.6</li>
           <li data-i18n="pv.metaContact">문의 teakipedia@gmail.com</li>
         </ul>
       </div>
@@ -357,7 +357,7 @@
       <section>
         <h2><span class="num">01</span> <span data-i18n="pv.s1.title">수집·이용하는 정보</span></h2>
         <p data-i18n="pv.s1.body">
-          티키피디아는 계정을 만들지 않습니다. 아래 네 화면에서 ‘보내기’를 눌렀을 때만 적어 주신 내용이
+          티키피디아는 계정을 만들지 않습니다. 아래 화면에서 ‘보내기’를 눌렀을 때만 적어 주신 내용이
           HTTPS로 암호화되어 서버(Supabase, 서울 리전)로 전송되고, 그 서버에 저장됩니다. 이와 별도로, 방문 횟수 통계는 앱을 열 때 자동으로 기록됩니다.
         </p>
         <table>
@@ -371,12 +371,12 @@
           <tbody>
             <tr>
               <td data-i18n="pv.r1.k">커뮤니티 글</td>
-              <td data-i18n="pv.r1.v">닉네임, 글 종류, 별점, 차·티백 이름, 본문, 작성 시각</td>
-              <td data-i18n="pv.r1.why">앱의 공개 글 목록에 게시, 운영자의 게시·숨김 관리</td>
+              <td data-i18n="pv.r1.v">닉네임, 글 종류, 차·티백 이름, 본문, 향미·관능 평가 표시, 첨부 사진, 작성 시각</td>
+              <td data-i18n="pv.r1.why">앱의 커뮤니티 글 목록에 게시되어 회원에게 보임, 운영자의 게시·숨김·삭제 관리</td>
             </tr>
             <tr>
               <td data-i18n="pv.r2.k">다실 회원 매장 등록</td>
-              <td data-i18n="pv.r2.v">매장명, 담당자 이름, 매장 연락처, 지역·주소, 영업시간, 대표 차 메뉴, 취향 태그, SNS·지도 링크, 메모</td>
+              <td data-i18n="pv.r2.v">매장명, 담당자 이름, 매장 연락처, 지역·주소, 영업시간, 대표 차 메뉴, 취향 태그, SNS·지도·사이트 링크, 로고·매장 사진, 사업자등록증 파일, 메모</td>
               <td data-i18n="pv.r2.why">입점 검토와 파트너 매장 정보 반영</td>
             </tr>
             <tr>
@@ -391,20 +391,33 @@
             </tr>
             <tr>
               <td data-i18n="pv.r5.k">방문 횟수 통계</td>
-              <td data-i18n="pv.r5.v">언어 설정, 접속 시각, 접속 국가 (앱을 열 때 자동 기록 — IP 주소 자체는 저장하지 않음)</td>
-              <td data-i18n="pv.r5.why">방문자 수 집계와 앱 하단 표시 (개인을 식별하는 정보는 포함되지 않음)</td>
+              <td data-i18n="pv.r5.v">언어 설정, 접속 시각, 접속 국가, 유입 경로(어느 사이트·앱에서 왔는지 — 전체 주소와 검색어는 기록하지 않음) (앱을 열 때 자동 기록 — IP 주소 자체는 저장하지 않음)</td>
+              <td data-i18n="pv.r5.why">방문자 수·국가·유입 경로 집계와 앱 하단 표시 (개인을 식별하는 정보는 포함되지 않음)</td>
             </tr>
             <tr>
               <td data-i18n="pv.r6.k">증정 코드 사용 건수</td>
-              <td data-i18n="pv.r6.v">증정 코드를 적용할 때 코드의 해시값과 적용 시각 (이메일·기기 정보는 저장하지 않음)</td>
-              <td data-i18n="pv.r6.why">코드 사용 건수 집계 (개인을 식별하는 정보는 포함되지 않음)</td>
+              <td data-i18n="pv.r6.v">증정 코드를 적용할 때 코드의 해시값, 코드 종류, 적용 시각 (이메일·기기 정보는 저장하지 않음)</td>
+              <td data-i18n="pv.r6.why">사용된 코드 수 집계 — 같은 코드는 한 번만 셉니다 (개인을 식별하는 정보는 포함되지 않음)</td>
+            </tr>
+            <tr>
+              <td data-i18n="pv.r7.k">스마트렌즈 사진 인식</td>
+              <td data-i18n="pv.r7.v">찍거나 고른 포장 사진, 사진에서 읽은 글자 (인식·번역 뒤 티키피디아 서버에 저장하지 않음, 사용량만 집계)</td>
+              <td data-i18n="pv.r7.why">포장 글자·라벨·로고 인식과 내 언어로 번역</td>
+            </tr>
+            <tr>
+              <td data-i18n="pv.r8.k">커뮤니티 댓글·반응·신고</td>
+              <td data-i18n="pv.r8.v">댓글 닉네임·본문·작성 시각, 좋아요·도움돼요(기기 임의 ID 해시), 신고 사유</td>
+              <td data-i18n="pv.r8.why">댓글·반응 수 표시와 운영자의 게시 관리</td>
+            </tr>
+            <tr>
+              <td data-i18n="pv.r9.k">보유·위시리스트·마셔봄 표시</td>
+              <td data-i18n="pv.r9.v">차 이름과 표시 종류, 기기 임의 ID의 해시</td>
+              <td data-i18n="pv.r9.why">차별 익명 집계 수 표시</td>
             </tr>
           </tbody>
         </table>
         <p class="note" data-i18n="pv.s1.note">
-          전송 구간은 모두 암호화되며, 앱에는 광고 SDK와 이용 행태 분석 도구가 없습니다. 방문 통계는 외부 도구가 아닌 자체 카운터로 집계하며, 언어 설정, 접속 시각, 접속 국가만 기록합니다(IP 주소 자체는 저장하지 않습니다). 위치, 연락처,
-          사진, 기기 식별자, 결제 카드 정보는 수집하지 않습니다. 스마트렌즈로 찍거나 고른 사진은 기기 안에서만
-          읽고, 앱에 저장하거나 서버로 올리지 않습니다.
+          전송 구간은 모두 암호화되며, 앱에는 광고 SDK와 이용 행태 분석 도구가 없습니다. 방문 통계는 외부 분석 도구가 아닌 자체 카운터로 집계하며, 언어 설정, 접속 시각, 접속 국가, 유입 경로만 기록합니다(IP 주소 자체는 저장하지 않습니다). 접속 국가를 확인하기 위해 접속 IP가 국가 조회 서비스(api.country.is, 실패 시 ipapi.co·ipwho.is)에 전달됩니다. 연락처와 결제 카드 정보는 수집하지 않습니다. 스마트렌즈로 찍거나 고른 사진은 인식을 위해 암호화되어 서버(Supabase)를 거쳐 Google Vision으로 전송되고, 읽은 글자는 번역을 위해 Google Cloud Translation으로 전송됩니다. 사진과 번역문은 티키피디아 서버에 저장하지 않으며, 사용량(인식 횟수·번역 글자 수)만 집계합니다.
         </p>
       </section>
 
@@ -424,7 +437,7 @@
           <tbody>
             <tr>
               <td><span data-i18n="pv.kNotes">시음 노트</span><br /><code>teafai.notes.v1</code></td>
-              <td data-i18n="pv.vNotes">이용자가 직접 적은 차 이름, 별점, 한 줄 감상, 날짜</td>
+              <td data-i18n="pv.vNotes">이용자가 직접 적은 차 이름, 제목, 메모, 향미·관능 점수, 마신 날짜</td>
             </tr>
             <tr>
               <td><span data-i18n="pv.kMuted">알림음 설정</span><br /><code>teafai.muted.v1</code></td>
@@ -436,7 +449,7 @@
             </tr>
             <tr>
               <td><span data-i18n="pv.kLang">언어 설정</span><br /><code>teafai.lang.v1</code></td>
-              <td data-i18n="pv.vLang">언어 전환(한국어 · EN · 简中 · 繁中 · 日 · 粵 · हिन्दी · ไทย · Tiếng Việt · العربية · Bahasa Indonesia · Türkçe · Español · Français · Bahasa Melayu · Русский)으로 고른 언어 — 다음에 열 때 그 언어로 시작합니다</td>
+              <td data-i18n="pv.vLang">32개 언어 중에서 고른 언어 — 다음에 열 때 그 언어로 시작합니다</td>
             </tr>
             <tr>
               <td><span data-i18n="pv.kView">보기 방식</span><br /><code>teafai.viewmode.v1</code></td>
@@ -444,11 +457,11 @@
             </tr>
             <tr>
               <td><span data-i18n="pv.kPosts">커뮤니티 글</span><br /><code>teafai.posts.v1</code></td>
-              <td data-i18n="pv.vPosts">보낸 글의 기기 사본 — 닉네임, 글 종류, 별점, 차·티백 이름, 본문, 작성 시각</td>
+              <td data-i18n="pv.vPosts">보낸 글의 기기 사본 — 닉네임, 글 종류, 차·티백 이름, 본문, 향미·관능 평가 표시, 첨부 사진, 작성 시각</td>
             </tr>
             <tr>
               <td><span data-i18n="pv.kReacts">좋아요·도움돼요</span><br /><code>teafai.reactions.v1</code></td>
-              <td data-i18n="pv.vReacts">어떤 글에 좋아요·도움돼요를 눌렀는지 (기기 안에서만 셉니다)</td>
+              <td data-i18n="pv.vReacts">어떤 글에 좋아요·도움돼요를 눌렀는지 (기기 기록과 함께, 서버에는 기기 임의 ID의 해시로만 집계됩니다)</td>
             </tr>
             <tr>
               <td><span data-i18n="pv.kApps">등록 신청 내역</span><br /><code>teafai.applications.v1</code></td>
@@ -456,7 +469,7 @@
             </tr>
             <tr>
               <td><span data-i18n="pv.kMember">회원 등급</span><br /><code>teafai.member.v1</code></td>
-              <td data-i18n="pv.vMember">Google Play에서 확인한 구독 등급과 구독한 상품 ID</td>
+              <td data-i18n="pv.vMember">Google Play에서 확인한 구독 등급, 상품 ID, 시작 시각, 출처와 증정 만료 시각</td>
             </tr>
           </tbody>
         </table>
@@ -470,9 +483,10 @@
       <section>
         <h2><span class="num">03</span> <span data-i18n="pv.s3.title">서버에 저장된 정보의 공개와 보관</span></h2>
         <p data-i18n="pv.s3.body">
-          커뮤니티 글은 공개를 전제로 받습니다. 운영자가 확인해 게시하면 다른 이용자에게 보이고, 게시·숨김
-          여부는 운영자가 정합니다. 찻집 등록 신청, 제조사 차 등록, 새 티백 등록은 운영자만 확인하며, 검토를
-          마치면 매장·제품 정보만 앱에 반영됩니다. 서버에 저장된 정보는 검토와 게시에 필요한 동안 보관하고,
+          커뮤니티 글·사진·댓글·좋아요/도움돼요·신고는 서버에 저장되어 회원에게 보입니다. 본인이 쓴 글과 댓글은
+          쓴 기기에서 직접 지울 수 있고, 운영자는 게시·숨김·삭제를 관리합니다. 찻집 등록 신청은 운영자만 확인합니다. 제조사 차 등록과 새 티백 등록은 커뮤니티 글과 같은 서버 표에
+          저장되어 검수 전에도 커뮤니티 목록에 보일 수 있으며, 검토를 마치면 매장·제품 정보와 파트너 매장
+          로고·사이트 링크가 앱에 반영될 수 있습니다. 서버에 저장된 정보는 검토와 게시에 필요한 동안 보관하고,
           이용자가 10항의 방법으로 삭제를 요청하면 내용을 확인한 뒤 지체 없이 삭제합니다.
         </p>
       </section>
@@ -489,18 +503,18 @@
       <section>
         <h2><span class="num">05</span> <span data-i18n="pv.s5.title">기기 권한</span></h2>
         <p data-i18n-html="pv.s5.body">
-          티키피디아는 카메라, 마이크, 위치, 연락처, 사진, 알림, 저장 공간 등
-          <span class="key">어떤 기기 권한도 요청하지 않습니다.</span> 스마트렌즈에서 ‘촬영’을 누르면 기기의
-          카메라 앱이, ‘사진 고르기’를 누르면 기기의 파일 선택기가 열려 사진 한 장을 앱에 건넵니다. 앱은 그
-          사진을 기기 안에서만 읽어 바코드를 확인하며, 사진을 앱에 저장하거나 서버로 보내지 않습니다. 타이머
-          종료는 앱 화면 안의 표시와 알림음으로 알려 드리며, 푸시 알림이나 백그라운드 알림을 보내지 않습니다.
+          티키피디아는 마이크, 연락처, 저장 공간 권한을 요청하지 않습니다. 스마트렌즈에서 ‘촬영’을 누르면 기기의
+          카메라 앱이, ‘사진 고르기’를 누르면 기기의 파일 선택기가 열려 사진 한 장을 앱에 건넵니다. 그 사진은
+          인식을 위해 Google Vision으로 전송되며(1항), 티키피디아 서버에 저장하지 않습니다. 파트너 지도에서
+          ‘현재 위치’ 버튼을 누른 경우에만 기기 위치를 지도 표시에 쓰고 서버에 저장하지 않습니다. 타이머 완료를
+          알리기 위해 알림 권한을 요청할 수 있으며, 허용한 경우에만 시스템 알림을 보냅니다.
         </p>
       </section>
 
       <section>
         <h2><span class="num">06</span> <span data-i18n="pv.s6.title">인앱 정기구독과 결제</span></h2>
         <p data-i18n="pv.s6.body">
-          다우 회원·다실 회원·다원 회원의 월정액은 Google Play 인앱 결제로 처리됩니다. 결제 수단과 카드
+          다우 회원·다실 회원·다원 회원의 월간·연간 구독료는 Google Play 인앱 결제로 처리됩니다. 결제 수단과 카드
           정보는 Google Play가 다루며, 티키피디아는 카드 번호를 직접 받거나 저장하지 않습니다. 앱은 Google
           Play가 알려 주는 구독 상태(구매한 상품과 유효 여부)만 확인해 회원 등급을 열고, 확인한 등급은 기기에
           저장합니다. 구독 해지와 환불은 Google Play의 정책과 절차를 따릅니다.
@@ -513,7 +527,8 @@
           앱에는 홍콩티 네이버 지도, 유페이퍼 전자책 서점, 그리고 찻집의
           네이버·카카오·구글 지도로 가는 링크가 있습니다. 스토어 화면에서는 쿠팡 상품이나 검색 결과로 가는
           제휴 링크도 있습니다. 링크를 누르면 이용자의 브라우저가 해당 사이트를 열고, 그때부터는 그 사이트의
-          개인정보처리방침이 적용됩니다. 티키피디아는 해당 사이트에 이용자 정보를 넘기지 않습니다.
+          개인정보처리방침이 적용됩니다. 브라우저 기본 설정에 따라 어느 사이트에서 왔는지(출처 도메인)가
+          해당 사이트에 전달될 수 있습니다.
         </p>
         <p class="note" data-i18n="pv.s7.note">
           이 포스팅은 쿠팡 파트너스 활동의 일환으로 이에 따른 일정액의 수수료를 제공받습니다.
@@ -523,12 +538,13 @@
       <section>
         <h2><span class="num">08</span> <span data-i18n="pv.s8.title">제3자 제공 및 처리 위탁</span></h2>
         <p data-i18n="pv.s8.body">
-          티키피디아는 서버 저장과 결제를 위해 아래 업체에 처리를 맡깁니다. 이용자의 정보를 판매하거나, 이
+          티키피디아는 서버 저장, 사진 인식·번역, 결제를 위해 아래 업체에 처리를 맡깁니다. 이용자의 정보를 판매하거나, 이
           목적 밖으로 넘기지 않습니다.
         </p>
         <div class="card">
-          <p data-i18n-html="pv.s8.supabase"><span class="key">Supabase Inc.</span> — 커뮤니티 글·등록 신청·방문 횟수의 저장(데이터베이스 호스팅). 서버 리전은 대한민국(서울)입니다.</p>
-          <p data-i18n-html="pv.s8.google"><span class="key">Google LLC</span> — Google Play 인앱 결제와 구독 상태 확인.</p>
+          <p data-i18n-html="pv.s8.supabase"><span class="key">Supabase Inc.</span> — 커뮤니티 글·댓글·반응·사진·등록 신청·방문 횟수의 저장(데이터베이스·파일 호스팅)과 스마트렌즈 사진의 중계. 서버 리전은 대한민국(서울)입니다.</p>
+          <p data-i18n-html="pv.s8.google"><span class="key">Google LLC</span> — Google Play 인앱 결제와 구독 상태 확인, 스마트렌즈 사진 인식(Google Vision)과 읽은 글자 번역(Google Cloud Translation).</p>
+          <p data-i18n-html="pv.s8.etc"><span class="key">국가 조회·지도·글꼴 서비스</span> — 접속 국가 확인(api.country.is 등), 파트너 지도 타일·지역 경계(OpenStreetMap), 지도 라이브러리(unpkg), 글꼴 파일(jsDelivr)을 불러올 때 접속 IP가 해당 서비스에 전달됩니다.</p>
         </div>
       </section>
 
@@ -547,7 +563,7 @@
         <p data-i18n="pv.s10.body">
           이용자는 언제든지 앱의 시음 노트 화면에서 자신이 적은 기록을 확인하고 하나씩 삭제할 수 있습니다.
           기기에 저장된 값을 한 번에 지우려면 브라우저에서 이 사이트의 데이터를 삭제하거나 앱을 삭제하면
-          됩니다. 서버에 저장된 커뮤니티 글·등록 신청을 지우려면 문의처(teakipedia@gmail.com)로 글의 닉네임과
+          됩니다. 서버에 저장된 본인 커뮤니티 글·댓글은 쓴 기기에서 직접 지울 수 있습니다. 그 밖의 커뮤니티 글·등록 신청을 지우려면 문의처(teakipedia@gmail.com)로 글의 닉네임과
           작성 시각, 또는 신청한 매장명을 알려 주세요. 계정이 없어 본인 확인이 필요한 경우에는 확인에 꼭
           필요한 정보만 따로 요청합니다.
         </p>
@@ -569,6 +585,11 @@
           <span data-i18n="pv.operatorRole">— 티키피디아 운영자·개발자</span><br />
           <a href="mailto:teakipedia@gmail.com">teakipedia@gmail.com</a>
         </p>
+      </section>
+
+      <section>
+        <h2><span class="num">13</span> <span data-i18n="pv.amend.title">2026년 12월 24일 개정 안내</span></h2>
+        <p data-i18n="pv.amend.body">2026년 12월 24일 개정 안내 — 아래 내용이 위 본문과 다르면 아래 내용이 우선합니다. ① 스마트렌즈 사진은 기기 안에서만 읽는 것이 아니라, 인식을 위해 암호화되어 서버(Supabase)를 거쳐 Google Vision으로, 읽은 글자는 번역을 위해 Google Cloud Translation으로 전송됩니다. 사진과 번역문은 티키피디아 서버에 저장하지 않고, 사용량(횟수·글자 수)만 집계합니다. ② 커뮤니티 글·사진·댓글·좋아요/도움돼요·신고는 서버에 저장되어 회원에게 보입니다. 본인 글·댓글은 쓴 기기에서 지울 수 있습니다. ③ 방문 집계에는 언어·접속 시각·접속 국가와 함께 유입 경로(어느 사이트나 앱에서 왔는지, 전체 주소와 검색어는 제외)가 기록되고, 국가 확인을 위해 접속 IP가 국가 조회 서비스(api.country.is 등)에 전달됩니다. IP 주소 자체는 티키피디아 서버에 저장하지 않습니다. ④ 증정 코드 사용은 코드 해시와 종류만 기록합니다. ⑤ 파트너 매장 신청에는 로고·사이트 링크·사업자등록증 파일이 포함될 수 있고, 검수 후 로고와 사이트 링크가 앱에 공개될 수 있습니다. ⑥ 현재 위치 버튼을 누르면 기기 위치를 지도 표시에만 쓰고 서버에 저장하지 않으며, 타이머 완료 알림을 위해 알림 권한을 요청할 수 있습니다. ⑦ 앱 언어는 32개입니다.</p>
       </section>
 
       <footer>
