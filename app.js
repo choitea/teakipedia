@@ -2420,10 +2420,10 @@
        크게에서 1px 가까이 어긋나므로 소수 그대로 넣습니다. */
     var zoom = 1;
     var df = document.documentElement.getAttribute("data-font");
-    if (df === "large") zoom = 1.15;
-    else if (df === "xlarge") zoom = 1.3;
-    else if (df === "xxlarge") zoom = 1.45;
-    else if (df === "xxxlarge") zoom = 1.6;
+    if (df === "large") zoom = 1.45;
+    else if (df === "xlarge") zoom = 1.9;
+    else if (df === "xxlarge") zoom = 2.35;
+    else if (df === "xxxlarge") zoom = 2.8;
     var h = header.getBoundingClientRect().height / zoom;
     if (!h || h <= 0) return;
     /* 폰 브라우저 주소창이 접혔다 펴질 때 resize가 연달아 오고
@@ -13299,10 +13299,10 @@
   var FONT_KEY = "teafai.font.v1";
   var FONT_MODES = [
     { id: "normal", key: "font.normal", scale: "1", glyph: 15 },
-    { id: "large", key: "font.large", scale: "1.15", glyph: 19 },
-    { id: "xlarge", key: "font.xlarge", scale: "1.3", glyph: 23 },
-    { id: "xxlarge", key: "font.xxlarge", scale: "1.45", glyph: 27 },
-    { id: "xxxlarge", key: "font.xxxlarge", scale: "1.6", glyph: 31 }
+    { id: "large", key: "font.large", scale: "1.45", glyph: 19 },
+    { id: "xlarge", key: "font.xlarge", scale: "1.9", glyph: 23 },
+    { id: "xxlarge", key: "font.xxlarge", scale: "2.35", glyph: 27 },
+    { id: "xxxlarge", key: "font.xxxlarge", scale: "2.8", glyph: 31 }
   ];
   var fontPref = storeGet(FONT_KEY, "normal");
   if (!FONT_MODES.some(function (m) { return m.id === fontPref; })) fontPref = "normal";
