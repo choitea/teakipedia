@@ -361,7 +361,7 @@
         <button class="tab" type="button" data-view="partner"><span data-i18n="tab.partner">멤버십</span></button>
       </nav>
       <div class="lang-switch" id="langSwitch" role="group" aria-label="언어" data-i18n-aria="a11y.lang"></div>
-      <!-- 새로고침 버튼 — 차 백과 화면에서만 헤더 아이콘들과 같은 줄·같은 크기로 보입니다 -->
+      <!-- 새로고침 버튼 — 모든 화면에서 헤더 아이콘들과 같은 줄·같은 크기로 보입니다 -->
       <button class="guide-refresh-btn" type="button" id="guideRefreshBtn" aria-label="새로고침" title="새로고침">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
       </button>
@@ -1169,7 +1169,7 @@
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1323");
+              return load("app.js?v=1324");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }

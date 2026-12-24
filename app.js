@@ -520,11 +520,11 @@
     $$(".view").forEach(function (sec) {
       sec.classList.toggle("active", sec.id === "view-" + view);
     });
-    /* 새로고침 버튼은 헤더로 옮겼지만 차 백과 화면에서만 보입니다 */
+    /* 새로고침 버튼은 모든 화면 헤더에 같은 위치·크기·간격으로 보입니다 */
     var refreshBtn = $("#guideRefreshBtn");
-    if (refreshBtn) refreshBtn.hidden = view !== "guide";
+    if (refreshBtn) refreshBtn.hidden = false;
     var appHeader = $(".app-header");
-    if (appHeader) appHeader.classList.toggle("guide-refresh-on", view === "guide");
+    if (appHeader) appHeader.classList.add("guide-refresh-on");
     $$(".tab").forEach(function (tab) {
       /* 취향 테스트는 차 백과에서 열리므로 백과 탭을 켜 둡니다 */
       var on = tab.getAttribute("data-view") === (view === "quiz" || view === "exam" ? "guide" : view === "records" ? "community" : view);
