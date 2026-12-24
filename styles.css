@@ -11644,3 +11644,46 @@ html[dir="rtl"] .app-header.guide-refresh-on .theme-open { margin-left: 0; margi
   html:root[dir="rtl"] .app-header .guide-refresh-btn { margin-left: 0; margin-right: auto; }
   html:root[dir="rtl"] .app-header.guide-refresh-on .theme-open { margin-left: 0; margin-right: 0.82vw; }
 }
+
+/* ---------- 헤더 아이콘 간격 통일 (2026-12-24 CHOI) ----------
+   새로고침·달·A·언어 아이콘 사이 간격이 서로 달랐습니다. 폰에서는
+   새로고침-달만 절반(헤더 gap만)이고 달-A·A-언어는 gap+여백이었고,
+   웹에서는 달-A만 여백이 없어 좁았습니다. 아이콘 크기·순서·동작과
+   로고·제목·헤더 높이는 그대로 두고, 세 간격의 여백만 같은 값으로
+   맞춥니다(보이는 간격 = 헤더 gap + 여백이라 세 곳 모두 같아집니다).
+   새로고침이 숨은 화면에서는 달 버튼 자동 여백이 원래대로 돌아갑니다. */
+.app-header.guide-refresh-on .theme-open,
+.app-header .font-open,
+.app-header .lang-open { margin-left: 8px; }
+html[dir="rtl"] .app-header.guide-refresh-on .theme-open,
+html[dir="rtl"] .app-header .font-open,
+html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
+@media (max-width: 899px),
+       (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  html[data-font] .app-header.guide-refresh-on .theme-open,
+  html[data-font] .app-header .font-open,
+  html[data-font] .app-header .lang-open { margin-left: 6px; }
+  html[dir="rtl"][data-font] .app-header.guide-refresh-on .theme-open,
+  html[dir="rtl"][data-font] .app-header .font-open,
+  html[dir="rtl"][data-font] .app-header .lang-open { margin-left: 0; margin-right: 6px; }
+}
+@media (max-width: 380px) {
+  html[data-font] .app-header.guide-refresh-on .theme-open,
+  html[data-font] .app-header .font-open,
+  html[data-font] .app-header .lang-open { margin-left: 5px; }
+  html[dir="rtl"][data-font] .app-header.guide-refresh-on .theme-open,
+  html[dir="rtl"][data-font] .app-header .font-open,
+  html[dir="rtl"][data-font] .app-header .lang-open { margin-left: 0; margin-right: 5px; }
+}
+/* 길쭉한 폰·노트 폭 비례 구간은 이미 같았지만, 위 규칙에 덮이지 않게
+   같은 값으로 다시 못 박습니다. */
+@media (min-width: 431px) and (max-aspect-ratio: 47/100),
+       (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  html:root .app-header.guide-refresh-on .theme-open,
+  html:root .app-header .font-open,
+  html:root .app-header .lang-open { margin-left: 0.82vw; }
+  html:root[dir="rtl"] .app-header.guide-refresh-on .theme-open,
+  html:root[dir="rtl"] .app-header .font-open,
+  html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
+}
