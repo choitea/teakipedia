@@ -11,7 +11,7 @@ var ASSETS = [
   "./",
   "./index.html",
   "./offline.html",
-  "./styles.css?v=1254",
+  "./styles.css?v=1253",
   "./manifest.webmanifest",
   "./icons/logo_tea_mark.svg"
 ];
