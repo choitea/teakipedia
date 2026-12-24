@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1231" />
+    <link rel="stylesheet" href="styles.css?v=1232" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -823,6 +823,23 @@
             <span class="comm-sitemap-cell"><span class="comm-sitemap-logo"></span><span class="comm-sitemap-name" data-i18n="comm.sitemapLinkWaiting">링크 대기중</span></span>
           </div>
         </div>
+        <div class="app-download-qr" id="appDownloadQr" hidden>
+          <a href="https://play.google.com/store/apps/details?id=io.github.choitea.teakipedia" target="_blank" rel="noopener">
+            <img src="images/app-download-qr.svg" alt="" width="132" height="132" loading="lazy" />
+            <span data-i18n="footer.appDownload">앱 다운로드</span>
+          </a>
+        </div>
+        <script>
+          (function () {
+            var inApp = false;
+            try {
+              inApp = new URLSearchParams(window.location.search).has("appVersion") ||
+                window.matchMedia("(display-mode: standalone)").matches ||
+                window.navigator.standalone === true;
+            } catch (e) {}
+            if (!inApp) document.getElementById("appDownloadQr").hidden = false;
+          })();
+        </script>
         <div class="youtube-live-links" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 4px">
           <a href="https://www.youtube.com/watch?v=frpuuEi2e0Q" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;color:inherit;text-decoration:none;font-weight:700"><span style="color:#ff4e45">▶</span> YouTube LIVE · Rain</a>
           <a href="https://www.youtube.com/watch?v=d2PiV_VeYlM" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,.25);border-radius:999px;color:inherit;text-decoration:none;font-weight:700"><span style="color:#ff4e45">▶</span> YouTube LIVE · Tea House</a>
@@ -1132,7 +1149,7 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1248"),
+            load("i18n.js?v=1249"),
             load("data.js?v=1974")
           ])
             .then(function (ok) {

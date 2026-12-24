@@ -29787,7 +29787,43 @@ window.TEAFaiI18N = (function () {
     "comm.preview": "一行預覽"
   };
 
-  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101, V102, V103, V104, VCOMM];
+  /* VQR (2026-12-24): 웹 푸터 앱 다운로드 QR 문구 32개 언어. */
+  var VQR = {
+    "ko": {"footer.appDownload": "앱 다운로드"},
+    "en": {"footer.appDownload": "Download the app"},
+    "zh-CN": {"footer.appDownload": "下载应用"},
+    "zh-TW": {"footer.appDownload": "下載應用程式"},
+    "ja": {"footer.appDownload": "アプリをダウンロード"},
+    "yue": {"footer.appDownload": "下載應用程式"},
+    "hi": {"footer.appDownload": "ऐप डाउनलोड करें"},
+    "si": {"footer.appDownload": "යෙදුම බාගන්න"},
+    "vi": {"footer.appDownload": "Tải ứng dụng"},
+    "th": {"footer.appDownload": "ดาวน์โหลดแอป"},
+    "my": {"footer.appDownload": "အက်ပ်ကို ဒေါင်းလုဒ်လုပ်ပါ"},
+    "km": {"footer.appDownload": "ទាញយកកម្មវិធី"},
+    "ind": {"footer.appDownload": "Unduh aplikasi"},
+    "ms": {"footer.appDownload": "Muat turun aplikasi"},
+    "tl": {"footer.appDownload": "I-download ang app"},
+    "bn": {"footer.appDownload": "অ্যাপ ডাউনলোড করুন"},
+    "ar": {"footer.appDownload": "نزّل التطبيق"},
+    "he": {"footer.appDownload": "הורידו את האפליקציה"},
+    "tur": {"footer.appDownload": "Uygulamayı indir"},
+    "mn": {"footer.appDownload": "Апп татаж авах"},
+    "sw": {"footer.appDownload": "Pakua programu"},
+    "fr": {"footer.appDownload": "Télécharger l’application"},
+    "es": {"footer.appDownload": "Descargar la aplicación"},
+    "pt": {"footer.appDownload": "Baixar o aplicativo"},
+    "ru": {"footer.appDownload": "Скачать приложение"},
+    "it": {"footer.appDownload": "Scarica l’app"},
+    "de": {"footer.appDownload": "App herunterladen"},
+    "nl": {"footer.appDownload": "Download de app"},
+    "pl": {"footer.appDownload": "Pobierz aplikację"},
+    "sv": {"footer.appDownload": "Ladda ner appen"},
+    "da": {"footer.appDownload": "Download appen"},
+    "fi": {"footer.appDownload": "Lataa sovellus"}
+  };
+
+  var SECTIONS = [UI, PRIVACY, QUIZ, EXTRA, SHOPS, FEATURES, V12, V12B, V13, VJA, V14, V16, VHI, VTH, VVI, VAR, VID, VTUR, VES, VFR, VMS, VRU, V17, V18, V19, V20, V21, V22, V23, V24, V25, V26, V27, V28, V29, V30, V31, V32, V33, V34, V35, V36, V37, V38, V39, V40, V41, V42, V43, V44, V45, V46, V47, V48, V49, V50, V51, V52, V53, V54, VDE, V55, V56, V57, V58, V59, V60, V61, V62, V63, V64, V65, V66, V67, V68, V69, V70, V71, V72, V73, V74, V75, V76, V77, V78, V79, V80, V81, V82, V83, V84, V85, V86, V87, V88, V89, V90, V91, V92, V93, V94, V95, V96, V97, V98, V99, V100, V101, V102, V103, V104, VCOMM, VQR];
 
 
   /* ============================================================
