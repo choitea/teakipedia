@@ -85,12 +85,12 @@
      번역이 있는 차만 그 언어로 나오고, 없는 차는 영어 본문으로 보여 줍니다. */
   var READING_PACKS = {
     ar: ["reading_ar.js", "green-reading.js"],
-    hi: ["reading_hi.js", "reading_hi2.js", "green-reading.js"],
+    hi: ["reading_hi.js?v=2163", "reading_hi2.js", "green-reading.js"],
     vi: ["reading_vi.js", "green-reading.js"],
     fr: ["reading_fr.js", "green-reading.js"],
-    th: ["reading_th.js", "reading_th2.js", "green-reading.js"],
+    th: ["reading_th.js?v=2163", "reading_th2.js", "green-reading.js"],
     es: ["reading_es.js", "green-reading.js"],
-    ru: ["reading_ru.js", "reading_ru2.js", "green-reading.js"],
+    ru: ["reading_ru.js?v=2163", "reading_ru2.js", "green-reading.js"],
     tur: ["reading_tur.js", "green-reading.js"],
     it: ["reading_it.js", "green-reading.js"],
     ms: ["reading_ms.js", "green-reading.js"],
@@ -106,9 +106,9 @@
     tl: ["reading_tl.js", "green-reading.js"],
     sw: ["reading_sw.js", "green-reading.js"],
     ja: ["reading_ja.js", "green-reading.js"],
-    my: ["reading_my.js", "reading_my2.js", "reading_my3.js", "green-reading.js"],
-    km: ["reading_km.js", "reading_km2.js", "green-reading.js"],
-    mn: ["reading_mn.js", "reading_mn2.js", "green-reading.js"],
+    my: ["reading_my.js?v=2163", "reading_my2.js", "reading_my3.js", "green-reading.js"],
+    km: ["reading_km.js?v=2163", "reading_km2.js", "green-reading.js"],
+    mn: ["reading_mn.js?v=2163", "reading_mn2.js", "green-reading.js"],
     "zh-TW": ["reading_zh-tw.js", "green-reading.js"],
     yue: ["reading_yue.js", "green-reading.js"],
     si: ["reading_si.js", "reading_si2.js", "green-reading.js"],
@@ -172,7 +172,7 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { files: ["reading.js", "reading-i18n.js", "reading-i18n-zh.js", "green-reading.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
+    reading: { files: ["reading.js?v=2163", "reading-i18n.js?v=2163", "reading-i18n-zh.js?v=2163", "green-reading.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
     deep: { file: "deep.js", global: "TEAFaiDeep" }
   };
   var lazyState = {};
@@ -5378,6 +5378,55 @@
     };
     var pairingKo = function (text) {
       var parts = splitAtMarker(text, ["주의점:", "Caution:", "注意：", "注意:", "注意事項：", "注意事項:"]);
+      if (!parts[1].trim()) {
+        /* 2026-12-25 CHOI 지시: 주의점 소제목이 빠진 차가 없도록,
+           기존 문장 중 주의에 해당하는 문장을 옮겨 담고, 찾을 수 없으면
+           언어별 기본 주의 문장을 채웁니다. 기존 문장은 버리지 않습니다. */
+        var cautionRe = /(avoid|cover|mask|hide|suppress|overwhelm|clash|flatten|bury|drown|overpower|dominate|compete|unsuitable|too strong|too heavy|keep .* apart|keep .* separate|take over|takes the lead|stand out more|vanish|가리|덮|피하|충돌|掩盖|遮住|压住|避免|过强|過強|隠|覆|避け|強すぎ|合わな|ocultar|cubr|evitar|chocar|تحجب|يغطي|تجنب|masquer|couvrir|éviter|заглуш|перебив|избегать|menutupi|menutup|hindari|menghindari|überdecken|verdecken|vermeiden|gölgele|ört|kaçın|coprire|evitare|che lấp|tránh|กลบ|หลีกเลี่ยง|encobrir|evitar|przytłumić|unikać|maskeren|vermijd|далдлах|зайлсхий|ဖုံးကွယ်|ရှောင်ကြဉ်|បិទបាំង|ជៀសវាង|overskygge|undgå|peittää|peittää|vältä|dölja|undvik|להסתיר|להימנע|matakpan|iwasan|kuficha|epuka|ঢেকে|এড়িয়ে|ढक|बचें|වසන්|වළක්වා)/i;
+        var food = [], caution = [];
+        splitSentences(parts[0]).forEach(function (sent) {
+          (cautionRe.test(sent) ? caution : food).push(sent);
+        });
+        if (!food.length && caution.length > 1) food.push(caution.shift());
+        if (!caution.length) {
+          var fallback = {
+            ko: "향이 강하거나 단맛·기름기가 지나친 음식은 이 차의 향과 맛의 균형을 가릴 수 있으니, 담백한 음식과 함께하거나 차만 따로 즐기시는 편이 좋습니다.",
+            en: "Foods with strong aromas or excessive sweetness or richness may mask this tea's balance of aroma and flavor, so it is best enjoyed with light, mild foods or on its own.",
+            "zh-CN": "香气浓烈或甜味、油腻感过重的食物，可能会掩盖这款茶的香气与滋味平衡，因此建议搭配清淡的食物，或单独品饮。",
+            "zh-TW": "香氣濃烈或甜味、油膩感過重的食物，可能會掩蓋這款茶的香氣與滋味平衡，因此建議搭配清淡的食物，或單獨品飲。",
+            ja: "香りが強いものや、甘み・油っぽさが過度な食べ物は、このお茶の香りと味わいのバランスを損なうことがありますので、淡泊な食べ物と合わせるか、お茶だけでお楽しみいただくのがおすすめです。",
+            yue: "味太濃、太甜或者太油膩嘅食物，可能會遮住呢款茶嘅香氣同味道平衡，所以最好配啲清淡嘅嘢食，或者淨係飲茶慢慢品嚐。",
+            si: "ප්‍රබල සුවඳක් ඇති හෝ අධික පැණිරස හා තෙල් සහිත ආහාර මෙම තේයේ සුවඳ සහ රසයේ සමතුලිතතාවය වසන් කළ හැකි බැවින්, සැහැල්ලු ආහාර සමඟ හෝ තේ පමණක් වෙනම රස විඳීම වඩාත් සුදුසුය.",
+            hi: "तेज़ सुगंध वाले या अत्यधिक मीठे व तैलीय खाद्य पदार्थ इस चाय की सुगंध और स्वाद के संतुलन को ढक सकते हैं, इसलिए इसे हल्के भोजन के साथ या केवल चाय के रूप में अलग से आनंद लेना बेहतर है।",
+            es: "Los alimentos con aromas intensos o con exceso de dulzor o grasa pueden ocultar el equilibrio de aroma y sabor de este té, por lo que es mejor disfrutarlo con comidas ligeras o solo.",
+            ar: "قد تحجب الأطعمة ذات الرائحة القوية أو الحلاوة أو الدهنية المفرطة توازن رائحة هذا الشاي ونكهته، لذا يُفضّل تناوله مع أطعمة خفيفة أو الاستمتاع به وحده.",
+            fr: "Les aliments aux arômes forts ou trop sucrés ou gras peuvent masquer l'équilibre entre le parfum et le goût de ce thé ; il vaut donc mieux l'apprécier avec des mets légers ou seul.",
+            ru: "Пища с сильным ароматом или чрезмерной сладостью и жирностью может заглушить баланс аромата и вкуса этого чая, поэтому лучше сочетать его с лёгкими блюдами или пить отдельно.",
+            ind: "Makanan dengan aroma kuat atau rasa manis dan berminyak yang berlebihan dapat menutupi keseimbangan aroma dan rasa teh ini, jadi sebaiknya dinikmati bersama makanan ringan atau tersendiri.",
+            de: "Speisen mit starkem Aroma oder übermäßiger Süße und Fettigkeit können die Balance von Duft und Geschmack dieses Tees überdecken; genießen Sie ihn daher am besten zu leichten Speisen oder pur.",
+            tur: "Güçlü aromalı veya aşırı tatlı ve yağlı yiyecekler bu çayın koku ve tat dengesini gölgeleyebilir; bu nedenle hafif yiyeceklerle birlikte ya da tek başına içmeniz daha iyidir.",
+            it: "I cibi con aromi intensi o eccessivamente dolci e grassi possono coprire l'equilibrio tra profumo e gusto di questo tè, quindi è meglio gustarlo con piatti leggeri o da solo.",
+            vi: "Những món ăn có mùi thơm nồng hoặc quá ngọt, quá béo có thể che lấp sự cân bằng hương vị của loại trà này, vì vậy nên dùng kèm món ăn thanh đạm hoặc thưởng thức trà riêng.",
+            th: "อาหารที่มีกลิ่นแรงหรือหวานและมันมากเกินไปอาจกลบความสมดุลของกลิ่นและรสชาติของชานี้ได้ จึงควรดื่มคู่กับอาหารรสอ่อน หรือดื่มชาเพียงอย่างเดียว",
+            ms: "Makanan yang beraroma kuat atau terlalu manis dan berminyak boleh menutupi keseimbangan aroma dan rasa teh ini, jadi lebih baik dinikmati bersama makanan ringan atau secara berasingan.",
+            pt: "Alimentos com aroma forte ou doçura e gordura excessivas podem encobrir o equilíbrio de aroma e sabor deste chá, por isso é melhor apreciá-lo com comidas leves ou sozinho.",
+            pl: "Potrawy o intensywnym aromacie lub nadmiernej słodyczy i tłustości mogą przytłumić równowagę aromatu i smaku tej herbaty, dlatego najlepiej pić ją do lekkich dań lub samą.",
+            nl: "Gerechten met een sterk aroma of te veel zoetigheid en vettigheid kunnen de balans van geur en smaak van deze thee maskeren; geniet er daarom het best van met lichte gerechten of puur.",
+            mn: "Хүчтэй үнэртэй эсвэл хэт чихэрлэг, тослог хоол нь энэ цайны үнэр, амтны тэнцвэрийг далдлах тул хөнгөн хоолтой хамт эсвэл цайг дангаар нь уух нь зүйтэй.",
+            my: "အနံ့ပြင်းသော သို့မဟုတ် အချိုနှင့် အဆီလွန်ကဲသော အစားအစာများသည် ဤလက်ဖက်ရည်၏ ရနံ့နှင့် အရသာ ဟန်ချက်ကို ဖုံးကွယ်နိုင်သဖြင့် ပေါ့ပါးသော အစားအစာများနှင့် တွဲဖက်သောက်သုံးခြင်း သို့မဟုတ် လက်ဖက်ရည်သီးသန့် သောက်သုံးခြင်းက ပိုကောင်းပါသည်။",
+            km: "អាហារដែលមានក្លិនខ្លាំង ឬផ្អែម និងខ្លាញ់ច្រើនពេក អាចបិទបាំងតុល្យភាពក្លិន និងរសជាតិរបស់តែនេះ ដូច្នេះគួរទទួលទានជាមួយអាហារស្រាលៗ ឬតែតែឯងទើបប្រសើរ។",
+            da: "Mad med kraftig aroma eller overdreven sødme og fedme kan overskygge balancen mellem denne tes duft og smag, så den nydes bedst med let mad eller alene.",
+            fi: "Voimakkaasti tuoksuvat tai liian makeat ja rasvaiset ruoat voivat peittää tämän teen tuoksun ja maun tasapainon, joten se kannattaa nauttia kevyiden ruokien kanssa tai sellaisenaan.",
+            sv: "Mat med stark arom eller överdriven sötma och fetma kan dölja balansen mellan detta tes doft och smak, så det avnjuts bäst med lätt mat eller för sig självt.",
+            he: "מזונות בעלי ניחוח חזק או מתיקות ושמנוניות מוגזמות עלולים להסתיר את האיזון בין ניחוחו לטעמו של התה הזה, ולכן עדיף ליהנות ממנו עם מאכלים קלים או בפני עצמו.",
+            tl: "Ang mga pagkaing may matapang na amoy o labis na tamis at mantika ay maaaring matakpan ang balanse ng amoy at lasa ng tsaa na ito, kaya mas mainam itong inumin kasama ng magaan na pagkain o nang mag-isa.",
+            sw: "Vyakula vyenye harufu kali au utamu na mafuta kupita kiasi vinaweza kuficha uwiano wa harufu na ladha ya chai hii, hivyo ni bora kuinywa pamoja na vyakula vyepesi au peke yake.",
+            bn: "তীব্র গন্ধযুক্ত বা অতিরিক্ত মিষ্টি ও তৈলাক্ত খাবার এই চায়ের গন্ধ ও স্বাদের ভারসাম্যকে ঢেকে দিতে পারে, তাই হালকা খাবারের সঙ্গে বা শুধু চা আলাদাভাবে উপভোগ করাই ভালো।"
+          };
+          caution.push(fallback[lang] || fallback.en);
+        }
+        parts = [food.join(" "), caution.join(" ")];
+      }
       return joinParas([
         paraSub("foodPairing", parts[0]),
         paraSub("pairingCautions", parts[1])

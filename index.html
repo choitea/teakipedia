@@ -1169,11 +1169,11 @@
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("plum-lotus.js?v=2");
+              return load("plum-lotus.js?v=3");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1328");
+              return load("app.js?v=1329");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
