@@ -11473,6 +11473,16 @@
       });
   }
 
+  /* 다원 제품 등록 글 — community_posts에 post_type=bag으로 쌓이며
+     본문 첫 줄 표식으로 구분합니다(새 티백 등록은 [새 티백] 표식이라
+     여기 걸리지 않습니다). 검수용 글이라 일반 회원 목록에서는 빼고,
+     관리자 기기에서만 검수할 수 있게 보이게 둡니다(2026-12-24 CHOI). */
+  function isMakerProductPost(p) {
+    if (!p || p.type !== "bag") return false;
+    var first = String(p.body || "").split("\n")[0].trim();
+    return first.indexOf("[다원 제품") === 0 || first.indexOf("[제조사 제품") === 0;
+  }
+
   function postTypeLabel(type) {
     if (type === "bag") return t("comm.typeBag");
     if (type === "question") return t("comm.typeQ");
@@ -11765,6 +11775,7 @@
     var hiddenIds = loadHidden();
     var posts = allPosts().filter(function (p) {
       if (isPostHidden(p.id, hiddenIds)) return false;
+      if (isMakerProductPost(p) && !isOwnerDevice()) return false;
       if (commState.teaId) return p.teaId === commState.teaId && p.type === "review";
       if (commState.filter === "notice") return p.type === "notice";
       if (p.type === "notice") return true; /* 공지는 맨 위에 고정해 항상 보입니다 */
