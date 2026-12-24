@@ -11289,3 +11289,76 @@ html { overscroll-behavior: none; }
   html[dir="rtl"][data-font] .app-header .lang-open { margin-left: 0; margin-right: 4.2px; }
   .viewport { padding-top: var(--header-live, calc(50.4px + var(--safe-top))); }
 }
+
+/* ---------- 길쭉한 폰 상단바 전체 확대 보정 (2026-12-24 CHOI) ----------
+   데스크톱 모드 길쭉한 폰은 pointer가 coarse로 잡히지 않아 앞선
+   2배 규칙이 빠지고 상단바만 작게 나왔습니다. 화면 비율 0.47 이하,
+   폭 431px 이상이면 입력 방식과 글자 단계에 상관없이 적용합니다.
+   노트8 상단 줄의 상대 비율을 유지하면서 브랜드 이름이 가바 녹차
+   제목만큼 크게 보이도록 화면 폭에 비례해 키우고, 로고·영문 부제·
+   버전·다크모드·글자·언어 버튼과 아이콘을 전부 함께 키웁니다.
+   980px 폭 기준 헤더 137px, 이름 48px, 버튼 96px입니다. */
+@media (min-width: 431px) and (max-aspect-ratio: 47/100) {
+  html:root .app-header {
+    flex-wrap: nowrap;
+    height: calc(13.98vw + var(--safe-top));
+    min-height: calc(13.98vw + var(--safe-top));
+    padding: var(--safe-top) 1.02vw 0;
+    gap: 0.82vw;
+    box-sizing: border-box;
+  }
+  html:root .app-header .topnav,
+  html:root .app-header .lang-switch { display: none !important; }
+  html:root .app-header .brand {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 0.82vw;
+  }
+  html:root .app-header .brand-mark {
+    width: 7.45vw;
+    height: 7.45vw;
+    border-radius: 2.04vw;
+    flex: none;
+  }
+  html:root .app-header .brand-name {
+    flex: none;
+    font-size: 4.9vw;
+    line-height: 1.05;
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: clip;
+  }
+  html:root .app-header .brand-name em {
+    display: inline;
+    font-size: 1.94vw;
+    letter-spacing: 0.08em;
+    margin-left: 0.82vw;
+  }
+  html:root .app-header .brand-version {
+    flex: none;
+    font-size: 2.14vw;
+    padding: 1.02vw 1.43vw;
+  }
+  html:root .app-header .theme-open,
+  html:root .app-header .font-open {
+    width: 9.8vw;
+    height: 9.8vw;
+    flex: none;
+  }
+  html:root .app-header .theme-open { margin-left: auto; }
+  html:root .app-header .theme-open svg { width: 4.49vw; height: 4.49vw; }
+  html:root .app-header .font-open { margin-left: 0.82vw; }
+  html:root .app-header .font-open-glyph { font-size: 4.08vw; }
+  html:root .app-header .lang-open {
+    display: inline-flex;
+    width: 11.02vw;
+    height: 9.8vw;
+    margin-left: 0.82vw;
+    flex: none;
+  }
+  html:root .app-header .lang-open-flag { width: 6.53vw; height: 4.49vw; }
+  html:root[dir="rtl"] .app-header .theme-open { margin-left: 0; margin-right: auto; }
+  html:root[dir="rtl"] .app-header .font-open,
+  html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
+  .viewport { padding-top: var(--header-live, calc(13.98vw + var(--safe-top))); }
+}
