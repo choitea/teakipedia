@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-19",
+  "updated": "2026-12-24",
   "disclosure": {
     "ko": "쿠팡파트너스 활동의 일환으로, 이 링크를 통해 구매하시면 일정액의 수수료를 받습니다.",
     "en": "As a Coupang Partners affiliate, we receive a small commission when you buy through this link.",
@@ -1231,6 +1231,181 @@
         "herb-mate"
       ],
       "thumb": "images/store/coupang-mate-340.svg"
+    },
+    {
+      "id": "coupang-jinjunmei-250",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "홍차",
+        "en": "Black tea",
+        "zh-CN": "红茶",
+        "zh-TW": "紅茶"
+      },
+      "title": {
+        "ko": "금준미 홍차 특급 잎차 250g",
+        "en": "Jinjunmei black tea loose leaf, 250 g",
+        "zh-CN": "金骏眉红茶散茶 250g",
+        "zh-TW": "金駿眉紅茶散茶 250g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 17600,
+      "url": "https://www.coupang.com/vp/products/9639058783?vendorItemId=95734681439&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9639058783"
+      },
+      "tea_ids": [
+        "black-jinjunmei"
+      ],
+      "thumb": "images/store/coupang-jinjunmei-250.svg"
+    },
+    {
+      "id": "coupang-maofeng-250",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "녹차",
+        "en": "Green tea",
+        "zh-CN": "绿茶",
+        "zh-TW": "綠茶"
+      },
+      "title": {
+        "ko": "황산모봉 고급 녹차 잎차 250g",
+        "en": "Huangshan Maofeng green tea loose leaf, 250 g",
+        "zh-CN": "黄山毛峰绿茶散茶 250g",
+        "zh-TW": "黃山毛峰綠茶散茶 250g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 39500,
+      "url": "https://www.coupang.com/vp/products/7112049263?vendorItemId=84945953946&lptag=AF2343239",
+      "coupang": {
+        "product_id": "7112049263"
+      },
+      "tea_ids": [
+        "green-maofeng"
+      ],
+      "thumb": "images/store/coupang-maofeng-250.svg"
+    },
+    {
+      "id": "coupang-shoumei-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "백차",
+        "en": "White tea",
+        "zh-CN": "白茶",
+        "zh-TW": "白茶"
+      },
+      "title": {
+        "ko": "샤오관차 수미 백차 잎차 100g",
+        "en": "Shou Mei white tea loose leaf, 100 g",
+        "zh-CN": "寿眉白茶散茶 100g",
+        "zh-TW": "壽眉白茶散茶 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 26400,
+      "url": "https://www.coupang.com/vp/products/9799422802?vendorItemId=96256358229&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9799422802"
+      },
+      "tea_ids": [
+        "white-shoumei"
+      ],
+      "thumb": "images/store/coupang-shoumei-100.svg"
+    },
+    {
+      "id": "coupang-chrysanthemum-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "금사황국 국화차 말린 황국화 꽃차 100g",
+        "en": "Golden chrysanthemum flower tea, 100 g",
+        "zh-CN": "金丝皇菊花茶 100g",
+        "zh-TW": "金絲皇菊花茶 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 12800,
+      "url": "https://www.coupang.com/vp/products/9858626552?vendorItemId=96434272149&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9858626552"
+      },
+      "tea_ids": [
+        "herb-chrysanthemum"
+      ],
+      "thumb": "images/store/coupang-chrysanthemum-100.svg"
+    },
+    {
+      "id": "coupang-honeybush-200",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "백장생 허니부쉬 잎차 200g",
+        "en": "Honeybush loose-leaf tea, 200 g",
+        "zh-CN": "蜜树茶散茶 200g",
+        "zh-TW": "蜜樹茶散茶 200g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 15900,
+      "url": "https://www.coupang.com/vp/products/42048439?vendorItemId=3350835287&lptag=AF2343239",
+      "coupang": {
+        "product_id": "42048439"
+      },
+      "tea_ids": [
+        "herb-honeybush"
+      ],
+      "thumb": "images/store/coupang-honeybush-200.svg"
     }
   ],
   "books": [
