@@ -181,10 +181,30 @@
   function lazyLoaded(name) {
     var e = LAZY_FILES[name];
     var gs = e.globals || [e.global];
-    return gs.every(function (g) { return !!window[g]; });
+    if (!gs.every(function (g) { return !!window[g]; })) return false;
+    if (name === "reading") {
+      /* 2026-12-25: 매화·연꽃 병합이 만든 빈 껍데기(항목 2개)를 로드 완료로
+         오인하면 reading.js를 영원히 받지 못해 긴 설명이 사라집니다.
+         실제 항목 수가 충분히 들어왔을 때만 로드 완료로 봅니다. */
+      var ko = window.TEAFaiReading;
+      var i18n = window.TEAFaiReadingI18n;
+      if (!ko || Object.keys(ko).length <= 100) return false;
+      var hasLang = Object.keys(i18n || {}).some(function (l) {
+        return i18n[l] && Object.keys(i18n[l]).length > 100;
+      });
+      if (!hasLang) return false;
+    }
+    return true;
+  }
+  /* 실제 읽을거리가 로드된 뒤 매화·연꽃 설명을 합칩니다 (plum-lotus.js가 등록) */
+  function mergePlumLotusReading() {
+    if (typeof window.__teafaiPlumLotusMerge === "function") {
+      try { window.__teafaiPlumLotusMerge(); } catch (e) {}
+    }
   }
   function ensureLazy(name, done, fail) {
     if (lazyLoaded(name)) {
+      if (name === "reading") mergePlumLotusReading();
       if (name === "reading" && READING_PACKS[lang] && readingPackState[lang] !== "done") {
         ensureReadingPack(lang, done);
         return;
@@ -209,6 +229,7 @@
     }
     function loadNext() {
       if (idx >= files.length) {
+        if (name === "reading") mergePlumLotusReading();
         if (name === "reading" && lazyLoaded(name)) {
           ensureReadingPack(lang, function () { finish(true); });
           return;
