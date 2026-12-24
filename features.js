@@ -586,9 +586,11 @@
     return pack[key] || EARLY_PRICE_I18N.en[key] || key;
   }
 
-  /* 지역별 가격 구간 (2027-02-01부터) — A: 한국·중국·일본·대만·홍콩·
-     마카오·싱가포르, B: 미국·캐나다·유럽 전 국가·오세아니아 전체·중동 전 국가(이집트 포함),
-     C: 멕시코·중미·카리브·남미·남아시아 등 그 밖의 모든 국가(기본값). */
+  /* 지역별 가격 구간 (2026-12-24 CHOI 확정 가격표, Play Console 적용값과 동일) —
+     A(중간): 한국·중국·일본·대만·홍콩·마카오·싱가포르,
+     B(높음): 미국·캐나다·유럽 전 국가·오세아니아 전체·중동 전 국가(이집트 포함)·튀르키예,
+     C(낮음): 멕시코·중미·카리브·남미·남아시아 등 그 밖의 모든 국가(기본값).
+     연간은 다우 월간의 10개월 값(2개월 무료), 다실·다원 월간의 6개월 값(6개월 무료). */
   var PRICE_REGION_A = { KR: 1, CN: 1, JP: 1, TW: 1, HK: 1, MO: 1, SG: 1 };
   var PRICE_REGION_B = {
     /* 유럽 전 국가·영토 — 러시아·동유럽 포함 유럽 전체는 유럽 가격(구간 B) */
@@ -605,9 +607,9 @@
   /* 멕시코·중미·카리브·남미는 1,900원 구간 C */
   var PRICE_REGION_C_LATIN = { MX:1,BZ:1,CR:1,SV:1,GT:1,HN:1,NI:1,PA:1,AI:1,AG:1,AW:1,BS:1,BB:1,BQ:1,VG:1,KY:1,CU:1,CW:1,DM:1,DO:1,GD:1,GP:1,HT:1,JM:1,MQ:1,MS:1,PR:1,BL:1,KN:1,LC:1,MF:1,VC:1,SX:1,TT:1,TC:1,VI:1,AR:1,BO:1,BR:1,CL:1,CO:1,EC:1,FK:1,GF:1,GY:1,PY:1,PE:1,SR:1,UY:1,VE:1 };
   var PRICE_FUTURE = {
-    A: { personal: [3900, 39000], teahouse: [15900, 159000], maker: [27900, 279000] },
-    B: { personal: [5900, 59000], teahouse: [20900, 209000], maker: [35900, 359000] },
-    C: { personal: [1900, 19000], teahouse: [11900, 119000], maker: [21900, 219000] }
+    A: { personal: [3900, 39000], teahouse: [15900, 95400], maker: [27900, 167400] },
+    B: { personal: [5900, 59000], teahouse: [20900, 125400], maker: [35900, 215400] },
+    C: { personal: [1900, 19000], teahouse: [11900, 71400], maker: [21900, 131400] }
   };
   var TIER_NAME = { personal: "다우", teahouse: "다실", maker: "다원" };
   var REGION_I18N = {"ko": ["접속 국가 기준", "{date}부터", "{date}부터 {country}에서는 멤버십 가격이 {prices}로 바뀝니다.", "{date}부터 {country}에서는 멤버십 가격이 {prices}로 현재 가격이 유지됩니다."], "en": ["For your country", "From {date}", "From {date}, membership prices in {country} will change to {prices}.", "From {date}, membership prices in {country} will stay at the current prices: {prices}."], "zh-CN": ["按您所在的国家", "自{date}起", "自{date}起，{country}的会员价格将调整为{prices}。", "自{date}起，{country}的会员价格将保持现价：{prices}。"], "zh-TW": ["依您所在的國家", "自{date}起", "自{date}起，{country}的會員價格將調整為{prices}。", "自{date}起，{country}的會員價格將維持現價：{prices}。"], "ja": ["お住まいの国向け", "{date}から", "{date}から、{country}ではメンバーシップ価格が{prices}に変わります。", "{date}から、{country}ではメンバーシップ価格は現在の{prices}のままです。"], "yue": ["按你所在國家", "由{date}起", "由{date}起，{country}嘅會員價錢會改為{prices}。", "由{date}起，{country}嘅會員價錢會維持現價：{prices}。"], "hi": ["आपके देश के लिए", "{date} से", "{date} से {country} में सदस्यता की कीमतें {prices} हो जाएँगी।", "{date} से {country} में सदस्यता की कीमतें वर्तमान कीमतों पर रहेंगी: {prices}।"], "si": ["ඔබේ රට සඳහා", "{date} සිට", "{date} සිට {country} හි සාමාජික මිල ගණන් {prices} ලෙස වෙනස් වේ.", "{date} සිට {country} හි සාමාජික මිල ගණන් වත්මන් මිල ගණන් ලෙසම පවතී: {prices}."], "vi": ["Cho quốc gia của bạn", "Từ {date}", "Từ {date}, giá thành viên tại {country} sẽ đổi thành {prices}.", "Từ {date}, giá thành viên tại {country} sẽ giữ nguyên giá hiện tại: {prices}."], "th": ["สำหรับประเทศของคุณ", "ตั้งแต่ {date}", "ตั้งแต่ {date} ราคาสมาชิกใน{country}จะเปลี่ยนเป็น {prices}", "ตั้งแต่ {date} ราคาสมาชิกใน{country}จะคงราคาเดิม: {prices}"], "my": ["သင့်နိုင်ငံအတွက်", "{date} မှစ၍", "{date} မှစ၍ {country} တွင် အသင်းဝင်စျေးနှုန်းများ {prices} သို့ ပြောင်းလဲပါမည်။", "{date} မှစ၍ {country} တွင် အသင်းဝင်စျေးနှုန်းများ လက်ရှိစျေးနှုန်းအတိုင်း ဆက်ရှိနေပါမည်: {prices}။"], "km": ["សម្រាប់ប្រទេសរបស់អ្នក", "ចាប់ពី {date}", "ចាប់ពី {date} តម្លៃសមាជិកនៅ{country}នឹងផ្លាស់ប្តូរទៅជា {prices}។", "ចាប់ពី {date} តម្លៃសមាជិកនៅ{country}នឹងនៅដដែល៖ {prices}។"], "ind": ["Untuk negara Anda", "Mulai {date}", "Mulai {date}, harga keanggotaan di {country} akan berubah menjadi {prices}.", "Mulai {date}, harga keanggotaan di {country} akan tetap pada harga saat ini: {prices}."], "ms": ["Untuk negara anda", "Mulai {date}", "Mulai {date}, harga keahlian di {country} akan berubah kepada {prices}.", "Mulai {date}, harga keahlian di {country} akan kekal pada harga semasa: {prices}."], "tl": ["Para sa iyong bansa", "Mula {date}", "Mula {date}, magbabago ang presyo ng membership sa {country} sa {prices}.", "Mula {date}, mananatili ang presyo ng membership sa {country} sa kasalukuyang presyo: {prices}."], "bn": ["আপনার দেশের জন্য", "{date} থেকে", "{date} থেকে {country}-এ সদস্যপদের দাম {prices} হয়ে যাবে।", "{date} থেকে {country}-এ সদস্যপদের দাম বর্তমান দামেই থাকবে: {prices}।"], "ar": ["لبلدك", "اعتبارًا من {date}", "اعتبارًا من {date}، ستتغير أسعار العضوية في {country} إلى {prices}.", "اعتبارًا من {date}، ستبقى أسعار العضوية في {country} عند الأسعار الحالية: {prices}."], "he": ["למדינה שלכם", "החל מ-{date}", "החל מ-{date}, מחירי החברות ב{country} ישתנו ל-{prices}.", "החל מ-{date}, מחירי החברות ב{country} יישארו במחירים הנוכחיים: {prices}."], "tur": ["Ülkeniz için", "{date} tarihinden itibaren", "{date} tarihinden itibaren {country} için üyelik fiyatları {prices} olacaktır.", "{date} tarihinden itibaren {country} için üyelik fiyatları mevcut fiyatlarda kalacaktır: {prices}."], "mn": ["Таны улсад", "{date}-ээс", "{date}-ээс {country}-д гишүүнчлэлийн үнэ {prices} болж өөрчлөгдөнө.", "{date}-ээс {country}-д гишүүнчлэлийн үнэ одоогийн үнээр хэвээр байна: {prices}."], "sw": ["Kwa nchi yako", "Kuanzia {date}", "Kuanzia {date}, bei za uanachama katika {country} zitabadilika kuwa {prices}.", "Kuanzia {date}, bei za uanachama katika {country} zitabaki bei za sasa: {prices}."], "fr": ["Pour votre pays", "À partir du {date}", "À partir du {date}, les prix d'abonnement en {country} passeront à {prices}.", "À partir du {date}, les prix d'abonnement en {country} resteront aux prix actuels : {prices}."], "es": ["Para tu país", "Desde el {date}", "Desde el {date}, los precios de membresía en {country} cambiarán a {prices}.", "Desde el {date}, los precios de membresía en {country} se mantendrán en los precios actuales: {prices}."], "pt": ["Para o seu país", "A partir de {date}", "A partir de {date}, os preços de assinatura em {country} mudarão para {prices}.", "A partir de {date}, os preços de assinatura em {country} permanecerão nos preços atuais: {prices}."], "ru": ["Для вашей страны", "С {date}", "С {date} цены на подписку в стране {country} изменятся на {prices}.", "С {date} цены на подписку в стране {country} останутся на текущем уровне: {prices}."], "it": ["Per il tuo paese", "Dal {date}", "Dal {date}, i prezzi di abbonamento in {country} cambieranno in {prices}.", "Dal {date}, i prezzi di abbonamento in {country} resteranno ai prezzi attuali: {prices}."], "de": ["Für Ihr Land", "Ab {date}", "Ab {date} ändern sich die Mitgliedschaftspreise in {country} auf {prices}.", "Ab {date} bleiben die Mitgliedschaftspreise in {country} bei den aktuellen Preisen: {prices}."], "nl": ["Voor jouw land", "Vanaf {date}", "Vanaf {date} veranderen de lidmaatschapsprijzen in {country} naar {prices}.", "Vanaf {date} blijven de lidmaatschapsprijzen in {country} op de huidige prijzen: {prices}."], "pl": ["Dla Twojego kraju", "Od {date}", "Od {date} ceny członkostwa w kraju {country} zmienią się na {prices}.", "Od {date} ceny członkostwa w kraju {country} pozostaną na obecnym poziomie: {prices}."], "sv": ["För ditt land", "Från {date}", "Från {date} ändras medlemspriserna i {country} till {prices}.", "Från {date} förblir medlemspriserna i {country} på nuvarande priser: {prices}."], "da": ["Til dit land", "Fra {date}", "Fra {date} ændres medlemspriserne i {country} til {prices}.", "Fra {date} forbliver medlemspriserne i {country} på de nuværende priser: {prices}."], "fi": ["Maallesi", "Alkaen {date}", "Alkaen {date} jäsenhinnat maassa {country} muuttuvat hintoihin {prices}.", "Alkaen {date} jäsenhinnat maassa {country} pysyvät nykyisissä hinnoissa: {prices}."]};
@@ -653,10 +655,10 @@
       S.lookupCountry().then(function (country) {
         var c = String(country || "").toUpperCase();
         if (!/^[A-Z]{2}$/.test(c)) return;
-        var before = priceCountryCache && priceCountryCache.region;
+        var before = priceCountryCache && (priceCountryCache.region + ":" + priceCountryCache.code);
         priceCountryCache = { code: c, region: priceRegionOf(c), estimated: false };
         try { window.localStorage.setItem("teafai.country.v1", JSON.stringify({ c: c, ts: Date.now() })); } catch (e) {}
-        if (before !== priceCountryCache.region && document.getElementById("memberPanel")) renderMemberPanel();
+        if (before !== priceCountryCache.region + ":" + c && document.getElementById("memberPanel")) renderMemberPanel();
       }).catch(function () {});
     } catch (e) {}
   }
@@ -701,33 +703,54 @@
       return t("member." + plan) + " " + priceText(plan, p[0], false) + " (" + priceText(plan, p[1], true) + ")";
     }).join(" · ");
   }
-  /* 등급 카드 안: 현재가를 크게(pb-price), 접속 국가 구간의 2027 가격을
-     그다음 크기로 보여 줍니다. */
+  /* 등급 카드 안: 접속 국가 구간 가격을 크게(pb-price), 그 아래에
+     어느 국가 기준 가격인지 보여 줍니다. */
   function planFutureLine(plan) {
     refreshPriceCountry();
     var info = priceCountryInfo();
-    var annual = typeof billingPeriod !== "undefined" && billingPeriod === "annual";
-    var amount = PRICE_FUTURE[info.region][plan][annual ? 1 : 0];
+    var place = info.code ? countryName(info.code) : regionLabel(info.region);
     return '<div style="font-size:.92em;font-weight:700;opacity:.88;margin:2px 0 6px">' +
-      esc(futureFromText() + " " + priceText(plan, amount, annual)) + "</div>";
+      esc(regionT(0) + (place ? " · " + place : "")) + "</div>";
   }
-  /* 인상 안내 카드: 접속 국가 구간 가격만 크게·굵게 보여 줍니다.
-     다른 지역 가격과 유지 안내 줄은 나라별 표시로 충분해 뺐습니다. */
+  /* 가격 안내 카드: 접속 국가 구간 가격만 크게·굵게 보여 줍니다.
+     연간 혜택은 다우 2개월 무료, 다실·다원 6개월 무료로 등급별로 안내합니다. */
   function earlyPriceHtml() {
     refreshPriceCountry();
     var info = priceCountryInfo();
-    /* 접속 국가 구간에 맞는 가격으로 문구 자체가 다르게 뜹니다.
-       구간 A·B는 바뀐다, 구간 C는 현재 가격이 유지된다고 안내합니다. */
     var place = info.code ? countryName(info.code) : regionLabel(info.region);
-    var notice = regionT(info.region === "C" ? 3 : 2)
-      .replace("{date}", futureDateText())
-      .replace("{country}", place)
-      .replace("{prices}", regionPricesText(info.region));
-    var html = '<p style="line-height:1.55;margin:6px 0">' + esc(earlyPriceT("body")) + "</p>" +
-      '<p style="font-size:1.08em;font-weight:800;line-height:1.55;margin:6px 0">' +
-      esc(notice) + "</p>";
+    var notice = (place ? place + " · " : "") + regionPricesText(info.region);
+    var annualNote = t("member.personal") + ": " + annualSaveText("personal") +
+      " · " + t("member.teahouse") + "·" + t("member.maker") + ": " + annualSaveText("teahouse");
+    var html = '<p style="font-size:1.08em;font-weight:800;line-height:1.55;margin:6px 0">' +
+      esc(notice) + "</p>" +
+      '<p style="line-height:1.55;margin:6px 0">' + esc(annualNote) + "</p>";
     return html;
   }
+
+  /* 다실·다원 연간 6개월 무료 문구 (다우는 기존 member.annualSave 2개월 무료) */
+  var ANNUAL_SAVE6_I18N = {
+    ko:"6개월 무료", en:"6 months free", "zh-CN":"年付享6个月免费", "zh-TW":"年付享6個月免費",
+    ja:"年額なら6か月無料", yue:"年付送6個月", hi:"वार्षिक पर 6 महीने मुफ़्त", th:"รายปี ฟรี 6 เดือน",
+    vi:"Gói năm: miễn phí 6 tháng", ar:"6 أشهر مجانًا مع السنوي", ind:"6 bulan gratis dengan tahunan",
+    tur:"Yıllıkta 6 ay ücretsiz", es:"6 meses gratis con el plan anual", fr:"6 mois offerts avec l'annuel",
+    ms:"6 bulan percuma dengan tahunan", de:"6 Monate gratis bei jährlicher Zahlung",
+    ru:"6 месяцев бесплатно при годовом", pt:"6 meses grátis", pl:"6 miesięcy gratis",
+    nl:"6 maanden gratis", mn:"6 сар үнэ төлбөргүй", my:"၆ လ အခမဲ့", km:"ឥតគិតថ្លៃ 6 ខែ",
+    da:"6 måneder gratis", fi:"6 kuukautta ilmaiseksi", it:"6 mesi gratuiti", sv:"6 månader gratis",
+    he:"6 חודשים חינם", tl:"6 buwang libre", sw:"Miezi 6 bure", si:"මාස 6ක් නොමිලේ", bn:"6 মাস বিনামূল্যে"
+  };
+  function annualSaveText(plan) {
+    if (plan === "personal") return t("member.annualSave");
+    return ANNUAL_SAVE6_I18N[lang()] || ANNUAL_SAVE6_I18N.en;
+  }
+  /* 접속 국가 구간 가격 (카드 현재가) */
+  function planPriceText(plan) {
+    refreshPriceCountry();
+    var info = priceCountryInfo();
+    var annual = typeof billingPeriod !== "undefined" && billingPeriod === "annual";
+    return priceText(plan, PRICE_FUTURE[info.region][plan][annual ? 1 : 0], annual);
+  }
+
   function camLockT(key) {
     var pack = CAM_LOCK_I18N[lang()] || CAM_LOCK_I18N.en;
     return pack[key] || CAM_LOCK_I18N.en[key] || key;
@@ -1802,15 +1825,12 @@
       '"><div class="pb-top"><b>' +
       esc(t("member." + plan)) +
       '</b><span class="pb-price">' +
-      esc(t("member." + plan + (billingPeriod === "annual" ? "PriceAnnual" : "Price"))) +
+      esc(planPriceText(plan)) +
       '</span></div>' +
       planFutureLine(plan) +
       '<span class="pb-claim">' +
-      esc(earlyPriceT("claim")) +
+      esc(annualSaveText(plan)) +
       "</span>" +
-      (billingPeriod === "annual"
-        ? '<span class="pb-save">' + esc(t("member.annualSave")) + "</span>"
-        : "") +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-dark btn-block plan-sub" type="button" data-subscribe="' +
           plan +
@@ -2490,9 +2510,7 @@
       (billingPeriod === "annual") +
       '">' +
       esc(t("member.billingAnnual")) +
-      ' <span class="bt-save">' +
-      esc(t("member.annualSave")) +
-      "</span></button>" +
+      "</button>" +
       '<button type="button" data-billing="monthly" class="' +
       (billingPeriod === "monthly" ? "on" : "") +
       '" aria-pressed="' +
@@ -2507,7 +2525,7 @@
       esc(supportThanksT()) +
       "</p>" +
       '<div class="lock-card" style="margin-top:12px"><h3>' +
-      esc(earlyPriceT("claim")) +
+      esc(regionT(0)) +
       "</h3>" +
       earlyPriceHtml() +
       "</div>" +
