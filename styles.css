@@ -11088,3 +11088,27 @@ html { overscroll-behavior: none; }
   html[data-font] .app-header .lang-open { width: 48px; height: 42px; }
   html[data-font] .app-header .lang-open-flag { width: 30px; height: 20px; }
 }
+
+/* 새로고침 버튼 (2026-12-24 CHOI) — 접기 버튼 왼쪽, 같은 모양·고정 크기 */
+.guide-sticky #markChips { padding-inline-end: 106px; }
+.guide-refresh-btn {
+  position: absolute;
+  inset-inline-end: 60px;
+  bottom: 4px;
+  z-index: 2;
+  width: 44px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper-2, var(--paper));
+  color: var(--ink-2, inherit);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.guide-refresh-btn:active { transform: scale(0.96); }
+.guide-refresh-btn.spinning svg { animation: guide-refresh-spin 0.7s linear infinite; }
+@keyframes guide-refresh-spin { to { transform: rotate(360deg); } }

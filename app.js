@@ -12982,10 +12982,23 @@
     var label = t(collapsed ? "guide.expandBar" : "guide.collapseBar");
     btn.setAttribute("aria-label", label);
     btn.setAttribute("title", label);
+    var refreshBtn = $("#guideRefreshBtn");
+    if (refreshBtn) {
+      var refreshLabel = t("guide.refresh");
+      refreshBtn.setAttribute("aria-label", refreshLabel);
+      refreshBtn.setAttribute("title", refreshLabel);
+    }
   }
   function initGuideBar() {
     var btn = $("#guideCollapseBtn");
     if (!btn) return;
+    var refreshBtn = $("#guideRefreshBtn");
+    if (refreshBtn) {
+      refreshBtn.addEventListener("click", function () {
+        refreshBtn.classList.add("spinning");
+        window.location.reload();
+      });
+    }
     applyGuideBar(storeGet(GUIDE_BAR_KEY, false) === true);
     btn.addEventListener("click", function () {
       var sticky = $("#guideSticky");
