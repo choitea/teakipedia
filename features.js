@@ -542,7 +542,7 @@
     bn:{"claim":"এই দামটি নিশ্চিত করুন","body":"এখনই সাবস্ক্রাইব করুন এবং আপনার সাবস্ক্রিপশন সক্রিয় থাকা পর্যন্ত আজকের দামই ধরে রাখুন। আগেভাগেই নিশ্চিত করুন!"}
   };
 
-  /* 등급 카드와 선점 박스 사이 감사 문구 (2026-12-24 CHOI) */
+  /* 비구독 회원 박스와 연간/월간 토글 사이 감사 문구 (2026-12-24 CHOI) */
   var SUPPORT_THANKS_I18N = {
     "ko": "구독은 제작자에게 큰 힘이 됩니다. 차(TEA)를 사랑하는 여러분, 감사드립니다.",
     "en": "Your subscription is a great support to the creator. Thank you to everyone who loves tea (TEA).",
@@ -2494,6 +2494,9 @@
         })
         .join("") +
       "</ul></div>" +
+      '<p class="member-thanks" style="text-align:center;font-size:15px;line-height:1.6;margin:12px 8px 0">' +
+      esc(supportThanksT()) +
+      "</p>" +
       '<div class="billing-toggle" role="group" aria-label="' +
       esc(t("member.billingAnnual")) +
       " / " +
@@ -2516,9 +2519,6 @@
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
-      '<p class="member-thanks" style="text-align:center;font-size:15px;line-height:1.6;margin:16px 8px 4px">' +
-      esc(supportThanksT()) +
-      "</p>" +
       '<div class="lock-card" style="margin-top:12px"><h3>' +
       esc(regionT(0)) +
       "</h3>" +
