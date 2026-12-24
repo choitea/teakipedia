@@ -1099,7 +1099,7 @@
     var subjEl = $("#postSubject");
     if (subjEl) subjEl.value = "";
     var subjSearchEl = $("#postSubjectSearch");
-    if (subjSearchEl) subjSearchEl.value = title.slice(0, 60);
+    if (subjSearchEl) subjSearchEl.value = name.slice(0, 60);
     var bodyEl = $("#postBody");
     if (bodyEl) bodyEl.value = (title + (body ? "\n" + body : "")).slice(0, 300);
     updatePostPreview();
@@ -11793,7 +11793,6 @@
         var subjSearchEl = $("#postSubjectSearch");
         var bodyEl2 = $("#postBody");
         if (item.id === "request") {
-          if (subjSearchEl && !subjSearchEl.value.trim()) subjSearchEl.value = t("req.prefix");
           if (bodyEl2 && !bodyEl2.value.trim()) bodyEl2.value = t("req.prefix");
         }
         updatePostPreview();
