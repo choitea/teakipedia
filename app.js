@@ -11607,15 +11607,13 @@
         : "";
       detail =
         '<div class="post-detail" id="post-detail-' + esc(p.id) + '">' +
+        /* 펼친 화면에서는 목록 줄과 중복되는 제목·작성자·시간 반복을 빼고
+           본문부터 보여 줍니다(2026-12-24 CHOI) */
         (editing ? editForm
-          : (subject ? '<b class="post-subject">' + esc(subject) + "</b>" : "") +
-            '<p class="post-body">' + esc(bodyText).replace(/\n/g, "<br />") + "</p>") +
+          : '<p class="post-body">' + esc(bodyText).replace(/\n/g, "<br />") + "</p>") +
         (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
         radarBlock +
-        '<div class="post-foot"><span class="post-nick">' + esc(pv("nickname", p.nickname)) +
-        '</span><span class="post-date">' +
-        esc(p.createdAt ? L.fmtDateTime(lang, p.createdAt) : "") +
-        '</span></div><div class="post-actions">' +
+        '<div class="post-actions">' +
         '<button class="re-btn' + (react.like ? " on" : "") +
         '" type="button" data-react="like" data-id="' + esc(p.id) +
         '" aria-pressed="' + (!!react.like) +
