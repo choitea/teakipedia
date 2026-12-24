@@ -11362,3 +11362,73 @@ html { overscroll-behavior: none; }
   html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
   .viewport { padding-top: var(--header-live, calc(13.98vw + var(--safe-top))); }
 }
+
+/* ---------- 노트8 상단바 길쭉한 폰과 같은 비율 (2026-12-24 CHOI) ----------
+   노트8에서 영문 부제가 안 보이고 글자가 아직 컸습니다. 앞선 노트
+   규칙은 pointer: coarse 조건이 있어 데스크톱 모드·일부 브라우저에서
+   빠졌고, 폭 394px 미만에서도 적용되지 않았습니다. 화면 비율
+   0.48~0.59이면 입력 방식·폭과 상관없이, 길쭉한 폰 상단바와 같은
+   화면 폭 비례 크기로 맞추고 영문 부제 TEAKIPEDIA를 보이게 합니다.
+   하단 메뉴·접기·새로고침 버튼은 건드리지 않습니다. */
+@media (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  html:root .app-header {
+    flex-wrap: nowrap;
+    height: calc(13.98vw + var(--safe-top));
+    min-height: calc(13.98vw + var(--safe-top));
+    padding: var(--safe-top) 1.02vw 0;
+    gap: 0.82vw;
+    box-sizing: border-box;
+  }
+  html:root .app-header .brand {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 0.82vw;
+  }
+  html:root .app-header .brand-mark {
+    width: 7.45vw;
+    height: 7.45vw;
+    border-radius: 2.04vw;
+    flex: none;
+  }
+  html:root .app-header .brand-name {
+    flex: none;
+    font-size: 4.9vw;
+    line-height: 1.05;
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: clip;
+  }
+  html:root .app-header .brand-name em {
+    display: inline;
+    font-size: 1.94vw;
+    letter-spacing: 0.08em;
+    margin-left: 0.82vw;
+  }
+  html:root .app-header .brand-version {
+    flex: none;
+    font-size: 2.14vw;
+    padding: 1.02vw 1.43vw;
+  }
+  html:root .app-header .theme-open,
+  html:root .app-header .font-open {
+    width: 9.8vw;
+    height: 9.8vw;
+    flex: none;
+  }
+  html:root .app-header .theme-open { margin-left: auto; }
+  html:root .app-header .theme-open svg { width: 4.49vw; height: 4.49vw; }
+  html:root .app-header .font-open { margin-left: 0.82vw; }
+  html:root .app-header .font-open-glyph { font-size: 4.08vw; }
+  html:root .app-header .lang-open {
+    display: inline-flex;
+    width: 11.02vw;
+    height: 9.8vw;
+    margin-left: 0.82vw;
+    flex: none;
+  }
+  html:root .app-header .lang-open-flag { width: 6.53vw; height: 4.49vw; }
+  html:root[dir="rtl"] .app-header .theme-open { margin-left: 0; margin-right: auto; }
+  html:root[dir="rtl"] .app-header .font-open,
+  html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
+  .viewport { padding-top: var(--header-live, calc(13.98vw + var(--safe-top))); }
+}
