@@ -11590,17 +11590,20 @@
       '<button class="post-line" type="button" data-post-toggle="' + esc(p.id) +
       '" aria-expanded="' + open + '" aria-controls="post-detail-' + esc(p.id) +
       '" aria-label="' + esc(t(open ? "comm.collapsePost" : "comm.expandPost")) + '">' +
+      /* 목록 한 줄 배치(2026-12-24 CHOI): 제목·작성자 / 내용 한 줄 /
+         작성시간·좋아요·도움돼요·댓글 세 줄로 보여 줍니다 */
+      '<span class="post-line-rows">' +
+      '<span class="post-line-row post-line-head">' +
       '<span class="post-type ' + esc(p.type) + '">[' + esc(postTypeLabel(p.type)) + "]</span>" +
-      '<span class="post-line-main">' +
       (subject ? '<b class="post-line-subject">' + esc(subject) + "</b>" : "") +
-      '<span class="post-line-body">' + esc(firstLine) + "</span></span>" +
       (photoSrc
         ? '<span class="post-photo-mark" role="img" aria-label="' + esc(t("comm.hasPhoto")) +
           '"><svg width="15" height="15" aria-hidden="true"><use href="#ic-camera"/></svg></span>'
         : "") +
-      '<span class="post-line-meta"><span class="post-line-nick">' + esc(pv("nickname", p.nickname)) +
-      '</span><span class="post-line-date">' +
-      esc(p.createdAt ? L.fmtDate(lang, new Date(p.createdAt)) : "") +
+      '<span class="post-line-nick">' + esc(pv("nickname", p.nickname)) + "</span></span>" +
+      '<span class="post-line-body">' + esc(firstLine) + "</span>" +
+      '<span class="post-line-row post-line-foot"><span class="post-line-date">' +
+      esc(p.createdAt ? L.fmtDateTime(lang, p.createdAt) : "") +
       '</span><span class="post-line-counts">' +
       '<span class="post-line-count" aria-label="' + esc(t("comm.like")) + " " + likeN + '">' +
       '<svg width="13" height="13" aria-hidden="true"><use href="#ic-heart"/></svg>' + likeN + "</span>" +
@@ -11608,7 +11611,7 @@
       '<svg width="13" height="13" aria-hidden="true"><use href="#ic-thumb"/></svg>' + helpN + "</span>" +
       '<span class="post-line-count post-line-comments" aria-label="' + esc(t("comm.comment")) + " " + commentCountFor(p.id) + '">' +
       '<svg width="13" height="13" aria-hidden="true"><use href="#ic-chat"/></svg>' +
-      commentCountFor(p.id) + "</span></span></span>" +
+      commentCountFor(p.id) + "</span></span></span></span>" +
       '<svg class="post-line-caret" width="16" height="16" aria-hidden="true"><use href="#ic-caret"/></svg>' +
       "</button>" + detail + "</article>"
     );

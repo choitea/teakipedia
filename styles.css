@@ -10612,56 +10612,55 @@ html[lang="ko"] body {
 
 .post.news { padding: 0; overflow: hidden; }
 .post.news + .post.news { margin-top: 8px; }
+/* 목록 배치(2026-12-24 CHOI): 제목·작성자 / 내용 한 줄 /
+   작성시간·좋아요·도움돼요·댓글 */
 .post-line {
   display: flex;
   align-items: center;
   gap: 8px;
   width: 100%;
   min-height: 52px;
-  padding: 9px 12px;
+  padding: 10px 12px;
   text-align: left;
 }
 .post-line .post-type { flex: 0 0 auto; }
-.post-line-main {
+.post-line-rows {
   flex: 1 1 auto;
   min-width: 0;
   display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.post-line-row {
+  display: flex;
   align-items: baseline;
   gap: 7px;
-  white-space: nowrap;
-  overflow: hidden;
+  min-width: 0;
 }
 .post-line-subject {
-  flex: 0 0 auto;
-  max-width: 42%;
+  flex: 1 1 auto;
   min-width: 0;
   font-size: 13.5px;
   font-weight: 700;
   color: var(--ink);
+  white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 .post-line-body {
-  flex: 1 1 auto;
+  display: block;
   min-width: 0;
   font-size: 13px;
   color: var(--ink-soft);
+  white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 .post-photo-mark { flex: 0 0 auto; display: inline-flex; color: var(--amber); }
-.post-line-meta {
-  flex: 0 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0;
-  font-size: 10.5px;
-  line-height: 1.45;
-  color: var(--muted);
-  max-width: 96px;
-}
 .post-line-nick {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  font-size: 12px;
   font-weight: 600;
   color: var(--ink-soft);
   max-width: 96px;
@@ -10669,8 +10668,13 @@ html[lang="ko"] body {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.post-line-foot {
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
 .post-line-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.post-line-counts { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.post-line-counts { display: inline-flex; align-items: center; gap: 7px; margin-inline-start: auto; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .post-line-count { display: inline-flex; align-items: center; gap: 3px; }
 .post-line-caret { flex: 0 0 auto; color: var(--muted); transition: transform 0.18s; }
 .post.news.open .post-line-caret { transform: rotate(180deg); }
