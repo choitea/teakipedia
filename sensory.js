@@ -17,3 +17,9 @@ window.TEAFaiSensoryExtra = {"green-longjing":[[2.3333,1.0,1.75,2.3333,3.3333,2.
 
 /* 그린 루이보스 추가 (2026-12-24): 향 꽃·과일·약초·탄배·곡물·허브, 맛 달콤·상큼·산뜻·쌉쌀·구수·상쾌 */
 window.TEAFaiSensory["herb-green-rooibos"]=[0,1,2,0,2,4,3,1,3,1,2,4];
+
+/* 매화·연꽃 추가 (2026-12-25) */
+window.TEAFaiSensory["herb-plum-blossom"]=[5, 2, 1, 0, 0, 2, 3, 2, 3, 1, 0, 4];
+
+/* 매화·연꽃 추가 (2026-12-25) */
+window.TEAFaiSensory["herb-lotus-flower"]=[5, 2, 1, 0, 0, 2, 4, 1, 3, 1, 0, 4];
