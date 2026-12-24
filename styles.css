@@ -10547,6 +10547,7 @@ html[lang="ko"] body {
   flex-wrap: wrap;
   margin-top: 13px;
 }
+.comm-optional-btn[hidden] { display: none; }
 .comm-optional-btn {
   display: inline-flex;
   align-items: center;
