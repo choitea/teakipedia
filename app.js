@@ -11188,13 +11188,17 @@
   function loadCommCounts() {
     if (commState.countsState !== "idle") return;
     var S = supaReady("fetchCommentCounts");
-    if (!S) { commState.countsState = "done"; return; }
+    /* 어댑터는 첫 화면 뒤 한가할 때 늦게 실립니다. 아직 없으면 done으로
+       닫지 않고 idle로 두어, 어댑터가 뜬 뒤 다시 조회하게 합니다.
+       (닫아 버리면 반응을 누른 기기에서만 숫자가 보이고 다른 기기는 0) */
+    if (!S) return;
     commState.countsState = "loading";
     Promise.all([
       S.fetchCommentCounts().catch(function () { return null; }),
       supaReady("fetchReactionCounts") ? S.fetchReactionCounts().catch(function () { return null; }) : null
     ]).then(function (res) {
-      commState.countsState = "done";
+      var gotAny = (res[0] && res[0].ok) || (res[1] && res[1].ok);
+      commState.countsState = gotAny ? "done" : "idle";
       var changed = false;
       if (res[0] && res[0].ok && Array.isArray(res[0].data)) {
         commState.commentCounts = {};
@@ -11217,9 +11221,13 @@
     });
   }
   /* 표가 생기기 전에 기기에만 눌러 둔 추천을 서버로 한 번 올려 맞춥니다 */
+  var reactionsSyncedThisSession = false;
   function syncLocalReactions() {
     var S = supaReady("setReaction");
-    if (!S || storeGet("teafai.reactions.synced.v1", false)) return;
+    /* 어댑터가 뜨기 전에 눌린 반응도 잃지 않게 세션마다 한 번 올립니다.
+       서버 삽입은 기기 해시 기준 멱등이라 중복으로 세지 않습니다. */
+    if (!S || reactionsSyncedThisSession) return;
+    reactionsSyncedThisSession = true;
     var map = loadReactions();
     var jobs = [];
     Object.keys(map).forEach(function (id) {
@@ -11228,6 +11236,7 @@
           jobs.push(S.setReaction(id, kind, commDeviceId(), true).catch(function () { return null; }));
       });
     });
+    if (!jobs.length) return;
     Promise.all(jobs).then(function (res) {
       if (res.every(function (r) { return r && r.ok; })) {
         storeSet("teafai.reactions.synced.v1", true);
@@ -13239,7 +13248,8 @@
     },
     feature: FEATURE,
     refreshSensory: refreshSensory,
-    loadMarkCounts: loadMarkCounts
+    loadMarkCounts: loadMarkCounts,
+    refreshCommunityCounts: loadCommCounts
   };
   try {
     Object.defineProperty(window.TeaFaiApp, "view", {

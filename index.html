@@ -1169,7 +1169,7 @@
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1321");
+              return load("app.js?v=1322");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
@@ -1190,6 +1190,7 @@
                   load("quotes.js?v=1")
                 ]).then(function () {
                   if (window.TeaFaiApp && window.TeaFaiApp.loadMarkCounts) window.TeaFaiApp.loadMarkCounts();
+                  if (window.TeaFaiApp && window.TeaFaiApp.refreshCommunityCounts) window.TeaFaiApp.refreshCommunityCounts();
                   if (window.TeaFaiApp && window.TeaFaiApp.refreshSensory) window.TeaFaiApp.refreshSensory();
                   if (window.TeaFaiExtra && window.TeaFaiExtra.init) window.TeaFaiExtra.init();
                 });
