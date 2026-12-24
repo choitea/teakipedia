@@ -11737,3 +11737,4 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
   html:root[dir="rtl"] .app-header .font-open,
   html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
 }
+.ad-validity { font-size: 11px; color: var(--muted, #8b8371); text-align: right; margin-top: 2px; }

@@ -10300,9 +10300,9 @@
      항목: {id, img, url, alt:{ko,en,...}, placement:"store"|"guide", starts, ends, sponsor}
      starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
   var BANNERS_KEY = "teafai.banners.v1";
-  /* 프로덕션 신청 전까지 광고 모집 화면을 모두 없앤다 (2026-12-20 CHOI 지시).
-     신청 후 다시 붙일 때 이 값만 true로 돌리면 된다. */
-  var BANNERS_ENABLED = false;
+  /* 광고판 복원 (2026-12-24 CHOI 지시 "광고판도 이제 넣어").
+     자리는 스토어·파트너·타이머 3곳만 쓴다. 가격 월 59,000원·6개월 295,000원. */
+  var BANNERS_ENABLED = true;
   var BANNERS = null;
   var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità", sw: "Tangazo", my: "ကြော်ငြာ", km: "ផ្សាយពាណិជ្ជកម្ម", mn: "Зар", tl: "Patastas", pt: "Anúncio", he: "מודעה", de: "Werbung", sv: "Annons", da: "Annonce", nl: "Advertentie", pl: "Reklama", fi: "Mainos", si: "වෙළඳ දැන්වීම", bn: "বিজ্ঞাপন" };
 
@@ -10385,7 +10385,7 @@
       });
       return;
     }
-    [["#adSlotStore", "store"], ["#adSlotGuide", "guide"], ["#adSlotGuide2", "guide2"], ["#adSlotGuide3", "guide3"], ["#adSlotGuide4", "guide4"], ["#adSlotGuide5", "guide5"], ["#adSlotGuide6", "guide6"], ["#adSlotGuide7", "guide7"], ["#adSlotGuide9", "guide9"], ["#adSlotGuide10", "guide10"], ["#adSlotCulture", "culture"], ["#adSlotTimer", "timer"], ["#adSlotPartner", "partner"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
+    [["#adSlotStore", "store"], ["#adSlotPartner", "partner"], ["#adSlotTimer", "timer"]].forEach(function (pair) {
       var slot = $(pair[0]);
       if (!slot) return;
       var list = activeBanners(pair[1]);
@@ -10405,6 +10405,7 @@
               '<div class="ad-text-sub">' + esc(rt2.sub) + "</div>" +
               '<div class="ad-text-brand">TEAKIPEDIA</div>' +
               '<div class="ad-text-size">' + esc(rt2.size) + "</div>" +
+              '<div class="ad-text-size">KRW 59,000 / month · KRW 295,000 / 6 months</div>' +
               '</div><span class="ad-badge">' + esc(label) + "</span></div>"
             );
           }
@@ -10412,9 +10413,11 @@
           var inner =
             '<img src="' + esc(b.img) + '" alt="' + esc(alt) + '" loading="lazy" />' +
             '<span class="ad-badge">' + esc(label) + "</span>";
-          return b.url
+          var banner = b.url
             ? '<a class="ad-banner" href="' + esc(b.url) + '" target="_blank" rel="noopener sponsored">' + inner + "</a>"
             : '<div class="ad-banner">' + inner + "</div>";
+          if (b.ends) banner += '<div class="ad-validity">' + esc(b.starts ? b.starts + " ~ " + b.ends : "~ " + b.ends) + "</div>";
+          return banner;
         })
         .join("");
       slot.hidden = false;
