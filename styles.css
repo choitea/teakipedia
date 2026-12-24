@@ -11432,3 +11432,12 @@ html { overscroll-behavior: none; }
   html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
   .viewport { padding-top: var(--header-live, calc(13.98vw + var(--safe-top))); }
 }
+
+/* ---------- 길쭉한 폰·노트 영문 부제 제거 (2026-12-24 CHOI) ----------
+   길쭉한 폰(화면 비율 0.47 이하)과 노트(0.48~0.59)에서는
+   티키피디아 뒤 TEAKIPEDIA 작은 글자를 없앱니다. 로고·제목·버전·
+   다크모드·글자·언어 버튼 크기는 그대로 두고 부제만 숨깁니다.
+   데스크톱·태블릿(비율 0.59 초과)에서는 종전대로 보입니다. */
+@media (max-aspect-ratio: 59/100) {
+  html:root .app-header .brand-name em { display: none !important; }
+}
