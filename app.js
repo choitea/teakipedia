@@ -10158,7 +10158,7 @@
   var bagState = { q: "", brand: "all", type: "all", tag: "all", caffeine: "all", open: null, sort: "name" };
   var cafeState = { q: "", region: "all", tag: "all", open: null };
   var commState = { filter: "all", type: "review", flavors: [], radar: null, reportId: null, reportReason: "spam", reportFocus: null, teaId: null,
-    openId: null, formOpen: false, flavorOpen: false, photoOpen: false,
+    openId: null, editId: null, formOpen: false, flavorOpen: false, photoOpen: false,
     comments: {}, commentCounts: null, reactionCounts: null, countsState: "idle" };
   var applyState = { plan: null, tags: [], result: null };
   var applyCert = null; /* 사업자등록증 첨부 {name, size, type, dataUrl} */
@@ -11288,6 +11288,51 @@
     return loadMyPostIds().indexOf(p.id) >= 0;
   }
 
+  /* 글 수정 토큰 — 이 기기에서 쓴 글만 고칠 수 있게 글마다 비밀 토큰을
+     이 기기에 두고, 서버에는 해시만 등록합니다(community_post_edit.sql).
+     관리자 글(공지 포함)은 관리자 코드로 고치므로 토큰이 필요 없습니다. */
+  function loadPostTokens() {
+    var v = storeGet("teafai.posttokens.v1", {});
+    return v && typeof v === "object" ? v : {};
+  }
+  function postEditToken(id, create) {
+    var map = loadPostTokens();
+    if (map[id]) return map[id];
+    if (!create) return "";
+    var token = "e" + Date.now().toString(36) +
+      Math.random().toString(36).slice(2, 14) + Math.random().toString(36).slice(2, 14);
+    map[id] = token;
+    storeSet("teafai.posttokens.v1", map);
+    return token;
+  }
+  function isAdminPost(p) {
+    return !!p && (p.type === "notice" || String(p.nickname || "").trim() === "관리자");
+  }
+  function canEditPost(p) {
+    if (!p || p.seed) return false;
+    if (isOwnerDevice() && isAdminPost(p)) return true;
+    return isMyPost(p);
+  }
+  /* 수정 기능이 생기기 전에 쓴 내 글도 고칠 수 있게, 내 글 토큰을
+     서버에 한 번 등록해 둡니다. 실패하면 다음 접속 때 다시 시도합니다. */
+  var postTokensClaimed = false;
+  function claimMyPostTokens() {
+    if (postTokensClaimed) return;
+    var S = supaReady("registerPostOwner");
+    if (!S) return;
+    var ids = {};
+    loadMyPostIds().forEach(function (id) { ids[id] = true; });
+    loadPosts().forEach(function (p) { if (p && p.id && !p.seed) ids[p.id] = true; });
+    var list = Object.keys(ids);
+    if (!list.length) { postTokensClaimed = true; return; }
+    postTokensClaimed = true;
+    Promise.all(list.map(function (id) {
+      return S.registerPostOwner(id, postEditToken(id, true)).catch(function () { return false; });
+    })).then(function (res) {
+      if (!res.every(Boolean)) postTokensClaimed = false;
+    });
+  }
+
   /* 서버(community_posts)에 올라간 다른 기기의 글 — 어댑터 fetchPosts 로
      한 번 읽어 로컬 글과 합칩니다. 내 글은 로컬 사본이 우선이라
      client_id 가 겹치는 서버 사본은 뺍니다. */
@@ -11468,10 +11513,26 @@
     }
     var detail = "";
     if (open) {
+      var editing = commState.editId === p.id && canEditPost(p);
+      var editForm = editing
+        ? '<form class="comm-edit-form" data-edit-form="' + esc(p.id) + '">' +
+          '<label>' + esc(t(p.type === "notice" ? "comm.noticeTitle" : "comm.subject")) +
+          '<input type="text" maxlength="60" data-edit-subject value="' + esc(p.teaName || "") +
+          '" aria-label="' + esc(t(p.type === "notice" ? "comm.noticeTitle" : "comm.subject")) + '" /></label>' +
+          '<label>' + esc(t("comm.body")) +
+          '<textarea maxlength="300" rows="4" data-edit-body aria-label="' + esc(t("comm.body")) + '">' +
+          esc(p.body || "") + "</textarea></label>" +
+          '<div class="comm-edit-btns">' +
+          '<button class="btn btn-ghost" type="button" data-edit-cancel="' + esc(p.id) + '">' +
+          esc(t("records.cancel")) + "</button>" +
+          '<button class="btn btn-dark" type="submit">' + esc(t("comm.editSave")) + "</button>" +
+          "</div></form>"
+        : "";
       detail =
         '<div class="post-detail" id="post-detail-' + esc(p.id) + '">' +
-        (subject ? '<b class="post-subject">' + esc(subject) + "</b>" : "") +
-        '<p class="post-body">' + esc(bodyText).replace(/\n/g, "<br />") + "</p>" +
+        (editing ? editForm
+          : (subject ? '<b class="post-subject">' + esc(subject) + "</b>" : "") +
+            '<p class="post-body">' + esc(bodyText).replace(/\n/g, "<br />") + "</p>") +
         (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
         radarBlock +
         '<div class="post-foot"><span class="post-nick">' + esc(pv("nickname", p.nickname)) +
@@ -11493,6 +11554,9 @@
         '<button class="post-report" type="button" data-report data-id="' + esc(p.id) +
         '" aria-label="' + esc(t("comm.reportAria", { nick: pv("nickname", p.nickname) })) + '">' +
         esc(t("comm.report")) + "</button>" +
+        (canEditPost(p)
+          ? '<button class="re-btn edit" type="button" data-post-edit="' + esc(p.id) + '">' + esc(t("comm.edit")) + "</button>"
+          : "") +
         (!p.seed && (isOwnerDevice() || isMyPost(p))
           ? '<button class="re-btn del" type="button" data-post-del="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
           : "") +
@@ -11635,6 +11699,7 @@
     if (!list) return;
     loadRemotePosts();
     loadCommCounts();
+    claimMyPostTokens();
     var hiddenIds = loadHidden();
     var posts = allPosts().filter(function (p) {
       if (isPostHidden(p.id, hiddenIds)) return false;
@@ -12126,8 +12191,13 @@
           savePosts(list);
           rememberMyPostId(post.id);
           if (window.TeaFaiSupabase && window.TeaFaiSupabase.isConfigured && window.TeaFaiSupabase.isConfigured()) {
+            var editToken = postEditToken(post.id, true);
             window.TeaFaiSupabase.submitPost(post).then(function (res) {
-              if (res && res.ok) renderPostList();
+              if (res && res.ok) {
+                renderPostList();
+                if (typeof window.TeaFaiSupabase.registerPostOwner === "function")
+                  window.TeaFaiSupabase.registerPostOwner(post.id, editToken).catch(function () {});
+              }
             });
           }
           $("#postBody").value = "";
@@ -12174,6 +12244,7 @@
         if (toggleBtn) {
           var tid = toggleBtn.getAttribute("data-post-toggle");
           commState.openId = commState.openId === tid ? null : tid;
+          if (commState.editId !== commState.openId) commState.editId = null;
           renderPostList();
           if (commState.openId) loadComments(tid);
           return;
@@ -12237,6 +12308,21 @@
           }
           return;
         }
+        var editBtn = e.target.closest ? e.target.closest("[data-post-edit]") : null;
+        if (editBtn) {
+          commState.editId = editBtn.getAttribute("data-post-edit");
+          commState.openId = commState.editId;
+          renderPostList();
+          var editBody = list.querySelector("[data-edit-body]");
+          if (editBody) editBody.focus();
+          return;
+        }
+        var editCancelBtn = e.target.closest ? e.target.closest("[data-edit-cancel]") : null;
+        if (editCancelBtn) {
+          commState.editId = null;
+          renderPostList();
+          return;
+        }
         var delBtn = e.target.closest ? e.target.closest("[data-post-del]") : null;
         if (delBtn) {
           var pid = delBtn.getAttribute("data-post-del");
@@ -12249,6 +12335,9 @@
             })
           );
           forgetMyPostId(pid);
+          var tokenMap = loadPostTokens();
+          if (tokenMap[pid]) { delete tokenMap[pid]; storeSet("teafai.posttokens.v1", tokenMap); }
+          if (commState.editId === pid) commState.editId = null;
           hidePost(pid);
           var map2 = loadReactions();
           delete map2[pid];
@@ -12285,6 +12374,71 @@
         }
       });
       list.addEventListener("submit", function (e) {
+        var eform = e.target.closest ? e.target.closest("[data-edit-form]") : null;
+        if (eform) {
+          e.preventDefault();
+          var epid = eform.getAttribute("data-edit-form");
+          var epost = postById(epid);
+          if (!epost || !canEditPost(epost)) return;
+          var esubjEl = eform.querySelector("[data-edit-subject]");
+          var ebodyEl = eform.querySelector("[data-edit-body]");
+          var enewSubject = (esubjEl ? esubjEl.value : "").trim().slice(0, 60);
+          var enewBody = (ebodyEl ? ebodyEl.value : "").trim().slice(0, 300);
+          if (!enewBody || (epost.type === "notice" && !enewSubject)) {
+            toast(t("comm.required"));
+            return;
+          }
+          var updated = {};
+          for (var ek in epost) updated[ek] = epost[ek];
+          updated.teaName = enewSubject;
+          updated.body = enewBody;
+          var applyEdit = function () {
+            var locals = loadPosts();
+            var changedLocal = false;
+            locals.forEach(function (p) {
+              if (p.id === epid) { p.teaName = enewSubject; p.body = enewBody; changedLocal = true; }
+            });
+            if (changedLocal) savePosts(locals);
+            remotePosts.forEach(function (p) {
+              if (p.id === epid) { p.teaName = enewSubject; p.body = enewBody; }
+            });
+            commState.editId = null;
+            renderPostList();
+            toast(t("comm.edited"));
+          };
+          var ES = window.TeaFaiSupabase;
+          var serverReady = ES && ES.isConfigured && ES.isConfigured();
+          if (!serverReady) { applyEdit(); return; }
+          var saveBtn = eform.querySelector('[type="submit"]');
+          if (saveBtn) saveBtn.disabled = true;
+          var editDone = function (ok) {
+            if (ok) applyEdit();
+            else {
+              if (saveBtn) saveBtn.disabled = false;
+              toast(t("comm.editFail"));
+            }
+          };
+          if (isOwnerDevice() && isAdminPost(epost) && typeof ES.adminUpdatePost === "function") {
+            var ecode = ownerCodeStored();
+            if (!ecode) {
+              ecode = (window.prompt(t("comm.adminCodeAsk")) || "").trim();
+              if (ecode) {
+                try { window.localStorage.setItem("teafai.owner.v1", JSON.stringify({ code: ecode })); } catch (err) {}
+              }
+            }
+            if (!ecode) { editDone(false); return; }
+            ES.adminUpdatePost(updated, ecode).then(editDone).catch(function () { editDone(false); });
+          } else if (typeof ES.updateOwnPost === "function" && typeof ES.registerPostOwner === "function") {
+            var etoken = postEditToken(epid, true);
+            ES.registerPostOwner(epid, etoken).then(function (registered) {
+              if (!registered) return false;
+              return ES.updateOwnPost(updated, etoken);
+            }).then(editDone).catch(function () { editDone(false); });
+          } else {
+            editDone(false);
+          }
+          return;
+        }
         var cform = e.target.closest ? e.target.closest("[data-comment-form]") : null;
         if (!cform) return;
         e.preventDefault();

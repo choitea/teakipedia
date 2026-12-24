@@ -322,6 +322,57 @@ window.TeaFaiSupabase = (function () {
     });
   }
 
+  /* ---------- 커뮤니티 글 수정 (supabase/community_post_edit.sql) ----------
+     관리자 글은 관리자 코드로, 일반 글은 글을 쓴 기기의 수정 토큰으로
+     고칩니다. 향미·평가표 표시는 postRow 가 본문 끝에 다시 붙입니다. */
+  function adminUpdatePost(post, code) {
+    var row = postRow(post);
+    return request(
+      "POST",
+      "rpc/admin_update_post",
+      {
+        p_client_id: row.client_id,
+        p_code: String(code || ""),
+        p_tea_name: row.tea_name,
+        p_body: row.body
+      },
+      null,
+      "return=representation"
+    ).then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
+  function registerPostOwner(clientId, token) {
+    return request(
+      "POST",
+      "rpc/register_post_owner",
+      { p_client_id: String(clientId || ""), p_token: String(token || "") },
+      null,
+      "return=representation"
+    ).then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
+  function updateOwnPost(post, token) {
+    var row = postRow(post);
+    return request(
+      "POST",
+      "rpc/update_own_post",
+      {
+        p_client_id: row.client_id,
+        p_token: String(token || ""),
+        p_tea_name: row.tea_name,
+        p_body: row.body
+      },
+      null,
+      "return=representation"
+    ).then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
   /* 저장된 사진 경로(post-photos/...)를 공개 주소로 바꿉니다 */
   function postPhotoUrl(path) {
     if (!path) return "";
@@ -1192,6 +1243,9 @@ window.TeaFaiSupabase = (function () {
     fetchReactionCounts: fetchReactionCounts,
     checkAdminCode: checkAdminCode,
     adminDeletePost: adminDeletePost,
+    adminUpdatePost: adminUpdatePost,
+    registerPostOwner: registerPostOwner,
+    updateOwnPost: updateOwnPost,
     postRow: postRow,
     applicationRow: applicationRow
   };
