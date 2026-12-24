@@ -11775,7 +11775,10 @@
     var sel = $("#postSubject");
     var picked = sel && sel.value && sel.selectedIndex >= 0 ? sel.options[sel.selectedIndex] : null;
     var search = $("#postSubjectSearch");
-    var subject = picked ? picked.textContent : search ? search.value.trim() : "";
+    var noticeTitle = $("#postNoticeTitle");
+    var subject = commState.type === "notice"
+      ? (noticeTitle ? noticeTitle.value.trim() : "")
+      : picked ? picked.textContent : search ? search.value.trim() : "";
     var first = bodyEl ? String(bodyEl.value || "").split("\n")[0].trim() : "";
     prev.textContent = t("comm.preview") + ": [" + postTypeLabel(commState.type) + "] " +
       (subject ? subject + " " : "") + first;
@@ -11809,10 +11812,27 @@
         if (item.id === "request") {
           if (bodyEl2 && !bodyEl2.value.trim()) bodyEl2.value = t("req.prefix");
         }
+        if (item.id === "notice") {
+          var titleEl = $("#postNoticeTitle");
+          if (titleEl) titleEl.focus();
+        }
         updatePostPreview();
       });
       typeWrap.appendChild(btn);
     });
+
+    /* 공지는 차·티백을 고르지 않고 제목과 내용만 씁니다. */
+    var isNotice = commState.type === "notice";
+    var noticeTitleField = $("#postNoticeTitleField");
+    if (noticeTitleField) noticeTitleField.hidden = !isNotice;
+    var subjectField = $("#postSubjectField");
+    if (subjectField) subjectField.hidden = isNotice;
+    var optionalRow = $("#postOptionalRow");
+    if (optionalRow) optionalRow.hidden = isNotice;
+    if (isNotice) {
+      var nickField = $("#postNickField");
+      if (nickField) nickField.hidden = true;
+    }
 
     /* 향미 평가표 — '향미 평가 추가'를 눌렀을 때만 펼칩니다 */
     var flavorField = $("#postFlavorField");
@@ -11827,7 +11847,7 @@
       if (ftl) ftl.textContent = t(commState.flavorOpen ? "comm.hideFlavor" : "comm.addFlavor");
     }
     var photoField = $("#postPhotoField");
-    if (photoField) photoField.hidden = !commState.photoOpen;
+    if (photoField) photoField.hidden = isNotice || !commState.photoOpen;
     var photoToggle = $("#postPhotoToggle");
     if (photoToggle) photoToggle.setAttribute("aria-expanded", String(commState.photoOpen));
     updatePostPreview();
@@ -11961,8 +11981,8 @@
       renderCommunityGate();
       renderPostForm();
       if (commState.formOpen) {
-        var bodyEl = $("#postBody");
-        if (bodyEl) bodyEl.focus();
+        var focusEl = commState.type === "notice" ? $("#postNoticeTitle") : $("#postBody");
+        if (focusEl) focusEl.focus();
       }
     });
     var flavorToggle = $("#postFlavorToggle");
@@ -11977,6 +11997,8 @@
     });
     var bodyInput = $("#postBody");
     if (bodyInput) bodyInput.addEventListener("input", updatePostPreview);
+    var noticeTitleInput = $("#postNoticeTitle");
+    if (noticeTitleInput) noticeTitleInput.addEventListener("input", updatePostPreview);
     var subjectSelect = $("#postSubject");
     if (subjectSelect) subjectSelect.addEventListener("change", updatePostPreview);
     /* 글 사진 첨부 — 고른 사진을 1200px JPEG로 줄여 들고 있다가 올릴 때 함께 보냅니다 */
@@ -12050,7 +12072,8 @@
         }
         var nick = effectiveNickname() || ($("#postNick").value || "").trim();
         var body = ($("#postBody").value || "").trim();
-        if (!nick || !body) {
+        var noticeTitle = ($("#postNoticeTitle").value || "").trim().slice(0, 60);
+        if (!nick || !body || (commState.type === "notice" && !noticeTitle)) {
           toast(t("comm.required"));
           return;
         }
@@ -12063,18 +12086,18 @@
         var subj = $("#postSubject").value || "";
         var teaId = null;
         var bagId = null;
-        var teaName = "";
-        if (subj.indexOf("tea:") === 0) {
+        var teaName = commState.type === "notice" ? noticeTitle : "";
+        if (commState.type !== "notice" && subj.indexOf("tea:") === 0) {
           teaId = subj.slice(4);
           teaName = D.byId(teaId).name;
-        } else if (subj.indexOf("bag:") === 0) {
+        } else if (commState.type !== "notice" && subj.indexOf("bag:") === 0) {
           bagId = subj.slice(4);
           ((FEATURE.bags && FEATURE.bags.bags) || []).forEach(function (b) {
             if (b.id === bagId) teaName = bagBrandName(b) + " · " + l10n(b.name);
           });
         }
         /* 데이터베이스에 없는 차는 검색창에 직접 쓴 이름을 그대로 받아 넘어갑니다. */
-        if (!teaId && !bagId) {
+        if (commState.type !== "notice" && !teaId && !bagId) {
           var customName = ($("#postSubjectSearch").value || "").trim().slice(0, 60);
           if (customName) teaName = customName;
         }
@@ -12108,6 +12131,7 @@
             });
           }
           $("#postBody").value = "";
+          $("#postNoticeTitle").value = "";
           $("#postSubject").value = "";
           $("#postSubjectSearch").value = "";
           commState.flavors = [];
@@ -12126,7 +12150,7 @@
           pendingReqPhoto = null;
           toast(photoFailed ? t("comm.photoFail") : t("comm.posted"));
         };
-        var photoToSend = postPhoto || pendingReqPhoto;
+        var photoToSend = commState.type === "notice" ? null : (postPhoto || pendingReqPhoto);
         if (photoToSend) post.imageData = photoToSend.dataUrl;
         if (photoToSend && window.TeaFaiSupabase && typeof window.TeaFaiSupabase.uploadPostPhoto === "function") {
           window.TeaFaiSupabase.uploadPostPhoto(photoToSend, photoToSend.dataUrl).then(function (up) {
