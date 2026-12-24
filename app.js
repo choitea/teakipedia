@@ -84,35 +84,35 @@
      그 외 언어는 reading_<언어>.js로 따로 받아 TEAFaiReadingI18n에 얹습니다.
      번역이 있는 차만 그 언어로 나오고, 없는 차는 영어 본문으로 보여 줍니다. */
   var READING_PACKS = {
-    ar: ["reading_ar.js", "green-reading.js"],
-    hi: ["reading_hi.js?v=2163", "reading_hi2.js", "green-reading.js"],
-    vi: ["reading_vi.js", "green-reading.js"],
-    fr: ["reading_fr.js", "green-reading.js"],
-    th: ["reading_th.js?v=2163", "reading_th2.js", "green-reading.js"],
-    es: ["reading_es.js", "green-reading.js"],
-    ru: ["reading_ru.js?v=2163", "reading_ru2.js", "green-reading.js"],
-    tur: ["reading_tur.js", "green-reading.js"],
-    it: ["reading_it.js", "green-reading.js"],
-    ms: ["reading_ms.js", "green-reading.js"],
-    ind: ["reading_ind.js", "green-reading.js"],
-    de: ["reading_de.js", "green-reading.js"],
-    pt: ["reading_pt.js", "green-reading.js"],
-    nl: ["reading_nl.js", "green-reading.js"],
-    pl: ["reading_pl.js", "green-reading.js"],
-    sv: ["reading_sv.js", "green-reading.js"],
-    da: ["reading_da.js", "green-reading.js"],
-    fi: ["reading_fi.js", "green-reading.js"],
-    he: ["reading_he.js", "green-reading.js"],
-    tl: ["reading_tl.js", "green-reading.js"],
-    sw: ["reading_sw.js", "green-reading.js"],
-    ja: ["reading_ja.js", "green-reading.js"],
-    my: ["reading_my.js?v=2163", "reading_my2.js", "reading_my3.js", "green-reading.js"],
-    km: ["reading_km.js?v=2163", "reading_km2.js", "green-reading.js"],
-    mn: ["reading_mn.js?v=2163", "reading_mn2.js", "green-reading.js"],
-    "zh-TW": ["reading_zh-tw.js", "green-reading.js"],
-    yue: ["reading_yue.js", "green-reading.js"],
-    si: ["reading_si.js", "reading_si2.js", "green-reading.js"],
-    bn: ["reading_bn.js", "reading_bn2.js", "green-reading.js"]
+    ar: ["reading_ar.js?v=2165", "green-reading.js?v=2165"],
+    hi: ["reading_hi.js?v=2165", "reading_hi2.js?v=2165", "green-reading.js?v=2165"],
+    vi: ["reading_vi.js?v=2165", "green-reading.js?v=2165"],
+    fr: ["reading_fr.js?v=2165", "green-reading.js?v=2165"],
+    th: ["reading_th.js?v=2165", "reading_th2.js?v=2165", "green-reading.js?v=2165"],
+    es: ["reading_es.js?v=2165", "green-reading.js?v=2165"],
+    ru: ["reading_ru.js?v=2165", "reading_ru2.js?v=2165", "green-reading.js?v=2165"],
+    tur: ["reading_tur.js?v=2165", "green-reading.js?v=2165"],
+    it: ["reading_it.js?v=2165", "green-reading.js?v=2165"],
+    ms: ["reading_ms.js?v=2165", "green-reading.js?v=2165"],
+    ind: ["reading_ind.js?v=2165", "green-reading.js?v=2165"],
+    de: ["reading_de.js?v=2165", "green-reading.js?v=2165"],
+    pt: ["reading_pt.js?v=2165", "green-reading.js?v=2165"],
+    nl: ["reading_nl.js?v=2165", "green-reading.js?v=2165"],
+    pl: ["reading_pl.js?v=2165", "green-reading.js?v=2165"],
+    sv: ["reading_sv.js?v=2165", "green-reading.js?v=2165"],
+    da: ["reading_da.js?v=2165", "green-reading.js?v=2165"],
+    fi: ["reading_fi.js?v=2165", "green-reading.js?v=2165"],
+    he: ["reading_he.js?v=2165", "green-reading.js?v=2165"],
+    tl: ["reading_tl.js?v=2165", "green-reading.js?v=2165"],
+    sw: ["reading_sw.js?v=2165", "green-reading.js?v=2165"],
+    ja: ["reading_ja.js?v=2165", "green-reading.js?v=2165"],
+    my: ["reading_my.js?v=2165", "reading_my2.js?v=2165", "reading_my3.js?v=2165", "green-reading.js?v=2165"],
+    km: ["reading_km.js?v=2165", "reading_km2.js?v=2165", "green-reading.js?v=2165"],
+    mn: ["reading_mn.js?v=2165", "reading_mn2.js?v=2165", "green-reading.js?v=2165"],
+    "zh-TW": ["reading_zh-tw.js?v=2165", "green-reading.js?v=2165"],
+    yue: ["reading_yue.js?v=2165", "green-reading.js?v=2165"],
+    si: ["reading_si.js?v=2165", "reading_si2.js?v=2165", "green-reading.js?v=2165"],
+    bn: ["reading_bn.js?v=2165", "reading_bn2.js?v=2165", "green-reading.js?v=2165"]
   };
   var readingPackState = {};
   var readingPackWaiters = {};
@@ -172,7 +172,7 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { files: ["reading.js?v=2163", "reading-i18n.js?v=2163", "reading-i18n-zh.js?v=2163", "green-reading.js"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
+    reading: { files: ["reading.js?v=2165", "reading-i18n.js?v=2165", "reading-i18n-zh.js?v=2165", "green-reading.js?v=2165"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
     deep: { file: "deep.js", global: "TEAFaiDeep" }
   };
   var lazyState = {};
@@ -4327,6 +4327,7 @@
       var input = $("#searchInput");
       if (input) input.value = guideState.q;
       renderFilterChips();
+      ensureReadingForGuide();
       openGuideTab("leaf");
       window.scrollTo(0, back.scrollY || 0);
     } else if (st.teafaiTea) {
@@ -5493,7 +5494,7 @@
       var originPart = item.origin;
       var originTerroir = joinParas([
         paraSub("originLabel", originPart),
-        paraSub("terroir", appendAdd(rd && rd.terroir, rd && rd.terroirAdd))
+        paraSub("terroir", appendAdd(rd && rd.terroir, rd && rd.terroirAdd) || lazyText("loading"))
       ]);
       if (originTerroir) details.push([sec("originTerroirTitle"), originTerroir]);
 
@@ -5503,7 +5504,7 @@
          - 이야깃거리) 두 소제목만 남기고, 기존 문화 내용은 역사와 문화
          문단에 함께 옮겨 붙입니다. 전체 언어도 같은 구조로 보정합니다. */
       var historyStory = joinParas([
-        paraSub("historyCulture", historyText),
+        paraSub("historyCulture", historyText || lazyText("loading")),
         paraSub("anecdote", storyText)
       ]);
       if (historyStory) details.push([sec("historyCultureTitle"), historyStory]);
@@ -5844,6 +5845,10 @@
   }
 
   function renderTeaList() {
+    /* 2026-12-25 CHOI: 백호은침처럼 떼루아·역사와 문화가 비어 보이지 않도록
+       백과 목록을 그릴 때 읽을거리를 미리 받아 둡니다. 카드를 펼친 뒤
+       도착하면 ensureReadingForGuide가 목록을 다시 그려 본문을 채웁니다. */
+    ensureReadingForGuide();
     var list = $("#teaList");
     if (!list) return;
     renderBeginner();
