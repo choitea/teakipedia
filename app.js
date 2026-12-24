@@ -2282,7 +2282,7 @@
   if (viewPref !== "grid2" && viewPref !== "grid3") viewPref = null;
 
   function narrowScreen() {
-    if (window.matchMedia) return window.matchMedia("(max-width: 899px)").matches;
+    if (window.matchMedia) return window.matchMedia("(max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1)").matches;
     return (window.innerWidth || 390) < 900;
   }
 
@@ -2444,7 +2444,7 @@
       });
     });
     if (window.matchMedia) {
-      var mq = window.matchMedia("(max-width: 899px)");
+      var mq = window.matchMedia("(max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1)");
       var onChange = function () {
         if (!viewPref) applyViewMode();
       };

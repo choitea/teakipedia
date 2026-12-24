@@ -5122,7 +5122,7 @@ body.modal-open {
 }
 
 /* 차 백과: 별도 상단 머리말 없이 취향 테스트 카드가 바로 시작 */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   #view-guide {
     padding-top: 4px;
   }
@@ -5283,7 +5283,7 @@ body.modal-open {
   margin-bottom: 0;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   /* 넓은 화면에서는 안내 문장을 같은 줄에 두 줄까지만 보여 줍니다 */
   .store-sticky .lens-lead {
     display: -webkit-box;
@@ -5322,7 +5322,7 @@ body.modal-open {
 }
 
 /* 폰에서는 계열 칩을 조금 줄여 두 줄 안에 들어가게 합니다 */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   /* 헤더는 한 줄(54px)입니다. app.js 가 실측값으로 덮어쓰기 전에도
      헤더 바로 아래에 붙도록 같은 높이로 둡니다 */
   :root {
@@ -5358,7 +5358,7 @@ body.modal-open {
   display: none;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   :root {
     --page-max: 1440px;
     --header-h: 68px;
@@ -5761,7 +5761,7 @@ body.modal-open {
 }
 
 /* 넓은 데스크톱에서는 카드를 3열로 */
-@media (min-width: 1240px) {
+@media (min-width: 1240px) and (hover: hover), (min-width: 1240px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #teaList {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -5772,7 +5772,7 @@ body.modal-open {
 }
 
 /* 아주 넓은 화면에서도 컨테이너는 1180px 로 유지 */
-@media (min-width: 1600px) {
+@media (min-width: 1600px) and (hover: hover), (min-width: 1600px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .leaf-field .l1 {
     left: calc(50% - 780px);
   }
@@ -5801,7 +5801,7 @@ body.modal-open {
   text-overflow: ellipsis;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   /* 모바일: 브랜드를 첫 줄에 온전히, 언어바는 둘째 줄로 내립니다 */
   .app-header {
     height: auto;
@@ -5832,7 +5832,7 @@ body.modal-open {
 }
 
 /* 모바일 헤더가 두 줄이 되므로 본문 상단 여백도 그에 맞춥니다 */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .viewport {
     padding-top: var(--header-live, calc(54px + var(--safe-top)));
   }
@@ -5895,7 +5895,7 @@ body.modal-open {
   gap: 8px;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .plan-grid.three {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -5911,7 +5911,7 @@ body.modal-open {
 }
 
 /* ---------- 언어 버튼 6개: 폰 폭에 맞춰 한 줄에 고정 (횡스크롤 없음) ---------- */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .app-header .lang-switch {
     justify-content: space-between;
     flex-wrap: nowrap;
@@ -6035,7 +6035,7 @@ h3 {
 }
 
 /* ---------- 폰: 2열 그리드 ---------- */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .mode-grid3 #teaList {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -6226,7 +6226,7 @@ h3 {
 }
 
 /* ---------- PC: 1열 리스트로 볼 때 ---------- */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .mode-list #teaList {
     display: block;
     max-width: 860px;
@@ -6366,7 +6366,7 @@ h3 {
   margin-top: 10px;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
 /* 3열 그리드 — 잎차 카드와 같은 결(사진 위, 이름 가운데) */
 #bagPanel.mode-grid3 #bagList {
   display: grid;
@@ -6605,7 +6605,7 @@ h3 {
   display: inline-block;
 }
 
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .app-header .lang-switch {
     flex-wrap: wrap;
   }
@@ -6626,7 +6626,7 @@ h3 {
 }
 
 /* ---------- 언어 탭 최종 보정: 폰은 3열 격자로 폭 고정, 태블릿은 헤더 두 줄 ---------- */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .app-header .lang-switch {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -6639,13 +6639,13 @@ h3 {
   }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .viewport {
     padding-top: calc(var(--header-live, var(--header-h)) + 26px);
   }
 }
 
-@media (min-width: 900px) and (max-width: 1439px) {
+@media (min-width: 900px) and (max-width: 1439px) and (hover: hover), (min-width: 900px) and (max-width: 1439px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .app-header {
     flex-wrap: wrap;
     height: auto;
@@ -6880,14 +6880,14 @@ h3 {
   }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #langPickerList .lang-row {
     padding: 16px 20px;
     font-size: 16.5px;
   }
 }
 
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   /* 헤더 한 줄: 브랜드 왼쪽, 언어 버튼 오른쪽 */
   .app-header {
     flex-wrap: nowrap;
@@ -6911,7 +6911,7 @@ h3 {
 }
 
 /* PC·태블릿: 선택 목록은 가운데 열로 모아 보여줍니다 */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .lang-picker-head,
   .lang-picker-list {
     width: 100%;
@@ -7801,7 +7801,7 @@ h3 {
 .biz-open-row .btn { flex: 1 1 150px; }
 
 /* ---------- 보기 방식: PC에서도 2열/3열 선택을 그대로 반영 ---------- */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .mode-grid2 #teaList {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -8129,7 +8129,7 @@ h3 {
 }
 
 /* 넓은 화면 그리드에서도 같은 줄 카드 높이를 맞춥니다 */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #teaList {
     align-items: stretch;
   }
@@ -8139,7 +8139,7 @@ h3 {
    위 카드 높이 고정의 .tea-head 72px가 모바일 그리드(사진 위·이름 아래)에도
    적용돼 사진이 이름 영역을 덮고 카드 밖으로 잘렸습니다.
    그리드에서는 머리 높이를 내용대로 풀고, 이름은 한 줄 말줄임으로 보여 줍니다. */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-head {
     height: auto;
   }
@@ -8341,7 +8341,7 @@ h3 {
   padding-top: 0;
   border-top: 0;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #partnerPinned.shop-row,
   #partnerShops.shop-row {
     display: grid;
@@ -8426,7 +8426,7 @@ h3 {
    맞춰 늘어나 아래가 텅 비어 보였습니다. JS가 카드를 가장 짧은 열에
    쌓아 빈 공간을 다음 카드가 채우게 하고, 옆 카드는 제 높이로
    그대로 보이게 합니다. 모바일 그리드는 기존 방식 그대로입니다. */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #teaList.masonry {
     display: block;
     position: relative;
@@ -8487,7 +8487,7 @@ h3 {
   align-self: stretch;
   box-sizing: border-box;
 }
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .mode-grid #teaList .req-card {
     padding: 12px 8px;
     border-radius: 16px;
@@ -8519,7 +8519,7 @@ h3 {
   }
 }
 /* 넓은 화면 그리드·메이슨리에서는 차 카드 고정 높이와 맞춤 */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .mode-grid #teaList .req-card { min-height: 259px; }
   /* 메이슨리에서는 절대 배치라 height:100%가 목록 전체 높이가 됩니다 */
   #teaList.masonry .req-card { height: auto; }
@@ -8610,7 +8610,7 @@ h3 {
 }
 /* 웹 넓은 화면에서는 닫힌 카드도 저장 아이콘을 공유 왼쪽 옆에 나란히
    둡니다 (2026-12-14 CHOI). 모바일/앱 좁은 화면 배치는 그대로입니다. */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .tea-card:not(.open) .tea-save {
     left: auto;
     right: 54px;
@@ -8642,7 +8642,7 @@ h3 {
    이 규칙이 넓은 화면에도 적용되면 사진 왼쪽 열 너비 기준으로
    calc(100% - 20px)가 계산돼 너비만 눌리고 높이는 54px로 남아
    세로 타원으로 찌그러져 보입니다 (2026-12-14 CHOI, 굴향사면). */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-thumb {
     width: calc(100% - 20px);
     margin: 10px auto 0;
@@ -8786,7 +8786,7 @@ h3 {
   aspect-ratio: 1 / 1;
   flex-shrink: 0;
 }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-thumb {
     width: 54px;
     height: 54px;
@@ -9028,7 +9028,7 @@ img[data-save-photo] {
    크게 오고 이름은 사진 아래에 오는 형태(모바일 그리드와 같은 형태)로
    보여 줍니다. 넓은 화면에서 작은 사진 옆에 이름·설명이 붙는 카드로
    바뀌지 않게 합니다. 펼친 카드와 계열 카드는 기존 형태를 유지합니다. */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-main {
     padding: 0 0 14px;
   }
@@ -9135,7 +9135,7 @@ img[data-save-photo] {
    (2026-12-20 CHOI). 전체 폭 규칙이 899px 이하에만 있어, 웹 2·3열
    그리드에서는 펼친 카드가 한 칸 폭으로 좁게 남아 아래로 길게
    뻗어나갔습니다. 계열 카드와 티백 펼친 카드도 같은 기준으로 맞춥니다. */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #teaList .tea-card.is-group,
   #teaList .tea-card.open {
     grid-column: 1 / -1;
@@ -9152,7 +9152,7 @@ img[data-save-photo] {
    max-width 860px에 걸려 왼쪽에 좁게 몰리고 오른쪽이 비었습니다.
    멤버십 패널 안 카드만 폭 제한을 풀어 등급 카드·구매 확인 버튼과
    같은 전체 폭으로 맞춥니다. 다른 화면의 잠금 카드는 그대로 둡니다. */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #memberPanel .lock-card {
     max-width: none;
     width: 100%;
@@ -9172,7 +9172,7 @@ img[data-save-photo] {
    카드를 닫으면 :has가 풀려 메이슨리가 그대로 재개됩니다(JS 수정 불필요).
    계열(is-group) 카드만으로는 풀지 않습니다 — 목록에 늘 있어 메이슨리가
    상시 꺼지기 때문입니다. */
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #teaList.masonry:has(> .tea-card.open) {
     display: grid;
     height: auto !important;
@@ -9724,7 +9724,7 @@ body.modal-open .toast {
   padding-right: 0;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .tea-card:not(.open) .tea-save {
     right: 60px;
   }
@@ -9971,7 +9971,7 @@ body.modal-open .toast {
   padding-left: 0;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   [dir="rtl"] .tea-card:not(.open) .tea-save {
     right: auto;
     left: 60px;
@@ -10211,7 +10211,7 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
 .mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-country {
   min-height: 1.4em;
 }
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .mode-grid2 #teaList,
   .mode-grid3 #teaList {
     align-items: stretch;
@@ -10245,7 +10245,7 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
    오른쪽 메뉴(멤버십)가 잘리므로, 바에만 역배율을 적용해 화면 폭
    안에 7개 메뉴가 모두 들어가게 합니다. PC·태블릿(900px 이상)은
    상단 내비게이션이라 제외합니다. */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   .tabbar {
     position: fixed;
     top: auto;
@@ -10292,7 +10292,7 @@ img {
   -webkit-user-drag: none;
   user-select: none;
 }
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   input, select, textarea {
     font-size: max(16px, 1em);
   }
@@ -10327,7 +10327,7 @@ img {
    입력은 원래 크기로 되돌리고, 가로 넘침으로 오른쪽 버튼이 잘려
    확대돼 보이는 것도 막습니다. 글자 크기 A 설정(large/xlarge)은
    그대로 존중합니다. */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   input, select, textarea {
     font-size: 14px;
   }
@@ -10351,7 +10351,7 @@ html, body {
    화면 폭과 정확히 같아지게 합니다. 그러면 본문 안쪽 좌우
    패딩(8px)이 양쪽에 똑같이 남습니다. 위·아래 메뉴바(확대
    제외)와 확정 문구·본문 내용은 건드리지 않습니다. */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   html[data-font="large"] .viewport {
     width: calc(100vw / 1.15);
     max-width: calc(100vw / 1.15);
@@ -10699,7 +10699,7 @@ html[lang="ko"] body {
 }
 .comm-edit-btns { display: flex; gap: 8px; justify-content: flex-end; }
 .comm-edit-btns .btn { min-height: 48px; padding: 10px 20px; }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   #postList .post.news.open { grid-column: 1 / -1; }
 }
 
@@ -10727,7 +10727,7 @@ html[data-font="xxxlarge"] { --font-scale: 1.6; }
 .app-header .lang-btn { font-size: calc(11.5px * var(--font-scale, 1)); }
 .topnav .tab { font-size: calc(13.5px * var(--font-scale, 1)); }
 .tabbar .tab { font-size: calc(11px * var(--font-scale, 1)); }
-@media (min-width: 900px) {
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
   .app-header .brand-name { font-size: calc(18px * var(--font-scale, 1)); }
   .app-header .brand-name em { font-size: calc(9.5px * var(--font-scale, 1)); }
 }
@@ -10740,7 +10740,7 @@ html[data-font="xxxlarge"] { --font-scale: 1.6; }
   .tabbar .tab { font-size: calc(10.5px * var(--font-scale, 1)); }
 }
 /* 큰 단계에서는 헤더를 두 줄로 접어 브랜드·버튼이 겹치지 않게 합니다 */
-@media (max-width: 899px) {
+@media (max-width: 899px), (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100), (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
   html[data-font="xlarge"] .app-header,
   html[data-font="xxlarge"] .app-header,
   html[data-font="xxxlarge"] .app-header {
@@ -10756,4 +10756,31 @@ html[data-font="xxxlarge"] { --font-scale: 1.6; }
   html[data-font="xxxlarge"] .app-header .brand {
     flex: 1 1 100%;
   }
+}
+
+/* ---------- 폰은 하단 메뉴 고정 · 웹은 상단 메뉴 (2026-12-24 CHOI) ----------
+   길쭉한 폰에서 데스크톱 모드로 열면 CSS 폭이 900px을 넘어
+   상단 메뉴 레이아웃이 됐습니다. 터치 전용(hover 없음·coarse)이면서
+   세로로 길거나(비율 0.59 이하) 가로로 짧은(높이 500px 이하) 화면은
+   폰으로 보고, 폭과 상관없이 하단 메뉴바를 화면 맨 아래에 고정하고
+   상단 메뉴는 숨깁니다. 마우스가 있는 웹(hover 가능)과 태블릿
+   (비율·높이가 큼)은 종전대로 상단 메뉴를 씁니다. */
+@media (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  .topnav { display: none !important; }
+  .tabbar {
+    display: grid !important;
+    position: fixed;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    transform: translateZ(0);
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  .viewport { padding-bottom: calc(98px + var(--safe-bottom)); }
 }
