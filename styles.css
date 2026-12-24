@@ -11221,3 +11221,71 @@ html { overscroll-behavior: none; }
   html[data-font] .app-header .lang-open-flag { width: 72px; height: 48px; }
   .viewport { padding-top: var(--header-live, calc(144px + var(--safe-top))); }
 }
+
+/* ---------- 노트8 상단 줄 30% 축소·영문 부제 표시 (2026-12-24 CHOI) ----------
+   노트8(화면 비율 약 0.49)에서 티키피디아·국기 버튼이 있는 상단 줄의
+   높이·아이콘·폰트를 종전의 70%로 줄이고, 영문 부제 TEAKIPEDIA도
+   보이게 합니다. 길쭉한 폰(비율 0.47 이하)은 판정에서 빠져 종전
+   2배 크기를 유지하고, 글자 단계(A 버튼)와 무관하게 고정됩니다.
+   일반 폭(412×846)과 넓게 잡히는 화면(980×2000) 모두 같은 비율로
+   줄입니다. 하단 메뉴·접기·새로고침 버튼은 건드리지 않습니다. */
+@media (min-width: 394px) and (max-width: 430px) and (hover: none) and (pointer: coarse) and (min-aspect-ratio: 48/100) {
+  html[data-font] .app-header {
+    height: calc(42px + var(--safe-top));
+    min-height: calc(42px + var(--safe-top));
+    padding-left: 7px;
+    padding-right: 7px;
+    gap: 3.5px;
+  }
+  html[data-font] .app-header .brand { gap: 4.2px; }
+  html[data-font] .app-header .brand-mark { width: 22.4px; height: 22.4px; border-radius: 7px; }
+  html[data-font] .app-header .brand-name { font-size: 14.7px; white-space: nowrap; }
+  html[data-font] .app-header .brand-name em {
+    display: inline;
+    font-size: 8.5px;
+    letter-spacing: 0.12em;
+    margin-left: 4px;
+  }
+  html[data-font] .app-header .brand-version { font-size: 7.7px; padding: 2.8px 4.9px; }
+  html[data-font] .app-header .theme-open,
+  html[data-font] .app-header .font-open { width: 29.4px; height: 29.4px; flex: none; }
+  html[data-font] .app-header .theme-open svg { width: 14.7px; height: 14.7px; }
+  html[data-font] .app-header .font-open-glyph { font-size: 14px; }
+  html[data-font] .app-header .lang-open { width: 33.6px; height: 29.4px; flex: none; }
+  html[data-font] .app-header .lang-open-flag { width: 21px; height: 14px; }
+  html[data-font] .app-header .font-open,
+  html[data-font] .app-header .lang-open { margin-left: 4.2px; }
+  html[dir="rtl"][data-font] .app-header .font-open,
+  html[dir="rtl"][data-font] .app-header .lang-open { margin-left: 0; margin-right: 4.2px; }
+  .viewport { padding-top: var(--header-live, calc(42px + var(--safe-top))); }
+}
+@media (min-width: 431px) and (hover: none) and (pointer: coarse) and (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  html[data-font] .app-header {
+    height: calc(50.4px + var(--safe-top));
+    min-height: calc(50.4px + var(--safe-top));
+    padding-left: 8.4px;
+    padding-right: 8.4px;
+    gap: 4.2px;
+  }
+  html[data-font] .app-header .brand { gap: 5.6px; }
+  html[data-font] .app-header .brand-mark { width: 28px; height: 28px; border-radius: 8.4px; }
+  html[data-font] .app-header .brand-name { font-size: 18.9px; white-space: nowrap; }
+  html[data-font] .app-header .brand-name em {
+    display: inline;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    margin-left: 5px;
+  }
+  html[data-font] .app-header .brand-version { font-size: 9.1px; padding: 4.2px 6.3px; }
+  html[data-font] .app-header .theme-open,
+  html[data-font] .app-header .font-open { width: 37.8px; height: 37.8px; flex: none; }
+  html[data-font] .app-header .theme-open svg { width: 18.2px; height: 18.2px; }
+  html[data-font] .app-header .font-open-glyph { font-size: 16.8px; }
+  html[data-font] .app-header .lang-open { width: 42px; height: 37.8px; flex: none; }
+  html[data-font] .app-header .lang-open-flag { width: 25.2px; height: 16.8px; }
+  html[data-font] .app-header .font-open,
+  html[data-font] .app-header .lang-open { margin-left: 4.2px; }
+  html[dir="rtl"][data-font] .app-header .font-open,
+  html[dir="rtl"][data-font] .app-header .lang-open { margin-left: 0; margin-right: 4.2px; }
+  .viewport { padding-top: var(--header-live, calc(50.4px + var(--safe-top))); }
+}
