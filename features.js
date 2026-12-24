@@ -2519,11 +2519,6 @@
       '<div class="plan-grid three">' +
       PLAN_ORDER.map(planBoxHtml).join("") +
       "</div>" +
-      '<div class="lock-card" style="margin-top:12px"><h3>' +
-      esc(regionT(0)) +
-      "</h3>" +
-      earlyPriceHtml() +
-      "</div>" +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-ghost btn-block" type="button" id="memberRestore">' +
           esc(t("member.restore")) +
