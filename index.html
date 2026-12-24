@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1235" />
+    <link rel="stylesheet" href="styles.css?v=1236" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -362,7 +362,7 @@
         <svg class="theme-ic-sun" width="17" height="17" aria-hidden="true"><use href="#ic-sun" /></svg>
         <svg class="theme-ic-moon" width="17" height="17" aria-hidden="true"><use href="#ic-moon" /></svg>
       </button>
-      <!-- 글자 크기 버튼 — 누르면 보통·크게·아주 크게 선택 화면이 열립니다 -->
+      <!-- 글자 크기 버튼 — 누르면 5단계 선택 화면이 열립니다 -->
       <button class="font-open" id="fontOpen" type="button" aria-haspopup="true" data-i18n-aria="font.title">
         <span class="font-open-glyph" aria-hidden="true">A</span>
       </button>
@@ -1153,12 +1153,12 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1252"),
+            load("i18n.js?v=1253"),
             load("data.js?v=1975")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("app.js?v=1307");
+              return load("app.js?v=1308");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
