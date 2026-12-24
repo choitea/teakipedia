@@ -1081,7 +1081,7 @@
        바로 보냅니다 (2026-12-21 CHOI: 버튼을 누르면 차 시음 리뷰
        화면이 나오던 문제 수정). 글 종류를 '질문·요청'으로 고정해
        시음 리뷰 폼(향미 평가표)이 보이지 않게 합니다. */
-    commState.type = "question";
+    commState.type = "request";
     commState.teaId = null;
     commState.filter = "all";
     commState.formOpen = true;
@@ -1101,7 +1101,8 @@
     var subjSearchEl = $("#postSubjectSearch");
     if (subjSearchEl) subjSearchEl.value = title.slice(0, 60);
     var bodyEl = $("#postBody");
-    if (bodyEl) bodyEl.value = (title + "\n" + body).slice(0, 300);
+    if (bodyEl) bodyEl.value = (title + (body ? "\n" + body : "")).slice(0, 300);
+    updatePostPreview();
     var prev = $("#postPhotoPreview");
     if (pendingReqPhoto && prev) {
       prev.hidden = false;
@@ -11366,6 +11367,7 @@
   function postTypeLabel(type) {
     if (type === "bag") return t("comm.typeBag");
     if (type === "question") return t("comm.typeQ");
+    if (type === "request") return t("req.prefix").replace(/^\[|\]$/g, "");
     if (type === "notice") return t("comm.typeNotice");
     return t("comm.typeReview");
   }
@@ -11771,7 +11773,8 @@
     applyNicknameLock();
     var items = [
       { id: "review", name: t("comm.typeReview") },
-      { id: "question", name: t("comm.typeQ") }
+      { id: "question", name: t("comm.typeQ") },
+      { id: "request", name: t("req.prefix").replace(/^\[|\]$/g, "") }
     ];
     /* 공지 칩은 관리자(소유자) 기기에서만 보입니다 */
     if (isOwnerDevice()) items.push({ id: "notice", name: t("comm.typeNotice") });
@@ -11787,6 +11790,13 @@
       btn.addEventListener("click", function () {
         commState.type = item.id;
         renderPostForm();
+        var subjSearchEl = $("#postSubjectSearch");
+        var bodyEl2 = $("#postBody");
+        if (item.id === "request") {
+          if (subjSearchEl && !subjSearchEl.value.trim()) subjSearchEl.value = t("req.prefix");
+          if (bodyEl2 && !bodyEl2.value.trim()) bodyEl2.value = t("req.prefix");
+        }
+        updatePostPreview();
       });
       typeWrap.appendChild(btn);
     });
@@ -11794,7 +11804,7 @@
     /* 향미 평가표 — '향미 평가 추가'를 눌렀을 때만 펼칩니다 */
     var flavorField = $("#postFlavorField");
     if (flavorField) { var fl = flavorField.querySelector("label"); if (fl) fl.textContent = radarText(14); }
-    var flavorUsable = commState.type !== "question" && commState.type !== "notice";
+    var flavorUsable = commState.type !== "question" && commState.type !== "notice" && commState.type !== "request";
     if (flavorField) flavorField.hidden = !flavorUsable || !commState.flavorOpen;
     var flavorToggle = $("#postFlavorToggle");
     if (flavorToggle) {
@@ -12036,7 +12046,7 @@
           applyNicknameLock();
         }
         if (commState.type === "notice" && !isOwnerDevice()) return;
-        var isQ = commState.type === "question" || commState.type === "notice";
+        var isQ = commState.type === "question" || commState.type === "notice" || commState.type === "request";
         var subj = $("#postSubject").value || "";
         var teaId = null;
         var bagId = null;
@@ -12061,7 +12071,7 @@
         }
         var post = {
           id: "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
-          type: commState.type,
+          type: commState.type === "request" ? "question" : commState.type,
           teaId: teaId,
           bagId: bagId,
           teaName: teaName,
