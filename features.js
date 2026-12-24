@@ -1639,6 +1639,7 @@
           var list = purchases || [];
           var best = null;
           var bestSku = null;
+          var bestToken = "";
           for (var i = 0; i < list.length; i++) {
             var sku = list[i].itemId || list[i].sku || "";
             for (var k = 0; k < PLAN_ORDER.length; k++) {
@@ -1646,13 +1647,14 @@
                 if (!best || RANK[PLAN_ORDER[k]] > RANK[best]) {
                   best = PLAN_ORDER[k];
                   bestSku = sku;
+                  bestToken = list[i].purchaseToken || "";
                 }
               }
             }
           }
           if (best) {
             savePlan(best, bestSku, "play");
-            return { ok: true, plan: best };
+            return { ok: true, plan: best, sku: bestSku, purchaseToken: bestToken };
           }
           return { ok: false, reason: "none" };
         })
@@ -1665,7 +1667,8 @@
   function startSubscribe(plan) {
     toast(t("member.checking"));
     checkPurchases().then(function (res) {
-      if (res.ok) {
+      var targetSku = skuFor(plan);
+      if (res.ok && res.sku === targetSku) {
         toast(t("member.unlocked"));
         renderMemberPanel();
         if (bridge()) A.renderPartnerShops();
@@ -1688,13 +1691,23 @@
         }
         /* Digital Goods API + PaymentRequest로 Play 구독 결제 창을 엽니다.
            웹에서는 이 창이 열리지 않아 webNote 안내로 떨어집니다. */
-        var sku = skuFor(plan);
+        var sku = targetSku;
+        var payData = { sku: sku };
+        if (res.ok && res.sku && res.sku !== sku) {
+          /* 등급·기간 변경은 기존 구독을 교체하는 업그레이드/다운그레이드 흐름입니다. */
+          payData.oldSku = res.sku;
+          if (res.purchaseToken) payData.purchaseToken = res.purchaseToken;
+          var isUpgrade = RANK[plan] > RANK[res.plan] ||
+            (RANK[plan] === RANK[res.plan] && sku === SKU_ANNUAL[plan]);
+          payData.prorationMode = isUpgrade ? "immediateAndChargeProratedPrice" : "deferred";
+          payData.replacementMode = isUpgrade ? "chargeProratedPrice" : "deferred";
+        }
         try {
           var req = new PaymentRequest(
             [
               {
                 supportedMethods: "https://play.google.com/billing",
-                data: { sku: sku }
+                data: payData
               }
             ],
             { total: { label: "Teakipedia", amount: { currency: "KRW", value: "0" } } }
