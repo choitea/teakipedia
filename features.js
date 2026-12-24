@@ -1593,12 +1593,8 @@
         return version;
       }
     } catch (e) {}
-    if (!isAppLaunch()) return "";
-    try {
-      return validAppVersion(window.localStorage.getItem(APP_VERSION_KEY));
-    } catch (e) {
-      return "";
-    }
+    /* 저장된 옛 버전은 앱을 지우고 옛 버전을 다시 깔아도 남아 오표시되므로 쓰지 않습니다. */
+    return "";
   })();
   function paintVersionBadge() {
     var el = document.getElementById("brandVersion");
