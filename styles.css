@@ -10815,3 +10815,76 @@ html { overscroll-behavior: none; }
     backface-visibility: hidden;
   }
 }
+
+/* ---------- 상단 헤더 한 줄 (2026-12-24 CHOI) ----------
+   제목 줄과 테마·A·언어 버튼 줄이 각각 한 줄씩 차지하지 않게,
+   브랜드·버전 배지·버튼을 항상 한 줄에 둡니다. 글자 큰 단계에서도
+   두 줄로 접지 않고, 영문 부제만 숨기고 글자 상한을 둬 좁은 폰에서도
+   깨지지 않게 합니다. */
+@media (max-width: 899px),
+       (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  .app-header {
+    flex-wrap: nowrap;
+    height: calc(54px + var(--safe-top));
+    min-height: calc(54px + var(--safe-top));
+    padding-top: var(--safe-top);
+    padding-bottom: 0;
+    gap: 6px;
+  }
+  .app-header .brand {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 6px;
+  }
+  .app-header .brand-name {
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .app-header .brand-version { flex: none; }
+  .app-header .theme-open,
+  .app-header .font-open,
+  .app-header .lang-open { flex: none; }
+  .app-header .theme-open { margin-left: auto; }
+  .app-header .font-open { margin-left: 6px; }
+  .app-header .lang-open { margin-left: 6px; }
+  [dir="rtl"] .app-header .theme-open { margin-left: 0; margin-right: auto; }
+  [dir="rtl"] .app-header .font-open,
+  [dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 6px; }
+  /* 큰 단계: 두 줄로 접는 대신 영문 부제를 숨기고 상한을 둡니다 */
+  html[data-font="xlarge"] .app-header .brand-name em,
+  html[data-font="xxlarge"] .app-header .brand-name em,
+  html[data-font="xxxlarge"] .app-header .brand-name em { display: none; }
+  html[data-font="xlarge"] .app-header .brand-name,
+  html[data-font="xxlarge"] .app-header .brand-name,
+  html[data-font="xxxlarge"] .app-header .brand-name { font-size: 19px; }
+  html[data-font="xlarge"] .app-header .brand-version,
+  html[data-font="xxlarge"] .app-header .brand-version,
+  html[data-font="xxxlarge"] .app-header .brand-version {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+  html[data-font="xxlarge"] .app-header .brand-mark,
+  html[data-font="xxxlarge"] .app-header .brand-mark { width: 22px; height: 22px; }
+  html[data-font="xxlarge"] .app-header .theme-open,
+  html[data-font="xxxlarge"] .app-header .theme-open,
+  html[data-font="xxlarge"] .app-header .font-open,
+  html[data-font="xxxlarge"] .app-header .font-open { width: 34px; height: 34px; }
+  html[data-font="xxlarge"] .app-header .lang-open,
+  html[data-font="xxxlarge"] .app-header .lang-open { width: 38px; height: 34px; }
+  html[data-font="xlarge"] .app-header .font-open-glyph,
+  html[data-font="xxlarge"] .app-header .font-open-glyph,
+  html[data-font="xxxlarge"] .app-header .font-open-glyph { font-size: 18px; }
+}
+@media (max-width: 380px) {
+  .app-header { padding-left: 10px; padding-right: 10px; gap: 5px; }
+  .app-header .brand-mark { width: 24px; height: 24px; }
+  .app-header .brand-name em { display: none; }
+  .app-header .theme-open,
+  .app-header .font-open { width: 37px; height: 37px; }
+  .app-header .lang-open { width: 42px; height: 37px; }
+  .app-header .font-open,
+  .app-header .lang-open { margin-left: 5px; }
+}
