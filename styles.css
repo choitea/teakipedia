@@ -10481,14 +10481,16 @@ html[lang="ko"] body {
   overflow-wrap: anywhere;
 }
 
-/* 차 상세(펼친 카드)의 물 온도·잎·물·포다·카페인: 4열 대신 한 줄씩
-   (2026-12-24 CHOI — 글자가 길면 4열에서 잘 안 보임). 목록 카드는 그대로 둡니다. */
-.tea-card.open .tea-facts {
+/* 차 카드의 물 온도·잎·물·포다·카페인: 열로 나누지 않고 한 줄에 하나씩
+   (2026-12-24 CHOI — 목록 카드도 상세와 같은 방식으로, 글자가 길면 잘 안 보임).
+   닫힌 목록 카드에서는 카페인 수치(mg)를 숨기고 없음·낮음·보통·높음만 남기며,
+   실제 수치는 카드를 펼쳤을 때만 보입니다. */
+.tea-facts {
   flex-direction: column;
   gap: 0;
   margin-top: 13px;
 }
-.tea-card.open .tea-fact {
+.tea-fact {
   display: grid;
   grid-template-columns: minmax(64px, 34%) 1fr;
   column-gap: 14px;
@@ -10496,16 +10498,51 @@ html[lang="ko"] body {
   padding: 6px 0;
   border-top: 1px solid var(--line);
 }
-.tea-card.open .tea-fact:last-child {
+.tea-fact:last-child {
   border-bottom: 1px solid var(--line);
 }
-.tea-card.open .tea-fact span {
+.tea-fact > span {
   font-size: 11.5px;
   letter-spacing: 0.04em;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
 }
-.tea-card.open .tea-fact b {
+.tea-fact b {
   font-size: 14px;
   line-height: 1.45;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}
+.tea-fact .caf-amount {
+  display: inline;
+}
+.tea-card:not(.open) .caf-amount {
+  display: none;
+}
+/* 그리드 목록 카드: 한 줄씩이라 잎·물 항목도 다시 보여 주고,
+   좁은 칸에 맞게 글자만 조금 줄입니다. */
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-facts {
+  gap: 0;
+  margin-top: 10px;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-fact:nth-child(2) {
+  display: grid;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-fact {
+  grid-template-columns: minmax(52px, 38%) 1fr;
+  column-gap: 8px;
+  padding: 5px 0;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-fact > span {
+  font-size: 10.5px;
+}
+.mode-grid #teaList .tea-card:not(.is-group):not(.open) .tea-fact b {
+  font-size: 12.5px;
+  line-height: 1.4;
 }
 
 /* ---------- 커뮤니티 뉴스형 목록 (2026-12-24) ---------- */

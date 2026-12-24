@@ -5620,7 +5620,13 @@
     ];
     if (!isGroup && item.caffeine) {
       var cf2 = item.caffeine;
-      facts.push([t("caf.label"), cf2[0] === "none" ? t("caf.none") : t("caf." + cf2[0]) + " " + cf2[1] + "~" + cf2[2] + "mg"]);
+      /* 목록(닫힌 카드)에서는 없음·낮음·보통·높음만 보이고,
+         수치(mg)는 카드를 펼쳤을 때만 CSS로 드러냅니다. */
+      facts.push([
+        t("caf.label"),
+        t("caf." + cf2[0]),
+        cf2[0] === "none" ? "" : " " + cf2[1] + "~" + cf2[2] + "mg"
+      ]);
     }
 
     /* 계열 카드는 사진이 없으니 한자 배지를, 품종 카드는 실제 찻잎 사진을 씁니다 */
@@ -5690,7 +5696,8 @@
       '<div class="tea-facts">' +
       facts
         .map(function (f) {
-          return '<div class="tea-fact"><span>' + esc(f[0]) + "</span><b>" + esc(f[1]) + "</b></div>";
+          return '<div class="tea-fact"><span>' + esc(f[0]) + "</span><b>" + esc(f[1]) +
+            (f[2] ? '<span class="caf-amount">' + esc(f[2]) + "</span>" : "") + "</b></div>";
         })
         .join("") +
       "</div>" +
