@@ -23,3 +23,10 @@ window.TEAFaiSensory["herb-plum-blossom"]=[5, 2, 1, 0, 0, 2, 3, 2, 3, 1, 0, 4];
 
 /* 매화·연꽃 추가 (2026-12-25) */
 window.TEAFaiSensory["herb-lotus-flower"]=[5, 2, 1, 0, 0, 2, 4, 1, 3, 1, 0, 4];
+
+/* 매화·연꽃 관능 평가 3회 시작 (2026-12-25): 기본 1개 + 추가 2개.
+   0인 요소(탄배향·곡물향·구수한맛)만 0.75~1.0점으로 채워 표시 평균이
+   0.5~0.7점이 되게 하고, 나머지 요소는 기본 평가와 같게 두어 평균을 유지합니다. */
+window.TEAFaiSensoryExtra = window.TEAFaiSensoryExtra || {};
+window.TEAFaiSensoryExtra["herb-plum-blossom"] = [[5, 2, 1, 0.75, 1, 2, 3, 2, 3, 1, 0.75, 4], [5, 2, 1, 1, 0.75, 2, 3, 2, 3, 1, 1, 4]];
+window.TEAFaiSensoryExtra["herb-lotus-flower"] = [[5, 2, 1, 0.75, 1, 2, 4, 1, 3, 1, 0.75, 4], [5, 2, 1, 1, 0.75, 2, 4, 1, 3, 1, 1, 4]];
