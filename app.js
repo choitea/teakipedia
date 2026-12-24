@@ -1074,7 +1074,9 @@
       return;
     }
     var title = t("req.prefix") + (name ? " " + name : "");
-    var lines = [t("req.ask", { name: name || title })];
+    var askLine = t("req.ask", { name: name });
+    if (!name) askLine = askLine.replace(/\s*[:：]\s*$/, "").trim();
+    var lines = [askLine];
     if (texts) lines.push(t("req.ocr", { texts: texts }));
     var body = lines.join("\n").slice(0, 300);
     /* 닉네임이 있어도 자동 게시하지 않고, 커뮤니티 요청 글 작성 폼으로
