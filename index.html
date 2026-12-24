@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1251" />
+    <link rel="stylesheet" href="styles.css?v=1252" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -546,9 +546,15 @@
         <!-- 대분류 버튼 밑 찻잎 사진 목록: 비교 목록처럼 사진+이름 2열 (2026-12-22 CHOI) -->
         <div class="timer-tea-list" id="teaChips" role="group" aria-label="차 종류 선택" data-i18n-aria="a11y.tea"></div>
 
-        <!-- 2026-12-24 CHOI: 왼쪽 1포·2포·3포 세로, 오른쪽 −10·−5·+5·+10 세로 -->
+        <!-- 2026-12-24 CHOI: 왼쪽 −10·−5·+5·+10 세로, 오른쪽 1포·2포·3포 세로 -->
         <div class="timer-stage">
-          <div class="steep-row" id="steepRow" role="group" aria-label="포 수 선택" data-i18n-aria="a11y.steep"></div>
+          <div class="adjust-row">
+            <button class="adjust-btn" id="minus10" type="button" aria-label="10초 줄이기" data-i18n-aria="a11y.minus">−10</button>
+            <button class="adjust-btn" id="minus5" type="button" aria-label="5초 줄이기" data-i18n-aria="timer.minus5">−5</button>
+            <span class="adjust-label" id="adjustLabel">±5/10</span>
+            <button class="adjust-btn" id="plus5" type="button" aria-label="5초 늘리기" data-i18n-aria="timer.plus5">+5</button>
+            <button class="adjust-btn" id="plus10" type="button" aria-label="10초 늘리기" data-i18n-aria="a11y.plus">+10</button>
+          </div>
           <div class="ring" id="ring">
             <svg viewBox="0 0 260 260" aria-hidden="true">
               <circle class="ring-track" cx="130" cy="130" r="116" />
@@ -561,13 +567,7 @@
               <button class="alarm-stop-btn" id="alarmStopBtn" type="button" data-i18n="timer.stopAlarm" hidden>알람 끄기</button>
             </div>
           </div>
-          <div class="adjust-row">
-            <button class="adjust-btn" id="minus10" type="button" aria-label="10초 줄이기" data-i18n-aria="a11y.minus">−10</button>
-            <button class="adjust-btn" id="minus5" type="button" aria-label="5초 줄이기" data-i18n-aria="timer.minus5">−5</button>
-            <span class="adjust-label" id="adjustLabel">±5/10</span>
-            <button class="adjust-btn" id="plus5" type="button" aria-label="5초 늘리기" data-i18n-aria="timer.plus5">+5</button>
-            <button class="adjust-btn" id="plus10" type="button" aria-label="10초 늘리기" data-i18n-aria="a11y.plus">+10</button>
-          </div>
+          <div class="steep-row" id="steepRow" role="group" aria-label="포 수 선택" data-i18n-aria="a11y.steep"></div>
         </div>
 
         <div class="timer-actions">
