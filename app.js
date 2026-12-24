@@ -11061,15 +11061,26 @@
   }
 
   /* 관리자(소유자) 기기인지 — 공지 작성 권한 판별용.
-     features.js 의 ownerUnlock 이 남긴 source:"owner" 표시를 봅니다. */
+     features.js 의 isOwnerDevice 와 같은 기준으로 봅니다.
+     회원 상태의 source 만 보면 구독 확인(checkPurchases)이
+     source 를 "play" 로 덮어쓴 뒤 공지 칩이 사라집니다
+     (2026-12-24 CHOI: 공지 글쓰기 버튼이 없음). 그래서 관리자
+     코드 기록과 쿠키 표시를 먼저 봅니다. */
   function isOwnerDevice() {
+    try {
+      var raw = window.localStorage.getItem("teafai.owner.v1");
+      if (raw && JSON.parse(raw).code) return true;
+    } catch (e) {}
+    try {
+      if (/(?:^|;\s*)teafai_owner=1(?:;|$)/.test(document.cookie || "")) return true;
+    } catch (e) {}
     var X = window.TeaFaiExtra;
     if (X && typeof X.memberState === "function") {
       var s = X.memberState();
-      if (s) return s.source === "owner";
+      if (s) return s.source === "owner" || s.source === "owner-test";
     }
-    var raw = storeGet("teafai.member.v1", null);
-    return !!(raw && raw.source === "owner");
+    var m = storeGet("teafai.member.v1", null);
+    return !!(m && (m.source === "owner" || m.source === "owner-test"));
   }
 
   /* 관리자 기기에 저장된 관리자 코드(서버 삭제 호출용) */
@@ -11542,6 +11553,9 @@
 
 
   function communityLocked() {
+    /* 관리자 기기는 등급 테스트로 비구독 상태여도 공지를 쓸 수 있어야
+       하므로 커뮤니티 글쓰기 바를 숨기지 않습니다. */
+    if (isOwnerDevice()) return false;
     return memberLocked();
   }
 
@@ -12873,6 +12887,12 @@
       renderPartnerShops();
     },
     requestMissingTea: requestMissingTea,
+    /* features.js 로드 뒤 회원 판정이 생기므로, 커뮤니티로 바로
+       들어온 경우 잠금·글쓰기 바를 다시 그립니다. */
+    renderCommunity: function () {
+      renderPostForm();
+      renderPostList();
+    },
     partner: PARTNER,
     partnerRegion: function () {
       return cafeState.region;
