@@ -10670,7 +10670,8 @@ html[lang="ko"] body {
   text-overflow: ellipsis;
 }
 .post-line-date { white-space: nowrap; font-variant-numeric: tabular-nums; }
-.post-line-comments { display: inline-flex; align-items: center; gap: 3px; }
+.post-line-counts { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.post-line-count { display: inline-flex; align-items: center; gap: 3px; }
 .post-line-caret { flex: 0 0 auto; color: var(--muted); transition: transform 0.18s; }
 .post.news.open .post-line-caret { transform: rotate(180deg); }
 .post-detail {

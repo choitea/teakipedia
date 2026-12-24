@@ -11601,8 +11601,14 @@
       '<span class="post-line-meta"><span class="post-line-nick">' + esc(pv("nickname", p.nickname)) +
       '</span><span class="post-line-date">' +
       esc(p.createdAt ? L.fmtDate(lang, new Date(p.createdAt)) : "") +
-      '</span><span class="post-line-comments"><svg width="13" height="13" aria-hidden="true"><use href="#ic-chat"/></svg>' +
-      commentCountFor(p.id) + "</span></span>" +
+      '</span><span class="post-line-counts">' +
+      '<span class="post-line-count" aria-label="' + esc(t("comm.like")) + " " + likeN + '">' +
+      '<svg width="13" height="13" aria-hidden="true"><use href="#ic-heart"/></svg>' + likeN + "</span>" +
+      '<span class="post-line-count" aria-label="' + esc(t("comm.helpful")) + " " + helpN + '">' +
+      '<svg width="13" height="13" aria-hidden="true"><use href="#ic-thumb"/></svg>' + helpN + "</span>" +
+      '<span class="post-line-count post-line-comments" aria-label="' + esc(t("comm.comment")) + " " + commentCountFor(p.id) + '">' +
+      '<svg width="13" height="13" aria-hidden="true"><use href="#ic-chat"/></svg>' +
+      commentCountFor(p.id) + "</span></span></span>" +
       '<svg class="post-line-caret" width="16" height="16" aria-hidden="true"><use href="#ic-caret"/></svg>' +
       "</button>" + detail + "</article>"
     );
