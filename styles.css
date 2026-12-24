@@ -11441,3 +11441,27 @@ html { overscroll-behavior: none; }
 @media (max-aspect-ratio: 59/100) {
   html:root .app-header .brand-name em { display: none !important; }
 }
+
+/* ---------- 노트·길쭉한 폰 하단 스마트 카메라 크기 (2026-12-24 CHOI) ----------
+   가운데 스마트 카메라 아이콘이 다른 하단 메뉴 아이콘보다 작아
+   보였습니다. 카메라 그림 자체를 이웃 메뉴 아이콘과 같은 크기로
+   맞추고, 원형 버튼도 그림이 눌려 보이지 않게 함께 키웁니다.
+   길쭉한 폰·넓게 잡히는 노트는 40px, 일반 폭 노트는 30px,
+   좁은 화면은 이웃 아이콘과 같은 36px·26px로 맞춥니다.
+   하단 메뉴 글자·아이콘과 상단바 크기는 건드리지 않습니다. */
+@media (max-aspect-ratio: 59/100) {
+  .tabbar .lens-center-circle { width: 58px; height: 58px; }
+  .tabbar .lens-center-circle svg { width: 40px; height: 40px; }
+}
+@media (max-width: 899px) and (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  .tabbar .lens-center-circle { width: 50px; height: 50px; }
+  .tabbar .lens-center-circle svg { width: 30px; height: 30px; }
+}
+@media (max-width: 374px) and (max-aspect-ratio: 47/100) {
+  .tabbar .lens-center-circle { width: 52px; height: 52px; }
+  .tabbar .lens-center-circle svg { width: 36px; height: 36px; }
+}
+@media (max-width: 374px) and (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  .tabbar .lens-center-circle { width: 46px; height: 46px; }
+  .tabbar .lens-center-circle svg { width: 26px; height: 26px; }
+}
