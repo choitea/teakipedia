@@ -1932,14 +1932,9 @@
   var GRADE_TEST_LABEL = { none: "비구독 회원", personal: "다우", teahouse: "다실", maker: "다원" };
   function gradeTestHtml() {
     if (!isOwnerDevice()) {
-      /* 도메인 변경 등으로 관리자 인증이 이 도메인에 없을 때의 복구 진입점.
-         코드 확인을 통과해야만 내 권한 스위치가 나타납니다. */
-      return (
-        '<p class="member-note" style="text-align:center;margin-top:12px">' +
-        '<button type="button" data-owner-login style="background:none;border:0;padding:6px 10px;' +
-        'font:inherit;font-size:12px;color:inherit;opacity:.55;text-decoration:underline;cursor:pointer">' +
-        "관리자 로그인</button></p>"
-      );
+      /* 관리자 관련 UI는 관리자 기기에서만 보입니다(2026-12-24 CHOI).
+         일반 사용자 화면에는 관리자 로그인 링크를 내보내지 않습니다. */
+      return "";
     }
     var cur = memberState().plan;
     return (
