@@ -11137,3 +11137,15 @@ html { overscroll-behavior: none; }
   .tabbar .tab { font-size: 16px; }
   .tabbar .tab svg { width: 26px; height: 26px; }
 }
+
+/* 길쭉한 폰 영문 부제 표시 (2026-12-24 CHOI)
+   길쭉한 폰(넓게 잡히는 화면)에서는 TEAKIPEDIA 부제를 숨기지 않습니다.
+   한 줄에 다 들어갑니다. 일반 폭에서는 버전 배지와 겹쳐 숨김을 유지합니다. */
+@media (min-width: 431px) and (hover: none) and (pointer: coarse) and (max-aspect-ratio: 47/100) {
+  html[data-font] .app-header .brand-name em {
+    display: inline;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    margin-left: 6px;
+  }
+}
