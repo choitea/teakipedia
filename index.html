@@ -35,7 +35,7 @@
          화면을 막지 않도록 뒤에서 받아 준비되면 적용하고, 그 전에는 시스템 폰트로 먼저 그립니다. -->
     <link rel="dns-prefetch" href="https://cdn.jsdelivr.net" />
 
-    <link rel="stylesheet" href="styles.css?v=1233" />
+    <link rel="stylesheet" href="styles.css?v=1234" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -706,7 +706,7 @@
 
         <button class="comm-write-bar" type="button" id="postWriteBar" aria-expanded="false" aria-controls="postForm" hidden>
           <svg width="18" height="18" aria-hidden="true"><use href="#ic-plus" /></svg>
-          <span data-i18n="comm.writeBar">오늘 마신 차 한 줄 남기기</span>
+          <span data-i18n="comm.writeBar">글쓰기</span>
         </button>
 
         <form class="form-card" id="postForm" autocomplete="off" hidden>
@@ -1153,7 +1153,7 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1250"),
+            load("i18n.js?v=1251"),
             load("data.js?v=1975")
           ])
             .then(function (ok) {

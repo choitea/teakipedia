@@ -29274,7 +29274,7 @@ window.TEAFaiI18N = (function () {
   /* 커뮤니티 뉴스형 개편 문구 (2026-12-24, 32개 언어) */
   var VCOMM = {
     "ko": {
-      "comm.writeBar": "오늘 마신 차 한 줄 남기기",
+      "comm.writeBar": "글쓰기",
       "comm.addFlavor": "향미 평가 추가",
       "comm.hideFlavor": "향미 평가 접기",
       "comm.comment": "댓글",
@@ -29290,7 +29290,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "한 줄 미리보기"
     },
     "en": {
-      "comm.writeBar": "Leave a line about today's tea",
+      "comm.writeBar": "Write a post",
       "comm.addFlavor": "Add flavor rating",
       "comm.hideFlavor": "Hide flavor rating",
       "comm.comment": "Comments",
@@ -29306,7 +29306,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "One-line preview"
     },
     "zh-CN": {
-      "comm.writeBar": "写一句今天喝的茶",
+      "comm.writeBar": "发帖",
       "comm.addFlavor": "添加风味评价",
       "comm.hideFlavor": "收起风味评价",
       "comm.comment": "评论",
@@ -29322,7 +29322,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "一行预览"
     },
     "zh-TW": {
-      "comm.writeBar": "寫一句今天喝的茶",
+      "comm.writeBar": "發文",
       "comm.addFlavor": "新增風味評價",
       "comm.hideFlavor": "收起風味評價",
       "comm.comment": "留言",
@@ -29338,7 +29338,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "一行預覽"
     },
     "ja": {
-      "comm.writeBar": "今日飲んだお茶を一言残す",
+      "comm.writeBar": "投稿する",
       "comm.addFlavor": "風味評価を追加",
       "comm.hideFlavor": "風味評価を閉じる",
       "comm.comment": "コメント",
@@ -29354,7 +29354,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "一行プレビュー"
     },
     "hi": {
-      "comm.writeBar": "आज की चाय पर एक पंक्ति लिखें",
+      "comm.writeBar": "पोस्ट लिखें",
       "comm.addFlavor": "स्वाद मूल्यांकन जोड़ें",
       "comm.hideFlavor": "स्वाद मूल्यांकन छिपाएँ",
       "comm.comment": "टिप्पणियाँ",
@@ -29370,7 +29370,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "एक पंक्ति का पूर्वावलोकन"
     },
     "si": {
-      "comm.writeBar": "අද බිව් තේ ගැන එක පේළියක් තබන්න",
+      "comm.writeBar": "සටහනක් ලියන්න",
       "comm.addFlavor": "රස ඇගයීම එක් කරන්න",
       "comm.hideFlavor": "රස ඇගයීම සඟවන්න",
       "comm.comment": "අදහස්",
@@ -29386,7 +29386,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "එක පේළි පෙරදසුන"
     },
     "vi": {
-      "comm.writeBar": "Để lại một dòng về trà hôm nay",
+      "comm.writeBar": "Viết bài",
       "comm.addFlavor": "Thêm đánh giá hương vị",
       "comm.hideFlavor": "Thu gọn đánh giá hương vị",
       "comm.comment": "Bình luận",
@@ -29402,7 +29402,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Xem trước một dòng"
     },
     "th": {
-      "comm.writeBar": "เขียนสั้น ๆ เกี่ยวกับชาที่ดื่มวันนี้",
+      "comm.writeBar": "เขียนโพสต์",
       "comm.addFlavor": "เพิ่มการประเมินรสชาติและกลิ่น",
       "comm.hideFlavor": "ซ่อนการประเมินรสชาติและกลิ่น",
       "comm.comment": "ความคิดเห็น",
@@ -29418,7 +29418,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "ตัวอย่างหนึ่งบรรทัด"
     },
     "my": {
-      "comm.writeBar": "ဒီနေ့သောက်ခဲ့တဲ့ လက်ဖက်ရည်အကြောင်း တစ်ကြောင်းရေးခဲ့ပါ",
+      "comm.writeBar": "ပို့စ်ရေးရန်",
       "comm.addFlavor": "အနံ့အရသာ အကဲဖြတ်ချက် ထည့်ရန်",
       "comm.hideFlavor": "အနံ့အရသာ အကဲဖြတ်ချက် ခေါက်သိမ်းရန်",
       "comm.comment": "မှတ်ချက်များ",
@@ -29434,7 +29434,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "တစ်ကြောင်း အစမ်းကြည့်ရှုမှု"
     },
     "km": {
-      "comm.writeBar": "ទុកមួយបន្ទាត់អំពីតែដែលបានផឹកថ្ងៃនេះ",
+      "comm.writeBar": "សរសេរអត្ថបទ",
       "comm.addFlavor": "បន្ថែមការវាយតម្លៃរសជាតិ",
       "comm.hideFlavor": "បង្រួមការវាយតម្លៃរសជាតិ",
       "comm.comment": "មតិយោបល់",
@@ -29450,7 +29450,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "មើលជាមុនមួយបន្ទាត់"
     },
     "ind": {
-      "comm.writeBar": "Tulis satu baris tentang teh hari ini",
+      "comm.writeBar": "Tulis postingan",
       "comm.addFlavor": "Tambah penilaian rasa",
       "comm.hideFlavor": "Sembunyikan penilaian rasa",
       "comm.comment": "Komentar",
@@ -29466,7 +29466,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Pratinjau satu baris"
     },
     "ms": {
-      "comm.writeBar": "Tulis sebaris tentang teh hari ini",
+      "comm.writeBar": "Tulis siaran",
       "comm.addFlavor": "Tambah penilaian perisa",
       "comm.hideFlavor": "Sembunyikan penilaian perisa",
       "comm.comment": "Komen",
@@ -29482,7 +29482,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Pratonton sebaris"
     },
     "tl": {
-      "comm.writeBar": "Mag-iwan ng isang linya tungkol sa tsaa ngayon",
+      "comm.writeBar": "Magsulat ng post",
       "comm.addFlavor": "Magdagdag ng rating ng lasa",
       "comm.hideFlavor": "Itago ang rating ng lasa",
       "comm.comment": "Mga komento",
@@ -29498,7 +29498,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Isang linyang preview"
     },
     "bn": {
-      "comm.writeBar": "আজকের চা নিয়ে এক লাইন লিখুন",
+      "comm.writeBar": "পোস্ট লিখুন",
       "comm.addFlavor": "স্বাদ মূল্যায়ন যোগ করুন",
       "comm.hideFlavor": "স্বাদ মূল্যায়ন লুকান",
       "comm.comment": "মন্তব্য",
@@ -29514,7 +29514,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "এক লাইনের প্রিভিউ"
     },
     "ar": {
-      "comm.writeBar": "اترك سطرًا عن شاي اليوم",
+      "comm.writeBar": "كتابة منشور",
       "comm.addFlavor": "إضافة تقييم النكهة",
       "comm.hideFlavor": "إخفاء تقييم النكهة",
       "comm.comment": "التعليقات",
@@ -29530,7 +29530,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "معاينة في سطر واحد"
     },
     "he": {
-      "comm.writeBar": "השאירו שורה על התה של היום",
+      "comm.writeBar": "כתיבת פוסט",
       "comm.addFlavor": "הוספת דירוג טעם",
       "comm.hideFlavor": "הסתרת דירוג הטעם",
       "comm.comment": "תגובות",
@@ -29546,7 +29546,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "תצוגה מקדימה בשורה אחת"
     },
     "tur": {
-      "comm.writeBar": "Bugünün çayı hakkında bir satır bırakın",
+      "comm.writeBar": "Gönderi yaz",
       "comm.addFlavor": "Lezzet puanı ekle",
       "comm.hideFlavor": "Lezzet puanını gizle",
       "comm.comment": "Yorumlar",
@@ -29562,7 +29562,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Tek satırlık önizleme"
     },
     "mn": {
-      "comm.writeBar": "Өнөөдрийн цайны талаар нэг мөр үлдээгээрэй",
+      "comm.writeBar": "Нийтлэл бичих",
       "comm.addFlavor": "Амтны үнэлгээ нэмэх",
       "comm.hideFlavor": "Амтны үнэлгээг нуух",
       "comm.comment": "Сэтгэгдэл",
@@ -29578,7 +29578,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Нэг мөрийн урьдчилсан харагдац"
     },
     "sw": {
-      "comm.writeBar": "Acha mstari kuhusu chai ya leo",
+      "comm.writeBar": "Andika chapisho",
       "comm.addFlavor": "Ongeza tathmini ya ladha",
       "comm.hideFlavor": "Ficha tathmini ya ladha",
       "comm.comment": "Maoni",
@@ -29594,7 +29594,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Mwonekano wa mstari mmoja"
     },
     "fr": {
-      "comm.writeBar": "Laissez une ligne sur le thé du jour",
+      "comm.writeBar": "Écrire un message",
       "comm.addFlavor": "Ajouter une évaluation des saveurs",
       "comm.hideFlavor": "Masquer l'évaluation des saveurs",
       "comm.comment": "Commentaires",
@@ -29610,7 +29610,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Aperçu en une ligne"
     },
     "es": {
-      "comm.writeBar": "Deja una línea sobre el té de hoy",
+      "comm.writeBar": "Escribir una publicación",
       "comm.addFlavor": "Añadir valoración de sabor",
       "comm.hideFlavor": "Ocultar valoración de sabor",
       "comm.comment": "Comentarios",
@@ -29626,7 +29626,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Vista previa de una línea"
     },
     "pt": {
-      "comm.writeBar": "Deixe uma linha sobre o chá de hoje",
+      "comm.writeBar": "Escrever uma publicação",
       "comm.addFlavor": "Adicionar avaliação de sabor",
       "comm.hideFlavor": "Ocultar avaliação de sabor",
       "comm.comment": "Comentários",
@@ -29642,7 +29642,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Prévia em uma linha"
     },
     "ru": {
-      "comm.writeBar": "Напишите пару слов о сегодняшнем чае",
+      "comm.writeBar": "Написать пост",
       "comm.addFlavor": "Добавить оценку вкуса",
       "comm.hideFlavor": "Скрыть оценку вкуса",
       "comm.comment": "Комментарии",
@@ -29658,7 +29658,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Предпросмотр в одну строку"
     },
     "it": {
-      "comm.writeBar": "Lascia una riga sul tè di oggi",
+      "comm.writeBar": "Scrivi un post",
       "comm.addFlavor": "Aggiungi valutazione del gusto",
       "comm.hideFlavor": "Nascondi valutazione del gusto",
       "comm.comment": "Commenti",
@@ -29674,7 +29674,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Anteprima in una riga"
     },
     "de": {
-      "comm.writeBar": "Ein Satz zu deinem Tee heute",
+      "comm.writeBar": "Beitrag schreiben",
       "comm.addFlavor": "Geschmacksbewertung hinzufügen",
       "comm.hideFlavor": "Geschmacksbewertung ausblenden",
       "comm.comment": "Kommentare",
@@ -29690,7 +29690,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Einzeilige Vorschau"
     },
     "nl": {
-      "comm.writeBar": "Laat een regel achter over je thee van vandaag",
+      "comm.writeBar": "Bericht schrijven",
       "comm.addFlavor": "Smaakbeoordeling toevoegen",
       "comm.hideFlavor": "Smaakbeoordeling verbergen",
       "comm.comment": "Reacties",
@@ -29706,7 +29706,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Voorbeeld op één regel"
     },
     "pl": {
-      "comm.writeBar": "Zostaw kilka słów o dzisiejszej herbacie",
+      "comm.writeBar": "Napisz post",
       "comm.addFlavor": "Dodaj ocenę smaku",
       "comm.hideFlavor": "Ukryj ocenę smaku",
       "comm.comment": "Komentarze",
@@ -29722,7 +29722,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Podgląd w jednej linii"
     },
     "sv": {
-      "comm.writeBar": "Skriv en rad om dagens te",
+      "comm.writeBar": "Skriv ett inlägg",
       "comm.addFlavor": "Lägg till smakbetyg",
       "comm.hideFlavor": "Dölj smakbetyg",
       "comm.comment": "Kommentarer",
@@ -29738,7 +29738,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Förhandsvisning på en rad"
     },
     "da": {
-      "comm.writeBar": "Skriv en linje om dagens te",
+      "comm.writeBar": "Skriv et opslag",
       "comm.addFlavor": "Tilføj smagsvurdering",
       "comm.hideFlavor": "Skjul smagsvurdering",
       "comm.comment": "Kommentarer",
@@ -29754,7 +29754,7 @@ window.TEAFaiI18N = (function () {
       "comm.preview": "Forhåndsvisning på én linje"
     },
     "fi": {
-      "comm.writeBar": "Kirjoita rivi tämän päivän teestä",
+      "comm.writeBar": "Kirjoita julkaisu",
       "comm.addFlavor": "Lisää makuarvio",
       "comm.hideFlavor": "Piilota makuarvio",
       "comm.comment": "Kommentit",
@@ -29771,7 +29771,7 @@ window.TEAFaiI18N = (function () {
     }
   };
   var YUE_COMM = {
-    "comm.writeBar": "留一句講下今日飲咗咩茶",
+    "comm.writeBar": "寫帖",
     "comm.addFlavor": "加埋風味評價",
     "comm.hideFlavor": "收埋風味評價",
     "comm.comment": "留言",

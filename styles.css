@@ -10513,6 +10513,7 @@ html[lang="ko"] body {
   background: var(--paper-2);
   color: var(--muted);
   font-size: 14px;
+  font-weight: 700;
   text-align: left;
   box-shadow: var(--shadow);
 }
