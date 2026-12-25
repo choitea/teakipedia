@@ -643,6 +643,9 @@ window.TeaFaiSupabase = (function () {
       if (!h || h === window.location.hostname) {
         return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
       }
+      /* 깃허브에서 들어온 방문은 방문수에는 세되 유입 경로는
+         티키피디아로 직접 들어온 것으로 기록합니다(2026-12-25 CHOI 지시). */
+      if (h === "github.com" || h.slice(-11) === ".github.com" || h.slice(-10) === ".github.io") return "direct";
       return h.slice(0, 100);
     } catch (e) {
       return isAppLaunch() ? "io.github.choitea.teakipedia" : "direct";
@@ -667,7 +670,7 @@ window.TeaFaiSupabase = (function () {
 
   /* 유입 경로는 플랫폼 대표 아이콘으로만 표시합니다(2026-12-14 CHOI 지시).
      언어 구분 없이 플랫폼 단위로 합쳐 아이콘 + 개수만 보여 줍니다.
-     티키피디아 자체(direct·choitea.github.io)는 티키피디아 아이콘. */
+     티키피디아 자체(direct·choitea.github.io·github.com)는 티키피디아 아이콘. */
   function refSvg(inner, color) {
     return '<svg class="ref-ico" viewBox="0 0 24 24" fill="none" stroke="' + color + '" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + inner + "</svg>";
   }
@@ -753,7 +756,7 @@ window.TeaFaiSupabase = (function () {
     var v = String(raw || "direct").toLowerCase().trim();
     var slash = v.indexOf("/");
     if (slash >= 0) v = v.slice(0, slash); /* 꼬리표 언어(ko·zh-CN 등)는 표시에서 버리고 플랫폼만 남김 */
-    if (!v || v === "direct" || v.indexOf("github.io") >= 0 || v.indexOf("teakipedia") >= 0) return { key: "teakipedia" };
+    if (!v || v === "direct" || v === "github.com" || v.slice(-11) === ".github.com" || v.indexOf("github.io") >= 0 || v.indexOf("teakipedia") >= 0) return { key: "teakipedia" };
     var rules = [
       ["gemini.google", "gemini"], ["news.google", "googlenews"], ["googlequicksearchbox", "google"],
       ["blog.naver", "blog"], ["cafe.naver", "blog"], ["jp.naver.line", "line"],
