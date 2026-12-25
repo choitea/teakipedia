@@ -676,9 +676,7 @@
             <div class="chip-row wrap" id="regionChips" role="group" aria-label="지역 필터" data-i18n-aria="a11y.filter"></div>
             <button type="button" class="chip small" id="partnerLocate" data-i18n="partner.locate">현재 위치</button>
           </div>
-          <div id="partnerMap" class="partner-map" hidden></div>
-
-          <div class="search-box" id="partnerSearchBox">
+          <div class="search-box" id="partnerSearchBox" style="margin-bottom: 14px">
             <svg><use href="#ic-search" /></svg>
             <input
               type="search" enterkeyhint="search"
@@ -690,6 +688,8 @@
               data-i18n-aria="a11y.search"
             />
           </div>
+
+          <div id="partnerMap" class="partner-map" hidden></div>
 
           <div class="section-head sub" id="partnerOthersHead" hidden>
             <h2 data-i18n="partner.othersTitle">검색 결과</h2>
