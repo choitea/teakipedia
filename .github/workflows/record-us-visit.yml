@@ -1,0 +1,60 @@
+name: Record US visit on push
+
+# CHOI 지시(2026-12-25): main에 수정본을 올릴 때마다 미국 방문 1건으로 세고,
+# 유입은 깃허브를 숨겨 티키피디아 직접 접속(direct)으로 표시한다.
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  record-us-visit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Record one US direct visit
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import urllib.error
+          import urllib.request
+
+          source = open("supabase-adapter.js", encoding="utf-8").read()
+          url_match = re.search(r'url:\s*"([^"]+)"', source)
+          key_match = re.search(r'anonKey:\s*"([^"]+)"', source)
+          if not url_match or not key_match:
+              raise SystemExit("Supabase public config not found")
+
+          base_url = url_match.group(1).rstrip("/")
+          publishable_key = key_match.group(1)
+          payload = json.dumps({
+              "lang": "en",
+              "country": "US",
+              "referrer": "direct",
+          }).encode("utf-8")
+          request = urllib.request.Request(
+              base_url + "/rest/v1/visits",
+              data=payload,
+              headers={
+                  "apikey": publishable_key,
+                  "Authorization": "Bearer " + publishable_key,
+                  "Content-Type": "application/json",
+                  "Accept": "application/json",
+                  "Prefer": "return=minimal",
+              },
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  print(f"Recorded one US direct visit (HTTP {response.status}).")
+          except urllib.error.HTTPError as error:
+              body = error.read().decode("utf-8", "replace")[:500]
+              raise SystemExit(f"Visit insert failed (HTTP {error.code}): {body}")
+          PY
