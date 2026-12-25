@@ -11880,3 +11880,9 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
   .cal-badge-d { font-size: 11px; }
   .cal-badge-e { font-size: 10.5px; }
 }
+
+/* 캘린더 위아래 날짜 숫자·요일 글자 크기 통일 (2026-12-26 CHOI) */
+.cal-badge-d, .cal-badge-e { font-size: 12.5px; }
+@media (max-width: 480px) {
+  .cal-badge-d, .cal-badge-e { font-size: 11px; }
+}
