@@ -743,17 +743,25 @@
       var name = ev.name[lang] || ev.name.en || ev.name.ko;
       var orig = ev.name.orig && ev.name.orig !== name ? ev.name.orig : "";
       var place = ev.place[lang] || ev.place.en || ev.place.ko;
+      /* 한 줄 열 배치: 날짜 | 행사명 | 장소 | D-DAY (2026-12-26 CHOI 지시).
+         날짜 미정 행사는 D-DAY 자리에 날짜 미정 표시를 둡니다. */
       var chip = "";
+      var metaTxt = dateTxt;
       if (dday !== null) {
         if (dday > 0) chip = '<span class="cal-dday">D-' + dday + "</span>";
         else chip = '<span class="cal-dday on">' + esc(t("cal.ongoing")) + "</span>";
+      } else {
+        var parts = dateTxt.split("·");
+        metaTxt = parts[0].trim();
+        chip = '<span class="cal-dday tba">' + esc(parts.slice(1).join("·").trim()) + "</span>";
       }
       rows.push({ sort: start.getTime(), html:
         '<div class="cal-item"><div class="cal-badge"><span class="cal-badge-y">' + esc(badgeM) +
         '</span><span class="cal-badge-d">' + esc(badgeD) + '</span></div>' +
         '<div class="cal-txt"><b>' + esc(name) + "</b>" +
         (orig ? '<span class="cal-orig">' + esc(orig) + "</span>" : "") +
-        '<span class="cal-meta">' + esc(dateTxt) + " · " + esc(place) + "</span></div>" +
+        '<span class="cal-meta">' + esc(metaTxt) + "</span></div>" +
+        '<div class="cal-place">' + esc(place) + "</div>" +
         chip + "</div>" });
     });
     if (!rows.length) return "";
@@ -13944,7 +13952,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1994", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1995", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
