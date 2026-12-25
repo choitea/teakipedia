@@ -174,7 +174,7 @@
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
     reading: { files: ["reading.js?v=2165", "reading-i18n.js?v=2165", "reading-i18n-zh.js?v=2165", "green-reading.js?v=2165"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
     deep: { file: "deep.js", global: "TEAFaiDeep" },
-    events: { file: "events.js?v=1", global: "TEAFaiEvents" }
+    events: { file: "events.js?v=2", global: "TEAFaiEvents" }
   };
   var lazyState = {};
   var lazyWaiters = {};
@@ -732,9 +732,9 @@
         dday = Math.round((start - today) / 86400000);
       }
       if (end < today) return;
-      var name = lang === "ko" ? ev.name.ko : ev.name.en || ev.name.ko;
+      var name = ev.name[lang] || ev.name.en || ev.name.ko;
       var orig = ev.name.orig && ev.name.orig !== name ? ev.name.orig : "";
-      var place = lang === "ko" ? ev.place.ko : ev.place.en || ev.place.ko;
+      var place = ev.place[lang] || ev.place.en || ev.place.ko;
       var chip = "";
       if (dday !== null) {
         if (dday > 0) chip = '<span class="cal-dday">D-' + dday + "</span>";
@@ -13936,7 +13936,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1992", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1993", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
