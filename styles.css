@@ -9215,49 +9215,11 @@ img[data-save-photo] {
    사라지지 않게, 바꾸는 셀렉터만 명시합니다.
    ============================================================ */
 
-/* ---------- 3. 펼친 차 카드 전체 폭 (메이슨리 무효화 방지) ----------
-   넓은 화면 메이슨리는 JS가 카드마다 position:absolute·열 폭·transform을
-   인라인으로 넣어서 grid-column:1/-1 전체 폭 규칙이 먹지 않았습니다.
-   펼친 카드가 있는 동안만 메이슨리 절대 배치를 풀고 그리드로 되돌립니다.
-   카드를 닫으면 :has가 풀려 메이슨리가 그대로 재개됩니다(JS 수정 불필요).
-   계열(is-group) 카드만으로는 풀지 않습니다 — 목록에 늘 있어 메이슨리가
-   상시 꺼지기 때문입니다. */
-@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
-  #teaList.masonry:has(> .tea-card.open) {
-    display: grid;
-    height: auto !important;
-    gap: 16px;
-    align-items: start;
-  }
-
-  .mode-grid2 #teaList.masonry:has(> .tea-card.open) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .mode-grid3 #teaList.masonry:has(> .tea-card.open) {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  #teaList.masonry:has(> .tea-card.open) > * {
-    position: static !important;
-    width: auto !important;
-    transform: none !important;
-    margin-top: 0;
-  }
-
-  /* 저장·공유 아이콘의 기준점이 카드여야 하므로 카드만 relative 유지 */
-  #teaList.masonry:has(> .tea-card.open) > .tea-card {
-    position: relative !important;
-  }
-
-  #teaList.masonry:has(> .tea-card.open) > .tea-card.open,
-  #teaList.masonry:has(> .tea-card.open) > .tea-card.is-group,
-  #teaList.masonry:has(> .tea-card.open) > .group-head,
-  #teaList.masonry:has(> .tea-card.open) > .ad-slot,
-  #teaList.masonry:has(> .tea-card.open) > .empty {
-    grid-column: 1 / -1;
-  }
-}
+/* ---------- 3. 펼친 차 카드는 그 자리에서 열림 (2026-12-25 CHOI) ----------
+   예전에는 카드를 펼치면 메이슨리 절대 배치를 풀고 그리드로 되돌려
+   전체 폭으로 만들었는데, 그 순간 목록 전체가 재배치되어 클릭한
+   카드가 한참 떨어진 곳으로 밀려 열렸습니다. 이제는 메이슨리를
+   그대로 유지해 클릭한 카드가 있던 열에서 아래로만 펼쳐집니다. */
 
 /* 태블릿(600~899px) 그리드에서도 펼친 카드는 전체 폭 */
 @media (min-width: 600px) and (max-width: 899px) {

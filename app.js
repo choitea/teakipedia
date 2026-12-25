@@ -2413,6 +2413,35 @@
       masonryRaf = window.requestAnimationFrame(layoutTeaMasonry);
     else layoutTeaMasonry();
   }
+  /* 카드를 누르면 그 자리에서 열립니다 (2026-12-25 CHOI).
+     위에 열려 있던 카드가 접히며 클릭한 카드가 위아래로 밀려도,
+     펼침 애니메이션이 끝날 때까지 클릭한 카드의 화면 위치를
+     그대로 붙잡아 둡니다. 사용자가 직접 스크롤하면 바로 놓습니다. */
+  var anchorCancel = null;
+  function anchorCardInPlace(card, top) {
+    if (!card || !window.requestAnimationFrame) return;
+    if (anchorCancel) anchorCancel();
+    var stop = false;
+    var end = Date.now() + 500;
+    function cancel() {
+      stop = true;
+      window.removeEventListener("wheel", cancel);
+      window.removeEventListener("touchstart", cancel);
+      window.removeEventListener("keydown", cancel);
+      if (anchorCancel === cancel) anchorCancel = null;
+    }
+    anchorCancel = cancel;
+    window.addEventListener("wheel", cancel, { passive: true });
+    window.addEventListener("touchstart", cancel, { passive: true });
+    window.addEventListener("keydown", cancel);
+    (function step() {
+      if (stop) return;
+      var delta = card.getBoundingClientRect().top - top;
+      if (Math.abs(delta) > 0.5) window.scrollBy(0, delta);
+      if (Date.now() < end) window.requestAnimationFrame(step);
+      else cancel();
+    })();
+  }
   /* 카드 높이가 바뀌면(펼침 애니메이션·사진 로딩·기록 폼) 다시 쌓습니다 */
   function watchTeaMasonry(list) {
     if (typeof ResizeObserver === "undefined") { scheduleTeaMasonry(); return; }
@@ -5976,6 +6005,7 @@
         var id = btn.getAttribute("data-toggle");
         var card = list.querySelector('[data-tea="' + id + '"]');
         var wasOpen = card && card.classList.contains("open");
+        var anchorTop = card ? card.getBoundingClientRect().top : 0;
         $$(".tea-card.open", list).forEach(function (c) {
           c.classList.remove("open");
           var b = c.querySelector("[data-toggle]");
@@ -5984,6 +6014,7 @@
         if (wasOpen) {
           guideState.open = null;
           scheduleTeaMasonry();
+          anchorCardInPlace(card, anchorTop);
           return;
         }
         guideState.open = id;
@@ -5995,19 +6026,9 @@
         card.classList.add("open");
         btn.setAttribute("aria-expanded", "true");
         scheduleTeaMasonry();
-        /* 넓은 화면(웹)에서는 펼치는 순간 메이슨리가 그리드로 바뀌어
-           카드가 한참 아래로 밀리므로, 펼친 카드를 화면 위쪽으로
-           옮겨 상세가 바로 보이게 합니다 (2026-12-25 CHOI).
-           좁은 화면은 기존대로 화면을 옮기지 않습니다. */
-        if (window.matchMedia && window.matchMedia("(min-width: 900px)").matches) {
-          window.requestAnimationFrame(function () {
-            var sticky = $("#guideSticky");
-            var offset = sticky ? sticky.getBoundingClientRect().bottom : 0;
-            var y = card.getBoundingClientRect().top +
-              (window.scrollY || window.pageYOffset || 0) - offset - 12;
-            window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
-          });
-        }
+        /* 화면을 옮기지 않고 클릭한 자리에서 바로 펼칩니다
+           (2026-12-25 CHOI). */
+        anchorCardInPlace(card, anchorTop);
       });
     });
     $$("[data-save-card]", list).forEach(function (btn) {
