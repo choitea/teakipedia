@@ -7447,18 +7447,17 @@ h3 {
   border-radius: 14px;
   padding: 10px 12px 10px 10px;
 }
+/* 날짜 배지는 전체 바탕색 없이 본문 색으로 (2026-12-26 CHOI 지시) */
 .cal-badge {
   text-align: center;
-  background: var(--ink);
-  color: var(--paper);
+  background: transparent;
+  color: var(--ink);
   border-radius: 10px;
   padding: 6px 4px;
   line-height: 1.25;
 }
-/* 날짜 미정 배지는 바탕색 없이 본문 색으로 (2026-12-26 CHOI 지시) */
-.cal-badge.tba { background: transparent; color: var(--ink); }
-.cal-badge-e { display: block; font-size: 12.5px; font-weight: 600; opacity: 0.85; white-space: nowrap; }
-.cal-badge-d { display: block; font-size: 13.5px; font-weight: 700; white-space: nowrap; }
+.cal-badge-e { display: block; font-size: 12.5px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+.cal-badge-d { display: block; font-size: 13.5px; font-weight: 800; color: var(--ink); white-space: nowrap; }
 .cal-txt { min-width: 0; display: flex; flex-direction: column; }
 .cal-txt b { font-size: 14.5px; word-break: keep-all; overflow-wrap: break-word; }
 .cal-orig { font-size: 12px; color: var(--muted); overflow-wrap: break-word; }
