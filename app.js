@@ -6186,7 +6186,7 @@
       return '<button class="mark-btn' + (on ? " on" : "") + '" type="button" data-mark="' + kind +
         '" data-mark-tea="' + item.id + '" aria-pressed="' + on + '">' +
         '<span class="mark-dot mark-' + kind + '" aria-hidden="true"></span>' +
-        esc(t("marks." + kind)) +
+        esc(t("marks." + kind)) + " " + esc(t("marks.check")) +
         '<span class="mark-n" data-mark-n="' + kind + '"' + (markCount(item.id, kind) ? "" : " hidden") + ">" +
         (markCount(item.id, kind) || "") + "</span></button>";
     }).join("") + "</div>";

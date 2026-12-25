@@ -1167,7 +1167,7 @@
             }
           }, wait);
           Promise.all([
-            load("i18n.js?v=1261"),
+            load("i18n.js?v=1262"),
             load("data.js?v=1976")
           ])
             .then(function (ok) {
@@ -1176,7 +1176,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1332");
+              return load("app.js?v=1333");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
