@@ -4701,6 +4701,22 @@ body.modal-open {
   font-weight: 600;
   letter-spacing: 0.02em;
 }
+/* 웹(넓은 화면)에서는 광고판이 본문 폭 전체로 커지지 않게 절반 폭으로 줄입니다 */
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
+  .ad-slot,
+  #teaList .ad-slot {
+    width: 100%;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .ad-text-title {
+    font-size: 32px;
+  }
+  .ad-text-sub {
+    font-size: 16px;
+  }
+}
 .store-disclosure {
   margin: 14px 0 0;
   font-size: 10.5px;
