@@ -697,7 +697,7 @@
     }
     var locMap = { ind: "id", tur: "tr", yue: "zh-HK" };
     var loc = locMap[lang] || NAME_LOCALE[lang] || lang || "ko";
-    /* 날짜 칸은 27.03.22(월) - 27.03.24(수) 형식 (2026-12-26 CHOI 지시).
+    /* 날짜 칸은 27.03.22 (월) ~ 27.03.24 (수) 형식 (2026-12-26 CHOI 지시).
        요일은 현재 언어의 약어(한 글자 우선, 언어 관례대로)로 괄호 안에 넣습니다.
        행사명 아래 날짜 줄은 배지와 중복이라 두지 않습니다. */
     function pad2(n) { return (n < 10 ? "0" : "") + n; }
@@ -718,7 +718,7 @@
     function fmtYmd(d) {
       var w = weekdayTxt(d);
       return pad2(d.getFullYear() % 100) + "." + pad2(d.getMonth() + 1) + "." +
-        pad2(d.getDate()) + (w ? "(" + w + ")" : "");
+        pad2(d.getDate()) + (w ? " (" + w + ")" : "");
     }
     var rows = [];
     window.TEAFaiEvents.forEach(function (ev) {
@@ -733,7 +733,7 @@
         end = parseDay(ev.end || ev.start);
         badgeHtml = '<span class="cal-badge-d">' + fmtYmd(start) + "</span>" +
           (ev.end && ev.end !== ev.start
-            ? '<span class="cal-badge-e">- ' + fmtYmd(end) + "</span>" : "");
+            ? '<span class="cal-badge-e">' + fmtYmd(end) + "</span>" : "");
         dday = Math.round((start - today) / 86400000);
       }
       if (end < today) return;

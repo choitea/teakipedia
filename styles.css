@@ -11782,3 +11782,101 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
   html:root[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 0.82vw; }
 }
 .ad-validity { font-size: 11px; color: var(--muted, #8b8371); text-align: right; margin-top: 2px; }
+
+/* ---------- 상단 아이콘 밑 작은 라벨 (2026-12-26 CHOI) ----------
+   새로고침·모드·폰트·언어 아이콘 각각 밑에 작은 글씨를 답니다.
+   동그라미 버튼 크기는 그대로 두고, 라벨은 버튼 아래에 붙이며
+   헤더 높이만 라벨만큼 키워 겹치지 않게 합니다. 글자 단계(A)와
+   무관하게 고정되는 상단 메뉴 규칙은 그대로입니다. */
+.app-header .guide-refresh-btn,
+.app-header .theme-open,
+.app-header .font-open,
+.app-header .lang-open { position: relative; inset: auto; overflow: visible; }
+.app-header .hdr-label {
+  position: absolute;
+  top: calc(100% + 3px);
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  color: var(--ink-soft);
+  pointer-events: none;
+}
+/* 헤더 높이: 라벨 자리만큼만 키웁니다 */
+.app-header { height: calc(70px + var(--safe-top)); }
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
+  .app-header { height: calc(var(--header-h) + 16px); }
+}
+@media (max-width: 899px),
+       (hover: none) and (pointer: coarse) and (max-aspect-ratio: 59/100),
+       (hover: none) and (pointer: coarse) and (max-height: 500px) and (min-aspect-ratio: 1/1) {
+  html[data-font] .app-header {
+    height: calc(88px + var(--safe-top));
+    min-height: calc(88px + var(--safe-top));
+  }
+}
+@media (max-width: 430px) {
+  html[data-font] .app-header {
+    height: calc(76px + var(--safe-top));
+    min-height: calc(76px + var(--safe-top));
+  }
+}
+@media (max-width: 380px) {
+  html[data-font] .app-header {
+    height: calc(74px + var(--safe-top));
+    min-height: calc(74px + var(--safe-top));
+  }
+}
+/* 길쭉한 폰·노트(화면 폭 비례 구간): 라벨도 폭 비례로 */
+@media (min-width: 431px) and (max-aspect-ratio: 47/100),
+       (min-aspect-ratio: 48/100) and (max-aspect-ratio: 59/100) {
+  html:root .app-header {
+    height: calc(17.4vw + var(--safe-top));
+    min-height: calc(17.4vw + var(--safe-top));
+  }
+  html:root .app-header .hdr-label { font-size: 2.3vw; top: calc(100% + 0.5vw); }
+  .viewport { padding-top: var(--header-live, calc(17.4vw + var(--safe-top))); }
+}
+
+/* ---------- 캘린더 D-DAY 칩 바탕색 제거 (2026-12-26 CHOI) ----------
+   날짜 배지처럼 투명 배경에 글자 색만 진하게. */
+.cal-dday {
+  background: transparent;
+  color: var(--amber);
+  font-weight: 800;
+}
+.cal-dday.on { background: transparent; color: var(--amber); }
+:root[data-theme="dark"] .cal-dday,
+:root[data-theme="dark"] .cal-dday.on { color: var(--amber-light); }
+
+/* 캘린더 날짜 표기 27.03.22 (월) ~ 27.03.24 (수) (2026-12-26 CHOI)
+   띄어쓰기만큼 날짜 칸을 조금 넓히고 글자를 살짝 줄입니다. */
+.cal-item { grid-template-columns: 112px minmax(0, 1.35fr) minmax(0, 0.9fr) 54px; }
+.cal-badge-d { font-size: 12.5px; }
+.cal-badge-e { font-size: 12px; }
+@media (max-width: 480px) {
+  .cal-item { grid-template-columns: 104px minmax(0, 1.25fr) minmax(0, 0.85fr) 46px; }
+  .cal-badge-d { font-size: 11.5px; }
+  .cal-badge-e { font-size: 11px; }
+}
+
+/* 캘린더 날짜 왼쪽 정렬 (2026-12-26 CHOI): 시작·종료 날짜의 '27'이
+   같은 왼쪽 라인에서 시작하게 맞추고, 물결표(~)는 종료 날짜 앞
+   여백에 둡니다. */
+.cal-item { grid-template-columns: 120px minmax(0, 1.35fr) minmax(0, 0.9fr) 54px; }
+.cal-badge:not(.tba) { text-align: left; padding-left: 17px; }
+.cal-badge:not(.tba) .cal-badge-e { position: relative; }
+.cal-badge:not(.tba) .cal-badge-e::before {
+  content: "~";
+  position: absolute;
+  left: -14px;
+  top: 0;
+}
+@media (max-width: 480px) {
+  .cal-item { grid-template-columns: 112px minmax(0, 1.25fr) minmax(0, 0.85fr) 46px; }
+  .cal-badge-d { font-size: 11px; }
+  .cal-badge-e { font-size: 10.5px; }
+}
