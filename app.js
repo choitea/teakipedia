@@ -722,7 +722,7 @@
     }
     var rows = [];
     window.TEAFaiEvents.forEach(function (ev) {
-      var start, end, dateTxt, badgeHtml, dday = null;
+      var start, end, dateTxt, badgeHtml, dday = null, badgeCls = "cal-badge";
       if (ev.monthOnly) {
         start = new Date(ev.monthOnly.y, ev.monthOnly.m - 1, 1);
         end = new Date(ev.monthOnly.y, ev.monthOnly.m, 0);
@@ -752,12 +752,13 @@
         var tbaTxt = parts.slice(1).join("·").trim();
         var monthTxt = pad2(ev.monthOnly.m) +
           (lang === "ko" ? "월" : (lang === "ja" || lang === "zh-CN" || lang === "zh-TW" || lang === "yue") ? "月" : "");
+        badgeCls = "cal-badge tba";
         badgeHtml = '<span class="cal-badge-d">' + esc(monthTxt) + "</span>" +
           '<span class="cal-badge-e">(' + esc(tbaTxt) + ")</span>";
         chip = '<span class="cal-dday tba" aria-hidden="true"></span>';
       }
       rows.push({ sort: start.getTime(), html:
-        '<div class="cal-item"><div class="cal-badge">' + badgeHtml + "</div>" +
+        '<div class="cal-item"><div class="' + badgeCls + '">' + badgeHtml + "</div>" +
         '<div class="cal-txt"><b>' + esc(name) + "</b>" +
         (orig ? '<span class="cal-orig">' + esc(orig) + "</span>" : "") + "</div>" +
         '<div class="cal-place">' + esc(place) + "</div>" +
