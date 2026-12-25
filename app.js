@@ -706,37 +706,27 @@
         return (d.getMonth() + 1) + "/" + d.getDate();
       }
     }
-    /* 날짜 배지의 월은 01~09처럼 두 자리 숫자로 (2026-12-26 CHOI 지시) */
-    function fmtBadge(d, monthOnlyFlag) {
-      var mm = d.getMonth() + 1;
-      var mm2 = (mm < 10 ? "0" : "") + mm;
-      if (lang === "ko") return mm2 + "월" + (monthOnlyFlag ? "" : " " + d.getDate() + "일");
-      if (lang === "ja" || lang === "zh-CN" || lang === "zh-TW" || lang === "yue") {
-        return mm2 + "月" + (monthOnlyFlag ? "" : d.getDate() + "日");
-      }
-      try {
-        return new Intl.DateTimeFormat(loc, monthOnlyFlag
-          ? { month: "2-digit" }
-          : { month: "2-digit", day: "numeric" }).format(d);
-      } catch (e) {
-        return mm2 + (monthOnlyFlag ? "" : "/" + d.getDate());
-      }
+    /* 날짜 칸은 27.03.22 - 27.03.24 형식 (2026-12-26 CHOI 지시).
+       날짜 미정 행사는 27.05.-- 처럼 월까지만 표시합니다. */
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+    function fmtYmd(d) {
+      return pad2(d.getFullYear() % 100) + "." + pad2(d.getMonth() + 1) + "." + pad2(d.getDate());
     }
     var rows = [];
     window.TEAFaiEvents.forEach(function (ev) {
-      var start, end, dateTxt, badgeM, badgeD, dday = null;
+      var start, end, dateTxt, badgeHtml, dday = null;
       if (ev.monthOnly) {
         start = new Date(ev.monthOnly.y, ev.monthOnly.m - 1, 1);
         end = new Date(ev.monthOnly.y, ev.monthOnly.m, 0);
         dateTxt = t("cal.monthOnly", { y: ev.monthOnly.y, m: ev.monthOnly.m });
-        badgeM = ev.monthOnly.y;
-        badgeD = fmtBadge(start, true);
+        badgeHtml = "__TBA_BADGE__";
       } else {
         start = parseDay(ev.start);
         end = parseDay(ev.end || ev.start);
         dateTxt = fmtDay(start, true) + (ev.end && ev.end !== ev.start ? " – " + fmtDay(end, false) : "");
-        badgeM = start.getFullYear();
-        badgeD = fmtBadge(start, false);
+        badgeHtml = '<span class="cal-badge-d">' + fmtYmd(start) + "</span>" +
+          (ev.end && ev.end !== ev.start
+            ? '<span class="cal-badge-e">- ' + fmtYmd(end) + "</span>" : "");
         dday = Math.round((start - today) / 86400000);
       }
       if (end < today) return;
@@ -751,13 +741,18 @@
         if (dday > 0) chip = '<span class="cal-dday">D-' + dday + "</span>";
         else chip = '<span class="cal-dday on">' + esc(t("cal.ongoing")) + "</span>";
       } else {
+        /* 날짜 미정: 날짜 칸에 '04월 (날짜 미정)' (2026-12-26 CHOI 지시) */
         var parts = dateTxt.split("·");
         metaTxt = parts[0].trim();
-        chip = '<span class="cal-dday tba">' + esc(parts.slice(1).join("·").trim()) + "</span>";
+        var tbaTxt = parts.slice(1).join("·").trim();
+        var monthTxt = pad2(ev.monthOnly.m) +
+          (lang === "ko" ? "월" : (lang === "ja" || lang === "zh-CN" || lang === "zh-TW" || lang === "yue") ? "月" : "");
+        badgeHtml = '<span class="cal-badge-d">' + esc(monthTxt) + "</span>" +
+          '<span class="cal-badge-e">(' + esc(tbaTxt) + ")</span>";
+        chip = '<span class="cal-dday tba" aria-hidden="true"></span>';
       }
       rows.push({ sort: start.getTime(), html:
-        '<div class="cal-item"><div class="cal-badge"><span class="cal-badge-y">' + esc(badgeM) +
-        '</span><span class="cal-badge-d">' + esc(badgeD) + '</span></div>' +
+        '<div class="cal-item"><div class="cal-badge">' + badgeHtml + "</div>" +
         '<div class="cal-txt"><b>' + esc(name) + "</b>" +
         (orig ? '<span class="cal-orig">' + esc(orig) + "</span>" : "") +
         '<span class="cal-meta">' + esc(metaTxt) + "</span></div>" +
@@ -13952,7 +13947,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1996", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1997", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });

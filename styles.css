@@ -7439,7 +7439,7 @@ h3 {
 }
 .cal-item {
   display: grid;
-  grid-template-columns: 70px minmax(0, 1.35fr) minmax(0, 0.9fr) 54px;
+  grid-template-columns: 88px minmax(0, 1.35fr) minmax(0, 0.9fr) 54px;
   align-items: center;
   gap: 16px;
   background: var(--paper-2);
@@ -7455,7 +7455,7 @@ h3 {
   padding: 6px 4px;
   line-height: 1.25;
 }
-.cal-badge-y { display: block; font-size: 11px; opacity: 0.75; }
+.cal-badge-e { display: block; font-size: 12.5px; font-weight: 600; opacity: 0.85; white-space: nowrap; }
 .cal-badge-d { display: block; font-size: 14px; font-weight: 700; white-space: nowrap; }
 .cal-txt { min-width: 0; display: flex; flex-direction: column; }
 .cal-txt b { font-size: 14.5px; word-break: keep-all; overflow-wrap: break-word; }
@@ -7481,13 +7481,15 @@ h3 {
 }
 .cal-dday.on { color: var(--paper); background: var(--amber); }
 .cal-dday.tba { white-space: normal; }
+.cal-dday.tba:empty { background: none; padding: 0; }
 @media (max-width: 480px) {
   .cal-item {
-    grid-template-columns: 64px minmax(0, 1.25fr) minmax(0, 0.85fr) 46px;
+    grid-template-columns: 82px minmax(0, 1.25fr) minmax(0, 0.85fr) 46px;
     gap: 10px;
     padding: 10px 8px;
   }
   .cal-badge-d { font-size: 13px; }
+  .cal-badge-e { font-size: 12px; }
   .cal-txt b { font-size: 13.5px; }
   .cal-meta { font-size: 11.5px; }
   .cal-place { font-size: 12px; }
