@@ -697,20 +697,28 @@
     }
     var locMap = { ind: "id", tur: "tr", yue: "zh-HK" };
     var loc = locMap[lang] || NAME_LOCALE[lang] || lang || "ko";
-    function fmtDay(d, withYear) {
+    /* 날짜 칸은 27.03.22(월) - 27.03.24(수) 형식 (2026-12-26 CHOI 지시).
+       요일은 현재 언어의 약어(한 글자 우선, 언어 관례대로)로 괄호 안에 넣습니다.
+       행사명 아래 날짜 줄은 배지와 중복이라 두지 않습니다. */
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+    function weekdayTxt(d) {
       try {
-        return new Intl.DateTimeFormat(loc, withYear
-          ? { year: "numeric", month: "short", day: "numeric", weekday: "short" }
-          : { month: "short", day: "numeric", weekday: "short" }).format(d);
+        var narrowFirst = (lang === "ko" || lang === "ja" || lang === "zh-CN" ||
+          lang === "zh-TW" || lang === "yue");
+        var s = new Intl.DateTimeFormat(loc,
+          { weekday: narrowFirst ? "narrow" : "short" }).format(d).replace(/\.$/, "");
+        if (Array.from(s).length > 4) {
+          s = new Intl.DateTimeFormat(loc, { weekday: "narrow" }).format(d);
+        }
+        return s;
       } catch (e) {
-        return (d.getMonth() + 1) + "/" + d.getDate();
+        return "";
       }
     }
-    /* 날짜 칸은 27.03.22 - 27.03.24 형식 (2026-12-26 CHOI 지시).
-       날짜 미정 행사는 27.05.-- 처럼 월까지만 표시합니다. */
-    function pad2(n) { return (n < 10 ? "0" : "") + n; }
     function fmtYmd(d) {
-      return pad2(d.getFullYear() % 100) + "." + pad2(d.getMonth() + 1) + "." + pad2(d.getDate());
+      var w = weekdayTxt(d);
+      return pad2(d.getFullYear() % 100) + "." + pad2(d.getMonth() + 1) + "." +
+        pad2(d.getDate()) + (w ? "(" + w + ")" : "");
     }
     var rows = [];
     window.TEAFaiEvents.forEach(function (ev) {
@@ -723,7 +731,6 @@
       } else {
         start = parseDay(ev.start);
         end = parseDay(ev.end || ev.start);
-        dateTxt = fmtDay(start, true) + (ev.end && ev.end !== ev.start ? " – " + fmtDay(end, false) : "");
         badgeHtml = '<span class="cal-badge-d">' + fmtYmd(start) + "</span>" +
           (ev.end && ev.end !== ev.start
             ? '<span class="cal-badge-e">- ' + fmtYmd(end) + "</span>" : "");
@@ -736,14 +743,12 @@
       /* 한 줄 열 배치: 날짜 | 행사명 | 장소 | D-DAY (2026-12-26 CHOI 지시).
          날짜 미정 행사는 D-DAY 자리에 날짜 미정 표시를 둡니다. */
       var chip = "";
-      var metaTxt = dateTxt;
       if (dday !== null) {
         if (dday > 0) chip = '<span class="cal-dday">D-' + dday + "</span>";
         else chip = '<span class="cal-dday on">' + esc(t("cal.ongoing")) + "</span>";
       } else {
         /* 날짜 미정: 날짜 칸에 '04월 (날짜 미정)' (2026-12-26 CHOI 지시) */
         var parts = dateTxt.split("·");
-        metaTxt = parts[0].trim();
         var tbaTxt = parts.slice(1).join("·").trim();
         var monthTxt = pad2(ev.monthOnly.m) +
           (lang === "ko" ? "월" : (lang === "ja" || lang === "zh-CN" || lang === "zh-TW" || lang === "yue") ? "月" : "");
@@ -754,8 +759,7 @@
       rows.push({ sort: start.getTime(), html:
         '<div class="cal-item"><div class="cal-badge">' + badgeHtml + "</div>" +
         '<div class="cal-txt"><b>' + esc(name) + "</b>" +
-        (orig ? '<span class="cal-orig">' + esc(orig) + "</span>" : "") +
-        '<span class="cal-meta">' + esc(metaTxt) + "</span></div>" +
+        (orig ? '<span class="cal-orig">' + esc(orig) + "</span>" : "") + "</div>" +
         '<div class="cal-place">' + esc(place) + "</div>" +
         chip + "</div>" });
     });
