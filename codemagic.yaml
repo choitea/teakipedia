@@ -15,6 +15,14 @@ workflows:
     environment:
       node: 22
       xcode: latest
+      # Secret CERTIFICATE_PRIVATE_KEY (2048-bit RSA PEM) must exist in
+      # this Codemagic variable group. Fresh Apple account has no
+      # distribution certificate yet; fetch-signing-files --create cannot
+      # create one without this key, so no provisioning profile is made
+      # and archive fails with '"App" requires a provisioning profile'
+      # (builds #2 and #3, 2026-12-25).
+      groups:
+        - code-signing
       vars:
         BUNDLE_ID: "io.github.choitea.teakipedia"
         XCODE_PROJECT: "ios-app/ios/App/App.xcodeproj"
@@ -44,24 +52,26 @@ workflows:
           npx cap sync ios
       - name: Set up code signing
         script: |
+          set -e
           keychain initialize
-          # If this fails with "Cannot save Signing Certificates without
-          # certificate private key", add a secret env var
-          # CERTIFICATE_PRIVATE_KEY (2048-bit RSA PEM) in a variable group
-          # named code-signing in Codemagic, and add to environment above:
-          #   groups:
-          #     - code-signing
-          # fetch-signing-files reads CERTIFICATE_PRIVATE_KEY automatically.
-          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
+          # --certificate-key is required on a fresh account: without it
+          # fetch-signing-files cannot create the distribution certificate
+          # ("Cannot save Signing Certificates without certificate private
+          # key"), no profile exists, and archive fails later.
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --certificate-key @env:CERTIFICATE_PRIVATE_KEY \
+            --create
           keychain add-certificates
-          # Build #2 failed at archive with '"App" requires a provisioning
-          # profile': use-profiles --project <relative path> did not patch
-          # the project. cd into the project directory so the tool
-          # auto-detects App.xcodeproj instead.
+          # cd into the project directory so use-profiles auto-detects
+          # App.xcodeproj (--project <relative path> did not patch it).
           cd ios-app/ios/App
           xcode-project use-profiles
-          # Fail here, not at archive, if no profile was applied.
-          grep -E 'PROVISIONING_PROFILE_SPECIFIER|DEVELOPMENT_TEAM|CODE_SIGN_STYLE' App.xcodeproj/project.pbxproj
+          # Fail here, not at archive, if no profile was applied. Check
+          # the specifier itself: DEVELOPMENT_TEAM alone is already in
+          # the project and must not let this pass.
+          grep -E 'PROVISIONING_PROFILE_SPECIFIER = "[^"]+"' App.xcodeproj/project.pbxproj
+          grep -E 'CODE_SIGN_STYLE = Manual' App.xcodeproj/project.pbxproj
       - name: Increment build number
         script: |
           cd ios-app/ios/App
