@@ -32,8 +32,10 @@ workflows:
           npm ci
       - name: Decode icon and splash images
         script: |
-          for f in $(find ios-app -name '*.png.b64'); do
-            base64 --decode "$f" > "${f%.b64}"
+          # macOS (BSD) base64: -D decodes, input/output via -i/-o.
+          # GNU form `base64 --decode file > out` fails on the Mac builder.
+          find ios-app -name '*.png.b64' -print0 | while IFS= read -r -d '' f; do
+            base64 -D -i "$f" -o "${f%.b64}"
           done
       - name: Embed web assets and sync Capacitor
         script: |
