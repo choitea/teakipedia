@@ -1,0 +1,66 @@
+# TEAKIPEDIA iOS — Codemagic cloud Mac build (no MacBook needed)
+# Codemagic app: choitea/teakipedia. iOS Capacitor shell lives in ios-app/;
+# web assets are this repo's root (main), embedded into the app at build time.
+# App Store Connect integration in Codemagic is named "Codemagic"
+# (API key role App Manager, registered 2026-12-25).
+# Start: Codemagic UI "Start new build" -> workflow ios-testflight,
+# or push a tag like ios-v1.2.7-1. Ordinary web pushes do not trigger it.
+workflows:
+  ios-testflight:
+    name: TEAKIPEDIA iOS TestFlight
+    max_build_duration: 120
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: Codemagic
+    environment:
+      node: 22
+      xcode: latest
+      vars:
+        BUNDLE_ID: "io.github.choitea.teakipedia"
+        XCODE_PROJECT: "ios-app/ios/App/App.xcodeproj"
+        XCODE_SCHEME: "App"
+    triggering:
+      events:
+        - tag
+      tag_patterns:
+        - pattern: "ios-v*"
+          include: true
+    scripts:
+      - name: Install dependencies
+        script: |
+          cd ios-app
+          npm ci
+      - name: Decode icon and splash images
+        script: |
+          for f in $(find ios-app -name '*.png.b64'); do
+            base64 --decode "$f" > "${f%.b64}"
+          done
+      - name: Embed web assets and sync Capacitor
+        script: |
+          cd ios-app
+          TEAKIPEDIA_WEB_SRC="$CM_BUILD_DIR" npm run copy:web
+          npx cap sync ios
+      - name: Set up code signing
+        script: |
+          keychain initialize
+          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create
+          keychain add-certificates
+          xcode-project use-profiles --project "$XCODE_PROJECT"
+      - name: Increment build number
+        script: |
+          cd ios-app/ios/App
+          agvtool new-version -all $(($(app-store-connect get-latest-app-store-build-number "$BUNDLE_ID" 2>/dev/null || echo 0) + 1))
+      - name: Build IPA
+        script: |
+          xcode-project build-ipa \
+            --project "$XCODE_PROJECT" \
+            --scheme "$XCODE_SCHEME"
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        # App Store submission stays manual after device checks.
+        submit_to_app_store: false
