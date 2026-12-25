@@ -706,6 +706,22 @@
         return (d.getMonth() + 1) + "/" + d.getDate();
       }
     }
+    /* 날짜 배지의 월은 01~09처럼 두 자리 숫자로 (2026-12-26 CHOI 지시) */
+    function fmtBadge(d, monthOnlyFlag) {
+      var mm = d.getMonth() + 1;
+      var mm2 = (mm < 10 ? "0" : "") + mm;
+      if (lang === "ko") return mm2 + "월" + (monthOnlyFlag ? "" : " " + d.getDate() + "일");
+      if (lang === "ja" || lang === "zh-CN" || lang === "zh-TW" || lang === "yue") {
+        return mm2 + "月" + (monthOnlyFlag ? "" : d.getDate() + "日");
+      }
+      try {
+        return new Intl.DateTimeFormat(loc, monthOnlyFlag
+          ? { month: "2-digit" }
+          : { month: "2-digit", day: "numeric" }).format(d);
+      } catch (e) {
+        return mm2 + (monthOnlyFlag ? "" : "/" + d.getDate());
+      }
+    }
     var rows = [];
     window.TEAFaiEvents.forEach(function (ev) {
       var start, end, dateTxt, badgeM, badgeD, dday = null;
@@ -714,21 +730,13 @@
         end = new Date(ev.monthOnly.y, ev.monthOnly.m, 0);
         dateTxt = t("cal.monthOnly", { y: ev.monthOnly.y, m: ev.monthOnly.m });
         badgeM = ev.monthOnly.y;
-        try {
-          badgeD = new Intl.DateTimeFormat(loc, { month: "short" }).format(start);
-        } catch (e) {
-          badgeD = ev.monthOnly.m + (lang === "ko" ? "월" : "");
-        }
+        badgeD = fmtBadge(start, true);
       } else {
         start = parseDay(ev.start);
         end = parseDay(ev.end || ev.start);
         dateTxt = fmtDay(start, true) + (ev.end && ev.end !== ev.start ? " – " + fmtDay(end, false) : "");
         badgeM = start.getFullYear();
-        try {
-          badgeD = new Intl.DateTimeFormat(loc, { month: "short", day: "numeric" }).format(start);
-        } catch (e) {
-          badgeD = (start.getMonth() + 1) + "/" + start.getDate();
-        }
+        badgeD = fmtBadge(start, false);
         dday = Math.round((start - today) / 86400000);
       }
       if (end < today) return;
@@ -13936,7 +13944,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1993", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1994", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
