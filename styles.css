@@ -7439,7 +7439,7 @@ h3 {
 }
 .cal-item {
   display: grid;
-  grid-template-columns: 70px minmax(0, 1.25fr) minmax(0, 0.8fr) auto;
+  grid-template-columns: 70px minmax(0, 1.35fr) minmax(0, 0.9fr) 54px;
   align-items: center;
   gap: 16px;
   background: var(--paper-2);
@@ -7483,7 +7483,7 @@ h3 {
 .cal-dday.tba { white-space: normal; }
 @media (max-width: 480px) {
   .cal-item {
-    grid-template-columns: 64px minmax(0, 1.15fr) minmax(0, 0.75fr) auto;
+    grid-template-columns: 64px minmax(0, 1.25fr) minmax(0, 0.85fr) 46px;
     gap: 10px;
     padding: 10px 8px;
   }
