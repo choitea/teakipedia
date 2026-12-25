@@ -173,7 +173,8 @@
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
     reading: { files: ["reading.js?v=2165", "reading-i18n.js?v=2165", "reading-i18n-zh.js?v=2165", "green-reading.js?v=2165"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
-    deep: { file: "deep.js", global: "TEAFaiDeep" }
+    deep: { file: "deep.js", global: "TEAFaiDeep" },
+    events: { file: "events.js?v=1", global: "TEAFaiEvents" }
   };
   var lazyState = {};
   var lazyWaiters = {};
@@ -676,6 +677,82 @@
     return out;
   }
 
+  /* 차 행사 캘린더 (events.js) — 차 뉴스와 용어사전 사이 (2026-12-26 CHOI 지시).
+     다가오는 행사를 날짜순으로 보여 주고, 지난 행사는 숨깁니다. */
+  function calendarSectionHtml() {
+    var head =
+      '<h2 class="culture-cat">' + esc(t("cal.title")) + "</h2>" +
+      '<p class="course-sub cal-lead">' + esc(t("cal.lead")) + "</p>";
+    if (!window.TEAFaiEvents) {
+      ensureLazy("events", function () {
+        if (currentView === "culture" && !cultureOpenId && !glossaryOpen) renderCulture();
+      });
+      return head;
+    }
+    var today = new Date();
+    today.setHours(0, 0, 0, 0);
+    function parseDay(s) {
+      var p = String(s || "").split("-");
+      return new Date(+p[0], (+p[1] || 1) - 1, +p[2] || 1);
+    }
+    var locMap = { ind: "id", tur: "tr", yue: "zh-HK" };
+    var loc = locMap[lang] || NAME_LOCALE[lang] || lang || "ko";
+    function fmtDay(d, withYear) {
+      try {
+        return new Intl.DateTimeFormat(loc, withYear
+          ? { year: "numeric", month: "short", day: "numeric", weekday: "short" }
+          : { month: "short", day: "numeric", weekday: "short" }).format(d);
+      } catch (e) {
+        return (d.getMonth() + 1) + "/" + d.getDate();
+      }
+    }
+    var rows = [];
+    window.TEAFaiEvents.forEach(function (ev) {
+      var start, end, dateTxt, badgeM, badgeD, dday = null;
+      if (ev.monthOnly) {
+        start = new Date(ev.monthOnly.y, ev.monthOnly.m - 1, 1);
+        end = new Date(ev.monthOnly.y, ev.monthOnly.m, 0);
+        dateTxt = t("cal.monthOnly", { y: ev.monthOnly.y, m: ev.monthOnly.m });
+        badgeM = ev.monthOnly.y;
+        try {
+          badgeD = new Intl.DateTimeFormat(loc, { month: "short" }).format(start);
+        } catch (e) {
+          badgeD = ev.monthOnly.m + (lang === "ko" ? "월" : "");
+        }
+      } else {
+        start = parseDay(ev.start);
+        end = parseDay(ev.end || ev.start);
+        dateTxt = fmtDay(start, true) + (ev.end && ev.end !== ev.start ? " – " + fmtDay(end, false) : "");
+        badgeM = start.getFullYear();
+        try {
+          badgeD = new Intl.DateTimeFormat(loc, { month: "short", day: "numeric" }).format(start);
+        } catch (e) {
+          badgeD = (start.getMonth() + 1) + "/" + start.getDate();
+        }
+        dday = Math.round((start - today) / 86400000);
+      }
+      if (end < today) return;
+      var name = lang === "ko" ? ev.name.ko : ev.name.en || ev.name.ko;
+      var orig = ev.name.orig && ev.name.orig !== name ? ev.name.orig : "";
+      var place = lang === "ko" ? ev.place.ko : ev.place.en || ev.place.ko;
+      var chip = "";
+      if (dday !== null) {
+        if (dday > 0) chip = '<span class="cal-dday">D-' + dday + "</span>";
+        else chip = '<span class="cal-dday on">' + esc(t("cal.ongoing")) + "</span>";
+      }
+      rows.push({ sort: start.getTime(), html:
+        '<div class="cal-item"><div class="cal-badge"><span class="cal-badge-y">' + esc(badgeM) +
+        '</span><span class="cal-badge-d">' + esc(badgeD) + '</span></div>' +
+        '<div class="cal-txt"><b>' + esc(name) + "</b>" +
+        (orig ? '<span class="cal-orig">' + esc(orig) + "</span>" : "") +
+        '<span class="cal-meta">' + esc(dateTxt) + " · " + esc(place) + "</span></div>" +
+        chip + "</div>" });
+    });
+    if (!rows.length) return "";
+    rows.sort(function (a, b) { return a.sort - b.sort; });
+    return head + '<div class="cal-list">' + rows.map(function (r) { return r.html; }).join("") + "</div>";
+  }
+
   function renderCulture() {
     var listEl = $("#cultureList");
     var detailEl = $("#cultureDetail");
@@ -800,6 +877,7 @@
     listEl.hidden = false;
     var out = "";
     out += newsSectionHtml();
+    out += calendarSectionHtml();
     out += '<div id="adSlotCulture" class="ad-slot" hidden></div>';
     /* 용어사전·차 지식 퀴즈 2열: 제목·설명·버튼 줄 맞춤 (2026-12-22 CHOI 손그림) */
     out +=
@@ -13858,7 +13936,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1991", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=1992", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
