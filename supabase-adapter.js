@@ -821,7 +821,7 @@ window.TeaFaiSupabase = (function () {
       }
       /* 방문 1건마다 유입도 1건이어야 합니다. 유입 경로가 비어 집계에서 빠진
          방문(referrer 없음)은 직접 접속으로 보고 티키피디아 아이콘에 더해
-         오늘 방문 합계와 오늘 유입 합계를 1:1로 맞춥니다. */
+         방문 합계(오늘·누적)와 유입 합계를 1:1로 맞춥니다. */
       if (expectedTotal != null && sum < expectedTotal) {
         if (!merged["teakipedia|"]) { merged["teakipedia|"] = { p: { key: "teakipedia" }, n: 0 }; order.push("teakipedia|"); }
         merged["teakipedia|"].n += expectedTotal - sum;
@@ -846,11 +846,17 @@ window.TeaFaiSupabase = (function () {
        오늘 유입은 오늘 방문 합계(국가 표시 합계)와 1:1로 맞추기 위해
        방문 통계를 함께 읽어 기대 합계를 넘깁니다. */
     return request("POST", "rpc/visit_stats_v2", {}, null, "return=representation").then(function (res) {
-      var expected = null;
-      if (res && res.ok && res.data) expected = sumKnown(res.data.today_by_country, res.data.today);
+      var expected = null, expectedTotal = null;
+      if (res && res.ok && res.data) {
+        expected = sumKnown(res.data.today_by_country, res.data.today);
+        /* 누적 유입도 누적 방문 표시 숫자와 1:1로 맞춥니다. 유입 경로가
+           기록되지 않은 옛 방문과의 차이는 전부 티키피디아 직접 접속으로
+           보고 티키피디아 아이콘에 더합니다(2026-12-25 CHOI 지시). */
+        expectedTotal = sumKnown(res.data.total_by_country, res.data.total);
+      }
       return Promise.all([
         fillReferrerLine("rpc/referrer_stats", ".referrer-stats", footerLabel("footer.referrerToday","오늘 유입 경로"), expected),
-        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", footerLabel("footer.referrerTotal","누적 유입 경로"))
+        fillReferrerLine("rpc/referrer_stats_total", ".referrer-stats-total", footerLabel("footer.referrerTotal","누적 유입 경로"), expectedTotal)
       ]);
     }).catch(function () {
       return Promise.all([
