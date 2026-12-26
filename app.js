@@ -2471,7 +2471,10 @@
     kids.forEach(function (el) {
       if (el.hidden) return;
       var full = el.classList.contains("group-head") ||
-        el.classList.contains("ad-slot") || el.classList.contains("empty");
+        el.classList.contains("ad-slot") || el.classList.contains("empty") ||
+        el.classList.contains("req-card") ||
+        (el.classList.contains("tea-card") &&
+          (el.classList.contains("open") || el.classList.contains("is-group")));
       el.style.position = "absolute";
       el.style.width = (full ? W : colW) + "px";
     });
@@ -2480,7 +2483,10 @@
     kids.forEach(function (el) {
       if (el.hidden) return;
       var full = el.classList.contains("group-head") ||
-        el.classList.contains("ad-slot") || el.classList.contains("empty");
+        el.classList.contains("ad-slot") || el.classList.contains("empty") ||
+        el.classList.contains("req-card") ||
+        (el.classList.contains("tea-card") &&
+          (el.classList.contains("open") || el.classList.contains("is-group")));
       var h = el.offsetHeight;
       var cs = window.getComputedStyle ? window.getComputedStyle(el) : null;
       var mt = cs ? parseFloat(cs.marginTop) || 0 : 0;
@@ -6047,13 +6053,6 @@
       cards.forEach(function (item) {
         out.push(cardHtml(item));
       });
-      /* 분류마다 마지막 칸에 없는 차 요청 카드 (2026-12-13 CHOI).
-         전체 보기에서는 분류별로 하나씩 두고, 분류를 골랐을 때는
-         목록 끝의 카드가 그 역할을 합니다. 검색 중에는 결과 맨 끝에
-         한 번만 둡니다. */
-      if (guideState.filter === "all" && !q && !guideState.mark && !guideState.focus) {
-        out.push(teaRequestHtml(""));
-      }
       /* 광고칸은 분류마다 목록 하단에 둡니다 (2026-12-13 CHOI).
          전체 보기에서는 분류 섹션 끝마다, 분류를 골랐을 때는 그 목록
          하단(요청 카드 앞)에 같은 슬롯이 나옵니다. 검색·보유 등
@@ -6086,8 +6085,10 @@
       watchTeaMasonry(list);
       return;
     }
-    if (!guideState.focus && (!guideState.mark || q) &&
-        !(guideState.filter === "all" && !q && !guideState.mark)) {
+    /* 없는 차 요청 박스는 모든 차종·분류에서 똑같이 목록 제일 밑줄에
+       한 번만 둡니다 (2026-12-26 CHOI). 그리드 칸을 차지해 펼친
+       카드를 좁게 만들지 않도록 전체 폭 줄로 뺍니다. */
+    if (!guideState.focus) {
       out.push(teaRequestHtml(guideState.q.trim()));
     }
     list.innerHTML = out.join("");

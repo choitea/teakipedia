@@ -11954,3 +11954,30 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
    모드 버튼을 눌러도 안 바뀌어 보이던 문제. */
 :root[data-theme="light"] { color-scheme: only light; }
 :root[data-theme="dark"] { color-scheme: only dark; }
+
+/* ---------- 없는 차 요청 박스 제일 밑줄 + 낮은 해상도 펼친 카드
+   (2026-12-26 CHOI) ----------
+   요청 박스가 그리드 칸을 차지해 펼친 카드를 좁게 만들지 않도록
+   목록 제일 밑 전체 폭 한 줄로 두고, 펼친 카드는 낮은 해상도·
+   좁은 웹에서도 전체 폭으로 옆으로 퍼지게 합니다. */
+#teaList .req-card {
+  grid-column: 1 / -1;
+  width: auto;
+  aspect-ratio: auto;
+  min-height: 0;
+  margin: 0;
+}
+#teaList .tea-card.open,
+#teaList .tea-card.is-group {
+  grid-column: 1 / -1;
+}
+#teaList .tea-card .tea-head { align-items: flex-start; }
+#teaList .tea-card .tea-thumb,
+#teaList .tea-card .tea-glyph,
+#teaList .tea-card .tea-save,
+#teaList .tea-card .tea-share { flex: 0 0 auto; }
+#teaList .tea-card .tea-title { min-width: 0; }
+#teaList .tea-card .tea-title b {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
