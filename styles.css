@@ -11931,3 +11931,20 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
   #teaList .tea-card.open .tea-facts { gap: 28px; }
   #teaList .tea-card.open .tea-oneline { max-width: 72ch; }
 }
+
+/* ---------- 국기·로고 이미지 자동 다크 제외 (2026-12-26 CHOI) ----------
+   웨일 등 브라우저 자동 다크 모드가 SVG 국기의 흰 바탕을 어둡게
+   바꿔 투명해 보이던 문제. 국기·로고는 원래 색 그대로 둡니다. */
+.lang-open-flag,
+.lang-flag,
+.visit-flag-img {
+  background: #fff;
+  color-scheme: only light;
+  forced-color-adjust: none;
+}
+.brand-mark,
+.sp-mark,
+.comm-sitemap-logo {
+  color-scheme: only light;
+  forced-color-adjust: none;
+}
