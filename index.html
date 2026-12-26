@@ -1176,6 +1176,10 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
+              return load("daily-tea-20261226.js?v=1");
+            })
+            .then(function (ok) {
+              if (ok === false) { showOffline(); return false; }
               return load("app.js?v=1342");
             })
             .then(function (ok) {
@@ -1192,7 +1196,7 @@
                 document.head.appendChild(font);
                 Promise.all([
                   load("supabase-adapter.js?v=1184"),
-                  load("sensory.js?v=7"),
+                  load("sensory.js?v=8"),
                   load("features.js?v=1066"),
                   load("quotes.js?v=1")
                 ]).then(function () {

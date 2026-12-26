@@ -30,3 +30,12 @@ window.TEAFaiSensory["herb-lotus-flower"]=[5, 2, 1, 0, 0, 2, 4, 1, 3, 1, 0, 4];
 window.TEAFaiSensoryExtra = window.TEAFaiSensoryExtra || {};
 window.TEAFaiSensoryExtra["herb-plum-blossom"] = [[5, 2, 1, 0.75, 1, 2, 3, 2, 3, 1, 0.75, 4], [5, 2, 1, 1, 0.75, 2, 3, 2, 3, 1, 1, 4]];
 window.TEAFaiSensoryExtra["herb-lotus-flower"] = [[5, 2, 1, 0.75, 1, 2, 4, 1, 3, 1, 0.75, 4], [5, 2, 1, 1, 0.75, 2, 4, 1, 3, 1, 1, 4]];
+
+/* 칡·이반차이 추가 (2026-12-26): 관능 평가 3회 시작 — 기본 1개 + 추가 2개.
+   0인 요소만 0.5~1.0점으로 채워 표시 평균이 0.3~0.7점이 되게 하고,
+   나머지 요소는 기본 평가와 같게 두어 평균을 유지합니다. */
+window.TEAFaiSensory["herb-kudzu-root"]=[0,1,3,1,4,1,3,0,2,3,4,2];
+window.TEAFaiSensory["herb-ivan-chai"]=[3,3,1,1,0,2,4,1,3,1,1,3];
+window.TEAFaiSensoryExtra = window.TEAFaiSensoryExtra || {};
+window.TEAFaiSensoryExtra["herb-kudzu-root"] = [[0.75,1,3,1,4,1,3,0.5,2,3,4,2],[1,1,3,1,4,1,3,0.5,2,3,4,2]];
+window.TEAFaiSensoryExtra["herb-ivan-chai"] = [[3,3,1,1,0.75,2,4,1,3,1,1,3],[3,3,1,1,1,2,4,1,3,1,1,3]];
