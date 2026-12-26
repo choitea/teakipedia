@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "disclosure": {
     "ko": "쿠팡파트너스 활동의 일환으로, 이 링크를 통해 구매하시면 일정액의 수수료를 받습니다.",
     "en": "As a Coupang Partners affiliate, we receive a small commission when you buy through this link.",
@@ -1406,6 +1406,178 @@
         "herb-honeybush"
       ],
       "thumb": "images/store/coupang-honeybush-200.svg"
+    },
+    {
+      "id": "coupang-gyokuro-yame-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "녹차",
+        "en": "Green tea",
+        "zh-CN": "绿茶",
+        "zh-TW": "綠茶"
+      },
+      "title": {
+        "ko": "Yame 옥로차 교쿠로 녹차 100g",
+        "en": "Yame gyokuro green tea, 100 g",
+        "zh-CN": "Yame 玉露绿茶 100g",
+        "zh-TW": "Yame 玉露綠茶 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 40000,
+      "url": "https://www.coupang.com/vp/products/7926899919?itemId=21793187519&vendorItemId=87518855220&lptag=AF2343239",
+      "coupang": {
+        "product_id": "7926899919"
+      },
+      "tea_ids": [
+        "green-gyokuro"
+      ],
+      "thumb": "images/store/coupang-gyokuro-yame-100.svg"
+    },
+    {
+      "id": "coupang-smith-meadow-15",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "스티븐스미스티메이커 메도우 1.6g 15개입",
+        "en": "Steven Smith Teamaker Meadow, 1.6 g × 15",
+        "zh-CN": "Steven Smith Teamaker Meadow 花草茶 1.6g×15",
+        "zh-TW": "Steven Smith Teamaker Meadow 花草茶 1.6g×15"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 25970,
+      "url": "https://www.coupang.com/vp/products/8181822513?itemId=296191&vendorItemId=83262149448&lptag=AF2343239",
+      "coupang": {
+        "product_id": "8181822513"
+      },
+      "thumb": "images/store/coupang-smith-meadow-15.svg"
+    },
+    {
+      "id": "coupang-mlesna-rose-30",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "홍차",
+        "en": "Black tea",
+        "zh-CN": "红茶",
+        "zh-TW": "紅茶"
+      },
+      "title": {
+        "ko": "믈레즈나 장미향 홍차 2g 30개입",
+        "en": "Mlesna rose-flavoured black tea, 2 g × 30",
+        "zh-CN": "Mlesna 玫瑰香红茶 2g×30",
+        "zh-TW": "Mlesna 玫瑰香紅茶 2g×30"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 13260,
+      "url": "https://www.coupang.com/vp/products/6333217208?itemId=13252581470&vendorItemId=80510431190&lptag=AF2343239",
+      "coupang": {
+        "product_id": "6333217208"
+      },
+      "tea_ids": [
+        "herb-rose"
+      ],
+      "thumb": "images/store/coupang-mlesna-rose-30.svg"
+    },
+    {
+      "id": "coupang-yogi-honey-lavender",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "요기티 허니 라벤더 릴리프 카페인 프리",
+        "en": "Yogi Tea Honey Lavender Stress Relief, caffeine free",
+        "zh-CN": "Yogi Tea 蜂蜜薰衣草花草茶（无咖啡因）",
+        "zh-TW": "Yogi Tea 蜂蜜薰衣草花草茶（無咖啡因）"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 12250,
+      "url": "https://www.coupang.com/vp/products/7092695023?itemId=21193793958&vendorItemId=84845735546&lptag=AF2343239",
+      "coupang": {
+        "product_id": "7092695023"
+      },
+      "tea_ids": [
+        "herb-lavender"
+      ],
+      "thumb": "images/store/coupang-yogi-honey-lavender.svg"
+    },
+    {
+      "id": "coupang-itoen-barley-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 10,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "이토엔 미네랄 무기차 스틱형 100봉입",
+        "en": "Ito En mineral mugicha barley tea sticks, 100 packs",
+        "zh-CN": "伊藤园 矿物质麦茶棒装 100包",
+        "zh-TW": "伊藤園 礦物質麥茶棒裝 100包"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 28000,
+      "url": "https://www.coupang.com/vp/products/6913990266?itemId=19979170506&vendorItemId=96025492448&lptag=AF2343239",
+      "coupang": {
+        "product_id": "6913990266"
+      },
+      "tea_ids": [
+        "herb-barley"
+      ],
+      "thumb": "images/store/coupang-itoen-barley-100.svg"
     }
   ],
   "books": [
