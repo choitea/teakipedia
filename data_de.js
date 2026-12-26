@@ -3558,22 +3558,6 @@ window.TEAFaiDataDe = (function () {
     "keep": "Verschlossen an einem kühlen, trockenen Ort aufbewahren.",
     "keywords": "Jasmin Blumentee Fuzhou koffeinfrei"
   },
-  "herb-orangeblossom": {
-    "name": "Orangenblüte",
-    "oneLine": "Die weiße Blüte des Bitterorangenbaums — ein mediterraner Blumentee mit elegantem, neroliartigem weißblumigem Duft.",
-    "oxidation": "Keine · koffeinfrei",
-    "ratioNote": "2 g auf 200 ml",
-    "rounds": "2 Aufgüsse",
-    "steepBasis": "85 °C für 4 Minuten.",
-    "origin": "Bitterorangenbäume blühen im Frühling rund um das Mittelmeer. Die Blüten werden getrocknet.",
-    "process": "Die Blüten werden gepflückt, im Schatten getrocknet und in Wasser aufgebrüht, das heiß, aber nicht kochend ist.",
-    "story": "Sie geht in beruhigende Mischungen bei Dammann und Mariage Frères sowie in Celestials Sleepytime ein, und rund um Mittelmeer und Nahen Osten aromatisiert Orangenblütenwasser seit Langem Getränke und Desserts.",
-    "flavor": "Ein eleganter weißblumiger Duft wie Neroli mit schwacher Honigsüße.",
-    "pairing": "Gut zu Madeleines und Mandelkeksen. Die feine Blumennote hebt schlichte Süße. Starke Kaffeearomen vermeiden, die damit kollidieren.",
-    "brewTip": "Zu heißes Wasser macht ihn bitter und schwach — etwa 85 °C sind am besten.",
-    "keep": "Verschlossen an einem kühlen, trockenen Ort aufbewahren.",
-    "keywords": "Orangenblüte Neroli mediterraner Blumentee"
-  },
   "herb-linden": {
     "name": "Lindenblüte",
     "oneLine": "Die Blüte, die europäische Abende beruhigt — Lindenblüten mit weichem Honigduft, die klassische Blume des Gute-Nacht-Kräutertees.",
@@ -7517,7 +7501,7 @@ window.TEAFaiDataDe = (function () {
     "ratioNote": "3 g auf 200 ml",
     "rounds": "3 Aufgüsse",
     "steepBasis": "80–90 °C für 2 Minuten, dann 1,5, dann 2.",
-    "origin": "Die Blüten werden in Zitrusgebieten wie Suzhou, Fuzhou und Jinhua gesammelt. Erntezeitpunkt und Trocknungszustand entscheiden über den Geschmack.",
+    "origin": "Bitterorangenbäume blühen im Frühling rund um das Mittelmeer. Die Blüten werden getrocknet. Die Blüten werden in Zitrusgebieten wie Suzhou, Fuzhou und Jinhua gesammelt. Erntezeitpunkt und Trocknungszustand entscheiden über den Geschmack.",
     "process": "Kurz vor dem Öffnen gepflückte Knospen werden sortiert und langsam bei niedriger Temperatur getrocknet. Ihre dicken Blütenblätter geben das Aroma allmählich ab, daher ist Trocknen ohne Abstumpfen von Farbe oder Duft das entscheidende Urteil.",
     "story": "Ruhiger als Jasmin, mit klarem Zitruscharakter. Langes Ziehen verstärkt die Schalenbitterkeit, daher kurz aufgießen, um die Klarheit zu bewahren.",
     "flavor": "Blassgoldener Aufguss mit Zitrusblütenduft, leichter Schalenbitterkeit, dann Süße. Künstliche Zitrusnoten deuten auf zugesetzten Duft hin.",

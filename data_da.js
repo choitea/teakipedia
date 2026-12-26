@@ -3482,21 +3482,6 @@ window.TEAFaiDataDa = (function () {
       "brewTip": "Hold den ca. 85 °C og kort, så duften forbliver sød, ikke tung.",
       "keep": "Forseglet, på et køligt, tørt sted."
     },
-    "herb-orangeblossom": {
-      "name": "Appelsinblomst",
-      "oneLine": "Den hvide blomst af pomeranstræet — en middelhavs-blomsterte med en elegant neroli-agtig hvid-blomsterduft.",
-      "oxidation": "Ingen · koffeinfri",
-      "ratioNote": "2 g til 200 ml",
-      "rounds": "2 trækninger",
-      "steepBasis": "85 °C i 4 minutter.",
-      "origin": "Berømt oprindelse: Frankrig (southern France).",
-      "process": "Blomster plukkes, skyggetørres og trækkes i vand, der er varmt, men ikke kogende.",
-      "story": "Den går i beroligende blandinger hos Dammann og Mariage Frères og i Celestials Sleepytime, og overalt i Middelhavet og Mellemøsten har appelsinblomstvand længe smagt drikke og desserter.",
-      "flavor": "En elegant hvid-blomsterduft som neroli med en svag honningsødme.",
-      "pairing": "God med madeleines og mandelkiks. Den raffinerede blomsternote løfter enkel sødme. Undgå stærke kaffesmage, som støder sammen.",
-      "brewTip": "Vand for varmt gør den bitter og svag — ca. 85 °C er bedst.",
-      "keep": "Forseglet, på et køligt, tørt sted."
-    },
     "herb-linden": {
       "name": "Lind",
       "oneLine": "Blomsten, der beroliger europæiske aftener — lindetræblomst med en blød honninget duft, den klassiske sengetids-tisane-blomst.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataDa = (function () {
       "ratioNote": "3 g til 200 ml",
       "rounds": "3 brygninger",
       "steepBasis": "80–90 °C i 2 minutter, derefter 1,5, derefter 2.",
-      "origin": "Blomsterne samles i citrusdistrikter såsom Suzhou, Fuzhou og Jinhua. Plukningsøjeblik og tørringstilstand afgør smagen.",
+      "origin": "Berømt oprindelse: Frankrig (southern France). Blomsterne samles i citrusdistrikter såsom Suzhou, Fuzhou og Jinhua. Plukningsøjeblik og tørringstilstand afgør smagen.",
       "process": "Blomster plukket, som knopper er ved at åbne sig, sorteres og tørres langsomt ved lav temperatur. Deres tykke kronblade frigiver aroma gradvist, så tørring uden at gøre farve eller duft mat er den afgørende bedømmelse.",
       "story": "Roligere end jasmin med klar citruskarakter. Lang trækning styrker skalbitterhed, så bryg kort for at bevare klarheden.",
       "flavor": "Bleg gylden væske med citrusblomstduft, let skalbitterhed, derefter sødme. Kunstige citrusnoter antyder tilsat duft.",

@@ -3620,22 +3620,6 @@ window.TEAFaiDataEs = (function () {
     "keep": "Sellado, en lugar fresco y seco.",
     "keywords": "jasmine jazmin te de flores sin cafeina"
   },
-  "herb-orangeblossom": {
-    "name": "Flor de azahar",
-    "oneLine": "La flor blanca del naranjo amargo — una infusión floral mediterránea con elegante aroma a neroli.",
-    "oxidation": "Sin oxidación · sin cafeína",
-    "ratioNote": "2 g por 200 ml",
-    "rounds": "2 veces",
-    "steepBasis": "85 °C durante 4 minutos.",
-    "origin": "Los naranjos amargos florecen en torno al Mediterráneo en primavera. Las flores se secan.",
-    "process": "Las flores se recogen, se secan a la sombra y se infusionan en agua caliente sin hervir.",
-    "story": "Entra en las mezclas calmantes de Dammann y Mariage Frères y en el Sleepytime de Celestial; en el Mediterráneo y Oriente Medio el agua de azahar aromatiza bebidas y postres desde hace siglos.",
-    "flavor": "Elegante aroma floral blanco como el neroli, con dulzor tenue a miel.",
-    "pairing": "Bien con magdalenas y galletas de almendra. Evita sabores fuertes de café.",
-    "brewTip": "El agua demasiado caliente lo amarga y apaga: unos 85 °C es lo mejor.",
-    "keep": "Sellado, en lugar fresco y seco.",
-    "keywords": "orange blossom azahar neroli"
-  },
   "herb-linden": {
     "name": "Tila (Linden)",
     "oneLine": "La flor que calma las tardes europeas — flor de tilo con suave aroma a miel, la clásica flor de infusión para dormir.",
@@ -7579,14 +7563,14 @@ window.TEAFaiDataEs = (function () {
       "ratioNote": "3 g para 200 ml",
       "rounds": "3 infusiones",
       "steepBasis": "80–90 °C durante 2 minutos, luego 1,5, luego 2.",
-      "origin": "Las flores se recogen en distritos cítricos como Suzhou, Fuzhou y Jinhua. El momento de recogida y la condición de secado deciden el sabor.",
+      "origin": "Los naranjos amargos florecen en torno al Mediterráneo en primavera. Las flores se secan. Las flores se recogen en distritos cítricos como Suzhou, Fuzhou y Jinhua. El momento de recogida y la condición de secado deciden el sabor.",
       "process": "Las flores recogidas cuando los capullos están a punto de abrirse se clasifican y se secan lentamente a baja temperatura. Sus pétalos gruesos liberan el aroma gradualmente, así que secar sin apagar el color ni el aroma es el juicio clave.",
       "story": "Más calmado que el jazmín, con claro carácter cítrico. Una infusión larga refuerza el amargor de la cáscara, así que infusione brevemente para mantener la claridad.",
       "flavor": "Licor dorado pálido con aroma a flor de cítrico, ligero amargor de cáscara y luego dulzor. Las notas cítricas artificiales sugieren fragancia añadida.",
       "pairing": "Le van bien la tarta de limón, los dulces de yuzu y la tarta de queso sencilla. El aroma de la flor se enlaza con la acidez del postre mientras el amargor suave limpia la riqueza. El curry fuerte o la comida ahumada choca con el aroma, así que evite esas combinaciones.",
       "brewTip": "Infusione brevemente cerca de 85 °C para mantener el brillo; una infusión larga refuerza el amargor de la cáscara.",
       "keep": "El aroma de la flor de cítrico es vulnerable al oxígeno y la humedad. Selle, guarde fresco y seco, y termine en pocos meses tras abrirlo.",
-      "keywords": "flor de naranjo amargo daidaihua té herbal sin cafeína suzhou flor cítrica"
+      "keywords": "flor de naranjo amargo daidaihua té herbal sin cafeína suzhou flor cítrica orange blossom azahar neroli"
   },
   "herb-azalea": {
       "name": "Té de flor de azalea",

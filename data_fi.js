@@ -3482,21 +3482,6 @@ window.TEAFaiDataFi = (function () {
       "brewTip": "Pidä noin 85 °C:ssa ja lyhyenä tuoksun pysymiseksi makeana, ei raskaana.",
       "keep": "Suljettuna viileässä kuivassa paikassa."
     },
-    "herb-orangeblossom": {
-      "name": "Appelsiininkukka",
-      "oneLine": "Kitkerän appelsiinipuun valkoinen kukka — välimerellinen kukkatee elegantilla nerolimaisella valkoisen kukan tuoksulla.",
-      "oxidation": "Ei lainkaan · kofeiiniton",
-      "ratioNote": "2 g / 200 ml",
-      "rounds": "2 haudutusta",
-      "steepBasis": "85 °C 4 minuuttia.",
-      "origin": "Kuuluisa alkuperä: Ranska (southern France).",
-      "process": "Kukat poimitaan, varjossa kuivataan ja haudutetaan kuumassa mutta ei kiehuvassa vedessä.",
-      "story": "Se menee rauhoittaviin sekoituksiin Dammannissa ja Mariage Frèresissä ja Celestialin Sleepytimeen, ja ympäri Välimerta ja Lähi-itää appelsiininkukkavesi on pitkään aromatisoitunut juomia ja jälkiruokia.",
-      "flavor": "Eleganttia valkoisen kukan tuoksua kuin nerolissa hennolla hunajan makeudella.",
-      "pairing": "Hyvä madeleinejen ja mantelikeksien kanssa. Hienostunut kukkasävy nostaa yksinkertaista makeutta. Vältä vahvoja kahvimakuja, jotka törmäävät.",
-      "brewTip": "Liian kuuma vesi tekee siitä kitkerän ja hennon — noin 85 °C on paras.",
-      "keep": "Suljettuna viileässä kuivassa paikassa."
-    },
     "herb-linden": {
       "name": "Lehmus",
       "oneLine": "Kukka, joka rauhoittaa eurooppalaisia iltoja — lehmuksen kukinta pehmeällä hunajaisella tuoksulla, klassinen nukkumaanmenon yrttijuoman kukka.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataFi = (function () {
       "ratioNote": "3 g / 200 ml",
       "rounds": "3 haudutusta",
       "steepBasis": "80–90 °C, 2 minuuttia, sitten 1,5, sitten 2.",
-      "origin": "Kukat kerätään sitrusalueilta, kuten Suzhousta, Fuzhousta ja Jinhuasta. Poimintahetki ja kuivauksen kunto ratkaisevat maun.",
+      "origin": "Kuuluisa alkuperä: Ranska (southern France). Kukat kerätään sitrusalueilta, kuten Suzhousta, Fuzhousta ja Jinhuasta. Poimintahetki ja kuivauksen kunto ratkaisevat maun.",
       "process": "Silmut, jotka ovat juuri avautumassa, poimitaan, lajitellaan ja kuivataan hitaasti matalassa lämpötilassa. Niiden paksut terälehdet vapauttavat tuoksua vähitellen, joten kuivaus ilman värin tai tuoksun himmentämistä on keskeinen arvio.",
       "story": "Rauhallisempi kuin jasmiini, selkeällä sitruksen luonteella. Pitkä haudutus vahvistaa kuoren karvautta, joten hauduta lyhyesti kirkkauden säilyttämiseksi.",
       "flavor": "Vaalean kultainen liemi, jossa on sitruskukan tuoksua, kevyttä kuoren karvautta, sitten makeutta. Keinotekoiset sitrusvivahteet viittaavat lisättyyn tuoksuun.",
