@@ -3620,22 +3620,6 @@ window.TEAFaiDataMs = (function () {
     "keep": "Bertutup rapat di tempat sejuk dan kering.",
     "keywords": "jasmine melati teh bunga tanpa kafein"
   },
-  "herb-orangeblossom": {
-    "name": "Orange Blossom",
-    "oneLine": "Bunga putih pokok oren pahit — teh bunga Mediterranean beraroma bunga putih elegan seperti neroli.",
-    "oxidation": "Tiada pengoksidaan · tanpa kafein",
-    "ratioNote": "2 g untuk 200 ml",
-    "rounds": "2 kali",
-    "steepBasis": "85 °C selama 4 minit.",
-    "origin": "Pokok oren pahit berbunga di sekitar Mediterranean pada musim bunga. Bunganya dikeringkan.",
-    "process": "Bunga dipetik, dikeringkan di tempat teduh, diseduh air panas yang tidak mendidih.",
-    "story": "Ia masuk blend penenang Dammann dan Mariage Frères serta Sleepytime Celestial; di Mediterranean dan Timur Tengah, air bunga oren lama digunakan dalam minuman dan pencuci mulut.",
-    "flavor": "Aroma bunga putih elegan seperti neroli dengan manis madu samar.",
-    "pairing": "Sesuai dengan madeleine dan biskut badam. Elakkan perisa kopi yang kuat.",
-    "brewTip": "Air terlalu panas menjadikannya pahit dan tawar — sekitar 85 °C terbaik.",
-    "keep": "Bertutup rapat di tempat sejuk dan kering.",
-    "keywords": "orange blossom neroli teh bunga"
-  },
   "herb-linden": {
     "name": "Linden",
     "oneLine": "Bunga penenang malam Eropah — bunga linden beraroma madu lembut, bunga teh klasik sebelum tidur.",
@@ -7499,14 +7483,14 @@ window.TEAFaiDataMs = (function () {
     "ratioNote": "3 g kepada 200 ml",
     "rounds": "3 rendaman",
     "steepBasis": "80–90 °C selama 2 minit, kemudian 1.5, kemudian 2.",
-    "origin": "Bunga dikumpul di daerah sitrus seperti Suzhou, Fuzhou dan Jinhua. Masa petik dan keadaan pengeringan menentukan rasa.",
+    "origin": "Pokok oren pahit berbunga di sekitar Mediterranean pada musim bunga. Bunganya dikeringkan. Bunga dikumpul di daerah sitrus seperti Suzhou, Fuzhou dan Jinhua. Masa petik dan keadaan pengeringan menentukan rasa.",
     "process": "Bunga yang dipetik semasa kudup hampir terbuka disusun dan dikeringkan perlahan-lahan pada suhu rendah. Kelopak tebalnya melepaskan aroma beransur-ansur, jadi pengeringan tanpa memudarkan warna atau bau adalah pertimbangan utama.",
     "story": "Lebih tenang daripada melur dengan ciri sitrus jernih. Rendaman lama menguatkan kepahitan kulit, jadi bancuh singkat untuk mengekalkan kejernihan.",
     "flavor": "Cecair keemasan pucat dengan bau bunga sitrus, kepahitan kulit ringan, kemudian kemanisan. Nota sitrus tiruan mencadangkan wangian tambahan.",
     "pairing": "Tart lemon, manisan yuzu dan kek keju biasa sesuai dengannya. Bau bunga berhubung dengan keasidan pencuci mulut manakala kepahitan lembut membersihkan kekayaan rasa. Kari kuat atau makanan salai bertembung dengan aroma, jadi elakkan padanan itu.",
     "brewTip": "Bancuh singkat berhampiran 85 °C untuk mengekalkan kecerahan; rendaman lama menguatkan kepahitan kulit.",
     "keep": "Aroma bunga sitrus terdedah kepada oksigen dan kelembapan. Kedap, simpan sejuk dan kering, dan habiskan dalam beberapa bulan selepas dibuka.",
-    "keywords": "bunga oren pahit daidaihua teh herba bebas kafeina suzhou bunga sitrus"
+    "keywords": "bunga oren pahit daidaihua teh herba bebas kafeina suzhou bunga sitrus orange blossom neroli teh bunga"
   },
   "dark-bazi": {
     "name": "Teh Pu'er Ikat",
