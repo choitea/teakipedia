@@ -473,6 +473,69 @@
     return out;
   }
 
+
+  /* 무카페인(everyday) 재분류 (2026-12-26 CHOI): 허브차·약초차 / 꽃차·과일차.
+     내부 그룹은 everyday 그대로 두고 버튼·목록만 두 부류로 나눕니다.
+     꽃·열매를 재료로 쓰는 차는 꽃차·과일차, 잎·뿌리·곡물·콩·버섯 등은 허브차·약초차. */
+  var FLOWER_FRUIT = { "fruit-daechu": 1, "fruit-yuja": 1, "fruit-omija": 1, "herb-chamomile": 1, "herb-hibiscus": 1, "herb-lavender": 1, "herb-chrysanthemum": 1, "herb-lily": 1, "blend-daidaihua": 1, "herb-azalea": 1, "herb-hongqiaomei": 1, "herb-honeysuckle": 1, "herb-calendula": 1, "herb-carnation": 1, "herb-peony-flower": 1, "herb-lemon-slice": 1, "herb-apple-blossom": 1, "herb-hawthorn": 1, "herb-sanbaozha": 1, "herb-sanqi-flower": 1, "herb-peach-blossom": 1, "herb-xinhui-chenpi": 1, "herb-china-rose": 1, "herb-gugija": 1, "herb-maesil": 1, "herb-grapefruit": 1, "herb-greentangerine": 1, "herb-raisintree": 1, "herb-passionflower": 1, "herb-sunflower": 1, "herb-safflower": 1, "herb-mallow": 1, "herb-jasmine": 1, "herb-orangeblossom": 1, "herb-linden": 1, "herb-cornflower": 1, "herb-elderflower": 1, "herb-rosehip": 1, "herb-marigold": 1, "herb-saffron": 1, "herb-rose": 1, "herb-butterflypea": 1, "herb-mogwa": 1, "herb-camellia": 1, "herb-magnolia": 1, "herb-cherryblossom": 1, "herb-acacia": 1, "herb-edelweiss": 1, "herb-osmanthus": 1, "herb-celosia": 1, "herb-violet": 1, "herb-iris": 1, "herb-pansy": 1, "herb-freesia": 1, "herb-plum-blossom": 1, "herb-lotus-flower": 1, "herb-bittermelon": 1, "herb-wintermelon": 1, "herb-tamarind": 1 };
+  var SUBGROUP_NAMES = {
+    "ko": ["허브차·약초차", "꽃차·과일차"],
+    "en": ["Herbal & medicinal tea", "Flower & fruit tea"],
+    "zh-CN": ["草本茶·药草茶", "花茶·果茶"],
+    "zh-TW": ["草本茶·藥草茶", "花茶·果茶"],
+    "ja": ["ハーブティー・薬草茶", "花茶・果実茶"],
+    "yue": ["草本茶·藥草茶", "花茶·果茶"],
+    "si": ["ඖෂධීය හා ශාක තේ", "මල් හා පළතුරු තේ"],
+    "hi": ["हर्बल व औषधीय चाय", "फूल व फल चाय"],
+    "es": ["Té de hierbas y medicinal", "Té de flores y frutas"],
+    "ar": ["شاي الأعشاب والطبية", "شاي الزهور والفواكه"],
+    "fr": ["Tisanes et plantes médicinales", "Tisanes de fleurs et fruits"],
+    "ru": ["Травяной и лекарственный чай", "Цветочный и фруктовый чай"],
+    "ind": ["Teh herbal & obat", "Teh bunga & buah"],
+    "de": ["Kräuter- & Heiltee", "Blüten- & Früchtetee"],
+    "tur": ["Bitki ve şifalı çay", "Çiçek ve meyve çayı"],
+    "it": ["Tisane erboristiche e medicinali", "Tisane di fiori e frutta"],
+    "vi": ["Trà thảo mộc & thuốc", "Trà hoa & trái cây"],
+    "th": ["ชาสมุนไพรและยา", "ชาดอกไม้และผลไม้"],
+    "ms": ["Teh herba & ubatan", "Teh bunga & buah"],
+    "pt": ["Chá de ervas e medicinal", "Chá de flores e frutas"],
+    "pl": ["Herbata ziołowa i lecznicza", "Herbata kwiatowa i owocowa"],
+    "nl": ["Kruiden- & medicinale thee", "Bloemen- & vruchtenthee"],
+    "mn": ["Ургамлын болон эмийн цай", "Цэцэг, жимсний цай"],
+    "my": ["ဆေးဖက်ဝင် အပင်လက်ဖက်ရည်", "ပန်းနှင့် သစ်သီး လက်ဖက်ရည်"],
+    "km": ["តែរុក្ខជាតិ និងថ្នាំ", "តែផ្កា និងផ្លែឈើ"],
+    "da": ["Urte- og medicinsk te", "Blomster- og frugt te"],
+    "fi": ["Yrtti- ja lääketeet", "Kukka- ja hedelmäteet"],
+    "sv": ["Ört- och medicinskt te", "Blom- och fruktte"],
+    "he": ["תה צמחים ורפואי", "תה פרחים ופירות"],
+    "tl": ["Tsaa ng halamang gamot", "Tsaa ng bulaklak at prutas"],
+    "sw": ["Chai ya mitishamba na dawa", "Chai ya maua na matunda"],
+    "bn": ["ভেষজ ও ঔষধি চা", "ফুল ও ফলের চা"]
+  };
+  function subGroupName(kind) {
+    var n = SUBGROUP_NAMES[lang] || SUBGROUP_NAMES.en;
+    return kind === "flower" ? n[1] : n[0];
+  }
+  function isFlowerFruit(item) { return !!(item && FLOWER_FRUIT[item.id]); }
+  function filterMatch(item, filter) {
+    if (!filter || filter === "all") return true;
+    if (filter === "herb") return item.group === "everyday" && !isFlowerFruit(item);
+    if (filter === "flower") return item.group === "everyday" && isFlowerFruit(item);
+    return item.group === filter;
+  }
+  function groupChipItems() {
+    var items = [{ id: "all", name: t("guide.all"), count: D.teas.length }];
+    orderedGroups().forEach(function (g) {
+      if (g.id === "everyday") return;
+      items.push({ id: g.id, name: g.name, count: D.teasOf(g.id).length });
+    });
+    var everyday = D.teasOf("everyday");
+    var flowerCount = everyday.filter(isFlowerFruit).length;
+    items.push({ id: "herb", name: subGroupName("herb"), count: everyday.length - flowerCount });
+    items.push({ id: "flower", name: subGroupName("flower"), count: flowerCount });
+    return items;
+  }
+
   /* 찻잎 정렬은 지금 고른 언어의 차 이름 기준입니다
      (한국어는 가나다순, 영어는 A–Z, 중국어·일본어는 그 언어의 차자 순). */
   var NAME_LOCALE = {
@@ -1428,19 +1491,7 @@
     var wrap = $("#groupChips");
     if (!wrap) return;
     /* 백과 계열 칩과 같은 모양: 전체 (554) · 녹차 (161) … 줄바꿈으로 한눈에 */
-    var items = [{ id: "all", name: t("guide.all"), count: D.teas.length }].concat(
-      orderedGroups().map(function (g) {
-        return { id: g.id, name: g.name, count: D.teasOf(g.id).length };
-      })
-    );
-    /* 기타·무카페인 위치만 서로 바꿉니다 (백과와 동일) */
-    var etcIx = items.findIndex(function (item) { return item.id === "etc"; });
-    var everydayIx = items.findIndex(function (item) { return item.id === "everyday"; });
-    if (etcIx >= 0 && everydayIx >= 0) {
-      var tmp = items[etcIx];
-      items[etcIx] = items[everydayIx];
-      items[everydayIx] = tmp;
-    }
+    var items = groupChipItems();
     wrap.innerHTML = "";
     items.forEach(function (item) {
       var btn = document.createElement("button");
@@ -1466,7 +1517,10 @@
     if (!wrap) return;
     wrap.innerHTML = "";
     var group = timerPickGroup();
-    var list = group === "all" ? sortTeaList(D.teas.slice()) : sortedTeas(group);
+    var list = group === "all" ? sortTeaList(D.teas.slice())
+      : (group === "herb" || group === "flower")
+        ? sortedTeas("everyday").filter(function (tea) { return filterMatch(tea, group); })
+        : sortedTeas(group);
     var q = timerPick.q.trim().toLowerCase();
     if (q) {
       var qn = foldName(q);
@@ -2656,19 +2710,7 @@
     if (!wrap) return;
     renderSortSelects();
     renderMarkChips();
-    var items = [{ id: "all", name: t("guide.all"), count: D.teas.length }].concat(
-      orderedGroups().map(function (g) {
-        return { id: g.id, name: g.name, count: D.teasOf(g.id).length };
-      })
-    );
-    /* 기타·무카페인 버튼 위치만 서로 바꿉니다 (2026-12-16 CHOI). */
-    var etcIx = items.findIndex(function (item) { return item.id === "etc"; });
-    var everydayIx = items.findIndex(function (item) { return item.id === "everyday"; });
-    if (etcIx >= 0 && everydayIx >= 0) {
-      var tmp = items[etcIx];
-      items[etcIx] = items[everydayIx];
-      items[everydayIx] = tmp;
-    }
+    var items = groupChipItems();
     wrap.innerHTML = "";
     items.forEach(function (item) {
       var btn = document.createElement("button");
@@ -6023,8 +6065,10 @@
     var searchCards = [];
 
     orderedGroups().forEach(function (g) {
-      if (guideState.filter !== "all" && guideState.filter !== g.id) return;
+      if (guideState.filter !== "all" && guideState.filter !== g.id &&
+          !((guideState.filter === "herb" || guideState.filter === "flower") && g.id === "everyday")) return;
       var cards = sortedTeas(g.id).filter(function (item) {
+        if (!filterMatch(item, guideState.filter)) return false;
         if (guideState.focus && item.id !== guideState.focus) return false;
         if (guideState.mark && !markOf(item.id)[guideState.mark]) return false;
         if (!q) return true;
@@ -6042,16 +6086,31 @@
         });
       }
       if (!cards.length) return;
-      if (guideState.filter === "all" && !guideState.focus) {
-        out.push(
-          '<div class="group-head" data-group-head="' + g.id + '"><h2>' +
-            esc(g.name) +
-            "</h2></div>"
-        );
+      if (g.id === "everyday" && guideState.filter === "all" && !guideState.focus) {
+        ["herb", "flower"].forEach(function (kind) {
+          var sub = cards.filter(function (item) {
+            return kind === "flower" ? isFlowerFruit(item) : !isFlowerFruit(item);
+          });
+          if (!sub.length) return;
+          out.push(
+            '<div class="group-head" data-group-head="' + kind + '"><h2>' +
+              esc(subGroupName(kind)) +
+              "</h2></div>"
+          );
+          sub.forEach(function (item) { out.push(cardHtml(item)); });
+        });
+      } else {
+        if (guideState.filter === "all" && !guideState.focus) {
+          out.push(
+            '<div class="group-head" data-group-head="' + g.id + '"><h2>' +
+              esc(g.name) +
+              "</h2></div>"
+          );
+        }
+        cards.forEach(function (item) {
+          out.push(cardHtml(item));
+        });
       }
-      cards.forEach(function (item) {
-        out.push(cardHtml(item));
-      });
       /* 광고칸은 분류마다 목록 하단에 둡니다 (2026-12-13 CHOI).
          전체 보기에서는 분류 섹션 끝마다, 분류를 골랐을 때는 그 목록
          하단(요청 카드 앞)에 같은 슬롯이 나옵니다. 검색·보유 등
@@ -7022,7 +7081,7 @@
   function compareCandidates(base, q) {
     q = (q || "").trim().toLowerCase();
     var group = compareState.group || "all";
-    var inGroup = function (x) { return group === "all" || x.group === group; };
+    var inGroup = function (x) { return filterMatch(x, group); };
     var pool;
     if (q) {
       pool = (D.teas || []).filter(function (x) {
@@ -7047,19 +7106,10 @@
   function compareChipsHtml(base) {
     var countOf = function (gid) {
       return (D.teas || []).filter(function (x) {
-        return x.id !== base.id && x.kind !== "group" && (gid === "all" || x.group === gid);
+        return x.id !== base.id && x.kind !== "group" && filterMatch(x, gid);
       }).length;
     };
-    var items = [{ id: "all", name: t("guide.all") }].concat(
-      orderedGroups().map(function (g) { return { id: g.id, name: g.name }; })
-    );
-    var etcIx = items.findIndex(function (item) { return item.id === "etc"; });
-    var everydayIx = items.findIndex(function (item) { return item.id === "everyday"; });
-    if (etcIx >= 0 && everydayIx >= 0) {
-      var tmp = items[etcIx];
-      items[etcIx] = items[everydayIx];
-      items[everydayIx] = tmp;
-    }
+    var items = groupChipItems();
     return '<div class="chip-row wrap cmp-chips">' + items.map(function (item) {
       return '<button type="button" class="chip small" data-cmp-group="' + esc(item.id) +
         '" aria-pressed="' + (compareState.group === item.id) + '">' +
