@@ -3482,21 +3482,6 @@ window.TEAFaiDataSv = (function () {
       "brewTip": "Håll det runt 85 °C och kort, så att doften förblir söt, inte tung.",
       "keep": "Förseglat, på en sval, torr plats."
     },
-    "herb-orangeblossom": {
-      "name": "Apelsinblomma",
-      "oneLine": "Bitterapelsinträdets vita blomma — ett Medelhavsblomte med en elegant neroliliknande vitblomdoft.",
-      "oxidation": "Ingen · koffeinfritt",
-      "ratioNote": "2 g till 200 ml",
-      "rounds": "2 upphällningar",
-      "steepBasis": "85 °C i 4 minuter.",
-      "origin": "Berömt ursprung: Frankrike (southern France).",
-      "process": "Blommor plockas, skuggtorkas och dras i vatten som är varmt men inte kokande.",
-      "story": "Den går i lugnande blandningar hos Dammann och Mariage Frères och i Celestials Sleepytime, och över Medelhavet och Mellanöstern har apelsinblomvatten länge smaksatt drycker och efterrätter.",
-      "flavor": "En elegant vitblomdoft som neroli med en svag honungssötma.",
-      "pairing": "Bra med madeleines och mandelkex. Den förfinade blomnoten lyfter enkel sötma. Undvik starka kaffesmaker, som krockar.",
-      "brewTip": "För varmt vatten gör det bittert och svagt — runt 85 °C är bäst.",
-      "keep": "Förseglat, på en sval, torr plats."
-    },
     "herb-linden": {
       "name": "Lind",
       "oneLine": "Blomman som lugnar europeiska kvällar — lindblom med en mjuk honungsdoft, den klassiska sänggående tisane-blomman.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataSv = (function () {
       "ratioNote": "3 g till 200 ml",
       "rounds": "3 bryggningar",
       "steepBasis": "80–90 °C i 2 minuter, sedan 1,5, sedan 2.",
-      "origin": "Blommorna samlas i citrusdistrikt som Suzhou, Fuzhou och Jinhua. Plockningsögonblick och torkningstillstånd avgör smaken.",
+      "origin": "Berömt ursprung: Frankrike (southern France). Blommorna samlas i citrusdistrikt som Suzhou, Fuzhou och Jinhua. Plockningsögonblick och torkningstillstånd avgör smaken.",
       "process": "Blommor plockade när knopparna är på väg att öppna sig sorteras och torkas långsamt vid låg temperatur. Deras tjocka kronblad släpper aromen gradvis, så torkning utan att matta färg eller doft är den avgörande bedömningen.",
       "story": "Lugnare än jasmin med tydlig citruskaraktär. Lång dragning förstärker skalets bitterhet, så brygg kort för att behålla klarheten.",
       "flavor": "Blek gyllene vätska med doft av citrusblomma, lätt skalbitterhet, sedan sötma. Artificiella citrustoner tyder på tillsatt doftämne.",
