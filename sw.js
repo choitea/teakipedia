@@ -21,11 +21,11 @@ var ASSETS = [
 var MIGRATE = [
   "./i18n.js?v=1265",
   "./supabase-adapter.js?v=1184",
-  "./data.js?v=1978",
+  "./data.js?v=1979",
   "./plum-lotus.js?v=4",
   "./daily-tea-20261226.js?v=2",
   "./sensory.js?v=8",
-  "./features.js?v=1067",
+  "./features.js?v=1066",
   "./app.js?v=1342",
   "./quotes.js?v=1"
 ];

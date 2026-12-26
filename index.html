@@ -1168,7 +1168,7 @@
           }, wait);
           Promise.all([
             load("i18n.js?v=1265"),
-            load("data.js?v=1978")
+            load("data.js?v=1979")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
@@ -1197,7 +1197,7 @@
                 Promise.all([
                   load("supabase-adapter.js?v=1184"),
                   load("sensory.js?v=9"),
-                  load("features.js?v=1067"),
+                  load("features.js?v=1066"),
                   load("quotes.js?v=1")
                 ]).then(function () {
                   if (window.TeaFaiApp && window.TeaFaiApp.loadMarkCounts) window.TeaFaiApp.loadMarkCounts();
