@@ -1,4 +1,4 @@
-/* 차 문화 글 33편 — 나라별 다례 · 다구 입문 · 차 상식 (32개 언어) */
+/* 차 문화 글 34편 — 나라별 다례 · 다구 입문 · 차 상식 (32개 언어) */
 window.TEAFaiCulture = [
  {
   "body": {
@@ -9198,6 +9198,787 @@ window.TEAFaiCulture = [
    "yue": "茶同健康 — 唔誇張地讀懂",
    "si": "තේ සහ සෞඛ්‍යය — අතිශයෝක්තියකින් තොරව ප්‍රකාශ කියවීම",
    "bn": "চা ও স্বাস্থ্য — অতিরঞ্জন ছাড়া দাবি পড়া"
+  }
+ },
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "ما هو إبريق الشاي ذو الجسم المستدير",
+     "p": "غالبًا ما تُجمَّع أشكال أباريق شاي زيشا في أجسام مستديرة، وأجسام مربعة، وأشكال منحوتة مستوحاة من الطبيعة. النوع ذو الجسم المستدير هو الأكثر أساسية: جسم كروي أو مفلطح قليلًا مع صنبور ومقبض وغطاء. تنتشر قوائم '27 شكلًا مستديرًا كلاسيكيًا' على نطاق واسع، لكن ما يُحسب شكلًا واحدًا يختلف باختلاف الفترة والكتاب، لذلك لا توجد قائمة رسمية واحدة. التسعة أدناه من بين الأشكال الأكثر تسمية، ولكل منها قصته الأصلية وطابعه الخاص."
+    },
+    {
+     "h": "بطون مستديرة ممتلئة - شيشي ووين‌دان وجولون‌جو",
+     "p": "إبريق شيشي (西施壺)، الذي يُقال إنه يعود إلى أواخر أسرة مينغ، يأخذ اسمه من الجميلة الشهيرة شي شي، التي يوحي اسمها بجسمه الممتلئ المستدير؛ ويُسمى أيضًا إبريق الجمال. صنبوره القصير المرتفع قليلًا ومقبضه المستدير قريبان من الجسم، لذا يستقر براحة في اليد. إبريق وين‌دان (文旦壺)، من أواخر مينغ إلى أوائل تشينغ، يشبه البوملي، برقبة قصيرة وغطاء مقبب قليلًا؛ يبدو مشابهًا لشيشي لكن بخط كتف أوضح. إبريق جولون‌جو (巨輪珠壺)، ويُسمى أيضًا جولون‌جو (具輪珠)، ازدهر في أواخر تشينغ، وصُدِّر إلى اليابان وأصبح شائعًا جدًا في تايوان. شريط حول وسطه وصورة ظلية شبه أسطوانية يمنحانه حضورًا صلبًا ومستقرًا بين الأباريق المستديرة."
+    },
+    {
+     "h": "منخفض ومستقر - خه‌خوان وشن‌دنغ وشي‌بياو",
+     "p": "سُمي إبريق خه‌خوان (合歡壺) لجسمه الذي يشبه وعاءين ملتصقين، متناظرًا فوق وتحت خصر مضغوط يسهل الإمساك به؛ وفمه الواسع يجعل إضافة الأوراق وإفراغها بسيطًا. شن‌دنغ، أو إبريق المصباح السحري (神燈壺)، له جسم مفلطح وصنبور طويل مثل مصباح الجني، يصب في تيار طويل ومستقيم. إبريق شي‌بياو (石瓢壺) له جسم شبه منحرف، واسع عند القاعدة وضيق عند الأعلى مثل حرف 八، بسحر رزين وغير مزخرف. فمه الواسع وجسمه المنخفض يمنحان الأوراق مساحة لتتفتح، لذا غالبًا ما يُنصح به لشاي أولونغ ذي الأوراق الكبيرة وشاي بو-إير."
+    },
+    {
+     "h": "بطن كبير ونصف قمر - رونغ‌تيان وبان‌يويه وشويبينغ",
+     "p": "يحمل إبريق رونغ‌تيان (容天壺) فكرة 'بطن كبير يحتضن حتى ما يجده العالم صعب الاحتواء'، بجسم مستدير سخي وصنبور قصير يؤكدان الانفتاح. بان‌يويه، أو إبريق نصف القمر (半月壺)، يشبه نصف قمر، بقاعدة واسعة ومستقرة وخطوط بسيطة مقيدة. شويبينغ، أو إبريق المستوى (水平壺)، هو إبريق صغير وُلد من ثقافة شاي غونغفو في جنوب الصين، سُمي لأن طرف الصنبور وأعلى المقبض وحافة الفم تقع على خط مستوٍ واحد. سعته الصغيرة تناسب حصصًا صغيرة قوية، وجسمه المستدير المدمج يساعد الماء على البقاء ساخنًا."
+    },
+    {
+     "h": "كيفية اختيار شكل",
+     "p": "الذوق أولًا، لكن الاستخدام مهم أيضًا. أباريق شي‌بياو وخه‌خوان واسعة الفم سهلة الملء والإفراغ بالأوراق الكبيرة، بينما أباريق شويبينغ وشيشي الصغيرة المستديرة تجمع الرائحة للمشروبات القوية. صنبور طويل ومستقيم مثل صنبور شن‌دنغ سهل التحكم، ومقبض بعيد عن الجسم يبقى مريحًا مع الماء الساخن. ومع ذلك تختلف الأباريق التي تشترك في اسم واحد اختلافًا كبيرًا حسب الصانع والطين والسعة، لذا بدلًا من الثقة بالاسم، تحقق من أن التيار يصب بنظافة، وأن الغطاء يناسب جيدًا، وأن الوزن لا يشد إلى جانب واحد في يدك."
+    }
+   ],
+   "bn": [
+    {
+     "h": "গোলাকার দেহের চায়ের পাত্র কী",
+     "p": "জিশা চায়ের পাত্রের আকৃতিগুলি প্রায়শই গোলাকার দেহ, বর্গাকার দেহ এবং প্রকৃতি থেকে অনুকরণ করা ভাস্কর্য আকৃতিতে ভাগ করা হয়। গোলাকার দেহের প্রকারটি সবচেয়ে মৌলিক: একটি গোলাকার বা সামান্য চ্যাপ্টা দেহ যাতে নল, হাতল এবং ঢাকনা থাকে। '২৭টি ক্লাসিক গোলাকার আকৃতি'-র তালিকা ব্যাপকভাবে ছড়িয়ে আছে, কিন্তু একটি আকৃতি হিসেবে কী গণনা করা হবে তা সময়কাল ও বই অনুযায়ী ভিন্ন হয়, তাই কোনো একক সরকারি তালিকা নেই। নিচের নয়টি সবচেয়ে ঘন ঘন নামকরণ করা আকৃতিগুলির মধ্যে রয়েছে, প্রতিটির নিজস্ব উৎসের গল্প ও চরিত্র রয়েছে।"
+    },
+    {
+     "h": "পূর্ণ, গোলাকার পেট - শিশি, ওয়েনদান ও জুলুনঝু",
+     "p": "শিশি পাত্রটি (西施壺), যা মিং রাজবংশের শেষ দিকের বলে বলা হয়, তার নাম নিয়েছে বিখ্যাত সুন্দরী শি শি থেকে, যার নাম তার মোটা, গোলাকার দেহকে স্মরণ করিয়ে দেয়; একে বিউটি পাত্রও বলা হয়। এর ছোট, সামান্য উঁচু নল এবং গোলাকার হাতল দেহের কাছাকাছি থাকে, তাই এটি হাতে আরামে বসে। ওয়েনদান পাত্রটি (文旦壺), মিংয়ের শেষ থেকে ছিংয়ের শুরু পর্যন্ত, একটি জাম্বুরার মতো, যার ঘাড় ছোট এবং ঢাকনা সামান্য গম্বুজাকার; এটি শিশির মতো দেখতে কিন্তু কাঁধের রেখা আরও স্পষ্ট। জুলুনঝু পাত্রটি (巨輪珠壺), যাকে জুলুনঝু (具輪珠)ও বলা হয়, ছিংয়ের শেষ দিকে বিকশিত হয়, জাপানে রপ্তানি হয় এবং তাইওয়ানে খুব জনপ্রিয় হয়ে ওঠে। এর মাঝখান ঘিরে একটি ব্যান্ড এবং প্রায় নলাকার আকৃতি গোলাকার পাত্রগুলির মধ্যে এটিকে একটি দৃঢ়, স্থিতিশীল উপস্থিতি দেয়।"
+    },
+    {
+     "h": "নিচু ও স্থিতিশীল - হেহুয়ান, শেনদেং ও শিপিয়াও",
+     "p": "হেহুয়ান পাত্রটির (合歡壺) নামকরণ হয়েছে দুটি বাটি জোড়া দেওয়ার মতো দেহের জন্য, যা সহজে ধরার মতো চিমটি কাটা কোমরের উপরে ও নিচে প্রতিসম; এর প্রশস্ত মুখ পাতা দেওয়া ও বের করা সহজ করে। শেনদেং, বা ম্যাজিক ল্যাম্প পাত্রটির (神燈壺) চ্যাপ্টা দেহ এবং জিনের প্রদীপের মতো লম্বা নল রয়েছে, যা লম্বা, সোজা ধারায় ঢালে। শিপিয়াও পাত্রটির (石瓢壺) ট্র্যাপিজয়েড দেহ রয়েছে, যা 八 অক্ষরের মতো গোড়ায় প্রশস্ত ও উপরে সরু, যার গম্ভীর, অনাড়ম্বর আকর্ষণ রয়েছে। এর প্রশস্ত মুখ ও নিচু দেহ পাতাকে খোলার জায়গা দেয়, তাই এটি প্রায়শই বড় পাতার উলং ও পু-এর চায়ের জন্য সুপারিশ করা হয়।"
+    },
+    {
+     "h": "বড় পেট ও অর্ধচন্দ্র - রংতিয়ান, বানইউয়ে ও শুইপিং",
+     "p": "রংতিয়ান পাত্রটি (容天壺) 'একটি বড় পেট যা এমনকি পৃথিবী যা ধারণ করা কঠিন মনে করে তাকেও আলিঙ্গন করে' ধারণাটি বহন করে, যার উদার গোলাকার দেহ ও ছোট নল উন্মুক্ততাকে জোর দেয়। বানইউয়ে, বা হাফ মুন পাত্রটি (半月壺) অর্ধচন্দ্রের মতো, যার প্রশস্ত, স্থিতিশীল গোড়া এবং সংযত, সরল রেখা রয়েছে। শুইপিং, বা লেভেল পাত্রটি (水平壺) দক্ষিণ চীনের গংফু চা সংস্কৃতি থেকে জন্ম নেওয়া একটি ছোট পাত্র, যার নামকরণ হয়েছে কারণ নলের ডগা, হাতলের উপরের অংশ এবং মুখের কিনারা একটি সমতল রেখায় থাকে। এর ছোট ধারণক্ষমতা কড়া, ছোট পরিবেশনের জন্য উপযুক্ত, এবং এর সংক্ষিপ্ত গোলাকার দেহ পানি গরম রাখতে সাহায্য করে।"
+    },
+    {
+     "h": "কীভাবে আকৃতি বেছে নেবেন",
+     "p": "স্বাদ প্রথমে, কিন্তু ব্যবহারও গুরুত্বপূর্ণ। প্রশস্ত মুখের শিপিয়াও ও হেহুয়ান পাত্র বড় পাতা দিয়ে ভরা ও খালি করা সহজ, অন্যদিকে ছোট, গোলাকার শুইপিং ও শিশি পাত্র কড়া চায়ের জন্য সুগন্ধ জড়ো করে। শেনদেংয়ের মতো লম্বা, সোজা নল নিয়ন্ত্রণ করা সহজ, এবং দেহ থেকে দূরে রাখা হাতল গরম পানির সঙ্গেও আরামদায়ক থাকে। তবুও একই নাম ভাগ করা পাত্রগুলি নির্মাতা, মাটি ও ধারণক্ষমতা অনুযায়ী অনেক ভিন্ন হয়, তাই নামের উপর আস্থা রাখার পরিবর্তে পরীক্ষা করুন ধারা পরিষ্কারভাবে ঢালছে কিনা, ঢাকনা ভালোভাবে বসছে কিনা এবং ওজন আপনার হাতে একদিকে টানছে কিনা।"
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvad en rund tekande er",
+     "p": "Formerne på zisha-tekander grupperes ofte i runde kroppe, firkantede kroppe og skulpturelle former modelleret efter naturen. Den runde type er den mest grundlæggende: en kugleformet eller blidt fladtrykt krop med tud, hank og låg. Lister over »27 klassiske runde former« cirkulerer bredt, men hvad der tæller som én form, varierer efter periode og bog, så der er ingen enkelt officiel liste. De ni nedenfor er blandt de hyppigst nævnte, hver med sin egen oprindelseshistorie og karakter."
+    },
+    {
+     "h": "Fyldige, runde maver – Xishi, Wendan og Julunzhu",
+     "p": "Xishi-kanden (西施壺), som siges at stamme fra det sene Ming-dynasti, har sit navn efter den berømte skønhed Xi Shi, hvis navn fremkalder dens fyldige, runde krop; den kaldes også Skønhedskanden. Dens korte, let hævede tud og runde hank sidder tæt på kroppen, så den ligger behageligt i hånden. Wendan-kanden (文旦壺), fra sen Ming til tidlig Qing, ligner en pomelo, med kort hals og let hvælvet låg; den ligner Xishi, men med en klarere skulderlinje. Julunzhu-kanden (巨輪珠壺), også kaldet Julunzhu (具輪珠), blomstrede i sen Qing, blev eksporteret til Japan og blev meget populær i Taiwan. Et bånd omkring dens midte og en næsten cylindrisk silhuet giver den en solid, stabil tilstedeværelse blandt runde kander."
+    },
+    {
+     "h": "Lave og stabile – Hehuan, Shendeng og Shipiao",
+     "p": "Hehuan-kanden (合歡壺) er opkaldt efter en krop som to skåle føjet sammen, symmetrisk over og under en indsnøret talje, der er let at gribe; dens brede åbning gør det enkelt at lægge blade i og tømme dem ud. Shendeng, eller Magisk lampe-kanden (神燈壺), har en fladtrykt krop og en lang tud som en ånds lampe og hælder i en lang, lige stråle. Shipiao-kanden (石瓢壺) har en trapezformet krop, bred ved basen og smal foroven som tegnet 八, med en sober, usmykket charme. Dens brede åbning og lave krop giver bladene plads til at åbne sig, så den anbefales ofte til storbladede oolong- og pu-erh-teer."
+    },
+    {
+     "h": "Stor mave og halvmåne – Rongtian, Banyue og Shuiping",
+     "p": "Rongtian-kanden (容天壺) bærer ideen om »en stor mave, der omfavner selv det, verden har svært ved at holde«, med en generøs rund krop og kort tud, der understreger åbenhed. Banyue, eller Halvmåne-kanden (半月壺), ligner en halvmåne, med en bred, stabil base og tilbageholdende, enkle linjer. Shuiping, eller Vandret-kanden (水平壺), er en lille kande født af Sydkinas gongfu-tekultur, opkaldt efter, at tudspidsen, toppen af hanken og åbningens kant ligger på én vandret linje. Dens lille rumindhold passer til stærke, små portioner, og dens kompakte runde krop hjælper vandet med at holde sig varmt."
+    },
+    {
+     "h": "Hvordan man vælger en form",
+     "p": "Smagen kommer først, men brugen betyder også noget. Shipiao- og Hehuan-kander med bred åbning er lette at fylde og tømme med store blade, mens små, runde Shuiping- og Xishi-kander samler aroma til stærke bryg. En lang, lige tud som Shendengs er let at kontrollere, og en hank sat væk fra kroppen forbliver behagelig med varmt vand. Alligevel adskiller kander med samme navn sig meget efter maker, ler og rumindhold, så i stedet for at stole på navnet, tjek at strålen hælder rent, at låget passer godt, og at vægten ikke trækker til én side i hånden."
+    }
+   ],
+   "de": [
+    {
+     "h": "Was eine runde Teekanne ist",
+     "p": "Die Formen von Zisha-Teekannen werden oft in runde Körper, eckige Körper und skulpturale, der Natur nachempfundene Formen eingeteilt. Der runde Typ ist der grundlegendste: ein kugelförmiger oder sanft abgeflachter Körper mit Ausguss, Griff und Deckel. Listen mit „27 klassischen runden Formen“ kursieren weit, doch was als eine Form zählt, unterscheidet sich je nach Epoche und Buch, sodass es keine einzige offizielle Liste gibt. Die neun folgenden gehören zu den am häufigsten genannten, jede mit eigener Herkunftsgeschichte und eigenem Charakter."
+    },
+    {
+     "h": "Volle, runde Bäuche – Xishi, Wendan und Julunzhu",
+     "p": "Die Xishi-Kanne (西施壺), die aus der späten Ming-Dynastie stammen soll, hat ihren Namen von der berühmten Schönheit Xi Shi, deren Name an ihren üppigen, runden Körper erinnert; sie wird auch Schönheitskanne genannt. Ihr kurzer, leicht angehobener Ausguss und ihr runder Griff sitzen eng am Körper, sodass sie bequem in der Hand liegt. Die Wendan-Kanne (文旦壺) aus der späten Ming- bis zur frühen Qing-Zeit ähnelt einer Pampelmuse, mit kurzem Hals und leicht gewölbtem Deckel; sie sieht der Xishi ähnlich, hat aber eine klarere Schulterlinie. Die Julunzhu-Kanne (巨輪珠壺), auch Julunzhu (具輪珠) genannt, blühte in der späten Qing-Zeit auf, wurde nach Japan exportiert und wurde in Taiwan sehr beliebt. Ein Band um ihre Mitte und eine fast zylindrische Silhouette verleihen ihr unter den runden Kannen eine solide, stabile Präsenz."
+    },
+    {
+     "h": "Niedrig und stabil – Hehuan, Shendeng und Shipiao",
+     "p": "Die Hehuan-Kanne (合歡壺) ist nach einem Körper benannt, der wie zwei aneinandergefügte Schalen wirkt, symmetrisch ober- und unterhalb einer eingezogenen Taille, die sich leicht greifen lässt; ihre weite Öffnung macht das Einfüllen und Entleeren der Blätter einfach. Die Shendeng- oder Wunderlampen-Kanne (神燈壺) hat einen abgeflachten Körper und einen langen Ausguss wie die Lampe eines Dschinns und gießt in einem langen, geraden Strahl. Die Shipiao-Kanne (石瓢壺) hat einen trapezförmigen Körper, breit an der Basis und schmal oben wie das Zeichen 八, mit einem nüchternen, schmucklosen Charme. Ihre weite Öffnung und ihr niedriger Körper geben den Blättern Raum, sich zu öffnen, sodass sie oft für großblättrige Oolong- und Pu-erh-Tees empfohlen wird."
+    },
+    {
+     "h": "Großer Bauch und Halbmond – Rongtian, Banyue und Shuiping",
+     "p": "Die Rongtian-Kanne (容天壺) trägt die Idee „eines großen Bauches, der selbst umarmt, was die Welt schwer festhalten kann“, mit einem großzügigen runden Körper und kurzem Ausguss, die Offenheit betonen. Die Banyue- oder Halbmond-Kanne (半月壺) ähnelt einem Halbmond, mit breiter, stabiler Basis und zurückhaltenden, einfachen Linien. Die Shuiping- oder Waagerecht-Kanne (水平壺) ist eine kleine Kanne, die aus der Gongfu-Teekultur Südchinas entstand und so benannt wurde, weil Ausgussspitze, Oberkante des Griffs und Rand der Öffnung auf einer waagerechten Linie liegen. Ihr kleines Fassungsvermögen eignet sich für starke, kleine Portionen, und ihr kompakter runder Körper hilft, das Wasser heiß zu halten."
+    },
+    {
+     "h": "Wie man eine Form auswählt",
+     "p": "Der Geschmack kommt zuerst, aber auch die Verwendung ist wichtig. Weit geöffnete Shipiao- und Hehuan-Kannen lassen sich leicht mit großen Blättern füllen und entleeren, während kleine, runde Shuiping- und Xishi-Kannen das Aroma für starke Aufgüsse sammeln. Ein langer, gerader Ausguss wie der der Shendeng lässt sich leicht kontrollieren, und ein vom Körper abgesetzter Griff bleibt auch bei heißem Wasser bequem. Doch Kannen mit demselben Namen unterscheiden sich stark nach Hersteller, Ton und Fassungsvermögen, sodass man sich eher als auf den Namen darauf verlassen sollte zu prüfen, ob der Strahl sauber gießt, der Deckel gut sitzt und das Gewicht in der Hand nicht zu einer Seite zieht."
+    }
+   ],
+   "en": [
+    {
+     "h": "What a round-bodied teapot is",
+     "p": "Zisha teapot forms are often grouped into round bodies, square bodies, and sculptural forms modelled on nature. The round-bodied type is the most basic: a spherical or gently flattened body with a spout, handle and lid. Lists of '27 classic round shapes' circulate widely, but what counts as one shape varies by period and book, so there is no single official list. The nine below are among the most frequently named, each with its own origin story and character."
+    },
+    {
+     "h": "Full, round bellies - Xishi, Wendan and Julunzhu",
+     "p": "The Xishi pot (西施壺), said to date from the late Ming dynasty, takes its name from the famed beauty Xi Shi, whose name evokes its plump, rounded body; it is also called the Beauty pot. Its short, slightly raised spout and round handle sit close to the body, so it nestles comfortably in the hand. The Wendan pot (文旦壺), from the late Ming to early Qing, resembles a pomelo, with a short neck and slightly domed lid; it looks similar to the Xishi but with a clearer shoulder line. The Julunzhu pot (巨輪珠壺), also called Julunzhu (具輪珠), flourished in the late Qing, was exported to Japan and became very popular in Taiwan. A band around its middle and an almost cylindrical silhouette give it a solid, stable presence among round pots."
+    },
+    {
+     "h": "Low and stable - Hehuan, Shendeng and Shipiao",
+     "p": "The Hehuan pot (合歡壺) is named for a body like two bowls joined together, symmetrical above and below a pinched waist that is easy to grip; its wide mouth makes adding and emptying leaves simple. The Shendeng, or Magic Lamp pot (神燈壺), has a flattened body and a long spout like a genie's lamp, pouring in a long, straight stream. The Shipiao pot (石瓢壺) has a trapezoidal body, wide at the base and narrow at the top like the character 八, with a sober, unadorned charm. Its wide mouth and low body give leaves room to open, so it is often recommended for large-leaf oolong and pu-erh teas."
+    },
+    {
+     "h": "Great belly and half moon - Rongtian, Banyue and Shuiping",
+     "p": "The Rongtian pot (容天壺) carries the idea of 'a great belly that embraces even what the world finds hard to hold', with a generous round body and short spout emphasising openness. The Banyue, or Half Moon pot (半月壺), resembles a half moon, with a broad, stable base and restrained, simple lines. The Shuiping, or Level pot (水平壺), is a small pot born of southern China's gongfu tea culture, named because the spout tip, the top of the handle and the rim of the mouth sit on one level line. Its small capacity suits strong, small servings, and its compact round body helps the water stay hot."
+    },
+    {
+     "h": "How to choose a shape",
+     "p": "Taste comes first, but use matters too. Wide-mouthed Shipiao and Hehuan pots are easy to fill and empty with large leaves, while small, round Shuiping and Xishi pots gather aroma for strong brews. A long, straight spout like the Shendeng's is easy to control, and a handle set away from the body stays comfortable with hot water. Yet pots sharing one name differ greatly by maker, clay and capacity, so rather than trusting the name, check that the stream pours cleanly, the lid fits well, and the weight does not pull to one side in your hand."
+    }
+   ],
+   "es": [
+    {
+     "h": "Qué es una tetera de cuerpo redondo",
+     "p": "Las formas de las teteras zisha suelen agruparse en cuerpos redondos, cuerpos cuadrados y formas escultóricas modeladas a partir de la naturaleza. El tipo de cuerpo redondo es el más básico: un cuerpo esférico o ligeramente aplanado con pico, asa y tapa. Las listas de las «27 formas redondas clásicas» circulan ampliamente, pero lo que cuenta como una forma varía según la época y el libro, así que no existe una única lista oficial. Las nueve siguientes están entre las nombradas con más frecuencia, cada una con su propia historia de origen y carácter."
+    },
+    {
+     "h": "Vientres llenos y redondos - Xishi, Wendan y Julunzhu",
+     "p": "La tetera Xishi (西施壺), que se dice data de finales de la dinastía Ming, toma su nombre de la famosa belleza Xi Shi, cuyo nombre evoca su cuerpo regordete y redondeado; también se la llama tetera Belleza. Su pico corto, ligeramente elevado, y su asa redonda se mantienen cerca del cuerpo, de modo que se acomoda cómodamente en la mano. La tetera Wendan (文旦壺), de finales de los Ming a principios de los Qing, se parece a un pomelo, con cuello corto y tapa ligeramente abovedada; se parece a la Xishi pero con una línea de hombro más clara. La tetera Julunzhu (巨輪珠壺), también llamada Julunzhu (具輪珠), floreció a finales de los Qing, se exportó a Japón y se hizo muy popular en Taiwán. Una banda alrededor de su parte media y una silueta casi cilíndrica le dan una presencia sólida y estable entre las teteras redondas."
+    },
+    {
+     "h": "Bajas y estables - Hehuan, Shendeng y Shipiao",
+     "p": "La tetera Hehuan (合歡壺) recibe su nombre por un cuerpo como dos cuencos unidos, simétrico por encima y por debajo de una cintura estrechada fácil de agarrar; su boca ancha hace sencillo añadir y vaciar las hojas. La tetera Shendeng, o Lámpara Mágica (神燈壺), tiene un cuerpo aplanado y un pico largo como la lámpara de un genio, y vierte en un chorro largo y recto. La tetera Shipiao (石瓢壺) tiene un cuerpo trapezoidal, ancho en la base y estrecho en la parte superior como el carácter 八, con un encanto sobrio y sin adornos. Su boca ancha y su cuerpo bajo dan a las hojas espacio para abrirse, por lo que a menudo se recomienda para oolongs de hoja grande y tés pu-erh."
+    },
+    {
+     "h": "Gran vientre y media luna - Rongtian, Banyue y Shuiping",
+     "p": "La tetera Rongtian (容天壺) lleva la idea de «un gran vientre que abraza incluso lo que al mundo le cuesta contener», con un generoso cuerpo redondo y un pico corto que enfatizan la apertura. La tetera Banyue, o Media Luna (半月壺), se parece a una media luna, con una base ancha y estable y líneas sobrias y simples. La tetera Shuiping, o tetera de Nivel (水平壺), es una tetera pequeña nacida de la cultura del té gongfu del sur de China, llamada así porque la punta del pico, la parte superior del asa y el borde de la boca quedan en una misma línea horizontal. Su pequeña capacidad conviene a porciones pequeñas y fuertes, y su cuerpo redondo compacto ayuda a que el agua se mantenga caliente."
+    },
+    {
+     "h": "Cómo elegir una forma",
+     "p": "El gusto es lo primero, pero el uso también importa. Las teteras Shipiao y Hehuan de boca ancha son fáciles de llenar y vaciar con hojas grandes, mientras que las pequeñas teteras redondas Shuiping y Xishi recogen el aroma para infusiones fuertes. Un pico largo y recto como el de la Shendeng es fácil de controlar, y un asa alejada del cuerpo sigue siendo cómoda con agua caliente. Sin embargo, las teteras que comparten un mismo nombre difieren mucho según el fabricante, la arcilla y la capacidad, así que, en lugar de confiar en el nombre, comprueba que el chorro salga limpiamente, que la tapa encaje bien y que el peso no tire hacia un lado en tu mano."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mikä pyöreärunkoinen teekannu on",
+     "p": "Zisha-teekannujen muodot ryhmitellään usein pyöreisiin runkoihin, neliömäisiin runkoihin ja luonnon mukaan mallinnettuihin veistoksellisiin muotoihin. Pyöreä tyyppi on perustavin: pallomainen tai hellästi litistetty runko, jossa on nokka, kahva ja kansi. Listoja ”27 klassisesta pyöreästä muodosta” kiertää laajalti, mutta se, mikä lasketaan yhdeksi muodoksi, vaihtelee ajanjakson ja kirjan mukaan, joten yhtä virallista listaa ei ole. Alla olevat yhdeksän kuuluvat useimmin mainittuihin, kullakin oma syntytarinansa ja luonteensa."
+    },
+    {
+     "h": "Täyteläiset, pyöreät vatsat – Xishi, Wendan ja Julunzhu",
+     "p": "Xishi-kannu (西施壺), jonka sanotaan olevan peräisin myöhäiseltä Ming-dynastialta, on saanut nimensä kuuluisasta kaunottaresta Xi Shistä, jonka nimi herättää mielikuvan sen pulleasta, pyöreästä rungosta; sitä kutsutaan myös Kaunotar-kannuksi. Sen lyhyt, hieman kohotettu nokka ja pyöreä kahva ovat lähellä runkoa, joten se asettuu mukavasti käteen. Wendan-kannu (文旦壺) myöhäiseltä Ming-ajalta varhaiselle Qing-ajalle muistuttaa pomeloa, lyhyellä kaulalla ja hieman kupumaisella kannella; se näyttää Xishiltä, mutta sen hartialinja on selkeämpi. Julunzhu-kannu (巨輪珠壺), jota kutsutaan myös nimellä Julunzhu (具輪珠), kukoisti myöhäisellä Qing-ajalla, sitä vietiin Japaniin ja se tuli hyvin suosituksi Taiwanissa. Sen keskikohdan ympärillä oleva nauha ja lähes lieriömäinen siluetti antavat sille pyöreiden kannujen joukossa vankan, vakaan olemuksen."
+    },
+    {
+     "h": "Matalat ja vakaat – Hehuan, Shendeng ja Shipiao",
+     "p": "Hehuan-kannu (合歡壺) on nimetty rungosta, joka on kuin kaksi yhteen liitettyä kulhoa, symmetrinen kurotun vyötärön ylä- ja alapuolella, josta on helppo tarttua; sen leveä suu tekee lehtien lisäämisestä ja tyhjentämisestä yksinkertaista. Shendeng eli Taikalamppu-kannu (神燈壺) on litistetyllä rungolla ja pitkällä nokalla kuin hengen lamppu, ja kaataa pitkänä, suorana virtana. Shipiao-kannulla (石瓢壺) on puolisuunnikkaan muotoinen runko, leveä tyvestä ja kapea ylhäältä kuin merkki 八, hillityllä, koristelemattomalla viehätyksellä. Sen leveä suu ja matala runko antavat lehdille tilaa avautua, joten sitä suositellaan usein suurlehtisille oolong- ja pu-erh-teille."
+    },
+    {
+     "h": "Suuri vatsa ja puolikuu – Rongtian, Banyue ja Shuiping",
+     "p": "Rongtian-kannu (容天壺) kantaa ajatusta ”suuresta vatsasta, joka syleilee jopa sitä, mitä maailman on vaikea pitää”, runsaalla pyöreällä rungolla ja lyhyellä nokalla, jotka korostavat avoimuutta. Banyue eli Puolikuu-kannu (半月壺) muistuttaa puolikuuta, leveällä, vakaalla pohjalla ja hillityillä, yksinkertaisilla linjoilla. Shuiping eli Vaakasuora kannu (水平壺) on pieni kannu, joka syntyi Etelä-Kiinan gongfu-teekulttuurista ja sai nimensä siitä, että nokan kärki, kahvan yläosa ja suun reuna ovat yhdellä vaakasuoralla linjalla. Sen pieni tilavuus sopii vahvoihin, pieniin annoksiin, ja sen tiivis pyöreä runko auttaa vettä pysymään kuumana."
+    },
+    {
+     "h": "Miten valita muoto",
+     "p": "Maku tulee ensin, mutta myös käytöllä on merkitystä. Leveäsuiset Shipiao- ja Hehuan-kannut on helppo täyttää ja tyhjentää suurilla lehdillä, kun taas pienet, pyöreät Shuiping- ja Xishi-kannut kokoavat aromia vahvoihin haudutuksiin. Pitkää, suoraa nokkaa kuten Shendengin on helppo hallita, ja rungosta erillään oleva kahva pysyy mukavana kuuman veden kanssa. Silti saman nimiset kannut eroavat suuresti tekijän, saven ja tilavuuden mukaan, joten nimen luottamisen sijaan tarkista, että virta kaatuu puhtaasti, kansi sopii hyvin eikä paino vedä kädessäsi yhdelle puolelle."
+    }
+   ],
+   "fr": [
+    {
+     "h": "Ce qu'est une théière à corps rond",
+     "p": "Les formes des théières zisha sont souvent regroupées en corps ronds, corps carrés et formes sculpturales modelées d'après la nature. Le type à corps rond est le plus élémentaire : un corps sphérique ou légèrement aplati, avec un bec, une anse et un couvercle. Les listes des « 27 formes rondes classiques » circulent largement, mais ce qui compte comme une forme varie selon l'époque et le livre, il n'existe donc pas de liste officielle unique. Les neuf ci-dessous figurent parmi les plus fréquemment nommées, chacune avec sa propre histoire d'origine et son caractère."
+    },
+    {
+     "h": "Ventres pleins et ronds - Xishi, Wendan et Julunzhu",
+     "p": "La théière Xishi (西施壺), que l'on dit dater de la fin de la dynastie Ming, tire son nom de la célèbre beauté Xi Shi, dont le nom évoque son corps potelé et arrondi ; on l'appelle aussi théière Beauté. Son bec court, légèrement relevé, et son anse ronde se tiennent près du corps, si bien qu'elle se niche confortablement dans la main. La théière Wendan (文旦壺), de la fin des Ming au début des Qing, ressemble à un pomelo, avec un col court et un couvercle légèrement bombé ; elle ressemble à la Xishi mais avec une ligne d'épaule plus nette. La théière Julunzhu (巨輪珠壺), aussi appelée Julunzhu (具輪珠), a prospéré à la fin des Qing, a été exportée au Japon et est devenue très populaire à Taïwan. Une bande autour de son milieu et une silhouette presque cylindrique lui donnent une présence solide et stable parmi les théières rondes."
+    },
+    {
+     "h": "Basses et stables - Hehuan, Shendeng et Shipiao",
+     "p": "La théière Hehuan (合歡壺) doit son nom à un corps semblable à deux bols joints, symétrique au-dessus et au-dessous d'une taille pincée facile à saisir ; sa large ouverture rend l'ajout et le retrait des feuilles simples. La théière Shendeng, ou Lampe Magique (神燈壺), a un corps aplati et un long bec comme une lampe de génie, versant en un long jet droit. La théière Shipiao (石瓢壺) a un corps trapézoïdal, large à la base et étroit au sommet comme le caractère 八, avec un charme sobre et sans ornement. Sa large ouverture et son corps bas donnent aux feuilles la place de s'ouvrir, si bien qu'elle est souvent recommandée pour les oolongs à grandes feuilles et les pu-erh."
+    },
+    {
+     "h": "Grand ventre et demi-lune - Rongtian, Banyue et Shuiping",
+     "p": "La théière Rongtian (容天壺) porte l'idée d'« un grand ventre qui embrasse même ce que le monde a du mal à contenir », avec un généreux corps rond et un bec court soulignant l'ouverture. La théière Banyue, ou Demi-Lune (半月壺), ressemble à une demi-lune, avec une base large et stable et des lignes sobres et simples. La théière Shuiping, ou théière de Niveau (水平壺), est une petite théière née de la culture du thé gongfu du sud de la Chine, nommée ainsi parce que l'extrémité du bec, le haut de l'anse et le bord de l'ouverture se situent sur une même ligne horizontale. Sa petite capacité convient aux infusions fortes en petites portions, et son corps rond compact aide l'eau à rester chaude."
+    },
+    {
+     "h": "Comment choisir une forme",
+     "p": "Le goût vient d'abord, mais l'usage compte aussi. Les théières Shipiao et Hehuan à large ouverture sont faciles à remplir et à vider avec de grandes feuilles, tandis que les petites théières rondes Shuiping et Xishi recueillent l'arôme pour les infusions fortes. Un bec long et droit comme celui de la Shendeng est facile à contrôler, et une anse éloignée du corps reste confortable avec de l'eau chaude. Pourtant, des théières portant le même nom diffèrent grandement selon le fabricant, l'argile et la capacité ; plutôt que de faire confiance au nom, vérifiez que le jet verse proprement, que le couvercle s'ajuste bien et que le poids ne tire pas d'un côté dans votre main."
+    }
+   ],
+   "he": [
+    {
+     "h": "מהו קומקום תה בעל גוף עגול",
+     "p": "צורות קומקומי התה מזישה מקובצות לעתים קרובות לגופים עגולים, גופים מרובעים, וצורות פיסוליות המעוצבות על פי הטבע. הסוג בעל הגוף העגול הוא הבסיסי ביותר: גוף כדורי או שטוח מעט עם פיה, ידית ומכסה. רשימות של '27 צורות עגולות קלאסיות' מופצות ברחבה, אך מה שנחשב לצורה אחת משתנה לפי תקופה וספר, כך שאין רשימה רשמית אחת. התשע שלהלן הן מבין הצורות הנקראות בשם בתדירות הגבוהה ביותר, לכל אחת סיפור מקור ואופי משלה."
+    },
+    {
+     "h": "בטנים עגולות מלאות - שישי, וונדן וג'ולונז'ו",
+     "p": "קומקום שישי (西施壺), שנאמר כי הוא מתקופת סוף שושלת מינג, לוקח את שמו מהיפהפייה המפורסמת שי שי, ששמה מעורר את גופו השמנמן והמעוגל; הוא נקרא גם קומקום היופי. הפיה הקצרה והמורמת מעט שלו והידית העגולה נמצאות קרוב לגוף, כך שהוא מתמקם בנוחות ביד. קומקום וונדן (文旦壺), מסוף מינג ועד תחילת צ'ינג, דומה לפומלו, עם צוואר קצר ומכסה כיפתי מעט; הוא נראה דומה לשישי אך עם קו כתף ברור יותר. קומקום ג'ולונז'ו (巨輪珠壺), הנקרא גם ג'ולונז'ו (具輪珠), שגשג בסוף צ'ינג, יוצא ליפן והפך לפופולרי מאוד בטייוואן. רצועה סביב אמצעו וצללית כמעט גלילית מעניקות לו נוכחות מוצקה ויציבה בין הקומקומים העגולים."
+    },
+    {
+     "h": "נמוך ויציב - חהואן, שנדנג ושיפיאו",
+     "p": "קומקום חהואן (合歡壺) נקרא על שם גוף כמו שתי קערות מחוברות, סימטרי מעל ומתחת למותניים צבוטים שקל לאחוז בהם; פיו הרחב מקל על הוספת עלים וריקונם. שנדנג, או קומקום מנורת הקסם (神燈壺), בעל גוף שטוח ופיה ארוכה כמו מנורת ג'יני, המוזגת בזרם ארוך וישר. לקומקום שיפיאו (石瓢壺) גוף טרפזי, רחב בבסיס וצר בחלק העליון כמו התו 八, עם קסם מפוכח ובלי קישוט. פיו הרחב וגופו הנמוך נותנים לעלים מקום להיפתח, כך שהוא מומלץ לעתים קרובות לתה אולונג בעל עלים גדולים ולתה פו-אר."
+    },
+    {
+     "h": "בטן גדולה וחצי ירח - רונגטיין, באניואה ושויפינג",
+     "p": "קומקום רונגטיין (容天壺) נושא את הרעיון של 'בטן גדולה המחבקת אפילו את מה שהעולם מוצא קשה להכיל', עם גוף עגול נדיב ופיה קצרה המדגישים פתיחות. באניואה, או קומקום חצי הירח (半月壺), דומה לחצי ירח, עם בסיס רחב ויציב וקווים מאופקים ופשוטים. שויפינג, או קומקום המפלס (水平壺), הוא קומקום קטן שנולד מתרבות תה הגונגפו של דרום סין, נקרא כך משום שקצה הפיה, חלקה העליון של הידית ושפת הפה נמצאים על קו מפלס אחד. קיבולו הקטן מתאים למנות קטנות וחזקות, וגופו העגול הקומפקטי עוזר למים להישאר חמים."
+    },
+    {
+     "h": "כיצד לבחור צורה",
+     "p": "הטעם קודם, אך גם השימוש חשוב. קומקומי שיפיאו וחהואן בעלי הפה הרחב קלים למילוי ולריקון בעלים גדולים, בעוד קומקומי שויפינג ושישי הקטנים והעגולים אוספים ניחוח לחליטות חזקות. פיה ארוכה וישרה כמו של שנדנג קלה לשליטה, וידית המורחקת מהגוף נשארת נוחה עם מים חמים. עם זאת, קומקומים החולקים שם אחד נבדלים מאוד לפי יוצר, חרס וקיבול, כך שבמקום לסמוך על השם, בדקו שהזרם נמזג נקי, שהמכסה מתאים היטב, ושהמשקל אינו מושך לצד אחד בידכם."
+    }
+   ],
+   "hi": [
+    {
+     "h": "गोल शरीर वाली चायदानी क्या है",
+     "p": "ज़िशा चायदानी के आकारों को अक्सर गोल शरीर, चौकोर शरीर और प्रकृति पर आधारित मूर्तिकला-जैसे रूपों में बाँटा जाता है। गोल शरीर वाला प्रकार सबसे बुनियादी है: गोलाकार या हल्का चपटा शरीर, जिसके साथ टोंटी, हैंडल और ढक्कन होता है। ‘27 क्लासिक गोल आकारों’ की सूचियाँ व्यापक रूप से चलती हैं, लेकिन किसे एक आकार माना जाए, यह काल और पुस्तक के अनुसार बदलता है, इसलिए कोई एक आधिकारिक सूची नहीं है। नीचे दिए गए नौ आकार सबसे अधिक नाम लिए जाने वालों में से हैं, जिनमें से प्रत्येक की अपनी उत्पत्ति-कथा और अपना स्वभाव है।"
+    },
+    {
+     "h": "भरे, गोल पेट — 西施壺, 文旦壺 और 巨輪珠壺",
+     "p": "西施壺, जिसके बारे में कहा जाता है कि यह मिंग वंश के अंतिम काल से है, का नाम प्रसिद्ध सुंदरी शी शी से लिया गया है, जिसका नाम इसके मोटे, गोल शरीर की ओर संकेत करता है; इसे ब्यूटी पॉट भी कहा जाता है। इसकी छोटी, हल्की उठी हुई टोंटी और गोल हैंडल शरीर के करीब रहते हैं, इसलिए यह हाथ में आराम से समा जाती है। 文旦壺, मिंग के अंत से छिंग के आरंभ तक की, पोमेलो जैसी दिखती है, जिसकी गर्दन छोटी और ढक्कन हल्का गुंबददार होता है; यह 西施壺 जैसी लगती है, लेकिन कंधे की रेखा अधिक स्पष्ट होती है। 巨輪珠壺, जिसे 具輪珠 भी कहा जाता है, छिंग के अंतिम काल में फली-फूली, जापान को निर्यात हुई और ताइवान में बहुत लोकप्रिय हुई। इसके बीच के चारों ओर एक पट्टी और लगभग बेलनाकार रूपरेखा इसे गोल बर्तनों में ठोस, स्थिर उपस्थिति देती है।"
+    },
+    {
+     "h": "नीची और स्थिर — 合歡壺, 神燈壺 और 石瓢壺",
+     "p": "合歡壺 का नाम ऐसे शरीर से पड़ा है जैसे दो कटोरे जोड़ दिए गए हों, जो एक सिकुड़ी हुई कमर के ऊपर-नीचे सममित होता है और पकड़ने में आसान होता है; इसका चौड़ा मुँह पत्तियाँ डालना और निकालना सरल बनाता है। 神燈壺, या मैजिक लैंप पॉट, का शरीर चपटा और टोंटी जिन्न के दीपक जैसी लंबी होती है, जिससे लंबी, सीधी धार में पानी निकलता है। 石瓢壺 का शरीर समलंबाकार होता है, आधार पर चौड़ा और ऊपर संकरा, ‘八’ अक्षर जैसा, जिसमें गंभीर, सादा आकर्षण होता है। इसका चौड़ा मुँह और नीचा शरीर पत्तियों को खुलने की जगह देता है, इसलिए इसे अक्सर बड़ी पत्तियों वाली ऊलोंग और पू-एर चाय के लिए सुझाया जाता है।"
+    },
+    {
+     "h": "बड़ा पेट और अर्धचंद्र — 容天壺, 半月壺 और 水平壺",
+     "p": "容天壺 में ‘एक बड़ा पेट जो उसे भी समा ले जिसे दुनिया समाना कठिन पाती है’ का विचार है, जिसमें उदार गोल शरीर और छोटी टोंटी खुलेपन पर ज़ोर देती है। 半月壺, या हाफ मून पॉट, अर्धचंद्र जैसी दिखती है, जिसका आधार चौड़ा, स्थिर और रेखाएँ संयत, सरल होती हैं। 水平壺, या लेवल पॉट, दक्षिणी चीन की गोंगफू चाय संस्कृति से जन्मी एक छोटी चायदानी है, जिसका नाम इसलिए पड़ा क्योंकि टोंटी का सिरा, हैंडल का शीर्ष और मुँह का किनारा एक ही स्तर-रेखा पर होते हैं। इसकी छोटी क्षमता तेज़, छोटी मात्रा के लिए उपयुक्त है, और इसका सघन गोल शरीर पानी को गरम रहने में मदद करता है।"
+    },
+    {
+     "h": "आकार कैसे चुनें",
+     "p": "स्वाद पहले आता है, लेकिन उपयोग भी मायने रखता है। चौड़े मुँह वाली 石瓢壺 और 合歡壺 बड़ी पत्तियों को भरने और खाली करने में आसान होती हैं, जबकि छोटी, गोल 水平壺 और 西施壺 तेज़ काढ़े के लिए सुगंध इकट्ठा करती हैं। 神燈壺 जैसी लंबी, सीधी टोंटी को नियंत्रित करना आसान होता है, और शरीर से दूर रखा हैंडल गरम पानी के साथ भी आरामदायक रहता है। फिर भी, एक ही नाम साझा करने वाली चायदनियाँ निर्माता, मिट्टी और क्षमता के अनुसार बहुत भिन्न होती हैं, इसलिए नाम पर भरोसा करने के बजाय जाँचें कि धार साफ़ निकलती है या नहीं, ढक्कन अच्छी तरह बैठता है या नहीं, और हाथ में वज़न एक ओर खींचता तो नहीं है।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Apa itu teko berbadan bulat",
+     "p": "Bentuk teko zisha sering dikelompokkan menjadi badan bulat, badan persegi, dan bentuk pahatan yang meniru alam. Jenis berbadan bulat adalah yang paling dasar: badan berbentuk bola atau agak pipih dengan cerat, gagang, dan tutup. Daftar '27 bentuk bulat klasik' beredar luas, tetapi apa yang dihitung sebagai satu bentuk bervariasi menurut periode dan buku, jadi tidak ada satu daftar resmi. Sembilan di bawah ini termasuk yang paling sering disebutkan, masing-masing dengan kisah asal dan karakternya sendiri."
+    },
+    {
+     "h": "Perut bulat penuh - Xishi, Wendan, dan Julunzhu",
+     "p": "Teko Xishi (西施壺), yang dikatakan berasal dari akhir Dinasti Ming, mengambil namanya dari kecantikan terkenal Xi Shi, yang namanya membangkitkan badannya yang montok dan membulat; teko ini juga disebut teko Beauty. Ceratnya yang pendek dan sedikit terangkat serta gagangnya yang bulat berada dekat dengan badan, sehingga nyaman bersarang di tangan. Teko Wendan (文旦壺), dari akhir Ming hingga awal Qing, menyerupai jeruk bali, dengan leher pendek dan tutup agak berkubah; tampak mirip Xishi tetapi dengan garis bahu yang lebih jelas. Teko Julunzhu (巨輪珠壺), juga disebut Julunzhu (具輪珠), berkembang pada akhir Qing, diekspor ke Jepang, dan menjadi sangat populer di Taiwan. Pita di sekeliling bagian tengahnya dan siluet yang hampir silindris memberinya kehadiran yang kokoh dan stabil di antara teko bulat."
+    },
+    {
+     "h": "Rendah dan stabil - Hehuan, Shendeng, dan Shipiao",
+     "p": "Teko Hehuan (合歡壺) dinamai karena badannya seperti dua mangkuk yang disatukan, simetris di atas dan di bawah pinggang terjepit yang mudah digenggam; mulutnya yang lebar memudahkan memasukkan dan mengeluarkan daun. Shendeng, atau teko Magic Lamp (神燈壺), memiliki badan pipih dan cerat panjang seperti lampu jin, menuang dalam aliran panjang dan lurus. Teko Shipiao (石瓢壺) memiliki badan trapesium, lebar di dasar dan sempit di atas seperti karakter 八, dengan pesona yang tenang dan tanpa hiasan. Mulutnya yang lebar dan badannya yang rendah memberi ruang bagi daun untuk membuka, sehingga sering direkomendasikan untuk teh oolong berdaun besar dan pu-erh."
+    },
+    {
+     "h": "Perut besar dan bulan separuh - Rongtian, Banyue, dan Shuiping",
+     "p": "Teko Rongtian (容天壺) membawa gagasan 'perut besar yang merangkul bahkan apa yang dunia anggap sulit ditampung', dengan badan bulat yang lapang dan cerat pendek yang menekankan keterbukaan. Banyue, atau teko Half Moon (半月壺), menyerupai bulan separuh, dengan dasar yang lebar dan stabil serta garis sederhana yang terkendali. Shuiping, atau teko Level (水平壺), adalah teko kecil yang lahir dari budaya teh gongfu Tiongkok selatan, dinamai karena ujung cerat, bagian atas gagang, dan tepi mulut berada pada satu garis datar. Kapasitasnya yang kecil cocok untuk sajian kecil yang kuat, dan badan bulatnya yang ringkas membantu air tetap panas."
+    },
+    {
+     "h": "Cara memilih bentuk",
+     "p": "Selera adalah yang utama, tetapi kegunaan juga penting. Teko Shipiao dan Hehuan bermulut lebar mudah diisi dan dikosongkan dengan daun besar, sementara teko Shuiping dan Xishi yang kecil dan bulat mengumpulkan aroma untuk seduhan kuat. Cerat panjang dan lurus seperti milik Shendeng mudah dikendalikan, dan gagang yang terpisah dari badan tetap nyaman dengan air panas. Namun teko yang berbagi satu nama sangat berbeda menurut pembuat, tanah liat, dan kapasitas, jadi daripada mempercayai nama, periksa bahwa alirannya menuang bersih, tutupnya pas, dan beratnya tidak menarik ke satu sisi di tangan Anda."
+    }
+   ],
+   "it": [
+    {
+     "h": "Che cos'è una teiera dal corpo rotondo",
+     "p": "Le forme delle teiere zisha sono spesso raggruppate in corpi rotondi, corpi quadrati e forme scultoree modellate sulla natura. Il tipo dal corpo rotondo è il più basilare: un corpo sferico o leggermente appiattito con beccuccio, manico e coperchio. Le liste delle «27 forme rotonde classiche» circolano ampiamente, ma ciò che conta come una forma varia a seconda del periodo e del libro, quindi non esiste un'unica lista ufficiale. Le nove qui sotto sono tra le più frequentemente nominate, ciascuna con la propria storia di origine e il proprio carattere."
+    },
+    {
+     "h": "Ventri pieni e rotondi - Xishi, Wendan e Julunzhu",
+     "p": "La teiera Xishi (西施壺), che si dice risalga alla fine della dinastia Ming, prende il nome dalla famosa bellezza Xi Shi, il cui nome evoca il suo corpo paffuto e arrotondato; è chiamata anche teiera Bellezza. Il suo beccuccio corto, leggermente sollevato, e il manico rotondo stanno vicini al corpo, così si adagia comodamente nella mano. La teiera Wendan (文旦壺), dalla fine dei Ming all'inizio dei Qing, assomiglia a un pomelo, con collo corto e coperchio leggermente a cupola; assomiglia alla Xishi ma con una linea delle spalle più netta. La teiera Julunzhu (巨輪珠壺), chiamata anche Julunzhu (具輪珠), fiorì alla fine dei Qing, fu esportata in Giappone e divenne molto popolare a Taiwan. Una fascia intorno alla sua parte centrale e una silhouette quasi cilindrica le danno una presenza solida e stabile tra le teiere rotonde."
+    },
+    {
+     "h": "Basse e stabili - Hehuan, Shendeng e Shipiao",
+     "p": "La teiera Hehuan (合歡壺) prende il nome da un corpo come due ciotole unite, simmetrico sopra e sotto una vita stretta facile da afferrare; la sua bocca larga rende semplice aggiungere e svuotare le foglie. La teiera Shendeng, o Lampada Magica (神燈壺), ha un corpo appiattito e un lungo beccuccio come la lampada di un genio, e versa con un lungo getto diritto. La teiera Shipiao (石瓢壺) ha un corpo trapezoidale, largo alla base e stretto in alto come il carattere 八, con un fascino sobrio e senza ornamenti. La sua bocca larga e il corpo basso danno alle foglie spazio per aprirsi, per cui è spesso consigliata per oolong a foglia grande e tè pu-erh."
+    },
+    {
+     "h": "Grande ventre e mezza luna - Rongtian, Banyue e Shuiping",
+     "p": "La teiera Rongtian (容天壺) porta l'idea di «un grande ventre che abbraccia persino ciò che il mondo trova difficile contenere», con un generoso corpo rotondo e un beccuccio corto che sottolineano l'apertura. La teiera Banyue, o Mezza Luna (半月壺), assomiglia a una mezza luna, con una base larga e stabile e linee sobrie e semplici. La teiera Shuiping, o teiera di Livello (水平壺), è una piccola teiera nata dalla cultura del tè gongfu della Cina meridionale, così chiamata perché la punta del beccuccio, la sommità del manico e il bordo della bocca si trovano su un'unica linea orizzontale. La sua piccola capacità si adatta a porzioni piccole e forti, e il suo corpo rotondo compatto aiuta l'acqua a restare calda."
+    },
+    {
+     "h": "Come scegliere una forma",
+     "p": "Il gusto viene prima, ma anche l'uso conta. Le teiere Shipiao e Hehuan dalla bocca larga sono facili da riempire e svuotare con foglie grandi, mentre le piccole teiere rotonde Shuiping e Xishi raccolgono l'aroma per infusioni forti. Un beccuccio lungo e diritto come quello della Shendeng è facile da controllare, e un manico allontanato dal corpo resta comodo con l'acqua calda. Eppure teiere che condividono lo stesso nome differiscono molto a seconda del fabbricante, dell'argilla e della capacità; quindi, invece di fidarti del nome, controlla che il getto versi in modo pulito, che il coperchio si adatti bene e che il peso non tiri da un lato nella mano."
+    }
+   ],
+   "ja": [
+    {
+     "h": "丸形茶壺とは何か",
+     "p": "紫砂茶壺の器形は、丸い胴を基本とする丸形、四角い方器、自然物をかたどった花器などに分けられることが多い。丸形は最も基本的な形で、球形あるいはやや平たく押しつぶされた丸い胴に、注ぎ口、取っ手、蓋が付いている。「古典的な丸形27種」という一覧が広く出回っているが、何を一つの器形と数えるかは時代や書物によって異なるため、統一された公式の一覧はない。以下の九つはその中でも最もよく名が挙がるもので、それぞれに名の由来と個性がある。"
+    },
+    {
+     "h": "豊かに丸い腹 ― 西施壺・文旦壺・巨輪珠壺",
+     "p": "西施壺は明代後期に始まったとされ、名は名高い美女・西施にちなみ、そのふっくらと丸い胴を表すことから美人壺とも呼ばれる。短くわずかに上向いた注ぎ口と丸い取っ手が胴に寄り添うように付いており、手に心地よく収まる。文旦壺は明末から清初にかけて生まれ、文旦（ポメロ）に似た形で、首が短く蓋がわずかに盛り上がっている。西施壺に似ているが、肩の線がよりはっきりしている。巨輪珠壺は具輪珠とも呼ばれ、清代後期に盛んになって日本へ輸出され、台湾で大いに人気を博した。胴の中ほどを横切る帯と、ほぼ円筒形の輪郭により、丸形の中でもどっしりと安定した存在感がある。"
+    },
+    {
+     "h": "低く安定した形 ― 合歓壺（合歡壺）・神燈壺・石瓢壺",
+     "p": "合歡壺は、二つの碗を合わせたような胴から名付けられた。上下が対称で、くびれた腰の部分が握りやすく、口が広いため茶葉の出し入れも簡単である。神燈壺は、魔法のランプのような平たい胴に長い注ぎ口が付き、湯が長くまっすぐに注がれる。石瓢壺は、下が広く上が狭い「八」の字のような台形の胴を持ち、落ち着いた飾り気のない魅力がある。口が広く胴が低いため茶葉が開く余地があり、大きな葉の烏龍茶や普洱茶によく勧められる。"
+    },
+    {
+     "h": "大きな腹と半月 ― 容天壺・半月壺・水平壺",
+     "p": "容天壺は「大きな腹で、世間が受け入れがたいことまでも包み込む」という考えを宿し、ゆったりと丸い胴と短い注ぎ口が包容力を強調する。半月壺は半月に似て、底が広く安定し、抑制の効いた簡素な線が特徴である。水平壺は中国南部の工夫茶文化から生まれた小さな壺で、注ぎ口の先、取っ手の頂点、口の縁が一本の水平線上に並ぶことから名付けられた。容量が小さいため濃く淹れて少しずつ分けるのに適し、コンパクトで丸い胴は湯の熱を保つのにも役立つ。"
+    },
+    {
+     "h": "器形の選び方",
+     "p": "好みが第一だが、使い方も大切である。口の広い石瓢壺や合歡壺は大きな葉の茶を出し入れしやすく、小さく丸い水平壺や西施壺は香りを集めて濃く淹れるのに向いている。神燈壺のような長くまっすぐな注ぎ口は湯の流れを調節しやすく、取っ手が胴から離れた壺は熱湯を注いでも持ちやすい。とはいえ、同じ名の壺でも作り手、土、容量によって大きく異なるため、名だけを信じるのではなく、湯がきれいに注げるか、蓋がよく合うか、手の中で重さが一方に偏らないかを確かめることが大切である。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ប៉ាន់តែរាងមូលគឺជាអ្វី",
+     "p": "រាងប៉ាន់តែ Zisha ជារឿយៗត្រូវបានដាក់ជាក្រុមទៅជាតួមូល តួជ្រុង និងរាងចម្លាក់ដែលយកលំនាំតាមធម្មជាតិ។ ប្រភេទរាងមូលគឺជាប្រភេទមូលដ្ឋានបំផុត៖ តួរាងស្វ៊ែរ ឬរាបស្មើបន្តិច ជាមួយនឹងច្រមុះ ដៃកាន់ និងគម្រប។ បញ្ជីនៃ 'រាងមូលបុរាណ ២៧' ត្រូវបានផ្សព្វផ្សាយយ៉ាងទូលំទូលាយ ប៉ុន្តែអ្វីដែលរាប់ជារាងមួយប្រែប្រួលតាមសម័យកាល និងសៀវភៅ ដូច្នេះគ្មានបញ្ជីផ្លូវការតែមួយទេ។ ប្រាំបួនខាងក្រោមនេះគឺស្ថិតក្នុងចំណោមរាងដែលត្រូវបានគេដាក់ឈ្មោះញឹកញាប់បំផុត ដែលនីមួយៗមានរឿងដើមកំណើត និងចរិតផ្ទាល់ខ្លួន។"
+    },
+    {
+     "h": "ពោះមូលពេញ - Xishi, Wendan និង Julunzhu",
+     "p": "ប៉ាន់តែ Xishi (西施壺) ដែលគេនិយាយថាមានតាំងពីចុងរាជវង្ស Ming យកឈ្មោះពីស្រីស្អាតល្បី Xi Shi ដែលឈ្មោះរបស់នាងធ្វើឱ្យនឹកឃើញតួធាត់មូលរបស់វា; វាក៏ត្រូវបានគេហៅថាប៉ាន់តែ Beauty ផងដែរ។ ច្រមុះខ្លី លើកឡើងបន្តិច និងដៃកាន់មូលរបស់វាស្ថិតនៅជិតតួ ដូច្នេះវាសមនឹងដៃយ៉ាងស្រួល។ ប៉ាន់តែ Wendan (文旦壺) ពីចុងរាជវង្ស Ming ដល់ដើមរាជវង្ស Qing ប្រហាក់ប្រហែលនឹងផ្លែក្រូចថ្លុង មានកខ្លី និងគម្របប៉ោងបន្តិច; វាមើលទៅស្រដៀងនឹង Xishi ប៉ុន្តែមានបន្ទាត់ស្មាច្បាស់ជាង។ ប៉ាន់តែ Julunzhu (巨輪珠壺) ដែលក៏ហៅថា Julunzhu (具輪珠) បានរីកចម្រើននៅចុងរាជវង្ស Qing ត្រូវបាននាំចេញទៅប្រទេសជប៉ុន និងបានក្លាយជាការពេញនិយមយ៉ាងខ្លាំងនៅតៃវ៉ាន់។ ក្រវ៉ាត់ជុំវិញកណ្តាលរបស់វា និងរូបរាងស្ទើរតែរាងស៊ីឡាំងផ្តល់ឱ្យវានូវវត្តមានរឹងមាំ និងមានស្ថេរភាពក្នុងចំណោមប៉ាន់មូល។"
+    },
+    {
+     "h": "ទាប និងមានស្ថេរភាព - Hehuan, Shendeng និង Shipiao",
+     "p": "ប៉ាន់តែ Hehuan (合歡壺) ត្រូវបានដាក់ឈ្មោះតាមតួដែលដូចជាចានពីរភ្ជាប់គ្នា ស៊ីមេទ្រីពីលើ និងខាងក្រោមចង្កេះរឹបដែលងាយស្រួលចាប់កាន់; មាត់ធំទូលាយរបស់វាធ្វើឱ្យការដាក់ និងចាក់ស្លឹកចេញមានភាពងាយស្រួល។ Shendeng ឬប៉ាន់តែ Magic Lamp (神燈壺) មានតួរាបស្មើ និងច្រមុះវែងដូចចង្កៀងរបស់យក្ស ដោយចាក់ចេញជាលំហូរវែងត្រង់។ ប៉ាន់តែ Shipiao (石瓢壺) មានតួរាងត្រីកោណកាត់ ធំនៅបាត និងតូចនៅខាងលើដូចតួអក្សរ 八 ជាមួយនឹងភាពទាក់ទាញស្ងប់ស្ងាត់ គ្មានការតុបតែង។ មាត់ធំទូលាយ និងតួទាបរបស់វាផ្តល់កន្លែងឱ្យស្លឹកបើក ដូច្នេះវាជារឿយៗត្រូវបានណែនាំសម្រាប់តែ oolong ស្លឹកធំ និងតែ pu-erh។"
+    },
+    {
+     "h": "ពោះធំ និងព្រះចន្ទកន្លះ - Rongtian, Banyue និង Shuiping",
+     "p": "ប៉ាន់តែ Rongtian (容天壺) មានគំនិត 'ពោះធំដែលឱបសូម្បីតែអ្វីដែលពិភពលោកយល់ថាពិបាកកាន់' ជាមួយនឹងតួមូលធំទូលាយ និងច្រមុះខ្លីដែលសង្កត់ធ្ងន់លើភាពបើកចំហ។ Banyue ឬប៉ាន់តែ Half Moon (半月壺) ប្រហាក់ប្រហែលនឹងព្រះចន្ទកន្លះ មានបាតធំទូលាយ មានស្ថេរភាព និងបន្ទាត់សាមញ្ញដែលទប់ស្កាត់។ Shuiping ឬប៉ាន់តែ Level (水平壺) គឺជាប៉ាន់តូចដែលកើតចេញពីវប្បធម៌តែ gongfu នៃប្រទេសចិនខាងត្បូង ត្រូវបានដាក់ឈ្មោះដោយសារតែចុងច្រមុះ ផ្នែកខាងលើនៃដៃកាន់ និងគែមមាត់ស្ថិតនៅលើបន្ទាត់កម្រិតតែមួយ។ ចំណុះតូចរបស់វាសមនឹងការបម្រើតិចៗ ខ្លាំងៗ ហើយតួមូលតូចរបស់វាជួយឱ្យទឹកនៅក្តៅ។"
+    },
+    {
+     "h": "របៀបជ្រើសរើសរាង",
+     "p": "រសជាតិមកមុន ប៉ុន្តែការប្រើប្រាស់ក៏សំខាន់ដែរ។ ប៉ាន់ Shipiao និង Hehuan មាត់ធំងាយស្រួលបំពេញ និងចាក់ចេញជាមួយស្លឹកធំ ខណៈពេលដែលប៉ាន់ Shuiping និង Xishi តូចមូលប្រមូលក្លិនសម្រាប់ការឆុងខ្លាំង។ ច្រមុះវែងត្រង់ដូចរបស់ Shendeng ងាយស្រួលគ្រប់គ្រង ហើយដៃកាន់ដែលដាក់ឆ្ងាយពីតួនៅតែស្រួលជាមួយទឹកក្តៅ។ ប៉ុន្តែប៉ាន់ដែលចែករំលែកឈ្មោះតែមួយខុសគ្នាយ៉ាងខ្លាំងតាមអ្នកផលិត ដីឥដ្ឋ និងចំណុះ ដូច្នេះជំនួសឱ្យការទុកចិត្តឈ្មោះ សូមពិនិត្យថាលំហូរចាក់ចេញស្អាត គម្របសមល្អ និងទម្ងន់មិនទាញទៅម្ខាងក្នុងដៃរបស់អ្នក។"
+    }
+   ],
+   "ko": [
+    {
+     "h": "원형 다관이란 무엇인가",
+     "p": "자사호의 기형(器形)은 크게 둥근 몸통을 바탕으로 한 원형(圓形), 네모난 방형(方形), 자연물을 본뜬 화기(花器) 등으로 나눌 수 있습니다. 원형 다관은 공처럼 둥글거나 납작하게 눌린 둥근 몸통에 주둥이와 손잡이, 뚜껑을 붙인 가장 기본적인 형태입니다. 흔히 '원형 다관 27종' 같은 목록이 돌지만, 어떤 모양을 한 종으로 셀지는 시대와 책마다 달라 고정된 공식 목록은 아닙니다. 아래 아홉 가지는 그중에서도 자주 거론되는 대표 기형으로, 이름마다 모양의 유래와 쓰임새가 조금씩 다릅니다."
+    },
+    {
+     "h": "둥근 배를 가진 호 - 서시호·문단호·거륜주호",
+     "p": "서시호(西施壺)는 명나라 말기에 등장했다고 전해지며, 둥글고 풍만한 몸통을 미인 서시에 빗대어 미인호라고도 부릅니다. 짧고 살짝 들린 주둥이와 둥근 손잡이가 몸통에 바짝 붙어 있어 손에 감기는 느낌이 좋습니다. 문단호(文旦壺)는 명말청초에 만들어졌다고 하며, 유자(문단)를 닮은 둥근 몸통에 목이 짧고 뚜껑이 살짝 솟아 서시호와 비슷하지만 어깨선이 조금 더 또렷합니다. 거륜주호(巨輪珠壺)는 구륜주(具輪珠)라고도 하며 청나라 말기에 성행해 일본으로 수출되고 대만에서 크게 유행했습니다. 몸통 가운데를 가로지르는 띠 장식과 단단한 원통에 가까운 실루엣이 특징이라, 둥근 호 중에서도 묵직하고 안정적인 인상을 줍니다."
+    },
+    {
+     "h": "납작하고 안정적인 호 - 합환호·신등호·석표호",
+     "p": "합환호(合歡壺)는 두 개의 그릇을 맞붙인 듯 위아래가 대칭을 이루는 몸통에서 이름이 왔습니다. 가운데가 잘록하게 이어져 손으로 쥐기 편하고, 넓은 입구 덕분에 잎을 넣고 비우기가 쉽습니다. 신등호(神燈壺)는 요술 램프를 닮은 납작한 몸통에 길게 뻗은 주둥이가 달린 모양으로, 물줄기가 멀리 곧게 나가는 편입니다. 석표호(石瓢壺)는 몸통이 八자 모양의 사다리꼴로 아래가 넓고 위가 좁으며, 중후하고 소박한 멋이 있습니다. 입구가 넓고 몸통이 낮아 찻잎이 펼쳐질 공간이 넉넉해, 잎이 큰 우롱차나 보이차에 자주 권해지는 기형입니다."
+    },
+    {
+     "h": "큰 배와 반달의 호 - 용천호·반월호·수평호",
+     "p": "용천호(容天壺)는 '큰 배로 세상이 품기 어려운 일까지 품는다'는 뜻을 담은 이름으로, 넉넉하고 둥근 몸통에 짧은 주둥이가 달려 포용의 이미지를 강조합니다. 반월호(半月壺)는 몸통이 반달을 닮아 바닥이 넓고 안정감이 있으며, 장식을 줄인 단순한 선이 특징입니다. 수평호(水平壺)는 화남 지역의 공부차 문화와 함께 생겨난 작은 호로, 주둥이 끝과 손잡이 위쪽과 입구 테두리가 한 수평선에 놓인다고 해서 붙은 이름입니다. 용량이 작아 진하게 우려 조금씩 나누는 공부차 방식에 잘 맞고, 물이 빨리 식지 않도록 몸통이 동그랗게 모여 있습니다."
+    },
+    {
+     "h": "모양은 어떻게 고르면 좋은가",
+     "p": "기형 선택은 취향이 먼저지만 쓰임도 함께 보면 좋습니다. 입구가 넓은 석표호·합환호는 잎이 큰 차를 넣고 비우기 편하고, 몸통이 둥글고 작은 수평호·서시호는 향을 모아 진하게 우리기에 어울립니다. 주둥이가 길고 곧은 신등호는 물줄기 조절이 쉽고, 손잡이가 몸통에서 떨어진 호는 뜨거운 물을 부어도 잡기 편합니다. 다만 같은 이름의 호라도 작가와 흙, 용량에 따라 실제 사용감은 크게 다르므로, 이름보다 물줄기가 끊기지 않는지, 뚜껑이 잘 맞는지, 손에 무게가 쏠리지 않는지를 직접 확인하는 것이 중요합니다."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Дугуй биетэй цайны данх гэж юу вэ",
+     "p": "Зиша цайны данхны хэлбэрийг ихэвчлэн дугуй бие, дөрвөлжин бие, байгалиас загварласан уран баримал хэлбэр гэж бүлэглэдэг. Дугуй биетэй төрөл нь хамгийн үндсэн нь: бөмбөрцөг буюу бага зэрэг хавтгайрсан биетэй, цорго, бариул, тагтай. 'Сонгодог дугуй 27 хэлбэр' гэсэн жагсаалтууд өргөн тархсан ч юуг нэг хэлбэр гэж тоолох нь үе болон номоос хамааран өөр байдаг тул ганц албан ёсны жагсаалт байхгүй. Доорх ес нь хамгийн олонтаа нэрлэгддэг хэлбэрүүдийн дотор багтах бөгөөд тус бүр өөрийн үүслийн түүх, шинж чанартай."
+    },
+    {
+     "h": "Дүүрэн, дугуй гэдэстэй - Xishi, Wendan ба Julunzhu",
+     "p": "Мин улсын сүүл үеэс гаралтай гэгддэг Xishi данх (西施壺) нь түүхэн үзэсгэлэнт Xi Shi-гийн нэрээс нэрээ авсан бөгөөд тэр нэр нь түүний тарган, дугуй биеийг санагдуулдаг; үүнийг мөн Гоо үзэсгэлэнгийн данх гэдэг. Богино, бага зэрэг дээш өргөгдсөн цорго болон дугуй бариул нь биедээ ойрхон байрладаг тул гарт эвтэйхэн таардаг. Мин улсын сүүлээс Чин улсын эхэн үеийн Wendan данх (文旦壺) нь помело жимсийг санагдуулах бөгөөд богино хүзүү, бага зэрэг бөмбөгөр тагтай; Xishi-тэй төстэй харагдах ч мөрний шугам нь илүү тодорхой. Julunzhu данх (巨輪珠壺), мөн Julunzhu (具輪珠) гэж нэрлэдэг, Чин улсын сүүл үед дэлгэрч, Япон руу экспортлогдон Тайваньд маш их алдаршсан. Дунд хэсгийг нь ороосон тууз болон бараг цилиндр хэлбэрийн дүрс нь дугуй данхнуудын дунд түүнд бат бөх, тогтвортой байдлыг өгдөг."
+    },
+    {
+     "h": "Намхан ба тогтвортой - Hehuan, Shendeng ба Shipiao",
+     "p": "Hehuan данх (合歡壺) нь хоёр аяга нийлүүлсэн мэт, нарийссан бэлхүүсний дээд доор тэгш хэмтэй, барихад хялбар биенээсээ нэрээ авсан; өргөн ам нь навч хийх, гаргахад хялбар болгодог. Shendeng буюу Ид шидийн дэнлүү данх (神燈壺) нь хавтгай бие, жингийн дэнлүү шиг урт цорготой бөгөөд урт, шулуун урсгалаар асгардаг. Shipiao данх (石瓢壺) нь сууриараа өргөн, дээд талаараа нарийн, 八 үсэг шиг трапец хэлбэрийн биетэй, даруу, чимэглэлгүй сэтгэл татам шинжтэй. Өргөн ам, намхан бие нь навч дэлгэрэх зай өгдөг тул ихэвчлэн том навчтай улун болон пуэр цайнд зөвлөдөг."
+    },
+    {
+     "h": "Том гэдэс ба хагас сар - Rongtian, Banyue ба Shuiping",
+     "p": "Rongtian данх (容天壺) нь 'ертөнцийн тэврэхэд хэцүү зүйлийг ч тэвэрдэг том гэдэс' гэсэн санааг агуулдаг бөгөөд өргөн дугуй бие, богино цорго нь нээлттэй байдлыг онцолдог. Banyue буюу Хагас сар данх (半月壺) нь хагас сарыг санагдуулах бөгөөд өргөн, тогтвортой суурь, даруу, энгийн шугамтай. Shuiping буюу Тэгш данх (水平壺) нь Хятадын өмнөд хэсгийн гунфу цайны соёлоос төрсөн жижиг данх бөгөөд цоргоны үзүүр, бариулын дээд хэсэг, амны ирмэг нь нэг түвшний шугам дээр байрладаг тул ийн нэрлэгдсэн. Жижиг багтаамж нь хүчтэй, бага хэмжээний цайнд тохиромжтой бөгөөд авсаархан дугуй бие нь ус халуун хэвээр байхад тусалдаг."
+    },
+    {
+     "h": "Хэлбэрийг хэрхэн сонгох вэ",
+     "p": "Таашаал эхэнд тавигдах ч хэрэглээ ч бас чухал. Өргөн амтай Shipiao, Hehuan данхнуудыг том навчтай цайгаар дүүргэх, хоослоход хялбар бол жижиг, дугуй Shuiping, Xishi данхнууд нь хүчтэй нэрэлтэд үнэрийг цуглуулдаг. Shendeng-ийнх шиг урт, шулуун цоргыг хянахад хялбар бөгөөд биеэс хол байрлуулсан бариул нь халуун устай үед ч эвтэйхэн хэвээр байдаг. Гэсэн хэдий ч нэг нэртэй данхнууд урлаач, шавар, багтаамжаараа ихээхэн ялгаатай тул нэрэнд итгэхийн оронд урсгал цэвэрхэн асгарч байгаа эсэх, таг сайн таарч байгаа эсэх, жин нь гарт нэг тийш татахгүй байгаа эсэхийг шалгаарай."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Apakah teko berbadan bulat",
+     "p": "Bentuk teko zisha sering dikumpulkan kepada badan bulat, badan segi empat, dan bentuk ukiran yang dimodelkan daripada alam. Jenis berbadan bulat adalah yang paling asas: badan berbentuk sfera atau agak leper dengan muncung, pemegang dan penutup. Senarai '27 bentuk bulat klasik' beredar luas, tetapi apa yang dikira sebagai satu bentuk berbeza mengikut tempoh dan buku, jadi tiada satu senarai rasmi. Sembilan di bawah ini termasuk yang paling kerap dinamakan, masing-masing dengan kisah asal dan wataknya sendiri."
+    },
+    {
+     "h": "Perut bulat penuh - Xishi, Wendan dan Julunzhu",
+     "p": "Teko Xishi (西施壺), yang dikatakan berasal dari akhir Dinasti Ming, mengambil namanya daripada kecantikan terkenal Xi Shi, yang namanya membangkitkan badannya yang montok dan membulat; ia juga dipanggil teko Beauty. Muncungnya yang pendek dan sedikit terangkat serta pemegang bulatnya berada dekat dengan badan, jadi ia selesa bersarang di tangan. Teko Wendan (文旦壺), dari akhir Ming hingga awal Qing, menyerupai limau bali, dengan leher pendek dan penutup agak berkubah; ia kelihatan serupa dengan Xishi tetapi dengan garis bahu yang lebih jelas. Teko Julunzhu (巨輪珠壺), juga dipanggil Julunzhu (具輪珠), berkembang pada akhir Qing, dieksport ke Jepun dan menjadi sangat popular di Taiwan. Jalur di sekeliling bahagian tengahnya dan siluet yang hampir silinder memberikannya kehadiran yang kukuh dan stabil dalam kalangan teko bulat."
+    },
+    {
+     "h": "Rendah dan stabil - Hehuan, Shendeng dan Shipiao",
+     "p": "Teko Hehuan (合歡壺) dinamakan kerana badannya seperti dua mangkuk yang dicantumkan, simetri di atas dan di bawah pinggang terjepit yang mudah digenggam; mulutnya yang lebar memudahkan memasukkan dan mengeluarkan daun. Shendeng, atau teko Magic Lamp (神燈壺), mempunyai badan leper dan muncung panjang seperti lampu jin, menuang dalam aliran panjang dan lurus. Teko Shipiao (石瓢壺) mempunyai badan trapezoid, lebar di dasar dan sempit di atas seperti aksara 八, dengan pesona yang tenang dan tanpa hiasan. Mulutnya yang lebar dan badannya yang rendah memberi ruang kepada daun untuk membuka, jadi ia sering disyorkan untuk teh oolong berdaun besar dan pu-erh."
+    },
+    {
+     "h": "Perut besar dan bulan separuh - Rongtian, Banyue dan Shuiping",
+     "p": "Teko Rongtian (容天壺) membawa idea 'perut besar yang merangkul walaupun apa yang dunia anggap sukar ditampung', dengan badan bulat yang luas dan muncung pendek yang menekankan keterbukaan. Banyue, atau teko Half Moon (半月壺), menyerupai bulan separuh, dengan dasar yang lebar dan stabil serta garis ringkas yang terkawal. Shuiping, atau teko Level (水平壺), ialah teko kecil yang lahir daripada budaya teh gongfu China selatan, dinamakan kerana hujung muncung, bahagian atas pemegang dan tepi mulut berada pada satu garis rata. Kapasitinya yang kecil sesuai untuk hidangan kecil yang kuat, dan badan bulatnya yang padat membantu air kekal panas."
+    },
+    {
+     "h": "Cara memilih bentuk",
+     "p": "Cita rasa diutamakan, tetapi kegunaan juga penting. Teko Shipiao dan Hehuan bermulut lebar mudah diisi dan dikosongkan dengan daun besar, manakala teko Shuiping dan Xishi yang kecil dan bulat mengumpulkan aroma untuk bancuhan kuat. Muncung panjang dan lurus seperti milik Shendeng mudah dikawal, dan pemegang yang terpisah daripada badan kekal selesa dengan air panas. Namun teko yang berkongsi satu nama berbeza dengan ketara mengikut pembuat, tanah liat dan kapasiti, jadi daripada mempercayai nama, periksa bahawa alirannya menuang bersih, penutupnya muat dengan baik, dan beratnya tidak menarik ke satu sisi di tangan anda."
+    }
+   ],
+   "my": [
+    {
+     "h": "လုံးဝိုင်းသော ကိုယ်ထည်ရှိ လက်ဖက်ရည်အိုးဆိုသည်မှာ အဘယ်နည်း",
+     "p": "ဇီရှာ လက်ဖက်ရည်အိုး ပုံစံများကို လုံးဝိုင်းသော ကိုယ်ထည်များ၊ လေးထောင့်ကိုယ်ထည်များနှင့် သဘာဝမှ ပုံဖော်ထားသော ပန်းပုပုံစံများဟု မကြာခဏ အုပ်စုခွဲလေ့ရှိသည်။ လုံးဝိုင်းသော ကိုယ်ထည်အမျိုးအစားသည် အခြေခံအကျဆုံးဖြစ်သည်။ လုံးဝိုင်းသော သို့မဟုတ် အနည်းငယ် ပြားသော ကိုယ်ထည်တွင် နှုတ်သီး၊ လက်ကိုင်နှင့် အဖုံး ပါရှိသည်။ 'ဂန္ထဝင် လုံးဝိုင်းပုံစံ ၂၇ မျိုး' စာရင်းများ ကျယ်ကျယ်ပြန့်ပြန့် ပျံ့နှံ့နေသော်လည်း၊ မည်သည့်အရာကို ပုံစံတစ်ခုအဖြစ် သတ်မှတ်မည်ဆိုသည်မှာ ခေတ်နှင့် စာအုပ်အလိုက် ကွဲပြားသောကြောင့် တရားဝင် စာရင်းတစ်ခုတည်း မရှိပါ။ အောက်ပါ ကိုးမျိုးသည် အများဆုံး ဖော်ပြခံရသော ပုံစံများထဲတွင် ပါဝင်ပြီး၊ တစ်ခုစီတွင် ကိုယ်ပိုင် မူလဇာတ်လမ်းနှင့် စရိုက်ရှိသည်။"
+    },
+    {
+     "h": "ပြည့်ဖြိုးလုံးဝိုင်းသော ဝမ်းဗိုက်များ - ရှီးရှီး၊ ဝန်တန်နှင့် ကျူ့လွန်းကျူ",
+     "p": "မင်မင်းဆက် နှောင်းပိုင်းကဟု ဆိုသော ရှီးရှီး အိုး (西施壺) သည် ၎င်း၏ ပြည့်ဖြိုးလုံးဝိုင်းသော ကိုယ်ထည်ကို ရည်ညွှန်းသည့် ကျော်ကြားသော အလှပဂေး ရှီး ရှီ၏ အမည်မှ အမည်ရရှိပြီး၊ အလှပဂေး အိုးဟုလည်း ခေါ်သည်။ ၎င်း၏ တိုပြီး အနည်းငယ် မြင့်တက်နေသော နှုတ်သီးနှင့် လုံးဝိုင်းသော လက်ကိုင်သည် ကိုယ်ထည်နှင့် နီးကပ်စွာ တည်ရှိသောကြောင့် လက်ထဲတွင် သက်သောင့်သက်သာ နေရာယူသည်။ မင်မင်းဆက် နှောင်းပိုင်းမှ ချင်မင်းဆက် အစောပိုင်းအထိရှိသော ဝန်တန် အိုး (文旦壺) သည် ကျွဲကောသီးနှင့် တူပြီး၊ လည်ပင်းတိုကာ အဖုံးအနည်းငယ် ခုံးနေသည်။ ၎င်းသည် ရှီးရှီးနှင့် တူသော်လည်း ပခုံးမျဉ်း ပိုမိုရှင်းလင်းသည်။ ကျူ့လွန်းကျူ အိုး (巨輪珠壺) ကို ကျူ့လွန်းကျူ (具輪珠) ဟုလည်း ခေါ်ပြီး၊ ချင်မင်းဆက် နှောင်းပိုင်းတွင် ထွန်းကားခဲ့ပြီး ဂျပန်သို့ တင်ပို့ကာ ထိုင်ဝမ်တွင် အလွန်လူကြိုက်များခဲ့သည်။ ၎င်း၏ အလယ်ပတ်လည်ရှိ အကွင်းနှင့် လုံးဝနီးပါး ဆလင်ဒါပုံ အသွင်အပြင်က လုံးဝိုင်းသော အိုးများထဲတွင် ခိုင်မာတည်ငြိမ်သော တည်ရှိမှုကို ပေးသည်။"
+    },
+    {
+     "h": "နိမ့်ပြီး တည်ငြိမ်သော - ဟယ်ဟွမ်၊ ရှင်တန်နှင့် ရှီးဖျောင်",
+     "p": "ဟယ်ဟွမ် အိုး (合歡壺) သည် ပန်းကန်လုံးနှစ်လုံး ဆက်ထားသကဲ့သို့၊ ကိုင်တွယ်ရလွယ်သော ကျဉ်းမြောင်းသော ခါးအထက်အောက် အချိုးညီသော ကိုယ်ထည်ကြောင့် အမည်ရရှိပြီး၊ ၎င်း၏ ကျယ်ပြန့်သော ပါးစပ်ပေါက်က အရွက်များ ထည့်ခြင်းနှင့် ထုတ်ခြင်းကို လွယ်ကူစေသည်။ ရှင်တန် သို့မဟုတ် မှော်မီးအိမ် အိုး (神燈壺) တွင် ပြားသော ကိုယ်ထည်နှင့် နတ်မီးအိမ်ကဲ့သို့ ရှည်လျားသော နှုတ်သီးရှိပြီး၊ ရှည်လျားဖြောင့်တန်းသော ရေစီးကြောင်းဖြင့် လောင်းချသည်။ ရှီးဖျောင် အိုး (石瓢壺) တွင် 八 စာလုံးကဲ့သို့ အောက်ခြေကျယ်ပြီး အပေါ်ကျဉ်းသော ထောင့်ဖြတ်ပုံ ကိုယ်ထည်ရှိပြီး၊ တည်ကြည်ပြီး အလှဆင်မှုမရှိသော ဆွဲဆောင်မှုရှိသည်။ ၎င်း၏ ကျယ်ပြန့်သော ပါးစပ်ပေါက်နှင့် နိမ့်သော ကိုယ်ထည်က အရွက်များ ပွင့်ရန် နေရာပေးသောကြောင့် အရွက်ကြီးသော အူလုံး (oolong) နှင့် ဖူအာ (pu-erh) လက်ဖက်ရည်များအတွက် မကြာခဏ အကြံပြုလေ့ရှိသည်။"
+    },
+    {
+     "h": "ကြီးမားသော ဝမ်းဗိုက်နှင့် လခြမ်း - ရုံထျန်၊ ပန်ယွဲ့နှင့် ရွှေ့ဖျင်",
+     "p": "ရုံထျန် အိုး (容天壺) သည် 'လောကမှ ကိုင်တွယ်ရန် ခက်ခဲသည်ဟု ယူဆသည်ကိုပင် ပွေ့ဖက်နိုင်သော ကြီးမားသော ဝမ်းဗိုက်' ဟူသော အယူအဆကို ဆောင်ထားပြီး၊ ရက်ရောသော လုံးဝိုင်းကိုယ်ထည်နှင့် တိုသော နှုတ်သီးက ပွင့်လင်းမှုကို အလေးပေးသည်။ ပန်ယွဲ့ သို့မဟုတ် လခြမ်း အိုး (半月壺) သည် လခြမ်းနှင့် တူပြီး၊ ကျယ်ပြန့်တည်ငြိမ်သော အောက်ခြေနှင့် ထိန်းသိမ်းထားသော ရိုးရှင်းသည့် မျဉ်းများရှိသည်။ ရွှေ့ဖျင် သို့မဟုတ် အဆင့်ညီ အိုး (水平壺) သည် တရုတ်တောင်ပိုင်း ကုန်းဖူး လက်ဖက်ရည်ယဉ်ကျေးမှုမှ မွေးဖွားလာသော အိုးငယ်ဖြစ်ပြီး၊ နှုတ်သီးအစွန်းတန်း၊ လက်ကိုင်၏ အပေါ်ပိုင်းနှင့် ပါးစပ်ပေါက်၏ အနားတို့သည် တစ်ပြေးတည်း မျဉ်းတစ်ခုပေါ်တွင် တည်ရှိသောကြောင့် အမည်ပေးထားသည်။ ၎င်း၏ သေးငယ်သော ဆံ့ဝင်မှုက ပြင်းထန်သော ပမာဏနည်းနည်းဖြင့် သုံးဆောင်မှုနှင့် ကိုက်ညီပြီး၊ ၎င်း၏ ကျစ်လျစ်လုံးဝိုင်းသော ကိုယ်ထည်က ရေပူနေစေရန် ကူညီသည်။"
+    },
+    {
+     "h": "ပုံစံတစ်ခုကို မည်သို့ရွေးချယ်ရမည်",
+     "p": "အရသာသည် ပထမဖြစ်သော်လည်း အသုံးပြုမှုသည်လည်း အရေးကြီးသည်။ ပါးစပ်ပေါက်ကျယ်သော ရှီးဖျောင်နှင့် ဟယ်ဟွမ် အိုးများသည် အရွက်ကြီးများဖြင့် ဖြည့်ရန်နှင့် ထုတ်ရန် လွယ်ကူပြီး၊ သေးငယ်လုံးဝိုင်းသော ရွှေ့ဖျင်နှင့် ရှီးရှီး အိုးများသည် ပြင်းထန်သော နှပ်မှုများအတွက် ရနံ့ကို စုစည်းပေးသည်။ ရှင်တန်၏ ရှည်လျားဖြောင့်တန်းသော နှုတ်သီးကဲ့သို့သော နှုတ်သီးသည် ထိန်းချုပ်ရ လွယ်ကူပြီး၊ ကိုယ်ထည်မှ ခွာထားသော လက်ကိုင်သည် ရေပူနှင့်အတူ သက်သောင့်သက်သာ ရှိနေသည်။ သို့သော် အမည်တစ်ခုတည်းကို မျှဝေသော အိုးများသည် ပြုလုပ်သူ၊ မြေစေး နှင့် ဆံ့ဝင်မှုအလိုက် များစွာ ကွဲပြားသောကြောင့် အမည်ကို ယုံကြည်မည့်အစား ရေစီးကြောင်း သန့်ရှင်းစွာ လောင်းချနိုင်ခြင်း၊ အဖုံး ကောင်းစွာ တပ်ဆင်နိုင်ခြင်းနှင့် အလေးချိန်သည် သင့်လက်ထဲတွင် တစ်ဖက်သို့ မဆွဲခြင်းတို့ကို စစ်ဆေးပါ။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Wat een ronde theepot is",
+     "p": "De vormen van zisha-theepotten worden vaak ingedeeld in ronde lichamen, vierkante lichamen en beeldhouwkundige vormen die op de natuur zijn gemodelleerd. Het ronde type is het meest basaal: een bolvormig of zacht afgeplat lichaam met een tuit, handvat en deksel. Lijsten van ‘27 klassieke ronde vormen’ circuleren wijdverbreid, maar wat als één vorm telt, verschilt per periode en boek, dus er is geen enkele officiële lijst. De negen hieronder behoren tot de meest genoemde, elk met een eigen ontstaansverhaal en karakter."
+    },
+    {
+     "h": "Volle, ronde buiken – Xishi, Wendan en Julunzhu",
+     "p": "De Xishi-pot (西施壺), waarvan wordt gezegd dat hij uit de late Ming-dynastie stamt, ontleent zijn naam aan de beroemde schoonheid Xi Shi, wier naam haar mollige, ronde lichaam oproept; hij wordt ook wel de Schoonheidspot genoemd. Zijn korte, iets opgerichte tuit en ronde handvat zitten dicht tegen het lichaam, zodat hij comfortabel in de hand nestelt. De Wendan-pot (文旦壺), uit de late Ming tot vroege Qing, lijkt op een pomelo, met een korte hals en iets bol deksel; hij ziet eruit als de Xishi, maar met een duidelijkere schouderlijn. De Julunzhu-pot (巨輪珠壺), ook Julunzhu (具輪珠) genoemd, bloeide in de late Qing, werd naar Japan geëxporteerd en werd erg populair in Taiwan. Een band rond het midden en een bijna cilindrisch silhouet geven hem onder ronde potten een stevige, stabiele aanwezigheid."
+    },
+    {
+     "h": "Laag en stabiel – Hehuan, Shendeng en Shipiao",
+     "p": "De Hehuan-pot (合歡壺) is genoemd naar een lichaam als twee aan elkaar gevoegde kommen, symmetrisch boven en onder een ingesnoerde taille die gemakkelijk vast te pakken is; zijn wijde opening maakt het toevoegen en legen van bladeren eenvoudig. De Shendeng, of Wonderlamp-pot (神燈壺), heeft een afgeplat lichaam en een lange tuit als de lamp van een geest, en schenkt in een lange, rechte straal. De Shipiao-pot (石瓢壺) heeft een trapeziumvormig lichaam, breed aan de basis en smal aan de top als het teken 八, met een sobere, onversierde charme. Zijn wijde opening en lage lichaam geven bladeren ruimte om zich te openen, zodat hij vaak wordt aanbevolen voor grootbladige oolong- en pu-erhthee."
+    },
+    {
+     "h": "Grote buik en halve maan – Rongtian, Banyue en Shuiping",
+     "p": "De Rongtian-pot (容天壺) draagt het idee van ‘een grote buik die zelfs omarmt wat de wereld moeilijk kan vasthouden’, met een royaal rond lichaam en korte tuit die openheid benadrukken. De Banyue, of Halve Maan-pot (半月壺), lijkt op een halve maan, met een brede, stabiele basis en ingetogen, eenvoudige lijnen. De Shuiping, of Waterpas-pot (水平壺), is een kleine pot geboren uit de gongfu-theecultuur van Zuid-China, zo genoemd omdat de tuitpunt, de bovenkant van het handvat en de rand van de opening op één waterpas lijn liggen. Zijn kleine inhoud past bij sterke, kleine porties, en zijn compacte ronde lichaam helpt het water warm te houden."
+    },
+    {
+     "h": "Hoe je een vorm kiest",
+     "p": "Smaak komt eerst, maar gebruik is ook belangrijk. Potten met wijde opening, zoals Shipiao en Hehuan, zijn gemakkelijk te vullen en te legen met grote bladeren, terwijl kleine, ronde Shuiping- en Xishi-potten aroma verzamelen voor sterke zetsels. Een lange, rechte tuit zoals die van de Shendeng is gemakkelijk te controleren, en een handvat dat van het lichaam af staat, blijft comfortabel met heet water. Toch verschillen potten met dezelfde naam sterk per maker, klei en inhoud, dus in plaats van op de naam te vertrouwen, controleer je dat de straal schoon schenkt, het deksel goed past en het gewicht in je hand niet naar één kant trekt."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Czym jest okrągły czajniczek",
+     "p": "Kształty czajniczków zisha często grupuje się w okrągłe korpusy, kwadratowe korpusy i formy rzeźbiarskie wzorowane na naturze. Typ okrągły jest najbardziej podstawowy: kulisty lub łagodnie spłaszczony korpus z dzióbkiem, uchwytem i pokrywką. Listy „27 klasycznych okrągłych kształtów” krążą szeroko, ale to, co liczy się jako jeden kształt, różni się w zależności od okresu i książki, więc nie ma jednej oficjalnej listy. Dziewięć poniżej należy do najczęściej wymienianych, każdy z własną historią pochodzenia i charakterem."
+    },
+    {
+     "h": "Pełne, okrągłe brzuchy – Xishi, Wendan i Julunzhu",
+     "p": "Czajniczek Xishi (西施壺), o którym mówi się, że pochodzi z późnej dynastii Ming, bierze nazwę od słynnej piękności Xi Shi, której imię przywołuje jego pulchny, okrągły korpus; nazywany jest też czajniczkiem Piękności. Jego krótki, lekko uniesiony dzióbek i okrągły uchwyt przylegają blisko do korpusu, więc wygodnie układa się w dłoni. Czajniczek Wendan (文旦壺), z późnego okresu Ming do wczesnego Qing, przypomina pomelo, z krótką szyjką i lekko kopulastą pokrywką; wygląda podobnie do Xishi, ale ma wyraźniejszą linię ramion. Czajniczek Julunzhu (巨輪珠壺), nazywany też Julunzhu (具輪珠), rozkwitł w późnym okresie Qing, był eksportowany do Japonii i stał się bardzo popularny na Tajwanie. Opaska wokół środka i niemal cylindryczna sylwetka nadają mu wśród okrągłych czajniczków solidną, stabilną prezencję."
+    },
+    {
+     "h": "Niskie i stabilne – Hehuan, Shendeng i Shipiao",
+     "p": "Czajniczek Hehuan (合歡壺) nazwano od korpusu jak dwie połączone miski, symetrycznego powyżej i poniżej zwężonej talii, którą łatwo chwycić; jego szeroki otwór ułatwia wkładanie i wysypywanie liści. Czajniczek Shendeng, czyli Magiczna Lampa (神燈壺), ma spłaszczony korpus i długi dzióbek jak lampa dżina, nalewając długim, prostym strumieniem. Czajniczek Shipiao (石瓢壺) ma trapezowy korpus, szeroki u podstawy i wąski u góry jak znak 八, o trzeźwym, pozbawionym ozdób uroku. Jego szeroki otwór i niski korpus dają liściom miejsce, by się otworzyły, więc często poleca się go do wielkolistnych herbat oolong i pu-erh."
+    },
+    {
+     "h": "Wielki brzuch i półksiężyc – Rongtian, Banyue i Shuiping",
+     "p": "Czajniczek Rongtian (容天壺) niesie ideę „wielkiego brzucha, który obejmuje nawet to, co światu trudno utrzymać”, z hojnym okrągłym korpusem i krótkim dzióbkiem podkreślającymi otwartość. Czajniczek Banyue, czyli Półksiężyc (半月壺), przypomina półksiężyc, z szeroką, stabilną podstawą i powściągliwymi, prostymi liniami. Czajniczek Shuiping, czyli Poziomy (水平壺), to mały czajniczek zrodzony z kultury herbaty gongfu południowych Chin, nazwany tak, ponieważ końcówka dzióbka, góra uchwytu i krawędź otworu leżą na jednej poziomej linii. Jego mała pojemność pasuje do mocnych, małych porcji, a zwarty okrągły korpus pomaga utrzymać gorąco wody."
+    },
+    {
+     "h": "Jak wybrać kształt",
+     "p": "Smak jest najważniejszy, ale liczy się też użytkowanie. Czajniczki Shipiao i Hehuan o szerokim otworze łatwo napełnić i opróżnić z dużych liści, podczas gdy małe, okrągłe czajniczki Shuiping i Xishi zbierają aromat do mocnych naparów. Długi, prosty dzióbek jak w Shendeng łatwo kontrolować, a uchwyt odsunięty od korpusu pozostaje wygodny przy gorącej wodzie. Jednak czajniczki o tej samej nazwie bardzo różnią się w zależności od twórcy, gliny i pojemności, więc zamiast ufać nazwie, sprawdź, czy strumień nalewa się czysto, pokrywka dobrze pasuje, a ciężar nie ciągnie w dłoni na jedną stronę."
+    }
+   ],
+   "pt": [
+    {
+     "h": "O que é um bule de corpo redondo",
+     "p": "As formas dos bules zisha são frequentemente agrupadas em corpos redondos, corpos quadrados e formas escultóricas modeladas a partir da natureza. O tipo de corpo redondo é o mais básico: um corpo esférico ou ligeiramente achatado com bico, asa e tampa. Listas das «27 formas redondas clássicas» circulam amplamente, mas o que conta como uma forma varia conforme a época e o livro, por isso não existe uma única lista oficial. As nove abaixo estão entre as mais frequentemente nomeadas, cada uma com a sua própria história de origem e carácter."
+    },
+    {
+     "h": "Barrigas cheias e redondas - Xishi, Wendan e Julunzhu",
+     "p": "O bule Xishi (西施壺), que se diz datar do final da dinastia Ming, tira o nome da famosa beleza Xi Shi, cujo nome evoca o seu corpo roliço e arredondado; também é chamado bule Beleza. O seu bico curto, ligeiramente elevado, e a asa redonda ficam perto do corpo, de modo que se acomoda confortavelmente na mão. O bule Wendan (文旦壺), do final dos Ming ao início dos Qing, assemelha-se a um pomelo, com pescoço curto e tampa ligeiramente abaulada; parece-se com o Xishi, mas com uma linha de ombro mais nítida. O bule Julunzhu (巨輪珠壺), também chamado Julunzhu (具輪珠), floresceu no final dos Qing, foi exportado para o Japão e tornou-se muito popular em Taiwan. Uma faixa em volta do meio e uma silhueta quase cilíndrica dão-lhe uma presença sólida e estável entre os bules redondos."
+    },
+    {
+     "h": "Baixos e estáveis - Hehuan, Shendeng e Shipiao",
+     "p": "O bule Hehuan (合歡壺) deve o nome a um corpo como duas tigelas juntas, simétrico acima e abaixo de uma cintura apertada fácil de agarrar; a sua boca larga torna simples acrescentar e esvaziar as folhas. O bule Shendeng, ou Lâmpada Mágica (神燈壺), tem um corpo achatado e um bico longo como a lâmpada de um génio, vertendo num jato longo e reto. O bule Shipiao (石瓢壺) tem um corpo trapezoidal, largo na base e estreito no topo como o carácter 八, com um encanto sóbrio e sem ornamentos. A sua boca larga e o corpo baixo dão às folhas espaço para se abrirem, por isso é frequentemente recomendado para oolongs de folha grande e chás pu-erh."
+    },
+    {
+     "h": "Grande barriga e meia-lua - Rongtian, Banyue e Shuiping",
+     "p": "O bule Rongtian (容天壺) carrega a ideia de «uma grande barriga que abraça até o que o mundo acha difícil de conter», com um generoso corpo redondo e um bico curto que enfatizam a abertura. O bule Banyue, ou Meia-Lua (半月壺), assemelha-se a uma meia-lua, com uma base larga e estável e linhas contidas e simples. O bule Shuiping, ou bule de Nível (水平壺), é um bule pequeno nascido da cultura do chá gongfu do sul da China, assim chamado porque a ponta do bico, o topo da asa e o bordo da boca ficam numa mesma linha horizontal. A sua pequena capacidade convém a porções pequenas e fortes, e o seu corpo redondo compacto ajuda a água a manter-se quente."
+    },
+    {
+     "h": "Como escolher uma forma",
+     "p": "O gosto vem primeiro, mas o uso também importa. Os bules Shipiao e Hehuan de boca larga são fáceis de encher e esvaziar com folhas grandes, enquanto os pequenos bules redondos Shuiping e Xishi recolhem o aroma para infusões fortes. Um bico longo e reto como o do Shendeng é fácil de controlar, e uma asa afastada do corpo continua confortável com água quente. No entanto, bules que partilham o mesmo nome diferem muito conforme o fabricante, a argila e a capacidade; por isso, em vez de confiar no nome, verifique se o jato verte de forma limpa, se a tampa encaixa bem e se o peso não puxa para um lado na sua mão."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Что такое круглый чайник",
+     "p": "Формы чайников цзыша часто делят на круглые корпуса, квадратные корпуса и скульптурные формы, созданные по образцу природы. Круглый тип — самый основной: сферический или слегка сплющенный корпус с носиком, ручкой и крышкой. Списки «27 классических круглых форм» широко распространены, но то, что считается одной формой, различается в зависимости от эпохи и книги, поэтому единого официального списка нет. Девять приведённых ниже — среди наиболее часто называемых, у каждой своя история происхождения и характер."
+    },
+    {
+     "h": "Полные круглые животы — Сиши, Вэньдань и Цзюйлуньчжу",
+     "p": "Чайник Сиши (西施壺), который, как говорят, восходит к концу династии Мин, получил название в честь знаменитой красавицы Си Ши, чьё имя вызывает в памяти его пухлый, округлый корпус; его также называют чайником Красавица. Его короткий, слегка приподнятый носик и круглая ручка расположены близко к корпусу, поэтому он удобно лежит в руке. Чайник Вэньдань (文旦壺), от конца Мин до начала Цин, напоминает помело, с короткой шейкой и слегка куполообразной крышкой; он похож на Сиши, но с более чёткой линией плеча. Чайник Цзюйлуньчжу (巨輪珠壺), также называемый Цзюйлуньчжу (具輪珠), расцвёл в конце Цин, экспортировался в Японию и стал очень популярен на Тайване. Полоса вокруг его середины и почти цилиндрический силуэт придают ему прочное, устойчивое присутствие среди круглых чайников."
+    },
+    {
+     "h": "Низкие и устойчивые — Хэхуань, Шэньдэн и Шипяо",
+     "p": "Чайник Хэхуань (合歡壺) получил название за корпус, похожий на две соединённые чаши, симметричный выше и ниже пережатой талии, за которую легко держаться; его широкое горло упрощает засыпание и удаление листьев. У чайника Шэньдэн, или Волшебная лампа (神燈壺), сплющенный корпус и длинный носик, как у лампы джинна, он наливает длинной прямой струёй. У чайника Шипяо (石瓢壺) трапециевидный корпус, широкий у основания и узкий сверху, как иероглиф 八, с трезвым, лишённым украшений очарованием. Его широкое горло и низкий корпус дают листьям место раскрыться, поэтому его часто рекомендуют для крупнолистовых улунов и пуэров."
+    },
+    {
+     "h": "Большой живот и полумесяц — Жунтянь, Баньюэ и Шуйпин",
+     "p": "Чайник Жунтянь (容天壺) несёт идею «большого живота, который обнимает даже то, что миру трудно вместить», с щедрым круглым корпусом и коротким носиком, подчёркивающими открытость. Чайник Баньюэ, или Полумесяц (半月壺), напоминает полумесяц, с широким устойчивым основанием и сдержанными, простыми линиями. Чайник Шуйпин, или чайник Уровня (水平壺), — маленький чайник, рождённый культурой чая гунфу южного Китая, названный так потому, что кончик носика, верх ручки и край горла находятся на одной горизонтальной линии. Его малый объём подходит для крепких небольших порций, а компактный круглый корпус помогает воде оставаться горячей."
+    },
+    {
+     "h": "Как выбрать форму",
+     "p": "Вкус на первом месте, но использование тоже имеет значение. Чайники Шипяо и Хэхуань с широким горлом легко наполнять и опустошать крупными листьями, а маленькие круглые чайники Шуйпин и Сиши собирают аромат для крепких настоев. Длинный прямой носик, как у Шэньдэна, легко контролировать, а ручка, вынесенная от корпуса, остаётся удобной при горячей воде. Однако чайники с одним названием сильно различаются в зависимости от мастера, глины и объёма, поэтому вместо того чтобы доверять названию, проверьте, что струя льётся чисто, крышка хорошо прилегает, а вес не тянет в одну сторону в руке."
+    }
+   ],
+   "si": [
+    {
+     "h": "රවුම් සිරුරක් ඇති තේ පෝච්චියක් යනු කුමක්ද",
+     "p": "ශිෂා තේ පෝච්චි හැඩ බොහෝ විට රවුම් සිරුරු, හතරැස් සිරුරු සහ ස්වභාවධර්මය ආදර්ශයට ගත් මූර්තිමය ආකාර ලෙස කාණ්ඩ කරනු ලැබේ. රවුම් සිරුරක් ඇති වර්ගය වඩාත්ම මූලික එකයි: ගෝලාකාර හෝ මඳක් පැතලි කළ සිරුරක්, හොටක්, මිටක් සහ පියනක් සමඟ. ‘සම්භාව්‍ය රවුම් හැඩ 27’ ලැයිස්තු පුළුල් ලෙස සංසරණය වන නමුත්, හැඩයක් ලෙස ගණන් ගන්නේ කුමක්ද යන්න කාලය සහ පොත අනුව වෙනස් වන බැවින්, තනි නිල ලැයිස්තුවක් නැත. පහත නවය වඩාත්ම නිතර නම් කරනු ලබන ඒවා අතර වන අතර, ඒ සෑම එකකටම තමන්ගේම සම්භව කතාවක් සහ ස්වභාවයක් ඇත."
+    },
+    {
+     "h": "පිරුණු, රවුම් බඩ — 西施壺, 文旦壺 සහ 巨輪珠壺",
+     "p": "මින්ග් රාජවංශයේ අවසාන කාලයේ සිට පැවත එන බව කියනු ලබන 西施壺, එහි නම ලබන්නේ ප්‍රසිද්ධ රූමතිය ෂී ෂීගෙනි, ඇගේ නම එහි මහත, රවුම් සිරුර සිහිගන්වයි; එය රූමති පෝච්චිය ලෙසද හැඳින්වේ. එහි කෙටි, මඳක් එසවුණු හොට සහ රවුම් මිට සිරුරට සමීපව පිහිටන බැවින්, එය අතට සුවපහසුව ගැළපේ. මින්ග් අවසානයේ සිට චිං ආරම්භය දක්වා වූ 文旦壺, පොමෙලෝවකට සමාන වන අතර, කෙටි බෙල්ලක් සහ මඳක් ගෝලාකාර පියනක් ඇත; එය 西施壺 ට සමාන ලෙස පෙනෙන නමුත් උරහිස් රේඛාව වඩාත් පැහැදිලිය. 具輪珠 ලෙසද හැඳින්වෙන 巨輪珠壺, චිං අවසාන කාලයේදී දියුණු වූ අතර, ජපානයට අපනයනය කර තායිවානයේ ඉතා ජනප්‍රිය විය. එහි මැද වටා ඇති පටියක් සහ පාහේ සිලින්ඩරාකාර සිල්වට් එකක් රවුම් පෝච්චි අතර එයට ඝන, ස්ථාවර පැවැත්මක් ලබා දෙයි."
+    },
+    {
+     "h": "පහත් සහ ස්ථාවර — 合歡壺, 神燈壺 සහ 石瓢壺",
+     "p": "合歡壺 නම් කර ඇත්තේ බඳුන් දෙකක් එකට සම්බන්ධ කළාක් වැනි සිරුරක් නිසාය, එය අල්ලා ගැනීමට පහසු සිහින් ඉණකට ඉහළින් සහ පහළින් සමමිතික වන අතර; එහි පළල් මුඛය කොළ දැමීම සහ ඉවත් කිරීම සරල කරයි. 神燈壺, හෙවත් මැජික් ලාම්පු පෝච්චිය, පැතලි සිරුරක් සහ ජීනියෙකුගේ ලාම්පුවක් වැනි දිගු හොටක් ඇති අතර, දිගු, කෙළින් දහරාවකින් වත් කරයි. 石瓢壺 ට ‘八’ අක්ෂරය මෙන්, පාදමේ පළල් සහ ඉහළින් පටු, ට්‍රැපෙසොයිඩල් සිරුරක් ඇති අතර, බැරෑරුම්, අලංකාර නැති ආකර්ෂණයක් ඇත. එහි පළල් මුඛය සහ පහත් සිරුර කොළ විවෘත වීමට ඉඩ ලබා දෙන බැවින්, එය බොහෝ විට විශාල කොළ ඇති ඌලොං සහ පු-එර් තේ සඳහා නිර්දේශ කරනු ලැබේ."
+    },
+    {
+     "h": "මහා බඩ සහ අඩ සඳ — 容天壺, 半月壺 සහ 水平壺",
+     "p": "容天壺 ‘ලෝකය දරා ගැනීමට අපහසු යැයි සලකන දෙය පවා වැළඳ ගන්නා මහා බඩක්’ යන අදහස දරන අතර, ත්‍යාගශීලී රවුම් සිරුරක් සහ කෙටි හොටක් විවෘතභාවය අවධාරණය කරයි. 半月壺, හෙවත් අඩ සඳ පෝච්චිය, අඩ සඳකට සමාන වන අතර, පළල්, ස්ථාවර පාදමක් සහ සංයමවත්, සරල රේඛා ඇත. 水平壺, හෙවත් මට්ටම් පෝච්චිය, දකුණු චීනයේ ගොංෆු තේ සංස්කෘතියෙන් උපන් කුඩා පෝච්චියක් වන අතර, හොටේ කෙළවර, මිටේ මුදුන සහ මුඛයේ දාරය එකම මට්ටම් රේඛාවක පිහිටන බැවින් එසේ නම් කර ඇත. එහි කුඩා ධාරිතාවය තද, කුඩා පිළිගැන්වීම් සඳහා සුදුසු වන අතර, එහි සංයුක්ත රවුම් සිරුර ජලය උණුසුම්ව තබා ගැනීමට උපකාරී වේ."
+    },
+    {
+     "h": "හැඩයක් තෝරා ගන්නේ කෙසේද",
+     "p": "රසය පළමුව එන නමුත්, භාවිතයද වැදගත් වේ. පළල් මුඛයක් ඇති 石瓢壺 සහ 合歡壺 පෝච්චි විශාල කොළ පුරවා හිස් කිරීමට පහසු වන අතර, කුඩා, රවුම් 水平壺 සහ 西施壺 පෝච්චි තද පෙරීම සඳහා සුවඳ එකතු කරයි. 神燈壺 ගේ වැනි දිගු, කෙළින් හොටක් පාලනය කිරීමට පහසු වන අතර, සිරුරෙන් ඈත්ව පිහිටි මිටක් උණු ජලය සමඟ සුවපහසුව පවතී. එහෙත්, එකම නම බෙදා ගන්නා පෝච්චි නිෂ්පාදකයා, මැටි සහ ධාරිතාවය අනුව බෙහෙවින් වෙනස් වන බැවින්, නම විශ්වාස කරනවාට වඩා, දහරාව පිරිසිදුව වත් වේද, පියන හොඳින් ගැළපේද, සහ බර ඔබේ අතේ එක් පැත්තකට ඇදෙන්නේ නැද්ද යන්න පරීක්ෂා කරන්න."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Vad en rund tekanna är",
+     "p": "Formerna på zisha-tekannor grupperas ofta i runda kroppar, fyrkantiga kroppar och skulpturala former modellerade efter naturen. Den runda typen är den mest grundläggande: en sfärisk eller milt tillplattad kropp med pip, handtag och lock. Listor över ”27 klassiska runda former” cirkulerar brett, men vad som räknas som en form varierar efter period och bok, så det finns ingen enda officiell lista. De nio nedan hör till de oftast nämnda, var och en med sin egen ursprungshistoria och karaktär."
+    },
+    {
+     "h": "Fylliga, runda magar – Xishi, Wendan och Julunzhu",
+     "p": "Xishi-kannan (西施壺), som sägs härröra från den sena Mingdynastin, har fått sitt namn efter den berömda skönheten Xi Shi, vars namn framkallar dess fylliga, runda kropp; den kallas också Skönhetskannan. Dess korta, lätt upphöjda pip och runda handtag sitter nära kroppen, så den vilar bekvämt i handen. Wendan-kannan (文旦壺), från sen Ming till tidig Qing, liknar en pomelo, med kort hals och lätt välvt lock; den ser lik Xishi ut men med en tydligare axellinje. Julunzhu-kannan (巨輪珠壺), även kallad Julunzhu (具輪珠), blomstrade under sen Qing, exporterades till Japan och blev mycket populär i Taiwan. Ett band runt dess mitt och en nästan cylindrisk silhuett ger den en solid, stabil närvaro bland runda kannor."
+    },
+    {
+     "h": "Låga och stabila – Hehuan, Shendeng och Shipiao",
+     "p": "Hehuan-kannan (合歡壺) är uppkallad efter en kropp som två skålar fogade samman, symmetrisk ovanför och under en insnörd midja som är lätt att greppa; dess vida öppning gör det enkelt att lägga i och tömma blad. Shendeng, eller Magiska lampan-kannan (神燈壺), har en tillplattad kropp och en lång pip som en andes lampa och häller i en lång, rak stråle. Shipiao-kannan (石瓢壺) har en trapetsformad kropp, bred vid basen och smal upptill som tecknet 八, med en sober, osmyckad charm. Dess vida öppning och låga kropp ger bladen utrymme att öppna sig, så den rekommenderas ofta för storbladiga oolong- och pu-erh-teer."
+    },
+    {
+     "h": "Stor mage och halvmåne – Rongtian, Banyue och Shuiping",
+     "p": "Rongtian-kannan (容天壺) bär idén om ”en stor mage som omfamnar även det världen har svårt att hålla”, med en generös rund kropp och kort pip som betonar öppenhet. Banyue, eller Halvmåne-kannan (半月壺), liknar en halvmåne, med en bred, stabil bas och återhållsamma, enkla linjer. Shuiping, eller Vågräta kannan (水平壺), är en liten kanna född ur södra Kinas gongfu-tekultur, uppkallad efter att pipspetsen, handtagets topp och öppningens kant ligger på en vågrät linje. Dess lilla volym passar starka, små portioner, och dess kompakta runda kropp hjälper vattnet att hålla sig varmt."
+    },
+    {
+     "h": "Hur man väljer en form",
+     "p": "Smaken kommer först, men användningen spelar också roll. Vidöppna Shipiao- och Hehuan-kannor är lätta att fylla och tömma med stora blad, medan små, runda Shuiping- och Xishi-kannor samlar arom för starka bryggningar. En lång, rak pip som Shendengs är lätt att kontrollera, och ett handtag placerat bort från kroppen förblir bekvämt med varmt vatten. Ändå skiljer sig kannor med samma namn mycket åt beroende på tillverkare, lera och volym, så i stället för att lita på namnet, kontrollera att strålen häller rent, att locket passar väl och att vikten inte drar åt ena sidan i handen."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Birika yenye mwili wa mviringo ni nini",
+     "p": "Maumbo ya birika za zisha mara nyingi hugawanywa katika miili ya mviringo, miili ya mraba, na maumbo ya sanamu yaliyochongwa kwa kuiga asili. Aina yenye mwili wa mviringo ndiyo ya msingi zaidi: mwili wenye umbo la tufe au uliobanwa kidogo, wenye mdomo wa kumwagia, mpini na kifuniko. Orodha za 'maumbo 27 ya kitambo ya mviringo' husambaa sana, lakini kinachohesabika kama umbo moja hutofautiana kulingana na kipindi na kitabu, kwa hiyo hakuna orodha moja rasmi. Tisa zifuatazo ni miongoni mwa zinazotajwa mara nyingi zaidi, kila moja ikiwa na hadithi yake ya asili na tabia yake."
+    },
+    {
+     "h": "Matumbo yaliyojaa, ya mviringo - Xishi, Wendan na Julunzhu",
+     "p": "Birika ya Xishi (西施壺), inayosemekana kuanzia mwishoni mwa nasaba ya Ming, hupata jina lake kutoka kwa mrembo maarufu Xi Shi, ambaye jina lake huibua mwili wake uliojaa na wa mviringo; pia huitwa birika ya Urembo. Mdomo wake mfupi ulioinuka kidogo na mpini wa mviringo hukaa karibu na mwili, kwa hiyo hukaa vizuri mkononi. Birika ya Wendan (文旦壺), kutoka mwishoni mwa Ming hadi mwanzoni mwa Qing, hufanana na pomelo, ikiwa na shingo fupi na kifuniko kilichoinuka kidogo kama kuba; huonekana kama Xishi lakini mstari wa mabega uko wazi zaidi. Birika ya Julunzhu (巨輪珠壺), pia huitwa Julunzhu (具輪珠), ilistawi mwishoni mwa Qing, ilisafirishwa hadi Japani na ikawa maarufu sana Taiwan. Ukanda unaoizunguka katikati na umbo lake karibu la silinda huipa uwepo thabiti na imara miongoni mwa birika za mviringo."
+    },
+    {
+     "h": "Fupi na imara - Hehuan, Shendeng na Shipiao",
+     "p": "Birika ya Hehuan (合歡壺) imepewa jina kwa mwili kama bakuli mbili zilizounganishwa, wenye ulinganifu juu na chini ya kiuno kilichobanwa ambacho ni rahisi kushika; mdomo wake mpana hurahisisha kuweka na kutoa majani. Birika ya Shendeng, au Taa ya Uchawi (神燈壺), ina mwili uliobanwa na mdomo mrefu kama taa ya jini, ikimwaga kwa mkondo mrefu ulionyooka. Birika ya Shipiao (石瓢壺) ina mwili wa trapezoidi, mpana chini na mwembamba juu kama herufi 八, wenye mvuto wa utulivu na usio na mapambo. Mdomo wake mpana na mwili mfupi hupa majani nafasi ya kufunguka, kwa hiyo mara nyingi hupendekezwa kwa chai za oolong zenye majani makubwa na pu-erh."
+    },
+    {
+     "h": "Tumbo kubwa na nusu mwezi - Rongtian, Banyue na Shuiping",
+     "p": "Birika ya Rongtian (容天壺) hubeba wazo la 'tumbo kubwa linalokumbatia hata kile ambacho ulimwengu huona ni vigumu kushikilia', ikiwa na mwili mpana wa mviringo na mdomo mfupi unaosisitiza uwazi. Birika ya Banyue, au Nusu Mwezi (半月壺), hufanana na nusu mwezi, ikiwa na msingi mpana na imara na mistari iliyozuiliwa na rahisi. Birika ya Shuiping, au Birika ya Usawa (水平壺), ni birika ndogo iliyozaliwa na utamaduni wa chai wa gongfu wa kusini mwa China, iliyopewa jina kwa sababu ncha ya mdomo, juu ya mpini na ukingo wa mdomo hukaa kwenye mstari mmoja wa usawa. Uwezo wake mdogo hufaa kwa vinywaji vikali vidogo, na mwili wake mdogo wa mviringo husaidia maji kubaki moto."
+    },
+    {
+     "h": "Jinsi ya kuchagua umbo",
+     "p": "Ladha huja kwanza, lakini matumizi pia ni muhimu. Birika za Shipiao na Hehuan zenye mdomo mpana ni rahisi kujaza na kumwaga majani makubwa, huku birika ndogo za mviringo za Shuiping na Xishi hukusanya harufu kwa ajili ya mivutiko mikali. Mdomo mrefu ulionyooka kama wa Shendeng ni rahisi kudhibiti, na mpini uliowekwa mbali na mwili hubaki wa starehe hata kwa maji moto. Hata hivyo birika zinazoshiriki jina moja hutofautiana sana kwa mtengenezaji, udongo na uwezo, kwa hiyo badala ya kuamini jina, hakikisha mkondo humwagika vizuri, kifuniko kinafaa vizuri, na uzito hauvuti upande mmoja mkononi mwako."
+    }
+   ],
+   "th": [
+    {
+     "h": "กาน้ำชาทรงกลมคืออะไร",
+     "p": "รูปทรงของกาน้ำชาจื่อซามักถูกจัดกลุ่มเป็นทรงกลม ทรงเหลี่ยม และรูปทรงประติมากรรมที่จำลองจากธรรมชาติ ประเภททรงกลมเป็นพื้นฐานที่สุด คือตัวกาทรงกลมหรือแบนลงเล็กน้อย พร้อมพวย หูหิ้ว และฝา รายการ ‘รูปทรงกลมคลาสสิก 27 แบบ’ แพร่หลายอยู่ทั่วไป แต่สิ่งที่นับเป็นหนึ่งรูปทรงนั้นแตกต่างกันไปตามยุคสมัยและหนังสือ จึงไม่มีรายการทางการเพียงรายการเดียว เก้าแบบด้านล่างนี้อยู่ในกลุ่มที่ถูกเอ่ยชื่อบ่อยที่สุด แต่ละแบบมีเรื่องราวที่มาและลักษณะเฉพาะของตนเอง"
+    },
+    {
+     "h": "ท้องกลมเต็มอิ่ม — 西施壺, 文旦壺 และ 巨輪珠壺",
+     "p": "西施壺 ซึ่งว่ากันว่ามีมาตั้งแต่ปลายราชวงศ์หมิง ได้ชื่อมาจากไซซี หญิงงามผู้มีชื่อเสียง ซึ่งชื่อของนางสื่อถึงตัวกาที่อวบอิ่มและกลมมน จึงเรียกว่ากาสาวงามด้วย พวยที่สั้นและเชิดขึ้นเล็กน้อยกับหูหิ้วทรงกลมอยู่ชิดตัวกา จึงแนบอยู่ในมืออย่างสบาย 文旦壺 จากปลายหมิงถึงต้นชิง คล้ายผลส้มโอ มีคอสั้นและฝาโดมเล็กน้อย ดูคล้าย 西施壺 แต่เส้นไหล่ชัดเจนกว่า 巨輪珠壺 หรือที่เรียกว่า 具輪珠 รุ่งเรืองในปลายราชวงศ์ชิง ถูกส่งออกไปญี่ปุ่นและได้รับความนิยมอย่างมากในไต้หวัน แถบรอบกลางตัวกาและเงาที่เกือบเป็นทรงกระบอกทำให้มันมีความหนักแน่นมั่นคงในบรรดากาทรงกลม"
+    },
+    {
+     "h": "เตี้ยและมั่นคง — 合歡壺, 神燈壺 และ 石瓢壺",
+     "p": "合歡壺 ได้ชื่อจากตัวกาที่เหมือนชามสองใบประกบกัน สมมาตรเหนือและใต้เอวที่คอดซึ่งจับง่าย ปากที่กว้างทำให้ใส่และเทใบชาออกได้ง่าย 神燈壺 หรือกาตะเกียงวิเศษ มีตัวกาแบนและพวยยาวเหมือนตะเกียงของยักษ์ในเทพนิยาย รินออกเป็นสายยาวตรง 石瓢壺 มีตัวกาเป็นรูปสี่เหลี่ยมคางหมู กว้างที่ฐานและแคบที่ด้านบนเหมือนอักษร 八 มีเสน่ห์ที่สุขุมและไม่ปรุงแต่ง ปากที่กว้างและตัวกาที่เตี้ยให้พื้นที่ใบชาได้คลี่ออก จึงมักได้รับคำแนะนำสำหรับชาอู่หลงใบใหญ่และชาผู่เอ๋อร์"
+    },
+    {
+     "h": "ท้องใหญ่และพระจันทร์ครึ่งดวง — 容天壺, 半月壺 และ 水平壺",
+     "p": "容天壺 แฝงแนวคิด ‘ท้องใหญ่ที่โอบรับแม้สิ่งที่โลกเห็นว่ายากจะบรรจุ’ โดยมีตัวกากลมกว้างขวางและพวยสั้นเน้นความเปิดกว้าง 半月壺 หรือกาพระจันทร์ครึ่งดวง คล้ายพระจันทร์ครึ่งดวง มีฐานกว้างมั่นคงและเส้นสายที่เรียบง่ายสำรวม 水平壺 หรือกาเสมอระดับ เป็นกาใบเล็กที่เกิดจากวัฒนธรรมชากงฟูทางตอนใต้ของจีน ได้ชื่อเพราะปลายพวย ยอดหูหิ้ว และขอบปากกาอยู่ในแนวระดับเดียวกัน ความจุเล็กเหมาะกับการชงเข้มในปริมาณน้อย และตัวกากลมกะทัดรัดช่วยให้น้ำคงความร้อน"
+    },
+    {
+     "h": "วิธีเลือกรูปทรง",
+     "p": "รสนิยมมาก่อน แต่การใช้งานก็สำคัญเช่นกัน 石瓢壺 และ 合歡壺 ปากกว้างใส่และเทใบใหญ่ได้ง่าย ส่วน 水平壺 และ 西施壺 ที่เล็กและกลมจะรวบรวมกลิ่นสำหรับการชงเข้ม พวยที่ยาวและตรงอย่างของ 神燈壺 ควบคุมได้ง่าย และหูหิ้วที่อยู่ห่างจากตัวกาก็ยังจับสบายเมื่อมีน้ำร้อน อย่างไรก็ตาม กาที่ใช้ชื่อเดียวกันแตกต่างกันมากตามผู้ทำ ดิน และความจุ ดังนั้นแทนที่จะเชื่อชื่อ ควรตรวจว่าสายน้ำรินได้สะอาด ฝาปิดสนิทดี และน้ำหนักไม่ดึงไปข้างหนึ่งในมือของคุณ"
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang tsaerang bilog ang katawan",
+     "p": "Ang mga hugis ng tsaera ng zisha ay madalas na pinapangkat sa bilog na katawan, parisukat na katawan, at mga hugis na inukit na hinango sa kalikasan. Ang uring bilog ang katawan ang pinakapayak: isang katawang hugis-bola o bahagyang patag na may nguso, hawakan, at takip. Malawakang kumakalat ang mga listahan ng '27 klasikong bilog na hugis', ngunit ang itinuturing na isang hugis ay nag-iiba ayon sa panahon at aklat, kaya walang iisang opisyal na listahan. Ang siyam sa ibaba ay kabilang sa pinakamadalas na pangalanan, bawat isa ay may sariling kuwento ng pinagmulan at katangian."
+    },
+    {
+     "h": "Puno at bilog na tiyan - Xishi, Wendan, at Julunzhu",
+     "p": "Ang tsaerang Xishi (西施壺), na sinasabing nagmula noong huling bahagi ng Dinastiyang Ming, ay kinuha ang pangalan nito mula sa tanyag na kagandahang si Xi Shi, na ang pangalan ay nagpapahiwatig ng mataba at bilog nitong katawan; tinatawag din itong tsaerang Beauty. Ang maikli at bahagyang nakataas nitong nguso at bilog na hawakan ay malapit sa katawan, kaya komportable itong namamalagi sa kamay. Ang tsaerang Wendan (文旦壺), mula sa huling Ming hanggang sa unang Qing, ay kahawig ng suha, na may maikling leeg at bahagyang nakaumbok na takip; mukha itong katulad ng Xishi ngunit may mas malinaw na linya ng balikat. Ang tsaerang Julunzhu (巨輪珠壺), na tinatawag ding Julunzhu (具輪珠), ay umunlad noong huling Qing, iniluwas sa Japan, at naging napakapopular sa Taiwan. Ang banda sa palibot ng gitna nito at halos silindrikong silweta ay nagbibigay dito ng matatag at matibay na presensya sa mga bilog na tsaera."
+    },
+    {
+     "h": "Mababa at matatag - Hehuan, Shendeng, at Shipiao",
+     "p": "Ang tsaerang Hehuan (合歡壺) ay pinangalanan dahil sa katawang tulad ng dalawang mangkok na pinagdugtong, simetriko sa itaas at ibaba ng pinisil na baywang na madaling hawakan; ang malapad nitong bibig ay nagpapadali sa paglalagay at pag-aalis ng mga dahon. Ang Shendeng, o tsaerang Magic Lamp (神燈壺), ay may patag na katawan at mahabang nguso tulad ng lampara ng genie, na bumubuhos sa mahaba at tuwid na agos. Ang tsaerang Shipiao (石瓢壺) ay may katawang trapezoid, malapad sa base at makitid sa itaas tulad ng karakter na 八, na may mahinahon at walang palamuting alindog. Ang malapad nitong bibig at mababang katawan ay nagbibigay ng puwang para bumuka ang mga dahon, kaya madalas itong inirerekomenda para sa malalaking dahon na oolong at pu-erh na tsaa."
+    },
+    {
+     "h": "Malaking tiyan at kalahating buwan - Rongtian, Banyue, at Shuiping",
+     "p": "Ang tsaerang Rongtian (容天壺) ay nagdadala ng ideya ng 'malaking tiyan na yumayakap kahit sa itinuturing ng mundo na mahirap hawakan', na may maluwag na bilog na katawan at maikling nguso na nagbibigay-diin sa pagiging bukas. Ang Banyue, o tsaerang Half Moon (半月壺), ay kahawig ng kalahating buwan, na may malapad at matatag na base at payak at simpleng mga linya. Ang Shuiping, o tsaerang Level (水平壺), ay isang maliit na tsaera na isinilang mula sa kultura ng gongfu tea ng timog Tsina, na pinangalanan dahil ang dulo ng nguso, ang itaas ng hawakan, at ang gilid ng bibig ay nasa isang pantay na linya. Ang maliit nitong kapasidad ay nababagay sa malalakas at maliliit na servings, at ang siksik at bilog nitong katawan ay tumutulong para manatiling mainit ang tubig."
+    },
+    {
+     "h": "Paano pumili ng hugis",
+     "p": "Panlasa ang nauuna, ngunit mahalaga rin ang gamit. Ang malapad ang bibig na mga tsaerang Shipiao at Hehuan ay madaling punuin at alisan ng malalaking dahon, habang ang maliliit at bilog na mga tsaerang Shuiping at Xishi ay nag-iipon ng aroma para sa malalakas na timpla. Ang mahaba at tuwid na nguso tulad ng sa Shendeng ay madaling kontrolin, at ang hawakang nakahiwalay sa katawan ay nananatiling komportable sa mainit na tubig. Gayunman, ang mga tsaerang magkapareho ng pangalan ay malaki ang pagkakaiba ayon sa gumawa, luwad, at kapasidad, kaya sa halip na magtiwala sa pangalan, tiyaking malinis na bumubuhos ang agos, maayos ang pagkakasya ng takip, at hindi humihila sa isang panig ang bigat sa iyong kamay."
+    }
+   ],
+   "tur": [
+    {
+     "h": "Yuvarlak gövdeli çaydanlık nedir",
+     "p": "Zisha çaydanlık formları genellikle yuvarlak gövdeler, kare gövdeler ve doğadan modellenen heykelsi formlar olarak gruplandırılır. Yuvarlak gövdeli tip en temel olanıdır: küresel ya da hafifçe yassılaştırılmış bir gövde ile emzik, kulp ve kapak. '27 klasik yuvarlak form' listeleri yaygın olarak dolaşır, ancak neyin bir form sayıldığı döneme ve kitaba göre değişir, dolayısıyla tek bir resmi liste yoktur. Aşağıdaki dokuzu en sık adlandırılanlar arasındadır ve her birinin kendi köken öyküsü ve karakteri vardır."
+    },
+    {
+     "h": "Dolgun, yuvarlak karınlar - Xishi, Wendan ve Julunzhu",
+     "p": "Geç Ming hanedanından kaldığı söylenen Xishi çaydanlığı (西施壺), adını, dolgun ve yuvarlak gövdesini çağrıştıran ünlü güzel Xi Shi'den alır; ona Güzellik çaydanlığı da denir. Kısa, hafifçe kalkık emziği ve yuvarlak kulpu gövdeye yakın durur, böylece ele rahatça oturur. Geç Ming'den erken Qing'e uzanan Wendan çaydanlığı (文旦壺), bir pomeloyu andırır; kısa boynu ve hafifçe kubbeli kapağı vardır; Xishi'ye benzer görünür ama omuz çizgisi daha belirgindir. Julunzhu çaydanlığı (巨輪珠壺), ayrıca Julunzhu (具輪珠) olarak da bilinir, geç Qing döneminde gelişti, Japonya'ya ihraç edildi ve Tayvan'da çok popüler oldu. Ortasını saran bir şerit ve neredeyse silindirik silüeti, ona yuvarlak çaydanlıklar arasında sağlam, dengeli bir varlık kazandırır."
+    },
+    {
+     "h": "Alçak ve dengeli - Hehuan, Shendeng ve Shipiao",
+     "p": "Hehuan çaydanlığı (合歡壺), adını iki kâsenin birleştirilmesine benzeyen, ortadaki daralmış belin üstünde ve altında simetrik olan ve kolay kavranan gövdesinden alır; geniş ağzı yaprak koymayı ve boşaltmayı kolaylaştırır. Shendeng, yani Sihirli Lamba çaydanlığının (神燈壺) yassı bir gövdesi ve bir cin lambası gibi uzun bir emziği vardır, uzun ve düz bir akıntıyla döker. Shipiao çaydanlığının (石瓢壺), tabanda geniş ve üstte dar, 八 karakteri gibi yamuk bir gövdesi, ağırbaşlı ve süssüz bir çekiciliği vardır. Geniş ağzı ve alçak gövdesi yapraklara açılacak alan verir, bu yüzden genellikle büyük yapraklı oolong ve pu-erh çayları için tavsiye edilir."
+    },
+    {
+     "h": "Büyük karın ve yarım ay - Rongtian, Banyue ve Shuiping",
+     "p": "Rongtian çaydanlığı (容天壺), 'dünyanın tutmakta zorlandığını bile kucaklayan büyük bir karın' fikrini taşır; cömert yuvarlak gövdesi ve kısa emziği açıklığı vurgular. Banyue, yani Yarım Ay çaydanlığı (半月壺), yarım ayı andırır; geniş, dengeli tabanı ve ölçülü, sade çizgileri vardır. Shuiping, yani Düzey çaydanlığı (水平壺), güney Çin'in gongfu çay kültüründen doğmuş küçük bir çaydanlıktır; emzik ucu, kulpun üstü ve ağız kenarı tek bir düzey çizgisinde durduğu için böyle adlandırılmıştır. Küçük kapasitesi güçlü, küçük porsiyonlara uygundur ve kompakt yuvarlak gövdesi suyun sıcak kalmasına yardımcı olur."
+    },
+    {
+     "h": "Form nasıl seçilir",
+     "p": "Zevk önce gelir, ama kullanım da önemlidir. Geniş ağızlı Shipiao ve Hehuan çaydanlıkları büyük yapraklarla doldurmak ve boşaltmak kolaydır, küçük ve yuvarlak Shuiping ve Xishi çaydanlıkları ise güçlü demlemeler için aromayı toplar. Shendeng'inki gibi uzun, düz bir emziği kontrol etmek kolaydır ve gövdeden uzak yerleştirilmiş bir kulp sıcak suyla bile rahat kalır. Yine de aynı adı paylaşan çaydanlıklar ustasına, kile ve kapasiteye göre büyük farklılık gösterir; bu yüzden ada güvenmek yerine akıntının temiz döküldüğünü, kapağın iyi oturduğunu ve ağırlığın elinizde bir yana çekmediğini kontrol edin."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Ấm thân tròn là gì",
+     "p": "Các dáng ấm tử sa thường được chia thành thân tròn, thân vuông và các dáng điêu khắc mô phỏng thiên nhiên. Loại thân tròn là cơ bản nhất: thân hình cầu hoặc hơi dẹt, kèm vòi, quai và nắp. Những danh sách ‘27 dáng tròn cổ điển’ lưu truyền rộng rãi, nhưng điều gì được tính là một dáng thì thay đổi theo thời kỳ và sách vở, vì vậy không có một danh sách chính thức duy nhất. Chín dáng dưới đây nằm trong số những dáng được nhắc tên thường xuyên nhất, mỗi dáng có câu chuyện nguồn gốc và tính cách riêng."
+    },
+    {
+     "h": "Bụng tròn đầy — 西施壺, 文旦壺 và 巨輪珠壺",
+     "p": "西施壺, được cho là có từ cuối thời Minh, lấy tên từ mỹ nhân nổi tiếng Tây Thi, cái tên gợi lên thân ấm tròn trịa, đầy đặn của nó; nó còn được gọi là ấm Mỹ nhân. Vòi ngắn, hơi hướng lên và quai tròn của nó nằm sát thân, vì vậy nó nằm gọn thoải mái trong tay. 文旦壺, từ cuối Minh đến đầu Thanh, giống một quả bưởi, với cổ ngắn và nắp hơi vòm; nó trông giống 西施壺 nhưng đường vai rõ ràng hơn. 巨輪珠壺, còn gọi là 具輪珠, thịnh hành vào cuối thời Thanh, được xuất khẩu sang Nhật Bản và trở nên rất phổ biến ở Đài Loan. Một dải quanh phần giữa và đường nét gần như hình trụ mang lại cho nó vẻ hiện diện chắc chắn, ổn định giữa các ấm tròn."
+    },
+    {
+     "h": "Thấp và ổn định — 合歡壺, 神燈壺 và 石瓢壺",
+     "p": "合歡壺 được đặt tên theo thân ấm như hai chiếc bát ghép lại với nhau, đối xứng trên và dưới một vòng eo thắt lại dễ cầm; miệng rộng của nó khiến việc cho lá vào và lấy ra đơn giản. 神燈壺, hay ấm Đèn thần, có thân dẹt và vòi dài như đèn của thần đèn, rót thành dòng dài, thẳng. 石瓢壺 có thân hình thang, rộng ở đáy và hẹp ở trên như chữ 八, với vẻ quyến rũ trầm lắng, không cầu kỳ. Miệng rộng và thân thấp của nó cho lá trà không gian mở ra, vì vậy nó thường được khuyên dùng cho trà ô long lá lớn và trà phổ nhĩ."
+    },
+    {
+     "h": "Bụng lớn và bán nguyệt — 容天壺, 半月壺 và 水平壺",
+     "p": "容天壺 mang ý tưởng ‘một chiếc bụng lớn ôm cả những gì thế gian thấy khó chứa đựng’, với thân tròn hào phóng và vòi ngắn nhấn mạnh sự cởi mở. 半月壺, hay ấm Bán nguyệt, giống một nửa mặt trăng, với đáy rộng, ổn định và những đường nét tiết chế, đơn giản. 水平壺, hay ấm Thủy bình, là một chiếc ấm nhỏ sinh ra từ văn hóa trà công phu ở miền nam Trung Quốc, được đặt tên vì đầu vòi, đỉnh quai và vành miệng nằm trên cùng một đường ngang. Dung tích nhỏ của nó phù hợp với những lần pha đậm, ít nước, và thân tròn gọn gàng giúp nước giữ nóng."
+    },
+    {
+     "h": "Cách chọn một dáng ấm",
+     "p": "Sở thích là trước hết, nhưng cách sử dụng cũng quan trọng. Những chiếc 石瓢壺 và 合歡壺 miệng rộng dễ cho vào và lấy ra lá lớn, trong khi những chiếc 水平壺 và 西施壺 nhỏ, tròn gom hương cho những lần pha đậm. Một vòi dài, thẳng như của 神燈壺 dễ điều khiển, và một chiếc quai đặt xa thân vẫn thoải mái với nước nóng. Tuy nhiên, những chiếc ấm cùng tên khác nhau rất nhiều theo người làm, đất và dung tích, vì vậy thay vì tin vào tên, hãy kiểm tra xem dòng nước có rót sạch không, nắp có vừa khít không, và trọng lượng có kéo lệch sang một bên trong tay bạn không."
+    }
+   ],
+   "yue": [
+    {
+     "h": "乜嘢係圓器壺",
+     "p": "紫砂壺嘅器形通常分為圓器、方器，同埋以自然物做題材嘅花器。圓器係最基本嘅一類：球形或者微微壓扁嘅圓身，配有壺嘴、壺把同壺蓋。市面成日流傳「27種經典圓器」嘅講法，但乜嘢先算一種器形，會因時代同書籍而唔同，所以並冇一份統一嘅官方名單。下面九種係其中最常俾人提起嘅器形，每種都有個名嘅由來同獨特嘅性格。"
+    },
+    {
+     "h": "圓潤飽滿嘅壺腹——西施壺、文旦壺同巨輪珠壺",
+     "p": "西施壺（西施壺）據講始於明代晚期，個名取自著名美人西施，寓意佢豐盈圓潤嘅壺身，所以又叫做美人壺。佢短而微微上揚嘅壺嘴同圓形嘅壺把都貼住壺身，揸喺手入面好貼服。文旦壺（文旦壺）源於明末清初，外形好似柚子，壺頸短，壺蓋微微隆起；佢同西施壺相似，但肩線就更加清晰。巨輪珠壺（巨輪珠壺）又稱具輪珠（具輪珠），喺清代晚期盛行，出口過去日本，喺台灣亦大受歡迎。壺身中間有一道橫帶，輪廓近乎圓柱，喺圓器之中俾人厚重、穩固嘅印象。"
+    },
+    {
+     "h": "低矮穩重——合歡壺、神燈壺同石瓢壺",
+     "p": "合歡壺（合歡壺）得名於佢嘅壺身好似兩隻碗扣埋一齊，上下對稱，中間收腰，方便揸住；寬大嘅壺口亦令投茶同倒出茶葉都好方便。神燈壺（神燈壺）壺身扁平，壺嘴修長，形似神話入面嘅魔燈，出水嘅水柱又長又直。石瓢壺（石瓢壺）嘅壺身呈梯形，下寬上窄，形似「八」字，氣質沉穩樸素。佢壺口寬、壺身低，可以俾茶葉留出充分舒展嘅空間，所以成日俾人推薦用嚟沖泡大葉烏龍茶同普洱茶。"
+    },
+    {
+     "h": "大腹與半月——容天壺、半月壺同水平壺",
+     "p": "容天壺（容天壺）蘊含「大腹能容天下難容之事」嘅寓意，寬大圓潤嘅壺身配上短壺嘴，強調包容嘅氣度。半月壺（半月壺）形似半月，壺底寬闊穩重，線條克制簡潔。水平壺（水平壺）係源於中國南方工夫茶文化嘅細壺，因為壺嘴尖端、壺把頂端同壺口邊緣喺同一水平線上而得名。佢容量細，適合濃泡細杯分飲，緊湊圓潤嘅壺身亦有助保持水溫。"
+    },
+    {
+     "h": "點揀器形",
+     "p": "揀嗰陣品味固然重要，用途亦唔可以忽視。壺口寬大嘅石瓢壺同合歡壺方便投放同倒出大葉茶，而細巧圓潤嘅水平壺同西施壺就可以聚香，適合濃泡。神燈壺嗰種長而直嘅壺嘴方便控制水流，壺把離壺身較遠嘅壺，注入熱水嗰陣揸起上嚟亦更舒服。不過，同名嘅壺會因作者、泥料同容量唔同而差別好大，所以與其只睇個名，不如親自檢查出水係咪順暢不斷、壺蓋係咪嚴密貼合，同埋揸喺手入面嗰陣重量會唔會偏埋一邊。"
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "什么是圆器壶",
+     "p": "紫砂壶的器形通常分为圆器、方器，以及以自然物为题材的花器。圆器是最基本的一类：球形或微微压扁的圆身，配有壶嘴、壶把和壶盖。市面上常流传“27种经典圆器”的说法，但什么才算一种器形，会因时代和书籍而异，因此并没有一份统一的官方名单。下面九种是其中最常被提及的器形，各自都有名称的由来和独特的性格。"
+    },
+    {
+     "h": "圆润饱满的壶腹——西施壶、文旦壶与巨轮珠壶",
+     "p": "西施壶（西施壺）据说始于明代晚期，名称取自著名美人西施，寓意其丰盈圆润的壶身，因此也被称为美人壶。它短而微微上扬的壶嘴和圆形的壶把都紧贴壶身，握在手中十分贴合。文旦壶（文旦壺）源于明末清初，外形酷似柚子，壶颈短，壶盖微微隆起；它与西施壶相似，但肩线更为清晰。巨轮珠壶（巨輪珠壺）又称具轮珠（具輪珠），在清代晚期盛行，曾出口到日本，并在台湾大受欢迎。壶身中部有一道横带，轮廓近乎圆柱，在圆器之中给人厚重、稳固的印象。"
+    },
+    {
+     "h": "低矮稳重——合欢壶、神灯壶与石瓢壶",
+     "p": "合欢壶（合歡壺）得名于其壶身如同两只碗扣合在一起，上下对称，中部收腰，便于握持；宽大的壶口也让投茶和倒出茶叶都十分方便。神灯壶（神燈壺）壶身扁平，壶嘴修长，形似神话中的魔灯，出水水柱长而笔直。石瓢壶（石瓢壺）的壶身呈梯形，下宽上窄，形似“八”字，气质沉稳朴素。它的壶口宽、壶身低，能给茶叶留出充分舒展的空间，因此常被推荐用来冲泡大叶乌龙茶和普洱茶。"
+    },
+    {
+     "h": "大腹与半月——容天壶、半月壶与水平壶",
+     "p": "容天壶（容天壺）蕴含“大腹能容天下难容之事”的寓意，宽大圆润的壶身配上短壶嘴，强调包容的气度。半月壶（半月壺）形似半月，壶底宽阔稳重，线条克制简洁。水平壶（水平壺）是源于中国南方工夫茶文化的小壶，因壶嘴尖端、壶把顶端与壶口边缘位于同一水平线上而得名。它的容量小，适合浓泡小杯分饮，紧凑圆润的壶身也有助于保持水温。"
+    },
+    {
+     "h": "如何挑选器形",
+     "p": "挑选时品味固然重要，用途也不容忽视。壶口宽大的石瓢壶和合欢壶便于投放和倒出大叶茶，而小巧圆润的水平壶和西施壶则能聚香，适合浓泡。神灯壶那样长而直的壶嘴便于控制水流，壶把离壶身较远的壶在注入热水时握起来也更舒适。不过，同名的壶会因作者、泥料和容量不同而差别很大，因此与其只看名称，不如亲自检查出水是否顺畅不断、壶盖是否严密贴合，以及握在手中时重量是否不会偏向一侧。"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "什麼是圓器壺",
+     "p": "紫砂壺的器形通常分為圓器、方器，以及以自然物為題材的花器。圓器是最基本的一類：球形或微微壓扁的圓身，配有壺嘴、壺把和壺蓋。市面上常流傳「27種經典圓器」的說法，但什麼才算一種器形，會因時代和書籍而異，因此並沒有一份統一的官方名單。下面九種是其中最常被提及的器形，各自都有名稱的由來和獨特的性格。"
+    },
+    {
+     "h": "圓潤飽滿的壺腹——西施壺、文旦壺與巨輪珠壺",
+     "p": "西施壺（西施壺）據說始於明代晚期，名稱取自著名美人西施，寓意其豐盈圓潤的壺身，因此也被稱為美人壺。它短而微微上揚的壺嘴和圓形的壺把都緊貼壺身，握在手中十分貼合。文旦壺（文旦壺）源於明末清初，外形酷似柚子，壺頸短，壺蓋微微隆起；它與西施壺相似，但肩線更為清晰。巨輪珠壺（巨輪珠壺）又稱具輪珠（具輪珠），在清代晚期盛行，曾出口到日本，並在台灣大受歡迎。壺身中部有一道橫帶，輪廓近乎圓柱，在圓器之中給人厚重、穩固的印象。"
+    },
+    {
+     "h": "低矮穩重——合歡壺、神燈壺與石瓢壺",
+     "p": "合歡壺（合歡壺）得名於其壺身如同兩隻碗扣合在一起，上下對稱，中部收腰，便於握持；寬大的壺口也讓投茶和倒出茶葉都十分方便。神燈壺（神燈壺）壺身扁平，壺嘴修長，形似神話中的魔燈，出水水柱長而筆直。石瓢壺（石瓢壺）的壺身呈梯形，下寬上窄，形似「八」字，氣質沉穩樸素。它的壺口寬、壺身低，能給茶葉留出充分舒展的空間，因此常被推薦用來沖泡大葉烏龍茶和普洱茶。"
+    },
+    {
+     "h": "大腹與半月——容天壺、半月壺與水平壺",
+     "p": "容天壺（容天壺）蘊含「大腹能容天下難容之事」的寓意，寬大圓潤的壺身配上短壺嘴，強調包容的氣度。半月壺（半月壺）形似半月，壺底寬闊穩重，線條克制簡潔。水平壺（水平壺）是源於中國南方工夫茶文化的小壺，因壺嘴尖端、壺把頂端與壺口邊緣位於同一水平線上而得名。它的容量小，適合濃泡小杯分飲，緊湊圓潤的壺身也有助於保持水溫。"
+    },
+    {
+     "h": "如何挑選器形",
+     "p": "挑選時品味固然重要，用途也不容忽視。壺口寬大的石瓢壺和合歡壺便於投放和倒出大葉茶，而小巧圓潤的水平壺和西施壺則能聚香，適合濃泡。神燈壺那樣長而直的壺嘴便於控制水流，壺把離壺身較遠的壺在注入熱水時握起來也更舒適。不過，同名的壺會因作者、泥料和容量不同而差別很大，因此與其只看名稱，不如親自檢查出水是否順暢不斷、壺蓋是否嚴密貼合，以及握在手中時重量是否不會偏向一側。"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-zisha-shapes",
+  "img": "images/culture/basics-zisha-shapes.svg",
+  "newUntil": "2027-01-02",
+  "related": [],
+  "summary": {
+   "ar": "من شيشي إلى شويبينغ، تسعة أشكال كلاسيكية لأباريق شاي زيشا ذات الجسم المستدير، ومعاني أسمائها، وكيفية اختيار واحد منها.",
+   "bn": "শিশি থেকে শুইপিং পর্যন্ত, নয়টি ক্লাসিক গোলাকার দেহের জিশা চায়ের পাত্রের আকৃতি, তাদের নামের অর্থ এবং কীভাবে একটি বেছে নেবেন।",
+   "da": "Fra Xishi til Shuiping: ni klassiske runde former af zisha-tekander, hvad deres navne betyder, og hvordan man vælger en.",
+   "de": "Von der Xishi bis zur Shuiping: neun klassische runde Formen von Zisha-Teekannen, was ihre Namen bedeuten und wie man eine auswählt.",
+   "en": "From the Xishi to the Shuiping, nine classic round-bodied zisha teapot shapes, what their names mean, and how to choose one.",
+   "es": "De la Xishi a la Shuiping, nueve formas clásicas de teteras zisha de cuerpo redondo, lo que significan sus nombres y cómo elegir una.",
+   "fi": "Xishistä Shuipingiin: yhdeksän klassista pyöreärunkoista zisha-teekannun muotoa, mitä niiden nimet tarkoittavat ja miten valita yksi.",
+   "fr": "De la Xishi à la Shuiping, neuf formes classiques de théières zisha à corps rond, la signification de leurs noms et comment en choisir une.",
+   "he": "משישי ועד שויפינג, תשע צורות קלאסיות של קומקומי תה זישה בעלי גוף עגול, משמעות שמותיהן, וכיצד לבחור אחד.",
+   "hi": "西施壺 से 水平壺 तक, गोल शरीर वाली ज़िशा चायदानी के नौ क्लासिक आकार, उनके नामों का अर्थ और उन्हें चुनने का तरीका।",
+   "ind": "Dari Xishi hingga Shuiping, sembilan bentuk klasik teko zisha berbadan bulat, arti namanya, dan cara memilihnya.",
+   "it": "Dalla Xishi alla Shuiping, nove forme classiche di teiere zisha dal corpo rotondo, cosa significano i loro nomi e come sceglierne una.",
+   "ja": "西施壺から水平壺まで、丸い胴を持つ紫砂茶壺の古典的な九つの器形、その名の意味と選び方を紹介します。",
+   "km": "ពី Xishi ដល់ Shuiping រាងប៉ាន់តែ zisha រាងមូលបុរាណប្រាំបួន អត្ថន័យនៃឈ្មោះរបស់វា និងរបៀបជ្រើសរើសមួយ។",
+   "ko": "서시호부터 수평호까지, 둥근 몸통을 바탕으로 한 자사호 원형 다관 아홉 가지의 이름과 모양, 고르는 법을 살펴봅니다.",
+   "mn": "Xishi-ээс Shuiping хүртэл, сонгодог дугуй биетэй зиша цайны данхны есөн хэлбэр, тэдгээрийн нэрсийн утга, мөн нэгийг хэрхэн сонгох тухай.",
+   "ms": "Dari Xishi hingga Shuiping, sembilan bentuk klasik teko zisha berbadan bulat, maksud namanya, dan cara memilihnya.",
+   "my": "ရှီးရှီးမှ ရွှေ့ဖျင်အထိ၊ ဂန္ထဝင် လုံးဝိုင်းကိုယ်ထည် ဇီရှာ လက်ဖက်ရည်အိုး ပုံစံ ကိုးမျိုး၊ ၎င်းတို့၏ အမည်များ၏ အဓိပ္ပာယ်နှင့် တစ်ခုကို မည်သို့ရွေးချယ်ရမည်ကို ဖော်ပြထားသည်။",
+   "nl": "Van de Xishi tot de Shuiping: negen klassieke ronde vormen van zisha-theepotten, wat hun namen betekenen en hoe je er een kiest.",
+   "pl": "Od Xishi do Shuiping: dziewięć klasycznych okrągłych kształtów czajniczków zisha, co oznaczają ich nazwy i jak wybrać jeden z nich.",
+   "pt": "Da Xishi à Shuiping, nove formas clássicas de bules zisha de corpo redondo, o que os seus nomes significam e como escolher um.",
+   "ru": "От Сиши до Шуйпина: девять классических круглых форм чайников цзыша, что означают их названия и как выбрать один.",
+   "si": "西施壺 සිට 水平壺 දක්වා, රවුම් සිරුරක් ඇති ශිෂා තේ පෝච්චිවල සම්භාව්‍ය හැඩ නවය, ඒවායේ නම්වල අර්ථය සහ එකක් තෝරා ගන්නා ආකාරය.",
+   "sv": "Från Xishi till Shuiping: nio klassiska runda former av zisha-tekannor, vad deras namn betyder och hur man väljer en.",
+   "sw": "Kutoka Xishi hadi Shuiping, maumbo tisa ya kitambo ya birika za zisha zenye mwili wa mviringo, maana ya majina yake, na jinsi ya kuchagua moja.",
+   "th": "จาก 西施壺 ถึง 水平壺 รูปทรงคลาสสิกเก้าแบบของกาน้ำชาจื่อซาทรงกลม ความหมายของชื่อ และวิธีเลือกหนึ่งใบ",
+   "tl": "Mula Xishi hanggang Shuiping, siyam na klasikong hugis ng tsaera ng zisha na bilog ang katawan, kung ano ang ibig sabihin ng kanilang mga pangalan, at kung paano pumili ng isa.",
+   "tur": "Xishi'den Shuiping'e, dokuz klasik yuvarlak gövdeli zisha çaydanlık formu, adlarının anlamı ve birini nasıl seçeceğiniz.",
+   "vi": "Từ 西施壺 đến 水平壺, chín dáng ấm tử sa thân tròn cổ điển, ý nghĩa tên gọi của chúng và cách chọn một chiếc.",
+   "yue": "由西施壺到水平壺，介紹九種經典圓身紫砂壺嘅器形、個名嘅意思，同埋點揀。",
+   "zh-CN": "从西施壶到水平壶，介绍九种经典圆身紫砂壶的器形、名称含义以及挑选方法。",
+   "zh-TW": "從西施壺到水平壺，介紹九種經典圓身紫砂壺的器形、名稱含義以及挑選方法。"
+  },
+  "title": {
+   "ar": "أباريق شاي زيشا ذات الجسم المستدير - تسعة أشكال كلاسيكية",
+   "bn": "গোলাকার দেহের জিশা চায়ের পাত্র - নয়টি ক্লাসিক আকৃতি",
+   "da": "Runde zisha-tekander – ni klassiske former",
+   "de": "Runde Zisha-Teekannen – neun klassische Formen",
+   "en": "Round-Bodied Zisha Teapots - Nine Classic Shapes",
+   "es": "Teteras Zisha de Cuerpo Redondo - Nueve Formas Clásicas",
+   "fi": "Pyöreärunkoiset zisha-teekannut – yhdeksän klassista muotoa",
+   "fr": "Théières Zisha à Corps Rond - Neuf Formes Classiques",
+   "he": "קומקומי תה זישה בעלי גוף עגול - תשע צורות קלאסיות",
+   "hi": "गोल शरीर वाली ज़िशा चायदानी — नौ क्लासिक आकार",
+   "ind": "Teko Zisha Berbadan Bulat - Sembilan Bentuk Klasik",
+   "it": "Teiere Zisha dal Corpo Rotondo - Nove Forme Classiche",
+   "ja": "紫砂の丸形茶壺 ― 九つの古典的な器形",
+   "km": "ប៉ាន់តែ Zisha រាងមូល - រាងបុរាណប្រាំបួន",
+   "ko": "자사호 원형 다관 - 둥근 몸통에 담긴 아홉 가지 모양",
+   "mn": "Дугуй биетэй Зиша цайны данх - Сонгодог есөн хэлбэр",
+   "ms": "Teko Zisha Berbadan Bulat - Sembilan Bentuk Klasik",
+   "my": "လုံးဝိုင်းသော ကိုယ်ထည်ရှိ ဇီရှာ လက်ဖက်ရည်အိုးများ - ဂန္ထဝင်ပုံစံ ကိုးမျိုး",
+   "nl": "Ronde zisha-theepotten – negen klassieke vormen",
+   "pl": "Okrągłe czajniczki zisha – dziewięć klasycznych kształtów",
+   "pt": "Bules Zisha de Corpo Redondo - Nove Formas Clássicas",
+   "ru": "Круглые чайники цзыша — девять классических форм",
+   "si": "රවුම් සිරුරක් ඇති ශිෂා තේ පෝච්චි — සම්භාව්‍ය හැඩ නවයක්",
+   "sv": "Runda zisha-tekannor – nio klassiska former",
+   "sw": "Birika za Zisha zenye Mwili wa Mviringo - Maumbo Tisa ya Kitambo",
+   "th": "กาน้ำชาจื่อซาทรงกลม — รูปทรงคลาสสิกเก้าแบบ",
+   "tl": "Mga Tsaera ng Zisha na Bilog ang Katawan - Siyam na Klasikong Hugis",
+   "tur": "Yuvarlak Gövdeli Zisha Çaydanlıklar - Dokuz Klasik Form",
+   "vi": "Ấm tử sa thân tròn — Chín dáng cổ điển",
+   "yue": "紫砂圓器壺——九種經典器形",
+   "zh-CN": "紫砂圆器壶——九种经典器形",
+   "zh-TW": "紫砂圓器壺——九種經典器形"
   }
  },
  {
