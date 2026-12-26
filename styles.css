@@ -11948,3 +11948,9 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
   color-scheme: only light;
   forced-color-adjust: none;
 }
+
+/* 앱 모드를 브라우저 강제 다크가 덮지 못하게 (2026-12-26 CHOI)
+   웨일 웹 콘텐츠 다크 모드가 라이트 화면을 강제로 어둡게 바꿔
+   모드 버튼을 눌러도 안 바뀌어 보이던 문제. */
+:root[data-theme="light"] { color-scheme: only light; }
+:root[data-theme="dark"] { color-scheme: only dark; }
