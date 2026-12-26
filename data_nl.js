@@ -3482,21 +3482,6 @@ window.TEAFaiDataNl = (function () {
     "brewTip": "Houd het rond 85 °C en kort, zodat de geur zoet blijft, niet zwaar.",
     "keep": "Verzegeld, op een koele, droge plaats."
   },
-  "herb-orangeblossom": {
-    "name": "Sinaasappelbloesem",
-    "oneLine": "De witte bloem van de bittere sinaasappelboom — een mediterrane bloemthee met een elegante neroli-achtige witte bloemgeur.",
-    "oxidation": "Geen · cafeïnevrij",
-    "ratioNote": "2 g op 200 ml",
-    "rounds": "2 treksels",
-    "steepBasis": "85 °C gedurende 4 minuten.",
-    "origin": "Bittere sinaasappelbomen bloeien in het voorjaar rond de Middellandse Zee. De bloemen zijn gedroogd.",
-    "process": "Bloemen worden geplukt, in de schaduw gedroogd en gekraakt in water dat heet is, maar niet kokend.",
-    "story": "Het gaat in kalmerende mengsels bij Dammann en Mariage Frères en in Celestial's Sleepytime, en in het Middellandse-Zeegebied en het Midden-Oosten oranje-bloesem water heeft lange gearomatiseerde dranken en desserts.",
-    "flavor": "Een elegante witte bloemachtige geur als neroli met een zwakke honingzoetheid.",
-    "pairing": "Goed met madeleines en amandelkoekjes. De verfijnde bloementoon tilt gewoon zoetheid. Vermijd sterke koffiesmaken, die botsen.",
-    "brewTip": "Water te heet maakt het bitter en flauw — rond 85 °C is het beste.",
-    "keep": "Verzegeld, op een koele, droge plaats."
-  },
   "herb-linden": {
     "name": "Lindebloesem",
     "oneLine": "De bloem die de Europese avonden verzacht — lime-tree bloesem met een zachte honinggeur, de klassieke bedtijd tisane bloem.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataNl = (function () {
     "ratioNote": "3 g op 200 ml",
     "rounds": "3 infusies",
     "steepBasis": "80–90 °C gedurende 2 minuten, daarna 1,5, daarna 2.",
-    "origin": "De bloesems worden verzameld in citrusdistricten zoals Suzhou, Fuzhou en Jinhua. Plukmoment en droogtoestand bepalen de smaak.",
+    "origin": "Bittere sinaasappelbomen bloeien in het voorjaar rond de Middellandse Zee. De bloemen zijn gedroogd. De bloesems worden verzameld in citrusdistricten zoals Suzhou, Fuzhou en Jinhua. Plukmoment en droogtoestand bepalen de smaak.",
     "process": "Bloesems die worden geplukt als de knoppen op het punt staan te openen worden gesorteerd en langzaam op lage temperatuur gedroogd. Hun dikke bloemblaadjes geven het aroma geleidelijk af, dus drogen zonder kleur of geur dof te maken is de belangrijkste beoordeling.",
     "story": "Rustiger dan jasmijn met een helder citruskarakter. Lang trekken versterkt de schilbitterheid, dus zet kort om de helderheid te behouden.",
     "flavor": "Bleekgouden infusie met geur van citrusbloesem, lichte schilbitterheid, daarna zoetheid. Kunstmatige citrusnoten wijzen op toegevoegde geurstof.",
