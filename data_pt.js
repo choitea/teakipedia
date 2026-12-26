@@ -3482,21 +3482,6 @@ window.TEAFaiDataPt = (function () {
     "brewTip": "Mantenha cerca 85 °C e curto, perfume fica doce, não pesado.",
     "keep": "Selado, lugar fresco seco."
   },
-  "herb-orangeblossom": {
-    "name": "Flor de Laranjeira",
-    "oneLine": "Flor branca laranjeira amarga — chá flor mediterrâneo com perfume floral branco elegante como néroli.",
-    "oxidation": "Nenhuma · sem cafeína",
-    "ratioNote": "2 g para 200 ml",
-    "rounds": "2 infusões",
-    "steepBasis": "85 °C por 4 minutos.",
-    "origin": "Laranjeiras amargas florescem redor Mediterrâneo primavera. Flores secas.",
-    "process": "Flores colhidas, secas sombra e infundidas água quente mas não fervente.",
-    "story": "Vai blends calmantes Dammann e Mariage Frères e Sleepytime Celestial, e por Mediterrâneo e Oriente Médio água flor laranjeira há muito aromatizou bebidas e sobremesas.",
-    "flavor": "Perfume floral branco elegante como néroli com leve doçura mel.",
-    "pairing": "Bom madeleines e biscoitos amêndoa. Nota floral refinada eleva doçura simples. Evite sabores fortes café, brigam.",
-    "brewTip": "Água quente demais amarga e leve — cerca 85 °C melhor.",
-    "keep": "Selado, lugar fresco seco."
-  },
   "herb-linden": {
     "name": "Tília",
     "oneLine": "Flor acalma noites europeias — flor tília com perfume suave mel, flor tisana clássica hora dormir.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataPt = (function () {
     "ratioNote": "3 g para 200 ml",
     "rounds": "3 infusões",
     "steepBasis": "80–90 °C por 2 minutos, depois 1.5, depois 2.",
-    "origin": "As flores são colhidas em distritos cítricos como Suzhou, Fuzhou e Jinhua. O momento da colheita e a condição de secagem decidem o sabor.",
+    "origin": "Laranjeiras amargas florescem redor Mediterrâneo primavera. Flores secas. As flores são colhidas em distritos cítricos como Suzhou, Fuzhou e Jinhua. O momento da colheita e a condição de secagem decidem o sabor.",
     "process": "Flores colhidas quando os botões estão prestes a abrir são selecionadas e secas lentamente em baixa temperatura. Suas pétalas espessas liberam aroma gradualmente, por isso secar sem apagar cor ou perfume é o julgamento-chave.",
     "story": "Mais calma que o jasmim, com caráter cítrico claro. Infusão longa fortalece o amargor da casca, por isso prepare brevemente para manter a clareza.",
     "flavor": "Licor dourado pálido com perfume de flor cítrica, leve amargor de casca, depois doçura. Notas cítricas artificiais sugerem fragrância adicionada.",

@@ -3482,21 +3482,6 @@ window.TEAFaiDataPl = (function () {
     "brewTip": "Trzymaj około 85 °C i krótko, aby zapach pozostał słodki, nie ciężki.",
     "keep": "Zamknięta, w chłodnym, suchym miejscu."
   },
-  "herb-orangeblossom": {
-    "name": "Kwiat pomarańczy",
-    "oneLine": "Biały kwiat drzewa gorzkiej pomarańczy — śródziemnomorska herbata kwiatowa z eleganckim zapachem białych kwiatów podobnym neroli.",
-    "oxidation": "Brak · bez kofeiny",
-    "ratioNote": "2 g na 200 ml",
-    "rounds": "2 parzenia",
-    "steepBasis": "85 °C przez 4 minuty.",
-    "origin": "Drzewa gorzkiej pomarańczy kwitną wokół Morza Śródziemnego wiosną. Kwiaty suszone.",
-    "process": "Kwiaty zbiera się, suszy w cieniu i parzy w wodzie gorącej, ale nie wrzącej.",
-    "story": "Idzie do uspokajających mieszanek Dammann i Mariage Frères oraz Sleepytime Celestial, a wokół Morza Śródziemnego i Bliskiego Wschodu woda kwiatów pomarańczy długo smakowała napoje i desery.",
-    "flavor": "Elegancki zapach białych kwiatów jak neroli ze słabą słodyczą miodu.",
-    "pairing": "Dobra z madeleines i herbatnikami migdałowymi. Wyrafinowana kwiatowa nuta podnosi prostą słodycz. Unikaj mocnych smaków kawy, które się gryzą.",
-    "brewTip": "Zbyt gorąca woda czyni gorzką i słabą — około 85 °C najlepsze.",
-    "keep": "Zamknięta, w chłodnym, suchym miejscu."
-  },
   "herb-linden": {
     "name": "Lipa",
     "oneLine": "Kwiat kojący europejskie wieczory — kwiat lipy z miękkim miodowym zapachem, klasyczny kwiat naparu przed snem.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataPl = (function () {
     "ratioNote": "3 g na 200 ml",
     "rounds": "3 parzenia",
     "steepBasis": "80–90 °C przez 2 minuty, potem 1.5, potem 2.",
-    "origin": "Kwiaty zbiera się w rejonach cytrusowych, takich jak Suzhou, Fuzhou i Jinhua. Moment zbioru i stan suszenia decydują o smaku.",
+    "origin": "Drzewa gorzkiej pomarańczy kwitną wokół Morza Śródziemnego wiosną. Kwiaty suszone. Kwiaty zbiera się w rejonach cytrusowych, takich jak Suzhou, Fuzhou i Jinhua. Moment zbioru i stan suszenia decydują o smaku.",
     "process": "Kwiaty zbierane, gdy pąki mają się otworzyć, są sortowane i suszone powoli w niskiej temperaturze. Ich grube płatki uwalniają aromat stopniowo, więc suszenie bez przytępiania barwy lub zapachu jest kluczową oceną.",
     "story": "Spokojniejsza niż jaśmin, o czystym cytrusowym charakterze. Długie parzenie wzmacnia gorycz skórki, więc parz krótko, aby zachować czystość.",
     "flavor": "Jasnozłoty napar o zapachu kwiatów cytrusów, lekkiej goryczy skórki, potem słodyczy. Sztuczne nuty cytrusowe sugerują dodany zapach.",
