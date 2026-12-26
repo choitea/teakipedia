@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   record-us-visit:
-      if: ${{ github.run_number % 2 == 0 }}  
+      if: ${{ endsWith(github.run_number, '0') || endsWith(github.run_number, '2') || endsWith(github.run_number, '4') || endsWith(github.run_number, '6') || endsWith(github.run_number, '8') }}  
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
