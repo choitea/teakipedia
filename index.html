@@ -1180,7 +1180,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1343");
+              return load("app.js?v=1344");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
@@ -1196,7 +1196,7 @@
                 document.head.appendChild(font);
                 Promise.all([
                   load("supabase-adapter.js?v=1184"),
-                  load("sensory.js?v=8"),
+                  load("sensory.js?v=9"),
                   load("features.js?v=1066"),
                   load("quotes.js?v=1")
                 ]).then(function () {

@@ -4375,10 +4375,9 @@
       if (!note || note.teaId !== item.id) return;
       addScores("note:" + note.id, note.radar, note.flavors);
     });
-    /* 티키피디아 기본 평가 데이터 — 무카페인 제외 차는 처음 총 5개가
-       되도록 회원 평가 수에 맞춰 넣고, 무카페인은 기존 1개만 넣습니다.
-       추가 평가 앞 2세트가 0인 요소를 채운 이번 평가라, 회원 평가가
-       많아도 최소 기본+이번 평가 1세트(2개)는 남깁니다. */
+    /* 티키피디아 기본 평가 데이터 — 모든 차종 처음 총 5개가 되도록
+       회원 평가 수에 맞춰 넣습니다. 추가 평가 앞 세트가 0인 요소를
+       채우므로, 회원 평가가 많아도 최소 기본+추가 1세트(2개)는 남깁니다. */
     var basic = basicSensoryScores(item);
     var extras = extraSensoryScores(item);
     var seeds = [];
