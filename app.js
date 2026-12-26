@@ -13393,7 +13393,23 @@
     if (refreshBtn) {
       refreshBtn.addEventListener("click", function () {
         refreshBtn.classList.add("spinning");
-        window.location.reload();
+        /* 업데이트 버튼은 새 서비스워커를 먼저 받아 적용한 뒤 새로고침합니다.
+           그냥 reload만 하면 옛 워커가 옛 화면을 계속 줄 수 있습니다. */
+        if ("serviceWorker" in navigator) {
+          var done = false;
+          var go = function () { if (!done) { done = true; window.location.reload(); } };
+          navigator.serviceWorker.addEventListener("controllerchange", go);
+          navigator.serviceWorker.getRegistration().then(function (reg) {
+            if (!reg) { go(); return; }
+            return reg.update().then(function () {
+              if (reg.waiting) reg.waiting.postMessage("skip-waiting");
+              setTimeout(go, 1200);
+            });
+          }).catch(go);
+          setTimeout(go, 3000);
+        } else {
+          window.location.reload();
+        }
       });
     }
     applyGuideBar(storeGet(GUIDE_BAR_KEY, false) === true);
@@ -14002,7 +14018,7 @@
       /* 서비스워커가 교체돼도 스스로 새로고침하지 않습니다.
          새 버전은 다음 진입 때 자연스럽게 적용됩니다. */
       window.addEventListener("load", function () {
-        navigator.serviceWorker.register("sw.js?v=1997", { updateViaCache: "none" }).then(function (reg) {
+        navigator.serviceWorker.register("sw.js?v=2206", { updateViaCache: "none" }).then(function (reg) {
           if (reg && reg.update) reg.update().catch(function () {});
         }).catch(function () {});
       });
