@@ -24994,7 +24994,7 @@ window.TEAFaiData = (function () {
     {
       id: "blend-daidaihua",
       group: "everyday",
-      alias: ["비터오렌지꽃", "대대화차", "대대귤꽃차", "다이다이화차", "회청귤꽃차"],
+      alias: ["비터오렌지꽃", "오렌지꽃", "오렌지꽃차", "대대화차", "대대귤꽃차", "다이다이화차", "회청귤꽃차", "네롤리", "橙花"],
       h: "玳",
       hz: "玳玳花茶",
       hs: "玳玳花茶",
@@ -25013,23 +25013,23 @@ window.TEAFaiData = (function () {
         "200ml에 3g",
         "3회",
         "80~90도에서 2분, 2포 1분 30초, 3포 2분.",
-        "강소 소주와 복건 복주, 절강 금화 등 감귤꽃 산지에서 꽃을 거둡니다. 꽃의 채취 시점과 건조 상태가 향과 맛을 좌우합니다.",
+        "프랑스 남부 그라스·발로리스 일대가 유명한 오렌지꽃 산지이며, 중국 강소 소주와 복건 복주, 절강 금화 등에서도 감귤꽃을 거둡니다. 꽃의 채취 시점과 건조 상태가 향과 맛을 좌우합니다.",
         "꽃봉오리가 막 벌어지려 할 때 딴 비터오렌지꽃을 선별해 낮은 온도에서 천천히 건조합니다. 꽃잎이 두꺼워 향이 천천히 풀리므로, 색과 향을 해치지 않게 말리는 판단이 핵심입니다.",
         "자스민보다 차분하고 감귤 향이 또렷한 꽃 허브차입니다. 오래 우리면 껍질 같은 쓴맛이 강해지니 짧게 우려 맑음을 지키세요.",
         "연한 황금빛 수색에 감귤꽃 향과 옅은 껍질 쓴맛, 뒤이어 단맛이 옵니다. 인공적인 감귤 향은 향료 첨가를 의심할 신호입니다.",
         "레몬 타르트, 유자 과자, 담백한 치즈케이크와 잘 맞습니다. 감귤꽃 향이 디저트의 산미와 이어지고 은은한 쓴맛이 느끼함을 정리해 줍니다. 진한 카레나 훈제 음식과는 향이 부딪히니 피하세요.",
         "85℃ 안팎의 물로 짧게 우리시면 상큼함이 살아납니다. 오래 우리면 껍질 쓴맛이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.",
         "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 감귤꽃 향은 산소와 습기에 약합니다. 밀봉해 서늘하고 건조한 곳에 두고 개봉 후 몇 달 안에 드세요.",
-        "비터오렌지꽃 대대화차 대대귤꽃 허브차 꽃차 무카페인 소주 감귤꽃"
+        "비터오렌지꽃 오렌지꽃 오렌지꽃차 대대화차 대대귤꽃 네롤리 허브차 꽃차 무카페인 프랑스 그라스 소주 감귤꽃"
       ],
       en: [
-        "Daidaihua Cha",
+        "Bitter Orange Blossom",
         "A caffeine-free herbal infusion of dried bitter orange blossoms — bright and clear with gentle bitterness turning sweet.",
         "Not applicable (herbal)",
         "3 g to 200 ml",
         "3 infusions",
         "80–90 °C for 2 minutes, then 1.5, then 2.",
-        "The blossoms are gathered in citrus districts such as Suzhou, Fuzhou and Jinhua. Picking moment and drying condition decide the flavour.",
+        "Grasse and Vallauris in southern France are famous orange-blossom districts, and the blossoms are also gathered in Chinese citrus districts such as Suzhou, Fuzhou and Jinhua. Picking moment and drying condition decide the flavour.",
         "Blossoms picked as buds are about to open are sorted and dried slowly at low temperature. Their thick petals release aroma gradually, so drying without dulling colour or scent is the key judgement.",
         "Calmer than jasmine with clear citrus character. Long steeping strengthens peel bitterness, so brew briefly to keep clarity.",
         "Pale golden liquor with citrus-blossom scent, light peel bitterness, then sweetness. Artificial citrus notes suggest added fragrance.",
@@ -26705,7 +26705,6 @@ window.TEAFaiData = (function () {
     "herb-safflower": ["none", 0, 0],
     "herb-mallow": ["none", 0, 0],
     "herb-jasmine": ["none", 0, 0],
-    "herb-orangeblossom": ["none", 0, 0],
     "herb-linden": ["none", 0, 0],
     "herb-cornflower": ["none", 0, 0],
     "herb-pandanus": ["none", 0, 0],
@@ -43361,122 +43360,6 @@ window.TEAFaiData = (function () {
     "originCountryCode": "cn"
   },
   {
-    "id": "herb-orangeblossom",
-    "group": "everyday",
-    "kind": "tea",
-    "hanja": "橙",
-    "sub": "Orange Blossom",
-    "alias": [
-      "오렌지꽃차",
-      "네롤리",
-      "Orange Blossom",
-      "橙花"
-    ],
-    "hz": "橙花",
-    "hs": "橙花",
-    "rom": "Orange Blossom",
-    "temp": 85,
-    "tempRange": "80~90℃",
-    "leaf": "2g",
-    "water": "200ml",
-    "steeps": [
-      240,
-      180
-    ],
-    "maxSteep": 2,
-    "oxidationValue": 0,
-    "traits": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
-    "originCountry": {
-      "ko": "지중해",
-      "en": "Mediterranean",
-      "zh-CN": "地中海",
-      "zh-TW": "地中海"
-    },
-    "x": {
-      "ko": [
-        "봄에 핀 꽃을 따서 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우려 마십니다. 수확 시기와 건조 온도가 향의 맑음을 정합니다.",
-        "오렌지꽃은 지중해 향료 문화에서 네롤리와 오렌지꽃수의 재료로 오래 쓰여 온 꽃으로, 차로 마시는 방식도 이어졌습니다."
-      ],
-      "en": [
-        "Spring flowers are picked, shade-dried, then steeped in water that is not too hot. Harvest timing and drying temperature set the clarity of aroma.",
-        "Orange blossom is a flower long used in Mediterranean fragrance culture as material for neroli and orange-flower water, with drinking it as tea also continuing."
-      ],
-      "zh-CN": [
-        "采春季花阴干后以不太热的水冲泡。收获时期与干燥温度决定香气清透。",
-        "橙花是地中海香料文化中久作橙花油与橙花水原料的花，泡茶饮用亦延续至今。"
-      ],
-      "zh-TW": [
-        "採春季花陰乾後以不太熱的水沖泡。收獲時期與乾燥溫度決定香氣清透。",
-        "橙花是地中海香料文化中久作橙花油與橙花水原料的花，泡茶飲用亦延續至今。"
-      ]
-    },
-    "ko": {
-      "name": "오렌지꽃",
-      "oneLine": "비터 오렌지 나무의 하얀 꽃을 말려 우린 카페인 없는 음료 — 네롤리를 닮은 우아한 화이트 플로럴 향이 번집니다.",
-      "oxidation": "무산화 · 카페인 없음",
-      "ratioNote": "200ml에 2g",
-      "rounds": "2회",
-      "steepBasis": "85도에서 4분.",
-      "origin": "프랑스 남부 그라스·발로리스 일대가 유명한 오렌지꽃 산지이며, 지중해 연안의 비터 오렌지 나무에서 봄에 핀 꽃을 말려 씁니다.",
-      "process": "꽃을 따 그늘에서 말린 뒤 너무 뜨겁지 않은 물에 우립니다.",
-      "story": "다만·마리아주 프레르의 진정 블렌드와 셀레스티얼 슬리피타임에 들어가는 꽃으로, 지중해와 중동에서는 오렌지꽃 물을 음료와 디저트에 넣어 온 전통이 있습니다.",
-      "flavor": "네롤리 같은 우아한 흰 꽃 향이 먼저 오르고 옅은 꿀 단맛이 이어집니다. 수색은 연한 노랑을 띱니다.",
-      "pairing": "마들렌이나 아몬드 과자 같은 가벼운 구움 과자와 잘 어울립니다. 우아한 꽃향이 담백한 단맛을 받쳐 줍니다. 진한 커피 향과는 부딪히니 피하세요.",
-      "brewTip": "85도 안팎의 물에 3분 우리고 뚜껑을 덮어 향이 날아가지 않게 하십시오. 오래 우리면 쓴맛이 강해집니다. 공부차식: 작은 다관이나 개완에 재료를 넉넉히 넣고 짧게 여러 번 우려 공도배(숙우)에 모아 잔에 나누면 포다마다 달라지는 향을 즐길 수 있습니다. 다만 뿌리·곡물·열매처럼 달여야 맛이 나는 재료는 공부차식보다 달임이 맞습니다.",
-      "keep": "구매 요령: 원재료명과 원산지, 제조일을 확인하고, 눅눅하지 않으며 색이 고르고 이취가 없는 제품을 고르세요. 원료 표기가 없는 제품은 피하세요. 보관 방법: 밀봉해 서늘하고 건조하며 빛이 닿지 않는 곳에 두십시오. 꽃향 재료는 향이 쉽게 날아가므로 개봉 후에는 빨리 드십시오.",
-      "keywords": "오렌지꽃 네롤리 orange blossom 지중해 꽃차"
-    },
-    "en": {
-      "name": "Orange Blossom",
-      "oneLine": "White flowers of the bitter orange tree dried and brewed caffeine-free — with elegant neroli-like white-floral aroma spreading through the cup.",
-      "oxidation": "None · caffeine-free",
-      "ratioNote": "2 g to 200 ml",
-      "rounds": "2 infusions",
-      "steepBasis": "85 °C for 4 minutes.",
-      "origin": "Grasse and Vallauris in southern France are famous orange-blossom districts; spring flowers of Mediterranean bitter orange trees are dried for use.",
-      "process": "Flowers are picked, shade-dried and steeped in water that is hot but not boiling.",
-      "story": "It goes into calming blends at Dammann and Mariage Frères and into Celestial's Sleepytime, and across the Mediterranean and Middle East orange-blossom water has long flavoured drinks and desserts.",
-      "flavor": "Elegant neroli-like white-flower aroma comes first, followed by mild honey sweetness. The liquor is pale yellow.",
-      "pairing": "Good with madeleines and almond biscuits. The refined floral note lifts plain sweetness. Avoid strong coffee flavours, which clash.",
-      "brewTip": "Steep 3 minutes near 85 °C with a lid on so aroma does not escape. Long steeping strengthens bitterness.",
-      "keep": "Keep sealed, cool, dry and dark. Floral material loses fragrance readily, so use soon after opening.",
-      "keywords": "orange blossom neroli mediterranean flower tea"
-    },
-    "zh-CN": {
-      "name": "橙花茶",
-      "oneLine": "以苦橙树白花晾干冲泡的无咖啡因饮品——有橙花油般优雅白花香扩散。",
-      "oxidation": "不发酵 · 无咖啡因",
-      "ratioNote": "200毫升配2克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡4分钟。",
-      "origin": "法国南部格拉斯、瓦洛里斯一带是著名橙花产地，地中海沿岸苦橙树春季花晾干使用。",
-      "process": "采花阴干后用不太烫的水冲泡。",
-      "story": "它出现在达曼、玛丽亚热兄弟的舒缓拼配和Celestial的Sleepytime里；地中海与中东则历来把橙花水加入饮品和甜点。",
-      "flavor": "先呈橙花油般优雅白花香，其后清淡蜂蜜甜味。汤色淡黄。",
-      "pairing": "与玛德琳、杏仁饼干等轻盈烤点很搭。避免浓咖啡味，会冲突。",
-      "brewTip": "以85度左右热水泡3分钟并加盖以免香气散失。久泡苦味增强。",
-      "keep": "密封置于阴凉干燥避光处。花香原料易散香，开封后宜尽快饮用。",
-      "keywords": "橙花 橙花油 orange blossom 地中海"
-    },
-    "zh-TW": {
-      "name": "橙花茶",
-      "oneLine": "以苦橙樹白花晾乾沖泡的無咖啡因飲品——有橙花油般優雅白花香擴散。",
-      "oxidation": "不發酵 · 無咖啡因",
-      "ratioNote": "200毫升配2公克",
-      "rounds": "2泡",
-      "steepBasis": "85度泡4分鐘。",
-      "origin": "法國南部格拉斯、瓦洛里斯一帶是著名橙花產地，地中海沿岸苦橙樹春季花晾乾使用。",
-      "process": "採花陰乾後用不太燙的水沖泡。",
-      "story": "它出現在達曼、瑪麗亞熱兄弟的舒緩拼配和Celestial的Sleepytime裡；地中海與中東則歷來把橙花水加入飲品和甜點。",
-      "flavor": "先呈橙花油般優雅白花香，其後清淡蜂蜜甜味。湯色淡黃。",
-      "pairing": "與瑪德琳、杏仁餅乾等輕盈烤點很搭。避免濃咖啡味，會衝突。",
-      "brewTip": "以85度左右熱水泡3分鐘並加蓋以免香氣散失。久泡苦味增強。",
-      "keep": "密封置於陰涼乾燥避光處。花香原料易散香，開封後宜盡快飲用。",
-      "keywords": "橙花 橙花油 orange blossom 地中海"
-    },
-    "originCountryCode": "fr"
-  },
-  {
     "id": "herb-linden",
     "group": "everyday",
     "kind": "tea",
@@ -51809,7 +51692,6 @@ window.TEAFaiData = (function () {
     "herb-safflower": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-refresh",
     "herb-mallow": "t-evening a-floral b-light k-sweet s-hot w-slow p-solo c-none m-calm",
     "herb-jasmine": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
-    "herb-orangeblossom": "t-evening a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
     "herb-linden": "t-night a-floral b-light k-sweet s-hot w-slow p-solo c-none m-calm",
     "herb-cornflower": "t-afternoon a-floral b-light k-sweet s-hot w-quick p-dessert c-none m-calm",
     "herb-pandanus": "t-afternoon a-herb b-light k-sweet s-hot s-iced w-quick p-dessert c-none m-refresh",
@@ -52393,7 +52275,6 @@ window.TEAFaiData = (function () {
   "herb-safflower": {"f":"herb-safflower.svg","m":"exact"},
   "herb-mallow": {"f":"herb-mallow.svg","m":"exact"},
   "herb-jasmine": {"f":"herb-jasmine.svg","m":"exact"},
-  "herb-orangeblossom": {"f":"herb-orangeblossom.svg","m":"exact"},
   "herb-linden": {"f":"herb-linden.svg","m":"exact"},
   "herb-cornflower": {"f":"herb-cornflower.svg","m":"exact"},
   "herb-pandanus": {"f":"herb-pandanus.svg","m":"exact"},
@@ -52680,13 +52561,13 @@ window.TEAFaiData = (function () {
     "code": "cn"
   },
   "blend-daidaihua": {
-    "ko": "중국",
-    "en": "China",
-    "zh-CN": "中国",
-    "zh-TW": "中國",
-    "yue": "中國",
-    "ja": "中国",
-    "code": "cn"
+    "ko": "프랑스",
+    "en": "France",
+    "zh-CN": "法国",
+    "zh-TW": "法國",
+    "yue": "法國",
+    "ja": "フランス",
+    "code": "fr"
   },
   "herb-azalea": {
     "ko": "중국",
@@ -56848,15 +56729,6 @@ window.TEAFaiData = (function () {
     "ja": "中国",
     "code": "cn"
   },
-  "herb-orangeblossom": {
-    "ko": "프랑스",
-    "en": "France",
-    "zh-CN": "法国",
-    "zh-TW": "法國",
-    "yue": "法國",
-    "ja": "フランス",
-    "code": "fr"
-  },
   "herb-linden": {
     "ko": "프랑스",
     "en": "France",
@@ -57791,7 +57663,6 @@ window.TEAFaiData = (function () {
       "herb-moringa": "मोरिंगा",
       "herb-valerian": "Racine de valériane",
       "herb-mallow": "Mauve",
-      "herb-orangeblossom": "Fleur d'oranger",
       "herb-linden": "Tilleul",
       "herb-cornflower": "Bleuet",
       "herb-pandanus": "Pandan",
