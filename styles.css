@@ -11886,3 +11886,48 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
 @media (max-width: 480px) {
   .cal-badge-d, .cal-badge-e { font-size: 11px; }
 }
+
+/* ---------- 웹: 펼친 카드는 옆으로 퍼지게 (2026-12-26 CHOI) ----------
+   웹 2~3열 그리드에서 펼친 카드가 한 칸에 갇혀 제목이 음절 단위로
+   세로로 꺾이고 카드가 밑으로 길어지던 문제. 폰 그리드처럼 펼친
+   카드는 전체 폭을 쓰고, 상세 설명은 두 열로 나눠 옆으로 펼칩니다. */
+@media (min-width: 900px) and (hover: hover), (min-width: 900px) and (min-aspect-ratio: 3/5) and (min-height: 501px) {
+  #teaList .tea-card.open,
+  #teaList .tea-card.is-group,
+  #bagList .bag-card.open,
+  #postList .post.open {
+    grid-column: 1 / -1;
+  }
+  /* 제목이 사진·버튼 사이에서 눌려 세로로 꺾이지 않게 */
+  #teaList .tea-card .tea-head { align-items: flex-start; }
+  #teaList .tea-card .tea-thumb,
+  #teaList .tea-card .tea-glyph,
+  #teaList .tea-card .tea-save,
+  #teaList .tea-card .tea-share { flex: 0 0 auto; }
+  #teaList .tea-card .tea-title { min-width: 0; }
+  #teaList .tea-card .tea-title b {
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    line-height: 1.25;
+  }
+  /* 펼친 상세: 설명 섹션을 두 열로 옆으로 펼침 */
+  #teaList .tea-card.open .tea-more-inner {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 36px;
+    align-items: start;
+  }
+  #teaList .tea-card.open .tea-more-inner > * { min-width: 0; }
+  /* 넓은 블록(관능 평가·연관 차종·버튼·구매)은 두 열 전체 폭 */
+  #teaList .tea-card.open .tea-more-inner > .sensory-detail,
+  #teaList .tea-card.open .tea-more-inner > .flavor-radars,
+  #teaList .tea-card.open .tea-more-inner > .rel-grid,
+  #teaList .tea-card.open .tea-more-inner > .tea-detail-actions,
+  #teaList .tea-card.open .tea-more-inner > .buy-block,
+  #teaList .tea-card.open .tea-more-inner > .tags {
+    grid-column: 1 / -1;
+  }
+  /* 수치 줄도 옆으로 고르게 분산 */
+  #teaList .tea-card.open .tea-facts { gap: 28px; }
+  #teaList .tea-card.open .tea-oneline { max-width: 72ch; }
+}
