@@ -11993,3 +11993,15 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
   word-break: keep-all;
   overflow-wrap: break-word;
 }
+
+/* ---------- 인앱 브라우저 위·아래 빈 공간 제거 (2026-12-27 CHOI) ----------
+   스레드 등 인앱 브라우저는 호스트 앱 상단 바가 웹뷰 위에 이미 있는데
+   env(safe-area-inset-top)가 기기 상태바 높이를 또 돌려줘, 티키피디아
+   헤더 위에 빈 공간이 이중으로 생겼습니다(아래 메뉴 밑도 마찬가지).
+   index.html이 인앱 브라우저일 때만 html에 data-inapp을 표시하고,
+   여기서 safe-area 여백만 0으로 만듭니다. 헤더·하단 메뉴 크기와
+   일반 브라우저·설치 앱 화면은 종전 그대로입니다. */
+html[data-inapp] {
+  --safe-top: 0px;
+  --safe-bottom: 0px;
+}
