@@ -12,6 +12,7 @@ permissions:
 
 jobs:
   record-us-visit:
+      if: ${{ github.run_number % 2 == 0 }}  
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
