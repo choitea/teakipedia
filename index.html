@@ -1168,7 +1168,7 @@
           }, wait);
           Promise.all([
             load("i18n.js?v=1265"),
-            load("data.js?v=1976")
+            load("data.js?v=1977")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
@@ -1176,7 +1176,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("daily-tea-20261226.js?v=1");
+              return load("daily-tea-20261226.js?v=2");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
