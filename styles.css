@@ -6586,6 +6586,18 @@ h3 {
   flex: 1 1 auto;
   padding: 12px 16px 14px;
 }
+.culture-card .culture-new {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #7a5227;
+  border: 1px solid var(--amber-light);
+  background: var(--amber-soft);
+  border-radius: 999px;
+  padding: 1px 7px;
+  margin-bottom: 5px;
+}
 .culture-hero {
   display: block;
   width: 100%;

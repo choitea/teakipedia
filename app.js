@@ -982,12 +982,16 @@
         esc(t("culture.cat.basics")) +
         '</h2><div class="culture-grid">';
       items.forEach(function (x) {
+        var isNew =
+          x.newUntil && new Date().toISOString().slice(0, 10) <= x.newUntil;
         out +=
           '<button type="button" class="culture-card" data-culture="' +
           esc(x.id) +
           '"><img class="culture-thumb" src="' +
           esc(x.img || "images/culture/" + x.id + ".jpg") +
-          '" alt="" loading="lazy"><span class="culture-card-txt"><b>' +
+          '" alt="" loading="lazy"><span class="culture-card-txt">' +
+          (isNew ? '<span class="culture-new">NEW</span>' : "") +
+          "<b>" +
           esc(cultureField(x.title)) +
           "</b><span>" +
           esc(cultureField(x.summary)) +
