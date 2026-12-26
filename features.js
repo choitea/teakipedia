@@ -761,6 +761,46 @@
       '<button class="btn btn-dark" type="button" data-member-plans>' +
       esc(t("member.commPlansBtn")) + "</button></div>";
   }
+
+  /* 찻잎 자체를 찍었을 때 — 잎 모양·색으로 DB 사진과 비교한 유사 후보 (2026-12-26 CHOI) */
+  var CAM_LEAF_I18N = {
+    ko:{similar:"잎 모양·색이 비슷한 차",note:"사진 속 잎의 모양·색으로 DB 사진과 비교한 후보예요. 사진만으로는 차종을 확정할 수 없어요.",tip:"찻잎 자체를 찍어도 비슷한 차를 찾아드려요."},
+    en:{similar:"Teas with similar leaf shape and color",note:"Candidates matched by comparing the leaf shape and color in your photo with our DB photos. A photo alone cannot confirm the exact tea.",tip:"You can also photograph the tea leaves themselves to find similar teas."},
+    "zh-CN":{similar:"叶形与颜色相近的茶",note:"这是根据照片中茶叶的形状与颜色，与数据库照片比对得到的候选。仅凭照片无法确定具体茶种。",tip:"也可以直接拍摄茶叶本身来查找相近的茶。"},
+    "zh-TW":{similar:"葉形與顏色相近的茶",note:"這是根據照片中茶葉的形狀與顏色，與資料庫照片比對得到的候選。僅憑照片無法確定具體茶種。",tip:"也可以直接拍攝茶葉本身來查找相近的茶。"},
+    ja:{similar:"葉の形と色が似ているお茶",note:"写真の葉の形と色をDB写真と比べた候補です。写真だけでは茶種を確定できません。",tip:"茶葉そのものを撮っても、似ているお茶を探せます。"},
+    yue:{similar:"葉形同顏色相近嘅茶",note:"呢啲係按相入面茶葉嘅形狀同顏色，同資料庫相片比對得出嘅候選。淨係靠相片唔可以確定茶種。",tip:"直接影茶葉本身都可以搵到相近嘅茶。"},
+    hi:{similar:"पत्ती के आकार और रंग में मिलती-जुलती चाय",note:"ये उम्मीदवार आपकी फ़ोटो में पत्ती के आकार और रंग की तुलना हमारे DB फ़ोटो से करके चुने गए हैं। केवल फ़ोटो से सटीक चाय निश्चित नहीं की जा सकती।",tip:"आप चाय की पत्तियों की ही फ़ोटो लेकर भी मिलती-जुलती चाय खोज सकते हैं।"},
+    th:{similar:"ชาที่รูปใบและสีคล้ายกัน",note:"ตัวเลือกเหล่านี้เทียบจากรูปใบและสีในภาพของคุณกับภาพในฐานข้อมูล ภาพเพียงอย่างเดียวไม่สามารถยืนยันชนิดชาได้",tip:"ถ่ายภาพใบชาโดยตรงก็ค้นหาชาที่คล้ายกันได้เช่นกัน"},
+    vi:{similar:"Trà có hình lá và màu tương tự",note:"Các ứng viên được so sánh theo hình lá và màu trong ảnh của bạn với ảnh trong DB. Chỉ một bức ảnh không thể xác định chính xác loại trà.",tip:"Bạn cũng có thể chụp trực tiếp lá trà để tìm trà tương tự."},
+    ar:{similar:"شاي متشابه في شكل الورقة ولونها",note:"هذه مرشحات بمقارنة شكل الورقة ولونها في صورتك مع صور قاعدة البيانات. الصورة وحدها لا تؤكد نوع الشاي بدقة.",tip:"يمكنك أيضًا تصوير أوراق الشاي نفسها للعثور على شاي مشابه."},
+    ind:{similar:"Teh dengan bentuk dan warna daun serupa",note:"Kandidat ini dicocokkan dengan membandingkan bentuk dan warna daun di foto Anda dengan foto DB kami. Foto saja tidak dapat memastikan jenis tehnya.",tip:"Anda juga dapat memotret daun tehnya langsung untuk menemukan teh serupa."},
+    tur:{similar:"Yaprak şekli ve rengi benzer çaylar",note:"Bu adaylar, fotoğrafınızdaki yaprak şekli ve renginin DB fotoğraflarımızla karşılaştırılmasıyla seçildi. Yalnızca fotoğraf çay türünü kesinleştirmez.",tip:"Benzer çaylar bulmak için çay yapraklarının kendisini de fotoğraflayabilirsiniz."},
+    es:{similar:"Tés con forma y color de hoja similares",note:"Candidatos obtenidos comparando la forma y el color de la hoja de tu foto con nuestras fotos de la base de datos. Una foto sola no puede confirmar el té exacto.",tip:"También puedes fotografiar las propias hojas de té para encontrar tés similares."},
+    fr:{similar:"Thés à la forme et couleur de feuille similaires",note:"Candidats obtenus en comparant la forme et la couleur des feuilles de votre photo avec nos photos de base de données. Une photo seule ne peut pas confirmer le thé exact.",tip:"Vous pouvez aussi photographier les feuilles de thé elles-mêmes pour trouver des thés similaires."},
+    ms:{similar:"Teh dengan bentuk dan warna daun yang serupa",note:"Calon ini dipadankan dengan membandingkan bentuk dan warna daun dalam foto anda dengan foto DB kami. Foto sahaja tidak dapat mengesahkan jenis teh yang tepat.",tip:"Anda juga boleh mengambil gambar daun teh itu sendiri untuk mencari teh yang serupa."},
+    de:{similar:"Tees mit ähnlicher Blattform und -farbe",note:"Kandidaten durch Vergleich von Blattform und -farbe auf Ihrem Foto mit unseren DB-Fotos. Ein Foto allein kann den genauen Tee nicht bestätigen.",tip:"Sie können auch die Teeblätter selbst fotografieren, um ähnliche Tees zu finden."},
+    ru:{similar:"Чаи с похожей формой и цветом листа",note:"Кандидаты подобраны сравнением формы и цвета листа на вашем фото с фото из нашей базы. По одному фото точный чай подтвердить нельзя.",tip:"Можно фотографировать и сами чайные листья, чтобы найти похожие чаи."},
+    pt:{similar:"Chás com forma e cor de folha semelhantes",note:"Candidatos obtidos comparando a forma e a cor da folha na sua foto com as fotos do nosso banco de dados. Uma foto sozinha não confirma o chá exato.",tip:"Você também pode fotografar as próprias folhas de chá para encontrar chás semelhantes."},
+    pl:{similar:"Herbaty o podobnym kształcie i kolorze liścia",note:"Kandydaci dobrani przez porównanie kształtu i koloru liścia na Twoim zdjęciu ze zdjęciami z naszej bazy. Samo zdjęcie nie potwierdzi dokładnej herbaty.",tip:"Możesz też fotografować same liście herbaty, aby znaleźć podobne herbaty."},
+    nl:{similar:"Theeën met vergelijkbare bladvorm en -kleur",note:"Kandidaten door de bladvorm en -kleur op je foto te vergelijken met onze DB-foto's. Een foto alleen kan de exacte thee niet bevestigen.",tip:"Je kunt ook de theebladeren zelf fotograferen om vergelijkbare theeën te vinden."},
+    mn:{similar:"Навчны хэлбэр, өнгө төстэй цайнууд",note:"Эдгээр нь таны зураг дээрх навчны хэлбэр, өнгийг манай DB зургуудтай харьцуулж сонгосон нэр дэвшигчид юм. Зөвхөн зургаар цайг баттай тодорхойлох боломжгүй.",tip:"Төстэй цай олохын тулд цайны навчийг өөрөө ч зураг авч болно."},
+    my:{similar:"အရွက်ပုံသဏ္ဍာန်နှင့် အရောင် ဆင်တူသော လက်ဖက်ရည်များ",note:"သင့်ဓာတ်ပုံရှိ အရွက်ပုံသဏ္ဍာန်နှင့် အရောင်ကို ကျွန်ုပ်တို့၏ DB ဓာတ်ပုံများနှင့် နှိုင်းယှဉ်၍ ရွေးချယ်ထားသော ကိုယ်စားလှယ်များဖြစ်သည်။ ဓာတ်ပုံတစ်ခုတည်းဖြင့် လက်ဖက်ရည်အမျိုးအစားကို အတည်မပြုနိုင်ပါ။",tip:"ဆင်တူသော လက်ဖက်ရည်များ ရှာရန် လက်ဖက်ရွက်များကိုယ်တိုင်ကိုလည်း ဓာတ်ပုံရိုက်နိုင်ပါသည်။"},
+    km:{similar:"តែដែលមានរូបរាង និងពណ៌ស្លឹកស្រដៀងគ្នា",note:"បេក្ខជនទាំងនេះត្រូវបានជ្រើសរើសដោយប្រៀបធៀបរូបរាង និងពណ៌ស្លឹកក្នុងរូបថតរបស់អ្នក ជាមួយរូបថតក្នុងមូលដ្ឋានទិន្នន័យរបស់យើង។ រូបថតតែមួយមិនអាចបញ្ជាក់ប្រភេទតែបានច្បាស់ទេ។",tip:"អ្នកក៏អាចថតស្លឹកតែដោយផ្ទាល់ ដើម្បីស្វែងរកតែស្រដៀងគ្នាផងដែរ។"},
+    da:{similar:"Teer med lignende bladform og -farve",note:"Kandidater fundet ved at sammenligne bladform og -farve på dit foto med vores DB-fotos. Et foto alene kan ikke bekræfte den nøjagtige te.",tip:"Du kan også fotografere selve tebladene for at finde lignende teer."},
+    fi:{similar:"Samankaltaisen lehden muodon ja värin teet",note:"Ehdokkaat on valittu vertaamalla kuvasi lehden muotoa ja väriä DB-kuviimme. Pelkkä kuva ei voi vahvistaa tarkkaa teetä.",tip:"Voit myös kuvata itse teenlehtiä löytääksesi samankaltaisia teetä."},
+    it:{similar:"Tè con forma e colore della foglia simili",note:"Candidati ottenuti confrontando forma e colore della foglia nella tua foto con le foto del nostro database. Una foto da sola non può confermare il tè esatto.",tip:"Puoi anche fotografare le foglie di tè stesse per trovare tè simili."},
+    sv:{similar:"Teer med liknande bladform och färg",note:"Kandidater framtagna genom att jämföra bladform och färg på ditt foto med våra DB-foton. Ett foto ensamt kan inte bekräfta det exakta teet.",tip:"Du kan också fotografera själva tebladen för att hitta liknande teer."},
+    he:{similar:"תה עם צורת עלה וצבע דומים",note:"מועמדים שנבחרו בהשוואת צורת העלה וצבעו בתמונה שלך לתמונות מסד הנתונים שלנו. תמונה לבדה אינה יכולה לאשר את התה המדויק.",tip:"אפשר גם לצלם את עלי התה עצמם כדי למצוא תה דומה."},
+    tl:{similar:"Mga tsaang may katulad na hugis at kulay ng dahon",note:"Mga kandidatong pinili sa paghahambing ng hugis at kulay ng dahon sa iyong larawan sa aming mga larawan sa DB. Ang larawan lamang ay hindi makapagkumpirma ng eksaktong tsaa.",tip:"Maaari mo ring kunan ang mismong dahon ng tsaa upang makahanap ng katulad na tsaa."},
+    sw:{similar:"Chai zenye umbo na rangi ya jani inayofanana",note:"Wagombea waliochaguliwa kwa kulinganisha umbo na rangi ya jani kwenye picha yako na picha za DB yetu. Picha pekee haiwezi kuthibitisha chai halisi.",tip:"Unaweza pia kupiga picha majani ya chai yenyewe kupata chai zinazofanana."},
+    si:{similar:"කොළ හැඩය සහ වර්ණය සමාන තේ වර්ග",note:"ඔබේ ඡායාරූපයේ කොළ හැඩය සහ වර්ණය අපගේ DB ඡායාරූප සමඟ සංසන්දනය කර තෝරාගත් අපේක්ෂකයින්ය. ඡායාරූපයකින් පමණක් නිවැරදි තේ වර්ගය තහවුරු කළ නොහැක.",tip:"සමාන තේ වර්ග සොයා ගැනීමට තේ කොළම ඡායාරූප ගත හැකිය."},
+    bn:{similar:"পাতার আকার ও রঙে মিল থাকা চা",note:"আপনার ছবির পাতার আকার ও রঙ আমাদের DB ছবির সঙ্গে তুলনা করে বেছে নেওয়া প্রার্থী। শুধু ছবি দিয়ে সঠিক চা নিশ্চিত করা যায় না।",tip:"মিল থাকা চা খুঁজতে চা পাতার ছবিও তুলতে পারেন।"}
+  };
+  function camLeafT(key) {
+    var pack = CAM_LEAF_I18N[lang()] || CAM_LEAF_I18N.en;
+    return pack[key] || CAM_LEAF_I18N.en[key] || key;
+  }
   function camT(key, vars) {
     var pack = CAM_I18N[lang()] || CAM_I18N.en;
     var text = pack[key] || CAM_I18N.en[key] || key;
@@ -1039,6 +1079,125 @@
     });
     return found;
   }
+
+  /* 찻잎 자체 사진 유사 추천 — 새 API 없이 기존 Vision 라벨로 잎 사진인지
+     가리고, 사진 픽셀의 색·질감 특징을 DB 찻잎 사진 특징(leaf-features.js)과
+     비교합니다. 포장지 인식(글자·로고) 흐름은 그대로 둡니다. */
+  var leafDbPromise = null;
+  function camLeafDb() {
+    if (window.TEAFaiLeafFeatures) return Promise.resolve(window.TEAFaiLeafFeatures);
+    if (!leafDbPromise) {
+      leafDbPromise = new Promise(function (resolve) {
+        var sc = document.createElement("script");
+        sc.src = "leaf-features.js?v=1";
+        sc.onload = function () { resolve(window.TEAFaiLeafFeatures || null); };
+        sc.onerror = function () { resolve(null); };
+        document.head.appendChild(sc);
+      });
+    }
+    return leafDbPromise;
+  }
+  /* DB 특징과 같은 방식: 흰 배경을 빼고 색상 히스토그램·채도·밝기·질감 */
+  function camLeafFeatures(file) {
+    return new Promise(function (resolve) {
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var size = 96;
+          var side = Math.min(img.width, img.height);
+          var canvas = document.createElement("canvas");
+          canvas.width = size;
+          canvas.height = size;
+          var ctx = canvas.getContext("2d");
+          ctx.drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, size, size);
+          URL.revokeObjectURL(url);
+          var px = ctx.getImageData(0, 0, size, size).data;
+          var hist = [0,0,0,0,0,0,0,0,0,0,0,0];
+          var sat = 0, val = 0, dark = 0, light = 0, n = 0;
+          var gray = new Float32Array(size * size);
+          var mask = new Uint8Array(size * size);
+          for (var i = 0; i < size * size; i++) {
+            var r = px[i * 4] / 255, g = px[i * 4 + 1] / 255, b = px[i * 4 + 2] / 255;
+            gray[i] = (r + g + b) / 3 * 255;
+            var mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+            var v = mx, sv = mx ? (mx - mn) / mx : 0;
+            if (sv < 0.08 && v > 0.92) continue;
+            var h = 0;
+            if (mx !== mn) {
+              var d = mx - mn;
+              if (mx === r) h = ((g - b) / d) % 6;
+              else if (mx === g) h = (b - r) / d + 2;
+              else h = (r - g) / d + 4;
+              h /= 6;
+              if (h < 0) h += 1;
+            }
+            mask[i] = 1;
+            n++;
+            hist[Math.floor(h * 12) % 12] += sv;
+            sat += sv; val += v;
+            if (v < 0.35) dark++;
+            if (v > 0.75) light++;
+          }
+          if (n < 200) { resolve(null); return; }
+          var tot = hist.reduce(function (a, x) { return a + x; }, 0) || 1;
+          var edge = 0, ec = 0;
+          for (var y = 0; y < size; y++) {
+            for (var x = 0; x < size - 1; x++) {
+              var j = y * size + x;
+              if (mask[j] && mask[j + 1]) { edge += Math.abs(gray[j + 1] - gray[j]); ec++; }
+            }
+          }
+          var feat = hist.map(function (x) { return x / tot; });
+          feat.push(sat / n, val / n, dark / n, light / n, Math.min(1, (ec ? edge / ec : 0) / 40));
+          resolve(feat);
+        } catch (e) { resolve(null); }
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(null); };
+      img.src = url;
+    });
+  }
+  function camLeafSimilar(file, labels, match) {
+    var lab = (labels || []).join(" ").toLowerCase();
+    var leafLike = /tea|leaf|leaves|herb|plant|matcha|oolong|sencha/.test(lab);
+    return camLeafFeatures(file).then(function (feat) {
+      if (!feat) return [];
+      /* 잎 사진으로 볼 근거: Vision 라벨이 차·잎이거나, 초록·황록 잎 색이 뚜렷할 때 */
+      var greenish = feat[1] + feat[2] + feat[3] + feat[4];
+      if (!leafLike && greenish < 0.35) return [];
+      return camLeafDb().then(function (db) {
+        if (!db) return [];
+        var groupBoost = {};
+        if (/green tea|matcha|sencha/.test(lab)) groupBoost.green = 0.03;
+        if (/black tea/.test(lab)) groupBoost.black = 0.03;
+        if (/oolong/.test(lab)) groupBoost.oolong = 0.03;
+        if (/white tea/.test(lab)) groupBoost.white = 0.03;
+        if (/herb/.test(lab)) { groupBoost.herb = 0.02; groupBoost.flower = 0.02; }
+        var exclude = {};
+        ((match && match.teas) || []).forEach(function (tea) { exclude[tea.id] = 1; });
+        var scored = [];
+        (D.teas || []).forEach(function (tea) {
+          if (exclude[tea.id]) return;
+          var f = db[tea.id];
+          if (!f) return;
+          var hue = 0;
+          for (var i = 0; i < 12; i++) hue += Math.abs(feat[i] - f[i] / 100);
+          var dist = hue / 2 * 0.55 +
+            Math.abs(feat[12] - f[12] / 100) * 0.15 +
+            Math.abs(feat[13] - f[13] / 100) * 0.15 +
+            Math.abs(feat[14] - f[14] / 100) * 0.08 +
+            Math.abs(feat[15] - f[15] / 100) * 0.04 +
+            Math.abs(feat[16] - f[16] / 100) * 0.03;
+          dist -= groupBoost[tea.group] || 0;
+          scored.push({ tea: tea, dist: dist });
+        });
+        scored.sort(function (a, b) { return a.dist - b.dist; });
+        return scored.slice(0, 6).map(function (x) {
+          return { tea: x.tea, pct: Math.max(50, Math.min(99, Math.round(100 * (1 - x.dist)))) };
+        });
+      });
+    }).catch(function () { return []; });
+  }
   /* 기기에서 축소·재인코딩해 EXIF(위치 등)를 제거한 base64를 만듭니다 */
   function camShrink(file) {
     return new Promise(function (resolve) {
@@ -1097,8 +1256,10 @@
             return x && x.translated && camNorm(x.translated) !== camNorm(x.source);
           });
           var simTexts = texts.concat(translations.map(function (x) { return x.translated; }));
-          return { state: "ok", texts: data.texts || [], translations: translations,
-            match: match, similar: camSimilar(simTexts, match) };
+          return camLeafSimilar(file, data.labels || [], match).then(function (leaf) {
+            return { state: "ok", texts: data.texts || [], translations: translations,
+              match: match, similar: camSimilar(simTexts, match), leaf: leaf };
+          });
         });
       }).catch(function () {
         if (timer) clearTimeout(timer);
@@ -1228,10 +1389,26 @@
         } else if (cam.similar && cam.similar.length) {
           html += '<p class="lens-note"><b>' + esc(camT("similar")) + "</b></p>";
           html += cam.similar.map(camTeaBtn).join("");
-        } else {
+        } else if (!(cam.leaf && cam.leaf.length)) {
           html += '<p class="lens-empty">' + esc(t("lens.noMatch")) + "</p>" +
             '<button class="lens-btn" type="button" data-cam-request style="margin-top:8px">' +
             esc(t("req.btn")) + "</button>";
+        }
+        if (cam.leaf && cam.leaf.length) {
+          html += '<p class="lens-note"><b>' + esc(camLeafT("similar")) + "</b><br>" +
+            esc(camLeafT("note")) + "</p>";
+          html += cam.leaf.map(function (x) {
+            var tea = x.tea;
+            var teaImg = tea.photo && tea.photo.f ? "images/teas-thumb/" + tea.photo.f : "";
+            return '<button type="button" class="lens-hit" data-cam-tea="' + esc(tea.id) +
+              '" style="width:100%;text-align:left;cursor:pointer">' +
+              '<span class="store-thumb' + (teaImg ? " has-photo" : "") + '" aria-hidden="true">' +
+              esc(tea.hanja || "茶") +
+              (teaImg ? '<img data-save-photo="' + esc(tea.id) + '" src="' + esc(teaImg) + '" alt="" loading="lazy" decoding="async" onerror="this.remove()" />' : "") +
+              "</span>" +
+              '<span class="lh-text"><b>' + esc(tea.name) + "</b><em>" +
+              esc(tea.groupName || "") + " · " + x.pct + "%</em></span></button>";
+          }).join("");
         }
       }
     }
@@ -1336,7 +1513,7 @@
       esc(t("lens.lead")) +
       "</p>" +
       '<p class="lens-note lens-tip">' +
-      esc(camT("tip")) +
+      esc(camT("tip")) + " " + esc(camLeafT("tip")) +
       "</p>" +
       (rank() < 1 ? camLockHtml() : "") +
       '<div class="lens-actions">' +
