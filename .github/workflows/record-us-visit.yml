@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   record-us-visit:
-      if: "${{ endsWith(format('{0}', github.run_number), '0') || endsWith(format('{0}', github.run_number), '2') || endsWith(format('{0}', github.run_number), '4') || endsWith(format('{0}', github.run_number), '6') || endsWith(format('{0}', github.run_number), '8') }}"  
+      # Record only on even run numbers (every other push); guard is in the Record step.  
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -21,6 +21,7 @@ jobs:
       - name: Record one US direct visit
         shell: bash
         run: |
+          if [ $((GITHUB_RUN_NUMBER % 2)) -ne 0 ]; then exit 0; fi       
           python3 - <<'PY'
           import json
           import re
