@@ -3635,22 +3635,6 @@ window.TEAFaiDataId = (function () {
     "keep": "Tersegel di tempat sejuk dan kering.",
     "keywords": "jasmine melati teh bunga bebas kafein"
   },
-  "herb-orangeblossom": {
-    "name": "Orange Blossom",
-    "oneLine": "Bunga putih pohon jeruk pahit — teh bunga Mediterania beraroma bunga putih elegan seperti neroli.",
-    "oxidation": "Tanpa oksidasi · bebas kafein",
-    "ratioNote": "2 g untuk 200 ml",
-    "rounds": "2 kali",
-    "steepBasis": "85 °C selama 4 menit.",
-    "origin": "Pohon jeruk pahit berbunga di sekitar Mediterania pada musim semi. Bunganya dikeringkan.",
-    "process": "Bunga dipetik, dikeringkan di tempat teduh, diseduh air panas yang tidak mendidih.",
-    "story": "Ia masuk blend penenang Dammann dan Mariage Frères serta Sleepytime dari Celestial; di Mediterania dan Timur Tengah, air bunga jeruk lama dipakai untuk minuman dan hidangan penutup.",
-    "flavor": "Aroma bunga putih elegan seperti neroli dengan manis madu samar.",
-    "pairing": "Cocok dengan madeleine dan biskuit almond. Hindari rasa kopi yang kuat.",
-    "brewTip": "Air terlalu panas membuatnya pahit dan hambar — sekitar 85 °C terbaik.",
-    "keep": "Tersegel di tempat sejuk dan kering.",
-    "keywords": "orange blossom neroli teh bunga"
-  },
   "herb-linden": {
     "name": "Linden",
     "oneLine": "Bunga penenang malam Eropa — bunga linden beraroma madu lembut, bunga teh klasik sebelum tidur.",
@@ -7594,14 +7578,14 @@ window.TEAFaiDataId = (function () {
       "ratioNote": "3 g untuk 200 ml",
       "rounds": "3 kali seduhan",
       "steepBasis": "80–90 °C selama 2 menit, lalu 1,5, lalu 2.",
-      "origin": "Bunga dikumpulkan di daerah jeruk seperti Suzhou, Fuzhou, dan Jinhua. Momen pemetikan dan kondisi pengeringan menentukan rasanya.",
+      "origin": "Pohon jeruk pahit berbunga di sekitar Mediterania pada musim semi. Bunganya dikeringkan. Bunga dikumpulkan di daerah jeruk seperti Suzhou, Fuzhou, dan Jinhua. Momen pemetikan dan kondisi pengeringan menentukan rasanya.",
       "process": "Bunga yang dipetik saat kuncup akan membuka disortir dan dikeringkan perlahan pada suhu rendah. Kelopak tebalnya melepaskan aroma secara bertahap, jadi pengeringan tanpa memudarkan warna atau aroma adalah penilaian kuncinya.",
       "story": "Lebih tenang daripada melati dengan karakter jeruk yang jelas. Penyeduhan lama memperkuat pahit kulit, jadi seduh singkat untuk menjaga kejernihan.",
       "flavor": "Cairan emas pucat dengan aroma bunga jeruk, pahit kulit ringan, lalu manis. Nada jeruk artifisial menunjukkan tambahan pewangi.",
       "pairing": "Tart lemon, manisan yuzu, dan cheesecake tawar cocok dengannya. Aroma bunga terhubung dengan keasaman hidangan penutup sementara pahit lembut membersihkan kekayaan rasa. Kari kuat atau makanan asap bertabrakan dengan aromanya, jadi hindari pasangan itu.",
       "brewTip": "Seduh singkat di sekitar 85 °C untuk menjaga kecerahan; penyeduhan lama memperkuat pahit kulit.",
       "keep": "Aroma bunga jeruk rentan terhadap oksigen dan kelembapan. Tutup rapat, simpan sejuk dan kering, dan habiskan dalam beberapa bulan setelah dibuka.",
-      "keywords": "bunga jeruk pahit daidaihua teh herbal tanpa kafein suzhou bunga jeruk"
+      "keywords": "bunga jeruk pahit daidaihua teh herbal tanpa kafein suzhou bunga jeruk orange blossom neroli teh bunga"
   },
   "herb-azalea": {
       "name": "Teh Bunga Azalea",

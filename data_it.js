@@ -3481,21 +3481,6 @@ window.TEAFaiDataIt = (function () {
     "brewTip": "Mantenetelo intorno agli 85 °C e breve, così il profumo resta dolce, non pesante.",
     "keep": "Sigillato, in un luogo fresco e asciutto."
   },
-  "herb-orangeblossom": {
-    "name": "Fiori d'arancio",
-    "oneLine": "Il fiore bianco dell'arancio amaro — un tè di fiori mediterraneo con un elegante profumo floreale bianco simile al neroli.",
-    "oxidation": "Nessuna · senza caffeina",
-    "ratioNote": "2 g per 200 ml",
-    "rounds": "2 infusioni",
-    "steepBasis": "85 °C per 4 minuti.",
-    "origin": "Gli aranci amari fioriscono intorno al Mediterraneo in primavera. I fiori sono essiccati.",
-    "process": "I fiori vengono raccolti, essiccati all'ombra e infusi in acqua calda ma non bollente.",
-    "story": "Entra nelle miscele calmanti di Dammann e Mariage Frères e nello Sleepytime di Celestial, e in tutto il Mediterraneo e il Medio Oriente l'acqua di fiori d'arancio ha a lungo aromatizzato bevande e dessert.",
-    "flavor": "Un elegante profumo floreale bianco come neroli con una lieve dolcezza di miele.",
-    "pairing": "Buoni con madeleine e biscotti alle mandorle. La raffinata nota floreale solleva la dolcezza semplice. Evitate forti sapori di caffè, che stonano.",
-    "brewTip": "L'acqua troppo calda li rende amari e deboli: intorno agli 85 °C è meglio.",
-    "keep": "Sigillato, in un luogo fresco e asciutto."
-  },
   "herb-linden": {
     "name": "Tiglio",
     "oneLine": "Il fiore che lenisce le serate europee — fiori di tiglio dal morbido profumo di miele, il classico fiore della tisana della buonanotte.",
@@ -7419,7 +7404,7 @@ window.TEAFaiDataIt = (function () {
     "ratioNote": "3 g per 200 ml",
     "rounds": "3 infusioni",
     "steepBasis": "80–90 °C per 2 minuti, poi 1,5, poi 2.",
-    "origin": "I fiori vengono raccolti in distretti agrumicoli come Suzhou, Fuzhou e Jinhua. Il momento della raccolta e le condizioni di essiccazione decidono il sapore.",
+    "origin": "Gli aranci amari fioriscono intorno al Mediterraneo in primavera. I fiori sono essiccati. I fiori vengono raccolti in distretti agrumicoli come Suzhou, Fuzhou e Jinhua. Il momento della raccolta e le condizioni di essiccazione decidono il sapore.",
     "process": "I fiori raccolti quando i boccioli stanno per aprirsi vengono selezionati ed essiccati lentamente a bassa temperatura. I loro petali spessi rilasciano l'aroma gradualmente, quindi essiccarli senza attenuarne colore o profumo è il criterio fondamentale.",
     "story": "Più calmo del gelsomino, con un limpido carattere agrumato. Un'infusione lunga rafforza l'amarezza della scorza, quindi preparatelo brevemente per mantenere la limpidezza.",
     "flavor": "Liquore dorato pallido, con profumo di fiori d'agrumi, leggera amarezza di scorza, poi dolcezza. Note agrumate artificiali suggeriscono fragranza aggiunta.",
