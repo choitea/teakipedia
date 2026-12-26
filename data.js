@@ -51083,7 +51083,7 @@ window.TEAFaiData = (function () {
     ]
   },
   "ko": {
-    "name": "목단왕",
+    "name": "목단왕 (모란왕)",
     "oneLine": "백목단 가운데 가장 좋은 특급을 부르는 이름 — 크고 살찐 싹에 막 펴지기 시작한 작은 잎 하나가 붙은 이른 봄 백차입니다.",
     "oxidation": "약 5~10%",
     "ratioNote": "150ml에 4~5g",
