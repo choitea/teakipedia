@@ -3500,21 +3500,6 @@ window.TEAFaiDataSw = (function () {
       "brewTip": "Loweka dakika 3 karibu 85 °C ukiwa umefunika ili harufu isitoroke. Kuloweka kwa muda mrefu huimarisha uchungu.",
       "keep": "Weka imefungwa vizuri, mahali penye ubaridi, ukavu na giza. Nyenzo ya maua hupoteza harufu kwa urahisi, kwa hiyo itumie haraka baada ya kufungua."
     },
-    "herb-orangeblossom": {
-      "name": "Ua la Mchungwa (Orange Blossom)",
-      "oneLine": "Maua meupe ya mti wa mchungwa mkali yaliyokaushwa na kutengenezwa bila kafeini — yenye harufu ya kifahari ya ua jeupe kama neroli inayoenea katika kikombe.",
-      "oxidation": "Hakuna · haina kafeini",
-      "ratioNote": "g 2 kwa ml 200",
-      "rounds": "Kutia maji mara 2",
-      "steepBasis": "85 °C kwa dakika 4.",
-      "origin": "Grasse na Vallauris kusini mwa Ufaransa ni wilaya maarufu za ua la mchungwa; maua ya majira ya kuchipua ya miti ya mchungwa mkali ya Mediterania hukaushwa kwa matumizi.",
-      "process": "Maua huchumwa, hukaushwa kivulini na kulowekwa katika maji yenye joto lakini yasiyochemka.",
-      "story": "Huingia katika mchanganyiko wa kutuliza wa Dammann na Mariage Frères na katika Sleepytime ya Celestial, na kote Mediterania na Mashariki ya Kati maji ya ua la mchungwa kwa muda mrefu yamenukisha vinywaji na vitindamlo.",
-      "flavor": "Harufu ya kifahari ya ua jeupe kama neroli huja kwanza, ikifuatwa na utamu nyororo wa asali. Kinywaji chake ni cha manjano iliyofifia.",
-      "pairing": "Hufaa na madeleine na biskuti za lozi. Ladha safi ya maua huinua utamu rahisi. Epuka ladha kali za kahawa, ambazo hugongana.",
-      "brewTip": "Loweka dakika 3 karibu 85 °C ukiwa umefunika ili harufu isitoroke. Kuloweka kwa muda mrefu huimarisha uchungu.",
-      "keep": "Weka imefungwa vizuri, mahali penye ubaridi, ukavu na giza. Nyenzo ya maua hupoteza harufu kwa urahisi, kwa hiyo itumie haraka baada ya kufungua."
-    },
     "herb-linden": {
       "name": "Linden",
       "oneLine": "Maua na majani ya mbawa ya linden yaliyokaushwa yakitengenezwa kama kinywaji cha mitishamba cha Ulaya — yenye harufu mviringo ya maua yenye asali.",
@@ -7438,7 +7423,7 @@ window.TEAFaiDataSw = (function () {
       "ratioNote": "g 3 kwa ml 200",
       "rounds": "Kulowesha mara 3",
       "steepBasis": "80–90 °C kwa dakika 2, kisha 1.5, kisha 2.",
-      "origin": "Maua hukusanywa katika maeneo ya machungwa kama Suzhou, Fuzhou na Jinhua. Wakati wa kuchuma na hali ya kukausha huamua ladha.",
+      "origin": "Grasse na Vallauris kusini mwa Ufaransa ni wilaya maarufu za ua la mchungwa; maua ya majira ya kuchipua ya miti ya mchungwa mkali ya Mediterania hukaushwa kwa matumizi. Maua hukusanywa katika maeneo ya machungwa kama Suzhou, Fuzhou na Jinhua. Wakati wa kuchuma na hali ya kukausha huamua ladha.",
       "process": "Maua yaliyochumwa vichipukizi vinapokaribia kufunguka hupangwa na kukaushwa polepole kwa joto la chini. Petali zake nene hutoa harufu hatua kwa hatua, kwa hiyo kukausha bila kudhoofisha rangi au harufu ndilo uamuzi muhimu.",
       "story": "Mtulivu zaidi kuliko yasmini wenye tabia wazi ya machungwa. Kulowesha kwa muda mrefu huimarisha uchungu wa ganda, kwa hiyo tengeneza kwa ufupi ili kuweka uwazi.",
       "flavor": "Kinywaji chepesi cha dhahabu chenye harufu ya maua ya machungwa, uchungu mwepesi wa ganda, kisha utamu. Maelezo ya bandia ya machungwa huashiria manukato yaliyoongezwa.",

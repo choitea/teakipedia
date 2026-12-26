@@ -3482,21 +3482,6 @@ window.TEAFaiDataTl = (function () {
     "brewTip": "Panatilihin itong humigit-kumulang 85 °C at maikli, para manatiling matamis ang pabango, hindi mabigat.",
     "keep": "Tinatakan, sa isang malamig, tuyo na lugar."
   },
-  "herb-orangeblossom": {
-    "name": "Bulaklak ng Kahel",
-    "oneLine": "Ang puting bulaklak ng mapait na kahel puno — isang Mediterranean bulaklak tsaa na may eleganteng neroli-tulad ng puting-mabulaklak na amoy.",
-    "oxidation": "Wala · walang caffeine",
-    "ratioNote": "2 g sa 200 ml",
-    "rounds": "2 pagbabad",
-    "steepBasis": "85 °C sa loob ng 4 na minuto.",
-    "origin": "Ang mga mapait na kahel na puno ay namumulaklak sa paligid ng Mediterranean sa tagsibol. Ang mga bulaklak ay tuyo.",
-    "process": "Ang mga bulaklak ay pinipitas, pinatuyo sa lilim at nilulubog sa tubig na mainit na ngunit hindi kumukulo.",
-    "story": "Napupunta ito sa mga nakakakalmang timpla sa Dammann at Mariage Frères at sa ng Celestial Sleepytime, at sa kabila ng Mediterranean at Middle Silangan na kahel-blossom na tubig ay may mahahabang lasa ng mga inumin at panghimagas.",
-    "flavor": "Isang eleganteng puting-mabulaklak na amoy na parang neroli na may mahinang pulot tamis.",
-    "pairing": "Mabuti sa madeleines at almendras biskwit. Ang pinong mabulaklak na pahiwatig ay nakakaangat ng malinaw na tamis. Iwasan ang matapang na lasa ng kape, na magkasalungat.",
-    "brewTip": "Ang sobrang init ng tubig ay nagiging mapait at malabo — humigit-kumulang 85 °C ang pinakamainam.",
-    "keep": "Tinatakan, sa isang malamig, tuyo na lugar."
-  },
   "herb-linden": {
     "name": "Linden",
     "oneLine": "Ang bulaklak nagpapakalma sa mga gabing Europeo — namumulaklak ang lime-puno na may malambot na amoy ng pulot, ang klasikong bulaklak na tisane bago matulog.",
@@ -7420,7 +7405,7 @@ window.TEAFaiDataTl = (function () {
     "ratioNote": "3 g sa 200 ml",
     "rounds": "3 na timpla",
     "steepBasis": "80–90 °C nang 2 minuto, pagkatapos 1.5, pagkatapos 2.",
-    "origin": "Tinitipon ang mga bulaklak sa mga distrito ng citrus tulad ng Suzhou, Fuzhou at Jinhua. Ang sandali ng pagpitas at kondisyon ng pagpapatuyo ang nagpapasya sa lasa.",
+    "origin": "Ang mga mapait na kahel na puno ay namumulaklak sa paligid ng Mediterranean sa tagsibol. Ang mga bulaklak ay tuyo. Tinitipon ang mga bulaklak sa mga distrito ng citrus tulad ng Suzhou, Fuzhou at Jinhua. Ang sandali ng pagpitas at kondisyon ng pagpapatuyo ang nagpapasya sa lasa.",
     "process": "Ang mga bulaklak na pinimitas habang malapit nang bumuka ang mga usbong ay binubukod at dahan-dahang pinatuyo sa mababang temperatura. Unti-unting naglalabas ng amoy ang makakapal nilang talulot, kaya ang pagpapatuyo nang hindi pinupusyaw ang kulay o amoy ang pangunahing paghuhusga.",
     "story": "Mas kalmado kaysa jasmine na may malinaw na katangian ng citrus. Pinapalakas ng matagal na pagbabad ang pait ng balat, kaya magtimpla nang maikli upang mapanatili ang linaw.",
     "flavor": "Maputlang gintong likido na may amoy ng bulaklak ng citrus, magaan na pait ng balat, pagkatapos ay tamis. Ang artipisyal na nota ng citrus ay nagmumungkahi ng dagdag na pabango.",
