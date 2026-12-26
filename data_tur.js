@@ -3620,22 +3620,6 @@ window.TEAFaiDataTur = (function () {
     "keep": "Kapalı, serin ve kuru yerde saklayın.",
     "keywords": "jasmine yasemin cicek cayi"
   },
-  "herb-orangeblossom": {
-    "name": "Portakal Çiçeği",
-    "oneLine": "Turunç ağacının beyaz çiçeği — neroli gibi zarif beyaz çiçek kokulu bir Akdeniz çiçek çayı.",
-    "oxidation": "Oksidasyonsuz · kafeinsiz",
-    "ratioNote": "200 ml için 2 g",
-    "rounds": "2 kez",
-    "steepBasis": "85 °C'de 4 dakika.",
-    "origin": "Turunç ağaçları ilkbaharda Akdeniz çevresinde çiçek açar; çiçekler kurutulur.",
-    "process": "Çiçekler toplanır, gölgede kurutulur ve kaynar olmayan sıcak suda demlenir.",
-    "story": "Dammann ve Mariage Frères'in sakinleştirici harmanlarında ve Celestial Sleepytime'da yer alır; Akdeniz ve Orta Doğu'da portakal çiçeği suyu içecek ve tatlılara uzun süredir katılır.",
-    "flavor": "Neroli gibi zarif beyaz çiçek kokusu ve hafif bal tatlılığı.",
-    "pairing": "Madeleine ve bademli kurabiyeyle iyi gider. Güçlü kahve tatlarından kaçının.",
-    "brewTip": "Su çok sıcak olursa acı ve soluk olur — 85 °C civarı en iyisi.",
-    "keep": "Kapalı, serin ve kuru yerde saklayın.",
-    "keywords": "orange blossom portakal cicegi neroli"
-  },
   "herb-linden": {
     "name": "Ihlamur (Linden)",
     "oneLine": "Avrupa akşamlarını yatıştıran çiçek — bal gibi yumuşak kokulu ıhlamur, yatmadan önce içilen klasik çiçek çayı.",
@@ -7579,14 +7563,14 @@ window.TEAFaiDataTur = (function () {
     "ratioNote": "200 ml'ye 3 g",
     "rounds": "3 demleme",
     "steepBasis": "80–90 °C'de 2 dakika, ardından 1,5, ardından 2.",
-    "origin": "Çiçekler Suzhou, Fuzhou ve Jinhua gibi narenciye bölgelerinde toplanır. Toplama anı ve kurutma koşulu lezzeti belirler.",
+    "origin": "Turunç ağaçları ilkbaharda Akdeniz çevresinde çiçek açar; çiçekler kurutulur. Çiçekler Suzhou, Fuzhou ve Jinhua gibi narenciye bölgelerinde toplanır. Toplama anı ve kurutma koşulu lezzeti belirler.",
     "process": "Tomurcuklar açılmak üzereyken toplanan çiçekler ayıklanıp düşük sıcaklıkta yavaş kurutulur. Kalın taç yaprakları aromayı yavaş salar, bu yüzden renk veya kokuyu soldurmadan kurutmak temel değerlendirmedir.",
     "story": "Yaseminden daha sakin, berrak narenciye karakterli. Uzun demleme kabuk acılığını güçlendirir, berraklığı korumak için kısa demleyiniz.",
     "flavor": "Soluk altın dem; narenciye çiçeği kokusu, hafif kabuk acılığı, ardından tatlılık. Yapay narenciye notaları eklenmiş kokuyu düşündürür.",
     "pairing": "Limon tartı, yuzu tatlıları ve sade cheesecake ile iyi uyum sağlar. Çiçek kokusu tatlının asitliğiyle bağlanır, yumuşak acılık zenginliği temizler. Güçlü köri veya tütsülenmiş yiyecek aromayla çatışır, bu eşleşmelerden kaçınınız.",
     "brewTip": "Parlaklığı korumak için 85 °C civarında kısa demleyiniz; uzun demleme kabuk acılığını güçlendirir.",
     "keep": "Narenciye çiçeği aroması oksijen ve neme duyarlıdır. Kapatıp serin ve kuru saklayınız, açıldıktan sonra birkaç ay içinde tüketiniz.",
-    "keywords": "acı portakal çiçeği daidaihua bitkisel çay kafeinsiz suzhou narenciye çiçeği"
+    "keywords": "acı portakal çiçeği daidaihua bitkisel çay kafeinsiz suzhou narenciye çiçeği orange blossom portakal cicegi neroli"
   },
   "herb-azalea": {
     "name": "Açelya Çiçeği Çayı",

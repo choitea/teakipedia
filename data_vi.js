@@ -3635,22 +3635,6 @@ window.TEAFaiDataVi = (function () {
     "keep": "Sealed, in a cool, dry place.",
     "keywords": "jasmine hoa nhai tra hoa"
   },
-  "herb-orangeblossom": {
-    "name": "Trà hoa cam (Orange Blossom)",
-    "oneLine": "Hoa trắng của cây cam đắng — trà hoa Địa Trung Hải với hương hoa trắng thanh nhã như neroli.",
-    "oxidation": "Không oxy hóa · không caffeine",
-    "ratioNote": "2 g cho 200 ml",
-    "rounds": "2 lần",
-    "steepBasis": "85 °C trong 4 phút.",
-    "origin": "Cây cam đắng nở quanh Địa Trung Hải vào mùa xuân. Hoa được phơi khô.",
-    "process": "Hái hoa, phơi khô trong bóng râm và pha bằng nước nóng vừa.",
-    "story": "Nó có trong các blend thư giãn của Dammann, Mariage Frères và Sleepytime của Celestial; khắp Địa Trung Hải và Trung Đông, nước hoa cam từ lâu đã ướp đồ uống và món tráng miệng.",
-    "flavor": "Hương hoa trắng thanh nhã như neroli, ngọt mật ong thoảng.",
-    "pairing": "Hợp với madeleine và bánh quy hạnh nhân. Tránh vị cà phê mạnh.",
-    "brewTip": "Nước quá nóng làm đắng và nhạt hương — khoảng 85 °C là tốt nhất.",
-    "keep": "Sealed, in a cool, dry place.",
-    "keywords": "orange blossom neroli tra hoa"
-  },
   "herb-linden": {
     "name": "Trà hoa bồ đề (Linden)",
     "oneLine": "Loài hoa xoa dịu buổi tối châu Âu — hoa linden thơm ngọt dịu như mật ong, hoa trà kinh điển trước giờ ngủ.",
@@ -4762,14 +4746,14 @@ window.TEAFaiDataVi = (function () {
       "ratioNote": "3 g cho 200 ml",
       "rounds": "3 lần pha",
       "steepBasis": "80–90 °C trong 2 phút, sau đó 1.5 phút, rồi 2 phút.",
-      "origin": "Hoa được thu hái tại các vùng cam quýt như Tô Châu, Phúc Châu và Kim Hoa. Thời điểm hái và điều kiện sấy quyết định hương vị.",
+      "origin": "Cây cam đắng nở quanh Địa Trung Hải vào mùa xuân. Hoa được phơi khô. Hoa được thu hái tại các vùng cam quýt như Tô Châu, Phúc Châu và Kim Hoa. Thời điểm hái và điều kiện sấy quyết định hương vị.",
       "process": "Hoa được hái khi nụ sắp nở, được phân loại và sấy chậm ở nhiệt độ thấp. Cánh hoa dày của chúng tỏa hương dần dần, vì vậy sấy mà không làm xỉn màu hay hương là phán đoán then chốt.",
       "story": "Điềm tĩnh hơn hoa nhài với đặc tính cam quýt rõ ràng. Ngâm lâu làm tăng vị đắng của vỏ, vì vậy hãy pha ngắn để giữ sự trong trẻo.",
       "flavor": "Nước trà vàng nhạt với hương hoa cam quýt, vị đắng nhẹ của vỏ, rồi đến vị ngọt. Hương cam quýt nhân tạo cho thấy có thêm hương liệu.",
       "pairing": "Bánh tart chanh, bánh kẹo yuzu và bánh phô mai thanh nhạt rất hợp. Hương hoa liên kết với vị chua của món tráng miệng, trong khi vị đắng dịu làm sạch cảm giác béo ngậy. Cà ri nồng hoặc món hun khói xung đột với hương thơm, vì vậy hãy tránh những cách kết hợp đó.",
       "brewTip": "Pha ngắn gần 85 °C để giữ sự tươi sáng; ngâm lâu làm tăng vị đắng của vỏ.",
       "keep": "Hương hoa cam quýt dễ bị tổn thương bởi oxy và độ ẩm. Đậy kín, giữ nơi mát và khô, dùng hết trong vài tháng sau khi mở.",
-      "keywords": "hoa cam đắng đại đại trà thảo mộc không caffeine tô châu hoa cam quýt"
+      "keywords": "hoa cam đắng đại đại trà thảo mộc không caffeine tô châu hoa cam quýt orange blossom neroli tra hoa"
   },
   "blend-peach-oolong": {
       "name": "Trà Ô Long Đào (Peach Oolong)",
