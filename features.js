@@ -3767,6 +3767,7 @@
     /* app.js 가 먼저 그린 커뮤니티 잠금은 회원 판정 전 상태일 수 있어
        features 로드 뒤 한 번 다시 그립니다(공지 칩·글쓰기 바 포함). */
     if (bridge() && A.renderCommunity) A.renderCommunity();
+    if (bridge() && A.renderCulture) A.renderCulture();
     /* 이미 구독 중인 사용자는 앱을 열 때 등급을 복원합니다.
        소유자 등급 테스트 중에는 테스트 등급을 덮지 않습니다. */
     if (!isOwnerDevice()) {
@@ -3774,6 +3775,7 @@
         if (res.ok) {
           renderMemberPanel();
           if (bridge() && A.renderCommunity) A.renderCommunity();
+          if (bridge() && A.renderCulture) A.renderCulture();
         }
       });
     }

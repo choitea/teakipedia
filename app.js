@@ -624,7 +624,7 @@
     }
     if (view === "community") { renderCommRecordsEntry(); renderPostList(); }
     if (view === "store") renderStore();
-    if (view === "culture") { loadNewsData(); renderCulture(); }
+    if (view === "culture") { if (!memberLocked()) loadNewsData(); renderCulture(); }
     if (view === "guide") {
       renderTeaList();
       renderBagList();
@@ -835,6 +835,18 @@
     var listEl = $("#cultureList");
     var detailEl = $("#cultureDetail");
     if (!listEl || !detailEl) return;
+    /* 차 문화 권한 (2026-12-28 CHOI): 차 뉴스·행사 캘린더·용어사전·
+       차 상식 카드를 포함한 차 문화 화면 전체를 다우 회원부터 봅니다. */
+    if (memberLocked()) {
+      cultureOpenId = null;
+      glossaryOpen = false;
+      listEl.hidden = false;
+      detailEl.hidden = true;
+      var glossElLock = $("#glossaryPanel");
+      if (glossElLock) glossElLock.hidden = true;
+      listEl.innerHTML = memberLockHtml("member.cultureLockTitle", "member.cultureLockBody");
+      return;
+    }
     if (!lazyLoaded("culture") || !lazyLoaded("glossary")) {
       /* 차 문화 화면에 처음 들어올 때 문화 글과 용어사전을 함께 받습니다
          (목록에 용어 개수가 함께 보이기 때문입니다) */
@@ -6929,7 +6941,7 @@
     );
   }
 
-  /* 개인 회원(rank>=1)부터 열리는 기능 잠금 — 커뮤니티·내 기록 공용 */
+  /* 다우 회원(rank>=1)부터 열리는 기능 잠금 — 차 문화·커뮤니티·내 기록 공용 */
   function memberLocked() {
     var X = window.TeaFaiExtra;
     return !!(X && X.membershipLive && X.membershipLive() && X.unlocked && !X.unlocked());
@@ -13407,6 +13419,13 @@
     renderCommunity: function () {
       renderPostForm();
       renderPostList();
+    },
+    /* features.js 로드·구독 복원 뒤 차 문화 잠금을 다시 판정합니다. */
+    renderCulture: function () {
+      if (currentView === "culture") {
+        if (!memberLocked()) loadNewsData();
+        renderCulture();
+      }
     },
     partner: PARTNER,
     partnerRegion: function () {
