@@ -1199,7 +1199,7 @@
              일만 먼저 시작해 직렬 대기를 없앱니다. */
           preload("plum-lotus.js?v=4");
           preload("daily-tea-20261226.js?v=2");
-          preload("app.js?v=1347");
+          preload("app.js?v=1348");
           Promise.all([
             load("i18n.js?v=1265"),
             load("data.js?v=1979")
@@ -1214,7 +1214,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1347");
+              return load("app.js?v=1348");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
