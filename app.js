@@ -7606,6 +7606,7 @@
 
   /* ───────── 차 지식 퀴즈 (문제집) — 주제별 10문제 랜덤 순서, 모두 이용 가능 ───────── */
   var examState = { list: [], idx: 0, score: 0, picked: -1 };
+  var examLang = null; /* 출제 당시 언어 — 언어를 바꾸면 새 언어로 다시 출제합니다 */
 
   function examShuffle(a) {
     var arr = a.slice();
@@ -9381,6 +9382,7 @@
       return;
     }
     examState = { list: buildExam(), idx: 0, score: 0, picked: -1 };
+    examLang = lang;
     renderExamQ();
   }
 
@@ -13676,7 +13678,31 @@
     renderReportSheet();
     renderApplyMeta();
     renderBagMode();
+    renderCommRecordsEntry();
+    /* 2026-12-27 CHOI: 어느 화면에서 언어를 바꿔도 보고 있는 페이지 내용이
+       곧바로 새 언어로 바뀌어야 합니다. 차 문화(뉴스·행사 캘린더·상식 카드·
+       용어사전·열린 글), 내 기록, 스마트렌즈가 재렌더 목록에서 빠져 있어
+       옛 언어가 남던 것을 채웁니다. 열린 글·용어 검색어·뉴스 펼침 상태는
+       상태 변수에 있어 그대로 유지됩니다. */
+    if (currentView === "culture") renderCulture();
+    if (currentView === "records") renderRecords();
+    if (window.TeaFaiExtra && window.TeaFaiExtra.renderLens) window.TeaFaiExtra.renderLens();
+    if (currentView === "partner" && window.TeaFaiExtra && window.TeaFaiExtra.renderPartnerMap)
+      window.TeaFaiExtra.renderPartnerMap();
+    applyGuideBar(storeGet(GUIDE_BAR_KEY, false) === true);
     if (currentView === "quiz") renderQuiz();
+    if (currentView === "exam" && examState.list.length && examLang !== lang) {
+      /* 시험 문제는 출제 시점 언어로 만들어져 있어, 언어를 바꾸면 결과 화면은
+         결과만 다시 그리고 진행 중인 시험은 새 언어로 다시 출제합니다.
+         언어팩 도착 뒤 rerender가 한 번 더 불려도 examLang이 같아 중복 재출제하지 않습니다. */
+      var examBody = $("#examBody");
+      if (examBody && examBody.querySelector(".exam-result")) {
+        examLang = lang;
+        renderExamResult();
+      } else {
+        startExam();
+      }
+    }
     /* 비교 화면이 열려 있었으면 고른 차·계열·검색어를 그대로 두고 언어만 바꿉니다 */
     if (snap.compareOpen && compareState.baseId) renderCompare();
     document.title = titleFor(currentView);
