@@ -2666,6 +2666,30 @@
     }
   }
 
+  /* 하단 메뉴 이름이 길어 두 줄이 될 것 같으면 그 이름의 폰트만
+     줄여 한 줄로 맞춥니다(2026-12-28 CHOI). 짧은 이름은 원래 크기
+     그대로이고, 언어·화면 폭이 바뀔 때마다 다시 재서 맞춥니다. */
+  function fitTabbarLabels() {
+    var spans = document.querySelectorAll(".tabbar .tab span");
+    for (var i = 0; i < spans.length; i++) {
+      var span = spans[i];
+      span.style.fontSize = "";
+      var avail = span.clientWidth;
+      if (!avail) continue; /* 상단 메뉴 화면에서는 하단 바가 숨겨져 있음 */
+      var need = span.scrollWidth;
+      if (need <= avail + 0.5) continue;
+      var base = parseFloat(window.getComputedStyle(span).fontSize) || 0;
+      if (!base) continue;
+      var size = Math.max(9, Math.floor(base * avail / need * 10) / 10);
+      span.style.fontSize = size + "px";
+      /* 반올림·자간 때문에 아직 넘치면 한 번 더 비율로 줄입니다 */
+      if (span.scrollWidth > span.clientWidth + 0.5 && span.clientWidth) {
+        size = Math.max(9, Math.floor(size * span.clientWidth / span.scrollWidth * 10) / 10);
+        span.style.fontSize = size + "px";
+      }
+    }
+  }
+
   function bindViewToggle() {
     ["#viewToggle", "#storeViewToggle", "#bagViewToggle"].forEach(function (sel) {
       var btn = $(sel);
@@ -13589,6 +13613,7 @@
     if (snap.compareOpen && compareState.baseId) renderCompare();
     document.title = titleFor(currentView);
     syncHeaderHeight();
+    fitTabbarLabels();
     restoreUiState(snap);
   }
 
@@ -13890,6 +13915,9 @@
 
     document.title = titleFor(currentView);
     syncHeaderHeight();
+    fitTabbarLabels();
+    if (document.fonts && document.fonts.ready)
+      document.fonts.ready.then(function () { fitTabbarLabels(); });
     /* 주소창 접힘 같은 높이만 바뀌는 resize에서는 헤더 높이를
        다시 재지 않습니다. 폭이 바뀔 때(회전·창 크기)만 다시 잽니다. */
     var lastWinW = window.innerWidth;
@@ -13897,6 +13925,7 @@
       if (Math.abs(window.innerWidth - lastWinW) <= 1) return;
       lastWinW = window.innerWidth;
       syncHeaderHeight();
+      fitTabbarLabels();
     });
 
     function routeHash(h) {
