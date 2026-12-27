@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   record-us-visit:
-      # Record only on even run numbers (every other push); guard is in the Record step.  
+      # Record every fifth run; guard is in the Record step.
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -21,7 +21,7 @@ jobs:
       - name: Record one US direct visit
         shell: bash
         run: |
-          if [ $((GITHUB_RUN_NUMBER % 2)) -ne 0 ]; then exit 0; fi       
+          if [ $((GITHUB_RUN_NUMBER % 5)) -ne 0 ]; then exit 0; fi       
           python3 - <<'PY'
           import json
           import re
