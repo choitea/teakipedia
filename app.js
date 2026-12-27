@@ -154,7 +154,6 @@
       if (D.dropCache) D.dropCache(code);
       D.use(lang);
       rerender();
-      renderBanners();
       /* 읽을거리를 이미 받은 뒤 언어를 바꾼 경우, 새 언어 읽을거리 팩도 받아 다시 그립니다 */
       if (lazyLoaded("reading") && READING_PACKS[code] && readingPackState[code] !== "done") {
         ensureReadingPack(code, function () {
@@ -957,7 +956,6 @@
     var out = "";
     out += newsSectionHtml();
     out += calendarSectionHtml();
-    out += '<div id="adSlotCulture" class="ad-slot" hidden></div>';
     /* 용어사전·차 지식 퀴즈 2열: 제목·설명·버튼 줄 맞춤 (2026-12-22 CHOI 손그림) */
     out +=
       '<div class="gloss-quiz-duo"><section class="gq-col"><h2 class="culture-cat gq-title">' +
@@ -1000,7 +998,6 @@
       out += "</div>";
     }
     listEl.innerHTML = out;
-    renderBanners();
     $$("[data-culture]", listEl).forEach(function (btn) {
       btn.addEventListener("click", function () {
         cultureOpenId = btn.getAttribute("data-culture");
@@ -2495,7 +2492,7 @@
      옆 카드 아래가 텅 비어 보입니다 (2026-12-13 CHOI).
      넓은 화면에서는 카드를 가장 짧은 열에 차례로 쌓아, 펼친 카드
      옆 빈 공간을 다음 카드가 채우고 같은 줄 카드가 다 보이게 합니다.
-     계열 제목·광고는 전체 폭으로 열을 다시 맞춥니다. */
+     계열 제목은 전체 폭으로 열을 다시 맞춥니다. */
   var masonryRaf = 0;
   var masonryRO = null;
   var masonryListW = 0;
@@ -2529,7 +2526,7 @@
     kids.forEach(function (el) {
       if (el.hidden) return;
       var full = el.classList.contains("group-head") ||
-        el.classList.contains("ad-slot") || el.classList.contains("empty") ||
+        el.classList.contains("empty") ||
         el.classList.contains("req-card") ||
         (el.classList.contains("tea-card") &&
           (el.classList.contains("open") || el.classList.contains("is-group")));
@@ -2541,7 +2538,7 @@
     kids.forEach(function (el) {
       if (el.hidden) return;
       var full = el.classList.contains("group-head") ||
-        el.classList.contains("ad-slot") || el.classList.contains("empty") ||
+        el.classList.contains("empty") ||
         el.classList.contains("req-card") ||
         (el.classList.contains("tea-card") &&
           (el.classList.contains("open") || el.classList.contains("is-group")));
@@ -6115,14 +6112,6 @@
           out.push(cardHtml(item));
         });
       }
-      /* 광고칸은 분류마다 목록 하단에 둡니다 (2026-12-13 CHOI).
-         전체 보기에서는 분류 섹션 끝마다, 분류를 골랐을 때는 그 목록
-         하단(요청 카드 앞)에 같은 슬롯이 나옵니다. 검색·보유 등
-         필터에서는 광고를 끼우지 않습니다. */
-      if (!q && !guideState.mark && !guideState.focus) {
-        var gad = { green: "adSlotGuide", oolong: "adSlotGuide2", black: "adSlotGuide3", dark: "adSlotGuide4", white: "adSlotGuide5", yellow: "adSlotGuide6", blend: "adSlotGuide7", everyday: "adSlotGuide9", etc: "adSlotGuide10" }[g.id];
-        if (gad) out.push('<div id="' + gad + '" class="ad-slot" hidden></div>');
-      }
     });
 
     if (q) {
@@ -6155,7 +6144,6 @@
     }
     list.innerHTML = out.join("");
     bindTeaRequest(list);
-    renderBanners();
 
     $$("[data-toggle]", list).forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -10559,136 +10547,6 @@
   }
 
 
-  /* 광고 배너 (data/banners.json) — 유료 광고 슬롯입니다.
-     배너가 없으면 슬롯이 숨겨진 채로 화면에 아무 변화가 없고,
-     광고주가 생기면 banners.json 에 항목만 추가해 게시합니다 (앱 업데이트 불필요).
-     항목: {id, img, url, alt:{ko,en,...}, placement:"store"|"guide", starts, ends, sponsor}
-     starts/ends 는 YYYY-MM-DD, 비우면 상시 게시. 이미지는 원본 비율 그대로 표시합니다. */
-  var BANNERS_KEY = "teafai.banners.v1";
-  /* 광고판 복원 (2026-12-24 CHOI 지시 "광고판도 이제 넣어").
-     자리는 스토어·파트너·타이머·커뮤니티 4곳을 쓴다. 가격 월 59,000원·6개월 295,000원. */
-  var BANNERS_ENABLED = true;
-  var BANNERS = null;
-  var AD_LABEL = { ko: "광고", en: "Ad", "zh-CN": "广告", "zh-TW": "廣告", ja: "広告", yue: "廣告", hi: "विज्ञापन", th: "โฆษณา", vi: "Quảng cáo", ar: "إعلان", ind: "Iklan", tur: "Reklam", es: "Publicidad", fr: "Publicité", ms: "Iklan", ru: "Реклама", it: "Pubblicità", sw: "Tangazo", my: "ကြော်ငြာ", km: "ផ្សាយពាណិជ្ជកម្ម", mn: "Зар", tl: "Patastas", pt: "Anúncio", he: "מודעה", de: "Werbung", sv: "Annons", da: "Annonce", nl: "Advertentie", pl: "Reklama", fi: "Mainos", si: "වෙළඳ දැන්වීම", bn: "বিজ্ঞাপন" };
-
-  var RECRUIT_TEXT = {
-    ko: { title: "광고사 모집 중", sub: "이 자리에 광고를 게재할 수 있습니다", size: "배너 이미지 1200 × 628 px" },
-    en: { title: "Advertisers Wanted", sub: "Your ad can be placed here", size: "Banner image 1200 × 628 px" },
-    "zh-CN": { title: "广告商招募中", sub: "您的广告可以刊登在这里", size: "横幅图片 1200 × 628 像素" },
-    "zh-TW": { title: "廣告商招募中", sub: "您的廣告可以刊登在這裡", size: "橫幅圖片 1200 × 628 像素" },
-    ja: { title: "広告主募集中", sub: "このスペースに広告を掲載できます", size: "バナー画像 1200 × 628 px" },
-    yue: { title: "廣告商招募中", sub: "您的廣告可以刊登喺呢度", size: "橫幅圖片 1200 × 628 像素" },
-    hi: { title: "विज्ञापनदाता आमंत्रित हैं", sub: "आपका विज्ञापन यहाँ लगाया जा सकता है", size: "बैनर छवि 1200 × 628 px" },
-    th: { title: "เปิดรับผู้ลงโฆษณา", sub: "โฆษณาของคุณสามารถแสดงที่นี่ได้", size: "ภาพแบนเนอร์ 1200 × 628 px" },
-    vi: { title: "Đang tuyển nhà quảng cáo", sub: "Quảng cáo của bạn có thể xuất hiện tại đây", size: "Ảnh banner 1200 × 628 px" },
-    ar: { title: "مطلوب معلنون", sub: "يمكن عرض إعلانك هنا", size: "صورة البانر 1200 × 628 بكسل" },
-    ind: { title: "Dicari Pengiklan", sub: "Iklan Anda dapat ditampilkan di sini", size: "Gambar banner 1200 × 628 px" },
-    tur: { title: "Reklamverenler Aranıyor", sub: "Reklamınız burada yayınlanabilir", size: "Banner görseli 1200 × 628 px" },
-    es: { title: "Se buscan anunciantes", sub: "Su anuncio puede aparecer aquí", size: "Imagen del banner 1200 × 628 px" },
-    fr: { title: "Annonceurs recherchés", sub: "Votre publicité peut apparaître ici", size: "Image de la bannière 1200 × 628 px" },
-    ms: { title: "Pengiklan Diperlukan", sub: "Iklan anda boleh dipaparkan di sini", size: "Imej banner 1200 × 628 px" },
-    ru: { title: "Приглашаем рекламодателей", sub: "Ваша реклама может быть размещена здесь", size: "Изображение баннера 1200 × 628 px" },
-    it: { title: "Cercasi inserzionisti", sub: "La tua pubblicità può apparire qui", size: "Immagine banner 1200 × 628 px" },
-    sw: { title: "Watafutwa Watangazaji", sub: "Tangazo lako linaweza kuwekwa hapa", size: "Picha ya bango 1200 × 628 px" },
-    my: { title: "ကြော်ငြာရှင်များ ဖိတ်ခေါ်ပါသည်", sub: "သင့်ကြော်ငြာကို ဤနေရာတွင် ထည့်နိုင်သည်", size: "ဘန်နာပုံ 1200 × 628 px" },
-    km: { title: "កំពុងស្វែងរកអ្នកផ្សាយពាណិជ្ជកម្ម", sub: "ការផ្សាយពាណិជ្ជកម្មរបស់អ្នកអាចដាក់នៅទីនេះ", size: "រូបភាពបដា 1200 × 628 px" },
-    mn: { title: "Зар сурталчлагчдыг урьж байна", sub: "Таны зар энд байрлаж болно", size: "Баннер зураг 1200 × 628 px" },
-    tl: { title: "Naghahanap ng mga Advertiser", sub: "Maaaring ilagay dito ang iyong ad", size: "Larawan ng banner 1200 × 628 px" },
-    pt: { title: "Procuram-se anunciantes", sub: "Seu anúncio pode ser colocado aqui", size: "Imagem do banner 1200 × 628 px" },
-    he: { title: "מחפשים מפרסמים", sub: "המודעה שלכם יכולה להופיע כאן", size: "תמונת באנר 1200 × 628 פיקסלים" },
-    de: { title: "Werbetreibende gesucht", sub: "Ihre Anzeige kann hier platziert werden", size: "Bannerbild 1200 × 628 px" },
-    sv: { title: "Annonsörer sökes", sub: "Din annons kan placeras här", size: "Bannerbild 1200 × 628 px" },
-    da: { title: "Annoncører søges", sub: "Din annonce kan placeres her", size: "Bannerbillede 1200 × 628 px" },
-    nl: { title: "Adverteerders gezocht", sub: "Uw advertentie kan hier worden geplaatst", size: "Bannerafbeelding 1200 × 628 px" },
-    pl: { title: "Poszukiwani reklamodawcy", sub: "Twoja reklama może się tu znaleźć", size: "Obraz banera 1200 × 628 px" },
-    fi: { title: "Mainostajia haetaan", sub: "Mainoksesi voi olla tässä", size: "Bannerikuva 1200 × 628 px" },
-    si: {"size":"බැනර් රූපය 1200 × 628 px","sub":"ඔබේ වෙළඳ දැන්වීම මෙහි තැබිය හැකිය","title":"වෙළඳ දැන්වීම්කරුවන් අවශ්‍යයි"},
-    bn: {"title":"বিজ্ঞাপনদাতা খুঁজছি","sub":"এখানে আপনার বিজ্ঞাপন দেওয়া যাবে","size":"ব্যানার ছবি 1200 × 628 px"}
-  };
-
-  function loadBanners() {
-    if (!BANNERS_ENABLED) {
-      BANNERS = null;
-      try { localStorage.removeItem(BANNERS_KEY); } catch (e) {}
-      renderBanners();
-      return;
-    }
-    try {
-      var raw = localStorage.getItem(BANNERS_KEY);
-      if (raw) BANNERS = JSON.parse(raw);
-    } catch (e) {}
-    renderBanners();
-    if (!("fetch" in window) || location.protocol === "file:") return;
-    readJson("data/banners.json", BANNERS_KEY)
-      .then(function (data) {
-        if (data && data.banners) {
-          BANNERS = data;
-          renderBanners();
-        }
-      })
-      .catch(function () {});
-  }
-
-  function activeBanners(place) {
-    if (!BANNERS || !BANNERS.banners) return [];
-    var today = new Date();
-    var t = today.getFullYear() + "-" + String(today.getMonth() + 1).padStart(2, "0") + "-" + String(today.getDate()).padStart(2, "0");
-    return BANNERS.banners.filter(function (b) {
-      if (!b || (!b.img && !b.txt)) return false;
-      if ((b.placement || "store") !== place) return false;
-      if (b.starts && t < b.starts) return false;
-      if (b.ends && t > b.ends) return false;
-      return true;
-    });
-  }
-
-  function renderBanners() {
-    if (!BANNERS_ENABLED) {
-      document.querySelectorAll(".ad-slot").forEach(function (slot) {
-        slot.hidden = true;
-        slot.innerHTML = "";
-      });
-      return;
-    }
-    [["#adSlotStore", "store"], ["#adSlotPartner", "partner"], ["#adSlotTimer", "timer"], ["#adSlotCommunity", "community"]].forEach(function (pair) {
-      var slot = $(pair[0]);
-      if (!slot) return;
-      var list = activeBanners(pair[1]);
-      if (!list.length) {
-        slot.hidden = true;
-        slot.innerHTML = "";
-        return;
-      }
-      var label = AD_LABEL[lang] || AD_LABEL.en;
-      slot.innerHTML = list
-        .map(function (b) {
-          if (b.txt) {
-            var rt2 = RECRUIT_TEXT[lang] || RECRUIT_TEXT.en;
-            return (
-              '<div class="ad-banner ad-text"><div class="ad-text-in">' +
-              '<div class="ad-text-title">' + esc(rt2.title) + "</div>" +
-              '<div class="ad-text-sub">' + esc(rt2.sub) + "</div>" +
-              '<div class="ad-text-brand">TEAKIPEDIA</div>' +
-              '<div class="ad-text-size">' + esc(rt2.size) + "</div>" +
-              '<div class="ad-text-size">KRW 59,000 / month · KRW 295,000 / 6 months</div>' +
-              '</div><span class="ad-badge">' + esc(label) + "</span></div>"
-            );
-          }
-          var alt = b.alt ? b.alt[lang] || b.alt.ko || b.alt.en || "" : "";
-          var inner =
-            '<img src="' + esc(b.img) + '" alt="' + esc(alt) + '" loading="lazy" />' +
-            '<span class="ad-badge">' + esc(label) + "</span>";
-          var banner = b.url
-            ? '<a class="ad-banner" href="' + esc(b.url) + '" target="_blank" rel="noopener sponsored">' + inner + "</a>"
-            : '<div class="ad-banner">' + inner + "</div>";
-          if (b.ends) banner += '<div class="ad-validity">' + esc(b.starts ? b.starts + " ~ " + b.ends : "~ " + b.ends) + "</div>";
-          return banner;
-        })
-        .join("");
-      slot.hidden = false;
-    });
-  }
-
   function renderFeatureSections() {
     renderBagFilters();
     renderBagList();
@@ -13905,7 +13763,6 @@
     rerender();
     /* 방문 통계 하단 문구도 새 언어로 다시 채웁니다 */
     try { if (window.TeaFaiSupabase) { if (window.TeaFaiSupabase.fillVisitStats) window.TeaFaiSupabase.fillVisitStats(); if (window.TeaFaiSupabase.fillReferrerStats) window.TeaFaiSupabase.fillReferrerStats(); } } catch (e) {}
-    renderBanners();
     applyGuideBar(storeGet(GUIDE_BAR_KEY, false) === true);
     syncHeaderHeight();
     /* 추가 언어팩이 필요한 언어면 받아온 뒤 번역으로 다시 그립니다 */
@@ -14005,7 +13862,6 @@
     loadFeatureData();
     /* 뉴스(data/news.json 약 417KB)는 차 상식 화면에서만 쓰므로
        첫 진입 때 받지 않고 그 화면에 처음 들어갈 때 받습니다 */
-    loadBanners();
     if (window.TeaFaiExtra) window.TeaFaiExtra.init();
 
     document.title = titleFor(currentView);

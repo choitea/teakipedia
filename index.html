@@ -607,7 +607,6 @@
 
         <div class="done-extra" id="doneExtra" hidden></div>
 
-        <div id="adSlotTimer" class="ad-slot" hidden></div>
         <p class="steep-note" id="steepNote"></p>
 
         <div class="panel">
@@ -641,7 +640,6 @@
           <p data-i18n="store.lead">찻잎·다구·티백·밀크티 완제품을 한자리에서 보고 쿠팡에서 바로 삽니다. 가격은 판매처 기준입니다. 다원 회원의 제품도 구매하실 수 있으며 다원 회원의 제품 링크로 이동됩니다.</p>
         </div>
 
-        <div id="adSlotStore" class="ad-slot" hidden></div>
 
         <!-- 스마트렌즈 바·검색창·분류 칩은 스크롤해도 헤더 아래에 붙어 있습니다 -->
         <div class="store-sticky" id="storeSticky">
@@ -717,7 +715,6 @@
         </div>
 
         <div id="bizMount"></div>
-        <div id="adSlotPartner" class="ad-slot" hidden></div>
         <div id="memberPanel"></div>
         <div id="myApps" class="my-apps" hidden></div>
       </section>
@@ -804,7 +801,6 @@
         <div class="chip-row" id="commFilterChips" role="group" aria-label="글 필터" data-i18n-aria="a11y.filter"></div>
         <div class="comm-tea-filter" id="commTeaFilter" hidden></div>
         <div id="postList"></div>
-        <div id="adSlotCommunity" class="ad-slot" hidden></div>
       </section>
 
       <!-- ───────── 취향 테스트 ───────── -->
@@ -1216,7 +1212,7 @@
              일만 먼저 시작해 직렬 대기를 없앱니다. */
           preload("plum-lotus.js?v=4");
           preload("daily-tea-20261226.js?v=2");
-          preload("app.js?v=1349");
+          preload("app.js?v=1350");
           Promise.all([
             load("i18n.js?v=1265"),
             load("data.js?v=1979")
@@ -1231,7 +1227,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1349");
+              return load("app.js?v=1350");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
