@@ -58,7 +58,7 @@
         } catch (e) {}
       })();
     </script>
-    <link rel="stylesheet" href="styles.css?v=1287" />
+    <link rel="stylesheet" href="styles.css?v=1288" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -1212,7 +1212,7 @@
              일만 먼저 시작해 직렬 대기를 없앱니다. */
           preload("plum-lotus.js?v=4");
           preload("daily-tea-20261226.js?v=2");
-          preload("app.js?v=1352");
+          preload("app.js?v=1353");
           Promise.all([
             load("i18n.js?v=1268"),
             load("data.js?v=1979")
@@ -1227,7 +1227,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1352");
+              return load("app.js?v=1353");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }

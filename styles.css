@@ -10672,6 +10672,8 @@ html[lang="ko"] body {
   box-shadow: var(--shadow);
 }
 .comm-write-bar[hidden] { display: none; }
+/* 비구독 잠금 시 필터·글 목록이 flex/grid 표시 규칙에 밀려 보이지 않게 합니다 */
+#commLead[hidden], #commRules[hidden], #commFilterChips[hidden], #commTeaFilter[hidden], #postList[hidden], #postForm[hidden] { display: none !important; }
 .comm-write-bar svg { color: var(--amber); flex: 0 0 auto; }
 #postForm { margin-bottom: 14px; }
 .comm-body-meta {

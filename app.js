@@ -11878,6 +11878,11 @@
       var el = document.getElementById(id);
       if (el) el.hidden = locked;
     });
+    /* 잠금 상태에서는 이미 그려진 글 내용도 화면에서 지웁니다 */
+    if (locked) {
+      var list = document.getElementById("postList");
+      if (list) list.innerHTML = "";
+    }
     var form = $("#postForm");
     /* 평소에는 한 줄 글쓰기 바만 보이고, 누르면 폼이 펼쳐집니다 */
     if (form) form.hidden = locked || !commState.formOpen;
