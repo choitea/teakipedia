@@ -7112,7 +7112,9 @@ h3 {
   display: block;
 }
 
-.gq-badge {
+/* .culture-card span(display:block)이 배지를 덮지 않게 카드 안에서 지정한다.
+   덮이면 아이콘이 원 중심이 아닌 왼쪽 가장자리에 붙어 잘려 보인다. */
+.gq-card .gq-badge {
   position: absolute;
   top: 10px;
   inset-inline-start: 10px;
@@ -7127,7 +7129,11 @@ h3 {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
 }
 
-.gq-badge-q {
+.gq-card .gq-badge svg {
+  display: block;
+}
+
+.gq-card .gq-badge-q {
   font-size: 20px;
   font-weight: 800;
   line-height: 1;
