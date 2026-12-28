@@ -48,7 +48,7 @@ window.TEAFaiGlossary = {
     "bn": "কিল-গ্রিন (সবুজ থামানো)"
    },
    "def": {
-    "ko": "찻잎 속 효소를 열로 멈춰 산화를 막는 공정. 녹차는 증기로 찌거나 솥에서 덖어 살청하며, 이 단계가 차의 색과 향의 방향을 정합니다.",
+    "ko": "찻잎 속 효소를 열로 멈춰 산화를 막는 공정입니다. 녹차는 증기로 찌거나 솥에서 덖어 살청하며, 이 단계가 차의 색과 향의 방향을 정합니다.",
     "en": "Heating fresh leaves to stop the enzymes that drive oxidation. Green tea is steamed or pan-fired at this step, which sets the direction of its colour and aroma.",
     "zh-CN": "用高温处理鲜叶，使引发氧化的酶失去活性。绿茶在这一步用蒸汽蒸或用锅炒，这一步决定了茶的颜色和香气的走向。",
     "zh-TW": "以高溫加熱鮮葉，停止促使氧化的酵素作用。綠茶在此步驟以蒸氣蒸或以鍋炒殺青，決定了茶的顏色與香氣方向。",
@@ -121,7 +121,7 @@ window.TEAFaiGlossary = {
     "bn": "রোলিং (মোচড়ানো)"
    },
    "def": {
-    "ko": "잎을 비벼 말아 세포를 깨뜨리고 즙이 표면에 배어 나오게 하는 공정. 우롱의 구슬 모양과 홍차의 진한 맛이 여기서 옵니다.",
+    "ko": "잎을 비벼 말아 세포를 깨뜨리고 즙이 표면에 배어 나오게 하는 공정입니다. 우롱의 구슬 모양과 홍차의 진한 맛이 여기서 옵니다.",
     "en": "Twisting and rolling the leaves to break their cells and bring the juices to the surface. It gives oolong its pellets and black tea much of its strength.",
     "zh-CN": "把叶子揉搓卷紧，破坏叶细胞，使茶汁渗到叶面。乌龙茶的小球形状和红茶的浓烈口感都来自这一步。",
     "zh-TW": "將茶葉揉捻成形，使葉細胞破裂、茶汁附著在表面。烏龍茶的粒狀外形與紅茶的濃厚滋味都來自這個步驟。",
@@ -194,7 +194,7 @@ window.TEAFaiGlossary = {
     "bn": "উইদারিং (শুকিয়ে নরম করা)"
    },
    "def": {
-    "ko": "딴 잎을 펼쳐 수분을 날려 부드럽게 시들게 하는 공정. 향 성분이 만들어지기 시작하는 첫 단계입니다.",
+    "ko": "딴 잎을 펼쳐 수분을 날려 부드럽게 시들게 하는 공정입니다. 향 성분이 만들어지기 시작하는 첫 단계입니다.",
     "en": "Spreading picked leaves so they lose moisture and soften. It is the first step of making, when aroma compounds begin to form.",
     "zh-CN": "把采下的叶子摊开，让它失去水分、变软。这是制茶的第一步，香气成分从这时开始形成。",
     "zh-TW": "將採下的茶葉攤放，使其失水、變軟。這是製茶的第一步，香氣成分也從這時開始形成。",
@@ -267,7 +267,7 @@ window.TEAFaiGlossary = {
     "bn": "রোদে উইদারিং"
    },
    "def": {
-    "ko": "보이차에서 잎을 햇볕에 말려 시들게 하는 위조. 효소를 완전히 멈추지 않아 뒤의 후발효가 이어질 여지를 남깁니다.",
+    "ko": "보이차에서 잎을 햇볕에 말려 시들게 하는 위조입니다. 효소를 완전히 멈추지 않아 뒤의 후발효가 이어질 여지를 남깁니다.",
     "en": "Withering pu-erh leaves in the sun. The enzymes are not fully stopped, leaving room for post-fermentation later.",
     "zh-CN": "把普洱茶的叶子放在阳光下萎凋。酶的活性没有被完全停止，为后来的后发酵留下了空间。",
     "zh-TW": "將普洱茶的茶葉放在陽光下萎凋。酵素作用沒有被完全停止，為日後的後發酵留下空間。",
@@ -340,7 +340,7 @@ window.TEAFaiGlossary = {
     "bn": "জুওছিং (থেঁতলানো)"
    },
    "def": {
-    "ko": "우롱차에서 잎을 흔들고 뒤집어 가장자리만 부분 산화시키는 공정. 꽃향과 단맛의 균형이 여기서 생깁니다.",
+    "ko": "우롱차에서 잎을 흔들고 뒤집어 가장자리만 부분 산화시키는 공정입니다. 꽃향과 단맛의 균형이 여기서 생깁니다.",
     "en": "In oolong making, shaking and turning the leaves so only their edges bruise and oxidise. The balance of floral aroma and sweetness is born here.",
     "zh-CN": "在乌龙茶制作中摇动、翻动叶子，只让叶缘碰伤并氧化。花香与甜味的平衡就诞生于此。",
     "zh-TW": "烏龍茶製程中搖動、翻動茶葉，只讓葉緣碰撞受傷並氧化。花香與甜味的平衡就誕生於此。",
@@ -413,7 +413,7 @@ window.TEAFaiGlossary = {
     "bn": "লাংছিং (পাতা ঝাঁকানো)"
    },
    "def": {
-    "ko": "대만 우롱에서 잎을 흔들어 산화를 돕는 일. 주청의 한 과정으로, 잎 가장자리에 붉은 기가 돌기 시작합니다.",
+    "ko": "대만 우롱에서 잎을 흔들어 산화를 돕는 일입니다. 주청의 한 과정으로, 잎 가장자리에 붉은 기가 돌기 시작합니다.",
     "en": "Shaking the leaves in Taiwanese oolong making to encourage oxidation. Part of zuoqing; the leaf edges begin to turn reddish.",
     "zh-CN": "台湾乌龙茶制作中摇动叶子以促进氧化的做法。属于做青的一部分，叶缘开始泛红。",
     "zh-TW": "台灣烏龍茶製程中搖動茶葉以促進氧化的工序，屬於做青的一部分；此時葉緣開始泛紅。",
@@ -486,7 +486,7 @@ window.TEAFaiGlossary = {
     "bn": "মেনহুয়াং (মোড়ানো হলুদকরণ)"
    },
    "def": {
-    "ko": "황차의 핵심 공정. 살청한 잎을 종이나 천에 싸서 따뜻하게 두어 노랗게 변하게 하며, 부드럽고 순한 단맛을 만듭니다.",
+    "ko": "황차의 핵심 공정입니다. 살청한 잎을 종이나 천에 싸서 따뜻하게 두어 노랗게 변하게 하며, 부드럽고 순한 단맛을 만듭니다.",
     "en": "The defining step of yellow tea. Kill-greened leaves are wrapped warm in paper or cloth to yellow slowly, giving a soft, mellow sweetness.",
     "zh-CN": "黄茶的核心工序。把杀青后的叶子趁热用纸或布包起来慢慢变黄，带来柔和醇甜的滋味。",
     "zh-TW": "黃茶的關鍵工序。將殺青後的茶葉趁熱用紙或布包覆，使其緩慢轉黃，形成柔和甘醇的甜味。",
@@ -559,7 +559,7 @@ window.TEAFaiGlossary = {
     "bn": "ওদুই (ভেজা স্তূপকরণ)"
    },
    "def": {
-    "ko": "숙차(익힌 보이차)를 빨리 익히는 공정. 모차를 쌓아 물을 뿌리고 덮어 두어 미생물 발효를 촉진합니다.",
+    "ko": "숙차(익힌 보이차)를 빨리 익히는 공정입니다. 모차를 쌓아 물을 뿌리고 덮어 두어 미생물 발효를 촉진합니다.",
     "en": "The fast-ageing process behind ripe pu-erh. Maocha is piled, sprinkled with water and covered so microbes ferment it quickly.",
     "zh-CN": "熟普洱茶快速陈化的工序。把毛茶堆起来，洒水并覆盖，让微生物快速发酵。",
     "zh-TW": "讓熟普洱茶快速陳化的工序。將毛茶堆積、灑水並覆蓋，使微生物迅速發酵。",
@@ -632,7 +632,7 @@ window.TEAFaiGlossary = {
     "bn": "গাঁজন (ফারমেন্টেশন)"
    },
    "def": {
-    "ko": "미생물이 물질을 바꾸는 과정. 차에서는 후발효를 가리킬 때가 많고, 홍차의 '발효'는 사실 산화를 관습적으로 부르는 말인 경우가 많습니다.",
+    "ko": "미생물이 물질을 바꾸는 과정입니다. 차에서는 후발효를 가리킬 때가 많고, 홍차의 '발효'는 사실 산화를 관습적으로 부르는 말인 경우가 많습니다.",
     "en": "Change driven by microbes. In tea it usually means post-fermentation; the 'fermentation' of black tea is, strictly, oxidation by long-standing custom of speech.",
     "zh-CN": "由微生物驱动的变化。在茶里通常指后发酵；红茶的“发酵”严格来说是氧化，只是沿用了习惯说法。",
     "zh-TW": "由微生物帶來的變化。在茶裡通常指後發酵；而紅茶所說的「發酵」，嚴格來說是長久沿用下來的說法，實際上是氧化。",
@@ -705,7 +705,7 @@ window.TEAFaiGlossary = {
     "bn": "জারণ (অক্সিডেশন)"
    },
    "def": {
-    "ko": "잎의 성분이 공기 중 산소와 만나 변하는 것. 홍차와 우롱의 색과 맛은 산화의 정도로 갈립니다.",
+    "ko": "잎의 성분이 공기 중 산소와 만나 변하는 것입니다. 홍차와 우롱의 색과 맛은 산화의 정도로 갈립니다.",
     "en": "Leaf compounds changing as they meet oxygen in the air. Black tea and oolong are divided by how far this oxidation goes.",
     "zh-CN": "叶子中的成分接触空气中的氧气而发生变化。红茶和乌龙茶的区别就在于氧化进行的程度。",
     "zh-TW": "茶葉成分接觸空氣中的氧氣而產生的變化。紅茶與烏龍茶正是依氧化程度的深淺來區分。",
@@ -778,7 +778,7 @@ window.TEAFaiGlossary = {
     "bn": "পোস্ট-ফারমেন্টেশন (পরবর্তী গাঁজন)"
    },
    "def": {
-    "ko": "차를 다 만든 뒤에도 미생물이 계속 작용해 맛이 변해 가는 것. 보이차를 비롯한 흑차의 특징입니다.",
+    "ko": "차를 다 만든 뒤에도 미생물이 계속 작용해 맛이 변해 가는 것입니다. 보이차를 비롯한 흑차의 특징입니다.",
     "en": "Microbes continuing to work on the finished tea, changing its flavour over time. It defines pu-erh and the other dark teas.",
     "zh-CN": "茶叶制成之后，微生物继续作用，风味随时间变化。这是普洱茶和其他黑茶的特点。",
     "zh-TW": "茶製成之後，微生物仍持續作用，使風味隨時間改變。這是普洱茶及其他黑茶的特徵。",
@@ -851,7 +851,7 @@ window.TEAFaiGlossary = {
     "bn": "রোস্টিং (ভাজা)"
    },
    "def": {
-    "ko": "완성된 차를 다시 불에 구워 향을 깊게 하고 수분을 다잡는 공정. 우롱차의 개성을 좌우합니다.",
+    "ko": "완성된 차를 다시 불에 구워 향을 깊게 하고 수분을 다잡는 공정입니다. 우롱차의 개성을 좌우합니다.",
     "en": "Firing the finished tea again to deepen its aroma and settle its moisture. It shapes the character of oolongs.",
     "zh-CN": "把制成的茶再次烘烤，加深香气并稳定水分。它塑造了乌龙茶的个性。",
     "zh-TW": "將製好的茶再次以火烘焙，加深香氣並調整水分。它塑造了烏龍茶的個性。",
@@ -924,7 +924,7 @@ window.TEAFaiGlossary = {
     "bn": "কাঠকয়লায় রোস্টিং"
    },
    "def": {
-    "ko": "숯불로 천천히 굽는 전통 홍배. 무이암차와 동정 우롱의 깊은 불향이 여기서 납니다.",
+    "ko": "숯불로 천천히 굽는 전통 홍배입니다. 무이암차와 동정 우롱의 깊은 불향이 여기서 납니다.",
     "en": "Slow roasting over charcoal, the traditional way. It gives Wuyi rock tea and Dong Ding oolong their deep fire aroma.",
     "zh-CN": "用炭火慢慢烘烤的传统做法。武夷岩茶和冻顶乌龙深沉的火香就来自于此。",
     "zh-TW": "以炭火慢焙的傳統烘焙方式。武夷岩茶與凍頂烏龍深沉的火香便來自於此。",
@@ -997,7 +997,7 @@ window.TEAFaiGlossary = {
     "bn": "শুকানো"
    },
    "def": {
-    "ko": "잎의 수분을 기준 이하로 낮춰 보존성을 확보하는 마무리 공정. 덜 마르면 곰팡이가 피고, 지나치면 향이 달아납니다.",
+    "ko": "잎의 수분을 기준 이하로 낮춰 보존성을 확보하는 마무리 공정입니다. 덜 마르면 곰팡이가 피고, 지나치면 향이 달아납니다.",
     "en": "Bringing the leaf's moisture below a set level so the tea keeps. Too little invites mould; too much drives off aroma.",
     "zh-CN": "把叶子的水分降到一定水平以下，使茶便于保存。干燥不足容易发霉，过度又会使香气散失。",
     "zh-TW": "將茶葉水分降到一定標準以下，使茶能保存。乾燥不足容易發霉，過度則會使香氣散失。",
@@ -1070,7 +1070,7 @@ window.TEAFaiGlossary = {
     "bn": "ভাপে সেদ্ধ করা"
    },
    "def": {
-    "ko": "증기로 살청하는 방식. 일본 센차와 중국 은시옥로처럼 맑고 푸른 향이 특징입니다.",
+    "ko": "증기로 살청하는 방식입니다. 일본 센차와 중국 은시옥로처럼 맑고 푸른 향이 특징입니다.",
     "en": "Kill-green by steam. It gives Japanese sencha and China's Enshi Yulu their clear, green aroma.",
     "zh-CN": "用蒸汽杀青的方式。它赋予日本煎茶和中国恩施玉露清新的绿色香气。",
     "zh-TW": "以蒸氣殺青的方式。日本煎茶與中國恩施玉露清新鮮綠的香氣正源於此。",
@@ -1143,7 +1143,7 @@ window.TEAFaiGlossary = {
     "bn": "কড়াইতে ভাজা"
    },
    "def": {
-    "ko": "뜨거운 솥에서 잎을 덖어 살청하는 방식. 용정처럼 고소한 밤 향이 나는 녹차가 됩니다.",
+    "ko": "뜨거운 솥에서 잎을 덖어 살청하는 방식입니다. 용정처럼 고소한 밤 향이 나는 녹차가 됩니다.",
     "en": "Kill-green by tossing leaves in a hot wok. It makes green teas with a savoury, chestnut-like aroma, such as Longjing.",
     "zh-CN": "在热锅里翻炒叶子来杀青。能做出带醇香、栗子般香气的绿茶，比如龙井。",
     "zh-TW": "在熱鍋中翻炒茶葉來殺青的方式。能做出帶有堅果般香氣的綠茶，例如龍井。",
@@ -1216,7 +1216,7 @@ window.TEAFaiGlossary = {
     "bn": "দকুম (কোরীয় কড়াই-ভাজা)"
    },
    "def": {
-    "ko": "솥에서 차를 덖어 익히는 한국의 전통 제다법. 하동 잭살과 보성의 덖음차가 대표적입니다.",
+    "ko": "솥에서 차를 덖어 익히는 한국의 전통 제다법입니다. 하동 잭살과 보성의 덖음차가 대표적입니다.",
     "en": "Korea's traditional way of roasting tea in a cauldron. Hadong's Jaksal and Boseong's roasted teas are the best-known examples.",
     "zh-CN": "韩国在锅里炒制茶叶的传统方法。河东的雀舌茶和宝城的炒制茶是最有名的例子。",
     "zh-TW": "韓國在鍋中炒製茶葉的傳統製茶法。河東的雀舌茶與寶城的鍋炒茶是最有名的例子。",
@@ -1289,7 +1289,7 @@ window.TEAFaiGlossary = {
     "bn": "বপজে (ঐতিহ্যবাহী প্রস্তুতি)"
    },
    "def": {
-    "ko": "차와 약재를 전통 방식대로 다듬고 가공하는 일. 여러 번 찌고 말리는 구증구포(九蒸九曝)가 대표적입니다.",
+    "ko": "차와 약재를 전통 방식대로 다듬고 가공하는 일입니다. 여러 번 찌고 말리는 구증구포(九蒸九曝)가 대표적입니다.",
     "en": "Preparing tea and medicinal herbs by traditional methods. Repeated steaming and drying — nine times in the classic goryeo method — is the emblematic example.",
     "zh-CN": "按传统方法加工茶叶和药材。反复蒸晒——经典的高丽方法要九蒸九曝——是最具代表性的做法。",
     "zh-TW": "依傳統方法修治、加工茶與藥材。反覆蒸曬九次的「九蒸九曝」是最具代表性的例子。",
@@ -1362,7 +1362,7 @@ window.TEAFaiGlossary = {
     "bn": "ধোঁয়া দেওয়া"
    },
    "def": {
-    "ko": "소나무 장작 연기 등으로 잎에 연기 향을 입히는 것. 정산소종의 진한 훈연 향이 유명합니다.",
+    "ko": "소나무 장작 연기 등으로 잎에 연기 향을 입히는 것입니다. 정산소종의 진한 훈연 향이 유명합니다.",
     "en": "Letting smoke, often from pine wood, settle into the leaves. Zhengshan Xiaozhong (Lapsang Souchong) is famous for it.",
     "zh-CN": "让烟气（常用松木烟）沉积到叶子上。正山小种以此闻名。",
     "zh-TW": "讓煙霧（常用松木煙）附著在茶葉上。正山小種（拉普山小種）以濃郁的煙燻香聞名。",
@@ -1435,7 +1435,7 @@ window.TEAFaiGlossary = {
     "bn": "সুগন্ধি করা"
    },
    "def": {
-    "ko": "꽃이나 과일의 향을 차에 입히거나 향을 더하는 것. 자스민차는 꽃과 잎을 겹쳐 향이 배게 하고, 얼 그레이는 베르가못 향을 더합니다.",
+    "ko": "꽃이나 과일의 향을 차에 입히거나 향을 더하는 것입니다. 자스민차는 꽃과 잎을 겹쳐 향이 배게 하고, 얼 그레이는 베르가못 향을 더합니다.",
     "en": "Giving tea the scent of flowers or fruit. Jasmine tea is layered with blossoms so the scent sinks in; Earl Grey is flavoured with bergamot.",
     "zh-CN": "给茶增添花香或果香。茉莉花茶是把花和叶层层相叠让香气渗入；伯爵茶则加入佛手柑调味。",
     "zh-TW": "為茶增添花香或果香。茉莉花茶是將茶葉與花朵層層交疊使香氣滲入；伯爵茶則是添加佛手柑香氣。",
@@ -1508,7 +1508,7 @@ window.TEAFaiGlossary = {
     "bn": "সংকোচন (চাপ দিয়ে জমাট করা)"
    },
    "def": {
-    "ko": "잎을 틀에 넣고 눌러 병차·전차처럼 단단한 모양으로 만드는 것. 보관과 운반이 쉽고 숙성에도 유리합니다.",
+    "ko": "잎을 틀에 넣고 눌러 병차·전차처럼 단단한 모양으로 만드는 것입니다. 보관과 운반이 쉽고 숙성에도 유리합니다.",
     "en": "Pressing leaves in a mould into firm shapes like cakes and bricks. It eases storage and transport and suits ageing.",
     "zh-CN": "把叶子放进模具压成饼、砖等结实的形状。便于储存和运输，也适合陈放。",
     "zh-TW": "將茶葉放入模具壓製成茶餅、茶磚等堅實形狀。便於保存與運輸，也適合陳放。",
@@ -1581,7 +1581,7 @@ window.TEAFaiGlossary = {
     "bn": "পাতা তোলা"
    },
    "def": {
-    "ko": "차나무에서 새싹과 잎을 따는 일. 따는 시기와 부위(일아이엽 등)에 따라 차의 등급과 맛이 달라져 제다의 첫 단계로 꼽힙니다.",
+    "ko": "차나무에서 새싹과 잎을 따는 일입니다. 따는 시기와 부위(일아이엽 등)에 따라 차의 등급과 맛이 달라져 제다의 첫 단계로 꼽힙니다.",
     "en": "Picking new buds and leaves from the tea bush. The timing and the part picked (such as one bud and one leaf) decide the tea's grade and taste, so it counts as the first step of tea making.",
     "zh-CN": "从茶树上采下新芽和叶子的工作。采摘的时机和部位（一芽一叶等）决定茶的等级和滋味，因此被视为制茶的第一步。",
     "zh-TW": "從茶樹上採下新芽和葉子的工作。採摘的時機和部位（一芽一葉等）決定茶的等級和滋味，因此被視為製茶的第一步。",
@@ -1654,7 +1654,7 @@ window.TEAFaiGlossary = {
     "bn": "ছায়া দেওয়া"
    },
    "def": {
-    "ko": "수확 전 차밭에 차광막을 씌워 햇빛을 가리는 재배법. 빛이 줄면 잎에 감칠맛 성분(테아닌)이 더 쌓여 교쿠로와 말차(텐차)처럼 진한 감칠맛이 납니다.",
+    "ko": "수확 전 차밭에 차광막을 씌워 햇빛을 가리는 재배법입니다. 빛이 줄면 잎에 감칠맛 성분(테아닌)이 더 쌓여 교쿠로와 말차(텐차)처럼 진한 감칠맛이 납니다.",
     "en": "Covering the tea field with shade cloth before harvest. With less light, the leaves build up more of the savoury amino acid theanine, giving the deep umami of gyokuro and matcha (tencha).",
     "zh-CN": "采收前在茶园覆上遮光网挡住阳光的栽培法。光照减少后，叶子积累更多鲜味成分（茶氨酸），形成玉露和抹茶（碾茶）那样浓郁的鲜味。",
     "zh-TW": "採收前在茶園覆上遮光網擋住陽光的栽培法。光照減少後，葉子累積更多鮮味成分（茶氨酸），形成玉露和抹茶（碾茶）那樣濃郁的鮮味。",
@@ -1727,7 +1727,7 @@ window.TEAFaiGlossary = {
     "bn": "ইয়াওছিং (ঝাঁকানো)"
    },
    "def": {
-    "ko": "우롱차의 핵심 공정. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·랑청과 함께 우롱의 향을 만드는 단계입니다.",
+    "ko": "우롱차의 핵심 공정입니다. 위조한 잎을 대나무 채반에 올려 흔들고 뒤집어 잎 가장자리가 부딪혀 상처가 나게 하면, 그 부분부터 산화가 시작돼 꽃향이 생깁니다. 주청·랑청과 함께 우롱의 향을 만드는 단계입니다.",
     "en": "A core oolong step. Withered leaves are shaken and tossed on a bamboo tray so their edges bruise; oxidation starts at those edges and the floral aroma develops. Together with zuoqing and langqing, it builds oolong's fragrance.",
     "zh-CN": "乌龙茶的核心工艺。把萎凋后的叶子放在竹筛上摇动翻动，使叶缘相互碰撞受伤，氧化便从叶缘开始，花香随之产生。与做青、晾青一起构成乌龙香气的来源。",
     "zh-TW": "烏龍茶的核心工藝。把萎凋後的葉子放在竹篩上搖動翻動，使葉緣相互碰撞受傷，氧化便從葉緣開始，花香隨之產生。與做青、晾青一起構成烏龍香氣的來源。",
@@ -1800,7 +1800,7 @@ window.TEAFaiGlossary = {
     "bn": "বেইহুও (রোস্টিং)"
    },
    "def": {
-    "ko": "우롱차와 일부 홍차를 약한 불로 구워 향과 맛을 다듬는 공정. 정도에 따라 약하게, 중간으로, 충분히로 나뉘며 구수한 불 향(배화향)이 생기고 차가 오래 갑니다.",
+    "ko": "우롱차와 일부 홍차를 약한 불로 구워 향과 맛을 다듬는 공정입니다. 정도에 따라 약하게, 중간으로, 충분히로 나뉘며 구수한 불 향(배화향)이 생기고 차가 오래 갑니다.",
     "en": "Roasting oolong and some black teas over gentle fire to refine aroma and taste. It ranges from light to medium to full, giving a warm roasted note (beihuo aroma) and helping the tea keep longer.",
     "zh-CN": "把乌龙茶和部分红茶用文火烘焙，修饰香气和滋味的工艺。按程度分轻火、中火、足火，会产生醇厚的火香（焙火香），也让茶更耐存放。",
     "zh-TW": "把烏龍茶和部分紅茶用文火烘焙，修飾香氣和滋味的工藝。按程度分輕火、中火、足火，會產生醇厚的火香（焙火香），也讓茶更耐存放。",
@@ -1873,7 +1873,7 @@ window.TEAFaiGlossary = {
     "bn": "অর্ধ-গাঁজন"
    },
    "def": {
-    "ko": "잎의 산화(발효)를 중간 정도에서 멈춘 것. 우롱차가 대표적이며, 녹차의 신선함과 홍차의 깊이 사이의 다채로운 향과 맛을 냅니다.",
+    "ko": "잎의 산화(발효)를 중간 정도에서 멈춘 것입니다. 우롱차가 대표적이며, 녹차의 신선함과 홍차의 깊이 사이의 다채로운 향과 맛을 냅니다.",
     "en": "Stopping the leaf's oxidation (fermentation) halfway. Oolong is the classic example, giving varied aromas and tastes between the freshness of green tea and the depth of black tea.",
     "zh-CN": "把叶子的氧化（发酵）停在中间程度。以乌龙茶为代表，香气和滋味介于绿茶的清新与红茶的醇厚之间，变化丰富。",
     "zh-TW": "把葉子的氧化（發酵）停在中間程度。以烏龍茶為代表，香氣和滋味介於綠茶的清新與紅茶的醇厚之間，變化豐富。",
@@ -1946,7 +1946,7 @@ window.TEAFaiGlossary = {
     "bn": "হালকা গাঁজন"
    },
    "def": {
-    "ko": "산화(발효)를 약하게만 진행한 것. 다즐링 퍼스트 플러시처럼 잎의 푸른 기운과 산뜻한 향을 남기려고 산화를 일찍 멈춥니다.",
+    "ko": "산화(발효)를 약하게만 진행한 것입니다. 다즐링 퍼스트 플러시처럼 잎의 푸른 기운과 산뜻한 향을 남기려고 산화를 일찍 멈춥니다.",
     "en": "Letting oxidation (fermentation) proceed only slightly. Oxidation is stopped early, as in Darjeeling first flush, to keep the leaf's green freshness and bright aroma.",
     "zh-CN": "只让氧化（发酵）轻微进行。像大吉岭春摘茶那样早早停止氧化，保留叶子的青翠气息和清新香气。",
     "zh-TW": "只讓氧化（發酵）輕微進行。像大吉嶺春摘茶那樣早早停止氧化，保留葉子的青翠氣息和清新香氣。",
@@ -2019,7 +2019,7 @@ window.TEAFaiGlossary = {
     "bn": "সিটিসি (ক্রাশ, টিয়ার, কার্ল)"
    },
    "def": {
-    "ko": "Crush·Tear·Curl의 약자. 위조한 잎을 롤러로 부수고 찢어 둥글게 말아 작은 과립으로 만드는 홍차 제법으로, 짧은 시간에 진하게 우러나 티백과 밀크티에 널리 씁니다. 잎 모양을 살리는 오서독스 제법과 대비됩니다.",
+    "ko": "Crush·Tear·Curl의 약자입니다. 위조한 잎을 롤러로 부수고 찢어 둥글게 말아 작은 과립으로 만드는 홍차 제법으로, 짧은 시간에 진하게 우러나 티백과 밀크티에 널리 씁니다. 잎 모양을 살리는 오서독스 제법과 대비됩니다.",
     "en": "Short for Crush, Tear, Curl. Withered leaves pass through rollers that crush and tear them into small pellets; the tea brews strong and fast, so it is widely used for tea bags and milk tea. It contrasts with the orthodox method, which keeps the leaf shape.",
     "zh-CN": "Crush（碎）、Tear（撕）、Curl（卷）的缩写。把萎凋叶通过滚筒压碎、撕碎并卷成小颗粒，冲泡出汤快而浓，多用于茶包和奶茶。与保留叶形的传统（Orthodox）制法相对。",
     "zh-TW": "Crush（碎）、Tear（撕）、Curl（捲）的縮寫。把萎凋葉通過滾筒壓碎、撕碎並捲成小顆粒，沖泡出湯快而濃，多用於茶包和奶茶。與保留葉形的傳統（Orthodox）製法相對。",
@@ -2092,7 +2092,7 @@ window.TEAFaiGlossary = {
     "bn": "অর্থোডক্স"
    },
    "def": {
-    "ko": "롤러로 잎을 비벼 모양을 살리는 홍차의 정통 제법. 잎의 형태가 남아 우렸을 때 향이 섬세하며, 잎을 잘게 부수는 CTC 제법과 대비됩니다.",
+    "ko": "롤러로 잎을 비벼 모양을 살리는 홍차의 정통 제법입니다. 잎의 형태가 남아 우렸을 때 향이 섬세하며, 잎을 잘게 부수는 CTC 제법과 대비됩니다.",
     "en": "The traditional way of making black tea, rolling leaves with rollers so they keep their shape. The leaf form survives, giving a delicate aroma when brewed, in contrast to the CTC method that cuts leaves into small pieces.",
     "zh-CN": "用滚筒揉捻、保留叶形的红茶传统制法。叶形得以保留，冲泡时香气细腻，与把叶子切碎的 CTC 制法相对。",
     "zh-TW": "用滾筒揉捻、保留葉形的紅茶傳統製法。葉形得以保留，沖泡時香氣細膩，與把葉子切碎的 CTC 製法相對。",
@@ -2165,7 +2165,7 @@ window.TEAFaiGlossary = {
     "bn": "চাপ দেওয়া"
    },
    "def": {
-    "ko": "찻잎을 틀에 넣고 눌러 모양을 굳히는 것. 흑차의 전차·병차나 장평수선처럼 덩어리 차를 만드는 데 쓰며, 긴압과 같은 공정을 가리킵니다.",
+    "ko": "찻잎을 틀에 넣고 눌러 모양을 굳히는 것입니다. 흑차의 전차·병차나 장평수선처럼 덩어리 차를 만드는 데 쓰며, 긴압과 같은 공정을 가리킵니다.",
     "en": "Putting tea leaves into a mould and pressing them firm. It makes lump teas such as dark-tea bricks and cakes and Zhangping Shuixian, and refers to the same process as compression (긴압).",
     "zh-CN": "把茶叶放入模具压紧成型。用于制作黑茶的砖茶、饼茶和漳平水仙等块状茶，与紧压是同一道工艺。",
     "zh-TW": "把茶葉放入模具壓緊成型。用於製作黑茶的磚茶、餅茶和漳平水仙等塊狀茶，與緊壓是同一道工藝。",
@@ -2238,7 +2238,7 @@ window.TEAFaiGlossary = {
     "bn": "আকার-চাপ"
    },
    "def": {
-    "ko": "살청한 잎을 손바닥이나 틀로 눌러 납작한 모양으로 만드는 공정. 서호용정과 태평후괴가 대표적이며, 잎 모양을 균일하게 잡아 줍니다.",
+    "ko": "살청한 잎을 손바닥이나 틀로 눌러 납작한 모양으로 만드는 공정입니다. 서호용정과 태평후괴가 대표적이며, 잎 모양을 균일하게 잡아 줍니다.",
     "en": "Pressing kill-greened leaves flat with the palm or a mould. Xihu Longjing and Taiping Houkui are classic examples; it gives the leaves a uniform flat shape.",
     "zh-CN": "把杀青后的叶子用手掌或模具压成扁平形状的工艺。西湖龙井和太平猴魁是代表，能让叶形均匀平整。",
     "zh-TW": "把殺青後的葉子用手掌或模具壓成扁平形狀的工藝。西湖龍井和太平猴魁是代表，能讓葉形均勻平整。",
@@ -2311,7 +2311,7 @@ window.TEAFaiGlossary = {
     "bn": "আকার দেওয়া"
    },
    "def": {
-    "ko": "유념한 잎을 가늘고 곧거나 둥글게, 일정한 모양으로 다듬는 공정. 기문홍차의 가는 모습과 남경우화의 곧은 침 모양이 정형으로 완성됩니다.",
+    "ko": "유념한 잎을 가늘고 곧거나 둥글게, 일정한 모양으로 다듬는 공정입니다. 기문홍차의 가는 모습과 남경우화의 곧은 침 모양이 정형으로 완성됩니다.",
     "en": "Finishing rolled leaves into a set shape — thin and straight, or round. The slender look of Keemun black tea and the straight needle shape of Nanjing Yuhua tea are completed by shaping.",
     "zh-CN": "把揉捻后的叶子修整成细直或圆润等固定形状的工艺。祁门红茶的细条形和南京雨花茶的挺直针形都由整形完成。",
     "zh-TW": "把揉捻後的葉子修整成細直或圓潤等固定形狀的工藝。祁門紅茶的細條形和南京雨花茶的挺直針形都由整形完成。",
@@ -2384,7 +2384,7 @@ window.TEAFaiGlossary = {
     "bn": "প্রথম শুকানো"
    },
    "def": {
-    "ko": "제다에서 처음으로 잎을 말리는 단계. 수분을 크게 줄여 모양을 고정하고, 뒤의 재건(두 번째 건조)이나 덖음으로 이어집니다.",
+    "ko": "제다에서 처음으로 잎을 말리는 단계입니다. 수분을 크게 줄여 모양을 고정하고, 뒤의 재건(두 번째 건조)이나 덖음으로 이어집니다.",
     "en": "The first drying stage in tea making. It removes much of the moisture and fixes the shape, leading into a second drying or pan-firing.",
     "zh-CN": "制茶中第一次干燥的阶段。大幅减少水分、固定形状，之后接第二次干燥（复干）或炒制。",
     "zh-TW": "製茶中第一次乾燥的階段。大幅減少水分、固定形狀，之後接第二次乾燥（復乾）或炒製。",
@@ -2457,7 +2457,7 @@ window.TEAFaiGlossary = {
     "bn": "দ্বিতীয় শুকানো"
    },
    "def": {
-    "ko": "초건을 마친 잎을 다시 한 번 건조하는 단계. 남은 수분을 고르게 빼 향을 안정시키고 보관이 잘되게 합니다.",
+    "ko": "초건을 마친 잎을 다시 한 번 건조하는 단계입니다. 남은 수분을 고르게 빼 향을 안정시키고 보관이 잘되게 합니다.",
     "en": "Drying the leaves once more after the first drying. It draws out the remaining moisture evenly, stabilising the aroma and helping the tea keep well.",
     "zh-CN": "初干后再干燥一次的阶段。均匀去除剩余水分，稳定香气，让茶更耐存放。",
     "zh-TW": "初乾後再乾燥一次的階段。均勻去除剩餘水分，穩定香氣，讓茶更耐存放。",
@@ -2530,7 +2530,7 @@ window.TEAFaiGlossary = {
     "bn": "প্রথম বেকিং"
    },
    "def": {
-    "ko": "준산은침 같은 황차에서 살청 뒤 처음 약한 불로 굽는 단계. 수분을 일부 줄인 뒤 종이에 싸서 민황으로 넘어갑니다.",
+    "ko": "준산은침 같은 황차에서 살청 뒤 처음 약한 불로 굽는 단계입니다. 수분을 일부 줄인 뒤 종이에 싸서 민황으로 넘어갑니다.",
     "en": "In yellow teas such as Junshan Yinzhen, the first gentle baking after kill-green. It reduces some moisture before the leaves are wrapped in paper for sealed yellowing (menhuang).",
     "zh-CN": "君山银针等黄茶在杀青后第一次用文火烘焙的阶段。先减少部分水分，再包入纸中进入闷黄。",
     "zh-TW": "君山銀針等黃茶在殺青後第一次用文火烘焙的階段。先減少部分水分，再包入紙中進入悶黃。",
@@ -2603,7 +2603,7 @@ window.TEAFaiGlossary = {
     "bn": "প্রথম মোড়ানো"
    },
    "def": {
-    "ko": "황차에서 초홍한 잎을 종이에 싸서 따뜻하게 두는 첫 번째 싸둠. 민황이 시작되는 단계로, 잎이 노랗게 변하며 순한 맛이 생깁니다.",
+    "ko": "황차에서 초홍한 잎을 종이에 싸서 따뜻하게 두는 첫 번째 싸둠입니다. 민황이 시작되는 단계로, 잎이 노랗게 변하며 순한 맛이 생깁니다.",
     "en": "In yellow tea, the first wrapping of first-baked leaves in paper to rest warm. It is where sealed yellowing (menhuang) begins; the leaves turn yellow and a mellow taste forms.",
     "zh-CN": "黄茶中把初烘后的叶子包入纸中保温放置的第一次包裹。是闷黄开始的阶段，叶子变黄并产生醇和的滋味。",
     "zh-TW": "黃茶中把初烘後的葉子包入紙中保溫放置的第一次包裹。是悶黃開始的階段，葉子變黃並產生醇和的滋味。",
@@ -2676,7 +2676,7 @@ window.TEAFaiGlossary = {
     "bn": "পুনরায় বেকিং"
    },
    "def": {
-    "ko": "민황을 거친 잎을 다시 굽는 단계. 초홍 뒤 초포(민황)를 마친 잎의 수분을 더 줄이고 향을 다듬어 재포로 이어집니다.",
+    "ko": "민황을 거친 잎을 다시 굽는 단계입니다. 초홍 뒤 초포(민황)를 마친 잎의 수분을 더 줄이고 향을 다듬어 재포로 이어집니다.",
     "en": "Baking the leaves again after sealed yellowing. It further reduces the moisture of leaves that finished the first wrapping (menhuang), refines the aroma, and leads into the second wrapping.",
     "zh-CN": "闷黄之后再次烘焙的阶段。把完成初包（闷黄）的叶子进一步减少水分、修饰香气，再进入再包。",
     "zh-TW": "悶黃之後再次烘焙的階段。把完成初包（悶黃）的葉子進一步減少水分、修飾香氣，再進入再包。",
@@ -2749,7 +2749,7 @@ window.TEAFaiGlossary = {
     "bn": "দ্বিতীয় মোড়ানো"
    },
    "def": {
-    "ko": "복홍을 마친 잎을 다시 종이에 싸 두는 단계. 민황을 한 번 더 진행해 황차 특유의 부드러운 단맛을 깊게 합니다.",
+    "ko": "복홍을 마친 잎을 다시 종이에 싸 두는 단계입니다. 민황을 한 번 더 진행해 황차 특유의 부드러운 단맛을 깊게 합니다.",
     "en": "Wrapping the re-baked leaves in paper once again. Sealed yellowing proceeds a second round, deepening the soft sweetness typical of yellow tea.",
     "zh-CN": "把复烘后的叶子再次包入纸中的阶段。闷黄再进行一轮，加深黄茶特有的柔和甜味。",
     "zh-TW": "把復烘後的葉子再次包入紙中的階段。悶黃再進行一輪，加深黃茶特有的柔和甜味。",
@@ -2822,7 +2822,7 @@ window.TEAFaiGlossary = {
     "bn": "চূড়ান্ত আগুন"
    },
    "def": {
-    "ko": "마지막에 충분히 불을 쐬어 건조를 마무리하는 공정. 준산은침의 마지막 단계로, 수분을 완전히 빼고 향을 고정합니다.",
+    "ko": "마지막에 충분히 불을 쐬어 건조를 마무리하는 공정입니다. 준산은침의 마지막 단계로, 수분을 완전히 빼고 향을 고정합니다.",
     "en": "The closing step that fires the leaves fully to finish drying. It is the last stage of Junshan Yinzhen, drawing out all moisture and fixing the aroma.",
     "zh-CN": "最后充分受火、完成干燥的工艺。是君山银针的最后一道工序，彻底去除水分并固定香气。",
     "zh-TW": "最後充分受火、完成乾燥的工藝。是君山銀針的最後一道工序，徹底去除水分並固定香氣。",
@@ -2895,7 +2895,7 @@ window.TEAFaiGlossary = {
     "bn": "দুইমেন (স্তূপকরণ)"
    },
    "def": {
-    "ko": "육보차의 일차 가공 공정. 살청하고 처음 유념한 잎을 쌓아 덮어 두면 자체 열과 수분으로 잎이 무르게 익으며, 이후 다시 유념하고 건조합니다. 육보 특유의 부드러운 맛의 바탕이 됩니다.",
+    "ko": "육보차의 일차 가공 공정입니다. 살청하고 처음 유념한 잎을 쌓아 덮어 두면 자체 열과 수분으로 잎이 무르게 익으며, 이후 다시 유념하고 건조합니다. 육보 특유의 부드러운 맛의 바탕이 됩니다.",
     "en": "A primary processing step of Liubao tea. After kill-green and a first rolling, the leaves are piled and covered; their own heat and moisture soften and mellow them before a second rolling and drying. It lays the base for Liubao's smooth taste.",
     "zh-CN": "六堡茶初制工艺。鲜叶杀青、初揉后堆积盖住，靠自身的热量和水分使叶子变软熟化，之后复揉、干燥。这是六堡茶醇和滋味的基础。",
     "zh-TW": "六堡茶初製工藝。鮮葉殺青、初揉後堆積蓋住，靠自身的熱量和水分使葉子變軟熟化，之後復揉、乾燥。這是六堡茶醇和滋味的基礎。",
@@ -2968,7 +2968,7 @@ window.TEAFaiGlossary = {
     "bn": "ভাপ-চাপ"
    },
    "def": {
-    "ko": "육보차 정제 공정. 악퇴를 마친 차를 증기로 쪄서 부드럽게 한 뒤 대나무 광주리에 눌러 담는 것으로, 광주리째 진화(숙성)시켜 출하합니다.",
+    "ko": "육보차 정제 공정입니다. 악퇴를 마친 차를 증기로 쪄서 부드럽게 한 뒤 대나무 광주리에 눌러 담는 것으로, 광주리째 진화(숙성)시켜 출하합니다.",
     "en": "A refining step of Liubao tea. After wet piling, the tea is steamed to soften it and pressed into bamboo baskets, in which it is aged (chen hua) before shipping.",
     "zh-CN": "六堡茶精制工艺。渥堆后的茶用蒸汽蒸软，再压入竹篓中，连篓陈化后出厂。",
     "zh-TW": "六堡茶精製工藝。渥堆後的茶用蒸汽蒸軟，再壓入竹簍中，連簍陳化後出廠。",
@@ -3041,7 +3041,7 @@ window.TEAFaiGlossary = {
     "bn": "বানপিয়ান (পাতা আলাদা করা)"
    },
    "def": {
-    "ko": "육안과편의 첫 공정. 싹과 줄기를 떼어 내고 잎사귀(편)만 골라 남기는 일로, 잎만으로 만드는 과편차의 출발점입니다.",
+    "ko": "육안과편의 첫 공정입니다. 싹과 줄기를 떼어 내고 잎사귀(편)만 골라 남기는 일로, 잎만으로 만드는 과편차의 출발점입니다.",
     "en": "The first step of Lu'an Guapian. Buds and stems are removed and only the leaf blades (pian) are kept — the starting point of this tea made from leaves alone.",
     "zh-CN": "六安瓜片的第一道工艺。去掉芽和梗，只留下叶片（片），是这款只用叶子制成的茶的起点。",
     "zh-TW": "六安瓜片的第一道工藝。去掉芽和梗，只留下葉片（片），是這款只用葉子製成的茶的起點。",
@@ -3114,7 +3114,7 @@ window.TEAFaiGlossary = {
     "bn": "মাওহুও (প্রথম আগুন)"
    },
    "def": {
-    "ko": "육안과편을 숯불로 구울 때의 첫 번째 불. 홍배의 첫 단계로, 잎의 수분을 줄이며 시작합니다.",
+    "ko": "육안과편을 숯불로 구울 때의 첫 번째 불입니다. 홍배의 첫 단계로, 잎의 수분을 줄이며 시작합니다.",
     "en": "The first of the charcoal firings for Lu'an Guapian. It opens the roasting (hongbei), reducing the leaves' moisture.",
     "zh-CN": "六安瓜片用炭火烘焙时的第一道火。是烘焙的第一阶段，先减少叶子的水分。",
     "zh-TW": "六安瓜片用炭火烘焙時的第一道火。是烘焙的第一階段，先減少葉子的水分。",
@@ -3187,7 +3187,7 @@ window.TEAFaiGlossary = {
     "bn": "শিয়াওহুও (ছোট আগুন)"
    },
    "def": {
-    "ko": "육안과편 홍배의 두 번째 불. 모화보다 약한 불로 천천히 말려 잎의 향을 끌어올립니다.",
+    "ko": "육안과편 홍배의 두 번째 불입니다. 모화보다 약한 불로 천천히 말려 잎의 향을 끌어올립니다.",
     "en": "The second firing in Lu'an Guapian's roasting. A gentler fire than maohuo dries the leaves slowly and lifts their aroma.",
     "zh-CN": "六安瓜片烘焙的第二道火。比毛火更弱的火慢慢烘干，提起叶子的香气。",
     "zh-TW": "六安瓜片烘焙的第二道火。比毛火更弱的火慢慢烘乾，提起葉子的香氣。",
@@ -3260,7 +3260,7 @@ window.TEAFaiGlossary = {
     "bn": "লাওহুও (পুরনো আগুন)"
    },
    "def": {
-    "ko": "육안과편 홍배의 마지막 불. 대나무 광주리에 잎을 담아 가장 센 숯불로 단번에 구워내 과편 특유의 향을 입힙니다.",
+    "ko": "육안과편 홍배의 마지막 불입니다. 대나무 광주리에 잎을 담아 가장 센 숯불로 단번에 구워내 과편 특유의 향을 입힙니다.",
     "en": "The last firing in Lu'an Guapian's roasting. Leaves in a bamboo basket are roasted at once over the strongest charcoal fire, giving Guapian its signature aroma.",
     "zh-CN": "六安瓜片烘焙的最后一道火。把叶子装入竹篮，用最旺的炭火一次烘成，赋予瓜片特有的香气。",
     "zh-TW": "六安瓜片烘焙的最後一道火。把葉子裝入竹籃，用最旺的炭火一次烘成，賦予瓜片特有的香氣。",
@@ -3333,7 +3333,7 @@ window.TEAFaiGlossary = {
     "bn": "ফাহুয়া (ফুল ফোটা)"
    },
    "def": {
-    "ko": "복전차 등 흑차를 일정한 온도와 습도에서 건조·숙성할 때 금화균이 꽃처럼 피어나는 공정. 금화가 많을수록 좋다고 보며, 부드럽고 순한 맛을 냅니다.",
+    "ko": "복전차 등 흑차를 일정한 온도와 습도에서 건조·숙성할 때 금화균이 꽃처럼 피어나는 공정입니다. 금화가 많을수록 좋다고 보며, 부드럽고 순한 맛을 냅니다.",
     "en": "In dark teas such as Fuzhuan, the stage where golden-flower fungus blooms like flowers while the tea dries and matures at a set temperature and humidity. More golden flowers are seen as better, and they give a soft, mellow taste.",
     "zh-CN": "茯砖茶等黑茶在一定温度和湿度下干燥、陈化时，金花菌如花般绽放的工艺。金花越多越被认为品质越好，滋味也更柔和醇顺。",
     "zh-TW": "茯磚茶等黑茶在一定溫度和濕度下乾燥、陳化時，金花菌如花般綻放的工藝。金花越多越被認為品質越好，滋味也更柔和醇順。",
@@ -3406,7 +3406,7 @@ window.TEAFaiGlossary = {
     "bn": "তিন ভাজা, তিন রোলিং"
    },
    "def": {
-    "ko": "몽정감로 같은 고급 녹차의 전통 제법. 솥에서 세 번 덖고(삼초) 세 번 비비는(삼유) 과정을 거쳐 잎을 곱고 균일하게 만듭니다.",
+    "ko": "몽정감로 같은 고급 녹차의 전통 제법입니다. 솥에서 세 번 덖고(삼초) 세 번 비비는(삼유) 과정을 거쳐 잎을 곱고 균일하게 만듭니다.",
     "en": "A traditional technique for fine green teas such as Mengding Ganlu. The leaves are pan-fired three times (san chao) and rolled three times (san rou), making them fine and even.",
     "zh-CN": "蒙顶甘露等高级绿茶的传统制法。在锅中炒三次（三炒）、揉三次（三揉），使叶子细致均匀。",
     "zh-TW": "蒙頂甘露等高級綠茶的傳統製法。在鍋中炒三次（三炒）、揉三次（三揉），使葉子細緻均勻。",
@@ -3479,7 +3479,7 @@ window.TEAFaiGlossary = {
     "bn": "শুনঝি (ফুলের সুগন্ধি করা)"
    },
    "def": {
-    "ko": "찻잎과 생화를 층층이 겹쳐 쌓아 꽃향이 잎에 배게 하는 전통 가향법. 자스민차가 대표적이며, 꽃을 갈아 넣으며 여러 차례 반복하면 향이 깊어집니다.",
+    "ko": "찻잎과 생화를 층층이 겹쳐 쌓아 꽃향이 잎에 배게 하는 전통 가향법입니다. 자스민차가 대표적이며, 꽃을 갈아 넣으며 여러 차례 반복하면 향이 깊어집니다.",
     "en": "The traditional scenting method of layering tea leaves with fresh flowers so the leaves absorb the floral scent. Jasmine tea is the classic example; repeating the process with fresh flowers deepens the fragrance.",
     "zh-CN": "把茶叶与鲜花层层相叠、让花香渗入叶子的传统加香法。茉莉花茶是代表，反复更换鲜花多次窨制，香气更深。",
     "zh-TW": "把茶葉與鮮花層層相疊、讓花香滲入葉子的傳統加香法。茉莉花茶是代表，反覆更換鮮花多次窨製，香氣更深。",
@@ -3552,7 +3552,7 @@ window.TEAFaiGlossary = {
     "bn": "পাথরের জাঁতা"
    },
    "def": {
-    "ko": "텐차를 가루로 가는 돌 맷돌. 천천히 갈아야 열이 오르지 않아 말차의 색과 향이 상하지 않으며, 한 시간에 수십 그램밖에 못 갈 만큼 느립니다.",
+    "ko": "텐차를 가루로 가는 돌 맷돌입니다. 천천히 갈아야 열이 오르지 않아 말차의 색과 향이 상하지 않으며, 한 시간에 수십 그램밖에 못 갈 만큼 느립니다.",
     "en": "The stone mill that grinds tencha into powder. Grinding slowly keeps heat from rising, so the matcha's colour and aroma are not harmed — it is so slow that only a few dozen grams are milled per hour.",
     "zh-CN": "把碾茶磨成粉的石磨。慢磨才不会升温，抹茶的颜色和香气才不会受损；慢到每小时只能磨出几十克。",
     "zh-TW": "把碾茶磨成粉的石磨。慢磨才不會升溫，抹茶的顏色和香氣才不會受損；慢到每小時只能磨出幾十克。",
@@ -3625,7 +3625,7 @@ window.TEAFaiGlossary = {
     "bn": "সাত-তারা চুলা"
    },
    "def": {
-    "ko": "안화 흑차를 소나무 연기로 건조할 때 쓰는 전통 화로. 일곱 개의 구멍으로 불과 연기를 조절해 잎에 솔 연기 향(송연향)이 배게 합니다.",
+    "ko": "안화 흑차를 소나무 연기로 건조할 때 쓰는 전통 화로입니다. 일곱 개의 구멍으로 불과 연기를 조절해 잎에 솔 연기 향(송연향)이 배게 합니다.",
     "en": "The traditional stove used to dry Anhua dark tea with pine smoke. Seven openings control the fire and smoke so the leaves take on a pine-smoke aroma (song yan xiang).",
     "zh-CN": "安化黑茶用松烟干燥时的传统灶。七个孔洞调节火与烟，让叶子带上松烟香。",
     "zh-TW": "安化黑茶用松煙乾燥時的傳統灶。七個孔洞調節火與煙，讓葉子帶上松煙香。",
@@ -3698,7 +3698,7 @@ window.TEAFaiGlossary = {
     "bn": "একটি কুঁড়ি ও একটি পাতা"
    },
    "def": {
-    "ko": "싹 하나에 잎 하나를 딴 고급 채엽 기준. 어린잎의 부드러움과 또렷한 향을 함께 얻습니다.",
+    "ko": "싹 하나에 잎 하나를 딴 고급 채엽 기준입니다. 어린잎의 부드러움과 또렷한 향을 함께 얻습니다.",
     "en": "A fine plucking standard: one bud with one leaf. It keeps the tenderness of young growth with a clearer aroma.",
     "zh-CN": "一种精细的采摘标准：一芽带一叶。既保留嫩芽的柔嫩，又有更清晰的香气。",
     "zh-TW": "只採一芽一葉的高級採摘標準。兼具嫩芽的柔嫩與更清晰的香氣。",
@@ -3771,7 +3771,7 @@ window.TEAFaiGlossary = {
     "bn": "একক কুঁড়ি"
    },
    "def": {
-    "ko": "잎이 펴지기 전 싹만 딴 것. 백호은침처럼 귀하고 여린 맛이 납니다.",
+    "ko": "잎이 펴지기 전 싹만 딴 것입니다. 백호은침처럼 귀하고 여린 맛이 납니다.",
     "en": "Plucking only the unopened bud. It makes rare, delicate teas such as Baihao Yinzhen (Silver Needle).",
     "zh-CN": "只采未展开的芽头。能做出稀有而细腻的茶，如白毫银针。",
     "zh-TW": "只採摘尚未展開的茶芽。能做出白毫銀針這類稀有而細緻的茶。",
@@ -3844,7 +3844,7 @@ window.TEAFaiGlossary = {
     "bn": "বড়-পাতার জাত"
    },
    "def": {
-    "ko": "잎이 큰 차나무 품종군. 운남과 아쌈에 많고, 진하고 강한 맛을 냅니다.",
+    "ko": "잎이 큰 차나무 품종군입니다. 운남과 아쌈에 많고, 진하고 강한 맛을 냅니다.",
     "en": "Tea varieties with large leaves, common in Yunnan and Assam. They brew strong, full-bodied teas.",
     "zh-CN": "叶片较大的茶树品种，常见于云南和阿萨姆。泡出的茶浓烈而醇厚。",
     "zh-TW": "葉片較大的茶樹品種群，常見於雲南與阿薩姆。沖泡出的茶滋味濃強、厚實。",
@@ -3917,7 +3917,7 @@ window.TEAFaiGlossary = {
     "bn": "ছোট-পাতার জাত"
    },
    "def": {
-    "ko": "잎이 작은 차나무 품종군. 대만 우롱과 중국 강남의 녹차에 많고, 섬세한 향이 특징입니다.",
+    "ko": "잎이 작은 차나무 품종군입니다. 대만 우롱과 중국 강남의 녹차에 많고, 섬세한 향이 특징입니다.",
     "en": "Tea varieties with small leaves, common in Taiwanese oolongs and Jiangnan green teas. They are prized for delicate aroma.",
     "zh-CN": "叶片较小的茶树品种，常见于台湾乌龙和江南绿茶。以香气细腻著称。",
     "zh-TW": "葉片較小的茶樹品種群，常見於台灣烏龍與江南綠茶。以細緻的香氣見長。",
@@ -3990,7 +3990,7 @@ window.TEAFaiGlossary = {
     "bn": "আসামিকা"
    },
    "def": {
-    "ko": "대엽종 계열의 차나무 변종(카멜리아 시넨시스 아사미카). 인도 아쌈과 운남 차의 뿌리입니다.",
+    "ko": "대엽종 계열의 차나무 변종(카멜리아 시넨시스 아사미카)입니다. 인도 아쌈과 운남 차의 뿌리입니다.",
     "en": "The large-leaf variety of the tea plant, Camellia sinensis var. assamica. It is the root of Assam and Yunnan teas.",
     "zh-CN": "茶树的大叶变种，即阿萨姆变种。它是阿萨姆茶和云南茶的源头。",
     "zh-TW": "茶樹的大葉變種，學名 Camellia sinensis var. assamica。是阿薩姆茶與雲南茶的源頭。",
@@ -4063,7 +4063,7 @@ window.TEAFaiGlossary = {
     "bn": "মিংছিয়ান (ছিংমিংয়ের আগে)"
    },
    "def": {
-    "ko": "청명(4월 초) 전에 딴 차. 겨울을 난 첫 싹이라 양이 적고 값이 높으며 맛이 여립니다.",
+    "ko": "청명(4월 초) 전에 딴 차입니다. 겨울을 난 첫 싹이라 양이 적고 값이 높으며 맛이 여립니다.",
     "en": "Tea picked before the Qingming festival in early April. The first buds after winter are scarce, costly and tender.",
     "zh-CN": "在四月初清明节之前采的茶。越冬后的第一批嫩芽稀少、价格高、口感柔嫩。",
     "zh-TW": "在清明（四月初）之前採製的茶。越冬後的第一批嫩芽產量稀少、價格高，滋味細嫩。",
@@ -4209,7 +4209,7 @@ window.TEAFaiGlossary = {
     "bn": "বসন্তের চা"
    },
    "def": {
-    "ko": "봄에 딴 차의 총칭. 겨울 동안 뿌리에 쌓인 성분 덕에 향과 감칠맛이 가장 좋다고 여깁니다.",
+    "ko": "봄에 딴 차의 총칭입니다. 겨울 동안 뿌리에 쌓인 성분 덕에 향과 감칠맛이 가장 좋다고 여깁니다.",
     "en": "Tea picked in spring in general. Nutrients stored over winter are said to give it the finest aroma and umami of the year.",
     "zh-CN": "泛指春天采的茶。据说冬季积蓄的养分使它拥有全一年中最好的香气和鲜味。",
     "zh-TW": "春季採製的茶的總稱。由於越冬期間根部儲存了養分，一般認為它的香氣與鮮甜味是全年最好的。",
@@ -4282,7 +4282,7 @@ window.TEAFaiGlossary = {
     "bn": "পুরনো গাছের চা"
    },
    "def": {
-    "ko": "수령이 오래된 차나무에서 딴 잎으로 만든 차. 보이차에서 귀하게 치며, 깊고 부드러운 맛을 냅니다.",
+    "ko": "수령이 오래된 차나무에서 딴 잎으로 만든 차입니다. 보이차에서 귀하게 치며, 깊고 부드러운 맛을 냅니다.",
     "en": "Tea from old, long-lived tea trees. Treasured in pu-erh, it brews deep and smooth.",
     "zh-CN": "用树龄很高的老茶树的叶子做的茶。在普洱茶中备受珍视，口感深厚顺滑。",
     "zh-TW": "以樹齡悠久的老茶樹茶葉製成的茶。在普洱茶中備受珍視，滋味深厚而滑順。",
@@ -4355,7 +4355,7 @@ window.TEAFaiGlossary = {
     "bn": "বন্য চা"
    },
    "def": {
-    "ko": "사람이 심지 않고 산에서 저절로 자란 차나무의 잎. 거칠지만 강한 개성을 지닙니다.",
+    "ko": "사람이 심지 않고 산에서 저절로 자란 차나무의 잎입니다. 거칠지만 강한 개성을 지닙니다.",
     "en": "Leaves from tea trees that grew wild in the mountains, unplanted. Rough-edged, but with a strong character.",
     "zh-CN": "用在山里自然生长、未经人工种植的茶树的叶子做的茶。口感略带粗犷，但个性强烈。",
     "zh-TW": "來自山中自然生長、非人工栽種的茶樹的茶葉。風味略帶粗獷，但個性強烈。",
@@ -4428,7 +4428,7 @@ window.TEAFaiGlossary = {
     "bn": "বৃক্ষ ধরন"
    },
    "def": {
-    "ko": "크게 자라는 키 큰 차나무 형태. 운남 대엽종에 많고, 뿌리가 깊어 맛이 두텁습니다.",
+    "ko": "크게 자라는 키 큰 차나무 형태입니다. 운남 대엽종에 많고, 뿌리가 깊어 맛이 두텁습니다.",
     "en": "Tea trees grown tall like trees, common among Yunnan large-leaf stock. Deep roots give a thick, weighty liquor.",
     "zh-CN": "长得像大树一样高大的茶树，常见于云南大叶种。根扎得深，茶汤厚重有分量。",
     "zh-TW": "長成高大樹形的茶樹，常見於雲南大葉種。根系深，茶湯厚重有分量。",
@@ -4501,7 +4501,7 @@ window.TEAFaiGlossary = {
     "bn": "ঝোপ ধরন"
    },
    "def": {
-    "ko": "낮게 자라는 덤불형 차나무. 가지치기로 관리하기 쉬워 대부분의 다원이 이 형태입니다.",
+    "ko": "낮게 자라는 덤불형 차나무입니다. 가지치기로 관리하기 쉬워 대부분의 다원이 이 형태입니다.",
     "en": "Tea kept as a low bush. Easy to prune and pick, it is the form of most tea gardens.",
     "zh-CN": "保持低矮灌木形态的茶树。便于修剪和采摘，大多数茶园都是这种形态。",
     "zh-TW": "保持低矮灌木形態的茶樹。易於修剪與採摘，大多數茶園都是這種形態。",
@@ -4574,7 +4574,7 @@ window.TEAFaiGlossary = {
     "bn": "হুয়াংপিয়ান"
    },
    "def": {
-    "ko": "보이차를 고를 때 골라내는 크고 누런 잎. 따로 모으면 값싸고 단맛이 좋은 차가 됩니다.",
+    "ko": "보이차를 고를 때 골라내는 크고 누런 잎입니다. 따로 모으면 값싸고 단맛이 좋은 차가 됩니다.",
     "en": "The big, yellowed leaves sorted out of pu-erh. Gathered on their own, they make an inexpensive, sweet tea.",
     "zh-CN": "从普洱茶中挑出的又大又黄的叶子。单独收集起来，能做成便宜而甘甜的茶。",
     "zh-TW": "從普洱茶中挑出的粗大、泛黃的葉片。單獨收集起來，是一種價格便宜、滋味甘甜的茶。",
@@ -4720,7 +4720,7 @@ window.TEAFaiGlossary = {
     "bn": "মাওচা"
    },
    "def": {
-    "ko": "일차 가공을 마친 거친 상태의 차. 정제와 긴압을 거치기 전의 보이차 원료가 대표적입니다.",
+    "ko": "일차 가공을 마친 거친 상태의 차입니다. 정제와 긴압을 거치기 전의 보이차 원료가 대표적입니다.",
     "en": "Rough, primary-processed tea before refining. The pu-erh material awaiting blending and pressing is the classic example.",
     "zh-CN": "精制之前粗加工的茶。等待拼配和紧压的普洱茶原料就是典型的例子。",
     "zh-TW": "經過初步加工、尚未精製的粗製茶。等待拼配與緊壓的普洱茶原料就是典型的例子。",
@@ -4793,7 +4793,7 @@ window.TEAFaiGlossary = {
     "bn": "তাজা পাতা"
    },
    "def": {
-    "ko": "막 딴 찻잎. 어떤 가공도 거치지 않은 싱싱한 잎을 말합니다.",
+    "ko": "막 딴 찻잎입니다. 어떤 가공도 거치지 않은 싱싱한 잎을 말합니다.",
     "en": "Just-picked tea leaves, before any processing at all.",
     "zh-CN": "刚采下的茶叶，还没有经过任何加工。",
     "zh-TW": "剛採摘下來、尚未經過任何加工的茶葉。",
@@ -4866,7 +4866,7 @@ window.TEAFaiGlossary = {
     "bn": "সেজাক (সূক্ষ্ম মান)"
    },
    "def": {
-    "ko": "곡우 뒤에 딴 잎으로 만든 한국 녹차의 등급. 우전보다 잎이 조금 자랐지만 아직 여려, 향이 부드럽고 값이 합리적입니다.",
+    "ko": "곡우 뒤에 딴 잎으로 만든 한국 녹차의 등급입니다. 우전보다 잎이 조금 자랐지만 아직 여려, 향이 부드럽고 값이 합리적입니다.",
     "en": "A Korean green-tea grade made from leaves picked after Gogu (grain rain). The leaves are a little more grown than in ujeon but still tender, with a soft aroma and a reasonable price.",
     "zh-CN": "用谷雨之后采的叶子制成的韩国绿茶等级。叶子比雨前茶稍长一些，但仍鲜嫩，香气柔和，价格也合理。",
     "zh-TW": "用穀雨之後採的葉子製成的韓國綠茶等級。葉子比雨前茶稍長一些，但仍鮮嫩，香氣柔和，價格也合理。",
@@ -4939,7 +4939,7 @@ window.TEAFaiGlossary = {
     "bn": "জুংজাক (মাঝারি মান)"
    },
    "def": {
-    "ko": "세작 뒤, 입하 무렵 딴 잎으로 만든 한국 녹차의 등급. 잎이 더 자라 맛이 진하고 구수해 일상 차로 널리 마십니다.",
+    "ko": "세작 뒤, 입하 무렵 딴 잎으로 만든 한국 녹차의 등급입니다. 잎이 더 자라 맛이 진하고 구수해 일상 차로 널리 마십니다.",
     "en": "A Korean green-tea grade made from leaves picked after sejak, around Ipha (the start of summer). The leaves are more grown, giving a stronger, nuttier taste, and it is widely drunk as an everyday tea.",
     "zh-CN": "细作之后、立夏前后采的叶子制成的韩国绿茶等级。叶子长得更大，滋味更浓更醇，常作日常茶饮用。",
     "zh-TW": "細作之後、立夏前後採的葉子製成的韓國綠茶等級。葉子長得更大，滋味更濃更醇，常作日常茶飲用。",
@@ -5012,7 +5012,7 @@ window.TEAFaiGlossary = {
     "bn": "ফার্স্ট ফ্লাশ"
    },
    "def": {
-    "ko": "봄에 처음 돋은 새싹으로 만든 다즐링 홍차의 첫물차. 산화를 약하게 멈춰 푸른 잎 기운과 머스캣 같은 산뜻한 향이 나는 것으로 유명합니다.",
+    "ko": "봄에 처음 돋은 새싹으로 만든 다즐링 홍차의 첫물차입니다. 산화를 약하게 멈춰 푸른 잎 기운과 머스캣 같은 산뜻한 향이 나는 것으로 유명합니다.",
     "en": "The first picking of Darjeeling black tea, made from the first buds of spring. Oxidation is stopped lightly, so it is famous for its green freshness and bright, muscatel aroma.",
     "zh-CN": "用春天第一批新芽制成的大吉岭红茶头采茶。氧化被轻轻止住，以青翠的鲜爽和麝香葡萄般的明快香气著称。",
     "zh-TW": "用春天第一批新芽製成的大吉嶺紅茶頭採茶。氧化被輕輕止住，以青翠的鮮爽和麝香葡萄般的明快香氣著稱。",
@@ -5085,7 +5085,7 @@ window.TEAFaiGlossary = {
     "bn": "ধুয়ে নেওয়া"
    },
    "def": {
-    "ko": "본격적으로 우리기 전에 뜨거운 물로 잎을 한 번 헹구는 것. 먼지를 씻어 내고 잎을 깨워 향이 열리게 합니다.",
+    "ko": "본격적으로 우리기 전에 뜨거운 물로 잎을 한 번 헹구는 것입니다. 먼지를 씻어 내고 잎을 깨워 향이 열리게 합니다.",
     "en": "A quick hot rinse before the real brewing. It washes off dust and wakes the leaves so their aroma opens.",
     "zh-CN": "正式冲泡前用热水快速冲洗一遍。它能洗去灰尘，唤醒茶叶，让香气打开。",
     "zh-TW": "正式沖泡前先以熱水快速沖洗一次。可以洗去粉塵，並喚醒茶葉，使香氣展開。",
@@ -5158,7 +5158,7 @@ window.TEAFaiGlossary = {
     "bn": "কাপ গরম করা"
    },
    "def": {
-    "ko": "차를 붓기 전에 다구를 뜨거운 물로 데우는 것. 온도를 유지하고 마른 잎의 향을 확인하는 일을 겸합니다.",
+    "ko": "차를 붓기 전에 다구를 뜨거운 물로 데우는 것입니다. 온도를 유지하고 마른 잎의 향을 확인하는 일을 겸합니다.",
     "en": "Warming the vessels with hot water before the tea goes in. It holds the temperature and lets you smell the dry leaf's aroma.",
     "zh-CN": "在放茶之前用热水烫热茶具。它能保持温度，还可以闻干茶的香气。",
     "zh-TW": "在放入茶葉前先以熱水溫熱茶具。可以保持溫度，也能同時聞乾茶的香氣。",
@@ -5231,7 +5231,7 @@ window.TEAFaiGlossary = {
     "bn": "ঢেলে বের করা"
    },
    "def": {
-    "ko": "우린 차를 다관이나 개완에서 공도배로 옮겨 담는 것. 이 순간을 놓치면 차가 과하게 우러납니다.",
+    "ko": "우린 차를 다관이나 개완에서 공도배로 옮겨 담는 것입니다. 이 순간을 놓치면 차가 과하게 우러납니다.",
     "en": "Pouring the brewed tea out of the pot or gaiwan into the fairness pitcher. Miss the moment and the tea over-steeps.",
     "zh-CN": "把泡好的茶从壶或盖碗倒入公道杯。错过这个时机，茶就会泡得过浓。",
     "zh-TW": "將泡好的茶湯從茶壺或蓋碗倒入公道杯。錯過這個時機，茶就會浸泡過頭。",
@@ -5304,7 +5304,7 @@ window.TEAFaiGlossary = {
     "bn": "উঁচু থেকে ঢালা"
    },
    "def": {
-    "ko": "주전자를 높이 들어 물을 세게 붓는 법. 잎이 물살에 말리면서 향이 더 잘 오릅니다.",
+    "ko": "주전자를 높이 들어 물을 세게 붓는 법입니다. 잎이 물살에 말리면서 향이 더 잘 오릅니다.",
     "en": "Pouring water from high in a strong stream. The leaves roll in the current and their aroma rises.",
     "zh-CN": "从高处以强劲的水流注水。叶子在水流中翻滚，香气随之升起。",
     "zh-TW": "將水壺高舉、以強勁水流注水。茶葉在水流中翻滾，香氣更易揚起。",
@@ -5377,7 +5377,7 @@ window.TEAFaiGlossary = {
     "bn": "দিয়ানছা (ফেটানো চা)"
    },
    "def": {
-    "ko": "가루차를 뜨거운 물에 넣고 차선으로 휘저어 거품을 내 마시는 송나라의 방식. 일본 말차의 뿌리가 됐습니다.",
+    "ko": "가루차를 뜨거운 물에 넣고 차선으로 휘저어 거품을 내 마시는 송나라의 방식입니다. 일본 말차의 뿌리가 됐습니다.",
     "en": "The Song-dynasty way: powdered tea whisked in hot water to a foam. It is the root of Japanese matcha practice.",
     "zh-CN": "宋代的方法：把茶粉加热水用茶筅搅打出泡沫。它是日本抹茶的源头。",
     "zh-TW": "宋代的飲茶方式：將茶粉加入熱水，用茶筅擊拂出泡沫。是日本抹茶的源頭。",
@@ -5450,7 +5450,7 @@ window.TEAFaiGlossary = {
     "bn": "জুনছা (ক্বাথ করা)"
    },
    "def": {
-    "ko": "잎을 물과 함께 끓여 마시는 옛 방식. 당나라 때의 기본 다법이었습니다.",
+    "ko": "잎을 물과 함께 끓여 마시는 옛 방식입니다. 당나라 때의 기본 다법이었습니다.",
     "en": "Brewing by simmering the leaves in water. It was the standard method of Tang-dynasty China.",
     "zh-CN": "把叶子放在水里煮着喝。曾是唐代中国的标准方法。",
     "zh-TW": "將茶葉放入水中煮著喝的沖泡方式。是唐代中國的標準飲茶法。",
@@ -5523,7 +5523,7 @@ window.TEAFaiGlossary = {
     "bn": "ঠান্ডা পানিতে ভেজানো"
    },
    "def": {
-    "ko": "찬물에 잎을 오래 담가 우리는 법. 떫은맛이 줄고 단맛과 향이 또렷해집니다.",
+    "ko": "찬물에 잎을 오래 담가 우리는 법입니다. 떫은맛이 줄고 단맛과 향이 또렷해집니다.",
     "en": "Steeping leaves in cold water for a long time. Bitterness and astringency fall away; sweetness and aroma come forward.",
     "zh-CN": "把叶子在冷水中长时间浸泡。苦味和涩味减少，甜味和香气更突出。",
     "zh-TW": "將茶葉長時間浸泡在冷水中。苦味與澀味減少，甜味與香氣更突出。",
@@ -5669,7 +5669,7 @@ window.TEAFaiGlossary = {
     "bn": "ইনফিউশন (ভেজানো)"
    },
    "def": {
-    "ko": "차를 한 번 우린 횟수를 세는 단위. '1포, 2포'처럼 쓰며, 포가 거듭될수록 맛이 달라집니다.",
+    "ko": "차를 한 번 우린 횟수를 세는 단위입니다. '1포, 2포'처럼 쓰며, 포가 거듭될수록 맛이 달라집니다.",
     "en": "The unit for counting infusions — the first steep, the second steep, and so on. The flavour changes with each one.",
     "zh-CN": "计算冲泡次数的单位——第一泡、第二泡等等。每一泡的味道都会变化。",
     "zh-TW": "計算沖泡次數的單位——第一泡、第二泡，以此類推。每一泡的滋味都有所不同。",
@@ -6034,7 +6034,7 @@ window.TEAFaiGlossary = {
     "bn": "ঘন চা (কোইচা)"
    },
    "def": {
-    "ko": "말차를 진하게 개어 마시는 것. 고이차라고도 하며, 다회에서 귀한 대접에 씁니다.",
+    "ko": "말차를 진하게 개어 마시는 것입니다. 고이차라고도 하며, 다회에서 귀한 대접에 씁니다.",
     "en": "Matcha whisked thick, called koicha in Japanese. In the tea gathering it is served as the honoured, formal tea.",
     "zh-CN": "打得浓稠的抹茶，日语叫“浓茶”（koicha）。在茶会中作为尊贵、正式的茶奉上。",
     "zh-TW": "將抹茶調得很濃稠，日文稱為「濃茶」（koicha）。在茶會中作為尊貴、正式的茶款待客人。",
@@ -6107,7 +6107,7 @@ window.TEAFaiGlossary = {
     "bn": "গাইওয়ান"
    },
    "def": {
-    "ko": "뚜껑·몸체·받침 세 조각으로 된 중국식 다구. 우리는 것과 마시는 것을 겸하고, 잎이 펴지는 상태를 보기 쉽습니다.",
+    "ko": "뚜껑·몸체·받침 세 조각으로 된 중국식 다구입니다. 우리는 것과 마시는 것을 겸하고, 잎이 펴지는 상태를 보기 쉽습니다.",
     "en": "A Chinese vessel of lid, bowl and saucer. It brews and serves at once, and lets you watch the leaves as they open.",
     "zh-CN": "由盖、碗、托三部分组成的中国茶具。冲泡和饮用合一，还能看叶子舒展的样子。",
     "zh-TW": "由蓋、碗、托三件組成的中國茶具。沖泡與飲用兼備，還能觀察茶葉舒展的樣子。",
@@ -6253,7 +6253,7 @@ window.TEAFaiGlossary = {
     "bn": "সুগন্ধি কাপ"
    },
    "def": {
-    "ko": "길쭉한 모양으로 향을 모아 맡는 잔. 대만 공부 다법에서 품명배와 짝을 이룹니다.",
+    "ko": "길쭉한 모양으로 향을 모아 맡는 잔입니다. 대만 공부 다법에서 품명배와 짝을 이룹니다.",
     "en": "A tall, narrow cup that gathers aroma for smelling. In Taiwanese gongfu service it is paired with the tasting cup.",
     "zh-CN": "细长的小杯，用来聚拢香气以便闻香。在台湾功夫茶中与品茗杯搭配使用。",
     "zh-TW": "高而窄、能聚攏香氣供人聞香的杯子。在台灣功夫茶席中與品茗杯成對使用。",
@@ -6399,7 +6399,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের চামচ (স্কুপ)"
    },
    "def": {
-    "ko": "찻잎의 양을 재어 다관에 넣는 도구. 대나무로 만든 것이 많습니다.",
+    "ko": "찻잎의 양을 재어 다관에 넣는 도구입니다. 대나무로 만든 것이 많습니다.",
     "en": "A tool for measuring leaves into the pot. Often made of bamboo.",
     "zh-CN": "量取茶叶放入壶中的工具。常用竹子制成。",
     "zh-TW": "量取茶葉放入壺中的工具。常用竹子製成。",
@@ -6472,7 +6472,7 @@ window.TEAFaiGlossary = {
     "bn": "চা ধারক"
    },
    "def": {
-    "ko": "잎을 담아 손님에게 먼저 보여 주고 다관에 옮기는 그릇. 잎의 모양과 향을 확인하는 자리입니다.",
+    "ko": "잎을 담아 손님에게 먼저 보여 주고 다관에 옮기는 그릇입니다. 잎의 모양과 향을 확인하는 자리입니다.",
     "en": "A small boat-shaped holder that presents the leaves to guests before they go into the pot, for a look at their shape and scent.",
     "zh-CN": "小船形的盛器，在叶子入壶前先呈给客人看，让客人欣赏叶形、闻干香。",
     "zh-TW": "小船形的器具，在茶葉入壺前先盛著呈給客人，讓人欣賞葉形並聞香。",
@@ -6618,7 +6618,7 @@ window.TEAFaiGlossary = {
     "bn": "জিশা চায়ের পাত্র"
    },
    "def": {
-    "ko": "강소 의흥의 자사 흙으로 만든 주전자. '숨 쉬는 흙'이라 불리며 우롱차와 보이차를 우릴 때 즐겨 씁니다.",
+    "ko": "강소 의흥의 자사 흙으로 만든 주전자입니다. '숨 쉬는 흙'이라 불리며 우롱차와 보이차를 우릴 때 즐겨 씁니다.",
     "en": "A teapot of Yixing purple clay in Jiangsu. The porous clay is said to breathe, and it is favoured for oolong and pu-erh.",
     "zh-CN": "江苏宜兴紫砂泥做的茶壶。据说多孔的泥料能“呼吸”，适合泡乌龙茶和普洱茶。",
     "zh-TW": "以江蘇宜興紫砂泥製成的茶壺。陶土多孔，被認為能「呼吸」，適合沖泡烏龍茶與普洱茶。",
@@ -6691,7 +6691,7 @@ window.TEAFaiGlossary = {
     "bn": "পিইবেই (সহজ তৈরির কাপ)"
    },
    "def": {
-    "ko": "거름망이 달려 차를 쉽게 거를 수 있는 간편 다구. 사무실에서 쓰기 좋습니다.",
+    "ko": "거름망이 달려 차를 쉽게 거를 수 있는 간편 다구입니다. 사무실에서 쓰기 좋습니다.",
     "en": "An easy brewing cup with a built-in strainer, separated by a press or a lift. Handy at a desk.",
     "zh-CN": "带内置滤网的简便冲泡杯，按压或提起即可分离茶汤。在办公桌上用很方便。",
     "zh-TW": "內置濾網、以按壓或提起方式分離茶湯的簡便沖泡杯。在辦公桌上使用很方便。",
@@ -6764,7 +6764,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের ফেটানি (হুইস্ক)"
    },
    "def": {
-    "ko": "말차를 휘저어 거품을 내는 대나무 솔. 일본 다도의 필수품입니다.",
+    "ko": "말차를 휘저어 거품을 내는 대나무 솔입니다. 일본 다도의 필수품입니다.",
     "en": "The bamboo whisk that froths matcha. Indispensable to the Japanese tea ceremony.",
     "zh-CN": "把抹茶搅打出泡沫的竹刷。是日本茶道不可缺少的器具。",
     "zh-TW": "用來擊拂抹茶打出泡沫的竹製刷子。是日本茶道不可或缺的工具。",
@@ -6910,7 +6910,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের ট্রে"
    },
    "def": {
-    "ko": "다구를 올려놓고 흘린 물을 받는 쟁반. 습포 다법의 기본입니다.",
+    "ko": "다구를 올려놓고 흘린 물을 받는 쟁반입니다. 습포 다법의 기본입니다.",
     "en": "The tray that holds the vessels and catches spilled water. It is the base of the wet brewing style.",
     "zh-CN": "摆放茶具并承接洒出水的盘子。是湿泡法的基础。",
     "zh-TW": "承放茶具並接住溢水的托盤。是濕泡泡法的基礎。",
@@ -6983,7 +6983,7 @@ window.TEAFaiGlossary = {
     "bn": "হুইগান (ফিরে আসা মিষ্টত্ব)"
    },
    "def": {
-    "ko": "쓴맛이 지나간 뒤 입안에 단맛이 되돌아오는 느낌. 좋은 차의 기준으로 꼽습니다.",
+    "ko": "쓴맛이 지나간 뒤 입안에 단맛이 되돌아오는 느낌입니다. 좋은 차의 기준으로 꼽습니다.",
     "en": "Sweetness that returns to the mouth after the bitterness passes. It is held as a mark of a good tea.",
     "zh-CN": "苦味过去之后，口中重新泛起的甜味。它被视为好茶的标志。",
     "zh-TW": "苦味過後，甘甜重新回到口中的感覺。被視為好茶的標誌。",
@@ -7056,7 +7056,7 @@ window.TEAFaiGlossary = {
     "bn": "হৌইউন (গলার অনুরণন)"
    },
    "def": {
-    "ko": "목 뒤에서 길게 남는 여운. 무이암차에서는 이를 암운(巖韻)이라 부릅니다.",
+    "ko": "목 뒤에서 길게 남는 여운입니다. 무이암차에서는 이를 암운(巖韻)이라 부릅니다.",
     "en": "A resonance that lingers at the back of the throat. In Wuyi rock tea it is called the 'rock resonance'.",
     "zh-CN": "在喉咙深处久久回响的余韵。在武夷岩茶中，它被称为“岩韵”。",
     "zh-TW": "在喉頭深處久久不散的餘韻。在武夷岩茶中稱為「岩韻」。",
@@ -7129,7 +7129,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের লিকারের রঙ"
    },
    "def": {
-    "ko": "우린 찻물의 색. 차의 종류와 상태를 가늠하는 첫 단서입니다.",
+    "ko": "우린 찻물의 색입니다. 차의 종류와 상태를 가늠하는 첫 단서입니다.",
     "en": "The colour of the brewed tea liquor. It is the first clue to a tea's kind and condition.",
     "zh-CN": "泡出的茶汤的颜色。它是判断茶的种类和状态的第一个线索。",
     "zh-TW": "泡出的茶湯的顏色。是判斷茶的種類與狀態的第一個線索。",
@@ -7202,7 +7202,7 @@ window.TEAFaiGlossary = {
     "bn": "পাতার তলানি (ব্যবহৃত পাতা)"
    },
    "def": {
-    "ko": "다 우린 뒤에 남은 젖은 잎. 잎의 크기와 부드러움으로 원료의 수준을 봅니다.",
+    "ko": "다 우린 뒤에 남은 젖은 잎입니다. 잎의 크기와 부드러움으로 원료의 수준을 봅니다.",
     "en": "The wet leaves left after brewing. Their size and suppleness show the quality of the raw material.",
     "zh-CN": "冲泡后剩下的湿叶。从叶子的大小和柔韧度可以看出原料的品质。",
     "zh-TW": "沖泡後留下的濕茶葉。從葉片的大小與柔軟度可以看出原料的品質。",
@@ -7348,7 +7348,7 @@ window.TEAFaiGlossary = {
     "bn": "বার্ধক্যপ্রাপ্ত সুগন্ধ"
    },
    "def": {
-    "ko": "오래 묵은 차에서 나는 깊고 묵직한 향. 보이차 숙성의 지표로 꼽습니다.",
+    "ko": "오래 묵은 차에서 나는 깊고 묵직한 향입니다. 보이차 숙성의 지표로 꼽습니다.",
     "en": "The deep, mellow scent of long-aged tea. It is the benchmark aroma of matured pu-erh.",
     "zh-CN": "长期陈放的茶深沉醇厚的香气。它是陈年普洱茶的标志性香气。",
     "zh-TW": "陳放多年的茶所散發的深沉醇厚香氣。是評判普洱茶陳化程度的基準香氣。",
@@ -7421,7 +7421,7 @@ window.TEAFaiGlossary = {
     "bn": "অর্কিড সুগন্ধ"
    },
    "def": {
-    "ko": "난초처럼 우아한 꽃향. 철관음과 단총에서 으뜸으로 치는 향입니다.",
+    "ko": "난초처럼 우아한 꽃향입니다. 철관음과 단총에서 으뜸으로 치는 향입니다.",
     "en": "An elegant floral scent like orchid. It is the prized aroma of Tieguanyin and Dancong.",
     "zh-CN": "像兰花一样优雅的花香。它是铁观音和单丛最受珍视的香气。",
     "zh-TW": "如蘭花般優雅的花香。是鐵觀音與單叢茶最受推崇的香氣。",
@@ -7494,7 +7494,7 @@ window.TEAFaiGlossary = {
     "bn": "মধুর সুগন্ধ"
    },
    "def": {
-    "ko": "꿀처럼 달콤한 향. 동방미인에서, 작은 벌레가 물어뜯은 잎에서 나는 향이 대표적입니다.",
+    "ko": "꿀처럼 달콤한 향입니다. 동방미인에서, 작은 벌레가 물어뜯은 잎에서 나는 향이 대표적입니다.",
     "en": "A sweet scent like honey. The famous case is Oriental Beauty, whose leaves are bitten by leafhoppers.",
     "zh-CN": "像蜂蜜一样甜的香气。最有名的例子是东方美人——其叶子被小绿叶蝉叮咬过。",
     "zh-TW": "如蜂蜜般甜美的香氣。最有名的例子是東方美人，其茶葉曾被小綠葉蟬叮咬。",
@@ -7567,7 +7567,7 @@ window.TEAFaiGlossary = {
     "bn": "বিশুদ্ধ, সতেজ সুগন্ধ"
    },
    "def": {
-    "ko": "맑고 가벼운 향의 계열. 가볍게 구운 우롱을 청향형이라 부릅니다.",
+    "ko": "맑고 가벼운 향의 계열입니다. 가볍게 구운 우롱을 청향형이라 부릅니다.",
     "en": "A clear, light style of aroma. Lightly roasted oolongs are classed as the 'pure aroma' type.",
     "zh-CN": "清新轻盈的香气类型。轻焙火的乌龙茶被称为“清香型”。",
     "zh-TW": "清新輕盈的香氣類型。輕焙烏龍被歸為「清香型」。",
@@ -7640,7 +7640,7 @@ window.TEAFaiGlossary = {
     "bn": "সমৃদ্ধ সুগন্ধ"
    },
    "def": {
-    "ko": "진하고 무겁게 구운 향의 계열. 전통 철관음의 맛이 이쪽입니다.",
+    "ko": "진하고 무겁게 구운 향의 계열입니다. 전통 철관음의 맛이 이쪽입니다.",
     "en": "A heavy, deeply roasted style of aroma — the taste of traditional Tieguanyin.",
     "zh-CN": "浓重、深焙的香气类型——传统铁观音的味道就属于这一类。",
     "zh-TW": "濃重、深度烘焙的香氣類型——傳統鐵觀音的滋味就是這一型。",
@@ -7786,7 +7786,7 @@ window.TEAFaiGlossary = {
     "bn": "ফলের সুগন্ধ"
    },
    "def": {
-    "ko": "과일을 닮은 향. 홍차에서 나는 사과·복숭아 향이 예다.",
+    "ko": "과일을 닮은 향입니다. 홍차에서 나는 사과·복숭아 향이 예입니다.",
     "en": "Any scent reminiscent of fruit — the apple and peach notes of black tea, for example.",
     "zh-CN": "任何让人联想到水果的香气——比如红茶中的苹果和桃子气息。",
     "zh-TW": "泛指令人聯想到水果的香氣——例如紅茶中的蘋果與水蜜桃香。",
@@ -7859,7 +7859,7 @@ window.TEAFaiGlossary = {
     "bn": "ভাজা সুগন্ধ"
    },
    "def": {
-    "ko": "솥에서 덖을 때 생기는 고소한 향. 초청 녹차에서 두드러집니다.",
+    "ko": "솥에서 덖을 때 생기는 고소한 향입니다. 초청 녹차에서 두드러집니다.",
     "en": "The savoury scent born in the wok during pan-firing. It stands out in pan-fired green teas.",
     "zh-CN": "在锅中炒制时产生的醇香。在炒青绿茶中尤为突出。",
     "zh-TW": "鍋炒殺青時在鍋中產生的香氣，帶有烘烤般的香味。在炒青綠茶中特別明顯。",
@@ -7932,7 +7932,7 @@ window.TEAFaiGlossary = {
     "bn": "কষায় ভাব"
    },
    "def": {
-    "ko": "입안이 오그라드는 떫은 느낌. 카테킨에서 오며, 지나치면 흠이 됩니다.",
+    "ko": "입안이 오그라드는 떫은 느낌입니다. 카테킨에서 오며, 지나치면 흠이 됩니다.",
     "en": "The puckering dryness in the mouth, coming from catechins. In excess it is a fault.",
     "zh-CN": "口中发紧发干的感觉，来自儿茶素。过强就是缺点。",
     "zh-TW": "口中乾澀收斂的感覺，來自兒茶素。過重時會被視為缺點。",
@@ -8005,7 +8005,7 @@ window.TEAFaiGlossary = {
     "bn": "তিক্ততা"
    },
    "def": {
-    "ko": "쓴맛. 좋은 쓴맛은 회감으로 이어지고, 나쁜 쓴맛은 입에 오래 남습니다.",
+    "ko": "쓴맛입니다. 좋은 쓴맛은 회감으로 이어지고, 나쁜 쓴맛은 입에 오래 남습니다.",
     "en": "Bitterness. A good bitterness turns into returning sweetness; a bad one stays on the tongue.",
     "zh-CN": "苦。好的苦味会转为回甘，差的苦味会停留在舌头上。",
     "zh-TW": "苦味。好的苦味會轉化為回甘；不好的苦味則久久停留在舌頭上。",
@@ -8078,7 +8078,7 @@ window.TEAFaiGlossary = {
     "bn": "থেকে যাওয়া সুগন্ধ"
    },
    "def": {
-    "ko": "다 마신 빈 잔에 남는 향. 잔향이 길면 좋은 차로 꼽습니다.",
+    "ko": "다 마신 빈 잔에 남는 향입니다. 잔향이 길면 좋은 차로 꼽습니다.",
     "en": "The scent left in the empty cup after drinking. A long cup aroma is a sign of a good tea.",
     "zh-CN": "喝完之后留在空杯里的香气。杯香持久是好茶的标志。",
     "zh-TW": "喝完後留在空杯中的香氣。杯香持久是好茶的標誌。",
@@ -8151,7 +8151,7 @@ window.TEAFaiGlossary = {
     "bn": "লালা নিঃসরণ"
    },
    "def": {
-    "ko": "차를 마신 뒤 입에 침이 고이는 현상. 회감과 함께 좋은 차의 신호로 봅니다.",
+    "ko": "차를 마신 뒤 입에 침이 고이는 현상입니다. 회감과 함께 좋은 차의 신호로 봅니다.",
     "en": "Saliva flowing after a sip. Together with returning sweetness, it is read as a sign of good tea.",
     "zh-CN": "喝一口之后口中涌出唾液。和回甘一起，被看作好茶的信号。",
     "zh-TW": "喝一口茶後口中生出唾液的現象。與回甘一樣，被視為好茶的徵兆。",
@@ -8224,7 +8224,7 @@ window.TEAFaiGlossary = {
     "bn": "উচ্চ সুগন্ধ"
    },
    "def": {
-    "ko": "또렷하게 치솟는 강한 향. 고산 우롱의 자랑입니다.",
+    "ko": "또렷하게 치솟는 강한 향입니다. 고산 우롱의 자랑입니다.",
     "en": "A strong aroma that rises clearly and high. It is the pride of high-mountain oolongs.",
     "zh-CN": "清晰高扬、升腾而起的强烈香气。它是高山乌龙的骄傲。",
     "zh-TW": "強烈而清晰高揚的香氣。是高山烏龍引以為傲之處。",
@@ -8297,7 +8297,7 @@ window.TEAFaiGlossary = {
     "bn": "বার্ধক্য"
    },
    "def": {
-    "ko": "차를 오래 두어 맛과 향이 깊어지는 변화. 보이차는 오래될수록 좋다는 '월진월향(越陳越香)'으로 통합니다.",
+    "ko": "차를 오래 두어 맛과 향이 깊어지는 변화입니다. 보이차는 오래될수록 좋다는 '월진월향(越陳越香)'으로 통합니다.",
     "en": "The change by which a stored tea grows deeper in flavour and scent. Pu-erh is said to improve with age.",
     "zh-CN": "存放的茶在风味和香气上变得更深厚的变化。据说普洱茶越陈越好。",
     "zh-TW": "茶葉在存放中風味與香氣變得更深厚的變化。普洱茶被認為越陳越香。",
@@ -8370,7 +8370,7 @@ window.TEAFaiGlossary = {
     "bn": "শুকনো সংরক্ষণ"
    },
    "def": {
-    "ko": "건조하고 통풍이 잘되는 곳에 차를 보관하는 방식. 변화가 느린 대신 향이 맑게 남습니다.",
+    "ko": "건조하고 통풍이 잘되는 곳에 차를 보관하는 방식입니다. 변화가 느린 대신 향이 맑게 남습니다.",
     "en": "Storing tea somewhere dry and ventilated. Change is slow, and the aroma stays clean.",
     "zh-CN": "把茶存放在干燥通风的地方。变化缓慢，香气保持干净。",
     "zh-TW": "將茶存放在乾燥通風之處。變化緩慢，香氣保持清爽。",
@@ -8443,7 +8443,7 @@ window.TEAFaiGlossary = {
     "bn": "ভেজা সংরক্ষণ"
    },
    "def": {
-    "ko": "습한 곳에 두어 숙성을 앞당기는 방식. 빠르지만 곰팡내가 밸 위험이 있습니다.",
+    "ko": "습한 곳에 두어 숙성을 앞당기는 방식입니다. 빠르지만 곰팡내가 밸 위험이 있습니다.",
     "en": "Storing tea in humidity to hurry its ageing. Fast, but it risks a musty taint.",
     "zh-CN": "把茶存放在潮湿环境中以加速陈化。速度快，但有染上霉味的风险。",
     "zh-TW": "將茶存放在潮濕環境中以加速陳化。速度快，但有沾染霉味的風險。",
@@ -8516,7 +8516,7 @@ window.TEAFaiGlossary = {
     "bn": "মিশ্রণ (ব্লেন্ডিং)"
    },
    "def": {
-    "ko": "여러 차를 섞어 맛의 균형과 일관성을 맞추는 기술. 홍차 브랜드의 핵심 기법입니다.",
+    "ko": "여러 차를 섞어 맛의 균형과 일관성을 맞추는 기술입니다. 홍차 브랜드의 핵심 기법입니다.",
     "en": "Mixing teas to balance flavour and keep it consistent. It is the core craft of the black-tea brands.",
     "zh-CN": "把不同的茶混合起来，平衡风味并保持一致。它是红茶品牌的核心技艺。",
     "zh-TW": "將多種茶混合，以平衡風味並保持一致性。是紅茶品牌的核心技藝。",
@@ -8589,7 +8589,7 @@ window.TEAFaiGlossary = {
     "bn": "বিশেষ মান"
    },
    "def": {
-    "ko": "등급의 맨 위를 가리키는 말. 다만 기준이 나라와 차마다 달라, 이름만으로 차를 판단하기는 어렵습니다.",
+    "ko": "등급의 맨 위를 가리키는 말입니다. 다만 기준이 나라와 차마다 달라, 이름만으로 차를 판단하기는 어렵습니다.",
     "en": "The top of a grading scale. Standards differ by country and tea, so the name alone cannot judge a tea.",
     "zh-CN": "分级标准中的最高等级。但各国、各茶的标准不同，仅凭这个名称不能判断一款茶。",
     "zh-TW": "等級標示中的最高級。但各國與各茶類的標準不同，光憑名稱無法判斷一款茶的好壞。",
@@ -8662,7 +8662,7 @@ window.TEAFaiGlossary = {
     "bn": "বিখ্যাত চা"
    },
    "def": {
-    "ko": "이름난 산지의 이름난 차. 중국의 10대 명차 같은 목록으로 전해집니다.",
+    "ko": "이름난 산지의 이름난 차입니다. 중국의 10대 명차 같은 목록으로 전해집니다.",
     "en": "A celebrated tea from a celebrated place. Lists such as China's ten famous teas carry the names down.",
     "zh-CN": "来自名产地的名茶。中国十大名茶之类的名单把这些名字流传下来。",
     "zh-TW": "來自著名產地的著名茶葉。像「中國十大名茶」這樣的名單把這些名字流傳了下來。",
@@ -8735,7 +8735,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের পথ"
    },
    "def": {
-    "ko": "차를 대하는 예법과 정신 전반을 이르는 말. 나라마다 다른 다례 문화가 있습니다.",
+    "ko": "차를 대하는 예법과 정신 전반을 이르는 말입니다. 나라마다 다른 다례 문화가 있습니다.",
     "en": "The etiquette and spirit of tea as a whole. Each country has grown its own tea-ceremony culture.",
     "zh-CN": "关于茶的礼仪与精神的整体。每个国家都发展出了自己的茶道文化。",
     "zh-TW": "泛指茶的禮儀與精神。各國都發展出自己的茶道文化。",
@@ -8808,7 +8808,7 @@ window.TEAFaiGlossary = {
     "bn": "চা শিল্প"
    },
    "def": {
-    "ko": "차를 우리고 대접하는 기술과 예술. 대만에서 발달한 말입니다.",
+    "ko": "차를 우리고 대접하는 기술과 예술입니다. 대만에서 발달한 말입니다.",
     "en": "The skill and artistry of brewing and serving tea. The term developed in Taiwan.",
     "zh-CN": "泡茶和奉茶的技艺与艺术。这个词在台湾发展起来。",
     "zh-TW": "沖泡與奉茶的技藝與藝術。這個詞在台灣發展起來。",
@@ -8881,7 +8881,7 @@ window.TEAFaiGlossary = {
     "bn": "চা ও জেন এক"
    },
    "def": {
-    "ko": "'차와 선은 둘이 아니다'라는 말. 다도의 정신을 상징합니다.",
+    "ko": "'차와 선은 둘이 아니다'라는 말입니다. 다도의 정신을 상징합니다.",
     "en": "'Tea and Zen are one taste' — the saying that symbolises the spirit of the tea way.",
     "zh-CN": "“茶与禅是一个味道”——象征茶道精神的说法。",
     "zh-TW": "「茶與禪同一味」——象徵茶道精神的一句話。",
@@ -8954,7 +8954,7 @@ window.TEAFaiGlossary = {
     "bn": "শ্রদ্ধার্ঘ্য চা"
    },
    "def": {
-    "ko": "황실에 바치던 최고급 차. 용정과 보이차의 옛 명성이 여기서 왔습니다.",
+    "ko": "황실에 바치던 최고급 차입니다. 용정과 보이차의 옛 명성이 여기서 왔습니다.",
     "en": "The finest tea sent to the imperial court. The old fame of Longjing and pu-erh grew from it.",
     "zh-CN": "进献给皇室的最好的茶。龙井和普洱茶的旧日名声正源于此。",
     "zh-TW": "進貢給皇室的最頂級茶葉。龍井與普洱茶昔日的盛名便源於此。",
@@ -9100,7 +9100,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের কেক"
    },
    "def": {
-    "ko": "잎을 둥근 떡 모양으로 눌러 굳힌 차. 보이차의 대표 형태입니다.",
+    "ko": "잎을 둥근 떡 모양으로 눌러 굳힌 차입니다. 보이차의 대표 형태입니다.",
     "en": "Leaves pressed into a round cake. It is the classic form of pu-erh.",
     "zh-CN": "把叶子压成圆饼状的茶。它是普洱茶的经典形态。",
     "zh-TW": "將茶葉壓製成圓餅形的茶。是普洱茶的經典形態。",
@@ -9173,7 +9173,7 @@ window.TEAFaiGlossary = {
     "bn": "ছয়টি প্রধান চায়ের শ্রেণি"
    },
    "def": {
-    "ko": "차를 제법과 산화·발효 정도에 따라 나눈 여섯 갈래. 녹차·백차·황차·청차(우롱차)·홍차·흑차로 나뉘며, 중국 차 분류의 기본 틀입니다.",
+    "ko": "차를 제법과 산화·발효 정도에 따라 나눈 여섯 갈래입니다. 녹차·백차·황차·청차(우롱차)·홍차·흑차로 나뉘며, 중국 차 분류의 기본 틀입니다.",
     "en": "The six families of tea, divided by how the leaf is made and how far it is oxidised or fermented: green, white, yellow, oolong (qing), red (black) and dark tea. It is the basic framework of Chinese tea classification.",
     "zh-CN": "按制法以及氧化、发酵程度把茶分成的六大类：绿茶、白茶、黄茶、青茶（乌龙茶）、红茶、黑茶，是中国茶分类的基本框架。",
     "zh-TW": "依製法與氧化、發酵程度將茶分成的六大類：綠茶、白茶、黃茶、青茶（烏龍茶）、紅茶、黑茶，是中國茶分類的基本架構。",
@@ -9246,7 +9246,7 @@ window.TEAFaiGlossary = {
     "bn": "রক টি (ইয়ানছা)"
    },
    "def": {
-    "ko": "중국 복건성 무이산 바위 지대에서 자란 찻잎으로 만든 우롱차. 바위와 풍화토의 기운이 밴 '암운'이 특징이며, 대홍포가 대표적입니다.",
+    "ko": "중국 복건성 무이산 바위 지대에서 자란 찻잎으로 만든 우롱차입니다. 바위와 풍화토의 기운이 밴 '암운'이 특징이며, 대홍포가 대표적입니다.",
     "en": "Oolong made from leaves grown among the rocks of the Wuyi Mountains in Fujian, China. It is known for 'rock rhyme', a mineral depth from the rocky, weathered soil; Da Hong Pao is the best-known example.",
     "zh-CN": "用生长在中国福建武夷山岩石地带的茶叶制成的乌龙茶。以岩骨花香的“岩韵”为特征，大红袍是其代表。",
     "zh-TW": "以生長於中國福建武夷山岩石地帶的茶葉製成的烏龍茶。以帶有岩石與風化土氣息的「岩韻」為特色，大紅袍是其代表。",
@@ -9319,7 +9319,7 @@ window.TEAFaiGlossary = {
     "bn": "সুগন্ধের ধরন (শিয়াংশিং)"
    },
    "def": {
-    "ko": "차를 향의 유형으로 나누는 방식. 봉황단총은 밀란향·압시향·지란향처럼 향형으로 이름을 붙이며, 같은 품종이라도 향형이 다르면 다른 차로 취급합니다.",
+    "ko": "차를 향의 유형으로 나누는 방식입니다. 봉황단총은 밀란향·압시향·지란향처럼 향형으로 이름을 붙이며, 같은 품종이라도 향형이 다르면 다른 차로 취급합니다.",
     "en": "Classifying tea by its type of aroma. Phoenix dancong teas are named by aroma type — honey orchid, duck shit, orchid and so on — and teas of the same cultivar but different aroma types are treated as different teas.",
     "zh-CN": "按香气类型给茶分类的方式。凤凰单丛以蜜兰香、鸭屎香、芝兰香等香型命名，同一品种香型不同，也被视为不同的茶。",
     "zh-TW": "依香氣類型為茶分類的方式。鳳凰單叢以蜜蘭香、鴨屎香、芝蘭香等香型命名，同一品種若香型不同，也被視為不同的茶。",
@@ -9392,7 +9392,7 @@ window.TEAFaiGlossary = {
     "bn": "চায়ের পেস্ট (ছাগাও)"
    },
    "def": {
-    "ko": "찻잎을 오래 달여 농축한 뒤 굳힌 고체 차. 물에 녹여 마시며, 보이차 차고가 유명합니다. 차의 성분을 응축한 형태라 소량으로도 진합니다.",
+    "ko": "찻잎을 오래 달여 농축한 뒤 굳힌 고체 차입니다. 물에 녹여 마시며, 보이차 차고가 유명합니다. 차의 성분을 응축한 형태라 소량으로도 진합니다.",
     "en": "A solid tea made by simmering leaves for a long time, concentrating the liquor and letting it set. It is dissolved in hot water to drink; pu-erh tea paste is the famous kind, and a little goes a long way.",
     "zh-CN": "把茶叶长时间熬煮、浓缩后凝固成的固体茶。溶于热水饮用，以普洱茶膏最为有名。因浓缩了茶的成分，少量便很浓郁。",
     "zh-TW": "將茶葉長時間熬煮、濃縮後凝固而成的固體茶。溶於熱水飲用，以普洱茶膏最為有名。因濃縮了茶的成分，少量便很濃郁。",
@@ -9465,7 +9465,7 @@ window.TEAFaiGlossary = {
     "bn": "বড় গাছের চা"
    },
    "def": {
-    "ko": "수령이 오래된 큰 차나무에서 딴 찻잎으로 만든 차. 고수차보다는 젊지만 일반 재배 차나무보다 크고 뿌리가 깊어, 맛이 두텁다고 여겨집니다.",
+    "ko": "수령이 오래된 큰 차나무에서 딴 찻잎으로 만든 차입니다. 고수차보다는 젊지만 일반 재배 차나무보다 크고 뿌리가 깊어, 맛이 두텁다고 여겨집니다.",
     "en": "Tea made from the leaves of large, older tea trees. The trees are younger than ancient 'old trees' but bigger and deeper-rooted than ordinary cultivated bushes, and the tea is valued for its fuller body.",
     "zh-CN": "用树龄较老的大茶树茶叶制成的茶。树龄不及古树，但比一般栽培茶树更高大、根更深，滋味被认为更醇厚。",
     "zh-TW": "以樹齡較老的大茶樹茶葉製成的茶。樹齡不及古樹，但比一般栽培茶樹更高大、根更深，滋味被認為更醇厚。",
@@ -9538,7 +9538,7 @@ window.TEAFaiGlossary = {
     "bn": "সোপান (বাগান) চা"
    },
    "def": {
-    "ko": "계단식 다원(대지)에서 재배한 차나무의 찻잎으로 만든 차. 고수차·대수차와 대비되는 말로, 수확량은 많지만 맛의 깊이는 상대적으로 얕다고 평가됩니다.",
+    "ko": "계단식 다원(대지)에서 재배한 차나무의 찻잎으로 만든 차입니다. 고수차·대수차와 대비되는 말로, 수확량은 많지만 맛의 깊이는 상대적으로 얕다고 평가됩니다.",
     "en": "Tea from bushes grown on terraced plantation fields. The term is used in contrast to old-tree and big-tree tea: yields are high, but the flavour is generally judged less deep.",
     "zh-CN": "用台地茶园中栽培的茶树茶叶制成的茶。与古树茶、大树茶相对而言，产量高，但滋味的深度相对较浅。",
     "zh-TW": "以臺地茶園中栽培的茶樹茶葉製成的茶。與古樹茶、大樹茶相對而言，產量高，但滋味的深度相對較淺。",
@@ -9611,7 +9611,7 @@ window.TEAFaiGlossary = {
     "bn": "জনসংখ্যা জাত"
    },
    "def": {
-    "ko": "오랜 세월 씨앗으로 번식하며 한 지역에 적응한 재래 차나무 집단. 개체마다 성질이 조금씩 달라 맛에 개성이 있고, 무이암차·용정차 등의 바탕이 됩니다.",
+    "ko": "오랜 세월 씨앗으로 번식하며 한 지역에 적응한 재래 차나무 집단입니다. 개체마다 성질이 조금씩 달라 맛에 개성이 있고, 무이암차·용정차 등의 바탕이 됩니다.",
     "en": "A traditional population of tea plants propagated by seed over generations and adapted to one place. Each plant differs slightly, giving the tea individuality; it underlies teas such as Wuyi rock tea and Longjing.",
     "zh-CN": "长期以种子繁殖、适应当地环境的传统茶树群体。每株性状略有不同，使茶富有个性，是武夷岩茶、龙井等茶的基础。",
     "zh-TW": "長期以種子繁殖、適應當地環境的傳統茶樹群體。每株性狀略有不同，使茶富有個性，是武夷岩茶、龍井等茶的基礎。",
@@ -9684,7 +9684,7 @@ window.TEAFaiGlossary = {
     "bn": "উঁচু পাহাড়ের চা"
    },
    "def": {
-    "ko": "해발이 높은 산지에서 자란 찻잎으로 만든 차. 서늘한 기후와 큰 일교차로 잎이 천천히 자라 향이 맑고 단맛이 좋다고 알려져 있습니다.",
+    "ko": "해발이 높은 산지에서 자란 찻잎으로 만든 차입니다. 서늘한 기후와 큰 일교차로 잎이 천천히 자라 향이 맑고 단맛이 좋다고 알려져 있습니다.",
     "en": "Tea made from leaves grown high in the mountains. The cool climate and wide day–night temperature swings slow the growth, and the tea is prized for a clear aroma and natural sweetness.",
     "zh-CN": "用高海拔山地生长的茶叶制成的茶。凉爽的气候和较大的昼夜温差使茶叶生长缓慢，香气清雅、甘甜可口。",
     "zh-TW": "以高海拔山地生長的茶葉製成的茶。涼爽的氣候與較大的日夜溫差使茶葉生長緩慢，香氣清雅、甘甜可口。",
@@ -9757,7 +9757,7 @@ window.TEAFaiGlossary = {
     "bn": "পাতা তোলার মান"
    },
    "def": {
-    "ko": "찻잎을 딸 때 정하는 싹과 잎의 구성 기준. 일아이엽, 일아이이엽처럼 정하며, 기준이 엄격할수록 등급이 높고 맛이 섬세합니다.",
+    "ko": "찻잎을 딸 때 정하는 싹과 잎의 구성 기준입니다. 일아이엽, 일아이이엽처럼 정하며, 기준이 엄격할수록 등급이 높고 맛이 섬세합니다.",
     "en": "The standard for which shoots are picked — for example one bud with one leaf, or one bud with two leaves. The stricter the standard, the higher the grade and the more delicate the flavour.",
     "zh-CN": "采摘茶叶时芽叶组成的标准，如一芽一叶、一芽二叶。标准越严格，等级越高，滋味越细腻。",
     "zh-TW": "採摘茶葉時芽葉組成的標準，如一芽一葉、一芽二葉。標準越嚴格，等級越高，滋味越細膩。",
@@ -9903,7 +9903,7 @@ window.TEAFaiGlossary = {
     "bn": "হাও-মান ও ইন-মান"
    },
    "def": {
-    "ko": "오래된 보이차의 시대 구분. 1950년대 이전의 차를 호급, 1950~60년대 인(印)자가 찍힌 포장의 차를 인급이라 하며, 수집 가치가 높습니다.",
+    "ko": "오래된 보이차의 시대 구분입니다. 1950년대 이전의 차를 호급, 1950~60년대 인(印)자가 찍힌 포장의 차를 인급이라 하며, 수집 가치가 높습니다.",
     "en": "Era grades for old pu-erh. Teas from before the 1950s are called hao-grade, and those from the 1950s–60s, whose wrappers bear a stamped character, yin-grade. Both are highly prized by collectors.",
     "zh-CN": "老普洱茶的年代划分。1950年代以前的茶称号级，1950至60年代包装上印有“印”字的茶称印级，收藏价值很高。",
     "zh-TW": "老普洱茶的年代劃分。1950年代以前的茶稱號級，1950至60年代包裝上印有「印」字的茶稱印級，收藏價值很高。",
@@ -9976,7 +9976,7 @@ window.TEAFaiGlossary = {
     "bn": "রেসিপি নম্বর (মাইহাও)"
    },
    "def": {
-    "ko": "보이차 병차에 찍힌 네 자리 숫자. 앞 두 자리는 레시피가 정해진 해, 셋째 자리는 잎의 등급, 넷째 자리는 차창을 나타냅니다. 예: 7542.",
+    "ko": "보이차 병차에 찍힌 네 자리 숫자입니다. 앞 두 자리는 레시피가 정해진 해, 셋째 자리는 잎의 등급, 넷째 자리는 차창을 나타냅니다. 예로는 7542가 있습니다.",
     "en": "The four-digit number stamped on a pu-erh cake. The first two digits give the year the recipe was set, the third the leaf grade, and the fourth the tea factory — for example, 7542.",
     "zh-CN": "印在普洱茶饼上的四位数字。前两位是配方制定的年份，第三位是茶叶等级，第四位是茶厂。例如7542。",
     "zh-TW": "印在普洱茶餅上的四位數字。前兩位是配方制定的年份，第三位是茶葉等級，第四位是茶廠。例如7542。",
@@ -10049,7 +10049,7 @@ window.TEAFaiGlossary = {
     "bn": "টি ব্যাগ"
    },
    "def": {
-    "ko": "잘게 부순 찻잎을 작은 주머니에 담아 우려 마시는 형태. 간편하지만 잎이 잘게 부서져 향미의 층이 단순해지기 쉽습니다.",
+    "ko": "잘게 부순 찻잎을 작은 주머니에 담아 우려 마시는 형태입니다. 간편하지만 잎이 잘게 부서져 향미의 층이 단순해지기 쉽습니다.",
     "en": "Finely broken leaf sealed in a small pouch for brewing. Convenient, but because the leaf is broken small, the flavour tends to be simpler than loose-leaf tea.",
     "zh-CN": "把切碎的茶叶装入小袋中冲泡的形式。方便，但因茶叶细碎，滋味层次容易变得简单。",
     "zh-TW": "將切碎的茶葉裝入小袋中沖泡的形式。方便，但因茶葉細碎，滋味層次容易變得簡單。",
@@ -10122,7 +10122,7 @@ window.TEAFaiGlossary = {
     "bn": "কারুকাজ ফুলের চা"
    },
    "def": {
-    "ko": "찻잎을 꽃과 함께 묶어 공처럼 만든 차. 뜨거운 물을 부으면 꽃이 피어오르듯 펼쳐져, 눈으로 즐기는 차로 사랑받습니다.",
+    "ko": "찻잎을 꽃과 함께 묶어 공처럼 만든 차입니다. 뜨거운 물을 부으면 꽃이 피어오르듯 펼쳐져, 눈으로 즐기는 차로 사랑받습니다.",
     "en": "Tea leaves tied together with flowers into a ball. In hot water it opens up as if a flower were blooming, so it is loved as a tea to enjoy with the eyes as well.",
     "zh-CN": "把茶叶与花一起扎成球形的茶。倒入热水后如花朵绽放般展开，是用眼睛也能欣赏的茶，深受喜爱。",
     "zh-TW": "將茶葉與花一起紮成球形的茶。倒入熱水後如花朵綻放般展開，是用眼睛也能欣賞的茶，深受喜愛。",
@@ -10195,7 +10195,7 @@ window.TEAFaiGlossary = {
     "bn": "জৈব চা"
    },
    "def": {
-    "ko": "화학 비료와 농약을 쓰지 않고 재배한 찻잎으로 만든 차. 인증 기관의 검사를 거쳐야 유기차로 표시할 수 있습니다.",
+    "ko": "화학 비료와 농약을 쓰지 않고 재배한 찻잎으로 만든 차입니다. 인증 기관의 검사를 거쳐야 유기차로 표시할 수 있습니다.",
     "en": "Tea made from leaves grown without chemical fertilisers or pesticides. It may only be labelled organic after inspection and certification.",
     "zh-CN": "用不施化肥、不打农药栽培的茶叶制成的茶。必须经过认证机构检验，才能标示为有机茶。",
     "zh-TW": "以不施化肥、不噴農藥栽培的茶葉製成的茶。必須經過認證機構檢驗，才能標示為有機茶。",
@@ -10268,7 +10268,7 @@ window.TEAFaiGlossary = {
     "bn": "চা সংরক্ষণ"
    },
    "def": {
-    "ko": "차를 빛·습기·냄새로부터 지켜 맛을 유지하는 일. 녹차는 밀봉해 서늘하게, 보이차는 통풍이 되는 곳에서 천천히 익히며, 차마다 알맞은 보관법과 유통기한이 다릅니다.",
+    "ko": "차를 빛·습기·냄새로부터 지켜 맛을 유지하는 일입니다. 녹차는 밀봉해 서늘하게, 보이차는 통풍이 되는 곳에서 천천히 익히며, 차마다 알맞은 보관법과 유통기한이 다릅니다.",
     "en": "Keeping tea away from light, moisture and odours so its flavour lasts. Green tea is sealed and kept cool, while pu-erh is aged slowly with some airflow; each tea has its own proper storage and shelf life.",
     "zh-CN": "让茶远离光线、湿气和异味，以保持滋味。绿茶密封后放在阴凉处，普洱茶则在通风处慢慢陈化；每种茶都有适合的保存方法和保质期。",
     "zh-TW": "讓茶遠離光線、濕氣與異味，以保持滋味。綠茶密封後放在陰涼處，普洱茶則在通風處慢慢陳化；每種茶都有適合的保存方法與保質期。",
@@ -19028,7 +19028,7 @@ window.TEAFaiGlossary = {
    "bn": "1-ডিঅক্সিনোজিরিমাইসিন (DNJ)"
   },
   "def": {
-   "ko": "뽕잎에 풍부한 이미노당 성분으로, 뽕잎차의 은은한 단맛과 함께 거론된다. 당 흡수와 관련된 연구에서 자주 언급된다.",
+   "ko": "뽕잎에 풍부한 이미노당 성분으로, 뽕잎차의 은은한 단맛과 함께 거론됩니다. 당 흡수와 관련된 연구에서 자주 언급됩니다.",
    "en": "An iminosugar abundant in mulberry leaves, often mentioned alongside the gentle sweetness of mulberry leaf tea. It is frequently cited in research related to sugar absorption.",
    "zh-CN": "一种富含于桑叶中的亚氨基糖，常与桑叶茶淡淡的甘甜一同被提及。在与糖吸收相关的研究中也经常出现。",
    "zh-TW": "一種富含於桑葉中的亞氨基糖，常與桑葉茶淡淡的甘甜一同被提及。在與糖吸收相關的研究中也經常出現。",
@@ -19101,7 +19101,7 @@ window.TEAFaiGlossary = {
    "bn": "ফেনকোন"
   },
   "def": {
-   "ko": "회향·펜넬 씨앗 정유의 주요 성분으로 장뇌와 닮은 상쾌하고 매운 향을 낸다. 회향차의 또렷한 향의 중심이다.",
+   "ko": "회향·펜넬 씨앗 정유의 주요 성분으로 장뇌와 닮은 상쾌하고 매운 향을 냅니다. 회향차의 또렷한 향의 중심입니다.",
    "en": "A main component of fennel seed essential oil, with a fresh, spicy scent reminiscent of camphor. It is central to the distinctive aroma of fennel tea.",
    "zh-CN": "茴香籽精油的主要成分，带有类似樟脑的清新辛香。它是茴香茶鲜明香气的核心。",
    "zh-TW": "茴香籽精油的主要成分，帶有類似樟腦的清新辛香。它是茴香茶鮮明香氣的核心。",
@@ -19174,7 +19174,7 @@ window.TEAFaiGlossary = {
    "bn": "এস্ট্রাগোল"
   },
   "def": {
-   "ko": "바질·타라곤·회향 등에 든 향 성분으로 달콤한 아니스 향을 낸다. 농축 정유로는 특히 과량 섭취를 피해야 한다.",
+   "ko": "바질·타라곤·회향 등에 든 향 성분으로 달콤한 아니스 향을 냅니다. 농축 정유로는 특히 과량 섭취를 피해야 합니다.",
    "en": "An aromatic compound found in basil, tarragon, fennel and other plants, giving a sweet anise-like scent. Excessive intake should especially be avoided in the form of concentrated essential oil.",
    "zh-CN": "一种存在于罗勒、龙蒿、茴香等植物中的芳香成分，带有甜美的茴芹香气。尤其应避免以浓缩精油形式过量摄入。",
    "zh-TW": "一種存在於羅勒、龍蒿、茴香等植物中的芳香成分，帶有甜美的茴芹香氣。尤其應避免以濃縮精油形式過量攝入。",
@@ -19247,7 +19247,7 @@ window.TEAFaiGlossary = {
    "bn": "সিট্রোনেলল"
   },
   "def": {
-   "ko": "레몬그라스·장미·제라늄 등에 든 향 성분으로 부드러운 장미·레몬 향을 낸다. 허브차의 산뜻한 꽃향에 기여한다.",
+   "ko": "레몬그라스·장미·제라늄 등에 든 향 성분으로 부드러운 장미·레몬 향을 냅니다. 허브차의 산뜻한 꽃향에 기여합니다.",
    "en": "An aroma compound found in lemongrass, rose, and geranium, giving a soft rose-lemon scent. It contributes to the fresh floral aroma of herbal teas.",
    "zh-CN": "存在于柠檬草、玫瑰和天竺葵等植物中的香气成分，具有柔和的玫瑰与柠檬香气，为花草茶带来清新的花香。",
    "zh-TW": "存在於檸檬草、玫瑰和天竺葵等植物中的香氣成分，具有柔和的玫瑰與檸檬香氣，為花草茶帶來清新的花香。",
@@ -19320,7 +19320,7 @@ window.TEAFaiGlossary = {
    "bn": "লিগনান"
   },
   "def": {
-   "ko": "아마씨·참깨·우엉 등에 든 식물성 폴리페놀 계열 성분이다. 고소한 맛의 배경이며 관련 연구에서 자주 거론된다.",
+   "ko": "아마씨·참깨·우엉 등에 든 식물성 폴리페놀 계열 성분입니다. 고소한 맛의 배경이며 관련 연구에서 자주 거론됩니다.",
    "en": "A plant polyphenol compound found in flaxseed, sesame, and burdock. It forms part of the background of nutty flavor and is often mentioned in related research.",
    "zh-CN": "存在于亚麻籽、芝麻和牛蒡等植物中的植物性多酚类成分，是坚果般香醇风味的背景之一，也常在相关研究中被提及。",
    "zh-TW": "存在於亞麻籽、芝麻和牛蒡等植物中的植物性多酚類成分，是堅果般香醇風味的背景之一，也常在相關研究中被提及。",
@@ -19393,7 +19393,7 @@ window.TEAFaiGlossary = {
    "bn": "1,8-সিনেওল"
   },
   "def": {
-   "ko": "유칼립투스·로즈메리·월계수 잎 정유의 성분으로 장뇌 같은 시원한 향을 낸다. 허브차에 시원한 청량감을 더한다.",
+   "ko": "유칼립투스·로즈메리·월계수 잎 정유의 성분으로 장뇌 같은 시원한 향을 냅니다. 허브차에 시원한 청량감을 더합니다.",
    "en": "A component of the essential oils of eucalyptus, rosemary, and bay leaves, with a cool, camphor-like scent. It adds a refreshing coolness to herbal teas.",
    "zh-CN": "桉树、迷迭香和月桂叶精油中的成分，具有类似樟脑的清凉香气，为花草茶增添清爽凉感。",
    "zh-TW": "桉樹、迷迭香和月桂葉精油中的成分，具有類似樟腦的清涼香氣，為花草茶增添清爽涼感。",
@@ -19466,7 +19466,7 @@ window.TEAFaiGlossary = {
    "bn": "লিনালিল অ্যাসিটেট"
   },
   "def": {
-   "ko": "라벤더·베르가못 정유의 주요 성분으로 달콤하고 부드러운 꽃·과일 향을 낸다. 특히 라벤더차 향의 중심을 이룬다.",
+   "ko": "라벤더·베르가못 정유의 주요 성분으로 달콤하고 부드러운 꽃·과일 향을 냅니다. 특히 라벤더차 향의 중심을 이룹니다.",
    "en": "A major component of lavender and bergamot essential oils, with a sweet, soft floral and fruity aroma. It is especially central to the scent of lavender tea.",
    "zh-CN": "薰衣草和佛手柑精油的主要成分，具有甜美柔和的花香与果香，尤其构成薰衣草茶香气的核心。",
    "zh-TW": "薰衣草與佛手柑精油的主要成分，具有甜美柔和的花香與果香，尤其構成薰衣草茶香氣的核心。",
@@ -19539,7 +19539,7 @@ window.TEAFaiGlossary = {
    "bn": "থাইমল"
   },
   "def": {
-   "ko": "타임·오레가노 정유의 주요 성분으로 강한 약초 향과 매운맛을 낸다. 농축액은 자극이 강해 희석해 조심히 쓴다.",
+   "ko": "타임·오레가노 정유의 주요 성분으로 강한 약초 향과 매운맛을 냅니다. 농축액은 자극이 강해 희석해 조심히 씁니다.",
    "en": "A major component of thyme and oregano essential oils, with a strong herbal aroma and pungent taste. The concentrate is strongly irritating, so it should be diluted and used with care.",
    "zh-CN": "百里香和牛至精油的主要成分，具有浓烈的草药香气和辛辣味。浓缩物刺激性强，应稀释后谨慎使用。",
    "zh-TW": "百里香與牛至精油的主要成分，具有濃烈的草藥香氣與辛辣味。濃縮物刺激性強，應稀釋後謹慎使用。",
@@ -19612,7 +19612,7 @@ window.TEAFaiGlossary = {
    "bn": "ক্রোসিন"
   },
   "def": {
-   "ko": "샤프란 암술머리에 든 카로테노이드 색소로 물에 녹아 짙고 진한 황금빛을 낸다. 샤프란차 색의 주된 원인이 된다.",
+   "ko": "샤프란 암술머리에 든 카로테노이드 색소로 물에 녹아 짙고 진한 황금빛을 냅니다. 샤프란차 색의 주된 원인이 됩니다.",
    "en": "A carotenoid pigment found in saffron stigmas that dissolves in water to give a deep golden color. It is the main cause of the color of saffron tea.",
    "zh-CN": "藏红花柱头中含有的类胡萝卜素色素，可溶于水并呈现浓郁的金黄色，是藏红花茶颜色的主要来源。",
    "zh-TW": "藏紅花柱頭中含有的類胡蘿蔔素色素，可溶於水並呈現濃郁的金黃色，是藏紅花茶顏色的主要來源。",
@@ -19685,7 +19685,7 @@ window.TEAFaiGlossary = {
    "bn": "স্যাফ্রানাল"
   },
   "def": {
-   "ko": "샤프란이 마르고 익는 과정에서 생기는 향 성분으로 달콤하고 건초 같은 향을 낸다. 샤프란 특유의 향을 이룬다.",
+   "ko": "샤프란이 마르고 익는 과정에서 생기는 향 성분으로 달콤하고 건초 같은 향을 냅니다. 샤프란 특유의 향을 이룹니다.",
    "en": "An aroma compound formed as saffron dries and matures, giving a sweet, hay-like scent. It forms the characteristic aroma of saffron.",
    "zh-CN": "藏红花在干燥和成熟过程中形成的香气成分，带有甜香和干草般的气息。它构成了藏红花特有的香气。",
    "zh-TW": "藏紅花在乾燥和成熟過程中形成的香氣成分，帶有甜香和乾草般的氣息。它構成了藏紅花特有的香氣。",
@@ -19758,7 +19758,7 @@ window.TEAFaiGlossary = {
    "bn": "থুজোন"
   },
   "def": {
-   "ko": "쑥·세이지·탠시 등에 든 향 성분으로 장뇌 같은 강한 향을 낸다. 과량 섭취 시 신경계에 해로울 수 있어 주의한다.",
+   "ko": "쑥·세이지·탠시 등에 든 향 성분으로 장뇌 같은 강한 향을 냅니다. 과량 섭취 시 신경계에 해로울 수 있어 주의합니다.",
    "en": "An aroma compound found in mugwort, sage, tansy and similar plants, with a strong camphor-like scent. Caution is needed, as excessive intake can harm the nervous system.",
    "zh-CN": "艾草、鼠尾草、艾菊等植物中含有的香气成分，具有类似樟脑的强烈气味。过量摄入可能损害神经系统，需加以注意。",
    "zh-TW": "艾草、鼠尾草、艾菊等植物中含有的香氣成分，具有類似樟腦的強烈氣味。過量攝入可能損害神經系統，需加以注意。",
@@ -19831,7 +19831,7 @@ window.TEAFaiGlossary = {
    "bn": "কেমোটাইপ (রাসায়নিক ধরন)"
   },
   "def": {
-   "ko": "같은 종이라도 주성분이 달라 향과 성질이 갈리는 유형을 말한다. 타임·로즈메리 등 허브차 재료 선택의 기준이 된다.",
+   "ko": "같은 종이라도 주성분이 달라 향과 성질이 갈리는 유형을 말합니다. 타임·로즈메리 등 허브차 재료 선택의 기준이 됩니다.",
    "en": "A type within the same species whose main constituents differ, so that its aroma and properties diverge. It serves as a criterion for choosing herbal tea ingredients such as thyme and rosemary.",
    "zh-CN": "指同一物种中主要成分不同，因而香气和性质产生差异的类型。它是选择百里香、迷迭香等花草茶原料时的依据。",
    "zh-TW": "指同一物種中主要成分不同，因而香氣和性質產生差異的類型。它是選擇百里香、迷迭香等花草茶原料時的依據。",
@@ -19882,7 +19882,7 @@ window.TEAFaiGlossary = {
    "it": "Componente aromatico centrale dell'olio essenziale di menta verde; a seconda del rapporto tra i suoi isomeri speculari, l'impressione del profumo oscilla tra menta e cumino dei prati.",
    "ja": "スペアミント精油の中心的な香り成分で、鏡像異性体の比率によってミントとキャラウェイのように香りの印象が分かれる。",
    "km": "សមាសធាតុក្លិនសំខាន់នៃប្រេងសំខាន់ spearmint; អាស្រ័យលើសមាមាត្រនៃអ៊ីសូមែររូបភាពកញ្ចក់របស់វា ចំណាប់អារម្មណ៍ក្លិនផ្លាស់ប្តូររវាង mint និង caraway។",
-   "ko": "스피아민트 정유의 중심 향 성분으로, 거울상 이성질체의 비율에 따라 민트와 캐러웨이처럼 향 인상이 갈린다.",
+   "ko": "스피아민트 정유의 중심 향 성분으로, 거울상 이성질체의 비율에 따라 민트와 캐러웨이처럼 향 인상이 갈립니다.",
    "mn": "Ногоон гааны эфирийн тосны гол үнэрт бүрэлдэхүүн хэсэг бөгөөд толины дүрс изомеруудын харьцаанаас хамаарч үнэр нь гаа болон гоньдны хооронд өөрчлөгддөг.",
    "ms": "Komponen aroma utama minyak pati pudina spearmint; bergantung pada nisbah isomer cerminnya, kesan baunya beralih antara pudina dan jintan.",
    "my": "စပီယာမင့်အဆီအနှစ်၏ အဓိကရနံ့ဒြပ်ပေါင်းဖြစ်ပြီး ၎င်း၏ မှန်ပုံရိပ်အိုင်ဆိုမာအချိုးအစားပေါ်မူတည်၍ ရနံ့ခံစားမှုသည် ပူစီနံနှင့် ကာရာဝေးအကြား ကွဲပြားသည်။",
@@ -19955,7 +19955,7 @@ window.TEAFaiGlossary = {
    "it": "Composto dolce rappresentativo della radice di liquirizia, molto più dolce dello zucchero. Un apporto eccessivo può essere associato ad aumento della pressione sanguigna e calo del potassio, quindi occorre cautela.",
    "ja": "甘草の根の甘みを代表する成分で、砂糖よりはるかに甘い。過剰摂取は血圧上昇やカリウム低下と関連しうるため注意が必要である。",
    "km": "សមាសធាតុផ្អែមតំណាងនៃឫស licorice ដែលផ្អែមជាងស្ករច្រើន។ ការទទួលទានច្រើនពេកអាចពាក់ព័ន្ធនឹងការកើនឡើងសម្ពាធឈាម និងការថយចុះប៉ូតាស្យូម ដូច្នេះត្រូវប្រុងប្រយ័ត្ន។",
-   "ko": "감초 뿌리의 단맛을 내는 대표 성분으로 설탕보다 훨씬 달다. 과량 섭취하면 혈압 상승과 칼륨 저하와 관련될 수 있어 주의가 필요하다.",
+   "ko": "감초 뿌리의 단맛을 내는 대표 성분으로 설탕보다 훨씬 답니다. 과량 섭취하면 혈압 상승과 칼륨 저하와 관련될 수 있어 주의가 필요합니다.",
    "mn": "Чихэр өвсний үндэсний чихэрлэг амтыг өгдөг гол бүрэлдэхүүн хэсэг бөгөөд элсэн чихрээс хамаагүй чихэрлэг. Хэт их хэрэглэх нь цусны даралт ихсэх, кали буурахтай холбоотой байж болох тул болгоомжлох хэрэгтэй.",
    "ms": "Komponen manis utama akar likuoris, jauh lebih manis daripada gula. Pengambilan berlebihan boleh berkait dengan kenaikan tekanan darah dan penurunan kalium, jadi perlu berhati-hati.",
    "my": "နွယ်ချိုမြစ်၏ အချိုအရသာကို ကိုယ်စားပြုသော ဒြပ်ပေါင်းဖြစ်ပြီး သကြားထက် များစွာချိုသည်။ အလွန်အကျွံစားသုံးခြင်းသည် သွေးပေါင်ချိန်တက်ခြင်းနှင့် ပိုတက်စီယမ်ကျဆင်းခြင်းနှင့် ဆက်စပ်နိုင်သောကြောင့် သတိထားရန် လိုအပ်သည်။",
@@ -20028,7 +20028,7 @@ window.TEAFaiGlossary = {
    "it": "Composto rappresentativo della radice di peonia bianca, usato come composto marcatore per valutare la qualità della peonia impiegata come ingrediente del tè ssanghwa.",
    "ja": "白芍薬の根の代表成分で、双和茶の材料である芍薬の品質を測る指標成分として使われる。",
    "km": "សមាសធាតុតំណាងនៃឫស peony ស ដែលត្រូវបានប្រើជាសមាសធាតុសម្គាល់សម្រាប់វាយតម្លៃគុណភាព peony ដែលជាគ្រឿងផ្សំនៃតែ ssanghwa។",
-   "ko": "백작약 뿌리의 대표 성분으로, 쌍화차 재료인 작약의 품질을 가늠하는 지표 성분으로 쓰인다.",
+   "ko": "백작약 뿌리의 대표 성분으로, 쌍화차 재료인 작약의 품질을 가늠하는 지표 성분으로 쓰입니다.",
    "mn": "Цагаан цээнэ цэцгийн үндэсний гол бүрэлдэхүүн хэсэг бөгөөд ссанхва цайны орц болох цээнэ цэцгийн чанарыг хэмжих үзүүлэлт бодисоор хэрэглэдэг.",
    "ms": "Komponen utama akar peony putih, digunakan sebagai sebatian penanda untuk menilai kualiti peony yang menjadi bahan teh ssanghwa.",
    "my": "အဖြူရောင် peony အမြစ်၏ ကိုယ်စားပြုဒြပ်ပေါင်းဖြစ်ပြီး ssanghwa လက်ဖက်ရည်၏ ပါဝင်ပစ္စည်းဖြစ်သော peony ၏ အရည်အသွေးကို တိုင်းတာရန် အမှတ်အသားဒြပ်ပေါင်းအဖြစ် အသုံးပြုသည်။",
@@ -20101,7 +20101,7 @@ window.TEAFaiGlossary = {
    "it": "Pigmento carotenoide abbondante nei petali di tagete (Tagetes), a cui dà il colore giallo. Essendo liposolubile, solo una quantità limitata passa in una tazza infusa in acqua.",
    "ja": "マリーゴールド（Tagetes）の花びらに豊富なカロテノイド色素で、黄色を呈する。脂溶性のため、水で淹れた一杯に移る量は限られる。",
    "km": "សារធាតុពណ៌ការ៉ូទីណូអ៊ីដដែលមានច្រើនក្នុងស្រទាប់ផ្កា marigold (Tagetes) និងផ្តល់ពណ៌លឿង។ ដោយសារវារលាយក្នុងខ្លាញ់ បរិមាណដែលឆ្លងទៅក្នុងពែងឆុងដោយទឹកមានកំណត់។",
-   "ko": "마리골드(Tagetes) 꽃잎에 풍부한 카로티노이드 색소로 노란색을 낸다. 지용성이라 물에 우린 잔으로 옮겨지는 양은 제한적이다.",
+   "ko": "마리골드(Tagetes) 꽃잎에 풍부한 카로티노이드 색소로 노란색을 냅니다. 지용성이라 물에 우린 잔으로 옮겨지는 양은 제한적입니다.",
    "mn": "Мариголд (Tagetes) цэцгийн дэлбээнд элбэг байдаг, шар өнгө өгдөг каротиноид пигмент юм. Өөхөнд уусдаг тул усанд хандалсан аяга руу шилжих хэмжээ нь хязгаарлагдмал.",
    "ms": "Pigmen karotenoid yang banyak dalam kelopak marigold (Tagetes) dan memberi warna kuning. Kerana larut dalam lemak, jumlah yang berpindah ke cawan yang dibancuh dengan air adalah terhad.",
    "my": "မာရီဂိုးလ် (Tagetes) ပွင့်ချပ်များတွင် ပေါများသော ကာရိုတီးနွိုက် အရောင်ခြယ်ပစ္စည်းဖြစ်ပြီး အဝါရောင်ကို ပေးသည်။ အဆီတွင်ပျော်ဝင်သောကြောင့် ရေဖြင့်ဖျော်ထားသော ခွက်ထဲသို့ ရောက်ရှိသောပမာဏသည် ကန့်သတ်ထားသည်။",
@@ -20174,7 +20174,7 @@ window.TEAFaiGlossary = {
    "it": "Composto aromatico alla base del profumo caldo e speziato dei chiodi di garofano e del tulsi (basilico sacro). È noto come il componente principale dell'olio essenziale di chiodi di garofano.",
    "ja": "クローブやトゥルシー（ホーリーバジル）の温かくスパイシーな香りをつくる芳香成分。クローブ精油の主成分として知られる。",
    "km": "សមាសធាតុក្រអូបដែលបង្កើតក្លិនក្តៅ និងហឹររបស់ក្រពើល្ពៅ និងទុលស៊ី (ជីរមាសពិសិដ្ឋ)។ វាត្រូវបានគេស្គាល់ថាជាសមាសធាតុសំខាន់នៃប្រេងក្រអូបក្រពើល្ពៅ។",
-   "ko": "정향과 툴시(홀리 바질) 등에서 나는 매콤하고 따뜻한 향을 이루는 방향 성분이다. 정향 정유의 주성분으로 알려져 있다.",
+   "ko": "정향과 툴시(홀리 바질) 등에서 나는 매콤하고 따뜻한 향을 이루는 방향 성분입니다. 정향 정유의 주성분으로 알려져 있습니다.",
    "mn": "Хадаасан цэцэг болон тулси (ариун лаврын)-ийн дулаан, халуун ногоотой үнэрийн цаадах үнэрт нэгдэл. Хадаасан цэцгийн эфирийн тосны гол бүрэлдэхүүн хэсэг гэдгээрээ алдартай.",
    "ms": "Sebatian aromatik di sebalik bau hangat dan pedas cengkih serta tulsi (selasih suci). Ia dikenali sebagai komponen utama minyak pati cengkih.",
    "my": "လေးညှင်းနှင့် တူလ်စီ (သန့်ရှင်းသော ပင်စိမ်း) ၏ နွေးထွေးပြီး စပ်သော အနံ့ကို ဖြစ်စေသည့် မွှေးရနံ့ဒြပ်ပေါင်းဖြစ်သည်။ လေးညှင်းအဆီ၏ အဓိကပါဝင်ပစ္စည်းအဖြစ် သိကြသည်။",
@@ -20247,7 +20247,7 @@ window.TEAFaiGlossary = {
    "it": "Composto alla base della sensazione rinfrescante della menta piperita e di altre mente. Non abbassa realmente la temperatura, ma stimola i recettori del freddo (TRPM8) facendo sentire freddo.",
    "ja": "ペパーミントなどミント類の清涼感をつくる成分。実際に温度が下がるのではなく、冷感受容体（TRPM8）を刺激して冷たく感じさせる。",
    "km": "សមាសធាតុដែលបង្កើតអារម្មណ៍ត្រជាក់របស់ជីរមាស និងជីរមាសប្រភេទផ្សេងទៀត។ វាមិនបន្ថយសីតុណ្ហភាពពិតប្រាកដទេ ប៉ុន្តែរំញោចឧបករណ៍ទទួលភាពត្រជាក់ (TRPM8) ធ្វើឱ្យមានអារម្មណ៍ត្រជាក់។",
-   "ko": "페퍼민트 등 박하류의 시원한 느낌을 내는 성분이다. 실제 온도가 낮아지는 것이 아니라 냉감을 느끼는 수용체(TRPM8)를 자극해 차갑게 느껴진다.",
+   "ko": "페퍼민트 등 박하류의 시원한 느낌을 내는 성분입니다. 실제 온도가 낮아지는 것이 아니라 냉감을 느끼는 수용체(TRPM8)를 자극해 차갑게 느껴집니다.",
    "mn": "Ганы болон бусад гааны сэрүүн мэдрэмжийн цаадах нэгдэл. Энэ нь үнэндээ температурыг бууруулдаггүй, харин хүйтэн мэдрэгч (TRPM8)-г өдөөж хүйтэн мэдрэмж төрүүлдэг.",
    "ms": "Sebatian di sebalik rasa sejuk pudina dan mint lain. Ia tidak benar-benar menurunkan suhu, sebaliknya merangsang reseptor sejuk (TRPM8) sehingga terasa sejuk.",
    "my": "ပူဒီနာနှင့် အခြားပူဒီနာမျိုးများ၏ အေးမြသော ခံစားမှုကို ဖြစ်စေသည့် ဒြပ်ပေါင်းဖြစ်သည်။ အမှန်တကယ် အပူချိန်ကို လျှော့ချခြင်းမဟုတ်ဘဲ အအေးခံစားရသော လက်ခံကိရိယာ (TRPM8) ကို လှုံ့ဆော်ကာ အေးသည်ဟု ခံစားရစေသည်။",
@@ -20320,7 +20320,7 @@ window.TEAFaiGlossary = {
    "it": "Alcol sesquiterpenico e uno dei componenti principali dell'olio essenziale di camomilla tedesca, che contribuisce al suo profumo floreale morbido e dolce.",
    "ja": "セスキテルペンアルコールで、ジャーマンカモミール精油の主要成分の一つ。やわらかく甘い花の香りに寄与する。",
    "km": "អាល់កុល sesquiterpene និងជាសមាសធាតុសំខាន់មួយនៃប្រេងក្រអូប chamomile អាល្លឺម៉ង់ ដែលរួមចំណែកដល់ក្លិនផ្កាទន់ផ្អែមរបស់វា។",
-   "ko": "독일 캐모마일 정유의 주요 성분 중 하나로, 은은하고 달콤한 꽃 향에 기여하는 세스퀴테르펜 알코올이다.",
+   "ko": "독일 캐모마일 정유의 주요 성분 중 하나로, 은은하고 달콤한 꽃 향에 기여하는 세스퀴테르펜 알코올입니다.",
    "mn": "Сесквитерпений спирт бөгөөд Германы балжингарамын эфирийн тосны гол бүрэлдэхүүн хэсгүүдийн нэг бөгөөд зөөлөн, чихэрлэг цэцгийн үнэрт хувь нэмэр оруулдаг.",
    "ms": "Alkohol sesquiterpena dan salah satu komponen utama minyak pati kamomil Jerman, menyumbang kepada bau bunganya yang lembut dan manis.",
    "my": "Sesquiterpene alcohol ဖြစ်ပြီး ဂျာမန် chamomile အဆီ၏ အဓိကပါဝင်ပစ္စည်းများထဲမှ တစ်ခုဖြစ်ကာ နူးညံ့ချိုမြိန်သော ပန်းအနံ့ကို ဖြစ်စေသည်။",
@@ -20393,7 +20393,7 @@ window.TEAFaiGlossary = {
    "it": "Componente che dà all'olio essenziale di camomilla il suo colore blu. Nel fiore esiste come matricina e si converte in camazulene quando viene riscaldato durante la distillazione.",
    "ja": "カモミール精油に青い色を与える成分。花の中ではマトリシンとして存在し、蒸留の過程で熱を受けてカマズレンに変わる。",
    "km": "សមាសធាតុដែលផ្តល់ពណ៌ខៀវដល់ប្រេងក្រអូប chamomile។ នៅក្នុងផ្កា វាមានជាទម្រង់ matricin ហើយប្តូរទៅជា chamazulene នៅពេលកំដៅក្នុងអំឡុងពេលចំហុយ។",
-   "ko": "캐모마일 정유에 푸른빛을 내는 성분이다. 꽃 속에는 마트리신 형태로 들어 있으며, 증류 과정에서 열을 받아 카마줄렌으로 바뀐다.",
+   "ko": "캐모마일 정유에 푸른빛을 내는 성분입니다. 꽃 속에는 마트리신 형태로 들어 있으며, 증류 과정에서 열을 받아 카마줄렌으로 바뀝니다.",
    "mn": "Балжингарамын эфирийн тосонд хөх өнгө өгдөг бүрэлдэхүүн хэсэг. Цэцэгт матрицин хэлбэрээр оршдог бөгөөд нэрэлтийн явцад халаахад хамазулен болж хувирдаг.",
    "ms": "Komponen yang memberikan warna biru kepada minyak pati kamomil. Di dalam bunga ia wujud sebagai matrisin dan bertukar menjadi kamazulen apabila dipanaskan semasa penyulingan.",
    "my": "Chamomile အဆီကို အပြာရောင် ဖြစ်စေသည့် ပါဝင်ပစ္စည်းဖြစ်သည်။ ပန်းအတွင်း၌ matricin အဖြစ် ရှိပြီး ပေါင်းခံစဉ် အပူပေးသောအခါ chamazulene သို့ ပြောင်းလဲသွားသည်။",
@@ -20466,7 +20466,7 @@ window.TEAFaiGlossary = {
    "it": "Un glicoside flavonolico usato come composto marcatore nelle foglie di luobuma. È assente nelle foglie di bai ma, un sostituto strettamente imparentato, quindi aiuta a distinguerle.",
    "ja": "フラボノール配糖体で、ラフマ（羅布麻）の葉の指標成分として用いられる。近縁の代替種である白麻の葉には含まれないため、両者の判別に役立つ。",
    "km": "Flavonol glycoside ដែលប្រើជាសមាសធាតុសម្គាល់ក្នុងស្លឹក Luobuma។ វាមិនមានក្នុងស្លឹក Bai Ma ដែលជាប្រភេទជំនួសជិតស្និទ្ធ ដូច្នេះជួយបែងចែកទាំងពីរ។",
-   "ko": "플라보놀 배당체로, 나포마 잎의 지표 성분으로 쓰인다. 근연 대체종인 백마 잎에는 없어 두 종을 구별하는 데 활용된다.",
+   "ko": "플라보놀 배당체로, 나포마 잎의 지표 성분으로 쓰입니다. 근연 대체종인 백마 잎에는 없어 두 종을 구별하는 데 활용됩니다.",
    "mn": "Луобумын навчинд маркер нэгдэл болгон хэрэглэдэг флавонол гликозид. Ойрын төрөл орлуулагч бай магийн навчинд байдаггүй тул хоёрыг ялгахад тусалдаг.",
    "ms": "Glikosida flavonol yang digunakan sebagai sebatian penanda dalam daun Luobuma. Ia tiada dalam daun Bai Ma, pengganti yang berkait rapat, jadi ia membantu membezakan kedua-duanya.",
    "my": "Luobuma အရွက်များတွင် အမှတ်အသားဒြပ်ပေါင်းအဖြစ် အသုံးပြုသော flavonol glycoside ဖြစ်သည်။ နီးစပ်သော အစားထိုးဖြစ်သည့် Bai Ma အရွက်များတွင် မပါရှိသောကြောင့် နှစ်ခုကို ခွဲခြားရာတွင် အထောက်အကူပြုသည်။",
@@ -20539,7 +20539,7 @@ window.TEAFaiGlossary = {
    "it": "Un alcaloide aporfinico presente nelle foglie di loto. È considerato un composto marcatore per valutare la qualità della foglia di loto.",
    "ja": "蓮の葉に含まれるアポルフィン系アルカロイドである。荷葉の品質を評価する指標成分として扱われる。",
    "km": "Alkaloid aporphine ដែលមានក្នុងស្លឹកឈូក។ វាត្រូវបានចាត់ទុកជាសមាសធាតុសម្គាល់សម្រាប់វាយតម្លៃគុណភាពស្លឹកឈូក។",
-   "ko": "연잎에 들어 있는 아포핀계 알칼로이드이다. 하엽의 품질을 평가하는 지표 성분으로 다뤄진다.",
+   "ko": "연잎에 들어 있는 아포핀계 알칼로이드입니다. 하엽의 품질을 평가하는 지표 성분으로 다뤄집니다.",
    "mn": "Лянхуан навчинд байдаг апорфины алкалоид. Лянхуан навчны чанарыг үнэлэх маркер нэгдэл гэж үздэг.",
    "ms": "Alkaloid aporfin yang terdapat dalam daun teratai. Ia dianggap sebagai sebatian penanda untuk menilai kualiti daun teratai.",
    "my": "ကြာရွက်များတွင် တွေ့ရသော aporphine alkaloid ဖြစ်သည်။ ကြာရွက်၏ အရည်အသွေးကို အကဲဖြတ်ရန် အမှတ်အသားဒြပ်ပေါင်းအဖြစ် သတ်မှတ်သည်။",
@@ -20612,7 +20612,7 @@ window.TEAFaiGlossary = {
    "it": "Un glicoside cianogenico presente nel sambuco. È concentrato soprattutto in bacche immature, semi, foglie e corteccia.",
    "ja": "ニワトコ（エルダー）に含まれるシアン配糖体である。主に未熟な果実、種子、葉、樹皮に集中している。",
    "km": "Cyanogenic glycoside ដែលមានក្នុង elder។ វាផ្តោតជាចម្បងក្នុងផ្លែមិនទាន់ទុំ គ្រាប់ ស្លឹក និងសំបក។",
-   "ko": "딱총나무(엘더)에 들어 있는 시안배당체이다. 덜 익은 열매와 씨, 잎, 껍질에 주로 집중되어 있다.",
+   "ko": "딱총나무(엘더)에 들어 있는 시안배당체입니다. 덜 익은 열매와 씨, 잎, 껍질에 주로 집중되어 있습니다.",
    "mn": "Ахмад модонд байдаг цианоген гликозид. Энэ нь голчлон боловсроогүй жимс, үр, навч, холтосонд төвлөрдөг.",
    "ms": "Glikosida sianogenik yang terdapat dalam elder. Ia tertumpu terutamanya pada buah yang belum masak, biji, daun dan kulit kayu.",
    "my": "Elder တွင် တွေ့ရသော cyanogenic glycoside ဖြစ်သည်။ မမှည့်သေးသော အသီးများ၊ အစေ့များ၊ အရွက်များနှင့် အခေါက်တွင် အဓိက စုစည်းနေသည်။",
@@ -20685,7 +20685,7 @@ window.TEAFaiGlossary = {
    "it": "Una proteina del glutine presente nell'orzo. Chi ha la celiachia o deve evitare il glutine non dovrebbe considerare il tè d'orzo una bevanda senza glutine.",
    "ja": "大麦に含まれるグルテンタンパク質である。セリアック病のある人やグルテンを避けなければならない人は、麦茶をグルテンフリーの飲み物とみなしてはならない。",
    "km": "ប្រូតេអ៊ីន gluten ក្នុងស្រូវបាលី។ អ្នកមានជំងឺ celiac ឬត្រូវជៀសវាង gluten មិនគួរចាត់ទុកតែស្រូវបាលីជាភេសជ្ជៈគ្មាន gluten ឡើយ។",
-   "ko": "보리에 들어 있는 글루텐 단백질이다. 셀리악병이 있거나 글루텐을 피해야 하는 사람은 보리차를 글루텐이 없는 음료로 보아서는 안 된다.",
+   "ko": "보리에 들어 있는 글루텐 단백질입니다. 셀리악병이 있거나 글루텐을 피해야 하는 사람은 보리차를 글루텐이 없는 음료로 보아서는 안 됩니다.",
    "mn": "Арвайд байдаг глютений уураг. Целиак өвчтэй эсвэл глютенээс зайлсхийх ёстой хүмүүс арвайн цайг глютенгүй ундаа гэж үзэж болохгүй.",
    "ms": "Protein gluten dalam barli. Orang yang menghidap penyakit seliak atau mesti mengelakkan gluten tidak patut menganggap teh barli sebagai minuman bebas gluten.",
    "my": "မုယောစပါးတွင် ပါဝင်သော gluten ပရိုတင်းဖြစ်သည်။ Celiac ရောဂါရှိသူများ သို့မဟုတ် gluten ရှောင်ရမည့်သူများသည် မုယောလက်ဖက်ရည်ကို gluten မပါသော အဖျော်ယမကာအဖြစ် မမှတ်ယူသင့်ပါ။",
