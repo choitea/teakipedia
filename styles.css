@@ -7112,29 +7112,47 @@ h3 {
   display: block;
 }
 
+/* 사진은 배경으로만 깔고 아이콘이 주인공이 되게 어둡게 덮는다
+   (2026-12-28 CHOI: "철관음 사진이 다 보일 필요는 없어"). */
+.gq-imgwrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(18, 28, 18, 0.34),
+    rgba(18, 28, 18, 0.58)
+  );
+}
+
 /* .culture-card span(display:block)이 배지를 덮지 않게 카드 안에서 지정한다.
-   덮이면 아이콘이 원 중심이 아닌 왼쪽 가장자리에 붙어 잘려 보인다. */
+   덮이면 아이콘이 원 중심이 아닌 왼쪽 가장자리에 붙어 잘려 보인다.
+   배지는 사진 가운데에 크게 둔다(CHOI: 책 아이콘이 사진 중간에 크게). */
 .gq-card .gq-badge {
   position: absolute;
-  top: 10px;
-  inset-inline-start: 10px;
-  width: 38px;
-  height: 38px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: min(104px, 52%);
+  aspect-ratio: 1;
   border-radius: 50%;
   display: grid;
   place-items: center;
   background: var(--paper-2);
   border: 1px solid var(--line);
   color: var(--ink);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
 }
 
 .gq-card .gq-badge svg {
   display: block;
+  width: 54%;
+  height: auto;
 }
 
 .gq-card .gq-badge-q {
-  font-size: 20px;
+  font-size: clamp(40px, 12vw, 58px);
   font-weight: 800;
   line-height: 1;
 }
