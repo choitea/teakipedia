@@ -7092,46 +7092,57 @@ h3 {
   min-width: 0;
 }
 
-/* 차 문화: 용어사전·차 지식 퀴즈 2열, 제목·설명·버튼 줄 맞춤 (2026-12-22 CHOI 손그림) */
-.gloss-quiz-duo {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: auto 1fr auto;
-  column-gap: 10px;
-  margin-bottom: 20px;
+/* 차 문화: 용어사전·차 지식 퀴즈 큰 카드 2장 (2026-12-28 CHOI).
+   차 상식 카드와 같은 틀(culture-grid/culture-card)에 이미지+배지를 얹고,
+   사진 카드 사이에 묻히지 않게 테두리만 살짝 진하게 한다. */
+.gq-grid {
+  margin-top: 18px;
 }
 
-.gq-col {
+.gq-card {
+  border-color: var(--amber-light);
+}
+
+.gq-card b {
+  font-size: 17px;
+}
+
+.gq-imgwrap {
+  position: relative;
+  display: block;
+}
+
+.gq-badge {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 10px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+
+.gq-badge-q {
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.gq-card .culture-card-txt {
   display: flex;
   flex-direction: column;
-  min-width: 0;
 }
 
-@supports (grid-template-rows: subgrid) {
-  .gq-col {
-    display: grid;
-    grid-row: span 3;
-    grid-template-rows: subgrid;
-  }
-
-  /* 두 버튼(전체 용어 보기·퀴즈 풀어 보기) 줄 높이 동일 */
-  .gloss-quiz-duo .gq-btn {
-    height: 100%;
-  }
-}
-
-.gloss-quiz-duo .gq-title {
-  margin: 20px 0 8px;
-}
-
-.gloss-quiz-duo .gq-lead {
-  flex: 1;
-  margin: 0 0 10px;
-  line-height: 1.55;
-}
-
-.gloss-quiz-duo .gq-btn {
-  min-height: 68px;
+.gq-card .gq-cta {
+  margin-top: auto;
+  padding-top: 10px;
+  color: var(--amber);
+  font-weight: 700;
 }
 
 /* ───────── 차 지식 퀴즈 ───────── */

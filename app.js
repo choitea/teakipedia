@@ -969,21 +969,32 @@
     var out = "";
     out += newsSectionHtml();
     out += calendarSectionHtml();
-    /* 용어사전·차 지식 퀴즈 2열: 제목·설명·버튼 줄 맞춤 (2026-12-22 CHOI 손그림) */
+    /* 용어사전·차 지식 퀴즈: 차 상식 카드와 같은 큰 카드 2장, 카드 전체가 버튼
+       (2026-12-28 CHOI: 작은 버튼이 차 상식 카드에 묻혀 큰 카드+이미지로).
+       이미지는 기존 찻잎 썸네일 재사용 — 용어사전 철관음(책 배지),
+       퀴즈 목단왕(물음표 배지). 아래 문화 카드 사진과 겹치지 않는다. */
     out +=
-      '<div class="gloss-quiz-duo"><section class="gq-col"><h2 class="culture-cat gq-title">' +
+      '<div class="culture-grid gq-grid">' +
+      '<button type="button" class="culture-card gq-card" id="glossEntry">' +
+      '<span class="gq-imgwrap"><img class="culture-thumb" src="images/teas-thumb/oolong-tieguanyin.svg" alt="" loading="lazy">' +
+      '<span class="gq-badge" aria-hidden="true"><svg width="20" height="20"><use href="#ic-book"/></svg></span></span>' +
+      '<span class="culture-card-txt"><b>' +
       esc(t("gloss.title")) +
-      '</h2><p class="course-sub gq-lead">' +
+      "</b><span>" +
       esc(t("gloss.lead")) +
-      '</p><button type="button" class="course-item gq-btn" id="glossEntry"><span class="course-num" aria-hidden="true"><svg width="16" height="16"><use href="#ic-book"/></svg></span><span class="course-txt"><b>' +
+      '</span><span class="gq-cta">' +
       esc(t("gloss.open")) +
-      '</b></span></button></section><section class="gq-col"><h2 class="culture-cat gq-title">' +
+      " ›</span></span></button>" +
+      '<button type="button" class="culture-card gq-card" id="cultureExam">' +
+      '<span class="gq-imgwrap"><img class="culture-thumb" src="images/teas-thumb/white-mudanwang.svg" alt="" loading="lazy">' +
+      '<span class="gq-badge gq-badge-q" aria-hidden="true">?</span></span>' +
+      '<span class="culture-card-txt"><b>' +
       esc(t("begin.examCta")) +
-      '</h2><p class="course-sub gq-lead">' +
+      "</b><span>" +
       esc(t("begin.examSub")) +
-      '</p><button type="button" class="course-item gq-btn" id="cultureExam"><span class="course-num" aria-hidden="true">?</span><span class="course-txt"><b>' +
+      '</span><span class="gq-cta">' +
       esc(t("exam.open")) +
-      "</b></span></button></section></div>";
+      " ›</span></span></button></div>";
     /* 카드 순서는 culture.js 배열 순서 그대로(2열 왼쪽·오른쪽 번갈아) */
     var merged = arts.slice();
     if (merged.length) {
