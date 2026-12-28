@@ -7103,8 +7103,12 @@ h3 {
 /* 제목은 카드 밖 섹션 제목(culture-cat)으로 뺀다(2026-12-28 CHOI).
    색상은 차 뉴스·캘린더·차 상식 제목과 같은 기본 글자색이라
    라이트/다크 모두 잘 보이고, 하얀색 고정은 해제했다. */
-.gq-title {
+.gq-grid .gq-title {
+  /* .culture-cat:first-child(margin-top:2px)가 첫 제목에만 걸려
+     두 제목 높이가 어긋나던 것을 막는다. 제목 행은 그리드 한 행이라
+     긴 외국어 제목이 줄바꿈돼도 카드 윗선은 함께 맞는다. */
   margin: 20px 0 0;
+  align-self: start;
   min-width: 0;
   overflow-wrap: break-word;
 }
