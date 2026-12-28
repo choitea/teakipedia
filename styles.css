@@ -12022,3 +12022,17 @@ html[data-inapp] {
   line-clamp: 1;
   text-align: center;
 }
+
+/* ---------- 하단 메뉴 아이콘 높이 맞춤 (2026-12-28 CHOI) ----------
+   긴 이름의 폰트만 줄이면 그 칸의 줄높이까지 줄어, 가운데 정렬된
+   아이콘이 다른 칸보다 아래로 내려가 보였습니다(Tea Culture·Community).
+   아이콘 칸과 이름 칸 높이를 고정해 폰트 크기와 상관없이 모든 아이콘과
+   이름이 같은 높이에 오게 합니다. 아이콘 크기·메뉴바 높이는 그대로입니다. */
+.tabbar .tab svg {
+  display: block;
+  flex: 0 0 auto;
+}
+.tabbar .tab span {
+  height: 13px;
+  line-height: 13px;
+}
