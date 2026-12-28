@@ -7665,44 +7665,45 @@
 
   /* 2026-12-20 CHOI 재편성: 떼루아, 이야깃거리, 제다 핵심,
      우리기 포인트와 공부차 스타일로 마시기, 향미, 화학적 요소,
-     음식 페어링 각 1문제, 용어사전 2문제, 차상식 카드 1문제.
+     음식 페어링 각 1문제, 용어사전 1문제, 찻잎 사진 그림문제 1문제
+     (2026-12-28 CHOI: 한 문제 정도는 그림문제), 차상식 카드 1문제.
      총 10문제, 출제 순서는 무작위. 데이터는 모든 찻잎(558종)이다. */
   var EXAM_CATS = ["exam.cat1", "exam.cat2", "exam.cat4", "exam.cat4",
-    "exam.cat5", "exam.cat6", "exam.cat7", "exam.cat8", "exam.cat8", "exam.cat10"];
+    "exam.cat5", "exam.cat6", "exam.cat7", "exam.cat8", "exam.catPhoto", "exam.cat10"];
   /* 화학적 요소·차상식 카드 발췌 문항 문구 — 32개 언어 전부 */
   var EXAM_STEMS = {
-    ko: { chem: "{name}의 화학적 요소 설명으로 맞는 것은?", culture: "다음 내용은 어느 차 상식 카드에서 발췌한 것일까요?" },
-    en: { chem: "Which statement about the chemical elements of {name} is correct?", culture: "From which tea-basics card is the following excerpt taken?" },
-    "zh-CN": { chem: "关于{name}化学要素的说明，正确的是？", culture: "以下内容摘自哪一张茶常识卡片？" },
-    "zh-TW": { chem: "關於{name}化學要素的說明，正確的是？", culture: "以下內容摘自哪一張茶常識卡片？" },
-    ja: { chem: "{name}の化学的要素の説明として正しいのは？", culture: "次の内容はどの茶の常識カードから抜粋したものでしょうか？" },
-    yue: { chem: "關於{name}化學要素嘅說明，邊個啱？", culture: "以下內容係摘自邊張茶常識卡？" },
-    hi: { chem: "{name} के रासायनिक तत्वों के बारे में कौन-सा कथन सही है?", culture: "निम्नलिखित अंश किस चाय-ज्ञान कार्ड से लिया गया है?" },
-    si: { chem: "{name} හි රසායනික මූලද්‍රව්‍ය ගැන නිවැරදි ප්‍රකාශය කුමක්ද?", culture: "පහත උපුටනය කුමන තේ දැනුම කාඩ්පතෙන් ගත් එකක්ද?" },
-    vi: { chem: "Phát biểu nào về yếu tố hóa học của {name} là đúng?", culture: "Đoạn trích sau được lấy từ thẻ kiến thức trà nào?" },
-    th: { chem: "ข้อใดถูกต้องเกี่ยวกับองค์ประกอบทางเคมีของ {name}?", culture: "ข้อความต่อไปนี้คัดมาจากการ์ดความรู้เรื่องชาใบใด?" },
-    my: { chem: "{name} ၏ ဓာတုဒြပ်စင်များအကြောင်း မည်သည့်ဖော်ပြချက်မှန်သနည်း?", culture: "အောက်ပါစာပိုဒ်ကို မည်သည့်လက်ဖက်ရည်ဗဟုသုတကတ်မှ ကောက်နုတ်ထားသနည်း?" },
-    km: { chem: "តើសេចក្តីថ្លែងណាមួយអំពីធាតុគីមីនៃ {name} ត្រឹមត្រូវ?", culture: "អត្ថបទខាងក្រោមដកស្រង់ពីកាតចំណេះដឹងតែមួយណា?" },
-    ind: { chem: "Pernyataan mana tentang unsur kimia {name} yang benar?", culture: "Kutipan berikut diambil dari kartu pengetahuan teh yang mana?" },
-    ms: { chem: "Pernyataan manakah tentang unsur kimia {name} yang betul?", culture: "Petikan berikut diambil daripada kad pengetahuan teh yang mana?" },
-    tl: { chem: "Aling pahayag tungkol sa mga elementong kemikal ng {name} ang tama?", culture: "Sa aling card ng kaalaman tungkol sa tsaa kinuha ang sumusunod na sipi?" },
-    bn: { chem: "{name}-এর রাসায়নিক উপাদান সম্পর্কে কোন বক্তব্যটি সঠিক?", culture: "নিম্নলিখিত অংশটি কোন চা-জ্ঞান কার্ড থেকে নেওয়া হয়েছে?" },
-    ar: { chem: "أي عبارة عن العناصر الكيميائية في {name} صحيحة؟", culture: "من أي بطاقة لمعارف الشاي أُخذ المقتطف التالي؟" },
-    he: { chem: "איזו קביעה על היסודות הכימיים של {name} נכונה?", culture: "מאיזה כרטיס ידע על תה נלקח הקטע הבא?" },
-    tur: { chem: "{name} çayının kimyasal unsurlarıyla ilgili hangi ifade doğrudur?", culture: "Aşağıdaki alıntı hangi çay bilgisi kartından alınmıştır?" },
-    mn: { chem: "{name}-ийн химийн элементийн тухай аль мэдэгдэл зөв бэ?", culture: "Дараах ишлэлийг аль цайны мэдлэгийн картаас авсан бэ?" },
-    sw: { chem: "Kauli ipi kuhusu elementi za kikemikali za {name} ni sahihi?", culture: "Dondoo lifuatalo limetolewa kwenye kadi ipi ya maarifa ya chai?" },
-    fr: { chem: "Quelle affirmation sur les éléments chimiques de {name} est correcte ?", culture: "De quelle carte de connaissances sur le thé l'extrait suivant est-il tiré ?" },
-    es: { chem: "¿Qué afirmación sobre los elementos químicos de {name} es correcta?", culture: "¿De qué tarjeta de conocimientos sobre el té se ha extraído el siguiente fragmento?" },
-    pt: { chem: "Qual afirmação sobre os elementos químicos de {name} está correta?", culture: "De qual cartão de conhecimentos sobre chá foi retirado o trecho a seguir?" },
-    ru: { chem: "Какое утверждение о химических элементах чая {name} верно?", culture: "Из какой карточки чайных знаний взят следующий отрывок?" },
-    it: { chem: "Quale affermazione sugli elementi chimici di {name} è corretta?", culture: "Da quale scheda di conoscenze sul tè è tratto il seguente estratto?" },
-    de: { chem: "Welche Aussage über die chemischen Elemente von {name} ist richtig?", culture: "Von welcher Teewissenskarte stammt der folgende Auszug?" },
-    nl: { chem: "Welke uitspraak over de chemische elementen van {name} is juist?", culture: "Van welke theekenniskaart is het volgende fragment afkomstig?" },
-    pl: { chem: "Które stwierdzenie o pierwiastkach chemicznych herbaty {name} jest prawdziwe?", culture: "Z której karty wiedzy o herbacie pochodzi poniższy fragment?" },
-    sv: { chem: "Vilket påstående om de kemiska elementen i {name} är riktigt?", culture: "Från vilket tekunskapskort är följande utdrag hämtat?" },
-    da: { chem: "Hvilken påstand om de kemiske elementer i {name} er korrekt?", culture: "Fra hvilket tevidenkort er følgende uddrag taget?" },
-    fi: { chem: "Mikä väite teen {name} kemiallisista alkuaineista on oikea?", culture: "Mistä tietokortista seuraava katkelma on otettu?" }
+    ko: { chem: "{name}의 화학적 요소 설명으로 맞는 것은?", culture: "다음 내용은 어느 차 상식 카드에서 발췌한 것일까요?", photo: "사진 속 찻잎은 어떤 차일까요?", photoExplain: "{name}입니다. 사진 속 잎의 모양·크기·색이 이 차의 외관 특징입니다." },
+    en: { chem: "Which statement about the chemical elements of {name} is correct?", culture: "From which tea-basics card is the following excerpt taken?", photo: "Which tea is shown in this photo?", photoExplain: "It is {name}. The shape, size and colour of the leaves in the photo are its visual hallmarks." },
+    "zh-CN": { chem: "关于{name}化学要素的说明，正确的是？", culture: "以下内容摘自哪一张茶常识卡片？", photo: "照片中的茶叶是哪一种茶？", photoExplain: "这是{name}。照片中叶片的形状、大小和颜色是它的外观特征。" },
+    "zh-TW": { chem: "關於{name}化學要素的說明，正確的是？", culture: "以下內容摘自哪一張茶常識卡片？", photo: "照片中的茶葉是哪一種茶？", photoExplain: "這是{name}。照片中葉片的形狀、大小和顏色是它的外觀特徵。" },
+    ja: { chem: "{name}の化学的要素の説明として正しいのは？", culture: "次の内容はどの茶の常識カードから抜粋したものでしょうか？", photo: "写真の茶葉はどのお茶でしょうか？", photoExplain: "{name}です。写真の葉の形・大きさ・色がこのお茶の外観の特徴です。" },
+    yue: { chem: "關於{name}化學要素嘅說明，邊個啱？", culture: "以下內容係摘自邊張茶常識卡？", photo: "相入面嘅茶葉係邊種茶？", photoExplain: "係{name}。相入面葉嘅形狀、大小同顏色就係佢嘅外觀特徵。" },
+    hi: { chem: "{name} के रासायनिक तत्वों के बारे में कौन-सा कथन सही है?", culture: "निम्नलिखित अंश किस चाय-ज्ञान कार्ड से लिया गया है?", photo: "तस्वीर में दिख रही चाय की पत्ती किस चाय की है?", photoExplain: "यह {name} है। तस्वीर में पत्तियों का आकार, माप और रंग इसकी बाहरी पहचान है।" },
+    si: { chem: "{name} හි රසායනික මූලද්‍රව්‍ය ගැන නිවැරදි ප්‍රකාශය කුමක්ද?", culture: "පහත උපුටනය කුමන තේ දැනුම කාඩ්පතෙන් ගත් එකක්ද?", photo: "ඡායාරූපයේ ඇති තේ කොළ කුමන තේ වර්ගයට අයත්ද?", photoExplain: "මෙය {name} ය. ඡායාරූපයේ කොළවල හැඩය, ප්‍රමාණය සහ වර්ණය එහි බාහිර ලක්ෂණයි." },
+    vi: { chem: "Phát biểu nào về yếu tố hóa học của {name} là đúng?", culture: "Đoạn trích sau được lấy từ thẻ kiến thức trà nào?", photo: "Lá trà trong ảnh là loại trà nào?", photoExplain: "Đây là {name}. Hình dạng, kích thước và màu sắc của lá trong ảnh là đặc điểm ngoại hình của nó." },
+    th: { chem: "ข้อใดถูกต้องเกี่ยวกับองค์ประกอบทางเคมีของ {name}?", culture: "ข้อความต่อไปนี้คัดมาจากการ์ดความรู้เรื่องชาใบใด?", photo: "ใบชาในภาพเป็นชาชนิดใด?", photoExplain: "นี่คือ{name} รูปร่าง ขนาด และสีของใบในภาพคือลักษณะเด่นภายนอกของชาชนิดนี้" },
+    my: { chem: "{name} ၏ ဓာတုဒြပ်စင်များအကြောင်း မည်သည့်ဖော်ပြချက်မှန်သနည်း?", culture: "အောက်ပါစာပိုဒ်ကို မည်သည့်လက်ဖက်ရည်ဗဟုသုတကတ်မှ ကောက်နုတ်ထားသနည်း?", photo: "ဓာတ်ပုံထဲက လက်ဖက်ရွက်သည် မည်သည့်လက်ဖက်ရည်အမျိုးအစားနည်း?", photoExplain: "ဒါသည် {name} ဖြစ်သည်။ ဓာတ်ပုံထဲက အရွက်၏ ပုံသဏ္ဌာန်၊ အရွယ်အစားနှင့် အရောင်သည် ၎င်း၏ ပြင်ပလက္ခဏာဖြစ်သည်။" },
+    km: { chem: "តើសេចក្តីថ្លែងណាមួយអំពីធាតុគីមីនៃ {name} ត្រឹមត្រូវ?", culture: "អត្ថបទខាងក្រោមដកស្រង់ពីកាតចំណេះដឹងតែមួយណា?", photo: "ស្លឹកតែក្នុងរូបថតជាតែប្រភេទណា?", photoExplain: "នេះគឺជា{name}។ រូបរាង ទំហំ និងពណ៌របស់ស្លឹកក្នុងរូបថតជាលក្ខណៈខាងក្រៅរបស់វា។" },
+    ind: { chem: "Pernyataan mana tentang unsur kimia {name} yang benar?", culture: "Kutipan berikut diambil dari kartu pengetahuan teh yang mana?", photo: "Teh apa yang tampak pada foto ini?", photoExplain: "Ini adalah {name}. Bentuk, ukuran, dan warna daun pada foto adalah ciri tampilannya." },
+    ms: { chem: "Pernyataan manakah tentang unsur kimia {name} yang betul?", culture: "Petikan berikut diambil daripada kad pengetahuan teh yang mana?", photo: "Teh apakah yang ditunjukkan dalam foto ini?", photoExplain: "Ini ialah {name}. Bentuk, saiz dan warna daun dalam foto ialah ciri penampilannya." },
+    tl: { chem: "Aling pahayag tungkol sa mga elementong kemikal ng {name} ang tama?", culture: "Sa aling card ng kaalaman tungkol sa tsaa kinuha ang sumusunod na sipi?", photo: "Anong tsaa ang nasa larawan?", photoExplain: "Ito ay {name}. Ang hugis, laki at kulay ng mga dahon sa larawan ang panlabas na katangian nito." },
+    bn: { chem: "{name}-এর রাসায়নিক উপাদান সম্পর্কে কোন বক্তব্যটি সঠিক?", culture: "নিম্নলিখিত অংশটি কোন চা-জ্ঞান কার্ড থেকে নেওয়া হয়েছে?", photo: "ছবির চা পাতা কোন চায়ের?", photoExplain: "এটি {name}। ছবিতে পাতার আকার, মাপ ও রংই এর বাহ্যিক বৈশিষ্ট্য।" },
+    ar: { chem: "أي عبارة عن العناصر الكيميائية في {name} صحيحة؟", culture: "من أي بطاقة لمعارف الشاي أُخذ المقتطف التالي؟", photo: "ما نوع الشاي الظاهر في الصورة؟", photoExplain: "هذا هو {name}. شكل الأوراق في الصورة وحجمها ولونها هي سماته الظاهرية." },
+    he: { chem: "איזו קביעה על היסודות הכימיים של {name} נכונה?", culture: "מאיזה כרטיס ידע על תה נלקח הקטע הבא?", photo: "איזה תה מופיע בתמונה?", photoExplain: "זהו {name}. צורת העלים בתמונה, גודלם וצבעם הם מאפייניו החיצוניים." },
+    tur: { chem: "{name} çayının kimyasal unsurlarıyla ilgili hangi ifade doğrudur?", culture: "Aşağıdaki alıntı hangi çay bilgisi kartından alınmıştır?", photo: "Fotoğraftaki çay yaprağı hangi çaya aittir?", photoExplain: "Bu, {name}. Fotoğraftaki yaprakların şekli, büyüklüğü ve rengi onun dış görünüş özellikleridir." },
+    mn: { chem: "{name}-ийн химийн элементийн тухай аль мэдэгдэл зөв бэ?", culture: "Дараах ишлэлийг аль цайны мэдлэгийн картаас авсан бэ?", photo: "Зураг дээрх цайны навч аль цайных вэ?", photoExplain: "Энэ бол {name}. Зураг дээрх навчны хэлбэр, хэмжээ, өнгө нь түүний гадаад онцлог юм." },
+    sw: { chem: "Kauli ipi kuhusu elementi za kikemikali za {name} ni sahihi?", culture: "Dondoo lifuatalo limetolewa kwenye kadi ipi ya maarifa ya chai?", photo: "Majani ya chai yaliyo pichani ni ya chai gani?", photoExplain: "Hii ni {name}. Umbo, ukubwa na rangi ya majani yaliyo pichani ndiyo sifa zake za nje." },
+    fr: { chem: "Quelle affirmation sur les éléments chimiques de {name} est correcte ?", culture: "De quelle carte de connaissances sur le thé l'extrait suivant est-il tiré ?", photo: "Quel thé est montré sur cette photo ?", photoExplain: "C'est le {name}. La forme, la taille et la couleur des feuilles sur la photo sont ses traits visuels." },
+    es: { chem: "¿Qué afirmación sobre los elementos químicos de {name} es correcta?", culture: "¿De qué tarjeta de conocimientos sobre el té se ha extraído el siguiente fragmento?", photo: "¿Qué té se muestra en esta foto?", photoExplain: "Es {name}. La forma, el tamaño y el color de las hojas de la foto son sus rasgos visuales." },
+    pt: { chem: "Qual afirmação sobre os elementos químicos de {name} está correta?", culture: "De qual cartão de conhecimentos sobre chá foi retirado o trecho a seguir?", photo: "Que chá é mostrado nesta foto?", photoExplain: "É {name}. A forma, o tamanho e a cor das folhas na foto são suas características visuais." },
+    ru: { chem: "Какое утверждение о химических элементах чая {name} верно?", culture: "Из какой карточки чайных знаний взят следующий отрывок?", photo: "Какой чай показан на этой фотографии?", photoExplain: "Это {name}. Форма, размер и цвет листьев на фотографии — его внешние признаки." },
+    it: { chem: "Quale affermazione sugli elementi chimici di {name} è corretta?", culture: "Da quale scheda di conoscenze sul tè è tratto il seguente estratto?", photo: "Quale tè è mostrato in questa foto?", photoExplain: "È {name}. La forma, la dimensione e il colore delle foglie nella foto sono i suoi tratti visivi." },
+    de: { chem: "Welche Aussage über die chemischen Elemente von {name} ist richtig?", culture: "Von welcher Teewissenskarte stammt der folgende Auszug?", photo: "Welcher Tee ist auf diesem Foto zu sehen?", photoExplain: "Das ist {name}. Form, Größe und Farbe der Blätter auf dem Foto sind seine äußeren Merkmale." },
+    nl: { chem: "Welke uitspraak over de chemische elementen van {name} is juist?", culture: "Van welke theekenniskaart is het volgende fragment afkomstig?", photo: "Welke thee is op deze foto te zien?", photoExplain: "Dit is {name}. De vorm, grootte en kleur van de bladeren op de foto zijn de uiterlijke kenmerken ervan." },
+    pl: { chem: "Które stwierdzenie o pierwiastkach chemicznych herbaty {name} jest prawdziwe?", culture: "Z której karty wiedzy o herbacie pochodzi poniższy fragment?", photo: "Która herbata jest pokazana na tym zdjęciu?", photoExplain: "To {name}. Kształt, wielkość i kolor liści na zdjęciu to jego cechy zewnętrzne." },
+    sv: { chem: "Vilket påstående om de kemiska elementen i {name} är riktigt?", culture: "Från vilket tekunskapskort är följande utdrag hämtat?", photo: "Vilket te visas på det här fotot?", photoExplain: "Det är {name}. Bladens form, storlek och färg på fotot är dess yttre kännetecken." },
+    da: { chem: "Hvilken påstand om de kemiske elementer i {name} er korrekt?", culture: "Fra hvilket tevidenkort er følgende uddrag taget?", photo: "Hvilken te vises på dette foto?", photoExplain: "Det er {name}. Bladenes form, størrelse og farve på fotoet er dens ydre kendetegn." },
+    fi: { chem: "Mikä väite teen {name} kemiallisista alkuaineista on oikea?", culture: "Mistä tietokortista seuraava katkelma on otettu?", photo: "Mikä tee näkyy tässä kuvassa?", photoExplain: "Tämä on {name}. Kuvassa näkyvien lehtien muoto, koko ja väri ovat sen ulkoiset tunnusmerkit." }
   };
   function examStem(kind, name) {
     var m = EXAM_STEMS[lang] || EXAM_STEMS.en;
@@ -9358,8 +9359,76 @@
         return;
       }
     }
+
+    /* ⑨ 그림문제 1문제 (2026-12-28 CHOI) — 찻잎 사진을 보여주고 차 이름을
+       고르게 합니다. 외관 특징이 확실한 차 위주로 출제합니다: 가루(말차),
+       침형, 솜털 많은 백차, 둥글게 말린·뭉툭한 우롱, 납작한 잎, 나선·꼬인 잎,
+       압착차, 꽃 모양이 그대로 보이는 꽃차. 비슷비슷한 일반 잎차는 풀에서
+       빼고, 오답 3개는 같은 계열에서 뽑되 정답과 같은 외관 형태는 제외해
+       사진만으로 헷갈릴 만큼 똑같지 않게 합니다. 정답 뒤 설명은 향미·역사가
+       아니라 잎 모양·크기·색·말린 형태·솜털 같은 외관 위주로 씁니다. */
+    function photoQ(catIx) {
+      var FORMS = [
+        { key: "powder", re: /말차|분말|가루|抹茶|matcha|powder/i },
+        { key: "needle", re: /침형|바늘|송침|은침|针形|針形|needle|yinzhen|baihao/i },
+        { key: "downy", re: /솜털|백호|毫|downy|silvery|baihao|yinzhen/i },
+        { key: "ball", re: /둥글게 말|구형|알갱이|뭉툭|球形|ball-rolled|pellet|tieguanyin|dongding|alishan/i },
+        { key: "flat", re: /납작|편형|扁形|flat|longjing/i },
+        { key: "spiral", re: /나선|소라|꼬인|꼬아|螺|spiral|twisted|biluochun/i },
+        { key: "pressed", re: /병차|전차|타차|압착|긴압|饼茶|pressed/i }
+      ];
+      function formOf(x) {
+        var tx = [x.id, x.name, x.oneLine, x.process, x.keywords].join(" ");
+        for (var i = 0; i < FORMS.length; i++)
+          if (FORMS[i].re.test(tx)) return FORMS[i].key;
+        if (isFlowerFruit(x)) return "flower";
+        return "";
+      }
+      var pool = teas.filter(function (x) {
+        return x.photo && x.photo.f && !used[x.id] && formOf(x);
+      });
+      if (!pool.length)
+        pool = teas.filter(function (x) { return x.photo && x.photo.f && !used[x.id]; });
+      if (!pool.length) return;
+      var freshPool = pool.filter(function (x) { return recent.teas.indexOf(x.id) < 0; });
+      if (freshPool.length >= 8) pool = freshPool;
+      var tea = pool[Math.floor(Math.random() * pool.length)];
+      used[tea.id] = 1;
+      var myForm = formOf(tea);
+      function distractorsFrom(sameGroupOnly, excludeSameForm) {
+        var out = [];
+        examShuffle(teas.filter(function (x) {
+          return x.id !== tea.id && x.name && x.name !== tea.name &&
+            (!sameGroupOnly || x.group === tea.group) &&
+            (!excludeSameForm || !myForm || formOf(x) !== myForm);
+        })).forEach(function (x) {
+          if (out.length < 3 && out.indexOf(x.name) < 0) out.push(x.name);
+        });
+        return out;
+      }
+      var distractors = distractorsFrom(true, true);
+      if (distractors.length < 3) distractors = distractorsFrom(true, false);
+      if (distractors.length < 3) distractors = distractorsFrom(false, false);
+      if (distractors.length < 3) return;
+      var madeP = examChoices(tea.name, distractors);
+      /* 외관 설명: 한 줄 소개·제다에서 잎 모양·색·형태 문장을 우선 고르고,
+         없으면 외관 기본 문구로 채웁니다(빈 설명 금지). */
+      var APPEAR_RE = /잎|모양|색|크기|솜털|말린|말려|꼬인|둥글|납작|바늘|가루|꽃잎|싹|leaf|leaves|shape|colour|color|rolled|twisted|flat|needle|powder|petal|downy|bud|叶|葉|形|芽|毫|卷|扁|花瓣|粉/;
+      var appear = examPickSentence(tea, [tea.oneLine], APPEAR_RE) ||
+        examPickSentence(tea, [tea.process, tea.oneLine], APPEAR_RE) ||
+        examPickClause(tea, [tea.oneLine, tea.process], APPEAR_RE);
+      qs.push({
+        cat: EXAM_CATS[catIx],
+        stem: examStem("photo", ""),
+        photo: thumbSrc(tea.photo),
+        choices: madeP.choices,
+        answer: madeP.answer,
+        explain: appear ? tea.name + " — " + appear : examStem("photoExplain", tea.name),
+        teaId: tea.id
+      });
+    }
     glossaryQ(7);
-    glossaryQ(8);
+    photoQ(8);
     /* ⑩ 차상식 카드 — 2026-12-22 CHOI: 카드마다 만들어 둔 문제 3개 중
        하나를 무작위로 냅니다. 심화 내용을 근거로 출제하며, 발췌문이 어느
        섹션에 있는지 묻지 않습니다. 2026-12-27: 카드 34종 전부(양호·자사호
