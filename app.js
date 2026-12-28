@@ -9400,13 +9400,18 @@
       }
     }
 
-    /* ⑨ 그림문제 1문제 (2026-12-28 CHOI) — 찻잎 사진을 보여주고 차 이름을
-       고르게 합니다. 외관 특징이 확실한 차 위주로 출제합니다: 가루(말차),
-       침형, 솜털 많은 백차, 둥글게 말린·뭉툭한 우롱, 납작한 잎, 나선·꼬인 잎,
-       압착차, 꽃 모양이 그대로 보이는 꽃차. 비슷비슷한 일반 잎차는 풀에서
-       빼고, 오답 3개는 같은 계열에서 뽑되 정답과 같은 외관 형태는 제외해
-       사진만으로 헷갈릴 만큼 똑같지 않게 합니다. 정답 뒤 설명은 향미·역사가
-       아니라 잎 모양·크기·색·말린 형태·솜털 같은 외관 위주로 씁니다. */
+    /* ⑨ 그림문제 1문제 (2026-12-28 CHOI) — 사진을 보여주고 차 이름을
+       고르게 합니다. 출제 풀은 "이름이 익숙하거나 특징이 명확한" 차만:
+       양선설아처럼 이름도 낯설고 특징도 비슷한 잎차는 뺍니다. 목단왕(모란왕)처럼
+       이름이 인상적이거나 싹이 크고 특징이 명확한 차는 포함합니다. 특히 녹차는
+       서로 사진이 너무 비슷해 분별력이 없으므로 일반 녹차는 대부분 빼고
+       말차(가루)·용정차(납작한 잎)·겐마이차(쌀알)·호지차(갈색 줄기)처럼
+       형태가 한눈에 다른 것만 남깁니다. 외형이 평균적인 찻잎 분포에서 벗어나는
+       아웃라이어(가루·꼬투리·꽃·압착·뿌리·씨앗·둥글게 말린 형태 등)에
+       가중치를 3배로 주고, 이름만 익숙하고 평균적인 잎 모양인 차는 비중을
+       낮춥니다. 오답 3개도 이름이 익숙한 차 중에서 같은 계열 우선으로 뽑되
+       정답과 같은 외관 형태는 제외하고, 비슷한 녹차는 최대 1개만 넣습니다.
+       정답 뒤 설명은 향미·역사가 아니라 외관 위주로 씁니다. */
     function photoQ(catIx) {
       var FORMS = [
         { key: "powder", re: /말차|분말|가루|抹茶|matcha|powder/i },
@@ -9427,31 +9432,79 @@
         if (isFlowerFruit(x)) return "flower";
         return "";
       }
+      /* 이름이 익숙한 차 (id 기준이라 언어와 무관). 일반인이 이름을 들어본 차만. */
+      var FAMILIAR = {};
+      ("green-matcha green-longjing green-hojicha green-genmaicha " +
+       "white-silverneedle white-mudanwang white-peony white-shoumei white-gongmei white-aged " +
+       "oolong-tieguanyin oolong-muzha-tieguanyin oolong-dahongpao oolong-dongding oolong-alishan " +
+       "black-darjeeling-first black-assam black-assam-ctc black-keemun black-lapsang black-jinjunmei black-dianhong black-nilgiri black-ruby18 " +
+       "dark-sheng dark-shou dark-liubao dark-fuzhuan " +
+       "blend-masala blend-earlgrey blend-ladygrey blend-englishbreakfast blend-jasmine blend-peach-oolong blend-moroccan-mint blend-irish-breakfast oolong-jasmine " +
+       "fruit-daechu herb-ginger fruit-yuja fruit-omija herb-ssanghwa herb-dunggulle herb-barley herb-persimmon herb-mulberry herb-lotus herb-balloonflower herb-mugwort herb-chamomile herb-peppermint herb-hibiscus herb-rooibos herb-lavender herb-lemongrass herb-chrysanthemum herb-buckwheat herb-lily herb-azalea herb-honeysuckle herb-calendula herb-carnation herb-lemon-slice herb-apple-blossom herb-hawthorn herb-peach-blossom herb-bamboo-leaf herb-cassia-seed herb-burdock herb-gugija herb-cornsilk herb-licorice herb-deodeok herb-jerusalemartichoke herb-maesil herb-bittermelon herb-reishi herb-coix herb-ginseng herb-grapefruit herb-swordbean herb-greentangerine herb-chicory herb-redbean herb-raisintree herb-redginseng herb-astragalus herb-sipjeondaebotang herb-lemonbalm herb-rosemary herb-basil herb-moringa herb-honeybush herb-nettle herb-echinacea herb-sunflower herb-jasmine herb-orangeblossom herb-cornflower herb-rosehip herb-spearmint herb-thyme herb-fennel herb-anise herb-marigold herb-sage herb-saffron herb-rose herb-butterflypea herb-dandelion herb-mogwa herb-pine herb-geranium herb-nurungji herb-angelica herb-camellia herb-magnolia herb-cherryblossom herb-cinnamon herb-tamarind herb-acacia herb-edelweiss herb-osmanthus herb-celosia herb-violet herb-iris herb-pansy herb-freesia herb-peony-flower herb-plum-blossom herb-lotus-flower herb-mate etc-cacao"
+      ).split(" ").forEach(function (id) { FAMILIAR[id] = 1; });
+      /* 녹차 예외: 형태가 한눈에 다른 것만 (말차·용정·겐마이·호지) */
+      var GREEN_OK = { "green-matcha": 1, "green-longjing": 1, "green-hojicha": 1, "green-genmaicha": 1 };
+      /* 평균 분포에서 벗어난 외형(아웃라이어) 형태 */
+      var CLEAR = { powder: 1, pod: 1, flower: 1, pressed: 1, root: 1, seed: 1, ball: 1 };
+      var OUTLIER = { "white-mudanwang": 1, "white-silverneedle": 1, "green-longjing": 1, "green-genmaicha": 1, "green-hojicha": 1 };
+      /* 특징이 명확한지 판정: 이름·한 줄 소개만 보고, 계열이 맞는 형태만 인정해
+         본문 속 단어 언급(황아의 '씨앗', 흑차의 '유자' 등) 오탐을 막습니다. */
+      function clearFormOf(x) {
+        var tx = [x.id, x.name, x.oneLine].join(" ");
+        var ok = {
+          powder: 1, flower: 1,
+          pod: x.group === "everyday" || x.group === "etc" || x.group === "blend",
+          root: x.group === "everyday" || x.group === "etc",
+          seed: x.group === "everyday" || x.group === "etc" || x.group === "blend",
+          pressed: x.group === "dark" || x.group === "white" || x.group === "black" || x.group === "blend",
+          ball: x.group === "oolong"
+        };
+        for (var i = 0; i < FORMS.length; i++)
+          if (CLEAR[FORMS[i].key] && ok[FORMS[i].key] && FORMS[i].re.test(tx)) return FORMS[i].key;
+        if (isFlowerFruit(x)) return "flower";
+        return "";
+      }
+      function familiar(x) { return !!FAMILIAR[x.id]; }
+      function outlier(x) { return !!(clearFormOf(x) || OUTLIER[x.id]); }
       var pool = teas.filter(function (x) {
-        return x.photo && x.photo.f && !used[x.id] && formOf(x);
+        return x.photo && x.photo.f && !used[x.id] &&
+          (familiar(x) || clearFormOf(x)) &&
+          (x.group !== "green" || GREEN_OK[x.id]);
       });
-      if (!pool.length)
-        pool = teas.filter(function (x) { return x.photo && x.photo.f && !used[x.id]; });
       if (!pool.length) return;
       var freshPool = pool.filter(function (x) { return recent.teas.indexOf(x.id) < 0; });
       if (freshPool.length >= 8) pool = freshPool;
-      var tea = pool[Math.floor(Math.random() * pool.length)];
+      /* 아웃라이어 가중치 3, 이름만 익숙한 평균적 잎차는 1 */
+      var weighted = [];
+      pool.forEach(function (x) {
+        var w = outlier(x) ? 3 : 1;
+        for (var i = 0; i < w; i++) weighted.push(x);
+      });
+      var tea = weighted[Math.floor(Math.random() * weighted.length)];
       used[tea.id] = 1;
       var myForm = formOf(tea);
-      function distractorsFrom(sameGroupOnly, excludeSameForm) {
-        var out = [];
+      /* 오답도 이름이 익숙한 차 중에서. 같은 계열 우선, 같은 외관 형태 제외,
+         비슷한 녹차는 최대 1개(녹차 오답은 형태가 다른 예외 4종만). */
+      function distractorsFrom(sameGroupOnly, excludeSameForm, familiarOnly) {
+        var out = [], greenCount = 0;
         examShuffle(teas.filter(function (x) {
           return x.id !== tea.id && x.name && x.name !== tea.name &&
+            (!familiarOnly || familiar(x)) &&
             (!sameGroupOnly || x.group === tea.group) &&
-            (!excludeSameForm || !myForm || formOf(x) !== myForm);
+            (!excludeSameForm || !myForm || formOf(x) !== myForm) &&
+            (x.group !== "green" || GREEN_OK[x.id]);
         })).forEach(function (x) {
-          if (out.length < 3 && out.indexOf(x.name) < 0) out.push(x.name);
+          if (out.length >= 3 || out.indexOf(x.name) >= 0) return;
+          if (x.group === "green" && greenCount >= 1) return;
+          if (x.group === "green") greenCount++;
+          out.push(x.name);
         });
         return out;
       }
-      var distractors = distractorsFrom(true, true);
-      if (distractors.length < 3) distractors = distractorsFrom(true, false);
-      if (distractors.length < 3) distractors = distractorsFrom(false, false);
+      var distractors = distractorsFrom(true, true, true);
+      if (distractors.length < 3) distractors = distractorsFrom(false, true, true);
+      if (distractors.length < 3) distractors = distractorsFrom(false, false, true);
+      if (distractors.length < 3) distractors = distractorsFrom(false, false, false);
       if (distractors.length < 3) return;
       var madeP = examChoices(tea.name, distractors);
       /* 외관 설명: 한 줄 소개·제다에서 잎 모양·색·형태 문장을 우선 고르고,
