@@ -7096,19 +7096,24 @@ h3 {
    차 상식 카드와 같은 틀(culture-grid/culture-card)에 이미지+배지를 얹고,
    사진 카드 사이에 묻히지 않게 테두리만 살짝 진하게 한다. */
 .gq-grid {
-  margin-top: 18px;
+  margin-top: 0;
+  row-gap: 10px;
 }
 
-/* 제목을 하얗게 보이게 카드 바탕을 짙은 녹색으로 둔다(2026-12-28 CHOI).
-   라이트/다크 모두 같은 짙은 바탕이라 흰 제목·설명 대비가 유지된다. */
+/* 제목은 카드 밖 섹션 제목(culture-cat)으로 뺀다(2026-12-28 CHOI).
+   색상은 차 뉴스·캘린더·차 상식 제목과 같은 기본 글자색이라
+   라이트/다크 모두 잘 보이고, 하얀색 고정은 해제했다. */
+.gq-title {
+  margin: 20px 0 0;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* 카드 바탕 짙은 녹색은 설명·CTA 대비용으로 유지한다.
+   라이트/다크 모두 같은 짙은 바탕이라 연한 설명·밝은 CTA 대비가 유지된다. */
 .gq-card {
   border-color: var(--amber-light);
   background: #243e32;
-}
-
-.gq-card b {
-  font-size: 17px;
-  color: #fff8ee;
 }
 
 .gq-card .culture-card-txt > span {

@@ -973,24 +973,33 @@
        (2026-12-28 CHOI: 작은 버튼이 차 상식 카드에 묻혀 큰 카드+이미지로).
        이미지는 기존 찻잎 썸네일 재사용 — 용어사전 철관음(책 배지),
        퀴즈 목단왕(물음표 배지). 아래 문화 카드 사진과 겹치지 않는다. */
+    /* 제목은 카드 밖 위쪽에 섹션 제목(culture-cat)으로 뺀다
+       (2026-12-28 CHOI: "둘 다 제목을 밖으로 빼줘", 작은 설명은 그대로).
+       제목 두 개를 한 행, 카드 두 장을 다음 행에 두어 긴 외국어 제목이
+       줄바꿈돼도 제목 행·카드 행 높이가 각각 맞는다. */
     out +=
       '<div class="culture-grid gq-grid">' +
-      '<button type="button" class="culture-card gq-card" id="glossEntry">' +
+      '<h2 class="culture-cat gq-title">' +
+      esc(t("gloss.title")) +
+      '</h2><h2 class="culture-cat gq-title">' +
+      esc(t("begin.examCta")) +
+      '</h2>' +
+      '<button type="button" class="culture-card gq-card" id="glossEntry" aria-label="' +
+      esc(t("gloss.title")) +
+      '">' +
       '<span class="gq-imgwrap"><img class="culture-thumb" src="images/teas-thumb/oolong-tieguanyin.svg" alt="" loading="lazy">' +
       '<span class="gq-badge" aria-hidden="true"><svg width="20" height="20"><use href="#ic-book"/></svg></span></span>' +
-      '<span class="culture-card-txt"><b>' +
-      esc(t("gloss.title")) +
-      "</b><span>" +
+      '<span class="culture-card-txt"><span>' +
       esc(t("gloss.lead")) +
       '</span><span class="gq-cta">' +
       esc(t("gloss.open")) +
       " ›</span></span></button>" +
-      '<button type="button" class="culture-card gq-card" id="cultureExam">' +
+      '<button type="button" class="culture-card gq-card" id="cultureExam" aria-label="' +
+      esc(t("begin.examCta")) +
+      '">' +
       '<span class="gq-imgwrap"><img class="culture-thumb" src="images/teas-thumb/white-mudanwang.svg" alt="" loading="lazy">' +
       '<span class="gq-badge gq-badge-q" aria-hidden="true">?</span></span>' +
-      '<span class="culture-card-txt"><b>' +
-      esc(t("begin.examCta")) +
-      "</b><span>" +
+      '<span class="culture-card-txt"><span>' +
       esc(t("begin.examSub")) +
       '</span><span class="gq-cta">' +
       esc(t("exam.open")) +
