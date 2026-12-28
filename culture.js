@@ -854,6 +854,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "هل نغسل الأوراق (نتخلص من أول نقعة)",
+     "p": "يُفضَّل غسل شاي بوير والأولونغ والشاي الداكن أولًا: فالصبّة الأولى القصيرة توقظ الأوراق الملفوفة أو المضغوطة وتزيل الغبار، فيصبح طعم النقعات التالية متوازنًا. أما الشاي الأخضر والأبيض والأصفر والأسود والمعطّر والعشبي فلا يُغسل، لأن أوراقه الرقيقة وعطره في أفضل حال من أول كوب، والتخلص منه إهدار."
+    },
+    {
      "h": "نطاقات أكسدة تقريبية",
      "p": "توصف الأكسدة غالبًا تقريبًا هكذا: الشاي الأخضر 0 %، الأبيض 5-10 %، الأصفر 10-20 %، الأولونغ 10-70 %، والأسود 80-100 %. هذه أدلة تقريبية تختلف حسب الصانع والمنطقة، والشاي الداكن يُصنف بالتخمير اللاحق الميكروبي لا بالأكسدة. داخل الأولونغ، الأنماط الطازجة العطرة تتأكسد بخفة بينما أورينتال بيوتي يتأكسد أكثر بكثير."
     }
@@ -927,6 +931,10 @@ window.TEAFaiCulture = [
       "Getreide, Wurzeln und Früchte, geröstet oder getrocknet statt vom Teestrauch, und Blüten und Blätter, so aufgegossen, wie sie sind — koffeinfrei, immer zur Hand.",
       "Oxidation keine · koffeinfrei · Wasser 90~100℃ · Blatt · Wasser 3g / 200ml · Erster Aufguss 5 Min."
      ]
+    },
+    {
+     "h": "Blätter spülen (ersten Aufguss wegschütten) oder nicht",
+     "p": "Pu'er, Oolong und dunkler Tee werden zuerst gespült: Ein kurzer erster Aufguss weckt gerollte oder gepresste Blätter und wäscht Staub ab, sodass die folgenden Aufgüsse gleichmäßig schmecken. Grüner, weißer, gelber, schwarzer, aromatisierter und Kräutertee werden nicht gespült — ihre zarten Blätter und ihr Aroma sind ab der ersten Tasse am besten, Wegschütten wäre schade."
     },
     {
      "h": "Ungefähre Oxidationsbereiche",
@@ -1004,6 +1012,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Rinsing the leaves (discarding the first infusion)",
+     "p": "Pu'er, oolong and dark tea are best rinsed first: a brief first pour wakes rolled or compressed leaves and washes off dust, so later infusions taste even. Green, white, yellow, black, scented and herbal teas are not rinsed — their delicate leaves and aroma are best from the first cup, so discarding it would waste them."
+    },
+    {
      "h": "Rough oxidation ranges",
      "p": "Oxidation is often described roughly as green tea 0%, white 5-10%, yellow 10-20%, oolong 10-70%, and black 80-100%. These are approximate guides that vary by maker and region, and dark tea is classified by microbial post-fermentation rather than oxidation. Within oolong, fresh fragrant styles oxidize lightly while Oriental Beauty oxidizes much more."
     }
@@ -1077,6 +1089,10 @@ window.TEAFaiCulture = [
       "Granos, raíces y frutas tostados o secos en lugar del arbusto de té, y flores y hojas en infusión tal como son: sin cafeína, siempre a la mano.",
       "Oxidación Ninguna · sin cafeína · Agua 90~100℃ · Hojas · agua 3g / 200ml · Primera infusión 5 min"
      ]
+    },
+    {
+     "h": "Enjuagar las hojas (desechar la primera infusión)",
+     "p": "El pu'er, el oolong y el té oscuro se enjuagan primero: una primera vertida breve despierta las hojas enrolladas o prensadas y quita el polvo, para que las siguientes infusiones sepan parejas. El té verde, blanco, amarillo, negro, aromatizado y de hierbas no se enjuaga: sus hojas delicadas y su aroma ya están en su mejor punto desde la primera taza, y desecharla sería un desperdicio."
     },
     {
      "h": "Rangos aproximados de oxidación",
@@ -1154,6 +1170,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Rincer les feuilles (jeter la première infusion) ou non",
+     "p": "Le pu'er, l'oolong et le thé sombre se rincent d'abord : un premier versement bref réveille les feuilles roulées ou compressées et enlève la poussière, pour des infusions suivantes au goût régulier. Le thé vert, blanc, jaune, noir, parfumé et les tisanes ne se rincent pas — leurs feuilles délicates et leur arôme sont au meilleur dès la première tasse, la jeter serait du gaspillage."
+    },
+    {
      "h": "Fourchettes d'oxydation approximatives",
      "p": "L'oxydation est souvent décrite approximativement ainsi : thé vert 0 %, blanc 5-10 %, jaune 10-20 %, oolong 10-70 % et noir 80-100 %. Ce sont des repères approximatifs qui varient selon le fabricant et la région, et le thé sombre est classé par post-fermentation microbienne plutôt que par oxydation. Au sein des oolongs, les styles frais et parfumés s'oxydent légèrement, tandis que l'Oriental Beauty s'oxyde beaucoup plus."
     }
@@ -1227,6 +1247,10 @@ window.TEAFaiCulture = [
       "चाय की झाड़ी के बजाय भूने या सुखाए गए अनाज, जड़ें और फल, और फूल व पत्तियाँ जैसे हैं वैसे ही भिगोए गए — कैफ़ीन-मुक्त, हमेशा हाथ के पास।",
       "ऑक्सीकरण कोई नहीं · कैफ़ीन-मुक्त · पानी 90~100℃ · पत्ती · पानी 3g / 200ml · पहला काढ़ा 5 min"
      ]
+    },
+    {
+     "h": "पत्तियाँ धोना (पहला पानी फेंकना) चाहिए या नहीं",
+     "p": "पुएर, ऊलोंग और डार्क चाय को पहले धोना अच्छा है: पहला हल्का पानी मुड़ी या दबी पत्तियों को जगाता है और धूल धो देता है, जिससे बाद का स्वाद एकसमान आता है। हरी, सफेद, पीली, काली, सुगंधित और हर्बल चाय नहीं धोई जाती — उनकी कोमल पत्तियाँ और खुशबू पहले कप से ही सबसे अच्छी होती हैं, इसलिए फेंकना बेकार होगा।"
     },
     {
      "h": "ऑक्सीकरण की मोटी सीमाएँ",
@@ -1304,6 +1328,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Perlukah membilas daun (membuang seduhan pertama)",
+     "p": "Pu'er, oolong, dan teh hitam sebaiknya dibilas dulu: tuangan pertama yang singkat membangunkan daun yang tergulung atau terpadatkan dan membilas debu, sehingga seduhan berikutnya rasanya merata. Teh hijau, putih, kuning, hitam, beraroma, dan herbal tidak dibilas — daun lembut dan aromanya sudah terbaik sejak cangkir pertama, jadi membuangnya sayang."
+    },
+    {
      "h": "Kisaran oksidasi kasar",
      "p": "Oksidasi sering digambarkan kasar sebagai teh hijau 0 %, putih 5-10 %, kuning 10-20 %, oolong 10-70 %, dan hitam 80-100 %. Ini panduan perkiraan yang bervariasi menurut pembuat dan wilayah, dan teh gelap diklasifikasikan menurut pasca-fermentasi mikroba daripada oksidasi. Di dalam oolong, gaya segar harum teroksidasi ringan sedangkan Oriental Beauty teroksidasi jauh lebih banyak."
     }
@@ -1377,6 +1405,10 @@ window.TEAFaiCulture = [
       "Cereali, radici e frutti tostati o essiccati invece della pianta del tè, e fiori e foglie infusi così come sono: senza caffeina, sempre a portata di mano.",
       "Ossidazione Nessuna · senza caffeina · Acqua 90~100℃ · Foglie · acqua 3g / 200ml · Prima infusione 5 min"
      ]
+    },
+    {
+     "h": "Risciacquare le foglie (buttare la prima infusione) o no",
+     "p": "Pu'er, oolong e tè scuro si risciacquano prima: un breve primo versamento risveglia le foglie arrotolate o pressate e lava via la polvere, così le infusioni successive hanno un gusto uniforme. Tè verde, bianco, giallo, nero, aromatizzato e tisane non si risciacquano — le loro foglie delicate e l'aroma sono al meglio già dalla prima tazza, buttarla sarebbe uno spreco."
     },
     {
      "h": "Intervalli approssimativi di ossidazione",
@@ -1454,6 +1486,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "洗茶（最初の一煎目を捨てる）をするかどうか",
+     "p": "プーアル茶・烏龍茶・黒茶は洗茶がおすすめです。丸まったり固まったりした葉を最初のお湯で目覚めさせ、ほこりも流せるので、二煎目から味が均一になります。緑茶・白茶・黄茶・紅茶・フレーバーティー・ハーブティーは洗茶しません。柔らかい葉と香りは一煎目から良く、捨てるともったいないからです。"
+    },
+    {
      "h": "酸化度のおおよその範囲",
      "p": "酸化の程度はおおよそ緑茶0%、白茶5~10%、黄茶10~20%、烏龍茶10~70%、紅茶80~100%と説明されることが多いです。ただしこの数値は製法と産地によって変わる大まかな感覚であり、黒茶は酸化ではなく微生物発酵（後発酵）で分類されます。同じ烏龍でも清香系は酸化が低く、東方美人のように酸化が高いものもあります。"
     }
@@ -1527,6 +1563,10 @@ window.TEAFaiCulture = [
       "차나무 대신 곡물·뿌리·열매를 덖거나 말려 우린 대용차와, 꽃과 잎을 그대로 우린 허브차 — 카페인 없이 하루 곁에.",
       "산화도 무산화 · 카페인 없음 · 물 온도 90~100℃ · 잎 · 물 3g / 200ml · 포다 5분"
      ]
+    },
+    {
+     "h": "세차(첫물 버리기) 여부",
+     "p": "보이차·우롱차·흑차는 세차를 권합니다. 말리거나 뭉친 잎을 첫물로 깨우고 먼지를 헹궈 다음 우림부터 맛이 고르게 나기 때문입니다. 녹차·백차·황차·홍차·가향차·허브차는 세차를 생략합니다. 여린 잎과 향이 첫물부터 좋아 버리면 아깝기 때문입니다."
     },
     {
      "h": "산화도의 대략적인 범위",
@@ -1604,6 +1644,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Perlukah membilas daun (membuang bancuhan pertama)",
+     "p": "Pu'er, oolong dan teh gelap sebaiknya dibilas dahulu: tuangan pertama yang singkat mengejutkan daun yang bergulung atau mampat dan membilas habuk, supaya bancuhan seterusnya rasanya sekata. Teh hijau, putih, kuning, hitam, berperisa dan herba tidak dibilas — daun lembut dan aromanya terbaik sejak cawan pertama, jadi membuangnya membazir."
+    },
+    {
      "h": "Julat pengoksidaan kasar",
      "p": "Pengoksidaan sering diterangkan secara kasar sebagai teh hijau 0 %, putih 5-10 %, kuning 10-20 %, oolong 10-70 %, dan hitam 80-100 %. Ini panduan anggaran yang berbeza mengikut pembuat dan kawasan, dan teh gelap diklasifikasikan mengikut pasca-penapaian mikrob dan bukannya pengoksidaan. Dalam oolong, gaya segar wangi mengoksida ringan manakala Oriental Beauty mengoksida jauh lebih banyak."
     }
@@ -1677,6 +1721,10 @@ window.TEAFaiCulture = [
       "Зерно, корни и фрукты, обжаренные или высушенные вместо чайного куста, и цветы и листья, заваренные как есть, — без кофеина, всегда под рукой.",
       "Окисление Нет · без кофеина · Вода 90~100℃ · Лист · вода 3 г / 200 мл · Первое настаивание 5 мин"
      ]
+    },
+    {
+     "h": "Промывать ли листья (сливать первую заварку)",
+     "p": "Пуэр, улун и тёмный чай лучше сначала промыть: короткий первый пролив пробуждает скрученные или спрессованные листья и смывает пыль, поэтому следующие заварки получаются ровными по вкусу. Зелёный, белый, жёлтый, чёрный, ароматизированный и травяной чай не промывают — их нежные листья и аромат лучше всего с первой чашки, и сливать её жалко."
     },
     {
      "h": "Приблизительные диапазоны окисления",
@@ -1754,6 +1802,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "කොළ සේදීම (පළමු වත්කිරීම ඉවත් කිරීම) කළ යුතුද",
+     "p": "පුඑර්, ඌලොං සහ අඳුරු තේ මුලින් සේදීම හොඳය: කෙටි පළමු වත්කිරීම රෝල් වූ හෝ තද වූ කොළ අවදි කර දූවිලි සෝදා දමන බැවින් පසු වත්කිරීම්වල රසය සමබර වේ. කොළ, සුදු, කහ, කළු, සුවඳවත් සහ ඖෂධ තේ සෝදන්නේ නැත — ඒවායේ මෘදු කොළ සහ සුවඳ පළමු කෝප්පයේ සිටම හොඳම බැවින් ඉවත් කිරීම අපරාධයකි."
+    },
+    {
      "h": "දළ ඔක්සිකරණ පරාසයන්",
      "p": "ඔක්සිකරණය බොහෝ විට දළ වශයෙන් කොළ තේ 0%, සුදු 5–10%, කහ 10–20%, ඌලොං 10–70% සහ කළු 80–100% ලෙස විස්තර කෙරේ. මේවා නිෂ්පාදකයා සහ ප්‍රදේශය අනුව වෙනස් වන ආසන්න මාර්ගෝපදේශ වන අතර, අඳුරු තේ වර්ගීකරණය කරනු ලබන්නේ ඔක්සිකරණයෙන් නොව ක්ෂුද්‍රජීවී පශ්චාත්-පැසවීමෙනි. ඌලොං තුළ, නැවුම් සුවඳ විලාසයන් සැහැල්ලුවෙන් ඔක්සිකරණය වන අතර ඕරියන්ටල් බියුටි ඊට වඩා බෙහෙවින් ඔක්සිකරණය වේ."
     }
@@ -1827,6 +1879,10 @@ window.TEAFaiCulture = [
       "ธัญพืช ราก และผลไม้ที่คั่วหรือตากแห้งแทนพุ่มชา และดอกไม้กับใบที่แช่ดื่มตามสภาพเดิม — ไม่มีคาเฟอีน พร้อมดื่มได้เสมอ",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "ควรล้างใบชา (เทน้ำแรกทิ้ง) หรือไม่",
+     "p": "ผู่เอ๋อร์ อู่หลง และชาดำควรล้างก่อน: น้ำแรกสั้น ๆ จะปลุกใบที่ม้วนหรืออัดแน่นและล้างฝุ่นออก ทำให้การชงครั้งต่อไปรสสม่ำเสมอ ส่วนชาเขียว ชาขาว ชาเหลือง ชาดำ (ชาแดง) ชาแต่งกลิ่น และชาสมุนไพรไม่ต้องล้าง เพราะใบอ่อนและกลิ่นหอมดีที่สุดตั้งแต่ถ้วยแรก เททิ้งไปเสียดาย"
     },
     {
      "h": "ช่วงออกซิเดชันคร่าว ๆ",
@@ -1904,6 +1960,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Yaprakları yıkamak (ilk demlemeyi dökmek) gerekir mi",
+     "p": "Pu'er, oolong ve koyu çay önce yıkanmalıdır: kısa ilk döküş, kıvrılmış veya sıkıştırılmış yaprakları uyandırır ve tozu yıkar, böylece sonraki demlemelerin tadı dengeli olur. Yeşil, beyaz, sarı, siyah, aromalı ve bitki çayları yıkanmaz — narin yaprakları ve kokusu ilk fincandan itibaren en iyisidir, dökmek yazık olur."
+    },
+    {
      "h": "Yaklaşık oksidasyon aralıkları",
      "p": "Oksidasyon genellikle kabaca şöyle tanımlanır: yeşil çay %0, beyaz %5-10, sarı %10-20, oolong %10-70 ve siyah %80-100. Bunlar üreticiye ve bölgeye göre değişen yaklaşık kılavuzlardır ve koyu çay oksidasyondan çok mikrobiyal son fermantasyonla sınıflandırılır. Oolong içinde taze kokulu tarzlar hafif oksitlenir, Oriental Beauty ise çok daha fazla oksitlenir."
     }
@@ -1977,6 +2037,10 @@ window.TEAFaiCulture = [
       "Ngũ cốc, rễ và trái cây được rang hoặc phơi khô thay cho cây trà, và hoa lá được ngâm nguyên như vậy — không caffeine, luôn sẵn bên tay.",
       "Oxidation None · caffeine-free · Water 90~100℃ · Leaf · water 3g / 200ml · First steep 5 min"
      ]
+    },
+    {
+     "h": "Có nên tráng trà (bỏ nước đầu) không",
+     "p": "Phổ Nhĩ, ô long và trà đen nên tráng trước: nước đầu ngắn giúp lá cuộn hoặc nén nở ra và rửa bụi, để các lần pha sau vị đều hơn. Trà xanh, trà trắng, trà vàng, trà đen (hồng trà), trà ướp hương và trà thảo mộc thì không tráng — lá non và hương thơm ngon ngay từ nước đầu, bỏ đi rất phí."
     },
     {
      "h": "Khoảng oxy hóa đại khái",
@@ -2054,6 +2118,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "使唔使洗茶（倒咗第一泡）",
+     "p": "普洱茶、烏龍茶同黑茶建議洗茶：第一泡可以喚醒捲埋或者壓實嘅茶葉、沖走灰塵，之後沖出嚟嘅味道會均勻啲。綠茶、白茶、黃茶、紅茶、花香茶同草本茶就唔使洗茶，因為嫩葉同香氣第一泡已經好好，倒咗好可惜。"
+    },
+    {
      "h": "氧化程度嘅大致範圍",
      "p": "氧化程度通常大致咁講：綠茶0%、白茶5~10%、黃茶10~20%、烏龍茶10~70%、紅茶80~100%。不過呢啲數字係隨製法同產地而變嘅大致感覺，黑茶唔係按氧化，而係按微生物發酵（後發酵）分類。同係烏龍，清香型氧化較低，都有東方美人咁氧化較高嘅。"
     }
@@ -2127,6 +2195,10 @@ window.TEAFaiCulture = [
       "不用茶树，把谷物、根与果实炒过或晒干来泡，再加上把花与叶直接泡开的花草茶——无咖啡因，随时在手边。",
       "发酵度 不发酵 · 无咖啡因 · 水温 90~100℃ · 茶量 · 水 3g / 200ml · 泡茶 5分"
      ]
+    },
+    {
+     "h": "是否洗茶（倒掉第一泡）",
+     "p": "普洱茶、乌龙茶和黑茶建议洗茶：第一泡能唤醒卷曲或紧压的茶叶、冲掉灰尘，让后面的茶汤味道更均匀。绿茶、白茶、黄茶、红茶、花香茶和草本茶则不用洗茶，因为嫩叶和香气从第一泡就很好，倒掉可惜。"
     },
     {
      "h": "氧化程度的大致范围",
@@ -2204,6 +2276,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "是否洗茶（倒掉第一泡）",
+     "p": "普洱茶、烏龍茶和黑茶建議洗茶：第一泡能喚醒捲曲或緊壓的茶葉、沖掉灰塵，讓後面的茶湯味道更均勻。綠茶、白茶、黃茶、紅茶、花香茶和草本茶則不用洗茶，因為嫩葉和香氣從第一泡就很好，倒掉可惜。"
+    },
+    {
      "h": "氧化程度的大致範圍",
      "p": "氧化程度常大致這樣說明：綠茶0%、白茶5~10%、黃茶10~20%、烏龍茶10~70%、紅茶80~100%。不過這些數字是隨製法與產地而變的大致感覺，黑茶不是按氧化，而是按微生物發酵（後發酵）分類。同是烏龍，清香型氧化較低，也有東方美人這樣氧化較高的。"
     }
@@ -2277,6 +2353,10 @@ window.TEAFaiCulture = [
       "Grãos, raízes e frutas torrados ou secos em vez do arbusto do chá, e flores e folhas em infusão como estão — sem cafeína, sempre à mão.",
       "Oxidação Nenhuma · sem cafeína · Água 90~100℃ · Folha · água 3g / 200ml · Primeira infusão 5 min"
      ]
+    },
+    {
+     "h": "Enxaguar as folhas (descartar a primeira infusão) ou não",
+     "p": "O pu'er, o oolong e o chá escuro devem ser enxaguados primeiro: uma primeira passagem breve desperta as folhas enroladas ou prensadas e lava a poeira, para que as infusões seguintes tenham sabor uniforme. O chá verde, branco, amarelo, preto, aromatizado e de ervas não se enxágua — suas folhas delicadas e aroma já estão no melhor desde a primeira xícara, e descartá-la seria desperdício."
     },
     {
      "h": "Faixas aproximadas de oxidação",
@@ -2354,6 +2434,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Skylle bladene (hælde første bryg ud) eller ej",
+     "p": "Pu'er, oolong og mørk te skylles først: En kort første hældning vækker rullede eller pressede blade og vasker støv af, så de næste bryg smager jævnt. Grøn, hvid, gul, sort, aromatiseret og urtete skylles ikke — deres sarte blade og duft er bedst fra første kop, så det ville være spild at hælde den ud."
+    },
+    {
      "h": "Omtrentlige oxidationsområder",
      "p": "Oxidation beskrives ofte omtrentligt som grøn te 0 %, hvid 5-10 %, gul 10-20 %, oolong 10-70 % og sort 80-100 %. Dette er omtrentlige vejledninger, der varierer efter producent og region, og mørk te klassificeres ved mikrobiel efterfermentering snarere end oxidation. Inden for oolong oxiderer friske, duftende stilarter let, mens Oriental Beauty oxiderer meget mere."
     }
@@ -2427,6 +2511,10 @@ window.TEAFaiCulture = [
       "Granen, wortels en fruit geroosterd of gedroogd in plaats van de theestruik, en bloemen en bladeren zoals ze zijn getrokken — cafeïnevrij, altijd bij de hand.",
       "Oxidatie Geen · cafeïnevrij · Water 90~100℃ · Blad · water 3g / 200ml · Eerste trek 5 min"
      ]
+    },
+    {
+     "h": "Bladeren spoelen (eerste aftreksel weggooien) of niet",
+     "p": "Pu'er, oolong en donkere thee worden eerst gespoeld: een korte eerste schenking wekt gerolde of geperste bladeren en wast stof weg, zodat volgende aftreksels gelijkmatig smaken. Groene, witte, gele, zwarte, gearomatiseerde en kruidenthee worden niet gespoeld — hun tere bladeren en aroma zijn vanaf het eerste kopje op hun best, weggooien zou zonde zijn."
     },
     {
      "h": "Grove oxidatiebereiken",
@@ -2504,6 +2592,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Płukanie liści (wylewanie pierwszego parzenia)",
+     "p": "Pu'er, oolong i ciemną herbatę warto najpierw przepłukać: krótkie pierwsze zalanie budzi zwinięte lub sprasowane liście i spłukuje kurz, dzięki czemu kolejne parzenia smakują równomiernie. Zielonej, białej, żółtej, czarnej, aromatyzowanej i ziołowej herbaty się nie płucze — ich delikatne liście i aromat są najlepsze od pierwszej filiżanki, więc wylewanie byłoby stratą."
+    },
+    {
      "h": "Przybliżone zakresy utleniania",
      "p": "Utlenianie często opisuje się w przybliżeniu jako zielona herbata 0%, biała 5–10%, żółta 10–20%, oolong 10–70%, a czarna 80–100%. Są to przybliżone wskazówki różniące się w zależności od producenta i regionu, a ciemną herbatę klasyfikuje się według mikrobiologicznej fermentacji wtórnej, a nie utleniania. W obrębie oolonga świeże, pachnące style utleniają się lekko, natomiast Oriental Beauty utlenia się znacznie bardziej."
     }
@@ -2577,6 +2669,10 @@ window.TEAFaiCulture = [
       "Spannmål, rötter och frukt rostade eller torkade i stället för tebusken, och blommor och blad dragna som de är — koffeinfritt, alltid till hands.",
       "Oxidation Ingen · koffeinfritt · Vatten 90–100 ℃ · Blad · vatten 3 g / 200 ml · Första dragning 5 min"
      ]
+    },
+    {
+     "h": "Skölja bladen (hälla bort första bryggningen) eller inte",
+     "p": "Pu'er, oolong och mörkt te sköljs först: en kort första hällning väcker rullade eller pressade blad och tvättar bort damm, så att följande bryggningar smakar jämnt. Grönt, vitt, gult, svart, smaksatt och örtte sköljs inte — deras späda blad och arom är bäst redan från första koppen, så att hälla bort den vore slöseri."
     },
     {
      "h": "Ungefärliga oxidationsintervall",
@@ -2654,6 +2750,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Huuhdellaanko lehdet (heitetäänkö ensimmäinen haudutus pois)",
+     "p": "Pu'er, oolong ja tumma tee huuhdellaan ensin: lyhyt ensimmäinen kaato herättää käärityt tai puristetut lehdet ja pesee pölyn pois, jotta seuraavat haudutukset maistuvat tasaisesti. Vihreää, valkoista, keltaista, mustaa, maustettua ja yrttiteetä ei huuhdella — niiden herkät lehdet ja tuoksu ovat parhaimmillaan jo ensimmäisestä kupista, pois heittäminen olisi hukkaa."
+    },
+    {
      "h": "Karkeat hapettumisalueet",
      "p": "Hapettuminen kuvataan usein karkeasti vihreäksi teeksi 0 %, valkoiseksi 5–10 %, keltaiseksi 10–20 %, oolongiksi 10–70 % ja mustaksi 80–100 %. Nämä ovat likimääräisiä ohjeita, jotka vaihtelevat valmistajan ja alueen mukaan, ja tumma tee luokitellaan mikrobisen jälkikäymisen eikä hapettumisen perusteella. Oolongin sisällä tuoreet tuoksuvat tyylit hapettuvat kevyesti, kun taas Oriental Beauty hapettuu paljon enemmän."
     }
@@ -2727,6 +2827,10 @@ window.TEAFaiCulture = [
       "គ្រាប់ធញ្ញជាតិ ឫស និងផ្លែឈើដុត ឬស្ងួតជំនួសដើមតែ និងផ្កា និងស្លឹកត្រាំដូចដែលវាជា — គ្មានកាហ្វេអ៊ីន តែងតែនៅដៃ។",
       "ការកត់សុី គ្មាន · គ្មានកាហ្វេអ៊ីន · ទឹក 90~100℃ · ស្លឹក · ទឹក 3g / 200ml · ត្រាំលើកដំបូង 5 នាទី"
      ]
+    },
+    {
+     "h": "តើគួរលាងស្លឹកតែ (ចាក់ទឹកដំបូងចោល) ដែរឬទេ",
+     "p": "តែភូអ៊ែរ អ៊ូឡុង និងតែខ្មៅ គួរលាងមុន៖ ការចាក់ទឹកដំបូងខ្លីៗ ជួយដាស់ស្លឹកដែលរមូរ ឬសង្កត់ និងលាងធូលី ដើម្បីឱ្យការឆុងបន្ទាប់មានរសជាតិស្មើគ្នា។ តែបៃតង តែស តែលឿង តែក្រហម តែក្រអូប និងតែរុក្ខជាតិ មិនចាំបាច់លាងទេ ព្រោះស្លឹកទន់ និងក្លិនក្រអូបល្អបំផុតតាំងពីពែងដំបូង ចាក់ចោលគឺខ្ជះខ្ជាយ។"
     },
     {
      "h": "ជួរការកត់សុីប្រហាក់ប្រហែល",
@@ -2804,6 +2908,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Навчийг угаах (эхний усыг асгах) хэрэгтэй юу",
+     "p": "Пуэр, улун болон хар цайг эхлээд угаах нь зүйтэй: богино эхний асгалт нь хуйларсан эсвэл шахагдсан навчийг сэрээж, тоосыг угаадаг тул дараагийн хандалтууд жигд амттай болдог. Ногоон, цагаан, шар, улаан, үнэрт болон ургамлын цайг угаадаггүй — эмзэг навч, үнэр нь эхний аяганаас л хамгийн сайн байдаг тул асгах нь хайран."
+    },
+    {
      "h": "Исэлдэлтийн ойролцоо хүрээ",
      "p": "Исэлдэлтийг ихэвчлэн ойролцоогоор ногоон цай 0%, цагаан 5–10%, шар 10–20%, улонг 10–70%, хар 80–100% гэж дүрсэлдэг. Эдгээр нь үйлдвэрлэгч, бүс нутгаас хамааран өөрчлөгддөг ойролцоо чиглүүлэгч бөгөөд бараан цайг исэлдэлтээр биш бичил биетний дараах исгэлтээр ангилдаг. Улонг дотор шинэхэн үнэрт хэв маяг хөнгөн исэлддэг бол Дорнын гоо үзэсгэлэн хамаагүй их исэлддэг."
     }
@@ -2877,6 +2985,10 @@ window.TEAFaiCulture = [
       "လက်ဖက်ချုံအစား လှော်ထားသော သို့မဟုတ် အခြောက်ခံထားသော စပါးများ၊ အမြစ်များနှင့် အသီးများနှင့် ပန်းများနှင့် အရွက်များကို ရှိသည့်အတိုင်း နှပ်ထားသည် — ကဖိန်းမပါ၊ အမြဲတမ်း လက်လှမ်းမီသည်။",
       "အောက်ဆီဒေးရှင်း မရှိ · ကဖိန်းမပါ · ရေ ၉၀~၁၀၀°C · အရွက် · ရေ ၃ဂရမ် / ၂၀၀မီလီလီတာ · ပထမ နှပ်ချိန် ၅ မိနစ်"
      ]
+    },
+    {
+     "h": "လက်ဖက်ရွက်ဆေးခြင်း (ပထမရေကို သွန်ခြင်း) လုပ်သင့်သလား",
+     "p": "ဖူအာ၊ အူလုံနှင့် အမည်းရောင်လက်ဖက်ရည်တို့ကို အရင်ဆေးသင့်သည်။ ပထမရေတိုတိုလောင်းခြင်းက လိပ်နေသော သို့မဟုတ် ဖိထားသောအရွက်များကို နိုးထစေပြီး ဖုန်မှုန့်များကို ဆေးချပေးသဖြင့် နောက်အကြိမ်များတွင် အရသာညီညာသည်။ အစိမ်း၊ အဖြူ၊ အဝါ၊ အနီ၊ အနံ့သွင်းနှင့် ဆေးဖက်ဝင်လက်ဖက်ရည်များကိုမူ မဆေးပါ — နူးညံ့သောအရွက်နှင့် ရနံ့သည် ပထမခွက်ကတည်းက ကောင်းသဖြင့် သွန်ပစ်လျှင် နှမြောစရာဖြစ်သည်။"
     },
     {
      "h": "ကြမ်းတမ်းသော အောက်ဆီဒေးရှင်း အပိုင်းအခြားများ",
@@ -2954,6 +3066,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "שטיפת העלים (שפיכת החליטה הראשונה) — כן או לא",
+     "p": "את הפו־אר, האולונג והתה הכהה כדאי לשטוף קודם: מזיגה ראשונה קצרה מעירה עלים מגולגלים או דחוסים ושוטפת אבק, כך שהחליטות הבאות אחידות בטעם. תה ירוק, לבן, צהוב, שחור, מבושם וצמחים לא שוטפים — העלים העדינים והניחוח שלהם במיטבם כבר מהכוס הראשונה, וחבל לשפוך אותה."
+    },
+    {
      "h": "טווחי חמצון גסים",
      "p": "חמצון מתואר לעתים קרובות בערך כתה ירוק 0%, לבן 5-10%, צהוב 10-20%, אולונג 10-70% ושחור 80-100%. אלה מדריכים מקורבים המשתנים לפי יצרן ואזור, ותה כהה מסווג לפי תסיסה מיקרוביאלית לאחרית ולא לפי חמצון. בתוך האולונג, סגנונות ריחניים טריים מתחמצנים קלות בעוד יופי מזרחי מתחמצן הרבה יותר."
     }
@@ -3027,6 +3143,10 @@ window.TEAFaiCulture = [
       "Mga butil, ugat, at prutas na inihaw o tinuyo sa halip ng palumpong ng tsaa, at mga bulaklak at dahong ibinabad kung ano sila — walang caffeine, laging abot-kamay.",
       "Oxidation Wala · walang caffeine · Tubig 90~100℃ · Dahon · tubig 3g / 200ml · Unang pagbabad 5 min"
      ]
+    },
+    {
+     "h": "Dapat bang banlawan ang dahon (itapon ang unang timpla)",
+     "p": "Ang pu'er, oolong, at dark tea ay mas mainam banlawan muna: ang maikling unang buhos ay gumigising sa nakarolyo o siksik na dahon at naghuhugas ng alikabok, kaya pantay ang lasa ng susunod na timpla. Ang green, white, yellow, black, scented, at herbal tea ay hindi binabanlawan — ang maselang dahon at bango nito ay pinakamainam na mula sa unang tasa, kaya sayang kung itatapon."
     },
     {
      "h": "Magaspang na saklaw ng oxidation",
@@ -3104,6 +3224,10 @@ window.TEAFaiCulture = [
      ]
     },
     {
+     "h": "Kuoshwa kwa majani (kumwaga mchemsho wa kwanza)",
+     "p": "Pu'er, oolong na chai nyeusi ni bora kuoshwa kwanza: kumwaga kwa kwanza kwa muda mfupi huamsha majani yaliyojikunja au kubanwa na kuosha vumbi, ili michmsho inayofuata iwe na ladha sawa. Chai ya kijani, nyeupe, njano, nyeusi, yenye harufu na ya mitishamba haioshwi — majani yake laini na harufu yake ni bora tangu kikombe cha kwanza, hivyo kumwaga ni kupoteza."
+    },
+    {
      "h": "Masafa ya uoksidishaji ya takriban",
      "p": "Uoksidishaji mara nyingi huelezwa kwa takriban kama chai ya kijani 0%, nyeupe 5-10%, njano 10-20%, oolong 10-70%, na nyeusi 80-100%. Hizi ni miongozo ya takriban inayobadilika kwa mtengenezaji na eneo, na chai nyeusi nzito huainishwa kwa uchachushaji wa baadaye wa vijidudu badala ya uoksidishaji. Ndani ya oolong, mitindo safi yenye harufu huoksidishwa kidogo ilhali Oriental Beauty huoksidishwa zaidi sana."
     }
@@ -3177,6 +3301,10 @@ window.TEAFaiCulture = [
       "চা ঝোপের বদলে ভাজা বা শুকানো শস্য, শিকড় ও ফল, এবং যেমন আছে তেমন ভেজানো ফুল ও পাতা—ক্যাফেইনমুক্ত, সবসময় হাতের কাছে।",
       "জারণ নেই · ক্যাফেইনমুক্ত · পানি 90~100℃ · পাতা · পানি 3g / 200ml · প্রথম ভেজানো 5 মিনিট"
      ]
+    },
+    {
+     "h": "পাতা ধোয়া (প্রথম পানি ফেলে দেওয়া) উচিত কি না",
+     "p": "পুয়ের, উলং ও গাঢ় চা প্রথমে ধুয়ে নেওয়া ভালো: সংক্ষিপ্ত প্রথম পানি গোটানো বা চাপা পাতাকে জাগিয়ে তোলে ও ধুলো ধুয়ে দেয়, ফলে পরের বার স্বাদ সমান হয়। সবুজ, সাদা, হলুদ, কালো, সুগন্ধি ও হার্বাল চা ধোয়া হয় না — এদের কোমল পাতা ও সুগন্ধ প্রথম কাপ থেকেই সেরা, ফেলে দিলে অপচয় হবে।"
     },
     {
      "h": "মোটামুটি জারণের পরিসর",
