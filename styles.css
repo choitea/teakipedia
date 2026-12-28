@@ -7099,12 +7099,20 @@ h3 {
   margin-top: 18px;
 }
 
+/* 제목을 하얗게 보이게 카드 바탕을 짙은 녹색으로 둔다(2026-12-28 CHOI).
+   라이트/다크 모두 같은 짙은 바탕이라 흰 제목·설명 대비가 유지된다. */
 .gq-card {
   border-color: var(--amber-light);
+  background: #243e32;
 }
 
 .gq-card b {
   font-size: 17px;
+  color: #fff8ee;
+}
+
+.gq-card .culture-card-txt > span {
+  color: #d8d2c0;
 }
 
 .gq-imgwrap {
@@ -7165,7 +7173,7 @@ h3 {
 .gq-card .gq-cta {
   margin-top: auto;
   padding-top: 10px;
-  color: var(--amber);
+  color: #e7c084;
   font-weight: 700;
 }
 
