@@ -2676,16 +2676,27 @@
       span.style.fontSize = "";
       var avail = span.clientWidth;
       if (!avail) continue; /* 상단 메뉴 화면에서는 하단 바가 숨겨져 있음 */
-      var need = span.scrollWidth;
-      if (need <= avail + 0.5) continue;
-      var base = parseFloat(window.getComputedStyle(span).fontSize) || 0;
-      if (!base) continue;
-      var size = Math.max(9, Math.floor(base * avail / need * 10) / 10);
-      span.style.fontSize = size + "px";
-      /* 반올림·자간 때문에 아직 넘치면 한 번 더 비율로 줄입니다 */
-      if (span.scrollWidth > span.clientWidth + 0.5 && span.clientWidth) {
-        size = Math.max(9, Math.floor(size * span.clientWidth / span.scrollWidth * 10) / 10);
+      /* 가운데 정렬이라 scrollWidth는 넘친 만큼을 절반만 세어 실제보다
+         작게 나옵니다(Theecultuur의 r, Community의 y가 잘렸음).
+         글자 범위(Range)의 실제 너비로 재고, 양옆 2px씩 여유를 둡니다. */
+      var target = Math.max(0, avail - 4);
+      var textWidth = function () {
+        try {
+          var range = document.createRange();
+          range.selectNodeContents(span);
+          return range.getBoundingClientRect().width;
+        } catch (e) {
+          return span.scrollWidth;
+        }
+      };
+      var need = textWidth();
+      if (need <= target) continue;
+      var size = parseFloat(window.getComputedStyle(span).fontSize) || 0;
+      if (!size) continue;
+      for (var k = 0; k < 5 && need > target && size > 9; k++) {
+        size = Math.max(9, Math.floor(size * target / need * 10) / 10);
         span.style.fontSize = size + "px";
+        need = textWidth();
       }
     }
   }
