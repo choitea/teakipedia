@@ -8407,7 +8407,9 @@ h3 {
 }
 .topnav .lens-nav-btn:hover,
 .topnav .lens-nav-btn[aria-expanded="true"] { background: var(--amber); color: #fffdf8; }
-.topnav .lens-nav-btn svg { width: 22px; height: 22px; }
+/* 넓은 화면 글자 메뉴 아이콘 숨김(.topnav .tab svg)이 카메라 아이콘까지
+   숨기지 않게 display를 되살립니다. 이 버튼은 아이콘만 있는 원형입니다. */
+.topnav .lens-nav-btn svg { display: block; width: 22px; height: 22px; }
 @media (max-width: 374px) {
   .tabbar { grid-template-columns: repeat(3, 1fr) 58px repeat(3, 1fr); }
   .lens-center-circle { width: 42px; height: 42px; }
