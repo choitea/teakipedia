@@ -820,7 +820,7 @@
       <!-- ───────── 차 지식 퀴즈 (다우부터) ───────── -->
       <section class="view" id="view-exam" aria-label="차 지식 퀴즈" data-i18n-aria="exam.title">
         <div class="quiz-top">
-          <button class="quiz-back" type="button" id="examBack" aria-label="차 백과로 돌아가기" data-i18n-aria="exam.toGuide">
+          <button class="quiz-back" type="button" id="examBack" aria-label="차 문화로 돌아가기" data-i18n-aria="exam.toCulture">
             <svg width="17" height="17"><use href="#ic-arrow" /></svg>
           </button>
           <div class="quiz-progress" role="group" aria-label="진행 상황" data-i18n-aria="quiz.a11yProgress">
@@ -1212,9 +1212,9 @@
              일만 먼저 시작해 직렬 대기를 없앱니다. */
           preload("plum-lotus.js?v=4");
           preload("daily-tea-20261226.js?v=2");
-          preload("app.js?v=1357");
+          preload("app.js?v=1358");
           Promise.all([
-            load("i18n.js?v=1270"),
+            load("i18n.js?v=1271"),
             load("data.js?v=1979")
           ])
             .then(function (ok) {
@@ -1227,7 +1227,7 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1357");
+              return load("app.js?v=1358");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }

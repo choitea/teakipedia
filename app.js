@@ -9999,7 +9999,7 @@
     var eback = $("#examBack");
     if (eback)
       eback.addEventListener("click", function () {
-        go("guide");
+        go("culture");
       });
   }
 
