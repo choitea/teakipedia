@@ -12032,7 +12032,29 @@ html[data-inapp] {
   display: block;
   flex: 0 0 auto;
 }
+/* 하단 메뉴 글자 위아래 잘림 수정 (2026-12-28 CHOI):
+   이름 칸 13px 고정은 실제 글자 크기(일반 폰 18px·길쭉한 폰 27px)보다
+   낮아 글자 위아래가 잘렸습니다. 화면 종류별 글자 크기에 맞는 고정
+   높이로 두어 긴 이름 폰트를 줄여도 아이콘 높이는 그대로입니다. */
 .tabbar .tab span {
-  height: 13px;
-  line-height: 13px;
+  height: 32px;
+  line-height: 32px;
+}
+@media (max-width: 374px) {
+  .tabbar .tab span {
+    height: 29px;
+    line-height: 29px;
+  }
+}
+@media (max-width: 899px) and (min-aspect-ratio: 48/100) {
+  .tabbar .tab span {
+    height: 22px;
+    line-height: 22px;
+  }
+}
+@media (max-width: 374px) and (min-aspect-ratio: 48/100) {
+  .tabbar .tab span {
+    height: 20px;
+    line-height: 20px;
+  }
 }
