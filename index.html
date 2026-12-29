@@ -1213,6 +1213,7 @@
           preload("plum-lotus.js?v=4");
           preload("daily-tea-20261226.js?v=2");
           preload("daily-tea-20261229.js?v=1");
+          preload("daily-tea-20261229b.js?v=1");
           preload("app.js?v=1362");
           Promise.all([
             load("i18n.js?v=1272"),
@@ -1232,6 +1233,10 @@
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
+              return load("daily-tea-20261229b.js?v=1");
+            })
+            .then(function (ok) {
+              if (ok === false) { showOffline(); return false; }
               return load("app.js?v=1362");
             })
             .then(function (ok) {
@@ -1248,7 +1253,7 @@
                 document.head.appendChild(font);
                 Promise.all([
                   load("supabase-adapter.js?v=1184"),
-                  load("sensory.js?v=10"),
+                  load("sensory.js?v=11"),
                   load("features.js?v=1068"),
                   load("quotes.js?v=1")
                 ]).then(function () {
