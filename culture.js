@@ -8340,6 +8340,14 @@ window.TEAFaiCulture = [
   "body": {
    "ar": [
     {
+     "h": "قاعدة تنسيق الشاي مع الوجبات الخفيفة في سطر واحد",
+     "p": "الشاي الأخضر = وجبات حلوة · الشاي الأصفر = وجبات محمّصة عطرة · الشاي الأبيض = وجبات خفيفة · الأولونغ = مكسرات · الشاي الأسود = وجبات حامضة · الشاي الداكن = وجبات لحم"
+    },
+    {
+     "h": "لماذا تنجح هذه التنسيقات",
+     "p": "قبض الشاي الأخضر المنعش ينظّف حلاوة البسكويت الحلو أو الفواكه المجففة فيُبرز كلٌّ منهما الآخر. الشاي الأصفر ألطف وأكثر تحميصًا من الأخضر، فيناسب كعك الأرز المشوي أو الياكغوا الخفيف قليل الحلاوة، بينما يحتاج الشاي الأبيض الرقيق إلى وجبات خفيفة مثل الوافل أو المقرمشات حتى لا تُحجب رائحته. رائحة الأولونغ المحمّصة وقوامه يناسبان غنى الفول السوداني والمكاديميا وبذور دوار الشمس، والشاي الأسود القوي يوازن حموضة الزعرور أو البرقوق المجفف. قوام الشاي الداكن الثقيل وقبضه يغسلان دهن وملح وجبات اللحم مثل اللحم المجفف. عند تجهيز طاولة الشاي، سخّن الأدوات بالماء الساخن أولًا حتى لا يبرد الشاي بسرعة، وقدّم الوجبات بكميات صغيرة لا تطغى على الشاي."
+    },
+    {
      "h": "القبض يقطع الدهن",
      "p": "تانينات الشاي تنظّف الدهن من الحنك، لذا تناسب الشايات كاملة القوام مثل البو-إر والأولونغ اللحوم الدسمة والمقليات. وعادة تقديم الشاي مع الديم سم في الصين تتبع المنطق نفسه."
     },
@@ -8353,6 +8361,14 @@ window.TEAFaiCulture = [
     }
    ],
    "da": [
+    {
+     "h": "Reglen for te og snacks på én linje",
+     "p": "Grøn te = søde snacks · Gul te = ristede snacks · Hvid te = lette snacks · Oolong = nødder · Sort te = syrlige snacks · Mørk te = kødsnacks"
+    },
+    {
+     "h": "Hvorfor disse kombinationer virker",
+     "p": "Grøn tes friske astringens rydder op i sødmen fra søde kiks eller tørret frugt, så de løfter hinanden. Gul te er blødere og mere ristet end grøn og passer til lette, let søde grillede riskager eller yakgwa, mens delikat hvid te har brug for lette snacks som vafler eller kiks, så aromaen ikke dækkes. Oolongs ristede aroma og krop passer til rigdommen af jordnødder, macadamia og solsikkefrø, og stærk sort te balancerer syren fra hvidtjørn eller tørrede blommer. Mørk tes tunge krop og astringens vasker fedt og salt væk fra kødsnacks som jerky. Varm redskaberne med varmt vand først, når du dækker tebordet, så teen ikke køler for hurtigt, og server snacks i små mængder, der aldrig overdøver teen."
+    },
     {
      "h": "Sammensnerpning skærer igennem fedt",
      "p": "Teens tanniner renser fedt fra ganen, så fyldige teer som pu-erh og oolong passer til fedt kød og stegt mad. Den kinesiske skik at servere te til dim sum følger samme logik."
@@ -8368,6 +8384,14 @@ window.TEAFaiCulture = [
    ],
    "de": [
     {
+     "h": "Die Snack-Pairing-Regel in einer Zeile",
+     "p": "Grüner Tee = süße Snacks · Gelber Tee = geröstete Snacks · Weißer Tee = leichte Snacks · Oolong = Nüsse · Schwarzer Tee = säuerliche Snacks · Dunkler Tee = Fleischsnacks"
+    },
+    {
+     "h": "Warum diese Paarungen funktionieren",
+     "p": "Die frische Adstringenz von grünem Tee räumt die Süße von süßen Keksen oder Trockenfrüchten auf, sodass beide einander hervorheben. Gelber Tee ist weicher und gerösteter als grüner und passt zu leichten, leicht süßen gegrillten Reiskuchen oder Yakgwa, während zarter weißer Tee leichte Snacks wie Waffeln oder Cracker braucht, damit sein Aroma nicht verdeckt wird. Röstaroma und Körper von Oolong passen zum Reichtum von Erdnüssen, Macadamia und Sonnenblumenkernen, und starker schwarzer Tee gleicht die Säure von Weißdorn oder Trockenpflaumen aus. Schwerer Körper und Adstringenz von dunklem Tee waschen Fett und Salz von Fleischsnacks wie Jerky weg. Wärmen Sie beim Decken des Teetischs die Geräte zuerst mit heißem Wasser, damit der Tee nicht zu schnell abkühlt, und servieren Sie Snacks in kleinen Mengen, die den Tee nie überdecken."
+    },
+    {
      "h": "Adstringenz schneidet Fett",
      "p": "Teetannine reinigen den Gaumen von Fett, daher passen vollmundige Tees wie Pu-Erh und Oolong zu fettem Fleisch und frittiertem Essen. Der chinesische Brauch, Tee zu Dim Sum zu servieren, folgt derselben Logik."
     },
@@ -8381,6 +8405,14 @@ window.TEAFaiCulture = [
     }
    ],
    "en": [
+    {
+     "h": "The snack-pairing rule in one line",
+     "p": "Green tea = sweet snacks · Yellow tea = toasty snacks · White tea = plain snacks · Oolong = nuts · Black tea = tart snacks · Dark tea = meat snacks"
+    },
+    {
+     "h": "Why these pairings work",
+     "p": "Green tea's fresh astringency tidies up the sweetness of sweet biscuits or dried fruit, so each lifts the other. Yellow tea is softer and toastier than green, suiting plain, gently sweet bites like grilled rice cakes or yakgwa, while delicate white tea needs mild snacks such as waffles or crackers so its aroma is not covered. Oolong's roasted aroma and body match the savoury richness of peanuts, macadamias and sunflower seeds, and strong black tea balances the acidity of tart snacks like hawthorn or dried plums. Dark tea's heavy body and tannins wash away the fat and salt of meat snacks such as jerky. When setting the tea table, warm the teaware with hot water first so the tea does not cool too quickly, and serve snacks in small amounts that never overpower the tea."
+    },
     {
      "h": "Astringency cuts fat",
      "p": "Tea tannins clear fat from the palate, so full-bodied teas like pu-erh and oolong suit rich meat and fried food. The Chinese custom of serving tea with dim sum follows the same logic."
@@ -8396,6 +8428,14 @@ window.TEAFaiCulture = [
    ],
    "es": [
     {
+     "h": "La regla del maridaje de té y aperitivos en una línea",
+     "p": "Té verde = aperitivos dulces · Té amarillo = aperitivos tostados · Té blanco = aperitivos ligeros · Oolong = frutos secos · Té negro = aperitivos ácidos · Té oscuro = aperitivos de carne"
+    },
+    {
+     "h": "Por qué funcionan estos maridajes",
+     "p": "La astringencia fresca del té verde limpia el dulzor de las galletas dulces o la fruta deshidratada, y cada uno realza al otro. El té amarillo es más suave y tostado que el verde, ideal para pasteles de arroz a la plancha o yakgwa ligeros y poco dulces, mientras que el delicado té blanco necesita aperitivos ligeros como gofres o galletas saladas para que su aroma no quede tapado. El aroma tostado y el cuerpo del oolong combinan con la riqueza de cacahuetes, macadamias y semillas de girasol, y el té negro fuerte equilibra la acidez del espino o las ciruelas secas. El cuerpo pesado y la astringencia del té oscuro lavan la grasa y la sal de aperitivos de carne como la cecina. Al preparar la mesa del té, caliente primero los utensilios con agua caliente para que el té no se enfríe rápido, y sirva los aperitivos en poca cantidad para que nunca dominen el té."
+    },
+    {
      "h": "La astringencia corta la grasa",
      "p": "Los taninos del té limpian la grasa del paladar, así que los tés con cuerpo como el pu-erh y el oolong convienen a carnes grasas y frituras. La costumbre china de servir té con dim sum sigue la misma lógica."
     },
@@ -8409,6 +8449,14 @@ window.TEAFaiCulture = [
     }
    ],
    "fi": [
+    {
+     "h": "Teen ja naposteltavien yhdistämissääntö yhdellä rivillä",
+     "p": "Vihreä tee = makeat naposteltavat · Keltainen tee = paahdetut naposteltavat · Valkoinen tee = kevyet naposteltavat · Oolong = pähkinät · Musta tee = kirpeät naposteltavat · Tumma tee = lihanaposteltavat"
+    },
+    {
+     "h": "Miksi nämä yhdistelmät toimivat",
+     "p": "Vihreän teen raikas supistavuus siivoaa makeiden keksien tai kuivattujen hedelmien makeuden, joten ne nostavat toisiaan. Keltainen tee on vihreää pehmeämpi ja paahdetumpi ja sopii kevyisiin, hieman makeisiin grillattuihin riisikakkuihin tai yakgwaan, kun taas herkkä valkoinen tee tarvitsee kevyitä naposteltavia kuten vohveleita tai keksejä, jotta sen aromi ei peity. Oolongin paahdettu aromi ja runko sopivat maapähkinöiden, makadamioiden ja auringonkukansiementen rikkauteen, ja vahva musta tee tasapainottaa orapihlajan tai kuivattujen luumujen happamuutta. Tumman teen raskas runko ja supistavuus pesevät pois lihanaposteltavien, kuten jerky-lihan, rasvan ja suolan. Lämmitä välineet ensin kuumalla vedellä teepöytää kattaessasi, jotta tee ei jäähty liian nopeasti, ja tarjoile naposteltavia pieninä määrinä, jotka eivät koskaan peitä teetä."
+    },
     {
      "h": "Supistavuus leikkaa rasvan",
      "p": "Teen tanniinit puhdistavat rasvan suulaesta, joten täyteläiset teet, kuten pu-erh ja oolong, sopivat rikkaaseen lihaan ja paistettuun ruokaan. Kiinalainen tapa tarjota teetä dim sumin kanssa noudattaa samaa logiikkaa."
@@ -8424,6 +8472,14 @@ window.TEAFaiCulture = [
    ],
    "fr": [
     {
+     "h": "La règle d'accord thé et en-cas en une ligne",
+     "p": "Thé vert = en-cas sucrés · Thé jaune = en-cas toastés · Thé blanc = en-cas légers · Oolong = fruits à coque · Thé noir = en-cas acidulés · Thé sombre = en-cas de viande"
+    },
+    {
+     "h": "Pourquoi ces accords fonctionnent",
+     "p": "L'astringence fraîche du thé vert nettoie le sucre des biscuits sucrés ou des fruits secs, et chacun met l'autre en valeur. Le thé jaune, plus doux et plus toasté que le vert, convient aux galettes de riz grillées ou au yakgwa légers et peu sucrés, tandis que le thé blanc délicat demande des en-cas légers comme gaufres ou crackers pour que son parfum ne soit pas couvert. L'arôme torréfié et le corps de l'oolong s'accordent à la richesse des cacahuètes, noix de macadamia et graines de tournesol, et le thé noir corsé équilibre l'acidité de l'aubépine ou des prunes séchées. Le corps lourd et l'astringence du thé sombre lavent le gras et le sel des en-cas de viande comme le jerky. Pour dresser la table du thé, réchauffez d'abord les ustensiles à l'eau chaude pour que le thé ne refroidisse pas trop vite, et servez les en-cas en petites quantités qui ne dominent jamais le thé."
+    },
+    {
      "h": "L'astringence coupe le gras",
      "p": "Les tanins du thé nettoient le gras du palais, si bien que les thés corsés comme le pu-erh et l'oolong conviennent aux viandes riches et aux fritures. La coutume chinoise de servir du thé avec les dim sum suit la même logique."
     },
@@ -8437,6 +8493,14 @@ window.TEAFaiCulture = [
     }
    ],
    "hi": [
+    {
+     "h": "नाश्ते के साथ चाय का एक-पंक्ति नियम",
+     "p": "हरी चाय = मीठा नाश्ता · पीली चाय = भुना-सोंधा नाश्ता · सफ़ेद चाय = सादा नाश्ता · ऊलोंग = मेवे · काली चाय = खट्टा नाश्ता · गहरी चाय = मांस का नाश्ता"
+    },
+    {
+     "h": "ये जोड़ियाँ क्यों काम करती हैं",
+     "p": "हरी चाय की ताज़ा कसैलापन मीठी कुकीज़ या सूखे मेवों की मिठास को साफ़ कर देती है, जिससे दोनों एक-दूसरे को उभारते हैं। पीली चाय हरी चाय से नरम और सोंधी होती है, इसलिए सादे, हल्के मीठे भुने चावल के केक या याकग्वा के साथ अच्छी लगती है, जबकि नाज़ुक सफ़ेद चाय के साथ वफ़ल या क्रैकर जैसे हल्के नाश्ते चाहिए ताकि उसकी खुशबू दबे नहीं। ऊलोंग की भुनी खुशबू और भारीपन मूंगफली, मैकाडेमिया और सूरजमुखी के बीजों के स्वाद से मेल खाता है, और तेज़ काली चाय नागफनी या सूखे आलूबुखारे जैसे खट्टे नाश्ते की खटास को संतुलित करती है। गहरी चाय का भारीपन और कसैलापन जर्की जैसे मांस के नाश्ते की चिकनाई और नमक को धो देता है। चाय की मेज़ सजाते समय बर्तनों को पहले गर्म पानी से गरम कर लें ताकि चाय जल्दी ठंडी न हो, और नाश्ता थोड़ी मात्रा में रखें ताकि वह चाय पर हावी न हो।"
+    },
     {
      "h": "कसैलापन वसा को काटता है",
      "p": "चाय के टैनिन तालू से वसा साफ़ करते हैं, इसलिए पुएर और ऊलोंग जैसी भरपूर शरीर वाली चाय समृद्ध मांस और तले हुए भोजन के लिए उपयुक्त हैं। डिम सम के साथ चाय परोसने की चीनी परंपरा भी उसी तर्क का पालन करती है।"
@@ -8452,6 +8516,14 @@ window.TEAFaiCulture = [
    ],
    "ind": [
     {
+     "h": "Aturan pasangan teh dan camilan dalam satu baris",
+     "p": "Teh hijau = camilan manis · Teh kuning = camilan gurih panggang · Teh putih = camilan ringan · Oolong = kacang-kacangan · Teh hitam = camilan asam · Teh gelap = camilan daging"
+    },
+    {
+     "h": "Mengapa pasangan ini cocok",
+     "p": "Rasa sepat segar teh hijau membersihkan manisnya biskuit manis atau buah kering sehingga keduanya saling menonjol. Teh kuning lebih lembut dan gurih panggang daripada teh hijau, cocok dengan kue beras panggang atau yakgwa yang ringan dan sedikit manis, sedangkan teh putih yang halus membutuhkan camilan ringan seperti wafel atau kraker agar aromanya tidak tertutup. Aroma panggang dan body oolong cocok dengan gurihnya kacang tanah, makadamia, dan biji bunga matahari, dan teh hitam pekat menyeimbangkan asamnya hawthorn atau plum kering. Body berat dan rasa sepat teh gelap membilas lemak dan garam camilan daging seperti dendeng. Saat menata meja teh, hangatkan peralatan teh dengan air panas terlebih dahulu agar teh tidak cepat dingin, dan sajikan camilan secukupnya agar tidak mengalahkan teh."
+    },
+    {
      "h": "Kesepatan memotong lemak",
      "p": "Tanin teh membersihkan lemak dari langit-langit mulut, sehingga teh berbadan penuh seperti pu-erh dan teh oolong cocok dengan daging kaya dan makanan gorengan. Kebiasaan Tiongkok menyajikan teh dengan dim sum mengikuti logika yang sama."
     },
@@ -8465,6 +8537,14 @@ window.TEAFaiCulture = [
     }
    ],
    "it": [
+    {
+     "h": "La regola dell'abbinamento tè e snack in una riga",
+     "p": "Tè verde = snack dolci · Tè giallo = snack tostati · Tè bianco = snack leggeri · Oolong = frutta secca · Tè nero = snack aciduli · Tè scuro = snack di carne"
+    },
+    {
+     "h": "Perché questi abbinamenti funzionano",
+     "p": "L'astringenza fresca del tè verde pulisce la dolcezza di biscotti dolci o frutta secca, e ognuno esalta l'altro. Il tè giallo è più morbido e tostato del verde, adatto a tortine di riso grigliate o yakgwa leggeri e poco dolci, mentre il delicato tè bianco richiede snack leggeri come waffle o cracker perché il suo profumo non venga coperto. L'aroma tostato e il corpo dell'oolong si accordano alla ricchezza di arachidi, noci di macadamia e semi di girasole, e il tè nero forte bilancia l'acidità di biancospino o prugne secche. Il corpo pesante e l'astringenza del tè scuro lavano via grasso e sale di snack di carne come il jerky. Nel preparare il tavolo del tè, scaldate prima gli utensili con acqua calda perché il tè non si raffreddi in fretta, e servite gli snack in piccole quantità che non sovrastino mai il tè."
+    },
     {
      "h": "L'astringenza taglia il grasso",
      "p": "I tannini del tè ripuliscono il palato dal grasso, quindi tè corposi come pu-erh e oolong si adattano a carni ricche e fritti. L'usanza cinese di servire il tè con i dim sum segue la stessa logica."
@@ -8480,6 +8560,14 @@ window.TEAFaiCulture = [
    ],
    "ja": [
     {
+     "h": "お茶請けペアリングの合言葉",
+     "p": "緑茶 = 甘いお菓子 · 黄茶 = 香ばしいお菓子 · 白茶 = あっさりしたお菓子 · 烏龍茶 = ナッツ · 紅茶 = 酸っぱいお菓子 · 黒茶 = 肉のおつまみ"
+    },
+    {
+     "h": "なぜ合うのか",
+     "p": "緑茶の爽やかな渋みは、甘いクッキーやドライフルーツの甘さをすっきり整え、互いを引き立てます。黄茶は緑茶より柔らかく香ばしいので、あっさりしてほんのり甘い焼き餅や薬菓（ヤックァ）と相性がよく、繊細な白茶はワッフルやクラッカーのような主張の弱いお菓子と合わせると香りが隠れません。烏龍茶の焙煎香とボディは、ピーナッツ・マカダミア・ひまわりの種などの香ばしさに合い、濃い紅茶はサンザシや干しプラムのような酸味のあるお菓子を受け止めてバランスを取ります。黒茶の重厚なボディと渋みは、ジャーキーのような肉のおつまみの脂と塩気を洗い流します。茶席を整えるときは、茶器を熱いお湯で先に温めてお茶が冷めにくくし、お菓子はお茶より味が強くならないよう少しずつ添えるのがおすすめです。"
+    },
+    {
      "h": "渋みが脂肪を切る",
      "p": "お茶のタンニンは口の中の脂肪をすっきりさせるため、プーアル茶や烏龍茶のようなコクのあるお茶は、濃厚な肉料理や揚げ物に合います。飲茶にお茶を添える中国の習慣も、同じ理屈によるものです。"
     },
@@ -8493,6 +8581,14 @@ window.TEAFaiCulture = [
     }
    ],
    "km": [
+    {
+     "h": "ច្បាប់ផ្គូផ្គងតែជាមួយអាហារសម្រន់ក្នុងមួយជួរ",
+     "p": "តែបៃតង = អាហារផ្អែម · តែលឿង = អាហារក្រអូបលីង · តែស = អាហារស្រាល · អ៊ូឡុង = គ្រាប់ធញ្ញជាតិ · តែខ្មៅ = អាហារជូរ · តែងងឹត = អាហារសាច់"
+    },
+    {
+     "h": "ហេតុអ្វីគូទាំងនេះសមគ្នា",
+     "p": "ភាពចត់ស្រស់របស់តែបៃតងជួយសម្អាតភាពផ្អែមរបស់នំផ្អែម ឬផ្លែឈើស្ងួត ធ្វើឱ្យទាំងពីរលេចធ្លោ។ តែលឿងទន់ និងក្រអូបលីងជាងតែបៃតង ដូច្នេះសមនឹងនំអង្ករដុត ឬយ៉ាក់ក្វាដែលស្រាលផ្អែមបន្តិច រីឯតែសដែលឆ្ងាញ់ត្រូវការអាហារសម្រន់ស្រាលដូចវ៉ាហ្វល ឬនំក្រែកឃើ ដើម្បីកុំឱ្យក្លិនត្រូវបានបិទបាំង។ ក្លិនលីង និងភាពខាប់របស់អ៊ូឡុងសមនឹងរសជាតិរបស់សណ្តែកដី ម៉ាកាដាមៀ និងគ្រាប់ផ្កាឈូករ័ត្ន ហើយតែខ្មៅខាប់ជួយថ្លឹងភាពជូររបស់ផ្លែហថន ឬផ្លាំស្ងួត។ ភាពខាប់ធ្ងន់ និងចត់របស់តែងងឹតលាងជាតិខ្លាញ់ និងប្រៃរបស់សាច់ងៀត។ ពេលរៀបតុតែ សូមកម្តៅឧបករណ៍តែដោយទឹកក្តៅមុន ដើម្បីកុំឱ្យតែត្រជាក់លឿន ហើយដាក់អាហារសម្រន់បន្តិចបន្តួចកុំឱ្យលើសរសជាតិតែ។"
+    },
     {
      "h": "ភាពចត់កាត់ខ្លាញ់",
      "p": "សារធាតុតានីនក្នុងតែលាងខ្លាញ់ចេញពីអណ្តាត ដូច្នេះតែដែលមានភាពធ្ងន់ពេញលេញដូចជាតែពូអឺ និងតែអូលុង សមនឹងសាច់ខ្លាញ់ និងអាហារចៀន។ ទំនៀមចិននៃការផ្តល់តែជាមួយឌីមសាំ ក៏ធ្វើតាមហេតុផលដូចគ្នា។"
@@ -8508,6 +8604,14 @@ window.TEAFaiCulture = [
    ],
    "ko": [
     {
+     "h": "간식 페어링 한 줄 규칙",
+     "p": "녹차 = 단맛 간식 · 황차 = 구수한 간식 · 백차 = 담백한 간식 · 우롱차 = 견과류 · 홍차 = 신맛 간식 · 흑차 = 고기 간식"
+    },
+    {
+     "h": "왜 이렇게 어울릴까",
+     "p": "녹차의 산뜻한 떫음은 단 과자나 말린 과일의 단맛을 깔끔하게 정리해 서로를 살립니다. 황차는 녹차보다 부드럽고 구수해서 담백하면서 살짝 단 구운 떡이나 약과와 결이 맞고, 섬세한 백차는 와플·크래커처럼 맛이 세지 않은 담백한 간식과 함께해야 향이 가려지지 않습니다. 우롱차의 볶은 향과 바디는 땅콩·마카다미아·해바라기씨 같은 견과류의 고소함과 어울리고, 진한 홍차는 산사나 말린 자두처럼 새콤한 간식의 산미를 받아 균형을 잡습니다. 흑차는 묵직한 바디와 떫음이 육포 같은 고기 간식의 기름기와 짠맛을 씻어 줍니다. 찻상을 차릴 때는 다구를 뜨거운 물로 먼저 데워 차가 빨리 식지 않게 하고, 간식은 차보다 맛이 세지 않게 조금씩 곁들이는 것이 좋습니다."
+    },
+    {
      "h": "떫음은 기름을 씻는다",
      "p": "차의 떫은 성분은 입안의 기름기를 정리해 줍니다. 그래서 기름진 고기 요리나 튀김에는 보이차, 우롱차처럼 바디가 있는 차가 잘 맞고, 중국에서 딤섬과 차를 함께 내는 문화도 여기서 이어집니다."
     },
@@ -8521,6 +8625,14 @@ window.TEAFaiCulture = [
     }
    ],
    "mn": [
+    {
+     "h": "Цай ба зуушны хослол нэг мөрөөр",
+     "p": "Ногоон цай = чихэрлэг зууш · Шар цай = шарсан үнэртэй зууш · Цагаан цай = хөнгөн зууш · Улун = самар · Хар цай = исгэлэн зууш · Бараан цай = махны зууш"
+    },
+    {
+     "h": "Эдгээр хослол яагаад зохицдог вэ",
+     "p": "Ногоон цайны шинэхэн гашуун амт нь чихэрлэг жигнэмэг, хатаасан жимсний чихэрлэгийг цэвэрлэж, хоёулаа бие биенээ тодруулна. Шар цай ногоон цайнаас зөөлөн, шарсан үнэртэй тул хөнгөн, бага зэрэг чихэрлэг шарсан будааны бялуу, якгватай зохицно; нарийн цагаан цайны үнэр дарагдахгүйн тулд вафли, жигнэмэг шиг хөнгөн зууш хэрэгтэй. Улунгийн шарсан үнэр, өтгөн бие нь газрын самар, макадамия, наранцэцгийн үрийн баялаг амттай зохицож, хүчтэй хар цай долоогоно, хатаасан чавганы исгэлэнг тэнцвэржүүлнэ. Бараан цайны хүнд бие, гашуун амт нь борц шиг махны зуушны өөх, давсыг угааж өгнө. Цайны ширээ засахдаа цай хурдан хөрөхгүйн тулд хэрэгслийг эхлээд халуун усаар халааж, зуушийг цайг дарахгүй бага хэмжээгээр тавиарай."
+    },
     {
      "h": "Агшаагч чанар өөх тосыг арилгадаг",
      "p": "Цайны таннин амнаас өөх тосыг цэвэрлэдэг тул пуэр, улонг шиг бүрэн биетэй цай өөх тостой мах, шарсан хоолонд тохирдог. Хятадын дим сумтай цай өгөх заншил ч ижил логикийг дагадаг."
@@ -8536,6 +8648,14 @@ window.TEAFaiCulture = [
    ],
    "ms": [
     {
+     "h": "Peraturan padanan teh dan snek dalam satu baris",
+     "p": "Teh hijau = snek manis · Teh kuning = snek panggang beraroma · Teh putih = snek ringan · Oolong = kekacang · Teh hitam = snek masam · Teh gelap = snek daging"
+    },
+    {
+     "h": "Mengapa padanan ini serasi",
+     "p": "Rasa kelat segar teh hijau membersihkan manis biskut manis atau buah kering supaya kedua-duanya terserlah. Teh kuning lebih lembut dan beraroma panggang berbanding teh hijau, sesuai dengan kek beras panggang atau yakgwa yang ringan dan sedikit manis, manakala teh putih yang halus memerlukan snek ringan seperti wafel atau kraker supaya aromanya tidak tertutup. Aroma panggang dan body oolong serasi dengan lemak kacang tanah, makadamia dan biji bunga matahari, dan teh hitam pekat mengimbangi masam hawthorn atau plum kering. Body berat dan rasa kelat teh gelap membilas lemak dan garam snek daging seperti dendeng. Apabila menyediakan meja teh, panaskan peralatan teh dengan air panas dahulu supaya teh tidak cepat sejuk, dan hidangkan snek secukupnya supaya tidak mengatasi teh."
+    },
+    {
      "h": "Kekelatan memotong lemak",
      "p": "Tanin teh membersihkan lemak dari lelangit, jadi teh berbadan penuh seperti pu-erh dan teh oolong sesuai dengan daging kaya dan makanan bergoreng. Adat Cina menghidangkan teh dengan dim sum mengikut logik yang sama."
     },
@@ -8549,6 +8669,14 @@ window.TEAFaiCulture = [
     }
    ],
    "my": [
+    {
+     "h": "လက်ဖက်ရည်နှင့် မုန့်တွဲဖက်မှု တစ်ကြောင်းတည်း စည်းမျဉ်း",
+     "p": "လက်ဖက်စိမ်း = အချိုမုန့် · လက်ဖက်ဝါ = မွှေးကြော်မုန့် · လက်ဖက်ဖြူ = ပေါ့ပါးသောမုန့် · အုလုံ = အစေ့အဆန် · လက်ဖက်မည်း = အချဉ်မုန့် · လက်ဖက်နက် = အသားမုန့်"
+    },
+    {
+     "h": "ဘာကြောင့် လိုက်ဖက်သလဲ",
+     "p": "လက်ဖက်စိမ်း၏ လတ်ဆတ်သော ဖန်မှုသည် ချိုသောကွတ်ကီး သို့မဟုတ် သစ်သီးခြောက်၏ အချိုကို သန့်စင်ပေးပြီး နှစ်ခုစလုံးကို ထင်ရှားစေသည်။ လက်ဖက်ဝါသည် လက်ဖက်စိမ်းထက် နူးညံ့ပြီး မွှေးသောကြောင့် ပေါ့ပါးပြီး အနည်းငယ်ချိုသော ကင်ထားသည့်ဆန်မုန့် သို့မဟုတ် ယက်ဂွာနှင့် လိုက်ဖက်သည်။ နူးညံ့သော လက်ဖက်ဖြူအတွက်မူ ရနံ့မဖုံးအောင် ဝါဖယ် သို့မဟုတ် ခရက်ကာကဲ့သို့ အရသာမပြင်းသော မုန့်လိုသည်။ အုလုံ၏ လှော်ရနံ့နှင့် လေးလံမှုသည် မြေပဲ၊ မက်ကဒေးမီးယားနှင့် နေကြာစေ့၏ အရသာနှင့် ကိုက်ညီပြီး ပြင်းသော လက်ဖက်မည်းသည် တောင်ဇာသီး သို့မဟုတ် ဆီးသီးခြောက်ကဲ့သို့ အချဉ်မုန့်၏ အချဉ်ကို မျှတစေသည်။ လက်ဖက်နက်၏ လေးလံမှုနှင့် ဖန်မှုသည် အသားခြောက်ကဲ့သို့ အသားမုန့်၏ အဆီနှင့် ဆားကို ဆေးကြောပေးသည်။ လက်ဖက်ရည်ဝိုင်း ပြင်ဆင်ရာတွင် လက်ဖက်ရည် မြန်မြန်မအေးအောင် ကိရိယာများကို ရေနွေးဖြင့် အရင်နွှေးထားပြီး မုန့်ကို လက်ဖက်ရည်ထက် အရသာမပြင်းအောင် အနည်းငယ်သာ ချထားပါ။"
+    },
     {
      "h": "ဖန်သက်မှုက အဆီကို ဖြတ်သည်",
      "p": "လက်ဖက် tannin များသည် အာခေါင်မှ အဆီကို သန့်စင်ပေးသဖြင့် pu-erh နှင့် အူလောင်လက်ဖက်ကဲ့သို့သော ပြည့်ဝသော လက်ဖက်များသည် ပြည့်ဝသော အသားနှင့် ကြော်ထားသော အစားအစာနှင့် သင့်တော်သည်။ Dim sum နှင့် လက်ဖက်ရည် တွဲဖက်တည်ခင်းသော တရုတ် ဓလေ့သည် တူညီသော ယုတ္တိကို လိုက်နာသည်။"
@@ -8564,6 +8692,14 @@ window.TEAFaiCulture = [
    ],
    "nl": [
     {
+     "h": "De snackpairingregel in één regel",
+     "p": "Groene thee = zoete snacks · Gele thee = geroosterde snacks · Witte thee = lichte snacks · Oolong = noten · Zwarte thee = zure snacks · Donkere thee = vleessnacks"
+    },
+    {
+     "h": "Waarom deze combinaties werken",
+     "p": "De frisse astringentie van groene thee ruimt de zoetheid van zoete koekjes of gedroogd fruit op, zodat ze elkaar versterken. Gele thee is zachter en geroosterder dan groene en past bij lichte, lichtzoete gegrilde rijstkoekjes of yakgwa, terwijl delicate witte thee lichte snacks zoals wafels of crackers nodig heeft zodat het aroma niet wordt bedekt. Het geroosterde aroma en de body van oolong passen bij de rijkdom van pinda's, macadamia's en zonnebloempitten, en sterke zwarte thee balanceert het zuur van meidoorn of gedroogde pruimen. De zware body en astringentie van donkere thee wassen vet en zout van vleessnacks zoals jerky weg. Verwarm bij het dekken van de theetafel de utensils eerst met heet water zodat de thee niet te snel afkoelt, en serveer snacks in kleine hoeveelheden die de thee nooit overheersen."
+    },
+    {
      "h": "Astringentie snijdt door vet",
      "p": "Theetannines verwijderen vet van het gehemelte, dus volle theeën zoals pu-erh en oolong passen bij rijk vlees en gefrituurd voedsel. De Chinese gewoonte om thee bij dimsum te serveren volgt dezelfde logica."
     },
@@ -8577,6 +8713,14 @@ window.TEAFaiCulture = [
     }
    ],
    "pl": [
+    {
+     "h": "Zasada łączenia herbaty z przekąskami w jednej linijce",
+     "p": "Zielona herbata = słodkie przekąski · Żółta herbata = prażone przekąski · Biała herbata = lekkie przekąski · Oolong = orzechy · Czarna herbata = kwaśne przekąski · Ciemna herbata = przekąski mięsne"
+    },
+    {
+     "h": "Dlaczego te połączenia działają",
+     "p": "Świeża cierpkość zielonej herbaty porządkuje słodycz słodkich ciastek lub suszonych owoców, dzięki czemu wzajemnie się podkreślają. Żółta herbata jest łagodniejsza i bardziej prażona niż zielona, pasuje do lekkich, lekko słodkich grillowanych placków ryżowych lub yakgwa, a delikatna biała herbata potrzebuje lekkich przekąsek, takich jak gofry lub krakersy, aby jej aromat nie został przykryty. Prażony aromat i ciało oolonga pasują do bogactwa orzeszków ziemnych, makadamii i pestek słonecznika, a mocna czarna herbata równoważy kwasowość głogu lub suszonych śliwek. Ciężkie ciało i cierpkość ciemnej herbaty zmywają tłuszcz i sól przekąsek mięsnych, takich jak jerky. Przy nakrywaniu stołu herbacianego najpierw ogrzej naczynia gorącą wodą, aby herbata nie stygła zbyt szybko, i podawaj przekąski w małych ilościach, które nigdy nie przytłoczą herbaty."
+    },
     {
      "h": "Cierpkość przecina tłuszcz",
      "p": "Taniny herbaciane oczyszczają podniebienie z tłuszczu, więc pełne herbaty, jak pu-erh i oolong, pasują do bogatego mięsa i smażonego jedzenia. Chiński zwyczaj podawania herbaty do dim sum podąża za tą samą logiką."
@@ -8592,6 +8736,14 @@ window.TEAFaiCulture = [
    ],
    "pt": [
     {
+     "h": "A regra da harmonização de chá e petiscos numa linha",
+     "p": "Chá verde = petiscos doces · Chá amarelo = petiscos tostados · Chá branco = petiscos leves · Oolong = frutos secos · Chá preto = petiscos ácidos · Chá escuro = petiscos de carne"
+    },
+    {
+     "h": "Por que estas harmonizações funcionam",
+     "p": "A adstringência fresca do chá verde limpa a doçura de biscoitos doces ou frutas secas, e cada um realça o outro. O chá amarelo é mais suave e tostado que o verde, ideal para bolos de arroz grelhados ou yakgwa leves e pouco doces, enquanto o delicado chá branco precisa de petiscos leves como waffles ou bolachas de água e sal para o aroma não ficar coberto. O aroma torrado e o corpo do oolong combinam com a riqueza de amendoins, macadâmias e sementes de girassol, e o chá preto forte equilibra a acidez do espinheiro ou das ameixas secas. O corpo pesado e a adstringência do chá escuro lavam a gordura e o sal de petiscos de carne como o charque. Ao preparar a mesa do chá, aqueça primeiro os utensílios com água quente para o chá não arrefecer depressa, e sirva os petiscos em pouca quantidade para nunca dominarem o chá."
+    },
+    {
      "h": "A adstringência corta a gordura",
      "p": "Os taninos do chá limpam a gordura do paladar, por isso chás encorpados como o pu-erh e o oolong combinam com carnes gordurosas e frituras. O costume chinês de servir chá com dim sum segue a mesma lógica."
     },
@@ -8605,6 +8757,14 @@ window.TEAFaiCulture = [
     }
    ],
    "ru": [
+    {
+     "h": "Правило сочетания чая и закусок в одной строке",
+     "p": "Зелёный чай = сладкие закуски · Жёлтый чай = поджаренные закуски · Белый чай = лёгкие закуски · Улун = орехи · Чёрный чай = кислые закуски · Тёмный чай = мясные закуски"
+    },
+    {
+     "h": "Почему эти сочетания работают",
+     "p": "Свежая терпкость зелёного чая очищает сладость сладкого печенья или сухофруктов, и они подчёркивают друг друга. Жёлтый чай мягче и поджаристее зелёного, подходит к лёгким, слегка сладким жареным рисовым лепёшкам или якгва, а нежному белому чаю нужны лёгкие закуски вроде вафель или крекеров, чтобы аромат не перекрывался. Поджаренный аромат и плотность улуна сочетаются с богатством арахиса, макадамии и семечек подсолнуха, а крепкий чёрный чай уравновешивает кислоту боярышника или чернослива. Тяжёлая плотность и терпкость тёмного чая смывают жир и соль мясных закусок вроде джерки. Накрывая чайный стол, сначала согрейте посуду горячей водой, чтобы чай не остывал быстро, и подавайте закуски понемногу, чтобы они не перебивали чай."
+    },
     {
      "h": "Терпкость режет жир",
      "p": "Танины чая очищают нёбо от жира, поэтому плотные чаи, такие как пуэр и улун, подходят к жирному мясу и жареной еде. Китайский обычай подавать чай с димсамами следует той же логике."
@@ -8620,6 +8780,14 @@ window.TEAFaiCulture = [
    ],
    "sv": [
     {
+     "h": "Regeln för te och snacks i en rad",
+     "p": "Grönt te = söta snacks · Gult te = rostade snacks · Vitt te = lätta snacks · Oolong = nötter · Svart te = syrliga snacks · Mörkt te = köttsnacks"
+    },
+    {
+     "h": "Varför dessa kombinationer fungerar",
+     "p": "Det gröna teets friska strävhet städar upp sötman hos söta kex eller torkad frukt, så att de lyfter varandra. Gult te är mjukare och mer rostat än grönt och passar till lätta, lätt söta grillade riskakor eller yakgwa, medan delikat vitt te behöver lätta snacks som våfflor eller kex så att aromen inte täcks. Oolongens rostade arom och kropp passar till rikedomen hos jordnötter, macadamia och solrosfrön, och starkt svart te balanserar syran hos hagtorn eller torkade plommon. Det mörka teets tunga kropp och strävhet tvättar bort fett och salt från köttsnacks som jerky. Värm redskapen med hett vatten först när du dukar tebordet så att teet inte svalnar för fort, och servera snacks i små mängder som aldrig överröstar teet."
+    },
+    {
      "h": "Strävhet skär igenom fett",
      "p": "Teets tanniner rensar fett från gommen, så fylliga teer som pu-erh och oolong passar fet köttmat och friterad mat. Den kinesiska seden att servera te till dim sum följer samma logik."
     },
@@ -8633,6 +8801,14 @@ window.TEAFaiCulture = [
     }
    ],
    "th": [
+    {
+     "h": "กฎจับคู่ชากับของว่างในบรรทัดเดียว",
+     "p": "ชาเขียว = ของหวาน · ชาเหลือง = ของว่างหอมคั่ว · ชาขาว = ของว่างรสอ่อน · อูหลง = ถั่ว · ชาดำ = ของว่างรสเปรี้ยว · ชาเข้ม (เฮยฉา) = ของว่างเนื้อสัตว์"
+    },
+    {
+     "h": "ทำไมคู่นี้จึงเข้ากัน",
+     "p": "ความฝาดสดชื่นของชาเขียวช่วยตัดความหวานของคุกกี้หวานหรือผลไม้อบแห้ง ทำให้ทั้งสองเด่นขึ้น ชาเหลืองนุ่มและหอมคั่วกว่าชาเขียว จึงเข้ากับเค้กข้าวย่างหรือยักกวา รสอ่อนหวานน้อย ส่วนชาขาวที่ละเอียดอ่อนต้องคู่กับของว่างรสไม่จัดอย่างวาฟเฟิลหรือแครกเกอร์ กลิ่นจึงไม่ถูกกลบ กลิ่นคั่วและบอดี้ของอูหลงเข้ากับความมันของถั่วลิสง แมคคาเดเมีย และเมล็ดทานตะวัน ส่วนชาดำเข้มช่วยบาลานซ์ความเปรี้ยวของซานจาหรือลูกพลัมแห้ง บอดี้หนักและความฝาดของเฮยฉาล้างความมันและความเค็มของเนื้อแห้งได้ดี เวลาจัดโต๊ะชา ให้อุ่นภาชนะชาด้วยน้ำร้อนก่อน ชาจะได้ไม่เย็นเร็ว และเสิร์ฟของว่างแต่น้อยไม่ให้กลบรสชา"
+    },
     {
      "h": "ความฝาดตัดไขมัน",
      "p": "แทนนินในชาชำระไขมันจากเพดานปาก ชาเนื้อแน่นอย่างผู่เอ๋อร์และอู่หลงจึงเหมาะกับเนื้อเข้มข้นและอาหารทอด ประเพณีจีนที่เสิร์ฟชากับติ่มซำก็เป็นไปตามตรรกะเดียวกัน"
@@ -8648,6 +8824,14 @@ window.TEAFaiCulture = [
    ],
    "tur": [
     {
+     "h": "Çay ve atıştırmalık eşleşmesi tek satırda",
+     "p": "Yeşil çay = tatlı atıştırmalık · Sarı çay = kavruk atıştırmalık · Beyaz çay = hafif atıştırmalık · Oolong = kuruyemiş · Siyah çay = ekşi atıştırmalık · Koyu çay = et atıştırmalığı"
+    },
+    {
+     "h": "Bu eşleşmeler neden işe yarıyor",
+     "p": "Yeşil çayın ferah burukluğu, tatlı bisküvi veya kuru meyvenin tatlılığını temizler; böylece ikisi de birbirini öne çıkarır. Sarı çay yeşil çaydan daha yumuşak ve kavruktur, hafif ve az tatlı ızgara pirinç keki veya yakgwa ile uyumludur; narin beyaz çay ise aroması örtülmesin diye waffle veya kraker gibi hafif atıştırmalıklar ister. Oolongun kavruk aroması ve gövdesi yer fıstığı, makademya ve ayçiçeği çekirdeğinin zenginliğine uyar, güçlü siyah çay alıç veya kuru eriğin ekşiliğini dengeler. Koyu çayın ağır gövdesi ve burukluğu, kurutulmuş et gibi et atıştırmalıklarının yağını ve tuzunu yıkar. Çay sofrasını hazırlarken çayın çabuk soğumaması için demliği ve fincanları önce sıcak suyla ısıtın, atıştırmalığı çayı bastırmayacak kadar az servis edin."
+    },
+    {
      "h": "Burukluk yağı keser",
      "p": "Çay tanenleri damaktan yağı temizler, bu yüzden pu-erh ve ulong gibi dolgun gövdeli çaylar zengin et ve kızarmış yiyeceklere uygundur. Çinlilerin dim sum ile çay servis etme geleneği aynı mantığı izler."
     },
@@ -8661,6 +8845,14 @@ window.TEAFaiCulture = [
     }
    ],
    "vi": [
+    {
+     "h": "Quy tắc ghép trà với đồ ăn nhẹ trong một dòng",
+     "p": "Trà xanh = đồ ngọt · Trà vàng = đồ thơm bùi · Trà trắng = đồ thanh nhẹ · Ô long = các loại hạt · Trà đen = đồ chua · Trà tối (hắc trà) = đồ thịt"
+    },
+    {
+     "h": "Vì sao những cặp này hợp nhau",
+     "p": "Vị chát tươi của trà xanh làm gọn vị ngọt của bánh ngọt hay trái cây sấy, khiến cả hai tôn nhau lên. Trà vàng mềm và thơm bùi hơn trà xanh nên hợp với bánh gạo nướng hay yakgwa thanh nhẹ, hơi ngọt; còn trà trắng tinh tế cần đồ ăn nhẹ dịu như bánh waffle hay bánh quy giòn để hương không bị lấn. Hương rang và độ đậm của ô long hợp với vị bùi của đậu phộng, macca và hạt hướng dương, còn trà đen đậm cân bằng độ chua của sơn tra hay mận khô. Độ đậm nặng và vị chát của hắc trà rửa trôi dầu mỡ và vị mặn của thịt khô. Khi bày bàn trà, hãy tráng ấm chén bằng nước nóng trước để trà không nguội nhanh, và dùng đồ ăn nhẹ vừa phải để không lấn át trà."
+    },
     {
      "h": "Vị chát cắt chất béo",
      "p": "Tanin trong trà làm sạch chất béo khỏi vòm miệng, vì vậy trà đậm vị như trà phổ nhĩ và trà ô long phù hợp với thịt béo và món chiên. Phong tục Trung Quốc phục vụ trà với dim sum cũng theo cùng logic."
@@ -8676,6 +8868,14 @@ window.TEAFaiCulture = [
    ],
    "zh-CN": [
     {
+     "h": "茶点搭配一句话规则",
+     "p": "绿茶 = 甜味茶点 · 黄茶 = 香醇茶点 · 白茶 = 清淡茶点 · 乌龙茶 = 坚果 · 红茶 = 酸味茶点 · 黑茶 = 肉类茶点"
+    },
+    {
+     "h": "为什么这样搭配",
+     "p": "绿茶清爽的涩感能收拾甜饼干、果干的甜味，彼此衬托。黄茶比绿茶更柔和香醇，适合清淡微甜的烤年糕、药果；清雅的白茶要配华夫饼、苏打饼干这类味道不重的茶点，香气才不会被盖住。乌龙茶的焙火香与茶汤厚度，和花生、夏威夷果、葵花籽的香脆相合；浓红茶能接住山楂、梅干等酸味茶点的酸度，取得平衡。黑茶厚重的茶汤与涩感，能洗去牛肉干等肉类茶点的油腻与咸味。摆茶席时先用热水温器，避免茶汤凉得太快，茶点少量搭配、不抢茶味为好。"
+    },
+    {
      "h": "涩味洗去油腻",
      "p": "茶的涩味成分能清理口中的油腻。所以油腻的肉类料理或油炸食物，配普洱茶、乌龙茶这样有茶体的茶很合适，中国把点心和茶一起上的文化也源于此。"
     },
@@ -8689,6 +8889,14 @@ window.TEAFaiCulture = [
     }
    ],
    "he": [
+    {
+     "h": "כלל שילוב התה והחטיפים בשורה אחת",
+     "p": "תה ירוק = חטיפים מתוקים · תה צהוב = חטיפים קלויים ריחניים · תה לבן = חטיפים עדינים · אולונג = אגוזים · תה שחור = חטיפים חמצמצים · תה כהה = חטיפי בשר"
+    },
+    {
+     "h": "למה השילובים האלה עובדים",
+     "p": "העפיצות הרעננה של התה הירוק מנקה את מתיקות העוגיות המתוקות או הפירות היבשים, כך שכל אחד מדגיש את האחר. התה הצהוב רך וקלוי יותר מהירוק, ולכן מתאים לעוגות אורז קלויות או יאקגווה עדינים ומעט מתוקים, ואילו התה הלבן העדין זקוק לחטיפים קלים כמו וופל או קרקרים כדי שהניחוח שלו לא יוסתר. הניחוח הקלוי והגוף של האולונג מתאימים לעושר של בוטנים, מקדמיה וגרעיני חמניות, ותה שחור חזק מאזן את החמיצות של עוזרר או שזיפים יבשים. הגוף הכבד והעפיצות של התה הכהה שוטפים את השומן והמלח של חטיפי בשר כמו ג'רקי. כשעורכים שולחן תה, חממו תחילה את הכלים במים חמים כדי שהתה לא יתקרר מהר, והגישו חטיפים בכמות קטנה שלא תאפיל על התה."
+    },
     {
      "h": "עפיצות חותכת שומן",
      "p": "טאנינים בתה מנקים שומן מהחך, ולכן תה מלא גוף כמו פו־אר ואולונג מתאים לבשר עשיר ולאוכל מטוגן. המנהג הסיני להגיש תה עם דים סאם פועל לפי אותו היגיון."
@@ -8704,6 +8912,14 @@ window.TEAFaiCulture = [
    ],
    "tl": [
     {
+     "h": "Tuntunin sa pagpapares ng tsaa at meryenda sa isang linya",
+     "p": "Green tea = matamis na meryenda · Yellow tea = malinamnam na inihaw na meryenda · White tea = magaan na meryenda · Oolong = mani at buto · Black tea = maasim na meryenda · Dark tea = meryendang karne"
+    },
+    {
+     "h": "Bakit bagay ang mga pares na ito",
+     "p": "Nililinis ng sariwang astringency ng green tea ang tamis ng matamis na biskwit o pinatuyong prutas kaya nagtataas ang isa't isa. Mas malambot at mas malinamnam ang yellow tea kaysa green tea, bagay sa magaan at bahagyang matamis na inihaw na rice cake o yakgwa, habang ang maselang white tea ay nangangailangan ng magaan na meryenda tulad ng waffle o cracker upang hindi matabunan ang aroma nito. Bagay ang inihaw na aroma at body ng oolong sa linamnam ng mani, macadamia at buto ng sunflower, at binabalanse ng matapang na black tea ang asim ng hawthorn o pinatuyong plum. Hinuhugasan ng mabigat na body at astringency ng dark tea ang taba at alat ng meryendang karne tulad ng jerky. Sa paghahanda ng mesa ng tsaa, painitin muna ang mga kagamitan sa mainit na tubig upang hindi mabilis lumamig ang tsaa, at maghain ng kaunting meryenda upang hindi ito mangibabaw sa tsaa."
+    },
+    {
      "h": "Tinatanggal ng pagkaasim ang taba",
      "p": "Nililinis ng mga tannin ng tsaa ang taba mula sa panlasa, kaya ang mga tsaa na may buong katawan tulad ng pu-erh at oolong ay angkop sa mamantikang karne at pritong pagkain. Sumusunod sa parehong lohika ang kaugaliang Tsino na maghain ng tsaa kasama ng dim sum."
     },
@@ -8717,6 +8933,14 @@ window.TEAFaiCulture = [
     }
    ],
    "sw": [
+    {
+     "h": "Kanuni ya kuoanisha chai na vitafunwa kwa mstari mmoja",
+     "p": "Chai ya kijani = vitafunwa vitamu · Chai ya njano = vitafunwa vyenye harufu ya kuchoma · Chai nyeupe = vitafunwa vyepesi · Oolong = karanga · Chai nyeusi = vitafunwa vichachu · Chai nzito = vitafunwa vya nyama"
+    },
+    {
+     "h": "Kwa nini jozi hizi zinafaa",
+     "p": "Ukakasi mbichi wa chai ya kijani husafisha utamu wa biskuti tamu au matunda yaliyokaushwa, hivyo kila kimoja humuinua mwenzake. Chai ya njano ni laini na yenye harufu ya kuchoma zaidi kuliko ya kijani, inafaa keki za mchele zilizochomwa au yakgwa nyepesi yenye utamu kidogo, ilhali chai nyeupe nyororo huhitaji vitafunwa vyepesi kama waffle au kraka ili harufu yake isifunikwe. Harufu ya kuchoma na uzito wa oolong huendana na utajiri wa karanga, makadamia na mbegu za alizeti, na chai nyeusi kali husawazisha uchachu wa hawthorn au plamu zilizokaushwa. Uzito na ukakasi wa chai nzito huosha mafuta na chumvi ya vitafunwa vya nyama kama nyama kavu. Unapoandaa meza ya chai, pasha vyombo moto kwa maji ya moto kwanza ili chai isipoe haraka, na toa vitafunwa vichache visivyoizidi chai."
+    },
     {
      "h": "Ukakasi huondoa mafuta",
      "p": "Tanini za chai husafisha mafuta kutoka mdomoni, hivyo chai zenye uzito kamili kama pu-erh na oolong zinafaa nyama yenye mafuta na vyakula vya kukaanga. Desturi ya Wachina ya kutoa chai pamoja na dim sum hufuata mantiki ileile."
@@ -8732,6 +8956,14 @@ window.TEAFaiCulture = [
    ],
    "si": [
     {
+     "h": "තේ කෑම ගැලපීම එක පේළියෙන්",
+     "p": "කොළ තේ = පැණි රස කෑම · කහ තේ = බැදපු සුවඳ කෑම · සුදු තේ = සරල කෑම · ඌලොං = ඇට වර්ග · කළු තේ = ඇඹුල් කෑම · අඳුරු තේ = මස් කෑම"
+    },
+    {
+     "h": "මේ ගැලපීම් වැඩ කරන්නේ ඇයි",
+     "p": "කොළ තේවල නැවුම් කහට ගතිය පැණි බිස්කට් හෝ වියළි පලතුරුවල පැණි රසය පිරිසිදු කර දෙකම ඉස්මතු කරයි. කහ තේ කොළ තේවලට වඩා මෘදු හා බැදපු සුවඳ ඇති නිසා සරල, මඳ පැණි රස බැදපු සහල් කේක් හෝ යක්ග්වා සමඟ ගැලපේ; සියුම් සුදු තේවල සුවඳ වැසී නොයන්න වොෆල් හෝ ක්‍රැකර් වැනි මෘදු කෑම අවශ්‍යය. ඌලොංවල බැදපු සුවඳ හා බර ගතිය රටකජු, මැකඩේමියා හා සූරියකාන්ත ඇටවල රසයට ගැලපේ, තද කළු තේ හෝතෝන් හෝ වියළි ප්ලම් වැනි ඇඹුල් කෑමවල ඇඹුල සමබර කරයි. අඳුරු තේවල බර ගතිය හා කහටය ජර්කි වැනි මස් කෑමවල තෙල් හා ලුණු සෝදා හරියි. තේ මේසය සකසන විට තේ ඉක්මනින් සිසිල් නොවන්න උපකරණ උණු වතුරෙන් පළමුව රත් කරන්න, කෑම තේවලට වඩා බලවත් නොවන ලෙස ස්වල්පයක් තබන්න."
+    },
+    {
      "h": "කහට ගතිය මේදය කපයි",
      "p": "තේ ටැනින් තල්ලෙන් මේදය පිරිසිදු කරන බැවින්, පු-අර් සහ ඌලොං වැනි පූර්ණ ශරීරයක් ඇති තේ පොහොසත් මස් සහ බැදූ ආහාරවලට ගැලපේ. ඩිම් සම සමඟ තේ පිළිගැන්වීමේ චීන සිරිත එකම තර්කය අනුගමනය කරයි."
     },
@@ -8746,6 +8978,14 @@ window.TEAFaiCulture = [
    ],
    "bn": [
     {
+     "h": "চা ও নাস্তার জুটি এক লাইনে",
+     "p": "সবুজ চা = মিষ্টি নাস্তা · হলুদ চা = ভাজা সুগন্ধি নাস্তা · সাদা চা = হালকা নাস্তা · উলং = বাদামজাতীয় · কালো চা = টক নাস্তা · গাঢ় চা = মাংসের নাস্তা"
+    },
+    {
+     "h": "কেন এই জুটিগুলো মানায়",
+     "p": "সবুজ চায়ের সতেজ কষভাব মিষ্টি বিস্কুট বা শুকনো ফলের মিষ্টত্ব পরিষ্কার করে, ফলে দুটোই ফুটে ওঠে। হলুদ চা সবুজ চায়ের চেয়ে নরম ও ভাজা সুগন্ধি, তাই হালকা, সামান্য মিষ্টি ভাজা চালের পিঠা বা ইয়াকগ্বার সঙ্গে মানায়; আর সূক্ষ্ম সাদা চায়ের জন্য ওয়াফল বা ক্র্যাকারের মতো হালকা নাস্তা দরকার যাতে সুগন্ধ ঢাকা না পড়ে। উলংয়ের ভাজা সুগন্ধ ও ভারী ভাব চিনাবাদাম, ম্যাকাডেমিয়া ও সূর্যমুখী বীজের স্বাদের সঙ্গে মেলে, আর কড়া কালো চা হথর্ন বা শুকনো আলুবোখারার টকভাব সামলায়। গাঢ় চায়ের ভারী ভাব ও কষভাব জার্কির মতো মাংসের নাস্তার চর্বি ও লবণ ধুয়ে দেয়। চায়ের টেবিল সাজানোর সময় সরঞ্জাম আগে গরম পানিতে গরম করে নিন যাতে চা দ্রুত ঠান্ডা না হয়, আর নাস্তা অল্প পরিমাণে রাখুন যাতে তা চাকে ছাপিয়ে না যায়।"
+    },
+    {
      "h": "কষায় ভাব চর্বি কাটে",
      "p": "চায়ের ট্যানিন তালু থেকে চর্বি পরিষ্কার করে, তাই পু-এর ও উলংয়ের মতো পূর্ণ দেহের চা সমৃদ্ধ মাংস ও ভাজা খাবারের উপযোগী। ডিম সামের সঙ্গে চা পরিবেশনের চীনা প্রথা একই যুক্তি অনুসরণ করে।"
     },
@@ -8756,6 +8996,50 @@ window.TEAFaiCulture = [
     {
      "h": "সুগন্ধের দিক মেলানো",
      "p": "ফুলের চা হালকা সালাদ ও ফলের মিষ্টান্ন, ধোঁয়াটে চা গ্রিল খাবার এবং ভেষজ চা মসলাদার খাবারের উপযোগী। একক উত্তর নেই; চায়ের সুগন্ধ খাবারের চেয়ে এক ধাপ হালকা বা অনুরূপ রেখে শুরু করুন।"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "茶點搭配一句話規則",
+     "p": "綠茶 = 甜味茶點 · 黃茶 = 香醇茶點 · 白茶 = 清淡茶點 · 烏龍茶 = 堅果 · 紅茶 = 酸味茶點 · 黑茶 = 肉類茶點"
+    },
+    {
+     "h": "為什麼這樣搭配",
+     "p": "綠茶清爽的澀感能收拾甜餅乾、果乾的甜味，彼此襯托。黃茶比綠茶更柔和香醇，適合清淡微甜的烤年糕、藥果；清雅的白茶要配鬆餅、蘇打餅乾這類味道不重的茶點，香氣才不會被蓋住。烏龍茶的焙火香與茶湯厚度，和花生、夏威夷豆、葵花籽的香脆相合；濃紅茶能接住山楂、梅乾等酸味茶點的酸度，取得平衡。黑茶厚重的茶湯與澀感，能洗去牛肉乾等肉類茶點的油膩與鹹味。擺茶席時先用熱水溫器，避免茶湯涼得太快，茶點少量搭配、不搶茶味為好。"
+    },
+    {
+     "h": "澀感能洗去油膩",
+     "p": "茶的澀味成分能整理口中的油膩感。因此，油膩的肉類料理或油炸食物適合配普洱茶、烏龍茶這類茶湯厚實的茶，中國飲茶配點心的文化也由此而來。"
+    },
+    {
+     "h": "甜味配濃茶",
+     "p": "配甜點時，濃紅茶或焙火烏龍能取得平衡。相反，纖細的白茶、綠茶容易被重口味料理蓋住香氣，配清淡食物或單獨品飲比較好。"
+    },
+    {
+     "h": "讓香氣方向一致",
+     "p": "花香茶配清爽沙拉或水果甜點，煙燻香茶配烤物，草本香茶配香料料理，方向一致。沒有標準答案，不妨先以茶香比食物輕一階或相近的感覺來搭配。"
+    }
+   ],
+   "yue": [
+    {
+     "h": "茶點配搭一句講晒",
+     "p": "綠茶 = 甜味茶點 · 黃茶 = 香醇茶點 · 白茶 = 清淡茶點 · 烏龍茶 = 堅果 · 紅茶 = 酸味茶點 · 黑茶 = 肉類茶點"
+    },
+    {
+     "h": "點解咁配",
+     "p": "綠茶清爽嘅澀感可以收拾甜餅乾、果乾嘅甜味，互相襯托。黃茶比綠茶柔和香醇，啱配清淡微甜嘅烤年糕、藥果；清雅嘅白茶要配窩夫、梳打餅呢啲味道唔重嘅茶點，香氣先唔會俾人遮住。烏龍茶嘅焙火香同茶湯厚度，同花生、夏威夷果仁、葵花籽嘅香脆好夾；濃紅茶接得住山楂、梅乾呢啲酸味茶點嘅酸度，攞到平衡。黑茶厚重嘅茶湯同澀感，可以洗走牛肉乾等肉類茶點嘅油膩同鹹味。擺茶席嗰陣先用熱水暖壺暖杯，茶湯冇咁快凍，茶點少量配搭、唔好搶茶味就最好。"
+    },
+    {
+     "h": "澀感洗走油膩",
+     "p": "茶嘅澀味成分可以整理口腔入面嘅油膩感。所以油膩嘅肉類菜式或者炸物，啱配普洱、烏龍呢啲茶湯厚實嘅茶，中國飲茶配點心嘅文化都係咁嚟。"
+    },
+    {
+     "h": "甜味配濃茶",
+     "p": "配甜品嗰陣，濃紅茶或者焙火烏龍可以攞到平衡。相反，纖細嘅白茶、綠茶容易俾重口味菜式遮住香氣，配清淡食物或者齋飲會好啲。"
+    },
+    {
+     "h": "令香氣方向一致",
+     "p": "花香茶配清爽沙律或者生果甜品，煙燻香茶配燒烤，草本香茶配香料菜式，方向一致。冇標準答案，不妨先用茶香比食物輕一級或者相近嘅感覺嚟配搭。"
     }
    ]
   },
