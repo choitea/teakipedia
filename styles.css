@@ -12275,3 +12275,42 @@ html[data-inapp] {
   line-height: 1.55;
 }
 .tabbar-2line .tab .tab-lines > span { letter-spacing: -0.01em; }
+
+/* ---------- 하단 메뉴 가운뎃점 한 줄 (2026-12-29 CHOI) ----------
+   백과·도감, 뉴스·상식, 찻집·타이머, 입점·스토어,
+   기록·커뮤니티, 지도·멤버십. 아이콘·카메라는 그대로 두고
+   글자만 한 줄로 줄여 메뉴바 높이도 한 줄만큼 낮춥니다.
+   긴 외국어 이름은 fitTabbarLabels가 줄 전체 폰트만 줄입니다. */
+.tabbar-2line { min-height: calc(62px + var(--safe-bottom)); }
+.tabbar-2line .tab { min-height: 56px; }
+.tabbar-2line .tab .tab-lines {
+  height: 20px !important;
+  line-height: 20px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+.tabbar-2line .tab .tab-lines > span {
+  display: inline;
+  height: auto !important;
+  line-height: inherit !important;
+  font-size: inherit;
+  white-space: nowrap;
+}
+.tabbar-2line .tab .tab-dot { margin: 0 1px; opacity: .75; }
+.viewport { padding-bottom: calc(78px + var(--safe-bottom)); }
+.toast { bottom: calc(88px + var(--safe-bottom)); }
+@media (max-width: 374px) {
+  .tabbar-2line { min-height: calc(58px + var(--safe-bottom)); }
+  .tabbar-2line .tab { min-height: 52px; }
+  .tabbar-2line .tab .tab-lines { height: 19px !important; line-height: 19px; font-size: 13px; }
+}
+@media (hover: none) and (pointer: coarse) and (max-aspect-ratio: 47/100) {
+  .tabbar-2line { min-height: calc(67px + var(--safe-bottom)); }
+  .tabbar-2line .tab { min-height: 61px; }
+  .tabbar-2line .tab .tab-lines { height: 22px !important; line-height: 22px; font-size: 15px; }
+  .viewport { padding-bottom: calc(83px + var(--safe-bottom)); }
+  .toast { bottom: calc(93px + var(--safe-bottom)); }
+}
