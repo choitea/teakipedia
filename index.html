@@ -963,45 +963,28 @@
       </div>
     </main>
 
-    <nav class="tabbar tabbar-2row" aria-label="주요 화면" data-i18n-aria="a11y.tabbar">
-      <button class="tab active" type="button" data-view="guide" data-menu="encyc" aria-current="page">
-        <svg><use href="#ic-book" /></svg><span data-i18n="menu.encyc">백과</span>
+        <!-- 하단 메뉴: 원래 아이콘 6개 + 가운데 카메라, 글자만 두 줄 (2026-12-29 CHOI) -->
+    <nav class="tabbar tabbar-2line" aria-label="주요 화면" data-i18n-aria="a11y.tabbar">
+      <button class="tab active" type="button" data-view="guide" aria-current="page">
+        <svg><use href="#ic-book" /></svg><span class="tab-lines"><span data-i18n="menu.encyc">백과</span><span data-i18n="menu.catalog">도감</span></span>
       </button>
-      <button class="tab" type="button" data-view="culture" data-menu="news" data-target="cultureNews">
-        <svg><use href="#ic-list" /></svg><span data-i18n="menu.news">뉴스</span>
+      <button class="tab" type="button" data-view="culture">
+        <svg><use href="#ic-culture" /></svg><span class="tab-lines"><span data-i18n="menu.news">뉴스</span><span data-i18n="menu.calendar">캘린더</span></span>
       </button>
-      <button class="tab" type="button" data-view="partner" data-menu="teahouse" data-target="partnerAlways">
-        <svg><use href="#ic-cup" /></svg><span data-i18n="menu.teahouse">찻집</span>
-      </button>
-      <button class="tab" type="button" data-view="partner" data-menu="join" data-target="bizMount">
-        <svg><use href="#ic-shop" /></svg><span data-i18n="menu.join">입점</span>
-      </button>
-      <button class="tab" type="button" data-view="records" data-menu="records">
-        <svg><use href="#ic-note" /></svg><span data-i18n="menu.records">기록</span>
-      </button>
-      <button class="tab" type="button" data-view="partner" data-menu="map" data-target="partnerMain">
-        <svg><use href="#ic-map" /></svg><span data-i18n="menu.map">지도</span>
-      </button>
-      <button class="tab" type="button" data-view="guide" data-menu="catalog" data-target="teaList">
-        <svg><use href="#ic-leaf" /></svg><span data-i18n="menu.catalog">도감</span>
-      </button>
-      <button class="tab" type="button" data-view="culture" data-menu="calendar" data-target="cultureCalendar">
-        <svg><use href="#ic-calendar" /></svg><span data-i18n="menu.calendar">캘린더</span>
-      </button>
-      <button class="tab" type="button" data-view="timer" data-menu="timer">
-        <svg><use href="#ic-timer" /></svg><span data-i18n="menu.timer">타이머</span>
-      </button>
-      <button class="tab" type="button" data-view="store" data-menu="store">
-        <svg><use href="#ic-store" /></svg><span data-i18n="menu.store">스토어</span>
-      </button>
-      <button class="tab" type="button" data-view="community" data-menu="community">
-        <svg><use href="#ic-chat" /></svg><span data-i18n="menu.community">커뮤니티</span>
-      </button>
-      <button class="tab" type="button" data-view="partner" data-menu="membership" data-target="memberPanel">
-        <svg><use href="#ic-people" /></svg><span data-i18n="menu.membership">멤버십</span>
+      <button class="tab" type="button" data-view="timer">
+        <svg><use href="#ic-timer" /></svg><span class="tab-lines"><span data-i18n="menu.teahouse">찻집</span><span data-i18n="menu.timer">타이머</span></span>
       </button>
       <button class="lens-center-btn" type="button" data-lens-open aria-label="스마트렌즈" title="스마트렌즈" data-i18n-aria="lens.title" data-i18n-title="lens.title" aria-expanded="false">
         <span class="lens-center-circle"><svg aria-hidden="true"><use href="#ic-camera" /></svg></span>
+      </button>
+      <button class="tab" type="button" data-view="store">
+        <svg><use href="#ic-store" /></svg><span class="tab-lines"><span data-i18n="menu.join">입점</span><span data-i18n="menu.store">스토어</span></span>
+      </button>
+      <button class="tab" type="button" data-view="community">
+        <svg><use href="#ic-chat" /></svg><span class="tab-lines"><span data-i18n="menu.records">기록</span><span data-i18n="menu.community">커뮤니티</span></span>
+      </button>
+      <button class="tab" type="button" data-view="partner">
+        <svg><use href="#ic-map" /></svg><span class="tab-lines"><span data-i18n="menu.map">지도</span><span data-i18n="menu.membership">멤버십</span></span>
       </button>
     </nav>
 

@@ -2777,7 +2777,7 @@
      줄여 한 줄로 맞춥니다(2026-12-28 CHOI). 짧은 이름은 원래 크기
      그대로이고, 언어·화면 폭이 바뀔 때마다 다시 재서 맞춥니다. */
   function fitTabbarLabels() {
-    var spans = document.querySelectorAll(".tabbar .tab span");
+    var spans = document.querySelectorAll(".tabbar .tab .tab-lines > span");
     for (var i = 0; i < spans.length; i++) {
       var span = spans[i];
       span.style.fontSize = "";
