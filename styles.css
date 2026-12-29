@@ -12312,3 +12312,9 @@ html[data-inapp] {
 .view { padding-top: 8px; }
 .view-head { margin-top: 0; }
 html:not([lang="ko"]) [data-i18n="menu.join"] { display: none; }
+
+/* 찻집·타이머 제목 가운뎃점 + 여백 맞춤 (2026-12-29 CHOI)
+   #view-timer .view-head의 margin-top 4px가 .view-head{margin-top:0}보다
+   우선순위가 높아 이 화면만 제목 위 여백이 12px였습니다.
+   다른 화면과 같은 8px(.view padding-top만)로 맞춥니다. */
+#view-timer .view-head { margin-top: 0; }
