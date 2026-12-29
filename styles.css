@@ -12191,17 +12191,18 @@ html[data-inapp] {
   .toast { bottom: calc(114px + var(--safe-bottom)); }
 }
 
-/* ---------- 하단 메뉴 두 줄 높이 확보 (2026-12-29 CHOI 기기 확인) ----------
-   기기에서 두 번째 줄이 안 보여 메뉴바 높이를 늘리고, 두 줄
+/* ---------- 하단 메뉴 두 줄 높이 (2026-12-29 CHOI 기기 확인) ----------
+   두 줄이 다 보이되 제일 밑 빈 줄은 없도록 내용 높이(아이콘+두 줄)에
+   딱 맞추고, 두 줄
    라벨 칸 높이를 명시해 잘리지 않게 합니다. '기록' 포함 모든
    라벨 글자 크기를 같게 맞춥니다. */
 .tabbar-2line {
-  min-height: calc(96px + var(--safe-bottom));
+  min-height: calc(82px + var(--safe-bottom));
   align-items: stretch;
   box-sizing: border-box;
 }
 .tabbar-2line .tab {
-  min-height: 88px;
+  min-height: 76px;
   justify-content: flex-start;
   box-sizing: border-box;
 }
@@ -12216,11 +12217,11 @@ html[data-inapp] {
   line-height: 20px !important;
   font-size: 15px;
 }
-.viewport { padding-bottom: calc(112px + var(--safe-bottom)); }
-.toast { bottom: calc(122px + var(--safe-bottom)); }
+.viewport { padding-bottom: calc(98px + var(--safe-bottom)); }
+.toast { bottom: calc(108px + var(--safe-bottom)); }
 @media (max-width: 374px) {
-  .tabbar-2line { min-height: calc(90px + var(--safe-bottom)); }
-  .tabbar-2line .tab { min-height: 82px; }
+  .tabbar-2line { min-height: calc(77px + var(--safe-bottom)); }
+  .tabbar-2line .tab { min-height: 71px; }
   .tabbar-2line .tab .tab-lines { height: 38px !important; }
   .tabbar-2line .tab .tab-lines > span {
     height: 19px !important;
@@ -12229,14 +12230,14 @@ html[data-inapp] {
   }
 }
 @media (hover: none) and (pointer: coarse) and (max-aspect-ratio: 47/100) {
-  .tabbar-2line { min-height: calc(104px + var(--safe-bottom)); }
-  .tabbar-2line .tab { min-height: 96px; }
+  .tabbar-2line { min-height: calc(89px + var(--safe-bottom)); }
+  .tabbar-2line .tab { min-height: 83px; }
   .tabbar-2line .tab .tab-lines { height: 44px !important; }
   .tabbar-2line .tab .tab-lines > span {
     height: 22px !important;
     line-height: 22px !important;
     font-size: 17px;
   }
-  .viewport { padding-bottom: calc(120px + var(--safe-bottom)); }
-  .toast { bottom: calc(130px + var(--safe-bottom)); }
+  .viewport { padding-bottom: calc(105px + var(--safe-bottom)); }
+  .toast { bottom: calc(115px + var(--safe-bottom)); }
 }
