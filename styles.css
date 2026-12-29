@@ -12304,3 +12304,11 @@ html[data-inapp] {
   letter-spacing: -0.01em;
   line-height: 1.55;
 }
+
+/* ---------- 제목 위 여백 백과 기준 + 입점은 한국어만 (2026-12-29 CHOI) ----------
+   백과·도감(#view-guide)은 padding-top 8px로 열립니다.
+   나머지 화면도 제목 위 여백을 같은 8px로 줄입니다(기존 16+4=20px).
+   '입점'은 한국어에만 두고, 다른 언어는 스토어 번역만 보입니다. */
+.view { padding-top: 8px; }
+.view-head { margin-top: 0; }
+html:not([lang="ko"]) [data-i18n="menu.join"] { display: none; }
