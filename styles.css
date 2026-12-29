@@ -12246,3 +12246,32 @@ html[data-inapp] {
   .viewport { padding-bottom: calc(105px + var(--safe-bottom)); }
   .toast { bottom: calc(115px + var(--safe-bottom)); }
 }
+
+/* ---------- 하단 메뉴바와 우림 타이머 제목 글자 맞춤 (2026-12-29 CHOI) ----------
+   메뉴 두 줄 글자(15px·700·행간 20px)와 같은 굵기·자간 체계를
+   타이머 제목 부분에도 적용해 비율을 맞춥니다. 왼쪽 정렬선은
+   라떼 카드 왼쪽 모서리와 같은 선에 둡니다. 메뉴바 높이와
+   글자 크기 자체는 바꾸지 않습니다. */
+#view-timer .view-head { margin: 4px 0 12px; }
+#view-timer .view-head .eyebrow {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.33;
+}
+#view-timer .view-head h1 {
+  margin: 4px 0 0;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+#view-timer .view-head > p:not(.eyebrow) {
+  margin: 6px 0 0;
+  font-size: 14.5px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.55;
+}
+.tabbar-2line .tab .tab-lines > span { letter-spacing: -0.01em; }
