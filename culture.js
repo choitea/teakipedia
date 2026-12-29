@@ -13647,6 +13647,10 @@ window.TEAFaiCulture = [
      "p": "عندما تصادف درجة على عبوة، ضع ثلاثة أشياء في ذهنك. أولًا، الدرجة تصف شكل الورقة، وليست وعدًا بالنكهة. ثانيًا، قد يختلف طعم نوعين من OP اختلافًا كبيرًا بحسب المنشأ وموسم القطف (first flush، second flush). ثالثًا، طابِق الحجم مع طريقة تحضيرك: درجات الأوراق الكاملة للتحضير البطيء بأوراق سائبة، ودرجات الأوراق المكسّرة وfannings لكوب سريع وقوي."
     },
     {
+     "h": "درجات سيلان وCTC، معايير تختلف من بلد إلى آخر",
+     "p": "الدرجة ليست ترتيبًا للجودة، بل تصنيف يقسم الأوراق بحسب الحجم والشكل والكثافة. كلمة orange في Orange Pekoe ليست رائحة، بل اسم يدل على الحجم، أما B فتعني Broken (أوراق مكسرة)، وF تعني Fannings (أوراق مكسرة ناعمًا)، وD تعني Dust (أوراق قريبة من المسحوق). يصغر حجم شاي سيلان الأرثوذكسي بدءًا من الأكبر بترتيب OP1·OP·BOP·FBOP·BOPF·D1، بينما يستخدم CTC درجات حبيبية مثل BP1·PF1·PD·D1. وكلما صغر الحجم كان الاستخلاص أسرع، مما يناسب أكياس الشاي والاستخلاص بكميات كبيرة. تستخدم الهند 137 درجة قياسية منذ عام 2022، لكن التسمية نفسها مثل D1 قد تختلف في الحجم الفعلي من بلد إلى آخر، لذلك يجب النظر أيضًا إلى المنشأ وطريقة الصنع."
+    },
+    {
      "h": "الدرجات والسعر",
      "p": "تسجل حروف الدرجة حجم الورقة وحصة البراعم، لذا يمكن أن تختلف الدرجة نفسها كثيرًا في السعر حسب المنشأ ووقت الحصاد. الدرجات الغنية بالبراعم تميل إلى أن تكون أغلى لأن المادة نادرة، لكن درجات الورقة المكسرة قد تناسب شاربين يريدون كوبًا أقوى. اقرأ المنشأ وموسم الحصاد والمعالجة بجانب الدرجة."
     }
@@ -13671,6 +13675,10 @@ window.TEAFaiCulture = [
     {
      "h": "Wie man eine Gradbezeichnung klug liest",
      "p": "Wenn Sie auf einer Packung einen Grad sehen, behalten Sie drei Dinge im Kopf. Erstens beschreibt ein Grad die Form des Blattes, kein Geschmacksversprechen. Zweitens können zwei OPs je nach Herkunft und Pflückzeit (First Flush, Second Flush) sehr unterschiedlich schmecken. Drittens stimmen Sie die Größe auf Ihre Zubereitung ab: Ganzblattgrade für langsames Aufbrühen loser Blätter, gebrochene und Fannings-Grade für eine schnelle, starke Tasse."
+    },
+    {
+     "h": "Ceylon- und CTC-Grade, je nach Land unterschiedliche Maßstäbe",
+     "p": "Ein Grad ist keine Qualitätsrangfolge, sondern eine Einteilung nach Größe, Form und Dichte des Blattes. Das orange in Orange Pekoe ist kein Aroma, sondern eine Größenbezeichnung, während B für Broken (gebrochenes Blatt), F für Fannings (fein gebrochenes Blatt) und D für Dust (fast pulverförmiges Blatt) steht. Orthodoxer Ceylon-Tee wird vom größten an in der Reihenfolge OP1·OP·BOP·FBOP·BOPF·D1 kleiner, und CTC verwendet Partikelgrade wie BP1·PF1·PD·D1. Je kleiner, desto schneller zieht er, sodass er sich für Teebeutel und die Extraktion in großen Mengen eignet. Indien verwendet seit 2022 137 Standardgrade, aber dieselbe Bezeichnung wie D1 kann je nach Land in der tatsächlichen Größe abweichen, sodass auch Herkunft und Herstellungsmethode mit betrachtet werden müssen."
     },
     {
      "h": "Grade und Preis",
@@ -13699,6 +13707,10 @@ window.TEAFaiCulture = [
      "p": "When you meet a grade on a packet, keep three things in mind. First, a grade describes the leaf's form, not a promise of flavour. Second, two OPs can taste very different depending on origin and picking season (first flush, second flush). Third, match the size to how you brew: whole-leaf grades for slow loose-leaf brewing, broken and fannings grades for a fast, strong cup."
     },
     {
+     "h": "Ceylon and CTC Grades: Standards Differ by Country",
+     "p": "A grade is not a quality ranking but a classification by leaf size, form, and density. The 'orange' in Orange Pekoe is not a scent but a size designation, while B stands for Broken (broken leaf), F for Fannings (finely broken leaf), and D for Dust (leaf close to powder). Ceylon orthodox grades decrease in size from OP1·OP·BOP·FBOP·BOPF·D1, and CTC uses particle grades such as BP1·PF1·PD·D1. The smaller the leaf, the faster it infuses, making it suited to tea bags and bulk extraction. India has used 137 standard grades since 2022, but the same notation, such as D1, can denote a different actual size in different countries, so origin and processing method must be considered together."
+    },
+    {
      "h": "Grades and price",
      "p": "Grade letters record leaf size and bud share, so the same grade can vary greatly in price by origin and harvest time. Bud-heavy grades tend to cost more because the material is scarce, but broken-leaf grades may suit drinkers who want a stronger cup. Read origin, harvest season and processing alongside the grade."
     }
@@ -13723,6 +13735,10 @@ window.TEAFaiCulture = [
     {
      "h": "Cómo leer con acierto una marca de grado",
      "p": "Cuando encuentres un grado en un paquete, ten en cuenta tres cosas. Primero, un grado describe la forma de la hoja, no una promesa de sabor. Segundo, dos OP pueden saber muy distinto según el origen y la época de cosecha (first flush, second flush). Tercero, ajusta el tamaño a tu forma de preparar: grados de hoja entera para una infusión lenta de hojas sueltas, grados rotos y fannings para una taza rápida y fuerte."
+    },
+    {
+     "h": "Grados de Ceilán y CTC, criterios que varían según el país",
+     "p": "El grado no es una clasificación de calidad, sino una división según el tamaño, la forma y la densidad de la hoja. El orange de Orange Pekoe no es un aroma, sino un nombre de tamaño, mientras que B significa Broken (hoja rota), F significa Fannings (hoja rota en trozos finos) y D significa Dust (hoja casi en polvo). El té ortodoxo de Ceilán se hace más pequeño desde el mayor en el orden OP1·OP·BOP·FBOP·BOPF·D1, y el CTC usa grados de partículas como BP1·PF1·PD·D1. Cuanto más pequeño, más rápido se infusiona, por lo que es adecuado para bolsitas de té y extracción a gran escala. La India usa 137 grados estándar desde 2022, pero una misma denominación como D1 puede diferir en tamaño real según el país, por lo que también hay que tener en cuenta el origen y el método de elaboración."
     },
     {
      "h": "Grados y precio",
@@ -13751,6 +13767,10 @@ window.TEAFaiCulture = [
      "p": "Quand vous rencontrez un grade sur un paquet, gardez trois choses à l'esprit. D'abord, un grade décrit la forme de la feuille, pas une promesse de saveur. Ensuite, deux OP peuvent avoir un goût très différent selon l'origine et la saison de récolte (first flush, second flush). Enfin, adaptez la taille à votre façon d'infuser : les grades de feuille entière pour une infusion lente en vrac, les grades brisés et fannings pour une tasse rapide et corsée."
     },
     {
+     "h": "Grades du Ceylan et CTC : des critères différents selon les pays",
+     "p": "Un grade n'est pas un classement de qualité, mais une distinction selon la taille, la forme et la densité de la feuille. L'« orange » d'Orange Pekoe n'est pas un arôme, mais une appellation de taille ; B signifie Broken (feuille brisée), F Fannings (feuille finement brisée) et D Dust (feuille proche de la poudre). Le Ceylan orthodoxe diminue, du plus grand au plus petit, dans l'ordre OP1·OP·BOP·FBOP·BOPF·D1, tandis que le CTC utilise des grades de particules comme BP1·PF1·PD·D1. Plus la feuille est petite, plus elle infuse vite, ce qui convient aux sachets et à l'extraction en grande quantité. L'Inde utilise depuis 2022 137 grades standard, mais une même notation comme D1 peut correspondre à une taille réelle différente selon le pays ; il faut donc tenir compte aussi de l'origine et de la méthode de fabrication."
+    },
+    {
      "h": "Grades et prix",
      "p": "Les lettres de grade notent la taille des feuilles et la part de bourgeons, donc le même grade peut varier beaucoup en prix selon l'origine et le moment de la récolte. Les grades riches en bourgeons coûtent en général plus cher parce que la matière est rare, mais les grades en feuilles brisées peuvent convenir à qui veut une tasse plus forte. Lisez l'origine, la saison de récolte et la fabrication en même temps que le grade."
     }
@@ -13775,6 +13795,10 @@ window.TEAFaiCulture = [
     {
      "h": "ग्रेड चिह्न को समझदारी से कैसे पढ़ें",
      "p": "जब पैकेट पर कोई ग्रेड देखें, तो तीन बातें ध्यान में रखें। पहली, ग्रेड पत्ती का रूप बताता है, स्वाद का वादा नहीं। दूसरी, मूल स्थान और तुड़ाई के मौसम (first flush, second flush) के आधार पर दो OP का स्वाद बहुत अलग हो सकता है। तीसरी, आकार को अपनी बनाने की विधि से मिलाएँ: धीरे-धीरे बनाई जाने वाली खुली पत्ती वाली चाय के लिए साबुत-पत्ती ग्रेड, और तेज़, कड़क कप के लिए टूटी और fannings ग्रेड।"
+    },
+    {
+     "h": "सीलोन और CTC ग्रेड, हर देश में अलग मानक",
+     "p": "ग्रेड गुणवत्ता की रैंकिंग नहीं है, बल्कि पत्ती के आकार, रूप और घनत्व के आधार पर किया गया वर्गीकरण है। ऑरेंज पेको में 'ऑरेंज' सुगंध नहीं, बल्कि आकार का नाम है, जबकि B का अर्थ Broken (टूटी हुई पत्ती), F का अर्थ Fannings (बारीक टूटी हुई पत्ती) और D का अर्थ Dust (पाउडर के करीब पत्ती) है। सीलोन ऑर्थोडॉक्स ग्रेड बड़े से छोटे क्रम में OP1·OP·BOP·FBOP·BOPF·D1 होते हैं, और CTC में BP1·PF1·PD·D1 जैसे कण ग्रेड उपयोग होते हैं। पत्ती जितनी छोटी होगी, उतनी जल्दी उबलेगी, इसलिए यह टी बैग और बड़ी मात्रा में निष्कर्षण के लिए उपयुक्त है। भारत 2022 से 137 मानक ग्रेड उपयोग कर रहा है, लेकिन D1 जैसे एक ही संकेत का वास्तविक आकार देश के अनुसार अलग हो सकता है, इसलिए उत्पत्ति और प्रसंस्करण विधि को भी साथ देखना चाहिए।"
     },
     {
      "h": "ग्रेड और कीमत",
@@ -13803,6 +13827,10 @@ window.TEAFaiCulture = [
      "p": "Saat Anda menjumpai grade pada kemasan, ingatlah tiga hal. Pertama, grade menggambarkan bentuk daun, bukan janji rasa. Kedua, dua OP bisa terasa sangat berbeda tergantung asal dan musim petik (first flush, second flush). Ketiga, sesuaikan ukuran dengan cara Anda menyeduh: grade daun utuh untuk penyeduhan daun lepas yang perlahan, grade patahan dan fannings untuk secangkir teh yang cepat dan kuat."
     },
     {
+     "h": "Grade Ceylon dan CTC, standar yang berbeda di setiap negara",
+     "p": "Grade bukanlah peringkat kualitas, melainkan penggolongan berdasarkan ukuran, bentuk, dan kepadatan daun. Kata orange pada Orange Pekoe bukanlah aroma, melainkan nama ukuran, sedangkan B berarti Broken (daun yang dihancurkan), F berarti Fannings (daun yang dihancurkan halus), dan D berarti Dust (daun yang hampir seperti bubuk). Teh ortodoks Ceylon semakin kecil mulai dari yang terbesar dengan urutan OP1·OP·BOP·FBOP·BOPF·D1, sedangkan CTC menggunakan grade partikel seperti BP1·PF1·PD·D1. Semakin kecil ukurannya, semakin cepat terseduh, sehingga cocok untuk kantong teh dan penyeduhan massal. India menggunakan 137 grade standar sejak 2022, tetapi penulisan yang sama seperti D1 dapat berbeda ukuran sebenarnya di setiap negara, sehingga daerah asal dan metode pembuatannya juga harus diperhatikan bersama."
+    },
+    {
      "h": "Grade dan harga",
      "p": "Huruf grade mencatat ukuran daun dan bagian pucuk, jadi grade yang sama bisa sangat berbeda harga menurut asal dan waktu panen. Grade berat pucuk cenderung lebih mahal karena bahan langka, tetapi grade daun pecah mungkin cocok untuk peminum yang menginginkan cangkir lebih pekat. Baca asal, musim panen dan pengolahan di samping grade."
     }
@@ -13827,6 +13855,10 @@ window.TEAFaiCulture = [
     {
      "h": "Come leggere con saggezza un marchio di grado",
      "p": "Quando incontrate un grado su una confezione, tenete a mente tre cose. Primo, un grado descrive la forma della foglia, non una promessa di sapore. Secondo, due OP possono avere gusti molto diversi a seconda dell'origine e della stagione di raccolta (first flush, second flush). Terzo, abbinate la dimensione al modo in cui preparate: gradi a foglia intera per una lenta preparazione con foglie sfuse, gradi spezzati e fannings per una tazza rapida e forte."
+    },
+    {
+     "h": "Gradi Ceylon e CTC: criteri diversi da paese a paese",
+     "p": "Il grado non è una classifica di qualità, ma una distinzione per dimensione, forma e densità della foglia. L'«orange» di Orange Pekoe non è un aroma, ma una denominazione di dimensione; B significa Broken (foglia spezzata), F Fannings (foglia finemente spezzata) e D Dust (foglia quasi in polvere). Il Ceylon ortodosso diminuisce, dal più grande al più piccolo, nell'ordine OP1·OP·BOP·FBOP·BOPF·D1, mentre il CTC usa gradi di particelle come BP1·PF1·PD·D1. Più è piccolo, più rapidamente si infonde, adatto a bustine ed estrazione in grandi quantità. L'India utilizza dal 2022 137 gradi standard, ma una stessa notazione come D1 può avere una dimensione reale diversa a seconda del paese, quindi occorre considerare anche origine e metodo di lavorazione."
     },
     {
      "h": "Gradi e prezzo",
@@ -13855,6 +13887,10 @@ window.TEAFaiCulture = [
      "p": "パッケージで等級を見たら、三つのことを一緒に考えてください。第一に、等級は葉の形を示すだけで、味の保証ではありません。第二に、同じOPでも産地と摘採シーズン（ファーストフラッシュ、セカンドフラッシュ）によって味は大きく変わります。第三に、淹れ方に合った大きさを選ぶことが大切です — ゆっくり淹れるリーフティーにはホールリーフの等級、速く濃く飲みたいときはブロークンやファニングスの等級が向いています。"
     },
     {
+     "h": "セイロンとCTCの等級、国ごとに異なる基準",
+     "p": "等級は品質の順位ではなく、葉の大きさ・形状・密度による区分です。オレンジペコーの「オレンジ」は香りではなく大きさの名称で、BはBroken（砕けた葉）、FはFannings（細かく砕けた葉）、DはDust（粉に近い葉）です。セイロンのオーソドックスは大きい順にOP1・OP・BOP・FBOP・BOPF・D1と小さくなり、CTCはBP1・PF1・PD・D1のような粒子等級を使います。小さいほど早く抽出でき、ティーバッグや大量抽出に適しています。インドは2022年から137種の標準等級を使っていますが、D1のように同じ表記でも国ごとに実際の大きさが異なる場合があるため、産地と製法まで合わせて見る必要があります。"
+    },
+    {
      "h": "等級と価格の関係",
      "p": "等級表示は茶葉の大きさと芽の割合の表示なので、同じ等級でも産地と収穫時期によって価格差が大きくなります。芽の多い等級は原料が貴重で高い傾向がありますが、濃い味が欲しければ砕いた茶葉の等級の方が合うこともあります。等級の文字だけを見ず、産地、収穫時期、製法も一緒に読むのがよいです。"
     }
@@ -13879,6 +13915,10 @@ window.TEAFaiCulture = [
     {
      "h": "등급표 똑똑하게 읽는 법",
      "p": "포장에서 등급을 볼 때는 세 가지를 함께 보세요. 첫째, 등급은 잎의 형태일 뿐 맛의 보증이 아닙니다. 둘째, 같은 OP라도 산지와 수확 시즌(퍼스트 플러시, 세컨드 플러시)에 따라 맛이 크게 갈려요. 셋째, 우릴 방식에 맞는 크기를 고르는 것이 핵심입니다 — 천천히 우리는 잎차는 온잎 등급, 빠르고 진하게 마실 차는 브로큰·패닝 등급이 어울려요."
+    },
+    {
+     "h": "실론과 CTC 등급, 나라마다 다른 기준",
+     "p": "등급은 품질 순위가 아니라 잎의 크기·형태·밀도를 나눈 구분입니다. 오렌지페코의 오렌지는 향이 아니라 크기 명칭이며, B는 Broken(부순 잎), F는 Fannings(잘게 부순 잎), D는 Dust(가루에 가까운 잎)입니다. 실론 오서독스는 큰 쪽부터 OP1·OP·BOP·FBOP·BOPF·D1 순으로 작아지고, CTC는 BP1·PF1·PD·D1 같은 입자 등급을 씁니다. 작을수록 빨리 우러나 티백과 대량 추출에 맞습니다. 인도는 2022년부터 표준등급 137종을 쓰지만, D1처럼 같은 표기도 나라마다 실제 크기가 다를 수 있어 산지와 제법까지 함께 봐야 합니다."
     },
     {
      "h": "등급과 가격의 관계",
@@ -13907,6 +13947,10 @@ window.TEAFaiCulture = [
      "p": "Apabila anda menemui gred pada sesuatu paket, ingat tiga perkara. Pertama, gred menerangkan bentuk daun, bukan janji rasa. Kedua, dua OP boleh mempunyai rasa yang sangat berbeza bergantung pada asal dan musim petikan (first flush, second flush). Ketiga, padankan saiz dengan cara anda membancuh: gred daun penuh untuk bancuhan daun longgar yang perlahan, gred pecah dan fannings untuk secawan teh yang cepat dan kuat."
     },
     {
+     "h": "Gred Ceylon dan CTC, kriteria berbeza mengikut negara",
+     "p": "Gred bukanlah ranking kualiti, tetapi pembahagian mengikut saiz, bentuk dan ketumpatan daun. 'Orange' dalam Orange Pekoe bukan merujuk kepada aroma, tetapi nama saiz, B ialah Broken (daun pecah), F ialah Fannings (daun pecah halus), dan D ialah Dust (daun hampir seperti serbuk). Ceylon ortodoks semakin kecil dari yang terbesar mengikut urutan OP1·OP·BOP·FBOP·BOPF·D1, manakala CTC menggunakan gred zarah seperti BP1·PF1·PD·D1. Semakin kecil, semakin cepat ia diseduh, jadi sesuai untuk uncang teh dan pengekstrakan berskala besar. India menggunakan 137 gred standard sejak 2022, tetapi tanda yang sama seperti D1 pun boleh berbeza saiz sebenar mengikut negara, jadi asal usul dan kaedah pengeluaran juga perlu dilihat bersama."
+    },
+    {
      "h": "Gred dan harga",
      "p": "Huruf gred merekodkan saiz daun dan bahagian tunas, jadi gred yang sama boleh berbeza banyak harga mengikut asal dan masa tuaian. Gred berat tunas cenderung lebih mahal kerana bahan jarang, tetapi gred daun pecah mungkin sesuai untuk peminum yang mahukan cawan lebih pekat. Baca asal, musim tuaian dan pemprosesan di samping gred."
     }
@@ -13931,6 +13975,10 @@ window.TEAFaiCulture = [
     {
      "h": "Как разумно читать обозначение сорта",
      "p": "Встретив сорт на пачке, держите в уме три вещи. Во-первых, сорт описывает форму листа, а не обещает вкус. Во-вторых, два OP могут сильно отличаться по вкусу в зависимости от происхождения и сезона сбора (first flush, second flush). В-третьих, подбирайте размер под свой способ заваривания: сорта цельного листа — для медленного заваривания рассыпного чая, ломаные сорта и fannings — для быстрой крепкой чашки."
+    },
+    {
+     "h": "Сорта Цейлона и CTC, стандарты различаются по странам",
+     "p": "Сорт — это не рейтинг качества, а классификация по размеру, форме и плотности листа. Слово orange в Orange Pekoe — не аромат, а обозначение размера, а B означает Broken (ломаный лист), F — Fannings (мелко ломаный лист), D — Dust (лист, близкий к порошку). Цейлонский ортодоксальный чай уменьшается от самого крупного в порядке OP1·OP·BOP·FBOP·BOPF·D1, а CTC использует гранульные сорта, такие как BP1·PF1·PD·D1. Чем мельче, тем быстрее заваривается, поэтому подходит для чайных пакетиков и массового заваривания. Индия с 2022 года использует 137 стандартных сортов, но одно и то же обозначение, например D1, в разных странах может отличаться по фактическому размеру, поэтому нужно учитывать также происхождение и способ производства."
     },
     {
      "h": "Сорта и цена",
@@ -13959,6 +14007,10 @@ window.TEAFaiCulture = [
      "p": "เมื่อเจอเกรดบนซอง ให้จำสามสิ่งไว้ หนึ่ง เกรดอธิบายรูปทรงของใบ ไม่ใช่คำสัญญาเรื่องรสชาติ สอง ชา OP สองตัวอาจมีรสชาติต่างกันมาก ขึ้นอยู่กับแหล่งกำเนิดและฤดูเก็บเกี่ยว (first flush, second flush) สาม เลือกขนาดให้เข้ากับวิธีชงของคุณ: เกรดใบเต็มใบสำหรับการชงใบชาแบบช้า ๆ ส่วนเกรดใบแตกและ fannings สำหรับถ้วยที่เร็วและเข้ม"
     },
     {
+     "h": "เกรดซีลอนและ CTC เกณฑ์ที่แตกต่างกันในแต่ละประเทศ",
+     "p": "เกรดไม่ใช่การจัดอันดับคุณภาพ แต่เป็นการแบ่งตามขนาด รูปทรง และความหนาแน่นของใบชา คำว่า 'ออเรนจ์' ในออเรนจ์เพโคไม่ได้หมายถึงกลิ่น แต่เป็นชื่อเรียกขนาด B คือ Broken (ใบหัก) F คือ Fannings (ใบหักละเอียด) และ D คือ Dust (ใบใกล้เคียงผง) ชาซีลอนออร์โธดอกซ์จะเล็กลงจากใหญ่ที่สุดตามลำดับ OP1·OP·BOP·FBOP·BOPF·D1 ส่วน CTC ใช้เกรดขนาดเม็ด เช่น BP1·PF1·PD·D1 ยิ่งเล็กยิ่งชงออกเร็ว จึงเหมาะกับถุงชาและการสกัดปริมาณมาก อินเดียใช้เกรดมาตรฐาน 137 ชนิดตั้งแต่ปี 2022 แต่แม้สัญลักษณ์เดียวกันอย่าง D1 ขนาดจริงก็อาจต่างกันไปในแต่ละประเทศ จึงต้องพิจารณาแหล่งกำเนิดและวิธีการผลิตควบคู่กัน"
+    },
+    {
      "h": "เกรดและราคา",
      "p": "ตัวอักษรเกรดบันทึกขนาดใบและสัดส่วนยอด ดังนั้นเกรดเดียวกันอาจต่างราคามากตามแหล่งกำเนิดและเวลาเก็บเกี่ยว เกรดยอดมากมักแพงกว่าเพราะวัตถุดิบหายาก แต่เกรดใบแตกอาจเหมาะกับผู้ดื่มที่ต้องการถ้วยเข้มกว่า อ่านแหล่งกำเนิด ฤดูเก็บเกี่ยว และการแปรรูปข้างเกรด"
     }
@@ -13983,6 +14035,10 @@ window.TEAFaiCulture = [
     {
      "h": "Derece işaretini akıllıca okumak",
      "p": "Bir pakette bir dereceyle karşılaştığınızda üç şeyi aklınızda tutun. Birincisi, derece yaprağın biçimini anlatır, lezzet vaadi değildir. İkincisi, iki OP, kökene ve toplama mevsimine (first flush, second flush) göre çok farklı tatlar verebilir. Üçüncüsü, boyutu demleme şeklinizle eşleştirin: yavaş yaprak çay demlemesi için bütün yaprak dereceleri, hızlı ve güçlü bir fincan için kırık ve fannings dereceleri."
+    },
+    {
+     "h": "Seylan ve CTC dereceleri, ülkeye göre değişen ölçütler",
+     "p": "Derece bir kalite sıralaması değil, yaprağın boyutuna, biçimine ve yoğunluğuna göre yapılan bir sınıflandırmadır. Orange Pekoe'daki orange bir aroma değil, bir boyut adıdır; B Broken (kırılmış yaprak), F Fannings (ince kırılmış yaprak), D ise Dust (toza yakın yaprak) anlamına gelir. Seylan ortodoks çayı en büyükten başlayarak OP1·OP·BOP·FBOP·BOPF·D1 sırasıyla küçülür, CTC ise BP1·PF1·PD·D1 gibi tanecik derecelerini kullanır. Boyut küçüldükçe daha hızlı demlenir, bu yüzden poşet çay ve toplu demlemeye uygundur. Hindistan 2022'den beri 137 standart derece kullanmaktadır, ancak D1 gibi aynı gösterim ülkeden ülkeye gerçek boyutta farklılık gösterebileceğinden, köken ve üretim yöntemiyle birlikte değerlendirilmelidir."
     },
     {
      "h": "Dereceler ve fiyat",
@@ -14011,6 +14067,10 @@ window.TEAFaiCulture = [
      "p": "Khi gặp một cấp hạng trên gói trà, hãy ghi nhớ ba điều. Thứ nhất, cấp hạng mô tả hình dạng của lá, không phải lời hứa về hương vị. Thứ hai, hai loại OP có thể có vị rất khác nhau tùy thuộc vào vùng trồng và mùa hái (first flush, second flush). Thứ ba, hãy chọn kích thước phù hợp với cách pha của bạn: cấp lá nguyên cho cách pha lá rời chậm rãi, cấp lá vỡ và fannings cho một tách trà nhanh và đậm."
     },
     {
+     "h": "Cấp độ Ceylon và CTC, tiêu chuẩn khác nhau theo từng quốc gia",
+     "p": "Cấp độ không phải là xếp hạng chất lượng mà là phân loại theo kích thước, hình dạng và mật độ của lá. 'Orange' trong Orange Pekoe không phải là hương thơm mà là tên gọi kích thước, còn B là Broken (lá vỡ), F là Fannings (lá vỡ nhỏ) và D là Dust (lá gần như bột). Cấp độ orthodox của Ceylon giảm dần từ lớn đến nhỏ theo thứ tự OP1·OP·BOP·FBOP·BOPF·D1, còn CTC sử dụng các cấp độ hạt như BP1·PF1·PD·D1. Lá càng nhỏ càng chiết xuất nhanh, phù hợp với túi trà và chiết xuất số lượng lớn. Ấn Độ sử dụng 137 cấp độ tiêu chuẩn từ năm 2022, nhưng cùng một ký hiệu như D1 có thể có kích thước thực tế khác nhau tùy theo quốc gia, vì vậy cần xem xét cả nơi sản xuất và phương pháp chế biến."
+    },
+    {
      "h": "Cấp hạng và giá",
      "p": "Chữ cấp hạng ghi kích thước lá và tỉ lệ búp, nên cùng cấp có thể khác giá nhiều theo nguồn gốc và thời điểm thu hoạch. Cấp nhiều búp thường đắt hơn vì nguyên liệu khan hiếm, nhưng cấp lá vụn có thể hợp người muốn tách đậm hơn. Đọc nguồn gốc, mùa thu hoạch và chế biến cùng với cấp hạng."
     }
@@ -14035,6 +14095,10 @@ window.TEAFaiCulture = [
     {
      "h": "醒目睇懂等級標記",
      "p": "睇包裝上面嘅等級嗰陣，請同時記住三點。第一，等級只係葉形，唔係味道嘅保證。第二，同樣係OP，產地同採摘季節（頭水、二水）唔同，味道可以差好遠。第三，按沖泡方式揀大小：慢慢泡嘅散茶揀成葉等級，想快啲飲濃茶就揀碎葉同碎末等級。"
+    },
+    {
+     "h": "錫蘭同CTC等級，每個國家嘅標準都唔同",
+     "p": "等級唔係品質排名，而係按茶葉大小、形態同密度劃分嘅類別。橙白毫入面嘅「橙」唔係香味，而係大小名稱；B係Broken（碎葉），F係Fannings（細碎葉），D係Dust（接近粉末嘅茶葉）。錫蘭傳統製法等級由大至細順序係OP1·OP·BOP·FBOP·BOPF·D1，CTC就用BP1·PF1·PD·D1等顆粒等級。茶葉越細，沖泡得越快，適合茶包同大量萃取。印度由2022年開始使用137種標準等級，但D1等相同標記喺唔同國家嘅實際大小可以唔同，所以要連同產地同製法一齊睇。"
     },
     {
      "h": "等級同價錢嘅關係",
@@ -14063,6 +14127,10 @@ window.TEAFaiCulture = [
      "p": "看包装上的等级时，请同时记住三点。第一，等级只是叶形，不是味道的保证。第二，同为OP，产地与采摘季节（头水、二水）不同，味道可以差很多。第三，按冲泡方式选大小：慢慢泡的散茶选整叶等级，想快速喝浓茶就选碎叶与碎末等级。"
     },
     {
+     "h": "锡兰与CTC等级，各国标准不同",
+     "p": "等级不是品质排名，而是按茶叶大小、形态和密度划分的类别。橙白毫中的“橙”不是香气，而是大小名称；B是Broken（碎叶），F是Fannings（细碎叶），D是Dust（接近粉末的茶叶）。锡兰传统制法等级从大到小依次为OP1·OP·BOP·FBOP·BOPF·D1，CTC则使用BP1·PF1·PD·D1等颗粒等级。茶叶越小，冲泡越快，适合茶包和大量萃取。印度自2022年起使用137种标准等级，但D1等相同标记在不同国家的实际大小可能不同，因此必须结合产地和制法一起判断。"
+    },
+    {
      "h": "等级与价格的关系",
      "p": "等级标注记的是叶片大小与芽的比例，同一等级也会因产地与采摘时期不同而价格悬殊。芽多的等级原料稀少，往往更贵；但若想要浓郁的味道，碎叶等级反而可能更合适。不要只看等级字母，应把产地、采摘时期与制茶方式一起读。"
     }
@@ -14087,6 +14155,10 @@ window.TEAFaiCulture = [
     {
      "h": "聰明讀懂等級標記",
      "p": "看包裝上的等級時，請同時記住三點。第一，等級只是葉形，不是味道的保證。第二，同為OP，產地與採摘季節（頭水、二水）不同，味道可以差很多。第三，按沖泡方式選大小：慢慢泡的散茶選整葉等級，想快速喝濃茶就選碎葉與碎末等級。"
+    },
+    {
+     "h": "錫蘭與CTC等級，各國標準不同",
+     "p": "等級不是品質排名，而是按茶葉大小、形態和密度劃分的類別。橙白毫中的「橙」不是香氣，而是大小名稱；B是Broken（碎葉），F是Fannings（細碎葉），D是Dust（接近粉末的茶葉）。錫蘭傳統製法等級從大到小依序為OP1·OP·BOP·FBOP·BOPF·D1，CTC則使用BP1·PF1·PD·D1等顆粒等級。茶葉越小，沖泡越快，適合茶包和大量萃取。印度自2022年起使用137種標準等級，但D1等相同標記在不同國家的實際大小可能不同，因此必須結合產地和製法一起判斷。"
     },
     {
      "h": "等級與價格的關係",
@@ -14115,6 +14187,10 @@ window.TEAFaiCulture = [
      "p": "Quando encontrar uma classificação em um pacote, tenha três coisas em mente. Primeiro, uma classificação descreve a forma da folha, não uma promessa de sabor. Segundo, dois OPs podem ter gosto muito diferente dependendo da origem e da época de colheita (primeira colheita, segunda colheita). Terceiro, combine o tamanho com como você prepara: classificações de folha inteira para preparo lento de folhas soltas, classificações quebradas e fannings para uma xícara rápida e forte."
     },
     {
+     "h": "Classificações do Ceilão e CTC: critérios diferentes em cada país",
+     "p": "O grau não é uma classificação de qualidade, mas uma distinção por tamanho, forma e densidade da folha. O «orange» de Orange Pekoe não é um aroma, mas uma designação de tamanho; B significa Broken (folha partida), F Fannings (folha finamente partida) e D Dust (folha próxima do pó). O Ceilão ortodoxo diminui, do maior para o menor, na ordem OP1·OP·BOP·FBOP·BOPF·D1, enquanto o CTC usa graus de partículas como BP1·PF1·PD·D1. Quanto menor, mais depressa infunde, sendo adequado para saquetas e extração em grande quantidade. A Índia utiliza desde 2022 137 graus padrão, mas uma mesma notação como D1 pode ter um tamanho real diferente consoante o país, pelo que é preciso considerar também a origem e o método de fabrico."
+    },
+    {
      "h": "Classificações e preço",
      "p": "As letras de classificação registram tamanho da folha e proporção de brotos, de modo que a mesma classificação pode variar muito de preço conforme origem e época de colheita. Classificações com muitos brotos tendem a custar mais porque o material é escasso, mas classificações de folha quebrada podem servir a bebedores que querem uma xícara mais forte. Leia origem, época de colheita e processamento junto com a classificação."
     }
@@ -14139,6 +14215,10 @@ window.TEAFaiCulture = [
     {
      "h": "Sådan læser du et gradmærke klogt",
      "p": "Når du møder en grad på en pakke, hold tre ting i tankerne. For det første beskriver en grad bladets form, ikke et løfte om smag. For det andet kan to OP'er smage meget forskelligt afhængigt af oprindelse og plukkesæson (første skylning, anden skylning). For det tredje, match størrelsen til, hvordan du brygger: helbladsgrader til langsom løs-te-brygning, knuste og fannings-grader til en hurtig, stærk kop."
+    },
+    {
+     "h": "Ceylon- og CTC-grader – forskellige kriterier fra land til land",
+     "p": "Grader er ikke en kvalitetsrangering, men en opdeling efter bladenes størrelse, form og tæthed. „Orange“ i Orange Pekoe henviser ikke til aroma, men er en størrelsesbetegnelse, B står for Broken (brudte blade), F for Fannings (fint brudte blade) og D for Dust (blade tæt på pulver). Ceylon orthodox bliver mindre fra de største i rækkefølgen OP1·OP·BOP·FBOP·BOPF·D1, mens CTC bruger kornstørrelsesgrader som BP1·PF1·PD·D1. Jo mindre, jo hurtigere trækker de, så de egner sig til tebreve og ekstraktion i stor skala. Indien har siden 2022 brugt 137 standardgrader, men selv samme betegnelse som D1 kan have forskellig faktisk størrelse fra land til land, så man skal også se på oprindelse og produktionsmetode."
     },
     {
      "h": "Grader og pris",
@@ -14167,6 +14247,10 @@ window.TEAFaiCulture = [
      "p": "Wanneer je een graad op een pakket tegenkomt, houd drie dingen in gedachten. Ten eerste beschrijft een graad de vorm van het blad, geen belofte van smaak. Ten tweede kunnen twee OP's zeer verschillend smaken afhankelijk van herkomst en plukseizoen (eerste pluk, tweede pluk). Ten derde, pas de grootte aan aan hoe je zet: heel-bladgraden voor langzaam los-blad zetten, gebroken en fannings-graden voor een snel, sterk kopje."
     },
     {
+     "h": "Ceylon- en CTC-graden: per land verschillende maatstaven",
+     "p": "Een graad is geen kwaliteitsrangorde, maar een indeling naar grootte, vorm en dichtheid van het blad. De 'orange' in Orange Pekoe is geen aroma, maar een grootteaanduiding; B staat voor Broken (gebroken blad), F voor Fannings (fijn gebroken blad) en D voor Dust (blad dat bijna poeder is). Orthodoxe Ceylon wordt van groot naar klein kleiner in de volgorde OP1·OP·BOP·FBOP·BOPF·D1, terwijl CTC deeltjesgraden zoals BP1·PF1·PD·D1 gebruikt. Hoe kleiner, hoe sneller het trekt, geschikt voor theezakjes en extractie in grote hoeveelheden. India gebruikt sinds 2022 137 standaardgraden, maar eenzelfde aanduiding als D1 kan per land een andere werkelijke grootte hebben, dus moet je ook naar herkomst en productiemethode kijken."
+    },
+    {
      "h": "Graden en prijs",
      "p": "Graadletters registreren bladgrootte en knopaandeel, dus dezelfde graad kan sterk in prijs variëren per herkomst en oogsttijd. Graden met veel knoppen kosten doorgaans meer omdat het materiaal schaars is, maar gebroken-bladgraden kunnen passen bij drinkers die een sterker kopje willen. Lees herkomst, oogstseizoen en verwerking naast de graad."
     }
@@ -14191,6 +14275,10 @@ window.TEAFaiCulture = [
     {
      "h": "Jak mądrze czytać oznaczenie klasy",
      "p": "Gdy spotkasz klasę na opakowaniu, pamiętaj o trzech rzeczach. Po pierwsze, klasa opisuje formę liścia, a nie obietnicę smaku. Po drugie, dwie herbaty OP mogą smakować bardzo różnie w zależności od pochodzenia i sezonu zbioru (pierwszy zbiór, drugi zbiór). Po trzecie, dopasuj rozmiar do sposobu parzenia: klasy całych liści do powolnego parzenia herbaty sypkiej, klasy połamane i fannings do szybkiego, mocnego naparu."
+    },
+    {
+     "h": "Klasy cejlońskie i CTC – kryteria różnią się w zależności od kraju",
+     "p": "Klasy nie są rankingiem jakości, lecz podziałem według wielkości, kształtu i gęstości liści. „Orange” w nazwie Orange Pekoe nie oznacza aromatu, lecz nazwę wielkości, B oznacza Broken (łamane liście), F – Fannings (drobno łamane liście), a D – Dust (liście niemal w postaci proszku). W cejlońskiej herbacie ortodoksyjnej wielkość maleje od największych: OP1·OP·BOP·FBOP·BOPF·D1, natomiast CTC używa klas ziarnistych, takich jak BP1·PF1·PD·D1. Im mniejsze, tym szybciej się zaparzają, więc nadają się do torebek herbaty i ekstrakcji na dużą skalę. Indie od 2022 roku stosują 137 standardowych klas, ale nawet to samo oznaczenie, jak D1, może oznaczać inną rzeczywistą wielkość w zależności od kraju, dlatego należy brać pod uwagę także pochodzenie i metodę produkcji."
     },
     {
      "h": "Klasy a cena",
@@ -14219,6 +14307,10 @@ window.TEAFaiCulture = [
      "p": "När du möter en klass på en förpackning, håll tre saker i minnet. För det första beskriver en klass bladets form, inte ett löfte om smak. För det andra kan två OP smaka mycket olika beroende på ursprung och plocksäsong (första skörden, andra skörden). För det tredje, matcha storleken till hur du brygger: helbladsklasser för långsam löste-bryggning, brutna och fannings-klasser för en snabb, stark kopp."
     },
     {
+     "h": "Ceylon- och CTC-grader: olika kriterier i olika länder",
+     "p": "En grad är ingen kvalitetsrangordning, utan en indelning efter bladets storlek, form och densitet. 'Orange' i Orange Pekoe är ingen arom, utan en storleksbeteckning; B står för Broken (brutet blad), F för Fannings (finbrutet blad) och D för Dust (blad nära pulver). Ortodox Ceylon blir mindre från störst till minst i ordningen OP1·OP·BOP·FBOP·BOPF·D1, medan CTC använder partikelgrader som BP1·PF1·PD·D1. Ju mindre, desto snabbare drar det, vilket passar tepåsar och extraktion i stora mängder. Indien använder sedan 2022 137 standardgrader, men samma beteckning som D1 kan ha olika verklig storlek i olika länder, så man måste också se till ursprung och tillverkningsmetod."
+    },
+    {
      "h": "Klasser och pris",
      "p": "Klassbokstäver registrerar bladstorlek och knoppandel, så samma klass kan variera mycket i pris efter ursprung och skördetid. Knopptunga klasser tenderar att kosta mer eftersom materialet är knappt, men klasser med brutna blad kan passa drickare som vill ha en starkare kopp. Läs ursprung, skördesäsong och tillverkning tillsammans med klassen."
     }
@@ -14243,6 +14335,10 @@ window.TEAFaiCulture = [
     {
      "h": "Kuinka lukea luokkamerkki viisaasti",
      "p": "Kun kohtaat luokan pakkauksessa, pidä kolme asiaa mielessä. Ensinnäkin luokka kuvaa lehden muotoa, ei maun lupausta. Toiseksi kaksi OP:ta voivat maistua hyvin erilaisilta alkuperästä ja poimintakaudesta (ensimmäinen sato, toinen sato) riippuen. Kolmanneksi sovita koko siihen, kuinka haudutat: kokolehtiluokat hitaaseen irtolehtihaudutukseen, rikotut ja fannings-luokat nopeaan, vahvaan kupilliseen."
+    },
+    {
+     "h": "Ceylon- ja CTC-luokat: maakohtaiset kriteerit",
+     "p": "Luokka ei ole laaturanking, vaan lehtien koon, muodon ja tiheyden mukainen jaottelu. Orange Pekoe -nimen 'orange' ei tarkoita aromia, vaan kokomerkintää; B tarkoittaa Broken (rikottu lehti), F Fannings (hienoksi rikottu lehti) ja D Dust (jauhetta lähestyvä lehti). Ortodoksinen Ceylon pienenee suurimmasta pienimpään järjestyksessä OP1·OP·BOP·FBOP·BOPF·D1, kun taas CTC käyttää hiukkaskokoluokkia kuten BP1·PF1·PD·D1. Mitä pienempi, sitä nopeammin se hauduttuu, ja se sopii teepusseihin ja suuriin määriin uuttamiseen. Intia käyttää vuodesta 2022 alkaen 137 standardiluokkaa, mutta sama merkintä kuten D1 voi tarkoittaa eri todellista kokoa eri maissa, joten myös alkuperä ja valmistustapa on otettava huomioon."
     },
     {
      "h": "Luokat ja hinta",
@@ -14271,6 +14367,10 @@ window.TEAFaiCulture = [
      "p": "នៅពេលអ្នកជួបថ្នាក់នៅលើកញ្ចប់ សូមចងចាំរបស់បីយ៉ាង។ ទីមួយ ថ្នាក់ពិពណ៌នាទម្រង់ស្លឹក មិនមែនជាការសន្យារសជាតិទេ។ ទីពីរ OP ពីរអាចមានរសជាតិខុសគ្នាខ្លាំងអាស្រ័យលើប្រភពដើម និងរដូវបេះ (ការបេះលើកដំបូង ការបេះលើកទីពីរ)។ ទីបី ផ្គូផ្គងទំហំទៅរបៀបឆុងរបស់អ្នក៖ ថ្នាក់ស្លឹកទាំងមូលសម្រាប់ការឆុងស្លឹករលុងយឺត ថ្នាក់បាក់ និង fannings សម្រាប់ពែងលឿនខ្លាំង។"
     },
     {
+     "h": "ថ្នាក់ Ceylon និង CTC លក្ខណៈវិនិច្ឆ័យខុសគ្នាតាមប្រទេស",
+     "p": "ថ្នាក់មិនមែនជាចំណាត់ថ្នាក់គុណភាពទេ ប៉ុន្តែជាការបែងចែកតាមទំហំ រូបរាង និងដង់ស៊ីតេនៃស្លឹក។ ពាក្យ 'Orange' ក្នុង Orange Pekoe មិនមែនសំដៅលើក្លិនទេ ប៉ុន្តែជាឈ្មោះទំហំ B គឺ Broken (ស្លឹកបាក់) F គឺ Fannings (ស្លឹកបាក់ល្អិត) និង D គឺ Dust (ស្លឹកជិតជាម្សៅ)។ Ceylon orthodox តូចទៅៗពីធំជាងគេតាមលំដាប់ OP1·OP·BOP·FBOP·BOPF·D1 ចំណែក CTC ប្រើថ្នាក់គ្រាប់ដូចជា BP1·PF1·PD·D1។ កាន់តែតូច កាន់តែឆុងចេញលឿន ដូច្នេះសមស្របសម្រាប់ថង់តែ និងការចម្រាញ់ទ្រង់ទ្រាយធំ។ ឥណ្ឌាប្រើថ្នាក់ស្តង់ដារ 137 ប្រភេទចាប់ពីឆ្នាំ 2022 ប៉ុន្តែសូម្បីតែសញ្ញាដូចគ្នាដូចជា D1 ក៏ទំហំពិតអាចខុសគ្នាតាមប្រទេស ដូច្នេះត្រូវមើលប្រភពដើម និងវិធីផលិតជាមួយគ្នាផងដែរ។"
+    },
+    {
      "h": "ថ្នាក់ និងតម្លៃ",
      "p": "អក្សរថ្នាក់កត់ត្រាទំហំស្លឹក និងចំណែកពន្លក ដូច្នេះថ្នាក់ដូចគ្នាអាចប្រែប្រួលតម្លៃយ៉ាងខ្លាំងតាមប្រភពដើម និងពេលប្រមូលផល។ ថ្នាក់សម្បូរពន្លកច្រើនតែថ្លៃជាងព្រោះវត្ថុធាតុដើមកម្រ ប៉ុន្តែថ្នាក់ស្លឹកបាក់អាចសមនឹងអ្នកផឹកដែលចង់បានពែងខ្លាំងជាង។ អានប្រភពដើម រដូវប្រមូលផល និងការកែច្នៃជាមួយថ្នាក់។"
     }
@@ -14295,6 +14395,10 @@ window.TEAFaiCulture = [
     {
      "h": "Зэргийн тэмдэглэгээг ухаалгаар унших арга",
      "p": "Сав баглаан дээр зэрэгтэй тааралдвал гурван зүйлийг сана. Нэгдүгээрт, зэрэг навчны хэлбэрийг дүрсэлдэг, амтны амлалт биш. Хоёрдугаарт, хоёр OP гарал үүсэл, хураалтын улирлаас (эхний хураалт, хоёр дахь хураалт) хамааран эрс өөр амттай байж болно. Гуравдугаарт, хэмжээг хандуулах аргатайгаа тааруул: удаан задгай навчны хандуулалтад бүхэл навчны зэрэг, хурдан, хүчтэй аяганд хугарсан, шигшүүрийн зэрэг."
+    },
+    {
+     "h": "Цейлон ба CTC зэрэглэл, улс бүрд өөр шалгуур",
+     "p": "Зэрэглэл нь чанарын эрэмбэ биш, навчны хэмжээ, хэлбэр, нягтыг ялгасан ангилал юм. Orange Pekoe-ийн 'orange' нь үнэр биш, хэмжээний нэр бөгөөд B нь Broken (эвдэрсэн навч), F нь Fannings (нарийн эвдэрсэн навч), D нь Dust (нунтагт ойр навч) гэсэн үг. Цейлоны ортодокс цай томоосоо OP1·OP·BOP·FBOP·BOPF·D1 дарааллаар жижгэрдэг бол CTC нь BP1·PF1·PD·D1 зэрэг ширхэгийн зэрэглэлийг ашигладаг. Жижиг байх тусам хурдан ханд гарч, ууттай цай болон их хэмжээний хандлахад тохиромжтой. Энэтхэг 2022 оноос стандарт зэрэглэл 137 төрлийг ашиглаж байгаа боловч D1 шиг ижил тэмдэглэгээ ч улс бүрд бодит хэмжээ нь өөр байж болох тул гарал үүсэл, боловсруулах аргыг хамтад нь харах хэрэгтэй."
     },
     {
      "h": "Зэрэг, үнэ",
@@ -14323,6 +14427,10 @@ window.TEAFaiCulture = [
      "p": "အထုပ်တစ်ခုပေါ်တွင် အဆင့်တစ်ခုနှင့် တွေ့ဆုံသည့်အခါ အရာ သုံးခုကို စိတ်ထဲတွင် ထားပါ။ ပထမ၊ အဆင့်တစ်ခုသည် အရွက်၏ ပုံစံကို ဖော်ပြပြီး အရသာ၏ ကတိတစ်ခု မဟုတ်ပါ။ ဒုတိယ၊ အိုပီ နှစ်ခုသည် မူလဒေသနှင့် ခူးဆွတ်ရာသီ (ပထမ ဖလက်ရှ်၊ ဒုတိယ ဖလက်ရှ်) ပေါ် မူတည်၍ အရသာ အလွန် ကွာခြားနိုင်သည်။ တတိယ၊ အရွယ်အစားကို သင် မည်သို့ ဖျော်သည်နှင့် ကိုက်ညီစေပါ။ ဖြည်းဖြည်းချင်း လွတ်လပ်သော အရွက် ဖျော်ရန်အတွက် အရွက်တစ်ရွက်လုံး အဆင့်များ၊ လျင်မြန်ပြီး ပြင်းသော ခွက်တစ်ခွက်အတွက် ကျိုးပဲ့ထားသော အဆင့်များနှင့် ဖန်နင်း အဆင့်များ ဖြစ်သည်။"
     },
     {
+     "h": "စီလုံနှင့် CTC အဆင့်များ၊ နိုင်ငံအလိုက် စံနှုန်းကွဲပြားမှု",
+     "p": "အဆင့်ဆိုသည်မှာ အရည်အသွေး အဆင့်သတ်မှတ်ချက်မဟုတ်ဘဲ အရွက်၏ အရွယ်အစား၊ ပုံသဏ္ဌာန်နှင့် သိပ်သည်းမှုအလိုက် ခွဲခြားထားခြင်းဖြစ်သည်။ Orange Pekoe ရှိ 'Orange' သည် ရနံ့မဟုတ်ဘဲ အရွယ်အစား အမည်ဖြစ်ပြီး B သည် Broken (ကျိုးပဲ့သောအရွက်)၊ F သည် Fannings (အသေးစိတ် ကျိုးပဲ့သောအရွက်)၊ D သည် Dust (အမှုန့်နီးပါး အရွက်) ဖြစ်သည်။ စီလုံ orthodox အဆင့်များသည် အကြီးမှ အငယ်သို့ OP1·OP·BOP·FBOP·BOPF·D1 အစဉ်အတိုင်း သေးငယ်သွားပြီး CTC တွင် BP1·PF1·PD·D1 ကဲ့သို့သော အမှုန်အဆင့်များကို အသုံးပြုသည်။ အရွက်သေးလေ ပိုမြန်မြန် စိမ်ထွက်လေဖြစ်ပြီး လက်ဖက်ရည်အိတ်နှင့် အများအပြား ထုတ်ယူမှုအတွက် သင့်တော်သည်။ အိန္ဒိယသည် 2022 ခုနှစ်မှစ၍ စံအဆင့် 137 မျိုးကို အသုံးပြုနေသော်လည်း D1 ကဲ့သို့သော တူညီသည့် သင်္ကေတပင်လျှင် နိုင်ငံအလိုက် အမှန်တကယ် အရွယ်အစား ကွဲပြားနိုင်သောကြောင့် မူရင်းဒေသနှင့် ပြုလုပ်နည်းကိုပါ အတူကြည့်ရမည်။"
+    },
+    {
      "h": "အဆင့်များနှင့် ဈေးနှုန်း",
      "p": "အဆင့် အက္ခရာများသည် အရွက် အရွယ်အစားနှင့် အညွန့် အချိုးကို မှတ်တမ်းတင်သဖြင့် တူညီသော အဆင့်သည် မူလဒေသနှင့် ရိတ်သိမ်းချိန်အလိုက် ဈေးနှုန်းတွင် များစွာ ကွာခြားနိုင်သည်။ အညွန့်များသော အဆင့်များသည် ပစ္စည်းသည် ရှားပါးသောကြောင့် ပိုမို ကုန်ကျလေ့ရှိသော်လည်း ကျိုးပဲ့ထားသော အရွက် အဆင့်များသည် ပိုပြင်းသော ခွက်တစ်ခွက် လိုချင်သော သောက်သူများနှင့် သင့်တော်နိုင်သည်။ အဆင့်နှင့်အတူ မူလဒေသ၊ ရိတ်သိမ်းရာသီနှင့် ပြုပြင်ပုံကို ဖတ်ပါ။"
     }
@@ -14347,6 +14455,10 @@ window.TEAFaiCulture = [
     {
      "h": "כיצד לקרוא סימן דרגה בחוכמה",
      "p": "כאשר נתקלים בדרגה על אריזה, זכרו שלושה דברים. ראשית, דרגה מתארת את צורת העלה, לא הבטחת טעם. שנית, שני OP יכולים להיות בעלי טעם שונה מאוד בהתאם למקור ולעונת הקטיף (קטיף ראשון, קטיף שני). שלישית, התאימו את הגודל לאופן החליטה: דרגות עלה שלם לחליטת עלים רופפים איטית, דרגות שבורות ו־fannings לכוס מהירה וחזקה."
+    },
+    {
+     "h": "דרגות ציילון ו-CTC, קריטריונים שונים ממדינה למדינה",
+     "p": "הדרגות אינן דירוג איכות, אלא חלוקה לפי גודל, צורה וצפיפות העלים. ה'אורנג'' באורנג' פקו אינו מתייחס לארומה, אלא הוא שם גודל, B הוא Broken (עלים שבורים), F הוא Fannings (עלים שבורים דק), ו-D הוא Dust (עלים קרובים לאבקה). ציילון אורתודוקסי קטן מהגדול ביותר בסדר OP1·OP·BOP·FBOP·BOPF·D1, ואילו CTC משתמש בדרגות גרגירים כמו BP1·PF1·PD·D1. ככל שהם קטנים יותר, הם נחלטים מהר יותר, ולכן מתאימים לשקיות תה ולמיצוי בקנה מידה גדול. הודו משתמשת מאז 2022 ב-137 דרגות תקניות, אך גם סימון זהה כמו D1 יכול להיות בגודל ממשי שונה ממדינה למדינה, ולכן יש לבחון גם את המקור ושיטת הייצור."
     },
     {
      "h": "דרגות ומחיר",
@@ -14375,6 +14487,10 @@ window.TEAFaiCulture = [
      "p": "Kapag nakakita ka ng grado sa pakete, tandaan ang tatlong bagay. Una, inilalarawan ng grado ang anyo ng dahon, hindi pangako ng lasa. Ikalawa, maaaring lubos na mag-iba ang lasa ng dalawang OP depende sa pinagmulan at panahon ng pagpitas (first flush, second flush). Ikatlo, itugma ang laki sa paraan ng pagtitimpla mo: grado ng buong dahon para sa mabagal na loose-leaf na pagtitimpla, basag at fannings na grado para sa mabilis at matapang na tasa."
     },
     {
+     "h": "Mga grado ng Ceylon at CTC, magkakaibang pamantayan sa bawat bansa",
+     "p": "Ang grado ay hindi ranggo ng kalidad, kundi pag-uuri batay sa laki, hugis, at densidad ng dahon. Ang orange sa Orange Pekoe ay hindi amoy, kundi pangalan ng laki, samantalang ang B ay Broken (dinurog na dahon), ang F ay Fannings (pinong dinurog na dahon), at ang D ay Dust (dahong halos pulbos na). Ang ortodoksong Ceylon ay paliit mula sa pinakamalaki sa ayos na OP1·OP·BOP·FBOP·BOPF·D1, at ang CTC ay gumagamit ng mga grado ng butil tulad ng BP1·PF1·PD·D1. Habang mas maliit, mas mabilis itong lumalasa sa tubig, kaya angkop ito sa tea bag at maramihang pagkuha. Gumagamit ang India ng 137 pamantayang grado mula noong 2022, ngunit ang parehong katawagan tulad ng D1 ay maaaring magkaiba ang aktuwal na laki sa bawat bansa, kaya kailangang tingnan din ang pinagmulan at paraan ng paggawa."
+    },
+    {
      "h": "Mga grado at presyo",
      "p": "Itinatala ng mga titik ng grado ang laki ng dahon at bahagi ng usbong, kaya maaaring lubos na mag-iba ang presyo ng parehong grado ayon sa pinagmulan at panahon ng ani. Karaniwang mas mahal ang mga gradong maraming usbong dahil kakaunti ang materyal, ngunit maaaring bagay ang basag na dahong grado sa mga umiinom na gusto ng mas matapang na tasa. Basahin ang pinagmulan, panahon ng ani at pagproseso kasama ng grado."
     }
@@ -14399,6 +14515,10 @@ window.TEAFaiCulture = [
     {
      "h": "Jinsi ya kusoma alama ya daraja kwa busara",
      "p": "Unapokutana na daraja kwenye kifungashio, kumbuka mambo matatu. Kwanza, daraja hueleza umbo la jani, si ahadi ya ladha. Pili, OP mbili zinaweza kuwa na ladha tofauti sana kulingana na asili na msimu wa kuchuma (mchumo wa kwanza, mchumo wa pili). Tatu, linganisha ukubwa na jinsi unavyotengeneza: madaraja ya jani zima kwa utengenezaji wa polepole wa majani legevu, madaraja yaliyovunjwa na fannings kwa kikombe cha haraka, kikali."
+    },
+    {
+     "h": "Madaraja ya Ceylon na CTC, viwango vinavyotofautiana kwa kila nchi",
+     "p": "Daraja si upangaji wa ubora, bali ni uainishaji unaogawa majani kwa ukubwa, umbo na msongamano. Neno orange katika Orange Pekoe si harufu, bali ni jina la ukubwa, huku B ikiwa Broken (majani yaliyovunjwa), F ikiwa Fannings (majani yaliyovunjwa vipande vidogo), na D ikiwa Dust (majani yanayokaribia unga). Chai ya Ceylon ya orthodox hupungua ukubwa kuanzia kubwa zaidi kwa mpangilio wa OP1·OP·BOP·FBOP·BOPF·D1, na CTC hutumia madaraja ya chembe kama BP1·PF1·PD·D1. Kadiri inavyokuwa ndogo, ndivyo inavyotoka haraka zaidi, hivyo inafaa kwa mifuko ya chai na utoaji wa chai kwa wingi. India hutumia madaraja 137 ya kawaida tangu 2022, lakini uandishi uleule kama D1 unaweza kutofautiana kwa ukubwa halisi kati ya nchi na nchi, kwa hiyo inapaswa kuangaliwa pamoja na asili na njia ya utengenezaji."
     },
     {
      "h": "Madaraja na bei",
@@ -14427,6 +14547,10 @@ window.TEAFaiCulture = [
      "p": "ඔබ ඇසුරුමක ශ්‍රේණියක් හමු වූ විට, දේවල් තුනක් මතක තබා ගන්න. පළමුව, ශ්‍රේණියක් කොළයේ ආකාරය විස්තර කරන අතර රසය පිළිබඳ පොරොන්දුවක් නොවේ. දෙවනුව, OP දෙකක් සම්භවය සහ නෙළන කාලය (පළමු නෙළීම, දෙවන නෙළීම) අනුව ඉතා වෙනස් රසයක් ගත හැකිය. තෙවනුව, ප්‍රමාණය ඔබ පෙරන ආකාරයට ගලපන්න: සෙමින් ලිහිල් කොළ පෙරීම සඳහා සම්පූර්ණ කොළ ශ්‍රේණි, වේගවත්, තද කෝප්පයක් සඳහා කැඩුණු සහ ෆැනිංස් ශ්‍රේණි."
     },
     {
+     "h": "සිලෝන් සහ CTC ශ්‍රේණි, රටින් රටට වෙනස් නිර්ණායක",
+     "p": "ශ්‍රේණි යනු ගුණාත්මක ශ්‍රේණිගත කිරීමක් නොව, කොළවල ප්‍රමාණය, හැඩය සහ ඝනත්වය අනුව කරන බෙදීමකි. ඔරේන්ජ් පෙකෝ හි 'ඔරේන්ජ්' යනු සුවඳ නොව ප්‍රමාණය හැඳින්වීමකි, B යනු Broken (කැඩුණු කොළ), F යනු Fannings (සිහින්ව කැඩුණු කොළ), D යනු Dust (කුඩු වලට ආසන්න කොළ) ය. සිලෝන් ඕතඩොක්ස් විශාලතම සිට OP1·OP·BOP·FBOP·BOPF·D1 අනුපිළිවෙලින් කුඩා වන අතර, CTC BP1·PF1·PD·D1 වැනි අංශු ශ්‍රේණි භාවිතා කරයි. කුඩා වන තරමට ඉක්මනින් තැම්බෙන බැවින් තේ බෑග් සහ මහා පරිමාණ නිස්සාරණයට සුදුසුය. ඉන්දියාව 2022 සිට ප්‍රමිතිගත ශ්‍රේණි 137 ක් භාවිතා කරයි, නමුත් D1 වැනි එකම සලකුණ වුවද රට අනුව සැබෑ ප්‍රමාණය වෙනස් විය හැකි බැවින් සම්භවය සහ නිෂ්පාදන ක්‍රමයද එකට බැලිය යුතුය."
+    },
+    {
      "h": "ශ්‍රේණි සහ මිල",
      "p": "ශ්‍රේණි අකුරු කොළ ප්‍රමාණය සහ අංකුර කොටස වාර්තා කරන බැවින්, එකම ශ්‍රේණිය සම්භවය සහ අස්වැන්න කාලය අනුව මිලෙන් බෙහෙවින් වෙනස් විය හැකිය. අංකුර බහුල ශ්‍රේණි ද්‍රව්‍යය හිඟ බැවින් වැඩි මිලක් ගැනීමට නැඹුරු වන නමුත්, කැඩුණු කොළ ශ්‍රේණි තද කෝප්පයක් අවශ්‍ය පානය කරන්නන්ට ගැලපෙන්නට පුළුවන. ශ්‍රේණිය සමඟ සම්භවය, අස්වැන්න කාලය සහ සැකසීම කියවන්න."
     }
@@ -14451,6 +14575,10 @@ window.TEAFaiCulture = [
     {
      "h": "মানের চিহ্ন বুদ্ধিমত্তায় কীভাবে পড়বেন",
      "p": "প্যাকেটে মান দেখলে তিনটি বিষয় মনে রাখুন। প্রথম, মান পাতার রূপ বর্ণনা করে, স্বাদের প্রতিশ্রুতি নয়। দ্বিতীয়, উৎস ও তোলার ঋতু (ফার্স্ট ফ্লাশ, সেকেন্ড ফ্লাশ) অনুযায়ী দুটি OP খুব ভিন্ন স্বাদ দিতে পারে। তৃতীয়, তৈরির ধরনের সঙ্গে আকার মেলান: ধীর আলগা পাতা তৈরির জন্য আস্ত পাতার মান, দ্রুত শক্তিশালী কাপের জন্য ভাঙা ও ফ্যানিংস মান।"
+    },
+    {
+     "h": "সিলন ও CTC গ্রেড, দেশভেদে ভিন্ন মানদণ্ড",
+     "p": "গ্রেড গুণমানের র‌্যাঙ্কিং নয়, বরং পাতার আকার, আকৃতি ও ঘনত্ব অনুযায়ী বিভাজন। অরেঞ্জ পেকোর 'অরেঞ্জ' সুগন্ধ নয়, আকারের নাম, B হলো Broken (ভাঙা পাতা), F হলো Fannings (সূক্ষ্মভাবে ভাঙা পাতা), আর D হলো Dust (গুঁড়োর কাছাকাছি পাতা)। সিলন অর্থোডক্স সবচেয়ে বড় থেকে OP1·OP·BOP·FBOP·BOPF·D1 ক্রমে ছোট হয়, আর CTC BP1·PF1·PD·D1-এর মতো দানার গ্রেড ব্যবহার করে। যত ছোট, তত দ্রুত ভিজে ওঠে, তাই টি-ব্যাগ ও বড় পরিমাণে নিষ্কাশনের জন্য উপযুক্ত। ভারত 2022 সাল থেকে 137 ধরনের মানক গ্রেড ব্যবহার করে, কিন্তু D1-এর মতো একই চিহ্ন হলেও দেশভেদে প্রকৃত আকার ভিন্ন হতে পারে, তাই উৎস ও উৎপাদন পদ্ধতিও একসঙ্গে দেখতে হয়।"
     },
     {
      "h": "মান ও দাম",
