@@ -1544,6 +1544,8 @@
     window.requestAnimationFrame(function () {
       window.requestAnimationFrame(function () { shop.classList.remove("latte-fading"); });
     });
+    /* 라떼가 투명 상태로 멈추지 않게 안전장치 */
+    window.setTimeout(function () { shop.classList.remove("latte-fading"); }, 700);
   }
   /* 다 우린 뒤에는 라떼가 바로 튀어나오지 않게, 화면이 라떼 쪽으로
      움직이는 동안 잠시 투명하게 두었다가 천천히 페이드 인합니다. */
@@ -2803,7 +2805,7 @@
      줄여 한 줄로 맞춥니다(2026-12-28 CHOI). 짧은 이름은 원래 크기
      그대로이고, 언어·화면 폭이 바뀔 때마다 다시 재서 맞춥니다. */
   function fitTabbarLabels() {
-    var spans = document.querySelectorAll(".tabbar .tab .tab-lines");
+    var spans = document.querySelectorAll(".tabbar .tab .tab-lines > span");
     for (var i = 0; i < spans.length; i++) {
       var span = spans[i];
       span.style.fontSize = "";
