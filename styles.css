@@ -12120,14 +12120,16 @@ html[data-inapp] {
 .latte-sign::before{content:"";flex:none;width:27px;height:27px;border-radius:9px;background:url("icons/logo_tea_mark.svg") center/contain no-repeat}
 .latte-stage{position:relative}
 .latte-img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 18%}
-.latte-speech{background:linear-gradient(180deg,#14301f,#0e2417);padding:8px 14px 9px;transition:opacity .3s ease}
+.latte-speech{background:linear-gradient(180deg,#14301f,#0e2417);padding:0 14px;transition:opacity .3s ease}
+.latte-speech:has(.latte-thanks:not([hidden])){padding:8px 14px 9px}
 .latte-speech.latte-fading{opacity:0}
 .latte-name{display:inline-block;background:linear-gradient(180deg,#e8c47c,#d9a94f);color:#17301f;font-weight:700;font-size:12px;border-radius:999px;padding:3px 10px}
-.latte-line{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;margin:0;background:transparent;color:#fff8e7;font-size:19px;line-height:1.5;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.9);transition:opacity .3s ease}
-.latte-shop:has(.latte-speech.latte-fading) .latte-line{opacity:0}
-.latte-thanks{margin-top:8px;width:100%;border:0;border-radius:14px;padding:13px;background:linear-gradient(180deg,#eec987,#dda94f);color:#17301f;font-size:16px;font-weight:700;cursor:pointer}
+.latte-overlay{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:7px;transition:opacity .3s ease}
+.latte-line{margin:0;background:transparent;color:#fff8e7;font-size:19px;line-height:1.5;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.9);transition:opacity .3s ease}
+.latte-shop:has(.latte-speech.latte-fading) .latte-overlay{opacity:0}
+.latte-thanks{margin-top:0;width:100%;border:0;border-radius:14px;padding:13px;background:linear-gradient(180deg,#eec987,#dda94f);color:#17301f;font-size:16px;font-weight:700;cursor:pointer}
 .latte-thanks:active{transform:scale(.99)}
-@media (prefers-reduced-motion:reduce){.latte-shop,.latte-speech,.latte-line{transition:none}}
+@media (prefers-reduced-motion:reduce){.latte-shop,.latte-speech,.latte-overlay{transition:none}}
 
 /* ---------- 하단 메뉴 아이콘 하나 + 글자 두 줄 (2026-12-29 CHOI) ----------
    원래 메뉴 6개 아이콘(백과·문화·타이머·스토어·커뮤니티·지도)과
