@@ -12029,12 +12029,14 @@ html[dir="rtl"] .app-header .lang-open { margin-left: 0; margin-right: 8px; }
    요청 박스가 그리드 칸을 차지해 펼친 카드를 좁게 만들지 않도록
    목록 제일 밑 전체 폭 한 줄로 두고, 펼친 카드는 낮은 해상도·
    좁은 웹에서도 전체 폭으로 옆으로 퍼지게 합니다. */
+/* 요청 박스는 다른 찻잎 카드와 똑같은 한 칸 크기 (2026-12-29 CHOI)
+   전체 폭으로 펼치면 비율 때문에 화면 대부분을 차지했습니다. */
 #teaList .req-card {
-  grid-column: 1 / -1;
+  grid-column: auto;
   width: auto;
-  aspect-ratio: auto;
-  min-height: 0;
   margin: 0;
+  align-self: stretch;
+  box-sizing: border-box;
 }
 #teaList .tea-card.open,
 #teaList .tea-card.is-group {
