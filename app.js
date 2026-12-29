@@ -1529,7 +1529,6 @@
       th.textContent = txt.thanks;
       th.hidden = state !== "done";
       speech.classList.remove("latte-fading");
-      shop.classList.remove("latte-fading");
       latteShownState = state + "|" + lang + "|" + latteComfortIdx;
     };
     var key = state + "|" + lang + "|" + latteComfortIdx;
@@ -1545,6 +1544,39 @@
     window.requestAnimationFrame(function () {
       window.requestAnimationFrame(function () { shop.classList.remove("latte-fading"); });
     });
+  }
+  /* 다 우린 뒤에는 라떼가 바로 튀어나오지 않게, 화면이 라떼 쪽으로
+     움직이는 동안 잠시 투명하게 두었다가 천천히 페이드 인합니다. */
+  function latteDoneFadeIn() {
+    var shop = $("#latteShop");
+    if (!shop) return;
+    var reduceMotion = false;
+    try {
+      reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    } catch (e) {}
+    if (reduceMotion || currentView !== "timer") {
+      shop.classList.remove("latte-fading", "latte-done-fadein");
+      renderLatte(true);
+      if (currentView === "timer") {
+        try { shop.scrollIntoView({ behavior: "auto", block: "start" }); } catch (e) {}
+      }
+      return;
+    }
+    shop.classList.add("latte-done-fadein", "latte-fading");
+    renderLatte(false);
+    window.setTimeout(function () {
+      if (!timer.done || currentView !== "timer") {
+        shop.classList.remove("latte-fading", "latte-done-fadein");
+        return;
+      }
+      try { shop.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {}
+    }, 250);
+    window.setTimeout(function () {
+      shop.classList.remove("latte-fading");
+      window.setTimeout(function () {
+        shop.classList.remove("latte-done-fadein");
+      }, 1200);
+    }, 650);
   }
 
   function timerTea() {
@@ -1944,13 +1976,7 @@
     toast(t("toast.done", { name: timerView().name, n: timer.steep }));
     renderDoneExtra();
     latteComfortIdx = Math.floor(Math.random() * latteText().comfort.length);
-    renderLatte(true);
-    var latteShop = $("#latteShop");
-    if (latteShop && currentView === "timer") {
-      window.setTimeout(function () {
-        try { latteShop.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {}
-      }, 350);
-    }
+    latteDoneFadeIn();
   }
 
   function adjustTimer(delta) {

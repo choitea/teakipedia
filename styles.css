@@ -12116,6 +12116,7 @@ html[data-inapp] {
 /* ---------- 티키피디아 찻집 (라떼) ---------- */
 .latte-shop{position:relative;margin:4px 0 16px;border-radius:20px;overflow:hidden;background:#12291d;border:1px solid rgba(214,178,106,.45);box-shadow:var(--shadow);opacity:1;transition:opacity .45s ease}
 .latte-shop.latte-fading{opacity:0}
+.latte-shop.latte-done-fadein{transition:opacity 1.1s ease}
 .latte-sign{position:absolute;top:12px;left:50%;transform:translateX(-50%);z-index:2;display:flex;align-items:center;justify-content:center;gap:9px;background:rgba(10,38,26,.94);color:#f3e9cf;border:1.5px solid rgba(214,178,106,.8);border-radius:999px;padding:8px 20px 8px 12px;font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;font-size:19px;font-weight:700;letter-spacing:-0.02em;line-height:1;text-align:center;white-space:nowrap;max-width:92%}
 .latte-sign::before{content:"";flex:none;width:27px;height:27px;border-radius:9px;background:url("icons/logo_tea_mark.svg") center/contain no-repeat}
 .latte-stage{position:relative}
