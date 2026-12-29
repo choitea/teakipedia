@@ -631,7 +631,7 @@
       renderBagList();
     }
     if (view === "records") renderRecords();
-    if (view === "timer") unlockAudio();
+    if (view === "timer") { unlockAudio(); latteFadeIn(); }
     if (restoreScroll && viewScrollY[view]) {
       var restoreY = viewScrollY[view];
       window.requestAnimationFrame(function () {
@@ -1482,6 +1482,53 @@
      24개까지만 보여 준 뒤 '더 보기'로 늘립니다. */
   var timerPick = { q: "", group: null, limit: 24 };
 
+
+  /* ---------- 티키피디아 찻집: 찻집 알바 라떼 ----------
+     타이머에 들어오면 라떼가 맞이하고, 우리기 시작하면 기다림 문구,
+     다 우리면 알람과 함께 위로 문구(여러 개 중 무작위)로 페이드 전환합니다. */
+  var LATTE = {"ko":["티키피디아 찻집","찻집 알바 라떼","어서오세요. 오늘은 어떤 차를 우려드릴까요?","맛있게 우려드릴게요. 잠시만 기다려 주세요.","고마워요",["천천히 마셔요. 다 마실 때까지 아무도 재촉 안 해요.","오늘도 수고 많으셨어요. 따뜻한 차 한 잔 드세요.","괜찮아요. 잠깐 쉬어 가도 돼요.","마음이 조금 가벼워지길 바라요.","여기 앉아서 천천히 쉬세요. 제가 옆에 있을게요."]],"en":["Teakipedia Tea House","Latte, tea-house helper","Welcome in. Which tea shall I brew for you today?","I'll brew it nicely. Please wait a moment.","Thank you",["Drink slowly. No one will rush you until you finish.","You worked hard today. Have a warm cup of tea.","It's all right. You may rest for a while.","I hope your heart feels a little lighter.","Sit here and rest slowly. I'll stay beside you."]],"zh-CN":["Teakipedia 茶馆","茶馆帮手拿铁","欢迎光临。今天想让我为您泡什么茶？","我会好好为您泡的。请稍等一下。","谢谢",["慢慢喝吧。喝完之前，没有人会催您。","今天也辛苦了。请喝一杯热茶。","没关系。可以休息一会儿。","愿您的心情能轻松一点。","坐在这里慢慢休息吧。我会在旁边陪着您。"]],"zh-TW":["Teakipedia 茶館","茶館幫手拿鐵","歡迎光臨。今天想讓我為您泡什麼茶？","我會好好為您泡的。請稍等一下。","謝謝",["慢慢喝吧。喝完之前，沒有人會催您。","今天也辛苦了。請喝一杯熱茶。","沒關係。可以休息一會兒。","願您的心情能輕鬆一點。","坐在這裡慢慢休息吧。我會在旁邊陪著您。"]],"ja":["ティキペディア茶屋","茶屋のアルバイト、ラテ","いらっしゃいませ。今日はどのお茶をお淹れしましょうか？","おいしくお淹れします。少しお待ちください。","ありがとう",["ゆっくり飲んでください。飲み終わるまで、誰も急かしません。","今日もお疲れさまでした。温かいお茶をどうぞ。","大丈夫です。少し休んでいってください。","心が少し軽くなりますように。","ここに座って、ゆっくり休んでください。そばにいますね。"]],"yue":["Teakipedia 茶館","茶館幫手拿鐵","歡迎光臨。今日想我幫你沖咩茶？","我會好好幫你沖。等一陣啦。","多謝",["慢慢飲啦。飲晒之前，冇人會催你。","今日都辛苦晒。飲杯熱茶啦。","唔緊要。可以休息一陣。","希望你心情輕鬆啲。","坐喺度慢慢休息啦。我會喺旁邊陪你。"]],"hi":["टीकीपीडिया चायघर","चायघर की सहायिका लाटे","स्वागत है। आज मैं आपके लिए कौन-सी चाय बनाऊँ?","मैं अच्छी तरह बनाऊँगी। कृपया थोड़ा इंतज़ार करें।","धन्यवाद",["धीरे-धीरे पिएँ। खत्म होने तक कोई आपको जल्दी नहीं करेगा।","आज आपने बहुत मेहनत की। एक कप गर्म चाय लीजिए।","कोई बात नहीं। आप थोड़ी देर आराम कर सकते हैं।","उम्मीद है आपका मन थोड़ा हल्का होगा।","यहाँ बैठकर आराम से विश्राम करें। मैं आपके पास रहूँगी।"]],"si":["ටීකිපීඩියා තේ නිවස","තේ නිවසේ සහායිකා ලාටේ","සාදරයෙන් පිළිගනිමු. අද මම ඔබට කුමන තේ එකක් සාදන්නද?","මම හොඳින් සාදන්නම්. කරුණාකර මොහොතක් රැඳී සිටින්න.","ස්තූතියි",["සෙමින් බොන්න. අවසන් වන තුරු කිසිවෙක් ඔබව ඉක්මන් කරන්නේ නැහැ.","අදත් ඔබ බොහෝ වෙහෙස වුණා. උණුසුම් තේ කෝප්පයක් බොන්න.","කමක් නැහැ. ටික වේලාවක් විවේක ගන්න පුළුවන්.","ඔබේ සිත ටිකක් සැහැල්ලු වේවායි පතමි.","මෙහි වාඩි වී සෙමින් විවේක ගන්න. මම ඔබ ළඟ සිටින්නම්."]],"vi":["Quán trà Teakipedia","Latte, phụ quán trà","Chào mừng bạn. Hôm nay tôi pha trà gì cho bạn?","Tôi sẽ pha thật ngon. Xin chờ một chút.","Cảm ơn bạn",["Hãy uống từ từ. Không ai giục bạn cho đến khi uống xong.","Hôm nay bạn đã vất vả rồi. Hãy dùng một tách trà ấm.","Không sao đâu. Bạn có thể nghỉ một lúc.","Mong lòng bạn nhẹ nhàng hơn một chút.","Ngồi đây nghỉ ngơi thong thả nhé. Tôi sẽ ở bên bạn."]],"th":["ร้านชา Teakipedia","ลาเต้ ผู้ช่วยร้านชา","ยินดีต้อนรับ วันนี้ให้ฉันชงชาอะไรให้ดีคะ?","ฉันจะชงให้อร่อย ๆ รอสักครู่นะคะ","ขอบคุณค่ะ",["ดื่มช้า ๆ นะคะ ไม่มีใครเร่งคุณจนกว่าจะดื่มหมด","วันนี้เหนื่อยมาทั้งวันแล้ว ดื่มชาอุ่น ๆ สักถ้วยนะคะ","ไม่เป็นไรค่ะ พักสักครู่ก็ได้","ขอให้ใจของคุณเบาสบายขึ้นสักนิด","นั่งพักตรงนี้ช้า ๆ นะคะ ฉันจะอยู่ข้าง ๆ คุณ"]],"my":["Teakipedia လက်ဖက်ရည်ဆိုင်","လက်ဖက်ရည်ဆိုင် အကူ လာတေး","ကြိုဆိုပါတယ်။ ဒီနေ့ ဘယ်လက်ဖက်ရည်ကို ဖျော်ပေးရမလဲ?","ကောင်းကောင်း ဖျော်ပေးပါမယ်။ ခဏစောင့်ပါ။","ကျေးဇူးတင်ပါတယ်",["ဖြည်းဖြည်းသောက်ပါ။ ကုန်သည်အထိ ဘယ်သူမှ အလျင်မလိုပါ။","ဒီနေ့လည်း ပင်ပန်းခဲ့ပါတယ်။ လက်ဖက်ရည်ပူပူတစ်ခွက် သောက်ပါ။","အဆင်ပြေပါတယ်။ ခဏနားလို့ရပါတယ်။","စိတ်နည်းနည်း ပေါ့ပါးလာပါစေ။","ဒီမှာထိုင်ပြီး ဖြည်းဖြည်းနားပါ။ ကျွန်မ အနားမှာ ရှိပါမယ်။"]],"km":["ហាងតែ Teakipedia","ឡាតេ អ្នកជួយហាងតែ","សូមស្វាគមន៍។ ថ្ងៃនេះខ្ញុំឆុងតែអ្វីជូនអ្នក?","ខ្ញុំនឹងឆុងឱ្យឆ្ងាញ់។ សូមរង់ចាំបន្តិច។","អរគុណ",["សូមផឹកយឺតៗ។ គ្មាននរណាប្រញាប់អ្នករហូតដល់ផឹកអស់ទេ។","ថ្ងៃនេះអ្នកនឿយហត់ច្រើនហើយ។ សូមផឹកតែក្តៅមួយពែង។","មិនអីទេ។ អ្នកអាចសម្រាកបន្តិចបាន។","សូមឱ្យចិត្តអ្នកស្រាលជាងមុនបន្តិច។","អង្គុយទីនេះសម្រាកយឺតៗ។ ខ្ញុំនឹងនៅក្បែរអ្នក។"]],"ind":["Kedai Teh Teakipedia","Latte, pembantu kedai teh","Selamat datang. Teh apa yang akan saya seduh untuk Anda hari ini?","Saya akan menyeduhnya dengan baik. Mohon tunggu sebentar.","Terima kasih",["Minumlah perlahan. Tidak ada yang akan memburu Anda sampai habis.","Anda sudah bekerja keras hari ini. Minumlah secangkir teh hangat.","Tidak apa-apa. Anda boleh beristirahat sebentar.","Semoga hati Anda terasa sedikit lebih ringan.","Duduklah di sini dan beristirahat perlahan. Saya akan menemani Anda."]],"ms":["Kedai Teh Teakipedia","Latte, pembantu kedai teh","Selamat datang. Teh apa yang patut saya bancuh untuk anda hari ini?","Saya akan bancuh dengan baik. Sila tunggu sebentar.","Terima kasih",["Minumlah perlahan-lahan. Tiada siapa akan menggesa anda sehingga habis.","Anda telah bekerja keras hari ini. Minumlah secawan teh panas.","Tidak mengapa. Anda boleh berehat sebentar.","Semoga hati anda terasa sedikit lebih ringan.","Duduk di sini dan berehat perlahan-lahan. Saya akan berada di sisi anda."]],"tl":["Bahay-tsaa ng Teakipedia","Latte, katulong sa bahay-tsaa","Maligayang pagdating. Anong tsaa ang ititimpla ko para sa iyo ngayon?","Titimplahin ko nang mabuti. Maghintay lang sandali.","Salamat",["Uminom nang dahan-dahan. Walang magmamadali sa iyo hanggang matapos.","Pagod ka na ngayong araw. Uminom ng isang tasang mainit na tsaa.","Ayos lang. Maaari kang magpahinga sandali.","Sana gumaan nang kaunti ang iyong pakiramdam.","Maupo ka rito at magpahinga nang dahan-dahan. Sasamahan kita."]],"bn":["টিকিপিডিয়া চা-ঘর","চা-ঘরের সহায়িকা লাটে","স্বাগতম। আজ আমি আপনার জন্য কোন চা বানাব?","আমি ভালো করে বানাব। একটু অপেক্ষা করুন।","ধন্যবাদ",["ধীরে ধীরে পান করুন। শেষ না হওয়া পর্যন্ত কেউ তাড়া দেবে না।","আজও অনেক পরিশ্রম করেছেন। এক কাপ গরম চা খান।","কোনো সমস্যা নেই। একটু বিশ্রাম নিতে পারেন।","আশা করি মনটা একটু হালকা হবে।","এখানে বসে ধীরে বিশ্রাম নিন। আমি পাশে থাকব।"]],"ar":["بيت شاي تيكيبيديا","لاتيه، مساعدة بيت الشاي","أهلاً وسهلاً. ما الشاي الذي أحضّره لك اليوم؟","سأحضّره جيداً. انتظر قليلاً من فضلك.","شكراً لك",["اشرب ببطء. لن يستعجلك أحد حتى تنتهي.","لقد تعبت اليوم أيضاً. تناول كوباً من الشاي الدافئ.","لا بأس. يمكنك أن ترتاح قليلاً.","أرجو أن يخفّ قلبك قليلاً.","اجلس هنا واسترح ببطء. سأبقى بجانبك."]],"he":["בית התה של טיקיפדיה","לאטה, עוזרת בבית התה","ברוכים הבאים. איזה תה אכין לכם היום?","אכין אותו היטב. חכו רגע בבקשה.","תודה",["שתו לאט. אף אחד לא יזרז אתכם עד שתסיימו.","עבדתם קשה היום. שתו כוס תה חמה.","זה בסדר. אפשר לנוח קצת.","מקווה שהלב ירגיש קצת קל יותר.","שבו כאן ונוחו לאט. אשאר לצדכם."]],"tur":["Teakipedia Çay Evi","Latte, çay evi yardımcısı","Hoş geldiniz. Bugün size hangi çayı demleyeyim?","Güzelce demleyeceğim. Lütfen biraz bekleyin.","Teşekkür ederim",["Yavaş yavaş için. Bitirene kadar kimse sizi acele ettirmeyecek.","Bugün de çok çalıştınız. Bir fincan sıcak çay için.","Sorun değil. Biraz dinlenebilirsiniz.","Umarım kalbiniz biraz hafifler.","Burada oturup yavaşça dinlenin. Yanınızda olacağım."]],"mn":["Teakipedia цайны газар","Цайны газрын туслах Латте","Тавтай морил. Өнөөдөр танд ямар цай чанах вэ?","Сайн чанаж өгнө. Түр хүлээнэ үү.","Баярлалаа",["Аажмаар уугаарай. Дуусгах хүртэл хэн ч таныг яаруулахгүй.","Өнөөдөр ч их хөдөлмөрлөлөө. Халуун цай нэг аяга уугаарай.","Зүгээр ээ. Түр амарч болно.","Сэтгэл тань бага зэрэг хөнгөрөх болтугай.","Энд суугаад аажмаар амар. Би дэргэд тань байна."]],"sw":["Nyumba ya Chai ya Teakipedia","Latte, msaidizi wa nyumba ya chai","Karibu. Nikupikie chai gani leo?","Nitaitengeneza vizuri. Tafadhali subiri kidogo.","Asante",["Kunywa polepole. Hakuna atakayekuharakisha hadi umalize.","Umefanya kazi kwa bidii leo. Kunywa kikombe cha chai ya moto.","Ni sawa. Unaweza kupumzika kidogo.","Natumai moyo wako utahisi mwepesi kidogo.","Kaa hapa upumzike polepole. Nitakuwa karibu nawe."]],"fr":["Maison de thé Teakipedia","Latte, aide de la maison de thé","Bienvenue. Quel thé vais-je vous préparer aujourd'hui ?","Je vais bien le préparer. Attendez un instant, s'il vous plaît.","Merci",["Buvez lentement. Personne ne vous pressera avant d'avoir fini.","Vous avez bien travaillé aujourd'hui. Prenez une tasse de thé chaud.","Ce n'est pas grave. Vous pouvez vous reposer un peu.","J'espère que votre cœur sera un peu plus léger.","Asseyez-vous ici et reposez-vous lentement. Je resterai à vos côtés."]],"es":["Casa de té Teakipedia","Latte, ayudante de la casa de té","Bienvenido. ¿Qué té le preparo hoy?","Lo prepararé bien. Espere un momento, por favor.","Gracias",["Beba despacio. Nadie le meterá prisa hasta que termine.","Hoy también ha trabajado mucho. Tome una taza de té caliente.","No pasa nada. Puede descansar un rato.","Espero que su corazón se sienta un poco más ligero.","Siéntese aquí y descanse despacio. Me quedaré a su lado."]],"pt":["Casa de chá Teakipedia","Latte, ajudante da casa de chá","Bem-vindo. Que chá vou preparar para você hoje?","Vou prepará-lo bem. Aguarde um momento, por favor.","Obrigado",["Beba devagar. Ninguém vai apressar você até terminar.","Você trabalhou muito hoje. Tome uma xícara de chá quente.","Não tem problema. Você pode descansar um pouco.","Espero que seu coração fique um pouco mais leve.","Sente-se aqui e descanse devagar. Ficarei ao seu lado."]],"ru":["Чайный дом Teakipedia","Латте, помощница чайного дома","Добро пожаловать. Какой чай заварить вам сегодня?","Я заварю его хорошо. Подождите немного, пожалуйста.","Спасибо",["Пейте медленно. Никто не будет вас торопить, пока вы не закончите.","Вы сегодня много работали. Выпейте чашку горячего чая.","Ничего страшного. Можно немного отдохнуть.","Надеюсь, на сердце станет немного легче.","Сядьте здесь и отдыхайте не спеша. Я буду рядом."]],"it":["Casa da tè Teakipedia","Latte, aiutante della casa da tè","Benvenuto. Quale tè le preparo oggi?","Lo preparerò bene. Aspetti un momento, per favore.","Grazie",["Beva lentamente. Nessuno la metterà fretta finché non avrà finito.","Anche oggi ha lavorato molto. Prenda una tazza di tè caldo.","Va bene così. Può riposare un po'.","Spero che il suo cuore si senta un po' più leggero.","Si sieda qui e riposi lentamente. Le resterò accanto."]],"de":["Teakipedia Teehaus","Latte, Teehaus-Hilfe","Willkommen. Welchen Tee soll ich Ihnen heute zubereiten?","Ich bereite ihn gut zu. Bitte warten Sie einen Moment.","Danke",["Trinken Sie langsam. Niemand wird Sie drängen, bis Sie fertig sind.","Sie haben heute viel gearbeitet. Trinken Sie eine Tasse heißen Tee.","Es ist in Ordnung. Sie dürfen sich ein wenig ausruhen.","Ich hoffe, Ihr Herz fühlt sich ein wenig leichter an.","Setzen Sie sich hierher und ruhen Sie langsam aus. Ich bleibe an Ihrer Seite."]],"nl":["Teakipedia Theehuis","Latte, hulp in het theehuis","Welkom. Welke thee zal ik vandaag voor u zetten?","Ik zet hem goed. Wacht even, alstublieft.","Dank u",["Drink langzaam. Niemand zal u haasten tot u klaar bent.","U hebt vandaag hard gewerkt. Drink een kop warme thee.","Het is goed. U mag even rusten.","Ik hoop dat uw hart iets lichter voelt.","Ga hier zitten en rust langzaam uit. Ik blijf naast u."]],"pl":["Herbaciarnia Teakipedia","Latte, pomocnica herbaciarni","Witamy. Jaką herbatę mam dziś dla Ciebie zaparzyć?","Zaparzę ją dobrze. Poczekaj chwilę, proszę.","Dziękuję",["Pij powoli. Nikt nie będzie Cię poganiał, aż skończysz.","Dziś też ciężko pracowałeś. Napij się filiżanki gorącej herbaty.","W porządku. Możesz trochę odpocząć.","Mam nadzieję, że na sercu zrobi Ci się trochę lżej.","Usiądź tutaj i odpoczywaj powoli. Zostanę przy Tobie."]],"sv":["Teakipedia tehus","Latte, tehushjälp","Välkommen. Vilket te ska jag brygga åt dig i dag?","Jag brygger det ordentligt. Vänta en stund, tack.","Tack",["Drick långsamt. Ingen kommer att skynda på dig förrän du är klar.","Du har arbetat hårt i dag. Drick en kopp varmt te.","Det är okej. Du får vila en stund.","Jag hoppas att ditt hjärta känns lite lättare.","Sitt här och vila långsamt. Jag stannar vid din sida."]],"da":["Teakipedia tehus","Latte, tehushjælper","Velkommen. Hvilken te skal jeg brygge til dig i dag?","Jeg brygger den godt. Vent et øjeblik, tak.","Tak",["Drik langsomt. Ingen vil skynde på dig, før du er færdig.","Du har arbejdet hårdt i dag. Drik en kop varm te.","Det er okay. Du må gerne hvile lidt.","Jeg håber, dit hjerte føles lidt lettere.","Sid her og hvil langsomt. Jeg bliver ved din side."]],"fi":["Teakipedian teehuone","Latte, teehuoneen apulainen","Tervetuloa. Minkä teen haudutan sinulle tänään?","Haudutan sen hyvin. Odota hetki, kiitos.","Kiitos",["Juo hitaasti. Kukaan ei kiirehdi sinua, ennen kuin olet valmis.","Olet tehnyt kovasti töitä tänään. Juo kuppi kuumaa teetä.","Ei haittaa. Saat levätä hetken.","Toivon, että sydämesi tuntuu hieman kevyemmältä.","Istu tähän ja lepää hitaasti. Pysyn vierelläsi."]]};
+  var latteComfortIdx = 0;
+  var latteShownState = "";
+  function latteText() {
+    var v = LATTE[lang] || LATTE.en;
+    return { sign: v[0], name: v[1], welcome: v[2], brewing: v[3], thanks: v[4], comfort: v[5] };
+  }
+  function latteState() {
+    return timer.done ? "done" : timer.running ? "brewing" : "welcome";
+  }
+  function renderLatte(animate) {
+    var shop = $("#latteShop"), speech = $("#latteSpeech");
+    if (!shop || !speech) return;
+    var state = latteState();
+    var txt = latteText();
+    var line = state === "done" ? txt.comfort[latteComfortIdx % txt.comfort.length]
+      : state === "brewing" ? txt.brewing : txt.welcome;
+    var apply = function () {
+      $("#latteSign").textContent = txt.sign;
+      $("#latteName").textContent = txt.name;
+      $("#latteLine").textContent = line;
+      var th = $("#latteThanks");
+      th.textContent = txt.thanks;
+      th.hidden = state !== "done";
+      speech.classList.remove("latte-fading");
+      shop.classList.remove("latte-fading");
+      latteShownState = state + "|" + lang + "|" + latteComfortIdx;
+    };
+    var key = state + "|" + lang + "|" + latteComfortIdx;
+    if (!animate || key === latteShownState) { apply(); return; }
+    speech.classList.add("latte-fading");
+    window.setTimeout(apply, 300);
+  }
+  function latteFadeIn() {
+    var shop = $("#latteShop");
+    if (!shop) return;
+    shop.classList.add("latte-fading");
+    renderLatte(false);
+    window.requestAnimationFrame(function () {
+      window.requestAnimationFrame(function () { shop.classList.remove("latte-fading"); });
+    });
+  }
+
   function timerTea() {
     return D.byId(timer.teaId || "green-longjing");
   }
@@ -1755,6 +1802,7 @@
     timer.remaining = timer.total;
     renderTimerText();
     renderDoneExtra();
+    renderLatte(true);
   }
 
   function setTimerTea(id, steep, keepPick) {
@@ -1829,6 +1877,7 @@
     if (timer.remaining <= 0) timer.remaining = timer.total;
     timer.endAt = Date.now() + timer.remaining * 1000;
     timer.running = true;
+    renderLatte(true);
     startTick();
     renderTimerText();
     unlockAudio();
@@ -1844,6 +1893,7 @@
     stopTick();
     stopTimerAlarm();
     releaseWakeLock();
+    renderLatte(true);
     renderTimerText();
   }
 
@@ -1875,6 +1925,14 @@
     }
     toast(t("toast.done", { name: timerView().name, n: timer.steep }));
     renderDoneExtra();
+    latteComfortIdx = Math.floor(Math.random() * latteText().comfort.length);
+    renderLatte(true);
+    var latteShop = $("#latteShop");
+    if (latteShop && currentView === "timer") {
+      window.setTimeout(function () {
+        try { latteShop.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) {}
+      }, 350);
+    }
   }
 
   function adjustTimer(delta) {
@@ -2441,6 +2499,16 @@
         timer.autoInc = !timer.autoInc;
         storeSet("teafai.autoinc.v1", timer.autoInc);
         renderAutoInc();
+      });
+    }
+    var latteThanks = $("#latteThanks");
+    if (latteThanks) {
+      latteThanks.addEventListener("click", function () {
+        stopTimerAlarm();
+        if (navigator.vibrate) {
+          try { navigator.vibrate(0); } catch (e) {}
+        }
+        latteThanks.hidden = true;
       });
     }
     var alarmStopBtn = $("#alarmStopBtn");
@@ -13783,6 +13851,7 @@
     renderBrewInfo();
     renderMute();
     renderTimerText();
+    renderLatte(false);
     renderFilterChips();
     renderTeaList();
     renderNoteSelect();
