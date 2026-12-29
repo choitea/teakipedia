@@ -596,6 +596,7 @@
   }
 
   var viewScrollY = {};
+  var currentMenu = "encyc";
   function go(view, restoreScroll) {
     if (VIEWS.indexOf(view) < 0) return;
     /* 탭을 오갈 때 보던 자리를 잃지 않게 화면별 스크롤 위치를 기억합니다 */
@@ -612,7 +613,8 @@
     $$(".tab").forEach(function (tab) {
       /* 티 큐레이션(quiz)은 차 백과에서, 차 퀴즈(exam)는 차 문화에서 열리므로
          각각 백과·차 문화 탭을 켜 둡니다 */
-      var on = tab.getAttribute("data-view") === (view === "quiz" ? "guide" : view === "exam" ? "culture" : view === "records" ? "community" : view);
+      var menuKey = tab.getAttribute("data-menu");
+      var on = menuKey ? menuKey === currentMenu : tab.getAttribute("data-view") === (view === "quiz" ? "guide" : view === "exam" ? "culture" : view === "records" ? "community" : view);
       tab.classList.toggle("active", on);
       if (on) tab.setAttribute("aria-current", "page");
       else tab.removeAttribute("aria-current");
@@ -642,7 +644,23 @@
 
   $$(".tab").forEach(function (tab) {
     tab.addEventListener("click", function () {
-      go(tab.getAttribute("data-view"), true);
+      var menuKey = tab.getAttribute("data-menu");
+      var view = tab.getAttribute("data-view");
+      if (!menuKey) { go(view, true); return; }
+      currentMenu = menuKey;
+      if (view === "culture") { cultureOpenId = null; glossaryOpen = false; }
+      go(view, false);
+      var targetId = tab.getAttribute("data-target");
+      if (targetId) {
+        var scrollToTarget = function () {
+          var el = document.getElementById(targetId);
+          if (!el) return;
+          var y = el.getBoundingClientRect().top + (window.scrollY || 0) - 84;
+          window.scrollTo(0, Math.max(0, y));
+        };
+        window.requestAnimationFrame(scrollToTarget);
+        setTimeout(scrollToTarget, 350);
+      }
     });
   });
 
@@ -688,7 +706,7 @@
     if (newsPage > pages) newsPage = pages;
     if (newsPage < 1) newsPage = 1;
     var out =
-      '<h2 class="culture-cat">' + esc(t("news.title")) + '</h2><div class="news-board">';
+      '<h2 class="culture-cat" id="cultureNews">' + esc(t("news.title")) + '</h2><div class="news-board">';
     var start = (newsPage - 1) * NEWS_PER_PAGE;
     items.slice(start, start + NEWS_PER_PAGE).forEach(function (n) {
       var open = !!newsOpenId && n.id === newsOpenId;
@@ -744,7 +762,7 @@
      다가오는 행사를 날짜순으로 보여 주고, 지난 행사는 숨깁니다. */
   function calendarSectionHtml() {
     var head =
-      '<h2 class="culture-cat">' + esc(t("cal.title")) + "</h2>" +
+      '<h2 class="culture-cat" id="cultureCalendar">' + esc(t("cal.title")) + "</h2>" +
       '<p class="course-sub cal-lead">' + esc(t("cal.lead")) + "</p>";
     if (!window.TEAFaiEvents) {
       ensureLazy("events", function () {

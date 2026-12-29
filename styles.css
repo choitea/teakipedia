@@ -12126,3 +12126,46 @@ html[data-inapp] {
 .latte-thanks{margin-top:14px;width:100%;border:0;border-radius:14px;padding:13px;background:linear-gradient(180deg,#eec987,#dda94f);color:#17301f;font-size:16px;font-weight:700;cursor:pointer}
 .latte-thanks:active{transform:scale(.99)}
 @media (prefers-reduced-motion:reduce){.latte-shop,.latte-speech{transition:none}}
+
+/* ---------- 하단 메뉴 2줄 12개 (2026-12-29 CHOI) ----------
+   첫줄 백과·뉴스·찻집·입점·기록·지도 /
+   둘째줄 도감·캘린더·타이머·스토어·커뮤니티·멤버십.
+   스마트렌즈는 바 오른쪽 위에 작은 원으로 남깁니다. */
+.tabbar-2row {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  padding: 3px 2px calc(3px + var(--safe-bottom));
+}
+.tabbar-2row .tab {
+  font-size: 15px;
+  font-weight: 700;
+  gap: 1px;
+  padding: 5px 1px 4px;
+  min-height: 0;
+}
+.tabbar-2row .tab svg { width: 23px; height: 23px; }
+.tabbar-2row .tab span { height: 20px; line-height: 20px; }
+.tabbar-2row .lens-center-btn {
+  position: absolute;
+  right: 10px;
+  top: -52px;
+  z-index: 3;
+  padding: 0;
+}
+.tabbar-2row .lens-center-circle {
+  width: 46px; height: 46px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.28);
+}
+.tabbar-2row .lens-center-circle svg { width: 26px; height: 26px; }
+.viewport { padding-bottom: calc(140px + var(--safe-bottom)); }
+.toast { bottom: calc(150px + var(--safe-bottom)); }
+@media (max-width: 374px) {
+  .tabbar-2row .tab { font-size: 14px; }
+  .tabbar-2row .tab svg { width: 21px; height: 21px; }
+  .tabbar-2row .tab span { height: 19px; line-height: 19px; }
+}
+@media (hover: none) and (pointer: coarse) and (max-aspect-ratio: 47/100) {
+  .tabbar-2row .tab { font-size: 17px; }
+  .tabbar-2row .tab svg { width: 26px; height: 26px; }
+  .tabbar-2row .tab span { height: 22px; line-height: 22px; }
+}
