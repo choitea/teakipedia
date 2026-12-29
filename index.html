@@ -58,7 +58,7 @@
         } catch (e) {}
       })();
     </script>
-    <link rel="stylesheet" href="styles.css?v=1303" />
+    <link rel="stylesheet" href="styles.css?v=1304" />
     <script>
       /* 종료 가드를 앱 파일(app.js)보다 먼저 쌓습니다. 데이터 파일을
          받는 동안 뒤로 가기를 눌러도 실수로 바로 나가지 않게 막고,
@@ -551,11 +551,13 @@
 
         <!-- 티키피디아 찻집: 라떼가 맞이하고, 다 우리면 위로 문구로 바뀝니다 -->
         <div class="latte-shop" id="latteShop">
-          <div class="latte-sign" id="latteSign">티키피디아 찻집</div>
-          <img class="latte-img" src="images/latte-teahouse.svg" alt="" loading="lazy" />
-          <div class="latte-speech" id="latteSpeech" aria-live="polite">
+          <div class="latte-stage">
+            <div class="latte-sign" id="latteSign">티키피디아 찻집</div>
+            <img class="latte-img" src="images/latte-teahouse.svg" alt="" loading="lazy" />
+            <p class="latte-line" id="latteLine" aria-live="polite">어서오세요. 오늘은 어떤 차를 우려드릴까요?</p>
+          </div>
+          <div class="latte-speech" id="latteSpeech">
             <span class="latte-name" id="latteName">찻집 알바 라떼</span>
-            <p class="latte-line" id="latteLine">어서오세요. 오늘은 어떤 차를 우려드릴까요?</p>
             <button class="latte-thanks" id="latteThanks" type="button" hidden>고마워요</button>
           </div>
         </div>
