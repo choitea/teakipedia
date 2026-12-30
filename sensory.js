@@ -21,3 +21,7 @@ window.TEAFaiSensoryExtra["green-tiantai-yunwu"] = [[3.25, 0.75, 1, 0.75, 3.25, 
 window.TEAFaiSensory["black-wakoucha"]=[4, 4, 1, 1, 2, 1, 4, 2, 4, 1, 2, 4];
 window.TEAFaiSensoryExtra = window.TEAFaiSensoryExtra || {};
 window.TEAFaiSensoryExtra["black-wakoucha"] = [[4.25, 3.75, 1, 0.75, 2.25, 1, 4, 2.25, 4, 1.25, 2.25, 4], [3.75, 4.25, 0.75, 1.25, 1.75, 1.25, 4.25, 1.75, 4.25, 0.75, 1.75, 4.25], [4, 4, 1.25, 1, 2, 0.75, 3.75, 2, 3.75, 1, 2, 3.75], [4.5, 4, 0.75, 0.75, 2.5, 1, 4, 2, 4, 1.5, 2.5, 4]];
+/* 곤륜설국 추가 (2026-12-30): 관능 평가 5회 — 기본 1개 + 추가 4개, 개인차 반영 */
+window.TEAFaiSensory["herb-kunlun-snow-chrysanthemum"]=[4.5, 3, 2, 0.5, 1, 2, 4, 0.5, 3.5, 0.5, 1, 3.5];
+window.TEAFaiSensoryExtra = window.TEAFaiSensoryExtra || {};
+window.TEAFaiSensoryExtra["herb-kunlun-snow-chrysanthemum"] = [[4.25, 3.25, 1.75, 0.5, 1.25, 2.25, 4.25, 0.5, 3.25, 0.75, 1.25, 3.75], [4.75, 2.75, 2.25, 0.75, 0.75, 1.75, 3.75, 0.5, 3.75, 0.5, 0.75, 3.25], [4.5, 3, 2, 0.5, 1, 2, 4, 0.75, 3.5, 0.5, 1, 3.5], [4.25, 3.5, 1.5, 0.5, 1.5, 2.5, 4.5, 0.5, 3, 0.75, 1.5, 4]];
