@@ -15,6 +15,20 @@ create table if not exists public.push_subscriptions (
 alter table public.push_subscriptions enable row level security;
 revoke all on public.push_subscriptions from anon, authenticated;
 
+-- VAPID 키 쌍은 Edge Function이 처음 필요할 때 생성해 여기 저장합니다.
+-- 개인키는 service role만 접근할 수 있고, anon/authenticated는
+-- RLS와 권한 회수로 읽을 수 없습니다. 공개키만 함수가 내려줍니다.
+create table if not exists public.push_vapid_keys (
+  id int primary key check (id = 1),
+  public_key text not null check (char_length(public_key) between 20 and 200),
+  private_key text not null check (char_length(private_key) between 20 and 200),
+  subject text not null default 'mailto:teakipedia@gmail.com'
+    check (char_length(subject) between 8 and 200),
+  created_at timestamptz not null default now()
+);
+alter table public.push_vapid_keys enable row level security;
+revoke all on public.push_vapid_keys from anon, authenticated;
+
 create table if not exists public.push_notice_log (
   client_id text primary key check (char_length(client_id) between 4 and 80),
   recipients int not null default 0,

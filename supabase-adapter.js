@@ -1254,8 +1254,19 @@ window.TeaFaiSupabase = (function () {
   /* ---------- 공지 푸시 (2026-12-30) ----------
      운영자 공지글만 푸시로 갑니다. 구독 등록/해제는 서버 함수로만
      하고, 발송은 Edge Function 이 관리자 코드와 공지글을 확인한
-     뒤에만 합니다. 공개 키만 여기 둡니다. */
-  var VAPID_PUBLIC_KEY = "BBc2nUXLUc8UtxBUhY2aC8WJSyQqVxx52utoG8Shj0YHreEBZjm4oszRq7NkNE3YUgwjKd2yWArWpOz8Ua4ulzY";
+     뒤에만 합니다. */
+  /* 공개키는 서버 함수가 내려줍니다. 키 쌍은 서버가 생성해
+     개인키는 외부에서 읽을 수 없는 표에 보관합니다. */
+  function fetchVapidPublicKey() {
+    if (!isConfigured()) return Promise.resolve("");
+    return fetch(String(cfg().url).replace(/\/+$/, "") + "/functions/v1/send-notice-push", {
+      method: "POST",
+      headers: headers({}),
+      body: JSON.stringify({ action: "public_key" })
+    }).then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) { return data && data.public_key ? String(data.public_key) : ""; })
+      .catch(function () { return ""; });
+  }
 
   function registerPushSubscription(sub, lang) {
     var j = sub && typeof sub.toJSON === "function" ? sub.toJSON() : sub;
@@ -1328,7 +1339,7 @@ window.TeaFaiSupabase = (function () {
     registerPostOwner: registerPostOwner,
     updateOwnPost: updateOwnPost,
     deleteOwnPost: deleteOwnPost,
-    vapidPublicKey: VAPID_PUBLIC_KEY,
+    fetchVapidPublicKey: fetchVapidPublicKey,
     registerPushSubscription: registerPushSubscription,
     unregisterPushSubscription: unregisterPushSubscription,
     sendNoticePush: sendNoticePush,
