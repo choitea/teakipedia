@@ -1697,8 +1697,8 @@
         : '<span class="cmp-glyph-sm" style="background:' + tea.accentSoft + ";color:" + tea.accent + '">' + esc(tea.hanja || "") + "</span>";
       btn.innerHTML =
         '<span class="cmp-item-thumb">' + thumb + "</span>" +
-        '<span class="cmp-item-text"><b>' + esc(tea.name) + "</b>" +
-        "<small>" + esc(tea.temp) + "℃</small></span>";
+        /* 타이머 버튼은 이름만 (2026-12-30 CHOI: 온도는 아래 타이머 영역에서 다시 본다) */
+        '<span class="cmp-item-text"><b>' + esc(tea.name) + "</b></span>";
       btn.addEventListener("click", function () {
         setTimerTea(tea.id, 1, true);
       });

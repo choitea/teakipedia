@@ -10394,7 +10394,9 @@ circle.cmp-radar-b { fill: #d97706; stroke: #fff; stroke-width: 1.1; }
   border-color: var(--ink);
   color: var(--paper);
 }
-#view-timer .timer-tea-item[aria-pressed="true"] .cmp-item-text small { color: inherit; opacity: 0.72; }
+/* 이름만 남은 타이머 버튼: 사진 높이에 맞춰 이름 세로 가운데 (2026-12-30 CHOI) */
+#view-timer .timer-tea-item { min-height: 56px; }
+#view-timer .timer-tea-item .cmp-item-text { align-content: center; }
 #view-timer #teaChips .empty { grid-column: 1 / -1; padding: 18px; }
 #view-timer #teaChips .timer-more { grid-column: 1 / -1; justify-self: center; }
 
