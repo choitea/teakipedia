@@ -82,3 +82,13 @@ revoke all on function public.register_push_subscription(text, text, text, text)
 revoke all on function public.unregister_push_subscription(text) from public;
 grant execute on function public.register_push_subscription(text, text, text, text) to anon, authenticated;
 grant execute on function public.unregister_push_subscription(text) to anon, authenticated;
+
+-- Edge Function은 service_role로 표에 접근합니다. 새 API 키 체계
+-- (sb_secret_)에서는 표 권한이 자동으로 붙지 않을 수 있어 명시합니다.
+-- 멱등: 다시 실행해도 안전합니다.
+grant usage on schema public to service_role;
+grant all on public.push_subscriptions to service_role;
+grant all on public.push_vapid_keys to service_role;
+grant all on public.push_notice_log to service_role;
+grant execute on function public.register_push_subscription(text, text, text, text) to service_role;
+grant execute on function public.unregister_push_subscription(text) to service_role;
