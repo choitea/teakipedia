@@ -12080,6 +12080,7 @@
     var likeN = reactionCountFor(p, "like", react);
     var helpN = reactionCountFor(p, "help", react);
     var open = commState.openId === p.id;
+    var noticeOnly = communityLocked() && p.type === "notice";
     /* 광동어 문구를 따로 가진 글은 그 문구를 씁니다(직접 쓴 글은 그대로) */
     var yv = lang === "yue" && p.yue ? p.yue : null;
     function pv(field, fallback) {
@@ -12133,7 +12134,7 @@
           : '<p class="post-body">' + esc(bodyText).replace(/\n/g, "<br />") + "</p>") +
         (photoSrc ? '<img class="post-img" loading="lazy" alt="" src="' + esc(photoSrc) + '" />' : "") +
         radarBlock +
-        '<div class="post-actions">' +
+        (noticeOnly ? "" : '<div class="post-actions">' +
         '<button class="re-btn' + (react.like ? " on" : "") +
         '" type="button" data-react="like" data-id="' + esc(p.id) +
         '" aria-pressed="' + (!!react.like) +
@@ -12155,7 +12156,7 @@
         (!p.seed && (isOwnerDevice() || isMyPost(p))
           ? '<button class="re-btn del" type="button" data-post-del="' + esc(p.id) + '">' + esc(t("comm.delete")) + "</button>"
           : "") +
-        "</div>" + commentsHtml(p) + "</div>";
+        "</div>") + (noticeOnly ? "" : commentsHtml(p)) + "</div>";
     }
     return (
       '<article class="post news' +
@@ -12179,14 +12180,14 @@
       '<span class="post-line-body">' + esc(firstLine) + "</span>" +
       '<span class="post-line-row post-line-foot"><span class="post-line-date">' +
       esc(p.createdAt ? L.fmtDateTime(lang, p.createdAt) : "") +
-      '</span><span class="post-line-counts">' +
+      '</span>' + (noticeOnly ? "" : '<span class="post-line-counts">' +
       '<span class="post-line-count" aria-label="' + esc(t("comm.like")) + " " + likeN + '">' +
       '<svg width="13" height="13" aria-hidden="true"><use href="#ic-heart"/></svg>' + likeN + "</span>" +
       '<span class="post-line-count" aria-label="' + esc(t("comm.helpful")) + " " + helpN + '">' +
       '<svg width="13" height="13" aria-hidden="true"><use href="#ic-thumb"/></svg>' + helpN + "</span>" +
       '<span class="post-line-count post-line-comments" aria-label="' + esc(t("comm.comment")) + " " + commentCountFor(p.id) + '">' +
       '<svg width="13" height="13" aria-hidden="true"><use href="#ic-chat"/></svg>' +
-      commentCountFor(p.id) + "</span></span></span></span>" +
+      commentCountFor(p.id) + "</span></span>") + "</span></span>" +
       '<svg class="post-line-caret" width="16" height="16" aria-hidden="true"><use href="#ic-caret"/></svg>' +
       "</button>" + detail + "</article>"
     );
@@ -12296,15 +12297,15 @@
   function renderCommunityGate() {
     renderPushCard();
     var locked = communityLocked();
-    ["commLead", "commRules", "commFilterChips", "commTeaFilter", "postList"].forEach(function (id) {
+    /* 공지글은 비구독자 포함 전체 공개입니다(2026-12-30 CHOI).
+       잠금 상태에서도 공지 목록·본문은 보이고, 일반 글·댓글·
+       좋아요·글쓰기는 다우 회원부터 잠급니다. */
+    ["commLead", "commRules", "commFilterChips", "commTeaFilter"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.hidden = locked;
     });
-    /* 잠금 상태에서는 이미 그려진 글 내용도 화면에서 지웁니다 */
-    if (locked) {
-      var list = document.getElementById("postList");
-      if (list) list.innerHTML = "";
-    }
+    var noticeList = document.getElementById("postList");
+    if (noticeList) noticeList.hidden = false;
     var form = $("#postForm");
     /* 평소에는 한 줄 글쓰기 바만 보이고, 누르면 폼이 펼쳐집니다 */
     if (form) form.hidden = locked || !commState.formOpen;
@@ -12369,7 +12370,7 @@
   }
 
   function renderPostList() {
-    if (renderCommunityGate()) return;
+    var commLocked = renderCommunityGate();
     var list = $("#postList");
     if (!list) return;
     loadRemotePosts();
@@ -12378,6 +12379,7 @@
     var hiddenIds = loadHidden();
     var posts = allPosts().filter(function (p) {
       if (isPostHidden(p.id, hiddenIds)) return false;
+      if (commLocked) return p.type === "notice";
       if (isMakerProductPost(p) && !isOwnerDevice()) return false;
       if (commState.teaId) return p.teaId === commState.teaId && p.type === "review";
       if (commState.filter === "notice") return p.type === "notice";
@@ -14344,6 +14346,16 @@
           return true;
         }
         return false;
+      }
+      if (h.indexOf("notice/") === 0) {
+        var noticeId = decodeURIComponent(h.slice("notice/".length));
+        commState.filter = "notice";
+        commState.teaId = null;
+        if (noticeId) commState.openId = noticeId;
+        go("community");
+        renderCommFilters();
+        renderPostList();
+        return true;
       }
       if (h.indexOf("partner/") === 0) {
         pendingShopSlug = h.slice("partner/".length) || null;

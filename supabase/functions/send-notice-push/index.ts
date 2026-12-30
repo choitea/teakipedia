@@ -79,7 +79,7 @@ Deno.serve(async (req) => {
   const message = JSON.stringify({
     title: String(post.tea_name || "티키피디아 공지").slice(0, 80),
     body: String(post.body || "").replace(/\s+/g, " ").slice(0, 160),
-    url: "/#community",
+    url: "/#notice/" + encodeURIComponent(clientId),
     tag: "notice-" + clientId,
   });
 
