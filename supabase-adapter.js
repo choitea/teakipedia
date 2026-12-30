@@ -1251,6 +1251,45 @@ window.TeaFaiSupabase = (function () {
     });
   } catch (e) {}
 
+  /* ---------- 공지 푸시 (2026-12-30) ----------
+     운영자 공지글만 푸시로 갑니다. 구독 등록/해제는 서버 함수로만
+     하고, 발송은 Edge Function 이 관리자 코드와 공지글을 확인한
+     뒤에만 합니다. 공개 키만 여기 둡니다. */
+  var VAPID_PUBLIC_KEY = "BBc2nUXLUc8UtxBUhY2aC8WJSyQqVxx52utoG8Shj0YHreEBZjm4oszRq7NkNE3YUgwjKd2yWArWpOz8Ua4ulzY";
+
+  function registerPushSubscription(sub, lang) {
+    var j = sub && typeof sub.toJSON === "function" ? sub.toJSON() : sub;
+    if (!j || !j.endpoint || !j.keys) return Promise.resolve(false);
+    return request("POST", "rpc/register_push_subscription", {
+      p_endpoint: String(j.endpoint),
+      p_p256dh: String(j.keys.p256dh || ""),
+      p_auth: String(j.keys.auth || ""),
+      p_lang: String(lang || "ko")
+    }, null, "return=representation").then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
+  function unregisterPushSubscription(endpoint) {
+    return request("POST", "rpc/unregister_push_subscription", {
+      p_endpoint: String(endpoint || "")
+    }, null, "return=representation").then(function (res) {
+      return !!(res && res.ok && res.data === true);
+    });
+  }
+
+  /* 공지글을 올린 관리자 기기에서만 부릅니다. 서버가 코드와
+     post_type=notice 를 다시 확인하므로 일반 글은 보내지지 않습니다. */
+  function sendNoticePush(clientId, code) {
+    if (!isConfigured() || !clientId || !code) return Promise.resolve(false);
+    return fetch(String(cfg().url).replace(/\/+$/, "") + "/functions/v1/send-notice-push", {
+      method: "POST",
+      headers: headers({}),
+      body: JSON.stringify({ client_id: String(clientId), code: String(code) })
+    }).then(function (res) { return res.ok; }).catch(function () { return false; });
+  }
+
+
   return {
     isConfigured: isConfigured,
     mode: mode,
@@ -1289,6 +1328,10 @@ window.TeaFaiSupabase = (function () {
     registerPostOwner: registerPostOwner,
     updateOwnPost: updateOwnPost,
     deleteOwnPost: deleteOwnPost,
+    vapidPublicKey: VAPID_PUBLIC_KEY,
+    registerPushSubscription: registerPushSubscription,
+    unregisterPushSubscription: unregisterPushSubscription,
+    sendNoticePush: sendNoticePush,
     postRow: postRow,
     applicationRow: applicationRow
   };

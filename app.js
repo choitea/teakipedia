@@ -12227,8 +12227,74 @@
     return memberLocked();
   }
 
+
+  /* ---------- 공지 푸시 알림 (2026-12-30 CHOI) ----------
+     운영자가 공지글을 올릴 때만 알림이 갑니다. 일반 글·댓글·
+     좋아요 알림은 없습니다. 허용은 사용자가 버튼을 눌렀을 때만
+     요청하고, 강제로 띄우지 않습니다. */
+  function pushSupported() {
+    return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+  }
+  function urlB64ToUint8(base64) {
+    var pad = "=".repeat((4 - (base64.length % 4)) % 4);
+    var raw = window.atob((base64 + pad).replace(/-/g, "+").replace(/_/g, "/"));
+    var out = new Uint8Array(raw.length);
+    for (var i = 0; i < raw.length; i++) out[i] = raw.charCodeAt(i);
+    return out;
+  }
+  function renderPushCard() {
+    var box = document.getElementById("pushNoticeCard");
+    if (!box) return;
+    if (!pushSupported()) { box.hidden = true; box.innerHTML = ""; return; }
+    box.hidden = false;
+    box.innerHTML =
+      '<div class="form-card" style="margin:0 0 12px">' +
+      "<strong>" + esc(t("push.title")) + "</strong>" +
+      '<p style="margin:6px 0 10px">' + esc(t("push.body")) + "</p>" +
+      '<button type="button" class="chip" id="pushToggleBtn">' + esc(t("push.on")) + "</button>" +
+      "</div>";
+    var btn = document.getElementById("pushToggleBtn");
+    if (!btn) return;
+    navigator.serviceWorker.getRegistration().then(function (reg) {
+      if (!reg || !reg.pushManager) return;
+      return reg.pushManager.getSubscription();
+    }).then(function (sub) {
+      if (sub && Notification.permission === "granted") btn.textContent = t("push.off");
+    }).catch(function () {});
+    btn.addEventListener("click", function () {
+      btn.disabled = true;
+      navigator.serviceWorker.ready.then(function (reg) {
+        return reg.pushManager.getSubscription().then(function (sub) {
+          if (sub) {
+            var endpoint = sub.endpoint;
+            return sub.unsubscribe().then(function () {
+              if (window.TeaFaiSupabase) window.TeaFaiSupabase.unregisterPushSubscription(endpoint);
+              btn.textContent = t("push.on");
+            });
+          }
+          return Notification.requestPermission().then(function (perm) {
+            if (perm !== "granted") { toast(t("push.denied")); return null; }
+            var key = window.TeaFaiSupabase && window.TeaFaiSupabase.vapidPublicKey;
+            if (!key) { toast(t("push.unsupported")); return null; }
+            return reg.pushManager.subscribe({
+              userVisibleOnly: true,
+              applicationServerKey: urlB64ToUint8(key)
+            }).then(function (newSub) {
+              return window.TeaFaiSupabase.registerPushSubscription(newSub, lang).then(function (ok) {
+                if (ok) { btn.textContent = t("push.off"); toast(t("push.done")); }
+                else toast(t("push.unsupported"));
+              });
+            });
+          });
+        });
+      }).catch(function () { toast(t("push.unsupported")); })
+        .then(function () { btn.disabled = false; });
+    });
+  }
+
   /* 비구독 회원이면 커뮤니티 본문을 숨기고 잠금 안내를 보여 줍니다 */
   function renderCommunityGate() {
+    renderPushCard();
     var locked = communityLocked();
     ["commLead", "commRules", "commFilterChips", "commTeaFilter", "postList"].forEach(function (id) {
       var el = document.getElementById(id);
@@ -12804,6 +12870,11 @@
             var editToken = postEditToken(post.id, true);
             window.TeaFaiSupabase.submitPost(post).then(function (res) {
               if (res && res.ok) {
+                /* 공지글만 푸시 — 서버가 관리자 코드와 공지 여부를 다시 확인합니다 */
+                if (post.type === "notice" && isOwnerDevice() &&
+                    typeof window.TeaFaiSupabase.sendNoticePush === "function") {
+                  window.TeaFaiSupabase.sendNoticePush(post.id, ownerCodeStored());
+                }
                 renderPostList();
                 if (typeof window.TeaFaiSupabase.registerPostOwner === "function")
                   window.TeaFaiSupabase.registerPostOwner(post.id, editToken).catch(function () {});
