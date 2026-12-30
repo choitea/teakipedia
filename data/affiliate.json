@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "disclosure": {
     "ko": "쿠팡파트너스 활동의 일환으로, 이 링크를 통해 구매하시면 일정액의 수수료를 받습니다.",
     "en": "As a Coupang Partners affiliate, we receive a small commission when you buy through this link.",
@@ -1779,6 +1779,73 @@
         "herb-hibiscus"
       ],
       "thumb": "images/store/coupang-kusmi-aquarosa-20.svg"
+    },
+    {
+      "id": "coupang-pukka-night-time-20x3",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 5,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "푸카 나이트 타임 허브티 카페인프리 20개입 3개",
+        "en": "Pukka Night Time herbal tea, caffeine-free, 20 bags × 3 boxes",
+        "zh-CN": "Pukka Night Time 花草茶包 20包×3盒",
+        "zh-TW": "Pukka Night Time 花草茶包 20包×3盒"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 28800,
+      "url": "https://www.coupang.com/vp/products/8171674562?itemId=28038269067&vendorItemId=94995243107&lptag=AF2343239",
+      "coupang": {
+        "product_id": "8171674562"
+      },
+      "tea_ids": [
+        "herb-chamomile"
+      ],
+      "thumb": "images/store/coupang-pukka-night-time-20x3.svg"
+    },
+    {
+      "id": "coupang-clipper-mango-citrus-20",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 5,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "허브차",
+        "en": "Herbal",
+        "zh-CN": "花草茶",
+        "zh-TW": "花草茶"
+      },
+      "title": {
+        "ko": "클리퍼 유기농 망고 시트러스 차 1.8g 20개입",
+        "en": "Clipper Organic Mango & Citrus Infusion, 1.8 g × 20",
+        "zh-CN": "Clipper 有机芒果柑橘茶包 1.8g×20",
+        "zh-TW": "Clipper 有機芒果柑橘茶包 1.8g×20"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 11900,
+      "url": "https://www.coupang.com/vp/products/8582805600?vendorItemId=91885998855&lptag=AF2343239",
+      "coupang": {
+        "product_id": "8582805600"
+      },
+      "thumb": "images/store/coupang-clipper-mango-citrus-20.svg"
     }
   ],
   "books": [
