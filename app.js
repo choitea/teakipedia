@@ -12279,7 +12279,7 @@
               toast(t("push.unsupported")); return null;
             }
             return window.TeaFaiSupabase.fetchVapidPublicKey().then(function (key) {
-              if (!key) { toast(t("push.unsupported")); return null; }
+              if (!key) { toast(t("push.keyFail")); return null; }
               return reg.pushManager.subscribe({
                 userVisibleOnly: true,
                 applicationServerKey: urlB64ToUint8(key)
@@ -12288,12 +12288,12 @@
               if (!newSub) return null;
               return window.TeaFaiSupabase.registerPushSubscription(newSub, lang).then(function (ok) {
                 if (ok) { btn.textContent = t("push.off"); toast(t("push.done")); }
-                else toast(t("push.unsupported"));
+                else toast(t("push.regFail"));
               });
             });
           });
         });
-      }).catch(function () { toast(t("push.unsupported")); })
+      }).catch(function () { toast(t("push.subFail")); })
         .then(function () { btn.disabled = false; });
     });
   }

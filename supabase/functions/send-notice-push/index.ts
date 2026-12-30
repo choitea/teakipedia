@@ -7,7 +7,7 @@
 // VAPID 키는 Secrets에 넣지 않습니다. 처음 필요할 때 이 함수가
 // 키 쌍을 생성해 push_vapid_keys 표에 저장하고(service role만 접근),
 // 공개키만 클라이언트에 내려줍니다.
-// (SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY 는 자동 주입)
+// (SUPABASE_URL 과 secret 키는 자동 주입. 새 키 체계는 SUPABASE_SECRET_KEYS)
 import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2";
 
@@ -34,9 +34,18 @@ Deno.serve(async (req) => {
   } catch {
     return json({ ok: false, reason: "bad_json" }, 400);
   }
+  // 새 API 키 체계 프로젝트는 SUPABASE_SERVICE_ROLE_KEY 가 없고
+  // SUPABASE_SECRET_KEYS(JSON, 이름별) 로 secret 키가 주입됩니다.
+  let secretKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "";
+  if (!secretKey) {
+    try {
+      const parsed = JSON.parse(Deno.env.get("SUPABASE_SECRET_KEYS") || "{}");
+      secretKey = parsed.default || Object.values(parsed)[0] || "";
+    } catch { /* 아래에서 not_configured 로 처리 */ }
+  }
   const supabase = createClient(
     Deno.env.get("SUPABASE_URL") || "",
-    Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "",
+    secretKey,
   );
 
   // VAPID 키 확보 — 없으면 생성해 표에 저장합니다. 동시 생성 시
