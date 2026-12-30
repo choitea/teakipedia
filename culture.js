@@ -1,5 +1,914 @@
-/* 차 문화 글 34편 — 나라별 다례 · 다구 입문 · 차 상식 (32개 언어) */
+/* 차 문화 글 35편 — 나라별 다례 · 다구 입문 · 차 상식 (32개 언어) */
 window.TEAFaiCulture = [
+ {
+  "body": {
+   "ar": [
+    {
+     "h": "ممَّ تُصنع أكياس الشاي؟",
+     "p": "قد تبدو أكياس الشاي متشابهة من الخارج، لكن خاماتها متعددة. والأكثر شيوعًا هو الكيس الورقي (اللبّي)، وهو ورق ترشيح مصنوع من ألياف الأباكا (قنب مانيلا) أو لبّ الخشب. غير أن الأكياس الورقية المُغلقة بالحرارة غالبًا ما تحتوي في موضع الإغلاق على ألياف لاصقة حراريًا مثل البولي بروبيلين، فليس كل كيس ورقي خاليًا من البلاستيك. أما الأكياس الورقية المُغلقة بالطيّ أو الضغط فقد تُصنع من السليلوز وحده من دون ألياف لاصقة."
+    },
+    {
+     "h": "الأكياس الشبكية وPLA",
+     "p": "أكياس الشاي الهرمية الشفافة كالحرير تكون عادة شبكًا من النايلون أو PET. ثقوبها كبيرة ومنتظمة، فيمرّ الماء بسهولة وتجد الأوراق مساحة واسعة لتتفتّح، ولذلك تناسب أوراق الشاي القريبة من الورقة الكاملة. وفي الآونة الأخيرة ازدادت أيضًا الشبكات والأقمشة غير المنسوجة المصنوعة من PLA (حمض البولي لاكتيك) المستخرج من مواد نباتية مثل نشا الذرة. ورغم أن PLA يأتي من النباتات، فإن خصائصه قريبة من البلاستيك، ويتحلّل عادة في ظروف منشآت التسميد الصناعية. فإذا دُفن في المنزل ببساطة، فغالبًا لا يتحلّل بسرعة."
+    },
+    {
+     "h": "القطن والحرير والأكياس القابلة لإعادة الاستخدام",
+     "p": "تُستخدم أكياس الموسلين القطنية أو الحريرية غالبًا أكياسًا فارغة قابلة لإعادة الاستخدام. تضع فيها شاي الأوراق الذي تريده، ثم تشطفها وتجفّفها وتعيد استعمالها. ولأن الروائح تعلق بها بسهولة، يُفضّل تخصيص أكياس منفصلة للشاي المعطّر القوي والشاي الأخضر الخفيف. ولأنها ليست للاستعمال مرة واحدة، فهي تقلّل النفايات، لكن تركها رطبة قد يسبّب العفن، لذا من المهم شطفها فورًا بعد الاستعمال وتجفيفها تمامًا."
+    },
+    {
+     "h": "الجسيمات البلاستيكية الدقيقة: ما مدى صحة ذلك؟",
+     "p": "توجد دراسات تفيد بأن نقع كيس شاي شبكي بلاستيكي في ماء ساخن يطلق جسيمات دقيقة. وقد اشتهرت دراسة أجرتها جامعة مكغيل الكندية عام 2019 أفادت بأن كيس شاي بلاستيكيًا واحدًا في ماء بدرجة 95℃ يطلق نحو 11.6 مليار جسيم بلاستيكي دقيق. لكن المعهد الاتحادي الألماني لتقييم المخاطر (BfR) وغيره أعادوا لاحقًا فحص طرق القياس، وتبيّن أن عدد الجسيمات المحسوبة فعليًا يختلف كثيرًا من دراسة إلى أخرى، وأن بعض النتائج جاءت أقل بكثير. وهناك أيضًا دراسة رُصدت فيها جسيمات نانوية من أكياس PLA. والمهم أن الاستنتاج بأن هذه الجسيمات ضارة بالصحة لم يثبت بعد. وترى منظمة الصحة العالمية (WHO) وغيرها أيضًا أنه لا يمكن الجزم بالمخاطر الصحية للجسيمات البلاستيكية الدقيقة في الغذاء استنادًا إلى الأدلة الحالية وحدها. لا داعي للخوف، لكن إن كان الأمر يقلقك، فيكفي التحقق من الخامة واختيارها."
+    },
+    {
+     "h": "كيفية الاختيار",
+     "p": "إذا أردت معرفة الخامة، فانظر أولًا إلى بيان المواد والخامة على العبوة. فعبارات مثل «قابل للتحلّل الحيوي» أو «شبك نباتي» وحدها لا تكشف الخامة، لذا من الأفضل التحقق مما إذا كان مكتوبًا PLA أم ورق أم نايلون. وإذا أردت تجنّب البلاستيك، فهناك الأكياس الورقية الخالية من الألياف اللاصقة، أو الأكياس القطنية، أو نقع شاي الأوراق مباشرة في مصفاة. ومن حيث الطعم وحده، يتيح الشبك للأوراق أن تتفتّح جيدًا فتخرج الرائحة بوضوح، بينما يناسب الورق الأوراق المكسّرة ناعمًا فيُستخلص بقوة. وبدلًا من القول إن أحد الخيارين أفضل مطلقًا، اختر ما يناسب الشاي الذي تشربه وأسلوب حياتك."
+    },
+    {
+     "h": "كيفية التخلص منها",
+     "p": "القاعدة هي عصر الماء من كيس الشاي المستعمل ورميه في النفايات العامة. فحتى الكيس الورقي، إذا اختلطت به ألياف إغلاق أو كان به مشبك معدني أو خيط، يصعب وضعه في نفايات الطعام أو السماد. وأكياس PLA تختلف أيضًا بحسب طريقة المعالجة في البلدية، لذا لا يُنصح بوضعها في نفايات الطعام لمجرد علامة «قابل للتحلّل الحيوي». بعض الناس يجمعون الأوراق وحدها ويخلطونها بتربة الأصص، لكن لا تدفن الكيس كاملًا إلا عندما تستطيع التأكد من خامته. أما الأكياس القطنية والحريرية فاشطفها وجفّفها وأعد استعمالها، وعندما تبلى ارمها في النفايات العامة."
+    }
+   ],
+   "da": [
+    {
+     "h": "Hvad er teposer lavet af?",
+     "p": "Teposer ser ens ud udefra, men de er lavet af forskellige materialer. De mest almindelige er teposer af papir (masse), filterpapir lavet af fibre fra abaca (manilahamp) eller træmasse. Papirteposer, der forsegles med varme, indeholder dog ofte varmebindende fibre som polypropylen i forseglingen, så papir betyder ikke, at posen er helt fri for plast. Papirteposer, der forsegles ved foldning eller presning, kan derimod laves udelukkende af cellulose uden bindfibre."
+    },
+    {
+     "h": "Netposer og PLA",
+     "p": "De silkeglinsende, gennemsigtige pyramideformede teposer er som regel lavet af net i nylon eller PET. Hullerne er store og regelmæssige, så vandet strømmer godt igennem, og bladene har god plads til at folde sig ud, hvilket passer til næsten hele teblade. I de senere år er net og fiberdug af PLA (polymælkesyre), lavet af plantebaserede råvarer som majsstivelse, også blevet mere udbredt. PLA kommer fra planter, men egenskaberne minder om plast, og kompostering sker som regel kun under forholdene i industrielle komposteringsanlæg. Graver man det bare ned derhjemme, nedbrydes det ofte ikke hurtigt."
+    },
+    {
+     "h": "Bomuld, silke og genanvendelige teposer",
+     "p": "Poser af bomuldsmusselin eller silke bruges især som genanvendelige tomme teposer. Man lægger sin foretrukne løs te i, skyller posen, lader den tørre og bruger den igen. Da dufte let sætter sig, er det en god idé at have separate poser til kraftigt aromatiserede teer og milde grønne teer. Da de ikke er engangsprodukter, giver de mindre affald, men hvis de ligger våde, kan der dannes mug. Derfor er det vigtigt at skylle dem lige efter brug og lade dem tørre helt."
+    },
+    {
+     "h": "Mikroplast: hvor meget er egentlig sandt?",
+     "p": "Der findes undersøgelser, der viser, at små partikler frigives, når en tepose af plastnet trækker i varmt vand. En undersøgelse fra 2019 ved McGill University i Canada rapporterede, at én tepose af plast i 95℃ varmt vand afgiver omkring 11,6 milliarder mikroplastpartikler, hvilket fik stor opmærksomhed. Siden har blandt andet det tyske forbundsinstitut for risikovurdering (BfR) gennemgået målemetoderne på ny, og antallet af partikler, der faktisk tælles, varierer meget fra undersøgelse til undersøgelse, med nogle resultater, der er betydeligt lavere. Der findes også en undersøgelse, hvor der blev påvist nanopartikler i PLA-teposer. Det vigtige er, at det endnu ikke er fastslået, at disse partikler er skadelige for helbredet. Også Verdenssundhedsorganisationen (WHO) mener, at man med det nuværende grundlag ikke kan fastslå en sundhedsrisiko ved mikroplast i fødevarer. Du behøver ikke være bange, men hvis det bekymrer dig, kan du tjekke materialet og vælge derefter."
+    },
+    {
+     "h": "Sådan vælger du",
+     "p": "Hvis du vil vide, hvilket materiale det er, så se først på oplysningerne om råvarer og materiale på emballagen. Udtryk som \"biologisk nedbrydelig\" eller \"plantebaseret net\" siger i sig selv ikke noget om materialet, så tjek, om der står PLA, papir eller nylon. Vil du undgå plast, kan du vælge papirteposer uden bindfibre, bomuldsposer eller brygge løs te direkte med en si. Smagsmæssigt lader nettet bladene folde sig godt ud, så aromaen kommer frem, mens papir passer godt til finthakkede blade og giver en stærk te. I stedet for at sige, at den ene altid er bedre end den anden, er det bedst at vælge ud fra den te, du drikker, og din livsstil."
+    },
+    {
+     "h": "Sådan smider du dem ud",
+     "p": "Brugte teposer skal som regel klemmes og smides i restaffaldet. Selv en papirtepose er svær at lægge i madaffaldet eller komposten, hvis den indeholder forseglingsfibre eller har hæfteklammer og tråd sat fast. Også for PLA-teposer afhænger det af kommunens håndtering, så læg dem ikke i madaffaldet, bare fordi der står \"biologisk nedbrydelig\". Nogle samler kun bladene og blander dem i pottejord, men grav kun hele teposen ned, hvis du kan tjekke materialet. Bomulds- og silkeposer skylles, tørres og bruges igen, og når de er slidt op, smides de i restaffaldet."
+    }
+   ],
+   "de": [
+    {
+     "h": "Woraus werden Teebeutel gemacht?",
+     "p": "Teebeutel sehen von außen ähnlich aus, aber ihre Materialien sind vielfältig. Am häufigsten ist der Papierbeutel (Zellstoff), ein Filterpapier aus Abaka- (Manilahanf-) oder Holzschliffasern. Bei hitzeversiegelten Papierbeuteln sind an der Siegelstelle jedoch oft heißklebende Fasern wie Polypropylen beigemischt, sodass Papier nicht immer plastikfrei bedeutet. Papierbeutel, die durch Falten oder Pressen verschlossen werden, können auch nur aus Zellulose ohne Klebefasern bestehen."
+    },
+    {
+     "h": "Netzbeutel und PLA",
+     "p": "Die seidenartig durchscheinenden Pyramiden-Teebeutel sind meist ein Netz aus Nylon oder PET. Die Löcher sind groß und regelmäßig, Wasser fließt gut hindurch und die Blätter haben viel Raum, sich zu entfalten, weshalb sie sich für Tee nahe am ganzen Blatt eignen. In letzter Zeit nehmen auch Netze und Vliesstoffe aus PLA (Polymilchsäure) zu, das aus pflanzlichen Rohstoffen wie Maisstärke hergestellt wird. PLA kommt aus Pflanzen, ist in seinen Eigenschaften aber plastikähnlich, und die Kompostierung erfolgt meist unter den Bedingungen einer industriellen Kompostieranlage. Einfach zu Hause vergraben, zersetzt es sich oft nicht schnell."
+    },
+    {
+     "h": "Baumwolle, Seide und wiederverwendbare Beutel",
+     "p": "Beutel aus Baumwollmusselin oder Seide werden hauptsächlich als wiederverwendbare Leerbeutel verwendet. Man füllt den gewünschten Blatttee hinein, spült sie aus, trocknet sie und verwendet sie erneut. Da Gerüche leicht haften, empfiehlt es sich, Beutel für stark aromatisierten Tee und milden Grüntee zu trennen. Weil sie nicht Einweg sind, verringern sie Abfall, aber nass liegen gelassen kann sich Schimmel bilden; deshalb ist es wichtig, sie nach Gebrauch sofort auszuspülen und vollständig zu trocknen."
+    },
+    {
+     "h": "Mikroplastik – wie viel davon stimmt?",
+     "p": "Es gibt Studien, wonach das Aufbrühen eines Plastik-Netzbeutels in heißem Wasser feine Partikel freisetzt. Eine Studie der kanadischen McGill University aus dem Jahr 2019, die berichtete, ein Plastik-Teebeutel gebe in 95℃ heißem Wasser etwa 11,6 Milliarden Mikroplastikpartikel ab, wurde breit bekannt. Später überprüften jedoch das deutsche Bundesinstitut für Risikobewertung (BfR) und andere die Messmethoden erneut, und es zeigte sich, dass die tatsächlich gezählte Partikelzahl von Studie zu Studie stark schwankt und manche Ergebnisse viel niedriger ausfallen. Es gibt auch eine Studie, in der Nanopartikel aus PLA-Beuteln nachgewiesen wurden. Wichtig ist, dass die Schlussfolgerung, solche Partikel seien gesundheitsschädlich, noch nicht feststeht. Auch die Weltgesundheitsorganisation (WHO) und andere sind der Ansicht, dass sich das Gesundheitsrisiko von Mikroplastik in Lebensmitteln allein aufgrund der derzeitigen Belege nicht eindeutig bestimmen lässt. Man muss sich nicht fürchten, aber wen es beunruhigt, der kann das Material prüfen und entsprechend wählen."
+    },
+    {
+     "h": "Wie man wählt",
+     "p": "Wenn Sie das Material interessiert, sehen Sie sich zuerst die Rohstoff- und Materialangabe auf der Verpackung an. Ausdrücke wie „biologisch abbaubar“ oder „pflanzliches Netz“ allein verraten das Material nicht, daher sollte man prüfen, ob PLA, Papier oder Nylon angegeben ist. Wer Plastik vermeiden möchte, kann Papierbeutel ohne Klebefasern, Baumwollbeutel oder das direkte Aufbrühen von Blatttee in einem Sieb wählen. Nur vom Geschmack her lässt das Netz die Blätter sich gut entfalten, sodass das Aroma gut herauskommt, und Papier passt gut zu fein gebrochenen Blättern und brüht kräftig auf. Statt eines von beiden für unbedingt besser zu halten, wählen Sie passend zum Tee, den Sie trinken, und zu Ihrem Lebensstil."
+    },
+    {
+     "h": "Wie man sie entsorgt",
+     "p": "Grundsätzlich drückt man das Wasser aus dem benutzten Teebeutel und wirft ihn in den Restmüll. Selbst ein Papierbeutel lässt sich schwer in Bioabfall oder Kompost geben, wenn Siegelfasern beigemischt sind oder Klammer und Faden daran hängen. Auch PLA-Beutel hängen von der Entsorgungsweise der Kommune ab, daher sollte man sie nicht nur wegen der Angabe „biologisch abbaubar“ in den Bioabfall geben. Manche sammeln nur die Blätter und mischen sie in Blumenerde, aber den ganzen Beutel sollte man nur vergraben, wenn man das Material bestätigen kann. Baumwoll- und Seidenbeutel spült und trocknet man und verwendet sie wieder; wenn sie abgenutzt sind, kommen sie in den Restmüll."
+    }
+   ],
+   "en": [
+    {
+     "h": "What are tea bags made of?",
+     "p": "Tea bags may all look similar, but they are made from a variety of materials. The most common is the paper (pulp) tea bag, made from filter paper of abaca (Manila hemp) or wood pulp fibers. However, paper tea bags that are heat-sealed often contain heat-bonding fibers such as polypropylene in the sealed part, so being paper does not always mean plastic-free. Paper tea bags sealed by folding or crimping can be made from cellulose alone, without bonding fibers."
+    },
+    {
+     "h": "Mesh tea bags and PLA",
+     "p": "Pyramid tea bags that look sheer like silk are usually nylon or PET mesh. Their large, regular openings let water flow through easily and give the leaves plenty of room to unfurl, making them good for near-whole-leaf teas. These days, PLA (polylactic acid) mesh and nonwoven fabric made from plant materials such as corn starch are also becoming more common. PLA comes from plants, but its properties are close to plastic, and composting usually requires the conditions of an industrial composting facility. Buried at home, it often does not break down quickly."
+    },
+    {
+     "h": "Cotton, silk, and reusable tea bags",
+     "p": "Cotton muslin and silk pouches are mainly used as reusable empty tea bags. You fill them with the loose-leaf tea you like, then rinse, dry, and use them again. Since they absorb scents easily, it helps to keep separate ones for strongly scented teas and for delicate green teas. They are not disposable, so they reduce waste, but if left damp they can grow mold, so it is important to rinse them right after use and dry them completely."
+    },
+    {
+     "h": "Microplastics: how much is fact?",
+     "p": "Some studies report that steeping a plastic mesh tea bag in hot water releases tiny particles. A 2019 study from McGill University in Canada drew wide attention for reporting that one plastic tea bag released about 11.6 billion microplastic particles in water at 95℃. Since then, however, bodies such as Germany's Federal Institute for Risk Assessment (BfR) have re-examined the measurement methods, and the actual number of particles counted varies greatly between studies, with some results far lower. There are also studies detecting nanoparticles from PLA tea bags. The important point is that it has not yet been established that such particles are harmful to health. The World Health Organization (WHO) and others likewise hold that the current evidence is not enough to determine the health risk of microplastics in food. There is no need to be alarmed, but if it concerns you, you can check the material and choose accordingly."
+    },
+    {
+     "h": "How to choose",
+     "p": "If you are curious about the material, first check the ingredient and material labeling on the packaging. Phrases like ‘biodegradable’ or ‘plant-based mesh’ alone do not tell you the material, so it is good to see whether it actually says PLA, paper, or nylon. If you want to avoid plastic, options include paper tea bags without bonding fibers, cotton pouches, or brewing loose-leaf tea directly in a strainer. For flavor alone, mesh lets the leaves unfurl well so the aroma comes through, while paper suits finely broken leaves and brews up strong. Rather than one being unconditionally better, choose according to the tea you drink and your lifestyle."
+    },
+    {
+     "h": "How to dispose of them",
+     "p": "The basic rule is to squeeze out the water from a used tea bag and throw it away as general waste. Even a paper tea bag is hard to put in food waste or compost if it contains sealing fibers or has a staple or string attached. PLA tea bags also depend on local disposal methods, so it is best not to put them in food waste just because they are labeled ‘biodegradable’. Some people collect only the leaves and mix them into potted-plant soil, but bury a tea bag whole only when you can confirm its material. Cotton and silk pouches should be rinsed, dried, and reused, and thrown away as general waste when they wear out."
+    }
+   ],
+   "es": [
+    {
+     "h": "¿De qué están hechas las bolsitas de té?",
+     "p": "Las bolsitas de té se parecen por fuera, pero sus materiales son variados. La más común es la bolsita de papel (pulpa), un papel filtro hecho con fibras de abacá (cáñamo de Manila) o pulpa de madera. Sin embargo, las bolsitas de papel selladas con calor suelen llevar mezcladas en la zona del sellado fibras termoadhesivas como el polipropileno, así que papel no siempre significa sin plástico. Las bolsitas de papel cerradas doblando o prensando pueden estar hechas solo de celulosa, sin fibras adhesivas."
+    },
+    {
+     "h": "Bolsitas de malla y PLA",
+     "p": "Las bolsitas piramidales translúcidas como la seda suelen ser una malla de nailon o PET. Los agujeros son grandes y regulares, el agua pasa bien y las hojas tienen amplio espacio para desplegarse, por lo que van bien con hojas de té cercanas a la hoja entera. Últimamente también aumentan las mallas y telas no tejidas de PLA (ácido poliláctico), hecho a partir de materias vegetales como el almidón de maíz. El PLA viene de las plantas, pero sus propiedades son cercanas al plástico, y el compostaje suele hacerse en condiciones de una planta de compostaje industrial. Enterrado sin más en casa, a menudo no se descompone rápidamente."
+    },
+    {
+     "h": "Algodón, seda y bolsitas reutilizables",
+     "p": "Las bolsitas de muselina de algodón o de seda se usan sobre todo como bolsitas vacías reutilizables. Se pone dentro el té en hojas que se desea, se enjuagan, se secan y se vuelven a usar. Como los olores se impregnan fácilmente, conviene separar las de té aromatizado intenso y las de té verde delicado. Al no ser desechables reducen los residuos, pero si se dejan húmedas puede formarse moho, así que es importante enjuagarlas justo después de usarlas y secarlas por completo."
+    },
+    {
+     "h": "Microplásticos: ¿cuánto hay de cierto?",
+     "p": "Hay estudios según los cuales infusionar una bolsita de malla plástica en agua caliente libera partículas finas. Un estudio de la Universidad McGill de Canadá de 2019, que informó de que una bolsita plástica en agua a 95℃ liberaba unos 11 600 millones de partículas de microplástico, se difundió mucho. Pero después el Instituto Federal Alemán de Evaluación de Riesgos (BfR) y otros revisaron los métodos de medición, y se vio que el número de partículas realmente contadas varía mucho de un estudio a otro, y que también hay resultados mucho menores. También hay un estudio en el que se detectaron nanopartículas procedentes de bolsitas de PLA. Lo importante es que la conclusión de que estas partículas son dañinas para la salud aún no está establecida. La Organización Mundial de la Salud (WHO) y otros también consideran que con las pruebas actuales no se puede determinar con certeza el riesgo para la salud de los microplásticos en los alimentos. No hay que asustarse, pero si le preocupa, puede comprobar el material y elegir en consecuencia."
+    },
+    {
+     "h": "Cómo elegir",
+     "p": "Si le interesa el material, mire primero la indicación de materias primas y material en el envase. Expresiones como «biodegradable» o «malla vegetal» por sí solas no revelan el material, así que conviene comprobar si dice PLA, papel o nailon. Si quiere evitar el plástico, hay bolsitas de papel sin fibras adhesivas, bolsitas de algodón, o infusionar directamente el té en hojas en un colador. Solo por el sabor, la malla deja que las hojas se desplieguen bien, de modo que el aroma sale bien, y el papel va bien con hojas finamente partidas e infusiona fuerte. En lugar de decir que uno es incondicionalmente mejor, elija según el té que bebe y su estilo de vida."
+    },
+    {
+     "h": "Cómo desecharlas",
+     "p": "En principio, se escurre el agua de la bolsita usada y se tira a la basura general. Incluso una bolsita de papel, si lleva mezcladas fibras de sellado o tiene grapa e hilo, es difícil ponerla en residuos alimentarios o compost. Las bolsitas de PLA también dependen del método de tratamiento del municipio, así que no conviene ponerlas en residuos alimentarios solo por la indicación «biodegradable». Hay quien recoge solo las hojas y las mezcla con la tierra de las macetas, pero entierre la bolsita entera solo cuando pueda confirmar el material. Las bolsitas de algodón y seda se enjuagan, se secan y se reutilizan, y cuando se desgastan se tiran a la basura general."
+    }
+   ],
+   "fi": [
+    {
+     "h": "Mistä teepussit valmistetaan?",
+     "p": "Teepussit näyttävät ulospäin samanlaisilta, mutta niiden materiaalit vaihtelevat. Yleisimpiä ovat paperiset (massasta valmistetut) teepussit, suodatinpaperi, joka on tehty abacan (manillahampun) tai puumassan kuiduista. Lämmöllä saumatut paperiteepussit sisältävät kuitenkin usein saumakohdassa lämpösitoutuvia kuituja, kuten polypropeenia, joten paperinen ei tarkoita, ettei pussissa olisi lainkaan muovia. Taittamalla tai puristamalla saumatut paperiteepussit voidaan sen sijaan valmistaa pelkästä selluloosasta ilman sidekuituja."
+    },
+    {
+     "h": "Verkkoteepussit ja PLA",
+     "p": "Silkkimäisesti läpikuultavat pyramidinmuotoiset teepussit ovat yleensä nailon- tai PET-verkkoa. Reiät ovat suuria ja säännöllisiä, joten vesi virtaa hyvin ja lehdillä on runsaasti tilaa avautua, mikä sopii lähes kokonaisille teenlehdille. Viime aikoina myös kasvipohjaisista raaka-aineista, kuten maissitärkkelyksestä, valmistettu PLA-verkko ja -kuitukangas (polylaktidi) ovat yleistyneet. PLA on peräisin kasveista, mutta ominaisuuksiltaan se muistuttaa muovia, ja kompostointi onnistuu yleensä vain teollisten kompostointilaitosten olosuhteissa. Jos sen hautaa vain kotona maahan, se ei usein hajoa nopeasti."
+    },
+    {
+     "h": "Puuvilla, silkki ja uudelleenkäytettävät teepussit",
+     "p": "Puuvillamusliinista tai silkistä tehtyjä pusseja käytetään pääasiassa uudelleenkäytettävinä tyhjinä teepusseina. Niihin laitetaan haluttua irtoteetä, huuhdellaan, kuivataan ja käytetään uudelleen. Koska tuoksut tarttuvat niihin helposti, voimakkaasti maustetuille teelaaduille ja miedolle vihreälle teelle kannattaa pitää omat pussinsa. Koska ne eivät ole kertakäyttöisiä, jätettä syntyy vähemmän, mutta märkinä säilytettyinä niihin voi tulla hometta, joten on tärkeää huuhdella ne heti käytön jälkeen ja kuivata kokonaan."
+    },
+    {
+     "h": "Mikromuovit: mikä on totta?",
+     "p": "On tutkimuksia, joiden mukaan muoviverkkoteepussin hauduttaminen kuumassa vedessä vapauttaa pieniä hiukkasia. Kanadalaisen McGill Universityn vuoden 2019 tutkimus raportoi, että yksi muovinen teepussi 95℃ vedessä vapauttaa noin 11,6 miljardia mikromuovia, ja se sai paljon huomiota. Sen jälkeen muun muassa Saksan liittovaltion riskinarviointilaitos (BfR) on tarkastellut mittausmenetelmiä uudelleen, ja todella laskettujen hiukkasten määrä vaihtelee suuresti tutkimuksesta toiseen, ja osa tuloksista on huomattavasti pienempiä. On myös tutkimus, jossa PLA-teepusseista havaittiin nanohiukkasia. Tärkeää on, ettei ole vielä varmistettu, että nämä hiukkaset olisivat terveydelle haitallisia. Myös Maailman terveysjärjestö (WHO) katsoo, ettei nykyisen näytön perusteella voida todeta elintarvikkeiden mikromuovien aiheuttamaa terveysriskiä. Pelätä ei tarvitse, mutta jos asia huolestuttaa, materiaalin voi tarkistaa ja valita sen mukaan."
+    },
+    {
+     "h": "Näin valitset",
+     "p": "Jos haluat tietää materiaalin, katso ensin pakkauksen raaka-aine- ja materiaalimerkinnät. Ilmaukset kuten \"biohajoava\" tai \"kasvipohjainen verkko\" eivät yksin kerro materiaalia, joten tarkista, lukeeko pakkauksessa PLA, paperi vai nailon. Jos haluat välttää muovia, voit valita sidekuiduttomia paperiteepusseja, puuvillapusseja tai hauduttaa irtoteetä suoraan siivilällä. Maun kannalta verkko antaa lehtien avautua hyvin, jolloin aromi pääsee esiin, kun taas paperi sopii hienoksi murskatuille lehdille ja antaa vahvan haudutuksen. Sen sijaan, että toinen olisi aina toista parempi, kannattaa valita juomasi teen ja elämäntapasi mukaan."
+    },
+    {
+     "h": "Näin hävität ne",
+     "p": "Käytetyt teepussit puristetaan yleensä kuiviksi ja heitetään sekajätteeseen. Myös paperiteepussia on vaikea laittaa biojätteeseen tai kompostiin, jos siinä on saumakuituja tai siihen on kiinnitetty niittejä ja lankaa. Myös PLA-teepussien kohdalla asia riippuu kunnan käsittelytavasta, joten niitä ei kannata laittaa biojätteeseen pelkän \"biohajoava\"-merkinnän perusteella. Jotkut keräävät vain lehdet ja sekoittavat ne ruukkumultaan, mutta koko teepussin saa haudata vain, jos materiaalin voi tarkistaa. Puuvilla- ja silkkipussit huuhdellaan, kuivataan ja käytetään uudelleen, ja kuluneina ne heitetään sekajätteeseen."
+    }
+   ],
+   "fr": [
+    {
+     "h": "En quoi sont faits les sachets de thé ?",
+     "p": "Les sachets de thé se ressemblent de l'extérieur, mais leurs matières sont variées. Le plus courant est le sachet en papier (pâte), un papier filtre fait de fibres d'abaca (chanvre de Manille) ou de pâte de bois. Toutefois, les sachets en papier scellés à chaud contiennent souvent, à l'endroit du scellage, des fibres thermocollantes comme le polypropylène ; papier ne signifie donc pas toujours sans plastique. Les sachets en papier fermés par pliage ou pressage peuvent aussi être faits uniquement de cellulose, sans fibres collantes."
+    },
+    {
+     "h": "Sachets en filet et PLA",
+     "p": "Les sachets pyramidaux translucides comme de la soie sont généralement un filet en nylon ou en PET. Les trous sont grands et réguliers, l'eau passe bien et les feuilles ont un large espace pour se déployer, ce qui convient aux feuilles de thé proches de la feuille entière. Récemment, les filets et non-tissés en PLA (acide polylactique), fabriqué à partir de matières végétales comme l'amidon de maïs, se multiplient aussi. Le PLA vient des plantes, mais ses propriétés sont proches du plastique, et le compostage se fait généralement dans les conditions d'une installation de compostage industrielle. Simplement enterré à la maison, il ne se décompose souvent pas rapidement."
+    },
+    {
+     "h": "Coton, soie et sachets réutilisables",
+     "p": "Les pochettes en mousseline de coton ou en soie servent surtout de sachets vides réutilisables. On y met le thé en feuilles souhaité, on les rince, on les sèche et on les réutilise. Comme les odeurs s'y imprègnent facilement, mieux vaut séparer ceux pour les thés aromatisés forts et ceux pour le thé vert délicat. N'étant pas jetables, ils réduisent les déchets, mais laissés humides, de la moisissure peut se former ; il est donc important de les rincer juste après usage et de les sécher complètement."
+    },
+    {
+     "h": "Microplastiques : qu'en est-il vraiment ?",
+     "p": "Des études indiquent qu'infuser un sachet en filet plastique dans l'eau chaude libère de fines particules. Une étude de l'université McGill, au Canada, en 2019, rapportant qu'un sachet en plastique dans une eau à 95℃ libérait environ 11,6 milliards de particules de microplastique, a été largement relayée. Mais ensuite, l'Institut fédéral allemand d'évaluation des risques (BfR) et d'autres ont réexaminé les méthodes de mesure, et il est apparu que le nombre de particules effectivement comptées varie beaucoup d'une étude à l'autre, avec aussi des résultats bien plus faibles. Une étude a aussi détecté des nanoparticules provenant de sachets en PLA. L'important est que la conclusion selon laquelle ces particules sont nocives pour la santé n'est pas encore établie. L'Organisation mondiale de la santé (WHO) et d'autres estiment aussi qu'on ne peut pas déterminer avec certitude le risque sanitaire des microplastiques dans les aliments sur la seule base des preuves actuelles. Inutile de s'effrayer, mais si cela vous préoccupe, vous pouvez vérifier la matière et choisir en conséquence."
+    },
+    {
+     "h": "Comment choisir",
+     "p": "Si la matière vous intéresse, regardez d'abord l'indication des matières premières et de la matière sur l'emballage. Des expressions comme « biodégradable » ou « filet végétal » ne révèlent pas à elles seules la matière ; mieux vaut donc vérifier s'il est écrit PLA, papier ou nylon. Si vous voulez éviter le plastique, il existe des sachets en papier sans fibres collantes, des pochettes en coton, ou l'infusion directe du thé en feuilles dans une passoire. Du seul point de vue du goût, le filet laisse bien les feuilles se déployer, de sorte que le parfum ressort bien, et le papier convient aux feuilles finement brisées et infuse fort. Plutôt que de dire que l'un est forcément meilleur, choisissez selon le thé que vous buvez et votre mode de vie."
+    },
+    {
+     "h": "Comment les jeter",
+     "p": "En principe, on essore le sachet utilisé et on le jette avec les ordures ménagères générales. Même un sachet en papier, si des fibres de scellage y sont mélangées ou si une agrafe et un fil y sont attachés, se met difficilement dans les déchets alimentaires ou le compost. Les sachets en PLA dépendent aussi du mode de traitement de la collectivité ; mieux vaut donc ne pas les mettre dans les déchets alimentaires sur la seule mention « biodégradable ». Certains ne recueillent que les feuilles et les mélangent à la terre des pots, mais n'enterrez le sachet entier que lorsque vous pouvez confirmer sa matière. Les pochettes en coton et en soie se rincent, se sèchent et se réutilisent, puis, usées, se jettent avec les ordures générales."
+    }
+   ],
+   "hi": [
+    {
+     "h": "टी बैग किससे बनता है?",
+     "p": "टी बैग देखने में सब एक जैसे लग सकते हैं, लेकिन उनकी सामग्री कई तरह की होती है। सबसे आम है कागज़ (पल्प) का टी बैग, जो अबाका (मनीला हेम्प) या लकड़ी के पल्प रेशों से बने फ़िल्टर पेपर से बनता है। हालाँकि, गर्मी से सील किए जाने वाले कागज़ के टी बैगों में सील वाले हिस्से में अक्सर पॉलीप्रोपाइलीन जैसे हीट-सील रेशे मिले होते हैं, इसलिए कागज़ का होने का मतलब यह नहीं कि उसमें बिल्कुल प्लास्टिक नहीं है। मोड़कर या दबाकर सील किए गए कागज़ के टी बैग कभी-कभी चिपकाने वाले रेशों के बिना केवल सेल्यूलोज़ से भी बनाए जाते हैं।"
+    },
+    {
+     "h": "मेश टी बैग और PLA",
+     "p": "रेशम की तरह पारदर्शी पिरामिड टी बैग आमतौर पर नायलॉन या PET मेश के होते हैं। इनके छेद बड़े और नियमित होते हैं, इसलिए पानी आसानी से बहता है और पत्तियों को फैलने की जगह ज़्यादा मिलती है, जिससे ये लगभग साबुत पत्तियों वाली चाय के लिए अच्छे होते हैं। आजकल मकई के स्टार्च जैसे पौधों से बने PLA (पॉलीलैक्टिक एसिड) मेश और नॉन-वोवन कपड़े भी बढ़ रहे हैं। PLA पौधों से आता है, लेकिन इसके गुण प्लास्टिक के करीब हैं, और इसका कंपोस्ट बनना आमतौर पर औद्योगिक कंपोस्टिंग सुविधाओं की स्थितियों में होता है। घर पर यूँ ही दबा देने से यह अक्सर जल्दी नहीं गलता।"
+    },
+    {
+     "h": "सूती, रेशमी और दोबारा इस्तेमाल होने वाले टी बैग",
+     "p": "सूती मलमल या रेशम की थैलियाँ मुख्य रूप से दोबारा इस्तेमाल होने वाले खाली टी बैग के रूप में उपयोग होती हैं। इनमें अपनी पसंद की पत्ती वाली चाय डालकर इस्तेमाल करते हैं, फिर धोकर सुखाकर दोबारा इस्तेमाल करते हैं। इनमें खुशबू आसानी से बस जाती है, इसलिए तेज़ सुगंधित चाय और हल्की हरी चाय के लिए अलग-अलग थैलियाँ रखना अच्छा होता है। ये एक बार इस्तेमाल करके फेंकने वाले नहीं होते, इसलिए कचरा कम होता है, लेकिन गीला छोड़ देने पर फफूंद लग सकती है, इसलिए इस्तेमाल के बाद तुरंत धोकर पूरी तरह सुखाना ज़रूरी है।"
+    },
+    {
+     "h": "माइक्रोप्लास्टिक: सच कहाँ तक है?",
+     "p": "ऐसे अध्ययन हैं कि गर्म पानी में प्लास्टिक मेश टी बैग भिगोने से सूक्ष्म कण निकलते हैं। 2019 में कनाडा के मैकगिल विश्वविद्यालय के एक अध्ययन में बताया गया कि 95℃ पानी में एक प्लास्टिक टी बैग से लगभग 11.6 अरब माइक्रोप्लास्टिक कण निकलते हैं, और यह बात बहुत फैली। हालाँकि बाद में जर्मनी के संघीय जोखिम मूल्यांकन संस्थान (BfR) आदि ने मापने के तरीके की फिर से जाँच की, तो पता चला कि वास्तव में गिने जाने वाले कणों की संख्या अध्ययन-दर-अध्ययन बहुत अलग है और कहीं कम संख्या वाले परिणाम भी हैं। PLA टी बैग से भी नैनो कण पाए जाने का अध्ययन है। महत्वपूर्ण बात यह है कि ये कण स्वास्थ्य के लिए हानिकारक हैं, यह निष्कर्ष अभी पक्का नहीं हुआ है। विश्व स्वास्थ्य संगठन (WHO) आदि का भी मानना है कि वर्तमान प्रमाणों के आधार पर भोजन में मौजूद माइक्रोप्लास्टिक के स्वास्थ्य जोखिम को निश्चित रूप से नहीं कहा जा सकता। डरने की ज़रूरत नहीं है, लेकिन अगर चिंता हो तो सामग्री देखकर चुन सकते हैं।"
+    },
+    {
+     "h": "कैसे चुनें",
+     "p": "अगर सामग्री जाननी हो तो पहले पैकेजिंग पर लिखी सामग्री की जानकारी देखें। केवल “बायोडिग्रेडेबल” या “पौधों से बनी मेश” जैसे शब्दों से सामग्री पता नहीं चलती, इसलिए यह देखना अच्छा है कि PLA, कागज़ या नायलॉन लिखा है या नहीं। अगर प्लास्टिक से बचना चाहते हैं तो चिपकाने वाले रेशों के बिना बना कागज़ का टी बैग, सूती थैली, या छन्नी में पत्ती वाली चाय सीधे भिगोने का तरीका है। सिर्फ़ स्वाद की बात करें तो मेश में पत्तियाँ अच्छी तरह फैलती हैं और खुशबू अच्छी निकलती है, जबकि कागज़ बारीक कुचली पत्तियों के लिए उपयुक्त है और चाय गाढ़ी बनती है। कोई एक तरीका हमेशा बेहतर नहीं होता; अपनी पीने वाली चाय और जीवनशैली के अनुसार चुनें।"
+    },
+    {
+     "h": "कैसे फेंकें",
+     "p": "इस्तेमाल किए टी बैग को निचोड़कर सामान्य कचरे में फेंकना ही मूल नियम है। कागज़ का टी बैग भी हो, अगर उसमें सील वाले रेशे मिले हों या स्टेपल और धागा लगा हो, तो उसे खाने के कचरे या कंपोस्ट में डालना मुश्किल होता है। PLA टी बैग का निपटान भी स्थानीय प्रशासन के तरीके पर निर्भर करता है, इसलिए केवल “बायोडिग्रेडेबल” लिखा देखकर उसे खाने के कचरे में न डालें। कुछ लोग केवल पत्तियाँ इकट्ठा करके गमले की मिट्टी में मिलाते हैं, लेकिन टी बैग समेत दबाना तभी करें जब सामग्री की पुष्टि हो सके। सूती और रेशमी थैलियों को धोकर सुखाकर दोबारा इस्तेमाल करें, और पुरानी हो जाएँ तो सामान्य कचरे में फेंक दें।"
+    }
+   ],
+   "ind": [
+    {
+     "h": "Kantong teh terbuat dari apa?",
+     "p": "Kantong teh tampak mirip satu sama lain, tetapi bahannya bermacam-macam. Yang paling umum adalah kantong teh kertas (pulp), dibuat dari kertas saring serat abaka (rami Manila) atau pulp kayu. Namun, kantong teh kertas yang disegel dengan panas sering mengandung serat perekat panas seperti polipropilena pada bagian segelnya, jadi berbahan kertas tidak selalu berarti bebas plastik. Kantong teh kertas yang disegel dengan dilipat atau ditekan dapat dibuat hanya dari selulosa, tanpa serat perekat."
+    },
+    {
+     "h": "Kantong teh jaring dan PLA",
+     "p": "Kantong teh piramida yang tampak tembus pandang seperti sutra biasanya adalah jaring nilon atau PET. Lubangnya besar dan teratur sehingga air mudah mengalir dan daun teh punya ruang luas untuk mengembang, cocok untuk teh yang mendekati daun utuh. Belakangan ini, jaring dan kain nonwoven PLA (asam polilaktat) yang dibuat dari bahan tumbuhan seperti pati jagung juga makin banyak. PLA berasal dari tumbuhan, tetapi sifatnya mendekati plastik, dan pengomposannya biasanya memerlukan kondisi fasilitas pengomposan industri. Jika dikubur begitu saja di rumah, sering kali tidak cepat terurai."
+    },
+    {
+     "h": "Katun, sutra, dan kantong teh pakai ulang",
+     "p": "Kantong muslin katun atau kantong sutra terutama dipakai sebagai kantong teh kosong yang dapat digunakan ulang. Anda mengisinya dengan teh daun lepas yang disukai, lalu membilas, mengeringkan, dan memakainya lagi. Karena mudah menyerap aroma, sebaiknya pisahkan untuk teh beraroma kuat dan teh hijau yang lembut. Karena bukan sekali pakai, sampah pun berkurang, tetapi jika dibiarkan basah bisa berjamur, jadi penting untuk segera membilasnya setelah dipakai dan mengeringkannya sepenuhnya."
+    },
+    {
+     "h": "Mikroplastik, seberapa benar?",
+     "p": "Ada penelitian yang melaporkan bahwa menyeduh kantong teh jaring plastik dalam air panas melepaskan partikel-partikel sangat kecil. Penelitian tahun 2019 dari Universitas McGill di Kanada menjadi perhatian luas karena melaporkan satu kantong teh plastik melepaskan sekitar 11,6 miliar partikel mikroplastik dalam air bersuhu 95℃. Namun setelah itu, lembaga seperti Institut Federal Penilaian Risiko Jerman (BfR) meninjau kembali metode pengukurannya, dan jumlah partikel yang benar-benar terhitung sangat berbeda antarpenelitian, dengan beberapa hasil jauh lebih sedikit. Ada juga penelitian yang mendeteksi nanopartikel dari kantong teh PLA. Hal pentingnya, kesimpulan bahwa partikel seperti ini berbahaya bagi kesehatan belum ditetapkan. Organisasi Kesehatan Dunia (WHO) dan lembaga lain juga menilai bukti saat ini saja belum cukup untuk memastikan risiko kesehatan mikroplastik dalam makanan. Tidak perlu takut, tetapi jika Anda khawatir, periksa bahannya lalu pilihlah."
+    },
+    {
+     "h": "Cara memilih",
+     "p": "Jika penasaran dengan bahannya, lihat dulu label bahan baku dan bahan pada kemasan. Ungkapan seperti ‘dapat terurai secara hayati’ atau ‘jaring nabati’ saja tidak memberi tahu bahannya, jadi sebaiknya periksa apakah tertulis PLA, kertas, atau nilon. Jika ingin menghindari plastik, pilihannya antara lain kantong teh kertas tanpa serat perekat, kantong katun, atau menyeduh teh daun lepas langsung dengan saringan teh. Dari segi rasa saja, jaring membuat daun teh mengembang baik sehingga aromanya mudah keluar, sedangkan kertas cocok untuk daun teh yang dihancurkan halus dan seduhannya pekat. Daripada mengatakan salah satu mutlak lebih baik, pilihlah sesuai teh yang Anda minum dan gaya hidup Anda."
+    },
+    {
+     "h": "Cara membuang",
+     "p": "Dasarnya, peras air dari kantong teh bekas lalu buang sebagai sampah umum. Bahkan kantong teh kertas pun sulit dimasukkan ke sampah makanan atau kompos jika mengandung serat segel atau ada staples dan benang yang menempel. Kantong teh PLA juga bergantung pada cara pengolahan pemerintah daerah setempat, jadi sebaiknya jangan memasukkannya ke sampah makanan hanya karena berlabel ‘dapat terurai secara hayati’. Ada orang yang mengumpulkan daunnya saja untuk dicampur ke tanah pot, tetapi mengubur kantong teh utuh hanya lakukan jika bahannya dapat dipastikan. Kantong katun dan sutra bilas dan keringkan untuk dipakai ulang, dan buang sebagai sampah umum jika sudah usang."
+    }
+   ],
+   "it": [
+    {
+     "h": "Di che cosa sono fatte le bustine di tè?",
+     "p": "Anche se a prima vista sembrano tutte simili, le bustine di tè sono fatte di materiali diversi. Le più comuni sono quelle di carta (polpa), una carta da filtro ricavata da fibre di abacà (canapa di Manila) o di polpa di legno. Tuttavia, le bustine di carta sigillate a caldo contengono spesso, nella parte sigillata, fibre termoadesive come il polipropilene, quindi non tutte le bustine di carta sono prive di plastica. Le bustine di carta sigillate piegandole o pressandole possono invece essere fatte solo di cellulosa, senza fibre adesive."
+    },
+    {
+     "h": "Bustine a rete e PLA",
+     "p": "Le bustine piramidali trasparenti, simili alla seta, sono di solito in rete di nylon o PET. I fori sono grandi e regolari, così l'acqua circola bene e le foglie hanno molto spazio per aprirsi: sono ideali per foglie quasi intere. Negli ultimi anni stanno aumentando anche le reti e i tessuti non tessuti in PLA (acido polilattico), ricavato da materie prime vegetali come l'amido di mais. Il PLA deriva dalle piante, ma le sue proprietà sono vicine a quelle della plastica e il compostaggio avviene di solito solo nelle condizioni degli impianti di compostaggio industriale. Se lo si sotterra semplicemente a casa, spesso non si decompone rapidamente."
+    },
+    {
+     "h": "Cotone, seta e bustine riutilizzabili",
+     "p": "I sacchetti in mussola di cotone o in seta si usano soprattutto come bustine vuote riutilizzabili. Vi si mette il tè in foglie preferito, poi si risciacquano, si fanno asciugare e si riutilizzano. Poiché assorbono facilmente i profumi, è meglio usarne di diversi per i tè aromatizzati intensi e per i tè verdi delicati. Non essendo monouso, riducono i rifiuti, ma se restano bagnati può formarsi la muffa: è quindi importante risciacquarli subito dopo l'uso e farli asciugare completamente."
+    },
+    {
+     "h": "Microplastiche: quanto è vero?",
+     "p": "Alcuni studi hanno rilevato che, infondendo una bustina a rete di plastica in acqua calda, si rilasciano particelle minuscole. Uno studio del 2019 della McGill University, in Canada, ha riferito che una bustina di tè in plastica in acqua a 95℃ rilascia circa 11,6 miliardi di microplastiche, suscitando grande attenzione. In seguito, però, l'Istituto federale tedesco per la valutazione dei rischi (BfR) e altri hanno riesaminato i metodi di misurazione, e il numero di particelle effettivamente conteggiate varia molto da studio a studio, con alcuni risultati molto più bassi. Uno studio ha rilevato nanoparticelle anche nelle bustine in PLA. L'importante è che non è ancora stato stabilito che queste particelle siano dannose per la salute. Anche l'Organizzazione Mondiale della Sanità (WHO) ritiene che, con le prove attuali, non si possa affermare con certezza un rischio per la salute dovuto alle microplastiche negli alimenti. Non c'è motivo di spaventarsi, ma se la cosa vi preoccupa potete controllare il materiale e scegliere di conseguenza."
+    },
+    {
+     "h": "Come scegliere",
+     "p": "Se volete conoscere il materiale, controllate prima le indicazioni sugli ingredienti e sui materiali sulla confezione. Espressioni come «biodegradabile» o «rete vegetale» da sole non dicono di che materiale si tratta, quindi è bene verificare se è indicato PLA, carta o nylon. Se volete evitare la plastica, potete scegliere bustine di carta senza fibre adesive, sacchetti di cotone, oppure infondere direttamente le foglie con un colino. Quanto al gusto, la rete lascia aprire bene le foglie e sprigiona bene l'aroma, mentre la carta si adatta alle foglie sminuzzate e dà un'infusione intensa. Piuttosto che dire che una è sempre migliore dell'altra, scegliete in base al tè che bevete e al vostro stile di vita."
+    },
+    {
+     "h": "Come smaltirle",
+     "p": "Di norma, le bustine usate vanno strizzate e gettate nei rifiuti indifferenziati. Anche una bustina di carta, se contiene fibre di sigillatura o ha graffette e filo attaccati, è difficile da mettere nei rifiuti alimentari o nel compost. Anche per le bustine in PLA dipende dal sistema di smaltimento del comune, quindi è meglio non metterle nei rifiuti alimentari solo perché recano la scritta «biodegradabile». C'è chi raccoglie solo le foglie e le mescola alla terra dei vasi, ma sotterrate l'intera bustina solo se potete verificarne il materiale. I sacchetti di cotone e seta vanno risciacquati, asciugati e riutilizzati, e quando sono consumati vanno gettati nei rifiuti indifferenziati."
+    }
+   ],
+   "ja": [
+    {
+     "h": "ティーバッグは何でできているの？",
+     "p": "ティーバッグは見た目はどれも似ていますが、素材はいろいろあります。最も一般的なのは紙（パルプ）のティーバッグで、アバカ（マニラ麻）や木材パルプの繊維で作ったろ紙です。ただし、熱で貼り合わせて封をする紙ティーバッグは、封の部分にポリプロピレンなどの熱接着繊維が混ざっていることが多く、紙だからといってすべてプラスチックフリーとは限りません。折ったり圧着したりして封をする紙ティーバッグは、接着繊維なしでセルロースだけで作ることもあります。"
+    },
+    {
+     "h": "メッシュティーバッグとPLA",
+     "p": "シルクのように透けるピラミッド型ティーバッグは、たいていナイロンやPETのメッシュです。穴が大きく規則的なので水がよく通り、茶葉が広がる空間も広いため、ホールリーフに近い茶葉を入れるのに向いています。最近は、トウモロコシでんぷんなど植物原料で作ったPLA（ポリ乳酸）のメッシュや不織布も増えています。PLAは植物由来ですが性質はプラスチックに近く、堆肥化はたいてい工業用堆肥化施設の条件で行われます。家庭でそのまま埋めても、早く分解しないことが多いです。"
+    },
+    {
+     "h": "綿・シルクと繰り返し使えるティーバッグ",
+     "p": "綿のモスリンやシルクの袋は、主に繰り返し使う空のティーバッグとして使います。好きな茶葉を入れて使い、すすいで乾かしてまた使う方式です。香りが移りやすいので、香りの強いフレーバーティー用と、すっきりした緑茶用を分けるとよいでしょう。使い捨てではないのでごみは減りますが、濡れたままにしておくとカビが生えることがあるため、使用後すぐにすすいで完全に乾かすことが大切です。"
+    },
+    {
+     "h": "マイクロプラスチック、どこまで事実？",
+     "p": "熱いお湯でプラスチックメッシュのティーバッグを淹れると微細な粒子が出るという研究があります。2019年のカナダ・マギル大学の研究は、95℃のお湯でプラスチックティーバッグ1個がマイクロプラスチックを約116億個出すと報告し、大きく知られました。ただしその後、ドイツ連邦リスク評価研究所（BfR）などが測定方法を見直し、実際に数えられる粒子数は研究によって大きく異なり、はるかに少ない結果も出ています。PLAティーバッグからもナノ粒子が検出されたという研究があります。大切なのは、こうした粒子が健康に有害だという結論はまだ確定していないという点です。世界保健機関（WHO）なども、現在の根拠だけでは食品中のマイクロプラスチックの健康リスクを断定できないと見ています。怖がる必要はありませんが、気になる場合は素材を確認して選べばよいでしょう。"
+    },
+    {
+     "h": "選び方",
+     "p": "素材が気になる場合は、まず包装の原材料・素材表示を見てください。「生分解性」「植物性メッシュ」といった表現だけでは素材は分からないので、PLAなのか、紙なのか、ナイロンなのかが書かれているか確認するとよいでしょう。プラスチックを避けたい場合は、接着繊維のない紙ティーバッグや綿の袋、あるいは茶こしで茶葉を直接淹れる方法があります。味だけを見ると、メッシュは茶葉がよく広がって香りが出やすく、紙は細かく砕いた茶葉によく合って濃く出ます。どちらが無条件に良いというより、飲むお茶と生活スタイルに合わせて選べばよいでしょう。"
+    },
+    {
+     "h": "捨て方",
+     "p": "使ったティーバッグは、水気を絞って一般ごみとして捨てるのが基本です。紙ティーバッグでも、封の繊維が混ざっていたり、ホチキス針や糸が付いていたりすると、生ごみや堆肥に入れるのは難しいです。PLAティーバッグも自治体の処理方法によって異なるので、「生分解性」の表示だけを見て生ごみに入れないほうがよいでしょう。茶葉だけを集めて植木鉢の土に混ぜる人もいますが、ティーバッグごと埋めるのは素材を確認できるときだけにしてください。綿・シルクの袋はすすいで乾かして繰り返し使い、古くなったら一般ごみとして捨てます。"
+    }
+   ],
+   "km": [
+    {
+     "h": "ថង់តែធ្វើពីអ្វី?",
+     "p": "ថង់តែមើលទៅស្រដៀងគ្នាទាំងអស់ ប៉ុន្តែសម្ភារៈរបស់វាមានច្រើនប្រភេទ។ ប្រភេទទូទៅបំផុតគឺថង់តែក្រដាស (ម្សៅឈើ) ដែលជាក្រដាសច្រោះធ្វើពីសរសៃអាបាកា (កញ្ឆាម៉ានីល) ឬសរសៃម្សៅឈើ។ ទោះយ៉ាងណា ថង់តែក្រដាសដែលបិទដោយកម្ដៅ ច្រើនតែមានសរសៃកាវកម្ដៅដូចជាប៉ូលីប្រូភីលីនលាយនៅផ្នែកបិទ ដូច្នេះការជាក្រដាសមិនមានន័យថាគ្មានប្លាស្ទិកទាំងស្រុងនោះទេ។ ថង់តែក្រដាសដែលបត់ ឬសង្កត់បិទ ជួនកាលធ្វើពីសែលុយឡូសតែប៉ុណ្ណោះ ដោយគ្មានសរសៃកាវ។"
+    },
+    {
+     "h": "ថង់តែសំណាញ់ និង PLA",
+     "p": "ថង់តែរាងពីរ៉ាមីតថ្លាដូចសូត្រ ជាទូទៅជាសំណាញ់ណាយឡុង ឬ PET។ រន្ធរបស់វាធំ និងទៀងទាត់ ទឹកហូរបានល្អ ហើយស្លឹកមានកន្លែងលាតធំ ដូច្នេះវាល្អសម្រាប់ដាក់ស្លឹកតែជិតពេញស្លឹក។ សព្វថ្ងៃ សំណាញ់ និងក្រណាត់មិនត្បាញ PLA (អាស៊ីតប៉ូលីឡាក់ទិក) ដែលធ្វើពីវត្ថុធាតុដើមរុក្ខជាតិដូចជាម្សៅពោត ក៏កំពុងកើនឡើងដែរ។ PLA មកពីរុក្ខជាតិ ប៉ុន្តែលក្ខណៈរបស់វាជិតនឹងប្លាស្ទិក ហើយការក្លាយជាជីកំប៉ុសជាទូទៅកើតឡើងក្នុងលក្ខខណ្ឌនៃកន្លែងធ្វើជីកំប៉ុសឧស្សាហកម្ម។ បើកប់នៅផ្ទះធម្មតា ច្រើនតែមិនរលាយលឿនទេ។"
+    },
+    {
+     "h": "ថង់កប្បាស សូត្រ និងថង់តែប្រើឡើងវិញ",
+     "p": "ថង់កប្បាសម៉ាស្លីន ឬសូត្រ ប្រើជាចម្បងជាថង់តែទទេដែលប្រើឡើងវិញបាន។ ដាក់ស្លឹកតែដែលចូលចិត្តចូលប្រើ រួចលាង សម្ងួត ហើយប្រើម្តងទៀត។ ក្លិនងាយជាប់ ដូច្នេះគួរបំបែកថង់សម្រាប់តែក្លិនក្រអូបខ្លាំង និងតែបៃតងស្រាល។ ដោយសារមិនមែនប្រើម្តងចោល សំរាមនឹងថយចុះ ប៉ុន្តែបើទុកឱ្យសើមអាចមានផ្សិត ដូច្នេះក្រោយប្រើត្រូវលាងភ្លាម និងសម្ងួតឱ្យស្ងួតទាំងស្រុង ដែលជារឿងសំខាន់។"
+    },
+    {
+     "h": "មីក្រូប្លាស្ទិក៖ ការពិតដល់កម្រិតណា?",
+     "p": "មានការស្រាវជ្រាវថាពេលត្រាំថង់តែសំណាញ់ប្លាស្ទិកក្នុងទឹកក្តៅ ភាគល្អិតតូចៗនឹងចេញមក។ ការស្រាវជ្រាវរបស់សាកលវិទ្យាល័យ McGill នៃប្រទេសកាណាដាក្នុងឆ្នាំ 2019 បានរាយការណ៍ថា ថង់តែប្លាស្ទិកមួយក្នុងទឹក 95℃ បញ្ចេញមីក្រូប្លាស្ទិកប្រហែល ១១.៦ ពាន់លានភាគល្អិត ហើយត្រូវបានគេដឹងយ៉ាងទូលំទូលាយ។ ទោះយ៉ាងណា ក្រោយមកវិទ្យាស្ថានសហព័ន្ធវាយតម្លៃហានិភ័យរបស់អាល្លឺម៉ង់ (BfR) ជាដើម បានពិនិត្យវិធីវាស់ឡើងវិញ ហើយចំនួនភាគល្អិតដែលរាប់បានពិតប្រាកដខុសគ្នាយ៉ាងខ្លាំងតាមការស្រាវជ្រាវនីមួយៗ ហើយក៏មានលទ្ធផលតិចជាងច្រើនដែរ។ ក៏មានការស្រាវជ្រាវរកឃើញភាគល្អិតណាណូពីថង់តែ PLA ដែរ។ ចំណុចសំខាន់គឺ សេចក្តីសន្និដ្ឋានថាភាគល្អិតទាំងនេះបង្កគ្រោះថ្នាក់ដល់សុខភាព នៅមិនទាន់ត្រូវបានបញ្ជាក់នៅឡើយទេ។ អង្គការសុខភាពពិភពលោក (WHO) ជាដើម ក៏យល់ថាដោយភស្តុតាងបច្ចុប្បន្នតែប៉ុណ្ណោះ មិនអាចសន្និដ្ឋានហានិភ័យសុខភាពនៃមីក្រូប្លាស្ទិកក្នុងអាហារបានទេ។ មិនចាំបាច់ភ័យទេ ប៉ុន្តែបើបារម្ភ អាចពិនិត្យសម្ភារៈហើយជ្រើសរើសបាន។"
+    },
+    {
+     "h": "វិធីជ្រើសរើស",
+     "p": "បើចង់ដឹងសម្ភារៈ សូមមើលព័ត៌មានវត្ថុធាតុដើម និងសម្ភារៈនៅលើការវេចខ្ចប់ជាមុន។ ពាក្យដូចជា “រលាយតាមជីវសាស្ត្រ” ឬ “សំណាញ់រុក្ខជាតិ” តែប៉ុណ្ណោះមិនអាចដឹងសម្ភារៈបានទេ ដូច្នេះគួរពិនិត្យថាមានសរសេរ PLA ក្រដាស ឬណាយឡុងដែរឬទេ។ បើចង់ជៀសវាងប្លាស្ទិក មានថង់តែក្រដាសគ្មានសរសៃកាវ ថង់កប្បាស ឬវិធីត្រាំស្លឹកតែផ្ទាល់ក្នុងប្រដាប់ច្រោះ។ បើនិយាយតែរសជាតិ សំណាញ់ធ្វើឱ្យស្លឹកលាតបានល្អ ក្លិនចេញល្អ រីឯក្រដាសសមនឹងស្លឹកកិនម៉ដ្ឋ ហើយត្រាំបានខាប់។ មិនអាចនិយាយថាប្រភេទណាល្អជានិច្ចទេ គួរជ្រើសរើសតាមតែដែលផឹក និងរបៀបរស់នៅ។"
+    },
+    {
+     "h": "វិធីបោះចោល",
+     "p": "ថង់តែដែលប្រើហើយ គួរច្របាច់ទឹកចេញ ហើយបោះចោលជាសំរាមទូទៅ ដែលជាគោលការណ៍មូលដ្ឋាន។ ទោះជាថង់តែក្រដាសក៏ដោយ បើមានសរសៃបិទលាយ ឬមានដែកកៀប និងខ្សែជាប់ ពិបាកដាក់ចូលសំរាមអាហារ ឬជីកំប៉ុសណាស់។ ថង់តែ PLA ក៏ខុសគ្នាតាមវិធីចាត់ចែងរបស់អាជ្ញាធរមូលដ្ឋានដែរ ដូច្នេះមិនគួរដាក់ចូលសំរាមអាហារដោយមើលតែស្លាក “រលាយតាមជីវសាស្ត្រ” ទេ។ អ្នកខ្លះប្រមូលតែស្លឹកយកទៅលាយដីផើងផ្កា ប៉ុន្តែការកប់ទាំងថង់តែ គួរធ្វើតែពេលអាចបញ្ជាក់សម្ភារៈបានប៉ុណ្ណោះ។ ថង់កប្បាស និងសូត្រ លាង សម្ងួត ប្រើឡើងវិញ ហើយពេលចាស់ទ្រុឌទ្រោម បោះចោលជាសំរាមទូទៅ។"
+    }
+   ],
+   "ko": [
+    {
+     "h": "티백은 무엇으로 만들까",
+     "p": "티백은 겉보기엔 다 비슷해 보여도 재질이 여러 가지예요. 가장 흔한 것은 종이(펄프) 티백으로, 아바카(마닐라삼)나 목재 펄프 섬유로 만든 여과지예요. 다만 열로 붙여 봉합하는 종이 티백은 봉합 부분에 폴리프로필렌 같은 열접착 섬유가 섞인 경우가 많아서, 종이라고 해서 전부 플라스틱이 없는 것은 아니에요. 접거나 눌러 봉합한 종이 티백은 접착 섬유 없이 셀룰로스만으로 만들기도 해요."
+    },
+    {
+     "h": "메쉬 티백과 PLA",
+     "p": "실크처럼 비치는 피라미드 티백은 대개 나일론이나 PET 메쉬예요. 구멍이 크고 규칙적이라 물이 잘 통하고 잎이 펼쳐질 공간이 넓어서, 온잎에 가까운 찻잎을 넣기 좋아요. 요즘은 옥수수 전분 등 식물 원료로 만든 PLA(폴리락트산) 메쉬나 부직포도 늘고 있어요. PLA는 식물에서 왔지만 성질은 플라스틱에 가깝고, 퇴비화는 대개 산업용 퇴비화 시설 조건에서 이뤄져요. 집에서 그냥 묻으면 빨리 분해되지 않는 경우가 많아요."
+    },
+    {
+     "h": "면·실크와 재사용 티백",
+     "p": "면 머슬린이나 실크 주머니는 주로 재사용하는 빈 티백으로 써요. 원하는 잎차를 넣어 쓰고, 헹궈 말려 다시 쓰는 방식이에요. 향이 배기 쉬우니 진한 가향차와 담백한 녹차용을 나누면 좋아요. 일회용이 아니라서 쓰레기는 줄지만, 젖은 채로 두면 곰팡이가 생길 수 있어 사용 뒤 바로 헹구고 완전히 말리는 것이 중요해요."
+    },
+    {
+     "h": "미세플라스틱, 어디까지 사실일까",
+     "p": "뜨거운 물에 플라스틱 메쉬 티백을 우리면 미세한 입자가 나온다는 연구가 있어요. 2019년 캐나다 맥길대 연구는 95℃ 물에서 플라스틱 티백 한 개가 미세플라스틱 약 116억 개를 낸다고 보고해 크게 알려졌어요. 다만 이후 독일 연방위해평가원(BfR) 등이 측정 방식을 재검토하면서, 실제로 세어지는 입자 수는 연구마다 크게 다르고 훨씬 적게 나온 결과도 있어요. PLA 티백에서도 나노 입자가 검출됐다는 연구가 있어요. 중요한 것은, 이런 입자가 건강에 해롭다는 결론은 아직 확정되지 않았다는 점이에요. 세계보건기구(WHO) 등도 현재 근거만으로 식품 속 미세플라스틱의 건강 위험을 단정할 수 없다고 봐요. 겁먹을 필요는 없지만, 신경 쓰인다면 재질을 확인하고 고르면 돼요."
+    },
+    {
+     "h": "고르는 법",
+     "p": "재질이 궁금하면 포장의 원재료·재질 표시를 먼저 보세요. \"생분해\", \"식물성 메쉬\" 같은 표현만으로는 재질을 알 수 없으니 PLA인지, 종이인지, 나일론인지 적혀 있는지 확인하는 게 좋아요. 플라스틱을 피하고 싶다면 접착 섬유 없는 종이 티백이나 면 주머니, 또는 거름망에 잎차를 직접 우리는 방법이 있어요. 맛만 놓고 보면 메쉬는 잎이 잘 펼쳐져 향이 잘 나오고, 종이는 잘게 부순 잎에 잘 맞아 진하게 우러나요. 어느 쪽이 무조건 좋다고 하기보다, 마시는 차와 생활 방식에 맞춰 고르면 돼요."
+    },
+    {
+     "h": "버리는 법",
+     "p": "쓴 티백은 물기를 짜서 일반 쓰레기로 버리는 것이 기본이에요. 종이 티백이라도 봉합 섬유가 섞였거나 철심·실이 붙어 있으면 음식물 쓰레기나 퇴비로 넣기 어려워요. PLA 티백도 지자체 처리 방식에 따라 다르니 \"생분해\" 표시만 보고 음식물에 넣지 않는 게 좋아요. 잎만 따로 모아 화분 흙에 섞는 사람도 있지만, 티백째 묻는 것은 재질을 확인할 수 있을 때만 하세요. 면·실크 주머니는 헹궈 말려 다시 쓰고, 낡으면 일반 쓰레기로 버려요."
+    }
+   ],
+   "mn": [
+    {
+     "h": "Цайны уутыг юугаар хийдэг вэ?",
+     "p": "Цайны уутнууд харагдах байдлаараа бүгд төстэй боловч материал нь олон төрөл байдаг. Хамгийн түгээмэл нь цаасан (целлюлоз) цайны уут бөгөөд абака (Манила олс) эсвэл модны целлюлозын ширхэгээр хийсэн шүүлтүүрийн цаас юм. Гэхдээ дулаанаар нааж битүүмжилдэг цаасан цайны уутны наасан хэсэгт полипропилен зэрэг дулаанаар наалддаг ширхэг холилдсон байх нь олон тул цаас гэдэг нь хуванцар огт байхгүй гэсэн үг биш юм. Нугалж эсвэл дарж битүүмжилдэг цаасан цайны уутыг заримдаа наалддаг ширхэггүйгээр зөвхөн целлюлозоор хийдэг."
+    },
+    {
+     "h": "Торлог цайны уут ба PLA",
+     "p": "Торго шиг тунгалаг пирамид цайны уут ихэвчлэн нейлон эсвэл PET торлог байдаг. Нүх нь том бөгөөд жигд тул ус сайн нэвтэрч, навч дэлгэрэх зай өргөн тул бараг бүтэн навчтай цай хийхэд тохиромжтой. Сүүлийн үед эрдэнэ шишийн цардуул зэрэг ургамлын түүхий эдээр хийсэн PLA (полилактик хүчил) торлог болон нэхээсгүй даавуу ч нэмэгдэж байна. PLA ургамлаас гаралтай боловч шинж чанар нь хуванцарт ойр бөгөөд бордоо болох нь ихэвчлэн үйлдвэрийн бордооны байгууламжийн нөхцөлд явагддаг. Гэртээ зүгээр булбал хурдан задрахгүй байх нь олон."
+    },
+    {
+     "h": "Хөвөн, торго болон дахин ашиглах цайны уут",
+     "p": "Хөвөн муслин эсвэл торгон уутыг голчлон дахин ашиглах хоосон цайны уут болгон хэрэглэдэг. Хүссэн навчит цайгаа хийж хэрэглээд, зайлж хатаагаад дахин хэрэглэдэг арга юм. Үнэр амархан шингэдэг тул хурц үнэртэй амталсан цай болон хөнгөн ногоон цайнд зориулан салгах нь сайн. Нэг удаагийн биш тул хог хаягдал багасдаг боловч норсон хэвээр орхивол хөгц үүсч болзошгүй тул хэрэглэсний дараа шууд зайлж бүрэн хатаах нь чухал юм."
+    },
+    {
+     "h": "Бичил хуванцар: үнэн нь хаана хүртэл вэ?",
+     "p": "Халуун усанд хуванцар торлог цайны уутыг дэвтээхэд бичил хэсгүүд гардаг гэсэн судалгаа бий. 2019 онд Канадын Макгиллийн их сургуулийн судалгаагаар 95℃ усанд хуванцар цайны уут нэг ширхэг нь ойролцоогоор 11.6 тэрбум бичил хуванцар гаргадаг гэж мэдээлж, өргөн тархсан. Гэхдээ дараа нь Германы Холбооны эрсдэлийн үнэлгээний хүрээлэн (BfR) зэрэг байгууллага хэмжих аргыг дахин шалгахад, бодитоор тоологддог хэсгийн тоо судалгаа бүрд ихээхэн ялгаатай бөгөөд хамаагүй бага гарсан үр дүн ч бий. PLA цайны уутнаас ч нано хэсгүүд илэрсэн гэсэн судалгаа бий. Чухал нь эдгээр хэсэг эрүүл мэндэд хортой гэсэн дүгнэлт хараахан батлагдаагүй байгаа явдал юм. Дэлхийн эрүүл мэндийн байгууллага (WHO) зэрэг ч одоогийн нотолгоогоор хүнс дэх бичил хуванцрын эрүүл мэндийн эрсдэлийг баттай хэлж болохгүй гэж үздэг. Айх шаардлагагүй боловч санаа зовж байвал материалыг шалгаж сонгож болно."
+    },
+    {
+     "h": "Хэрхэн сонгох вэ",
+     "p": "Материалыг мэдэхийг хүсвэл эхлээд сав баглаа боодол дээрх түүхий эд, материалын тэмдэглэгээг харна уу. “Биологийн задралд ордог”, “ургамлын торлог” зэрэг үгээр л материалыг мэдэж болохгүй тул PLA юу, цаас уу, нейлон уу гэж бичсэн эсэхийг шалгах нь сайн. Хуванцраас зайлсхийхийг хүсвэл наалддаг ширхэггүй цаасан цайны уут, хөвөн уут, эсвэл шүүлтүүрт навчит цайг шууд дэвтээх арга бий. Амтаар нь л авч үзвэл торлогт навч сайн дэлгэрч үнэр сайн гардаг бол цаас нь нарийн буталсан навчинд тохирч өтгөн дэвтдэг. Аль нь ч үргэлж сайн гэж хэлж болохгүй; уудаг цай болон амьдралын хэв маягтаа тохируулан сонгоорой."
+    },
+    {
+     "h": "Хэрхэн хаях вэ",
+     "p": "Хэрэглэсэн цайны уутыг шахаж усгүй болгоод ердийн хог хаягдал болгон хаях нь үндсэн арга юм. Цаасан цайны уут байсан ч битүүмжлэх ширхэг холилдсон эсвэл үдээс, утас наалдсан бол хүнсний хог хаягдал эсвэл бордоонд хийхэд хэцүү. PLA цайны уут ч орон нутгийн захиргааны аргаас хамаарч ялгаатай тул “биологийн задралд ордог” гэсэн тэмдэглэгээг хараад л хүнсний хог хаягдалд хийж болохгүй. Навчийг нь л цуглуулж цэцгийн савны шороонд хольдог хүн ч бий боловч цайны ууттай нь булахыг материалыг нь баталгаажуулж чадах үед л хийгээрэй. Хөвөн, торгон уутыг зайлж хатаагаад дахин хэрэглэж, хуучирвал ердийн хог хаягдал болгон хаяна."
+    }
+   ],
+   "ms": [
+    {
+     "h": "Uncang teh diperbuat daripada apa?",
+     "p": "Uncang teh kelihatan serupa semuanya, tetapi bahannya pelbagai. Yang paling biasa ialah uncang teh kertas (pulpa), iaitu kertas penapis yang diperbuat daripada gentian abaka (hem Manila) atau pulpa kayu. Namun uncang teh kertas yang dimeterai dengan haba selalunya mempunyai gentian pelekat haba seperti polipropilena bercampur pada bahagian meterai, jadi kertas tidak bermakna langsung tiada plastik. Uncang teh kertas yang dilipat atau ditekan untuk dimeterai kadangkala diperbuat daripada selulosa sahaja tanpa gentian pelekat."
+    },
+    {
+     "h": "Uncang teh jaring dan PLA",
+     "p": "Uncang teh piramid yang lut sinar seperti sutera biasanya jaring nilon atau PET. Lubangnya besar dan teratur, air mengalir dengan baik dan daun mempunyai ruang luas untuk mengembang, jadi ia sesuai untuk daun teh yang hampir utuh. Kini jaring dan fabrik bukan tenunan PLA (asid polilaktik) yang diperbuat daripada bahan tumbuhan seperti kanji jagung juga semakin banyak. PLA berasal daripada tumbuhan tetapi sifatnya hampir dengan plastik, dan pengkomposannya biasanya berlaku dalam keadaan kemudahan pengkomposan industri. Jika ditanam begitu sahaja di rumah, selalunya ia tidak terurai dengan cepat."
+    },
+    {
+     "h": "Uncang kapas, sutera dan uncang teh boleh guna semula",
+     "p": "Uncang muslin kapas atau sutera digunakan terutamanya sebagai uncang teh kosong yang boleh diguna semula. Daun teh pilihan dimasukkan, digunakan, kemudian dibilas, dikeringkan dan digunakan semula. Baunya mudah melekat, jadi elok diasingkan untuk teh berperisa kuat dan teh hijau yang ringan. Kerana bukan pakai buang, sampah berkurang, tetapi jika dibiarkan basah kulat boleh tumbuh, jadi penting untuk membilasnya segera selepas digunakan dan mengeringkannya sepenuhnya."
+    },
+    {
+     "h": "Mikroplastik: sejauh mana kebenarannya?",
+     "p": "Ada kajian bahawa apabila uncang teh jaring plastik direndam dalam air panas, zarah halus akan keluar. Kajian Universiti McGill di Kanada pada tahun 2019 melaporkan satu uncang teh plastik dalam air 95℃ mengeluarkan kira-kira 11.6 bilion mikroplastik, dan ia menjadi terkenal. Namun selepas itu Institut Persekutuan Penilaian Risiko Jerman (BfR) dan lain-lain menyemak semula kaedah pengukuran, dan bilangan zarah yang sebenarnya dikira berbeza besar mengikut kajian, dengan hasil yang jauh lebih sedikit juga. Ada juga kajian yang mengesan zarah nano daripada uncang teh PLA. Perkara penting ialah kesimpulan bahawa zarah ini berbahaya kepada kesihatan masih belum disahkan. Pertubuhan Kesihatan Sedunia (WHO) dan lain-lain juga berpendapat risiko kesihatan mikroplastik dalam makanan tidak dapat dipastikan hanya dengan bukti semasa. Tidak perlu takut, tetapi jika bimbang, semak bahannya dan pilihlah."
+    },
+    {
+     "h": "Cara memilih",
+     "p": "Jika ingin tahu bahannya, lihat dahulu maklumat bahan mentah dan bahan pada pembungkusan. Ungkapan seperti “bioterurai” atau “jaring tumbuhan” sahaja tidak memberitahu bahannya, jadi elok periksa sama ada tertulis PLA, kertas atau nilon. Jika ingin mengelakkan plastik, ada uncang teh kertas tanpa gentian pelekat, uncang kapas, atau cara merendam daun teh terus dalam penapis. Dari segi rasa sahaja, jaring membuat daun mengembang dengan baik dan aroma keluar dengan baik, manakala kertas sesuai untuk daun yang dihancurkan halus dan menghasilkan rendaman yang pekat. Tiada satu pun yang sentiasa lebih baik; pilihlah mengikut teh yang diminum dan gaya hidup."
+    },
+    {
+     "h": "Cara membuang",
+     "p": "Uncang teh yang telah digunakan pada asasnya diperah airnya dan dibuang sebagai sampah am. Walaupun uncang teh kertas, jika gentian meterai bercampur atau ada kokot dan benang terlekat, sukar untuk dimasukkan ke dalam sisa makanan atau kompos. Uncang teh PLA juga berbeza mengikut cara pihak berkuasa tempatan, jadi jangan masukkan ke dalam sisa makanan hanya kerana label “bioterurai”. Ada orang mengumpulkan daun sahaja dan mencampurkannya ke dalam tanah pasu, tetapi menanam sekali dengan uncang teh hanya lakukan apabila bahannya dapat disahkan. Uncang kapas dan sutera dibilas, dikeringkan dan diguna semula, dan apabila sudah lusuh dibuang sebagai sampah am."
+    }
+   ],
+   "my": [
+    {
+     "h": "လက်ဖက်ရည်အိတ်ကို ဘာနဲ့ လုပ်သလဲ",
+     "p": "လက်ဖက်ရည်အိတ်များသည် အပြင်ပန်းတွင် အားလုံး ဆင်တူပုံရသော်လည်း ပစ္စည်းအမျိုးမျိုး ရှိပါတယ်။ အဖြစ်အများဆုံးမှာ စက္ကူ (ပျော့ဖတ်) လက်ဖက်ရည်အိတ်ဖြစ်ပြီး အဘာကာ (မနီလာ လျှော်) သို့မဟုတ် သစ်သားပျော့ဖတ် အမျှင်များဖြင့် ပြုလုပ်ထားသော စစ်စက္ကူဖြစ်ပါတယ်။ သို့သော် အပူဖြင့် ပိတ်သော စက္ကူလက်ဖက်ရည်အိတ်များတွင် ပိတ်သည့်နေရာ၌ ပိုလီပရိုပီလင်း ကဲ့သို့သော အပူကပ်အမျှင်များ ရောနှောနေတတ်သောကြောင့် စက္ကူဖြစ်သည်ဟုဆိုရုံဖြင့် ပလတ်စတစ် လုံးဝမပါဟု မဆိုနိုင်ပါ။ ခေါက်၍ သို့မဟုတ် ဖိ၍ ပိတ်သော စက္ကူလက်ဖက်ရည်အိတ်များကို ကပ်အမျှင်မပါဘဲ ဆယ်လူလို့စ်ဖြင့်သာ ပြုလုပ်တတ်ပါတယ်။"
+    },
+    {
+     "h": "ပိုက်ကွန် လက်ဖက်ရည်အိတ်နှင့် PLA",
+     "p": "ပိုးထည်ကဲ့သို့ ဖောက်ထွင်းမြင်ရသော ပိရမစ်ပုံ လက်ဖက်ရည်အိတ်များသည် ပုံမှန်အားဖြင့် နိုင်းလွန် သို့မဟုတ် PET ပိုက်ကွန်ဖြစ်ပါတယ်။ အပေါက်များ ကြီးပြီး ပုံမှန်ဖြစ်သောကြောင့် ရေစီးဆင်းမှု ကောင်းပြီး အရွက်များ ပြန့်ကားရန် နေရာကျယ်သောကြောင့် အရွက်အပြည့်နီးပါး လက်ဖက်ခြောက်ထည့်ရန် ကောင်းပါတယ်။ ယခုအခါ ပြောင်းဖူးကစီဓာတ် ကဲ့သို့သော အပင်ကုန်ကြမ်းများဖြင့် ပြုလုပ်သော PLA (ပိုလီလက်တစ်အက်ဆစ်) ပိုက်ကွန်နှင့် ရက်လုပ်မဟုတ်သော အထည်များလည်း တိုးလာနေပါတယ်။ PLA သည် အပင်မှ လာသော်လည်း ဂုဏ်သတ္တိမှာ ပလတ်စတစ်နှင့် နီးစပ်ပြီး မြေဆွေးဖြစ်ခြင်းမှာ ပုံမှန်အားဖြင့် စက်မှုမြေဆွေးပြုလုပ်သည့် စက်ရုံအခြေအနေများတွင် ဖြစ်ပေါ်ပါတယ်။ အိမ်တွင် ဒီအတိုင်း မြှုပ်ထားလျှင် မြန်မြန် မဆွေးမြေ့တတ်ပါ။"
+    },
+    {
+     "h": "ချည်၊ ပိုးထည်နှင့် ပြန်သုံးနိုင်သော လက်ဖက်ရည်အိတ်",
+     "p": "ချည်မတ်စလင် သို့မဟုတ် ပိုးထည်အိတ်များကို အဓိကအားဖြင့် ပြန်သုံးနိုင်သော အိတ်အလွတ်အဖြစ် သုံးပါတယ်။ ကြိုက်နှစ်သက်ရာ အရွက်လက်ဖက်ခြောက် ထည့်၍ သုံးပြီး ဆေးကြောခြောက်သွေ့စေကာ ပြန်သုံးသည့် နည်းလမ်းဖြစ်ပါတယ်။ အနံ့စွဲလွယ်သောကြောင့် အနံ့ပြင်းသော အရသာထည့်လက်ဖက်နှင့် ပေါ့ပါးသော လက်ဖက်စိမ်းအတွက် ခွဲထားလျှင် ကောင်းပါတယ်။ တစ်ခါသုံးမဟုတ်သောကြောင့် အမှိုက်လျော့သော်လည်း စိုနေသည့်အတိုင်း ထားလျှင် မှိုတက်နိုင်သောကြောင့် သုံးပြီးသည်နှင့် ချက်ချင်းဆေးပြီး လုံးဝခြောက်သွေ့အောင် ပြုလုပ်ရန် အရေးကြီးပါတယ်။"
+    },
+    {
+     "h": "မိုက်ခရိုပလတ်စတစ်၊ အမှန်တရားက ဘယ်အထိလဲ",
+     "p": "ရေနွေးတွင် ပလတ်စတစ်ပိုက်ကွန် လက်ဖက်ရည်အိတ်ကို စိမ်လျှင် အလွန်သေးငယ်သော အမှုန်များ ထွက်လာသည်ဟု သုတေသနများ ရှိပါတယ်။ 2019 ခုနှစ်တွင် ကနေဒါ မက်ဂီလ်တက္ကသိုလ်၏ သုတေသနက 95℃ ရေတွင် ပလတ်စတစ် လက်ဖက်ရည်အိတ် တစ်အိတ်မှ မိုက်ခရိုပလတ်စတစ် အမှုန် ၁၁.၆ ဘီလီယံခန့် ထွက်လာသည်ဟု ဖော်ပြခဲ့ပြီး ကျယ်ကျယ်ပြန့်ပြန့် သိရှိခဲ့ကြပါတယ်။ သို့သော် နောက်ပိုင်းတွင် ဂျာမနီ ဖက်ဒရယ် အန္တရာယ်အကဲဖြတ်ဌာန (BfR) စသည်တို့က တိုင်းတာနည်းကို ပြန်လည်စစ်ဆေးသောအခါ တကယ်ရေတွက်ရသော အမှုန်အရေအတွက်မှာ သုတေသနတစ်ခုနှင့်တစ်ခု များစွာကွာခြားပြီး များစွာနည်းသော ရလဒ်များလည်း ရှိပါတယ်။ PLA လက်ဖက်ရည်အိတ်မှလည်း နာနိုအမှုန်များ တွေ့ရှိသည်ဟု သုတေသန ရှိပါတယ်။ အရေးကြီးသည်မှာ ထိုအမှုန်များသည် ကျန်းမာရေးကို ထိခိုက်စေသည်ဟူသော ကောက်ချက်မှာ ယခုတိုင် အတည်မပြုရသေးခြင်း ဖြစ်ပါတယ်။ ကမ္ဘာ့ကျန်းမာရေးအဖွဲ့ (WHO) စသည်တို့ကလည်း လက်ရှိအထောက်အထားဖြင့်သာ အစားအစာထဲရှိ မိုက်ခရိုပလတ်စတစ်၏ ကျန်းမာရေးအန္တရာယ်ကို အတိအကျ မဆိုနိုင်ဟု ယူဆပါတယ်။ ကြောက်စရာမလိုသော်လည်း စိုးရိမ်လျှင် ပစ္စည်းကို စစ်ဆေး၍ ရွေးချယ်နိုင်ပါတယ်။"
+    },
+    {
+     "h": "ရွေးချယ်နည်း",
+     "p": "ပစ္စည်းကို သိလိုလျှင် ထုပ်ပိုးမှုပေါ်ရှိ ကုန်ကြမ်းနှင့် ပစ္စည်းဖော်ပြချက်ကို အရင်ကြည့်ပါ။ “ဇီဝဆွေးမြေ့နိုင်သည်”၊ “အပင်ပိုက်ကွန်” ကဲ့သို့သော စကားလုံးများဖြင့်သာ ပစ္စည်းကို မသိနိုင်သောကြောင့် PLA လား၊ စက္ကူလား၊ နိုင်းလွန်လား ရေးထားသလား စစ်ဆေးရန် ကောင်းပါတယ်။ ပလတ်စတစ်ကို ရှောင်လိုလျှင် ကပ်အမျှင်မပါသော စက္ကူလက်ဖက်ရည်အိတ် သို့မဟုတ် ချည်အိတ်၊ သို့မဟုတ် စစ်ဇကာတွင် အရွက်လက်ဖက်ခြောက်ကို တိုက်ရိုက်စိမ်သည့် နည်းလမ်း ရှိပါတယ်။ အရသာကိုသာ ကြည့်လျှင် ပိုက်ကွန်သည် အရွက်များ ကောင်းစွာပြန့်ကားသောကြောင့် အနံ့ကောင်းစွာ ထွက်ပြီး စက္ကူသည် သေးငယ်စွာ ချေထားသော အရွက်များနှင့် ကိုက်ညီ၍ ပြင်းစွာ စိမ်ထွက်ပါတယ်။ တစ်ခုခုသည် အမြဲတမ်း ကောင်းသည်ဟု မဆိုနိုင်ဘဲ သောက်သည့် လက်ဖက်နှင့် လူနေမှုပုံစံအလိုက် ရွေးချယ်ပါ။"
+    },
+    {
+     "h": "စွန့်ပစ်နည်း",
+     "p": "သုံးပြီးသော လက်ဖက်ရည်အိတ်ကို ညှစ်၍ ရေစင်စေပြီး အထွေထွေအမှိုက်အဖြစ် စွန့်ပစ်ခြင်းသည် အခြေခံဖြစ်ပါတယ်။ စက္ကူလက်ဖက်ရည်အိတ်ဖြစ်သော်လည်း ပိတ်အမျှင်များ ရောနှောနေလျှင် သို့မဟုတ် စတပ်ပယ်နှင့် ကြိုး တပ်ဆင်ထားလျှင် အစားအစာအမှိုက် သို့မဟုတ် မြေဆွေးထဲသို့ ထည့်ရန် ခက်ခဲပါတယ်။ PLA လက်ဖက်ရည်အိတ်လည်း ဒေသအာဏာပိုင်များ၏ စွန့်ပစ်နည်းအလိုက် ကွာခြားသောကြောင့် “ဇီဝဆွေးမြေ့နိုင်သည်” ဟူသော ဖော်ပြချက်ကိုသာ ကြည့်၍ အစားအစာအမှိုက်ထဲသို့ မထည့်ရန် ကောင်းပါတယ်။ အရွက်များကိုသာ သီးသန့်စုဆောင်း၍ ပန်းအိုးမြေတွင် ရောနှောသူများလည်း ရှိသော်လည်း လက်ဖက်ရည်အိတ်လိုက် မြှုပ်ခြင်းကို ပစ္စည်းကို အတည်ပြုနိုင်မှသာ ပြုလုပ်ပါ။ ချည်နှင့် ပိုးထည်အိတ်များကို ဆေးကြောခြောက်သွေ့စေပြီး ပြန်သုံးပါ၊ ဟောင်းနွမ်းလာလျှင် အထွေထွေအမှိုက်အဖြစ် စွန့်ပစ်ပါ။"
+    }
+   ],
+   "nl": [
+    {
+     "h": "Waarvan worden theezakjes gemaakt?",
+     "p": "Theezakjes lijken aan de buitenkant allemaal op elkaar, maar ze zijn van verschillende materialen gemaakt. Het meest voorkomend zijn papieren theezakjes (pulp), filterpapier gemaakt van vezels van abaca (Manillahennep) of houtpulp. Papieren theezakjes die met warmte worden dichtgeseald, bevatten in het sealgedeelte echter vaak warmtehechtende vezels zoals polypropyleen, dus papier betekent niet automatisch dat er geen plastic in zit. Papieren theezakjes die worden dichtgevouwen of dichtgedrukt, kunnen daarentegen alleen van cellulose worden gemaakt, zonder hechtvezels."
+    },
+    {
+     "h": "Mesh-theezakjes en PLA",
+     "p": "De zijdeachtig doorschijnende piramidevormige theezakjes zijn meestal van nylon- of PET-mesh. De gaatjes zijn groot en regelmatig, waardoor het water goed doorstroomt en de bladeren veel ruimte hebben om zich te ontvouwen; ze zijn geschikt voor bijna hele theebladeren. De laatste tijd komen er ook steeds meer mesh en vliesstof van PLA (polymelkzuur), gemaakt van plantaardige grondstoffen zoals maïszetmeel. PLA komt uit planten, maar de eigenschappen lijken op die van plastic, en compostering vindt meestal alleen plaats onder de omstandigheden van industriële composteerinstallaties. Als je het thuis gewoon ingraaft, breekt het vaak niet snel af."
+    },
+    {
+     "h": "Katoen, zijde en herbruikbare theezakjes",
+     "p": "Zakjes van katoenen mousseline of zijde worden vooral gebruikt als herbruikbare lege theezakjes. Je doet er je favoriete losse thee in, spoelt ze uit, laat ze drogen en gebruikt ze opnieuw. Omdat geuren er gemakkelijk in trekken, kun je ze het beste apart houden voor sterk gearomatiseerde thee en voor zachte groene thee. Omdat ze niet wegwerpbaar zijn, geven ze minder afval, maar als ze nat blijven liggen kan er schimmel ontstaan. Het is daarom belangrijk ze na gebruik meteen uit te spoelen en volledig te laten drogen."
+    },
+    {
+     "h": "Microplastics: wat klopt er echt van?",
+     "p": "Er zijn onderzoeken waaruit blijkt dat er kleine deeltjes vrijkomen wanneer je een plastic mesh-theezakje in heet water laat trekken. Een onderzoek uit 2019 van de McGill University in Canada meldde dat één plastic theezakje in water van 95℃ ongeveer 11,6 miljard microplastics afgeeft, wat veel aandacht kreeg. Daarna hebben onder meer het Duitse Bundesinstitut für Risikobewertung (BfR) de meetmethoden opnieuw bekeken, en het aantal deeltjes dat daadwerkelijk wordt geteld verschilt sterk per onderzoek; sommige resultaten kwamen veel lager uit. Er is ook een onderzoek waarin nanodeeltjes werden aangetroffen in PLA-theezakjes. Belangrijk is dat nog niet vaststaat dat deze deeltjes schadelijk zijn voor de gezondheid. Ook de Wereldgezondheidsorganisatie (WHO) vindt dat je op basis van het huidige bewijs geen gezondheidsrisico van microplastics in voedsel kunt vaststellen. Je hoeft er niet bang voor te zijn, maar als het je bezighoudt, kun je het materiaal controleren en daarop kiezen."
+    },
+    {
+     "h": "Hoe je kiest",
+     "p": "Als je wilt weten van welk materiaal een theezakje is, kijk dan eerst naar de vermelding van grondstoffen en materiaal op de verpakking. Uitdrukkingen als 'biologisch afbreekbaar' of 'plantaardige mesh' alleen zeggen niets over het materiaal, dus controleer of er PLA, papier of nylon op staat. Als je plastic wilt vermijden, kun je kiezen voor papieren theezakjes zonder hechtvezels, katoenen zakjes, of losse thee direct met een zeefje zetten. Qua smaak laat mesh de bladeren goed ontvouwen en komt het aroma goed vrij, terwijl papier goed past bij fijngesneden bladeren en een sterke thee geeft. In plaats van te zeggen dat de ene altijd beter is dan de andere, kun je het beste kiezen op basis van de thee die je drinkt en je levensstijl."
+    },
+    {
+     "h": "Hoe je ze weggooit",
+     "p": "Gebruikte theezakjes knijp je in principe uit en gooi je bij het restafval. Zelfs een papieren theezakje is moeilijk bij het gft-afval of de compost te doen als er sealvezels in zitten of er nietjes en draad aan vastzitten. Ook bij PLA-theezakjes hangt het af van de verwerkingswijze van de gemeente, dus doe ze niet bij het gft-afval alleen omdat er 'biologisch afbreekbaar' op staat. Sommige mensen verzamelen alleen de bladeren en mengen die door potgrond, maar begraaf een heel theezakje alleen als je het materiaal kunt controleren. Katoenen en zijden zakjes spoel je uit, laat je drogen en gebruik je opnieuw; als ze versleten zijn, gooi je ze bij het restafval."
+    }
+   ],
+   "pl": [
+    {
+     "h": "Z czego robi się torebki herbaty?",
+     "p": "Torebki herbaty wyglądają z zewnątrz podobnie, ale są wykonane z różnych materiałów. Najczęstsze są torebki papierowe (z masy), papier filtracyjny wykonany z włókien abaki (konopi manilskich) lub masy drzewnej. Jednak papierowe torebki zgrzewane na gorąco często zawierają w miejscu zgrzewu włókna termozgrzewalne, takie jak polipropylen, więc papier nie oznacza, że torebka jest całkowicie wolna od plastiku. Papierowe torebki zamykane przez składanie lub dociskanie mogą natomiast być wykonane wyłącznie z celulozy, bez włókien spajających."
+    },
+    {
+     "h": "Torebki siateczkowe i PLA",
+     "p": "Prześwitujące jak jedwab torebki w kształcie piramidy są zwykle wykonane z siateczki nylonowej lub PET. Otwory są duże i regularne, dzięki czemu woda dobrze przepływa, a liście mają dużo miejsca, by się rozwinąć, co sprawdza się przy niemal całych liściach herbaty. W ostatnich latach coraz częściej pojawiają się też siateczki i włókniny z PLA (kwasu polimlekowego), wytwarzanego z surowców roślinnych, takich jak skrobia kukurydziana. PLA pochodzi z roślin, ale jego właściwości przypominają plastik, a kompostowanie odbywa się zwykle tylko w warunkach przemysłowych kompostowni. Jeśli po prostu zakopie się go w domu, często nie rozkłada się szybko."
+    },
+    {
+     "h": "Bawełna, jedwab i torebki wielokrotnego użytku",
+     "p": "Woreczki z muślinu bawełnianego lub jedwabiu służą głównie jako puste torebki wielokrotnego użytku. Wkłada się do nich ulubioną herbatę liściastą, płucze, suszy i używa ponownie. Ponieważ łatwo chłoną zapachy, warto mieć osobne na herbaty mocno aromatyzowane i delikatne herbaty zielone. Ponieważ nie są jednorazowe, powstaje mniej odpadów, ale pozostawione mokre mogą spleśnieć, dlatego ważne jest, by wypłukać je od razu po użyciu i całkowicie wysuszyć."
+    },
+    {
+     "h": "Mikroplastik: ile w tym prawdy?",
+     "p": "Istnieją badania, według których podczas parzenia plastikowej torebki siateczkowej w gorącej wodzie uwalniają się drobne cząsteczki. Badanie z 2019 roku przeprowadzone na McGill University w Kanadzie donosiło, że jedna plastikowa torebka herbaty w wodzie o temperaturze 95℃ uwalnia około 11,6 miliarda cząsteczek mikroplastiku, co wzbudziło duże zainteresowanie. Później jednak między innymi niemiecki Federalny Instytut Oceny Ryzyka (BfR) ponownie przeanalizował metody pomiaru, a liczba faktycznie liczonych cząsteczek bardzo różni się między badaniami, przy czym niektóre wyniki są znacznie niższe. Istnieje też badanie, w którym wykryto nanocząsteczki w torebkach z PLA. Ważne jest to, że nie ustalono jeszcze, czy cząsteczki te są szkodliwe dla zdrowia. Również Światowa Organizacja Zdrowia (WHO) uważa, że na podstawie obecnych dowodów nie można stwierdzić zagrożenia dla zdrowia ze strony mikroplastiku w żywności. Nie trzeba się bać, ale jeśli cię to niepokoi, możesz sprawdzić materiał i wybrać odpowiedni."
+    },
+    {
+     "h": "Jak wybierać",
+     "p": "Jeśli chcesz poznać materiał, najpierw sprawdź oznaczenie surowców i materiału na opakowaniu. Same określenia takie jak „biodegradowalny” czy „siateczka roślinna” nie mówią, z czego wykonana jest torebka, więc warto sprawdzić, czy podano PLA, papier czy nylon. Jeśli chcesz unikać plastiku, możesz wybrać papierowe torebki bez włókien spajających, woreczki bawełniane albo parzyć herbatę liściastą bezpośrednio przez sitko. Pod względem smaku siateczka pozwala liściom dobrze się rozwinąć, dzięki czemu aromat dobrze się uwalnia, a papier sprawdza się przy drobno pokruszonych liściach i daje mocny napar. Zamiast twierdzić, że jedno jest zawsze lepsze od drugiego, najlepiej wybierać w zależności od herbaty, którą pijesz, i swojego stylu życia."
+    },
+    {
+     "h": "Jak je wyrzucać",
+     "p": "Zużyte torebki herbaty co do zasady należy wycisnąć i wyrzucić do odpadów zmieszanych. Nawet papierową torebkę trudno wrzucić do odpadów spożywczych lub kompostu, jeśli zawiera włókna zgrzewalne albo ma przymocowane zszywki i nitkę. Również w przypadku torebek z PLA zależy to od sposobu postępowania gminy, więc nie wrzucaj ich do odpadów spożywczych tylko dlatego, że widnieje na nich napis „biodegradowalny”. Niektórzy zbierają tylko liście i mieszają je z ziemią w doniczkach, ale całą torebkę zakopuj tylko wtedy, gdy możesz sprawdzić jej materiał. Woreczki bawełniane i jedwabne płucze się, suszy i używa ponownie, a zużyte wyrzuca się do odpadów zmieszanych."
+    }
+   ],
+   "pt": [
+    {
+     "h": "De que são feitos os saquinhos de chá?",
+     "p": "Os saquinhos de chá parecem semelhantes por fora, mas os seus materiais são variados. O mais comum é o saquinho de papel (polpa), um papel de filtro feito de fibras de abacá (cânhamo de Manila) ou polpa de madeira. No entanto, os saquinhos de papel selados a quente costumam ter misturadas, na zona da selagem, fibras termocolantes como o polipropileno, pelo que papel nem sempre significa sem plástico. Os saquinhos de papel fechados por dobra ou prensagem podem ser feitos apenas de celulose, sem fibras adesivas."
+    },
+    {
+     "h": "Saquinhos de rede e PLA",
+     "p": "Os saquinhos piramidais translúcidos como seda são geralmente uma rede de nylon ou PET. Os furos são grandes e regulares, a água passa bem e as folhas têm amplo espaço para se abrirem, pelo que são bons para folhas de chá próximas da folha inteira. Ultimamente também aumentam as redes e os tecidos não tecidos de PLA (ácido polilático), feito a partir de matérias vegetais como o amido de milho. O PLA vem das plantas, mas as suas propriedades são próximas do plástico, e a compostagem faz-se geralmente nas condições de uma instalação de compostagem industrial. Simplesmente enterrado em casa, muitas vezes não se decompõe rapidamente."
+    },
+    {
+     "h": "Algodão, seda e saquinhos reutilizáveis",
+     "p": "As bolsinhas de musselina de algodão ou de seda são usadas sobretudo como saquinhos vazios reutilizáveis. Põe-se dentro o chá em folhas desejado, enxagua-se, seca-se e usa-se de novo. Como os cheiros se impregnam facilmente, convém separar as de chá aromatizado forte e as de chá verde delicado. Por não serem descartáveis, reduzem o lixo, mas, deixadas húmidas, pode formar-se bolor, pelo que é importante enxaguá-las logo após o uso e secá-las por completo."
+    },
+    {
+     "h": "Microplásticos: quanto é verdade?",
+     "p": "Há estudos segundo os quais infusionar um saquinho de rede plástica em água quente liberta partículas finas. Um estudo da Universidade McGill, no Canadá, de 2019, que relatou que um saquinho plástico em água a 95℃ libertava cerca de 11,6 mil milhões de partículas de microplástico, ficou muito conhecido. Mas depois o Instituto Federal Alemão de Avaliação de Riscos (BfR) e outros reexaminaram os métodos de medição, e viu-se que o número de partículas realmente contadas varia muito de estudo para estudo, havendo também resultados muito menores. Há também um estudo em que se detetaram nanopartículas provenientes de saquinhos de PLA. O importante é que a conclusão de que estas partículas são prejudiciais à saúde ainda não está estabelecida. A Organização Mundial da Saúde (WHO) e outros também consideram que, com as provas atuais, não se pode determinar com certeza o risco para a saúde dos microplásticos nos alimentos. Não é preciso assustar-se, mas, se isso o preocupa, pode verificar o material e escolher em conformidade."
+    },
+    {
+     "h": "Como escolher",
+     "p": "Se o material lhe interessa, veja primeiro a indicação das matérias-primas e do material na embalagem. Expressões como «biodegradável» ou «rede vegetal» por si só não revelam o material, pelo que convém verificar se diz PLA, papel ou nylon. Se quer evitar o plástico, há saquinhos de papel sem fibras adesivas, bolsinhas de algodão, ou infusionar diretamente o chá em folhas num coador. Só pelo sabor, a rede deixa as folhas abrirem-se bem, de modo que o aroma sai bem, e o papel combina com folhas finamente partidas e infunde forte. Em vez de dizer que um é incondicionalmente melhor, escolha de acordo com o chá que bebe e o seu estilo de vida."
+    },
+    {
+     "h": "Como deitar fora",
+     "p": "Em princípio, espreme-se a água do saquinho usado e deita-se no lixo geral. Mesmo um saquinho de papel, se tiver fibras de selagem misturadas ou agrafo e fio presos, é difícil pôr nos resíduos alimentares ou no composto. Os saquinhos de PLA também dependem do método de tratamento do município, pelo que não convém pô-los nos resíduos alimentares só pela indicação «biodegradável». Há quem recolha apenas as folhas e as misture com a terra dos vasos, mas enterre o saquinho inteiro apenas quando puder confirmar o material. As bolsinhas de algodão e seda enxaguam-se, secam-se e reutilizam-se e, quando se desgastam, deitam-se no lixo geral."
+    }
+   ],
+   "ru": [
+    {
+     "h": "Из чего делают чайные пакетики?",
+     "p": "С виду чайные пакетики похожи, но материалы у них разные. Самый распространённый — бумажный (целлюлозный) пакетик из фильтровальной бумаги, сделанной из волокон абаки (манильской пеньки) или древесной целлюлозы. Однако в бумажных пакетиках, запаянных теплом, в месте запайки часто примешаны термоклеящие волокна, например полипропилен, поэтому не всякая бумага означает отсутствие пластика. Бумажные пакетики, закрытые складыванием или прессованием, могут делать только из целлюлозы, без клеящих волокон."
+    },
+    {
+     "h": "Сетчатые пакетики и PLA",
+     "p": "Прозрачные, как шёлк, пирамидальные пакетики обычно делают из нейлоновой или PET-сетки. Отверстия крупные и регулярные, вода проходит легко, а листьям хватает места развернуться, поэтому они подходят для чая, близкого к цельному листу. В последнее время растёт и число сеток и нетканых материалов из PLA (полимолочной кислоты), сделанного из растительного сырья, например кукурузного крахмала. PLA получают из растений, но по свойствам он близок к пластику, а компостирование обычно происходит в условиях промышленной компостной установки. Если просто закопать его дома, он часто не разлагается быстро."
+    },
+    {
+     "h": "Хлопок, шёлк и многоразовые пакетики",
+     "p": "Хлопковые муслиновые или шёлковые мешочки используют в основном как многоразовые пустые пакетики. В них кладут нужный листовой чай, затем споласкивают, сушат и используют снова. Запахи впитываются легко, поэтому лучше разделить мешочки для сильно ароматизированного чая и лёгкого зелёного чая. Поскольку они не одноразовые, отходов меньше, но если оставить их мокрыми, может появиться плесень, поэтому важно сразу после использования сполоснуть и полностью высушить."
+    },
+    {
+     "h": "Микропластик: насколько это правда?",
+     "p": "Есть исследования, что при заваривании пластикового сетчатого пакетика в горячей воде выделяются мелкие частицы. Исследование канадского Университета Макгилла 2019 года, сообщившее, что один пластиковый пакетик в воде 95℃ выделяет около 11,6 миллиарда частиц микропластика, получило широкую известность. Однако позже Федеральный институт оценки рисков Германии (BfR) и другие пересмотрели методы измерения, и оказалось, что число действительно подсчитываемых частиц сильно различается от исследования к исследованию, а некоторые результаты намного ниже. Есть и исследование, в котором из пакетиков PLA обнаружили наночастицы. Важно то, что вывод о вреде таких частиц для здоровья ещё не установлен окончательно. Всемирная организация здравоохранения (WHO) и другие также считают, что по имеющимся данным нельзя определённо судить о риске микропластика в пище для здоровья. Пугаться не нужно, но если это беспокоит, можно проверить материал и выбрать соответственно."
+    },
+    {
+     "h": "Как выбирать",
+     "p": "Если интересует материал, сначала посмотрите указание сырья и материала на упаковке. Выражения вроде «биоразлагаемый» или «растительная сетка» сами по себе материал не раскрывают, поэтому лучше проверить, написано ли PLA, бумага или нейлон. Если хотите избежать пластика, есть бумажные пакетики без клеящих волокон, хлопковые мешочки или заваривание листового чая прямо в ситечке. Если смотреть только на вкус, сетка даёт листьям хорошо развернуться, и аромат раскрывается, а бумага хорошо подходит к мелко дроблёному листу и даёт крепкий настой. Вместо того чтобы считать один вариант безусловно лучшим, выбирайте по чаю, который пьёте, и образу жизни."
+    },
+    {
+     "h": "Как выбрасывать",
+     "p": "Использованный пакетик отжимают от воды и выбрасывают в обычный мусор — это основной способ. Даже бумажный пакетик, если в нём примешаны запаечные волокна или прикреплены скоба и нить, трудно отправить в пищевые отходы или компост. Пакетики PLA тоже зависят от способа переработки в муниципалитете, поэтому не стоит класть их в пищевые отходы только из-за отметки «биоразлагаемый». Некоторые собирают только листья и смешивают с землёй в горшках, но закапывать пакетик целиком стоит лишь тогда, когда можно подтвердить материал. Хлопковые и шёлковые мешочки споласкивают, сушат и используют снова, а когда износятся — выбрасывают в обычный мусор."
+    }
+   ],
+   "sv": [
+    {
+     "h": "Vad tillverkas tepåsar av?",
+     "p": "Tepåsar ser likadana ut på utsidan, men de är gjorda av olika material. Vanligast är tepåsar av papper (massa), filterpapper tillverkat av fibrer från abaca (manilahampa) eller trämassa. Papperstepåsar som förseglas med värme innehåller dock ofta värmebindande fibrer som polypropen i förseglingen, så papper betyder inte att påsen är helt fri från plast. Papperstepåsar som förseglas genom vikning eller pressning kan däremot tillverkas enbart av cellulosa, utan bindfibrer."
+    },
+    {
+     "h": "Nätpåsar och PLA",
+     "p": "De sidenglänsande, genomskinliga pyramidformade tepåsarna är oftast gjorda av nät i nylon eller PET. Hålen är stora och regelbundna, så vattnet flödar bra och bladen har gott om plats att veckla ut sig, vilket passar för nästan hela teblad. På senare tid har det också blivit vanligare med nät och fiberduk av PLA (polymjölksyra), tillverkat av växtbaserade råvaror som majsstärkelse. PLA kommer från växter, men egenskaperna liknar plast, och kompostering sker oftast bara under förhållandena i industriella komposteringsanläggningar. Gräver man bara ner det hemma bryts det ofta inte ner snabbt."
+    },
+    {
+     "h": "Bomull, silke och återanvändbara tepåsar",
+     "p": "Påsar av bomullsmuslin eller silke används främst som återanvändbara tomma tepåsar. Man lägger i sitt favoritlöste, sköljer ur påsen, låter den torka och använder den igen. Eftersom dofter lätt fastnar är det bra att ha separata påsar för starkt smaksatta teer och milda gröna teer. Eftersom de inte är engångsprodukter blir det mindre avfall, men om de ligger kvar våta kan det bildas mögel. Därför är det viktigt att skölja dem direkt efter användning och låta dem torka helt."
+    },
+    {
+     "h": "Mikroplaster: hur mycket stämmer egentligen?",
+     "p": "Det finns studier som visar att små partiklar frigörs när en tepåse av plastnät dras i varmt vatten. En studie från 2019 vid McGill University i Kanada rapporterade att en enda tepåse av plast i 95℃ varmt vatten avger cirka 11,6 miljarder mikroplaster, vilket fick stor uppmärksamhet. Sedan dess har bland annat Tysklands federala institut för riskbedömning (BfR) granskat mätmetoderna på nytt, och antalet partiklar som faktiskt räknas skiljer sig mycket mellan studier, med en del resultat som är betydligt lägre. Det finns också en studie där nanopartiklar påvisades i PLA-tepåsar. Det viktiga är att det ännu inte är fastställt att dessa partiklar är skadliga för hälsan. Även Världshälsoorganisationen (WHO) anser att man med nuvarande underlag inte kan fastställa någon hälsorisk med mikroplaster i livsmedel. Du behöver inte vara rädd, men om det oroar dig kan du kontrollera materialet och välja därefter."
+    },
+    {
+     "h": "Så väljer du",
+     "p": "Om du vill veta vilket material det är, titta först på uppgifterna om råvaror och material på förpackningen. Uttryck som \"biologiskt nedbrytbar\" eller \"växtbaserat nät\" säger i sig ingenting om materialet, så kontrollera om det står PLA, papper eller nylon. Vill du undvika plast kan du välja papperstepåsar utan bindfibrer, bomullspåsar, eller brygga löste direkt med en sil. Smakmässigt låter nätet bladen veckla ut sig väl så att aromen kommer fram, medan papper passar bra till finfördelade blad och ger ett starkt te. I stället för att säga att det ena alltid är bättre än det andra är det bäst att välja utifrån vilket te du dricker och din livsstil."
+    },
+    {
+     "h": "Så slänger du dem",
+     "p": "Använda tepåsar ska i regel kramas ur och slängas i restavfallet. Även en papperstepåse är svår att lägga i matavfallet eller komposten om den innehåller förseglingsfibrer eller har häftklamrar och tråd fästa vid sig. Även för PLA-tepåsar beror det på kommunens hantering, så lägg dem inte i matavfallet bara för att det står \"biologiskt nedbrytbar\". En del samlar bara bladen och blandar dem i krukjord, men gräv bara ner hela tepåsen om du kan kontrollera materialet. Bomulls- och silkespåsar sköljs, torkas och används igen, och när de är utslitna slängs de i restavfallet."
+    }
+   ],
+   "th": [
+    {
+     "h": "ถุงชาทำจากอะไร?",
+     "p": "ถุงชาดูภายนอกคล้ายกันหมด แต่วัสดุมีหลายแบบ แบบที่พบบ่อยที่สุดคือถุงชากระดาษ (เยื่อกระดาษ) ทำจากกระดาษกรองจากเส้นใยอะบากา (ป่านมะนิลา) หรือเยื่อไม้ อย่างไรก็ตาม ถุงชากระดาษที่ปิดผนึกด้วยความร้อนมักมีเส้นใยยึดติดด้วยความร้อน เช่น โพลีโพรพิลีน ผสมอยู่ตรงรอยปิด ดังนั้นเป็นกระดาษก็ไม่ได้แปลว่าไม่มีพลาสติกเลยเสมอไป ถุงชากระดาษที่พับหรือกดปิดปาก อาจทำจากเซลลูโลสอย่างเดียวโดยไม่มีเส้นใยยึดติดก็ได้"
+    },
+    {
+     "h": "ถุงชาตาข่ายและ PLA",
+     "p": "ถุงชาทรงพีระมิดที่โปร่งใสเหมือนผ้าไหม ส่วนใหญ่เป็นตาข่ายไนลอนหรือ PET รูตาข่ายใหญ่และสม่ำเสมอ น้ำจึงไหลผ่านได้ดี และใบชามีพื้นที่คลี่ออกกว้าง เหมาะกับชาที่ใกล้เคียงใบเต็ม ช่วงนี้ตาข่ายและผ้าไม่ทอ PLA (กรดโพลีแลกติก) ที่ทำจากวัตถุดิบพืช เช่น แป้งข้าวโพด ก็เพิ่มขึ้นเรื่อยๆ PLA มาจากพืช แต่คุณสมบัติใกล้เคียงพลาสติก และการทำปุ๋ยหมักมักต้องใช้เงื่อนไขของโรงงานทำปุ๋ยหมักอุตสาหกรรม หากฝังไว้ที่บ้านเฉยๆ มักไม่ย่อยสลายเร็ว"
+    },
+    {
+     "h": "ฝ้าย ผ้าไหม และถุงชาใช้ซ้ำ",
+     "p": "ถุงผ้ามัสลินฝ้ายหรือถุงผ้าไหม ส่วนใหญ่ใช้เป็นถุงชาเปล่าที่ใช้ซ้ำได้ ใส่ใบชาที่ชอบลงไปใช้ แล้วล้าง ตากให้แห้ง แล้วนำมาใช้ใหม่ เนื่องจากดูดกลิ่นง่าย จึงควรแยกถุงสำหรับชาแต่งกลิ่นเข้มกับชาเขียวรสอ่อนไว้ มันไม่ใช่ของใช้ครั้งเดียวจึงช่วยลดขยะ แต่ถ้าปล่อยให้ชื้นอาจเกิดเชื้อราได้ ดังนั้นล้างทันทีหลังใช้และตากให้แห้งสนิทจึงสำคัญ"
+    },
+    {
+     "h": "ไมโครพลาสติก จริงแค่ไหน?",
+     "p": "มีงานวิจัยรายงานว่า การแช่ถุงชาตาข่ายพลาสติกในน้ำร้อนจะปล่อยอนุภาคขนาดเล็กมากออกมา งานวิจัยปี 2019 จากมหาวิทยาลัยแมคกิลล์ในแคนาดาได้รับความสนใจอย่างมาก โดยรายงานว่าถุงชาพลาสติกหนึ่งใบปล่อยไมโครพลาสติกประมาณ 11.6 พันล้านอนุภาคในน้ำอุณหภูมิ 95℃ อย่างไรก็ตาม หลังจากนั้นหน่วยงานต่างๆ เช่น สถาบันประเมินความเสี่ยงแห่งสหพันธ์เยอรมนี (BfR) ได้ทบทวนวิธีการวัด และจำนวนอนุภาคที่นับได้จริงแตกต่างกันมากในแต่ละงานวิจัย โดยมีผลที่น้อยกว่านั้นมากด้วย นอกจากนี้ยังมีงานวิจัยตรวจพบอนุภาคนาโนจากถุงชา PLA ด้วย ประเด็นสำคัญคือ ข้อสรุปว่าอนุภาคเหล่านี้เป็นอันตรายต่อสุขภาพยังไม่ได้รับการยืนยัน องค์การอนามัยโลก (WHO) และหน่วยงานอื่นๆ ก็เห็นว่า ด้วยหลักฐานปัจจุบันเพียงอย่างเดียวยังไม่สามารถตัดสินความเสี่ยงต่อสุขภาพของไมโครพลาสติกในอาหารได้ ไม่จำเป็นต้องตกใจ แต่ถ้ากังวล ก็ตรวจสอบวัสดุแล้วเลือกได้"
+    },
+    {
+     "h": "วิธีเลือก",
+     "p": "หากสงสัยเรื่องวัสดุ ให้ดูฉลากวัตถุดิบและวัสดุบนบรรจุภัณฑ์ก่อน คำอย่าง ‘ย่อยสลายได้ทางชีวภาพ’ หรือ ‘ตาข่ายจากพืช’ เพียงอย่างเดียวบอกวัสดุไม่ได้ จึงควรตรวจดูว่าเขียนไว้หรือไม่ว่าเป็น PLA กระดาษ หรือไนลอน หากอยากหลีกเลี่ยงพลาสติก มีวิธีใช้ถุงชากระดาษที่ไม่มีเส้นใยยึดติด ถุงผ้าฝ้าย หรือชงใบชาโดยตรงด้วยที่กรองชา หากดูเฉพาะรสชาติ ตาข่ายทำให้ใบชาคลี่ออกดี กลิ่นหอมออกง่าย ส่วนกระดาษเหมาะกับใบชาที่บดละเอียดและชงออกมาเข้ม แทนที่จะบอกว่าแบบไหนดีกว่าโดยเด็ดขาด ให้เลือกตามชาที่ดื่มและวิถีชีวิตของคุณ"
+    },
+    {
+     "h": "วิธีทิ้ง",
+     "p": "พื้นฐานคือบีบน้ำออกจากถุงชาที่ใช้แล้ว แล้วทิ้งเป็นขยะทั่วไป แม้เป็นถุงชากระดาษ หากมีเส้นใยปิดผนึกผสมอยู่ หรือมีลวดเย็บและด้ายติดอยู่ ก็ยากที่จะใส่ในขยะอาหารหรือปุ๋ยหมัก ถุงชา PLA ก็ขึ้นอยู่กับวิธีจัดการของท้องถิ่น จึงไม่ควรใส่ในขยะอาหารเพียงเพราะเห็นป้าย ‘ย่อยสลายได้ทางชีวภาพ’ บางคนเก็บเฉพาะใบชาไปผสมดินกระถาง แต่การฝังทั้งถุงควรทำเฉพาะเมื่อยืนยันวัสดุได้เท่านั้น ถุงฝ้ายและผ้าไหมให้ล้าง ตากแห้งแล้วใช้ซ้ำ เมื่อเก่าแล้วทิ้งเป็นขยะทั่วไป"
+    }
+   ],
+   "tur": [
+    {
+     "h": "Çay poşetleri neden yapılır?",
+     "p": "Çay poşetleri dışarıdan benzer görünse de malzemeleri çeşitlidir. En yaygın olanı kâğıt (hamur) poşettir; abaka (Manila keneviri) veya odun hamuru liflerinden yapılan filtre kâğıdıdır. Ancak ısıyla kapatılan kâğıt poşetlerde, kapatma yerinde polipropilen gibi ısıyla yapışan lifler sıklıkla karıştırılır; bu yüzden her kâğıt poşet plastiksiz değildir. Katlanarak veya bastırılarak kapatılan kâğıt poşetler, yapıştırıcı lif olmadan yalnızca selülozdan da yapılabilir."
+    },
+    {
+     "h": "File poşetler ve PLA",
+     "p": "İpek gibi saydam piramit çay poşetleri genellikle naylon veya PET filedir. Delikleri büyük ve düzenli olduğu için su kolay geçer ve yaprakların açılacağı alan geniştir; bu yüzden bütün yaprağa yakın çay yaprakları için uygundur. Son zamanlarda mısır nişastası gibi bitkisel hammaddelerden yapılan PLA (polilaktik asit) file ve dokusuz kumaşlar da artıyor. PLA bitkiden gelse de özellikleri plastiğe yakındır ve kompostlanması genellikle endüstriyel kompost tesisi koşullarında gerçekleşir. Evde öylece gömülürse çoğu zaman hızla parçalanmaz."
+    },
+    {
+     "h": "Pamuk, ipek ve yeniden kullanılabilir poşetler",
+     "p": "Pamuklu muslin veya ipek keseler çoğunlukla yeniden kullanılabilir boş poşet olarak kullanılır. İstediğiniz yaprak çayı içine koyar, durulayıp kurutur ve yeniden kullanırsınız. Koku kolay sindiği için yoğun aromalı çay ile hafif yeşil çay için ayrı keseler kullanmak iyidir. Tek kullanımlık olmadığı için atığı azaltır, ancak ıslak bırakılırsa küf oluşabilir; bu yüzden kullandıktan hemen sonra durulamak ve tamamen kurutmak önemlidir."
+    },
+    {
+     "h": "Mikroplastik: Ne kadarı doğru?",
+     "p": "Plastik file çay poşetini sıcak suda demlemenin ince parçacıklar çıkardığını gösteren araştırmalar var. Kanada'daki McGill Üniversitesi'nin 2019 araştırması, 95℃ suda bir plastik çay poşetinin yaklaşık 11,6 milyar mikroplastik parçacığı çıkardığını bildirerek çok duyuldu. Ancak daha sonra Almanya Federal Risk Değerlendirme Enstitüsü (BfR) ve başkaları ölçüm yöntemlerini yeniden incelediğinde, gerçekten sayılan parçacık sayısının araştırmadan araştırmaya büyük ölçüde değiştiği ve çok daha düşük sonuçların da olduğu görüldü. PLA poşetlerden de nano parçacıklar tespit edildiğini gösteren bir araştırma var. Önemli olan, bu parçacıkların sağlığa zararlı olduğu sonucunun henüz kesinleşmemiş olmasıdır. Dünya Sağlık Örgütü (WHO) ve başkaları da mevcut kanıtlarla gıdadaki mikroplastiğin sağlık riskinin kesin olarak belirlenemeyeceğini düşünüyor. Korkmaya gerek yok, ama sizi rahatsız ediyorsa malzemeyi kontrol edip ona göre seçebilirsiniz."
+    },
+    {
+     "h": "Nasıl seçilir?",
+     "p": "Malzemeyi merak ediyorsanız önce ambalajdaki hammadde ve malzeme bilgisine bakın. “Biyobozunur”, “bitkisel file” gibi ifadeler tek başına malzemeyi göstermez; bu yüzden PLA mı, kâğıt mı, naylon mu yazdığını kontrol etmek iyidir. Plastikten kaçınmak istiyorsanız yapıştırıcı lifsiz kâğıt poşetler, pamuk keseler veya yaprak çayı süzgeçte doğrudan demleme yöntemi var. Yalnızca tat açısından bakılırsa file, yaprakların iyi açılmasını sağlayarak kokunun güzel çıkmasına yardımcı olur; kâğıt ise ince kırılmış yapraklara iyi uyar ve demli çıkarır. Birinin kesinlikle daha iyi olduğunu söylemek yerine, içtiğiniz çaya ve yaşam tarzınıza göre seçin."
+    },
+    {
+     "h": "Nasıl atılır?",
+     "p": "Kullanılmış çay poşetinin suyunu sıkıp genel atığa atmak esastır. Kâğıt poşet bile olsa, kapatma lifi karıştırılmışsa veya zımba ya da ip takılıysa gıda atığına ya da komposta koymak zordur. PLA poşetler de belediyenin işleme yöntemine göre değiştiği için yalnızca “biyobozunur” işaretine bakarak gıda atığına koymamak iyidir. Yalnızca yaprakları toplayıp saksı toprağına karıştıranlar da var, ancak poşeti olduğu gibi gömmeyi yalnızca malzemesini doğrulayabildiğinizde yapın. Pamuk ve ipek keseleri durulayıp kurutarak yeniden kullanın, yıpranınca genel atığa atın."
+    }
+   ],
+   "vi": [
+    {
+     "h": "Túi trà được làm từ gì?",
+     "p": "Túi trà trông đều na ná nhau, nhưng chất liệu thì rất đa dạng. Phổ biến nhất là túi trà giấy (bột giấy), làm từ giấy lọc bằng sợi abaca (gai dầu Manila) hoặc bột gỗ. Tuy nhiên, túi trà giấy hàn nhiệt thường có sợi kết dính nhiệt như polypropylene trộn ở phần mép hàn, nên làm bằng giấy không có nghĩa là hoàn toàn không có nhựa. Túi trà giấy gấp hoặc ép để đóng miệng có thể chỉ làm từ cellulose, không cần sợi kết dính."
+    },
+    {
+     "h": "Túi trà lưới và PLA",
+     "p": "Túi trà hình kim tự tháp trong như lụa thường là lưới nylon hoặc PET. Lỗ lưới lớn và đều nên nước dễ thấm qua, lá trà có nhiều không gian để nở ra, thích hợp với trà gần như nguyên lá. Gần đây, lưới và vải không dệt PLA (axit polylactic) làm từ nguyên liệu thực vật như tinh bột ngô cũng ngày càng nhiều. PLA đến từ thực vật nhưng tính chất gần với nhựa, và việc ủ phân thường cần điều kiện của cơ sở ủ phân công nghiệp. Chôn ở nhà, nó thường không phân hủy nhanh."
+    },
+    {
+     "h": "Bông, lụa và túi trà tái sử dụng",
+     "p": "Túi vải muslin cotton hoặc túi lụa chủ yếu dùng làm túi trà rỗng tái sử dụng. Bạn cho loại trà lá rời mình thích vào, dùng xong xả sạch, phơi khô rồi dùng lại. Vì dễ ám mùi, nên tách riêng túi cho trà ướp hương đậm và trà xanh thanh nhẹ. Nó không phải đồ dùng một lần nên giảm rác thải, nhưng để ẩm dễ sinh nấm mốc, vì vậy rửa ngay sau khi dùng và phơi khô hoàn toàn là rất quan trọng."
+    },
+    {
+     "h": "Vi nhựa: bao nhiêu là sự thật?",
+     "p": "Có nghiên cứu cho biết ngâm túi trà lưới nhựa trong nước nóng sẽ giải phóng các hạt rất nhỏ. Một nghiên cứu năm 2019 của Đại học McGill ở Canada từng được chú ý rộng rãi khi báo cáo một túi trà nhựa giải phóng khoảng 11,6 tỷ hạt vi nhựa trong nước 95℃. Tuy nhiên, sau đó các cơ quan như Viện Đánh giá Rủi ro Liên bang Đức (BfR) đã xem xét lại phương pháp đo, và số hạt thực tế đếm được khác nhau rất nhiều giữa các nghiên cứu, có kết quả thấp hơn hẳn. Cũng có nghiên cứu phát hiện hạt nano từ túi trà PLA. Điều quan trọng là kết luận rằng các hạt này có hại cho sức khỏe vẫn chưa được xác định. Tổ chức Y tế Thế giới (WHO) và các cơ quan khác cũng cho rằng chỉ với bằng chứng hiện tại thì chưa thể kết luận về rủi ro sức khỏe của vi nhựa trong thực phẩm. Không cần lo sợ, nhưng nếu bạn băn khoăn, hãy kiểm tra chất liệu rồi lựa chọn."
+    },
+    {
+     "h": "Cách chọn",
+     "p": "Nếu tò mò về chất liệu, trước tiên hãy xem nhãn nguyên liệu và chất liệu trên bao bì. Chỉ với những cụm như ‘phân hủy sinh học’ hay ‘lưới thực vật’ thì không biết được chất liệu, nên tốt nhất kiểm tra xem có ghi rõ là PLA, giấy hay nylon không. Nếu muốn tránh nhựa, bạn có thể chọn túi trà giấy không sợi kết dính, túi vải cotton, hoặc pha trà lá rời trực tiếp bằng dụng cụ lọc trà. Chỉ xét hương vị, lưới giúp lá trà nở tốt nên hương thơm dễ tỏa ra, còn giấy hợp với lá trà vụn nhỏ và pha ra đậm. Thay vì nói loại nào tốt tuyệt đối, hãy chọn theo loại trà bạn uống và lối sống của mình."
+    },
+    {
+     "h": "Cách vứt bỏ",
+     "p": "Cách cơ bản là vắt khô nước trong túi trà đã dùng rồi vứt như rác thông thường. Ngay cả túi trà giấy, nếu có trộn sợi hàn miệng hoặc có ghim, sợi chỉ đính kèm thì cũng khó cho vào rác thực phẩm hay ủ phân. Túi trà PLA cũng tùy thuộc cách xử lý của địa phương, nên đừng chỉ nhìn nhãn ‘phân hủy sinh học’ mà cho vào rác thực phẩm. Có người chỉ gom lá trà trộn vào đất chậu cây, nhưng chỉ nên chôn cả túi khi xác nhận được chất liệu. Túi cotton và lụa hãy xả sạch, phơi khô để dùng lại, khi cũ thì vứt như rác thông thường."
+    }
+   ],
+   "zh-CN": [
+    {
+     "h": "茶包是用什么做的？",
+     "p": "茶包外观上看起来都差不多，但材质却有很多种。最常见的是纸（纸浆）茶包，用蕉麻（马尼拉麻）或木浆纤维制成的滤纸做成。不过，用加热粘合封口的纸茶包，封口部分往往混有聚丙烯等热粘合纤维，所以是纸做的并不意味着完全不含塑料。用折叠或压合方式封口的纸茶包，也可以不用粘合纤维、只用纤维素制成。"
+    },
+    {
+     "h": "网布茶包与PLA",
+     "p": "像丝绸一样透亮的金字塔茶包，大多是尼龙或PET网布。网孔大而规则，水容易通过，茶叶展开的空间也大，适合装接近整叶的茶叶。近来，用玉米淀粉等植物原料制成的PLA（聚乳酸）网布和无纺布也越来越多。PLA源于植物，但性质接近塑料，堆肥通常需要在工业堆肥设施的条件下进行。在家里直接埋起来，往往不会很快分解。"
+    },
+    {
+     "h": "棉、丝绸与可重复使用的茶包",
+     "p": "棉质细布或丝绸小袋，主要用作可重复使用的空茶包。把喜欢的散茶装进去使用，冲洗晾干后再用。它容易吸附气味，所以最好把浓香调味茶和清淡绿茶用的分开。它不是一次性的，能减少垃圾，但湿着放容易发霉，因此用后马上冲洗并彻底晾干很重要。"
+    },
+    {
+     "h": "微塑料，到底有多少是事实？",
+     "p": "有研究指出，用热水泡塑料网布茶包会释放出微小颗粒。2019年加拿大麦吉尔大学的一项研究曾广受关注，报告称一个塑料茶包在95℃的水中会释放约116亿个微塑料颗粒。不过此后，德国联邦风险评估研究所（BfR）等机构重新检视了测量方法，实际数到的颗粒数量因研究而异，也有结果远低于此。也有研究在PLA茶包中检测到了纳米颗粒。重要的是，这类颗粒有害健康这一结论尚未确定。世界卫生组织（WHO）等也认为，仅凭目前的证据还无法断定食品中微塑料的健康风险。不必害怕，但如果介意，可以确认材质后再选择。"
+    },
+    {
+     "h": "如何挑选",
+     "p": "如果想知道材质，先看包装上的原料和材质标识。只凭“可生物降解”“植物性网布”这类说法无法判断材质，最好确认是否写明了是PLA、纸还是尼龙。想避开塑料的话，可以选择不含粘合纤维的纸茶包、棉布袋，或者用滤茶器直接泡散茶。单看味道，网布能让茶叶充分展开、香气容易出来，纸则适合细碎的茶叶、泡出来更浓。与其说哪种无条件更好，不如根据自己喝的茶和生活方式来选。"
+    },
+    {
+     "h": "如何丢弃",
+     "p": "用过的茶包，基本做法是挤干水分后作为一般垃圾丢弃。即使是纸茶包，如果混有封口纤维，或带有订书钉、棉线，也很难放入厨余垃圾或堆肥。PLA茶包也因各地处理方式不同而异，不要只看“可生物降解”的标识就放入厨余。有人只收集茶叶混入盆栽土中，但整包埋入只应在能确认材质时才做。棉、丝绸小袋应冲洗晾干后重复使用，旧了就作为一般垃圾丢弃。"
+    }
+   ],
+   "he": [
+    {
+     "h": "ממה עשויים שקיקי תה?",
+     "p": "שקיקי תה עשויים להיראות דומים מבחוץ, אבל החומרים שלהם מגוונים. הנפוץ ביותר הוא שקיק הנייר (העיסה), נייר סינון העשוי מסיבי אבקה (קנבוס מנילה) או מעיסת עץ. אבל בשקיקי נייר האטומים בחום מעורבבים לעיתים קרובות באזור האטימה סיבים הנדבקים בחום, כמו פוליפרופילן, כך שלא כל שקיק נייר הוא ללא פלסטיק. שקיקי נייר האטומים בקיפול או בלחיצה יכולים להיות עשויים מתאית בלבד, בלי סיבי הדבקה."
+    },
+    {
+     "h": "שקיקי רשת ו-PLA",
+     "p": "שקיקי התה הפירמידליים השקופים כמשי הם בדרך כלל רשת מניילון או מ-PET. החורים גדולים וסדירים, המים עוברים בקלות ולעלים יש מרחב רחב להיפתח, ולכן הם מתאימים לעלי תה הקרובים לעלה שלם. לאחרונה מתרבים גם רשתות ובדים לא ארוגים מ-PLA (חומצה פולילקטית) העשוי מחומרי גלם צמחיים כמו עמילן תירס. PLA מגיע מצמחים, אבל תכונותיו קרובות לפלסטיק, והקומפוסטציה שלו נעשית בדרך כלל בתנאי מתקן קומפוסטציה תעשייתי. אם פשוט קוברים אותו בבית, לעיתים קרובות הוא לא מתפרק במהירות."
+    },
+    {
+     "h": "כותנה, משי ושקיקים רב־פעמיים",
+     "p": "שקיות מוסלין מכותנה או ממשי משמשות בעיקר כשקיקים ריקים רב־פעמיים. מכניסים לתוכן את תה העלים הרצוי, שוטפים, מייבשים ומשתמשים שוב. מכיוון שריחות נספגים בהן בקלות, כדאי להפריד בין שקיקים לתה מבושם חזק ולתה ירוק עדין. מכיוון שאינן חד־פעמיות הן מפחיתות פסולת, אבל אם משאירים אותן רטובות עלול להיווצר עובש, ולכן חשוב לשטוף מיד אחרי השימוש ולייבש לגמרי."
+    },
+    {
+     "h": "מיקרופלסטיק — עד כמה זה נכון?",
+     "p": "יש מחקרים שלפיהם חליטת שקיק תה מרשת פלסטיק במים חמים משחררת חלקיקים זעירים. מחקר של אוניברסיטת מקגיל בקנדה משנת 2019, שדיווח ששקיק תה פלסטיק אחד במים של 95℃ משחרר כ-11.6 מיליארד חלקיקי מיקרופלסטיק, התפרסם מאוד. אבל לאחר מכן המכון הפדרלי הגרמני להערכת סיכונים (BfR) ואחרים בחנו מחדש את שיטות המדידה, והתברר שמספר החלקיקים הנספרים בפועל שונה מאוד ממחקר למחקר, ויש גם תוצאות נמוכות בהרבה. יש גם מחקר שבו זוהו חלקיקי ננו משקיקי PLA. החשוב הוא שהמסקנה שחלקיקים כאלה מזיקים לבריאות עדיין לא הוכחה. גם ארגון הבריאות העולמי (WHO) ואחרים סבורים שעל סמך הראיות הנוכחיות בלבד אי אפשר לקבוע בוודאות את הסיכון הבריאותי של מיקרופלסטיק במזון. אין צורך להיבהל, אבל אם זה מטריד אתכם, אפשר לבדוק את החומר ולבחור בהתאם."
+    },
+    {
+     "h": "איך לבחור",
+     "p": "אם מעניין אתכם החומר, בדקו קודם את סימון חומרי הגלם והחומר על האריזה. ביטויים כמו ״מתכלה ביולוגית״ או ״רשת צמחית״ לבדם אינם מגלים את החומר, ולכן כדאי לבדוק אם כתוב PLA, נייר או ניילון. אם אתם רוצים להימנע מפלסטיק, יש שקיקי נייר בלי סיבי הדבקה, שקיות כותנה, או חליטה ישירה של תה עלים במסננת. מבחינת הטעם בלבד, הרשת מאפשרת לעלים להיפתח היטב כך שהניחוח יוצא יפה, והנייר מתאים לעלים שבורים דק ונותן חליטה חזקה. במקום לומר שאחד מהם טוב באופן מוחלט, בחרו לפי התה שאתם שותים ואורח החיים שלכם."
+    },
+    {
+     "h": "איך לזרוק",
+     "p": "הכלל הוא לסחוט את המים משקיק התה המשומש ולזרוק אותו לפסולת הכללית. גם שקיק נייר, אם מעורבבים בו סיבי אטימה או מחוברים אליו סיכה או חוט, קשה לשים בפסולת מזון או בקומפוסט. גם שקיקי PLA תלויים באופן הטיפול של הרשות המקומית, ולכן לא כדאי לשים אותם בפסולת מזון רק בגלל סימון ״מתכלה ביולוגית״. יש אנשים שאוספים רק את העלים ומערבבים אותם באדמת עציץ, אבל לקבור את השקיק בשלמותו כדאי רק כשאפשר לוודא את החומר. שקיות כותנה ומשי שוטפים, מייבשים ומשתמשים שוב, וכשהן מתבלות זורקים לפסולת הכללית."
+    }
+   ],
+   "tl": [
+    {
+     "h": "Ano ang pinaggagawaan ng tea bag?",
+     "p": "Magkakamukha ang mga tea bag sa paningin, ngunit iba-iba ang materyal ng mga ito. Ang pinakakaraniwan ay ang papel (pulp) na tea bag, na filter paper na gawa sa hibla ng abaka (Manila hemp) o pulp ng kahoy. Gayunman, ang papel na tea bag na isinasara gamit ang init ay madalas may halong heat-seal fiber tulad ng polypropylene sa bahaging isinasara, kaya ang pagiging papel ay hindi nangangahulugang wala itong plastik. Ang papel na tea bag na tinutupi o pinipisil upang isara ay minsan gawa lamang sa cellulose nang walang pandikit na hibla."
+    },
+    {
+     "h": "Mesh na tea bag at PLA",
+     "p": "Ang pyramid na tea bag na malinaw tulad ng seda ay karaniwang nylon o PET mesh. Malaki at regular ang mga butas nito, kaya maayos ang daloy ng tubig at malawak ang espasyo para bumuka ang mga dahon, kaya mainam ito para sa halos buong dahon ng tsaa. Dumarami rin ngayon ang PLA (polylactic acid) mesh at nonwoven fabric na gawa sa materyal mula sa halaman tulad ng starch ng mais. Nagmula ang PLA sa halaman ngunit ang katangian nito ay malapit sa plastik, at ang pagiging compost nito ay karaniwang nangyayari sa kondisyon ng industrial composting facility. Kapag basta ibinaon sa bahay, madalas hindi ito mabilis na nabubulok."
+    },
+    {
+     "h": "Cotton, seda, at reusable na tea bag",
+     "p": "Ang cotton muslin o supot na seda ay pangunahing ginagamit bilang reusable na walang-laman na tea bag. Nilalagyan ito ng gustong dahon ng tsaa, ginagamit, binabanlawan, pinatutuyo, at muling ginagamit. Madaling kumapit ang amoy, kaya mainam na paghiwalayin ang para sa matapang na flavored tea at para sa magaan na green tea. Dahil hindi ito disposable, nababawasan ang basura, ngunit kapag iniwang basa ay maaaring magkaamag, kaya mahalagang banlawan ito agad pagkatapos gamitin at patuyuin nang lubusan."
+    },
+    {
+     "h": "Microplastic: hanggang saan ang totoo?",
+     "p": "May mga pag-aaral na kapag ibinabad sa mainit na tubig ang plastic mesh na tea bag, may lumalabas na maliliit na particle. Iniulat ng pag-aaral ng McGill University sa Canada noong 2019 na ang isang plastic na tea bag sa tubig na 95℃ ay naglalabas ng humigit-kumulang 11.6 bilyong microplastic, at ito ay malawakang nakilala. Gayunman, nang muling suriin ng Federal Institute for Risk Assessment ng Germany (BfR) at iba pa ang paraan ng pagsukat, malaki ang pagkakaiba ng bilang ng particle na aktuwal na nabibilang ayon sa bawat pag-aaral, at may mga resultang mas kaunti nang malaki. May pag-aaral ding nakadetect ng nano particle mula sa PLA na tea bag. Ang mahalaga ay hindi pa tiyak ang konklusyon na nakasasama sa kalusugan ang mga particle na ito. Naniniwala rin ang World Health Organization (WHO) at iba pa na hindi matitiyak ang panganib sa kalusugan ng microplastic sa pagkain batay lamang sa kasalukuyang ebidensya. Hindi kailangang matakot, ngunit kung nababahala, suriin ang materyal at pumili."
+    },
+    {
+     "h": "Paano pumili",
+     "p": "Kung gustong malaman ang materyal, tingnan muna ang nakasulat na raw material at materyal sa packaging. Hindi malalaman ang materyal sa mga salitang tulad ng “biodegradable” o “plant mesh” lamang, kaya mainam na tingnan kung nakasulat na PLA, papel, o nylon. Kung gustong iwasan ang plastik, may papel na tea bag na walang pandikit na hibla, supot na cotton, o paraan ng direktang pagbabad ng dahon ng tsaa sa strainer. Sa lasa lamang, sa mesh ay maayos na bumubuka ang dahon at lumalabas ang aroma, samantalang ang papel ay bagay sa pinong dinurog na dahon at nagiging matapang ang timpla. Hindi masasabing laging mas mainam ang isa; pumili ayon sa tsaa na iniinom at pamumuhay."
+    },
+    {
+     "h": "Paano itapon",
+     "p": "Ang nagamit na tea bag ay karaniwang pinipiga upang maalis ang tubig at itinatapon bilang general waste. Kahit papel na tea bag, kung may halong sealing fiber o may nakakabit na staple at sinulid, mahirap itong ilagay sa food waste o compost. Iba-iba rin ang PLA na tea bag ayon sa paraan ng lokal na pamahalaan, kaya huwag itong ilagay sa food waste dahil lamang sa nakasulat na “biodegradable”. May mga taong dahon lamang ang iniipon at inihahalo sa lupa ng paso, ngunit ang pagbaon kasama ang tea bag ay gawin lamang kapag natitiyak ang materyal. Ang supot na cotton at seda ay binabanlawan, pinatutuyo, at muling ginagamit, at kapag luma na ay itinatapon bilang general waste."
+    }
+   ],
+   "sw": [
+    {
+     "h": "Mifuko ya chai hutengenezwa kwa nini?",
+     "p": "Mifuko ya chai huonekana kufanana kwa nje, lakini hutengenezwa kwa nyenzo tofauti. Zinazotumika zaidi ni mifuko ya karatasi (majimaji ya mbao), karatasi ya kuchuja iliyotengenezwa kwa nyuzi za abaca (katani ya Manila) au majimaji ya mbao. Hata hivyo, mifuko ya karatasi inayofungwa kwa joto mara nyingi huwa na nyuzi zinazoshikamana kwa joto, kama polipropilini, katika sehemu iliyofungwa, kwa hiyo karatasi haimaanishi kwamba mfuko hauna plastiki kabisa. Mifuko ya karatasi inayofungwa kwa kukunjwa au kubanwa inaweza kutengenezwa kwa selulosi pekee, bila nyuzi za kushikamanisha."
+    },
+    {
+     "h": "Mifuko ya wavu na PLA",
+     "p": "Mifuko yenye umbo la piramidi inayoonekana kama hariri kwa kawaida ni wavu wa nailoni au PET. Matundu yake ni makubwa na yenye mpangilio, kwa hiyo maji hupita vizuri na majani hupata nafasi kubwa ya kufunguka, jambo linalofaa kwa majani ya chai ambayo ni karibu mazima. Katika miaka ya hivi karibuni, wavu na vitambaa visivyofumwa vya PLA (asidi ya polilaktiki), vinavyotengenezwa kwa malighafi za mimea kama wanga wa mahindi, pia vinaongezeka. PLA hutoka kwenye mimea, lakini sifa zake hufanana na plastiki, na uozeshaji wake kwa kawaida hufanyika tu katika mazingira ya viwanda vya kutengeneza mboji. Ukiizika tu nyumbani, mara nyingi haiozi haraka."
+    },
+    {
+     "h": "Pamba, hariri na mifuko inayoweza kutumika tena",
+     "p": "Mifuko ya muslin wa pamba au hariri hutumika hasa kama mifuko tupu inayoweza kutumika tena. Unaweka chai ya majani unayoipenda, unaosha, unaikausha na kuitumia tena. Kwa kuwa harufu hushika kwa urahisi, ni vizuri kutenganisha mifuko ya chai yenye harufu kali na ile ya chai ya kijani yenye ladha nyepesi. Kwa kuwa si ya kutumia mara moja, taka hupungua, lakini ikiachwa ikiwa na unyevu inaweza kupata ukungu, kwa hiyo ni muhimu kuosha mara tu baada ya kutumia na kuikausha kabisa."
+    },
+    {
+     "h": "Mikroplastiki: ni kiasi gani ni kweli?",
+     "p": "Kuna tafiti zinazoonyesha kwamba chembe ndogo hutoka unapochovya mfuko wa wavu wa plastiki katika maji ya moto. Utafiti wa mwaka 2019 wa McGill University nchini Kanada uliripoti kwamba mfuko mmoja wa chai wa plastiki katika maji ya 95℃ hutoa takriban mikroplastiki bilioni 11.6, na ulijulikana sana. Baadaye, Taasisi ya Shirikisho ya Ujerumani ya Tathmini ya Hatari (BfR) na wengine walipitia tena mbinu za kupima, na idadi ya chembe zinazohesabiwa kweli hutofautiana sana kati ya tafiti, huku baadhi ya matokeo yakiwa madogo zaidi. Pia kuna utafiti uliogundua chembe za nano katika mifuko ya PLA. Jambo muhimu ni kwamba bado haijathibitishwa kwamba chembe hizi ni hatari kwa afya. Shirika la Afya Duniani (WHO) pia linaona kwamba, kwa ushahidi uliopo sasa, haiwezi kuthibitishwa kwamba mikroplastiki katika chakula ni hatari kwa afya. Hakuna haja ya kuogopa, lakini ikiwa jambo hilo linakusumbua, unaweza kuangalia nyenzo na kuchagua ipasavyo."
+    },
+    {
+     "h": "Jinsi ya kuchagua",
+     "p": "Ikiwa unataka kujua nyenzo, kwanza angalia maelezo ya malighafi na nyenzo kwenye kifungashio. Maneno kama \"inayoweza kuoza\" au \"wavu wa mimea\" pekee hayasemi nyenzo ni ipi, kwa hiyo ni vizuri kuangalia kama imeandikwa PLA, karatasi au nailoni. Ikiwa unataka kuepuka plastiki, unaweza kuchagua mifuko ya karatasi isiyo na nyuzi za kushikamanisha, mifuko ya pamba, au kuchovya chai ya majani moja kwa moja kwa kichujio. Kwa upande wa ladha, wavu huruhusu majani kufunguka vizuri na harufu kutoka, ilhali karatasi inafaa kwa majani yaliyopondwa vidogo na hutoa chai yenye nguvu. Badala ya kusema moja ni bora kila wakati kuliko nyingine, ni bora kuchagua kulingana na chai unayokunywa na mtindo wako wa maisha."
+    },
+    {
+     "h": "Jinsi ya kuitupa",
+     "p": "Kwa kawaida, mifuko ya chai iliyotumika hukamuliwa maji na kutupwa katika taka za kawaida. Hata mfuko wa karatasi ni vigumu kuuweka katika taka za chakula au mboji ikiwa una nyuzi za kufunga au una pini na uzi uliounganishwa. Kwa mifuko ya PLA pia inategemea mfumo wa manispaa, kwa hiyo si vizuri kuiweka katika taka za chakula kwa sababu tu imeandikwa \"inayoweza kuoza\". Watu wengine hukusanya majani pekee na kuyachanganya na udongo wa vyungu, lakini zika mfuko mzima tu ikiwa unaweza kuangalia nyenzo yake. Mifuko ya pamba na hariri huoshwa, hukaushwa na kutumika tena, na ikichakaa hutupwa katika taka za kawaida."
+    }
+   ],
+   "si": [
+    {
+     "h": "තේ බෑගය සාදන්නේ මොනවායින්ද?",
+     "p": "තේ බෑග් බැලූ බැල්මට සියල්ල සමාන ලෙස පෙනුනත්, ඒවායේ අමුද්‍රව්‍ය විවිධයි. වඩාත් සුලභ වන්නේ කඩදාසි (පල්ප) තේ බෑගයයි; එය අබාකා (මැනිලා හණ) හෝ ලී පල්ප තන්තු වලින් සාදන ලද පෙරහන් කඩදාසියකි. එහෙත් තාපයෙන් මුද්‍රා තබන කඩදාසි තේ බෑග්වල මුද්‍රා තබන කොටසට බොහෝ විට පොලිප්‍රොපිලීන් වැනි තාප-ඇලෙන තන්තු මිශ්‍ර කර ඇති බැවින්, කඩදාසි වූ පමණින් ප්ලාස්ටික් සම්පූර්ණයෙන්ම නැතැයි කිය නොහැකිය. නමා හෝ තද කර මුද්‍රා තබන කඩදාසි තේ බෑග් සමහර විට ඇලෙන තන්තු නොමැතිව සෙලියුලෝස් වලින් පමණක් ද සාදයි."
+    },
+    {
+     "h": "දැල් තේ බෑග් සහ PLA",
+     "p": "සේද මෙන් පාරදෘශ්‍ය පිරමීඩ තේ බෑග් සාමාන්‍යයෙන් නයිලෝන් හෝ PET දැලකි. එහි සිදුරු විශාල හා නිත්‍ය බැවින් වතුර හොඳින් ගලා යන අතර කොළ විහිදීමට ඉඩ වැඩි බැවින්, සම්පූර්ණ කොළවලට ආසන්න තේ දැමීමට එය හොඳය. මේ දිනවල බඩඉරිඟු පිෂ්ඨය වැනි ශාක අමුද්‍රව්‍යවලින් සාදන PLA (පොලිලැක්ටික් අම්ලය) දැල් සහ වියන ලද නොවන රෙදි ද වැඩි වෙමින් පවතී. PLA ශාකවලින් පැමිණියද එහි ගති ලක්ෂණ ප්ලාස්ටික්වලට ආසන්නයි, එහි කොම්පෝස්ට් වීම සාමාන්‍යයෙන් කාර්මික කොම්පෝස්ට් පහසුකම්වල තත්ත්වයන් යටතේ සිදුවේ. නිවසේ නිකම්ම වළලූ විට බොහෝ විට ඉක්මනින් දිරාපත් නොවේ."
+    },
+    {
+     "h": "කපු, සේද සහ නැවත භාවිත කළ හැකි තේ බෑග්",
+     "p": "කපු මස්ලින් හෝ සේද මලු ප්‍රධාන වශයෙන් නැවත භාවිත කළ හැකි හිස් තේ බෑග් ලෙස භාවිත වේ. කැමති කොළ තේ දමා භාවිත කර, සෝදා වියළා නැවත භාවිත කරන ක්‍රමයයි. සුවඳ පහසුවෙන් ඇල්ලෙන බැවින්, තද සුවඳැති තේ සහ සැහැල්ලු හරිත තේ සඳහා වෙන වෙනම මලු තබා ගැනීම හොඳය. එක් වරක් භාවිත කර ඉවත දමන ඒවා නොවන බැවින් අපද්‍රව්‍ය අඩු වේ, එහෙත් තෙත්ව තැබුවහොත් පුස් ඇති විය හැකි බැවින් භාවිතයෙන් පසු වහාම සෝදා සම්පූර්ණයෙන් වියළීම වැදගත්ය."
+    },
+    {
+     "h": "ක්ෂුද්‍ර ප්ලාස්ටික්: සත්‍යය කොතෙක් දුරටද?",
+     "p": "උණු වතුරේ ප්ලාස්ටික් දැල් තේ බෑගයක් පොඟවන විට ක්ෂුද්‍ර අංශු පිටවන බවට පර්යේෂණ ඇත. 2019 දී කැනඩාවේ මැක්ගිල් විශ්වවිද්‍යාලයේ පර්යේෂණයකින් 95℃ වතුරේ ප්ලාස්ටික් තේ බෑග් එකකින් ක්ෂුද්‍ර ප්ලාස්ටික් අංශු බිලියන 11.6 ක් පමණ පිටවන බව වාර්තා වූ අතර එය බෙහෙවින් ප්‍රචලිත විය. එහෙත් පසුව ජර්මනියේ ෆෙඩරල් අවදානම් තක්සේරු ආයතනය (BfR) ආදිය මිනුම් ක්‍රමය නැවත පරීක්ෂා කිරීමේදී, සැබවින්ම ගණන් කරන අංශු සංඛ්‍යාව පර්යේෂණයෙන් පර්යේෂණයට බෙහෙවින් වෙනස් වන අතර බෙහෙවින් අඩු ප්‍රතිඵල ද ඇති බව පෙනී ගියේය. PLA තේ බෑග්වලින් ද නැනෝ අංශු හමු වූ බවට පර්යේෂණ ඇත. වැදගත් කරුණ නම්, මෙම අංශු සෞඛ්‍යයට අහිතකරය යන නිගමනය තවම තහවුරු වී නොමැති වීමයි. ලෝක සෞඛ්‍ය සංවිධානය (WHO) ආදිය ද වත්මන් සාක්ෂිවලින් පමණක් ආහාරවල ඇති ක්ෂුද්‍ර ප්ලාස්ටික්වල සෞඛ්‍ය අවදානම නිශ්චිතව කිව නොහැකි බව සලකයි. බිය විය යුතු නැත, එහෙත් සැලකිල්ලක් ඇත්නම් අමුද්‍රව්‍යය බලා තෝරා ගත හැකිය."
+    },
+    {
+     "h": "තෝරා ගන්නා ආකාරය",
+     "p": "අමුද්‍රව්‍යය දැන ගැනීමට අවශ්‍ය නම් පළමුව ඇසුරුමේ ඇති අමුද්‍රව්‍ය තොරතුරු බලන්න. “ජෛව හායනයට ලක්වන” හෝ “ශාක දැල” වැනි වචනවලින් පමණක් අමුද්‍රව්‍යය දැනගත නොහැකි බැවින්, PLA ද, කඩදාසි ද, නයිලෝන් ද යන්න සඳහන් වී ඇත්දැයි බැලීම හොඳය. ප්ලාස්ටික් වළක්වා ගැනීමට අවශ්‍ය නම් ඇලෙන තන්තු නැති කඩදාසි තේ බෑගයක්, කපු මල්ලක්, හෝ පෙරහනක කොළ තේ කෙලින්ම පොඟවන ක්‍රමයක් ඇත. රසය පමණක් ගතහොත් දැලේ කොළ හොඳින් විහිදෙන බැවින් සුවඳ හොඳින් පිටවේ, කඩදාසිය සිහින්ව කුඩු කළ කොළවලට ගැළපෙන බැවින් තේ තදින් පෙරේ. කිසිවක් සැමවිටම හොඳ යැයි කිව නොහැකිය; බොන තේ වර්ගයට සහ ජීවන රටාවට ගැළපෙන ලෙස තෝරා ගන්න."
+    },
+    {
+     "h": "ඉවත දමන ආකාරය",
+     "p": "භාවිත කළ තේ බෑගය මිරිකා වතුර ඉවත් කර සාමාන්‍ය අපද්‍රව්‍ය ලෙස ඉවත දැමීම මූලික ක්‍රමයයි. කඩදාසි තේ බෑගයක් වුවද මුද්‍රා තන්තු මිශ්‍ර වී ඇත්නම් හෝ ස්ටේපල් සහ නූල සවි කර ඇත්නම්, ආහාර අපද්‍රව්‍යවලට හෝ කොම්පෝස්ට්වලට දැමීම දුෂ්කරය. PLA තේ බෑග් ද පළාත් පාලන ආයතනයේ ක්‍රමය අනුව වෙනස් වන බැවින්, “ජෛව හායනයට ලක්වන” යන ලේබලය පමණක් බලා ආහාර අපද්‍රව්‍යවලට නොදමන්න. සමහරු කොළ පමණක් එකතු කර මල් පෝච්චියේ පසට මිශ්‍ර කරති, එහෙත් තේ බෑගය පිටින් වළලන්නේ අමුද්‍රව්‍යය තහවුරු කළ හැකි විට පමණි. කපු සහ සේද මලු සෝදා වියළා නැවත භාවිත කරන්න, ගෙවී ගිය විට සාමාන්‍ය අපද්‍රව්‍ය ලෙස ඉවත දමන්න."
+    }
+   ],
+   "bn": [
+    {
+     "h": "টি ব্যাগ কী দিয়ে তৈরি?",
+     "p": "টি ব্যাগ দেখতে সব একরকম মনে হলেও এর উপাদান নানা রকম। সবচেয়ে সাধারণ হলো কাগজের (পাল্প) টি ব্যাগ, যা আবাকা (ম্যানিলা শণ) বা কাঠের পাল্পের তন্তু দিয়ে তৈরি ফিল্টার পেপার। তবে তাপ দিয়ে সিল করা কাগজের টি ব্যাগে সিলের অংশে প্রায়ই পলিপ্রোপিলিনের মতো তাপ-আঠালো তন্তু মেশানো থাকে, তাই কাগজ হলেই যে তাতে একেবারে প্লাস্টিক নেই, তা নয়। ভাঁজ করে বা চাপ দিয়ে সিল করা কাগজের টি ব্যাগ কখনো আঠালো তন্তু ছাড়া শুধু সেলুলোজ দিয়েও তৈরি হয়।"
+    },
+    {
+     "h": "মেশ টি ব্যাগ ও PLA",
+     "p": "রেশমের মতো স্বচ্ছ পিরামিড টি ব্যাগ সাধারণত নাইলন বা PET মেশের হয়। এর ছিদ্র বড় ও নিয়মিত, তাই পানি সহজে চলাচল করে এবং পাতা ছড়িয়ে পড়ার জায়গা বেশি থাকে, ফলে প্রায় আস্ত পাতার চা রাখার জন্য এটি ভালো। আজকাল ভুট্টার স্টার্চের মতো উদ্ভিজ্জ উপাদান থেকে তৈরি PLA (পলিল্যাকটিক অ্যাসিড) মেশ ও নন-ওভেন কাপড়ও বাড়ছে। PLA উদ্ভিদ থেকে এলেও এর ধর্ম প্লাস্টিকের কাছাকাছি, এবং এর কম্পোস্ট হওয়া সাধারণত শিল্প-কম্পোস্টিং সুবিধার পরিবেশে ঘটে। বাড়িতে এমনি পুঁতে রাখলে প্রায়ই দ্রুত পচে না।"
+    },
+    {
+     "h": "সুতি, রেশমি ও পুনর্ব্যবহারযোগ্য টি ব্যাগ",
+     "p": "সুতি মসলিন বা রেশমের থলি মূলত পুনর্ব্যবহারযোগ্য খালি টি ব্যাগ হিসেবে ব্যবহৃত হয়। পছন্দের পাতা-চা ভরে ব্যবহার করে, ধুয়ে শুকিয়ে আবার ব্যবহার করা হয়। এতে গন্ধ সহজে বসে যায়, তাই কড়া সুগন্ধি চা ও হালকা সবুজ চায়ের জন্য আলাদা থলি রাখা ভালো। একবার ব্যবহার করে ফেলে দেওয়ার নয় বলে আবর্জনা কমে, কিন্তু ভেজা অবস্থায় রেখে দিলে ছত্রাক ধরতে পারে, তাই ব্যবহারের পর সঙ্গে সঙ্গে ধুয়ে পুরোপুরি শুকানো জরুরি।"
+    },
+    {
+     "h": "মাইক্রোপ্লাস্টিক: সত্যি কতটা?",
+     "p": "গরম পানিতে প্লাস্টিক মেশ টি ব্যাগ ভেজালে সূক্ষ্ম কণা বের হয় বলে গবেষণা আছে। 2019 সালে কানাডার ম্যাকগিল বিশ্ববিদ্যালয়ের গবেষণায় জানানো হয়, 95℃ পানিতে একটি প্লাস্টিক টি ব্যাগ থেকে প্রায় ১১.৬ বিলিয়ন মাইক্রোপ্লাস্টিক কণা বের হয়, আর তা ব্যাপকভাবে ছড়িয়ে পড়ে। তবে পরে জার্মানির ফেডারেল ইনস্টিটিউট ফর রিস্ক অ্যাসেসমেন্ট (BfR) প্রভৃতি পরিমাপ পদ্ধতি পুনরায় যাচাই করলে দেখা যায়, প্রকৃতপক্ষে গণনা করা কণার সংখ্যা গবেষণাভেদে অনেকটাই আলাদা এবং অনেক কম সংখ্যার ফলও আছে। PLA টি ব্যাগ থেকেও ন্যানো কণা পাওয়া গেছে বলে গবেষণা আছে। গুরুত্বপূর্ণ বিষয় হলো, এই কণাগুলো স্বাস্থ্যের জন্য ক্ষতিকর—এই সিদ্ধান্ত এখনো নিশ্চিত হয়নি। বিশ্ব স্বাস্থ্য সংস্থা (WHO) প্রভৃতিও মনে করে, বর্তমান প্রমাণ দিয়ে খাবারে থাকা মাইক্রোপ্লাস্টিকের স্বাস্থ্যঝুঁকি নিশ্চিতভাবে বলা যায় না। ভয় পাওয়ার দরকার নেই, তবে উদ্বেগ থাকলে উপাদান দেখে বেছে নিলেই হয়।"
+    },
+    {
+     "h": "কীভাবে বেছে নেবেন",
+     "p": "উপাদান জানতে চাইলে প্রথমে প্যাকেজিংয়ে লেখা উপাদানের তথ্য দেখুন। শুধু “বায়োডিগ্রেডেবল” বা “উদ্ভিজ্জ মেশ” জাতীয় কথায় উপাদান বোঝা যায় না, তাই PLA, কাগজ নাকি নাইলন লেখা আছে কিনা দেখা ভালো। প্লাস্টিক এড়াতে চাইলে আঠালো তন্তু ছাড়া কাগজের টি ব্যাগ, সুতির থলি, অথবা ছাঁকনিতে পাতা-চা সরাসরি ভেজানোর উপায় আছে। শুধু স্বাদের দিক থেকে মেশে পাতা ভালোভাবে ছড়ায় বলে সুগন্ধ ভালো বের হয়, আর কাগজ মিহি করে ভাঙা পাতার জন্য উপযুক্ত বলে চা কড়া হয়। কোনোটাই সবসময় ভালো নয়; যে চা খান ও জীবনযাপনের ধরন অনুযায়ী বেছে নিন।"
+    },
+    {
+     "h": "কীভাবে ফেলবেন",
+     "p": "ব্যবহৃত টি ব্যাগ চিপে পানি ঝরিয়ে সাধারণ আবর্জনায় ফেলাই মূল নিয়ম। কাগজের টি ব্যাগ হলেও তাতে সিলের তন্তু মেশানো থাকলে বা স্টেপল ও সুতো লাগানো থাকলে খাবারের বর্জ্য বা কম্পোস্টে দেওয়া কঠিন। PLA টি ব্যাগের ক্ষেত্রেও স্থানীয় কর্তৃপক্ষের পদ্ধতি অনুযায়ী ভিন্ন হয়, তাই শুধু “বায়োডিগ্রেডেবল” লেখা দেখে খাবারের বর্জ্যে দেবেন না। কেউ কেউ শুধু পাতা জমিয়ে টবের মাটিতে মেশান, কিন্তু টি ব্যাগসহ পুঁতে রাখা কেবল উপাদান নিশ্চিত হলেই করুন। সুতি ও রেশমের থলি ধুয়ে শুকিয়ে আবার ব্যবহার করুন, পুরনো হয়ে গেলে সাধারণ আবর্জনায় ফেলুন।"
+    }
+   ],
+   "zh-TW": [
+    {
+     "h": "茶包是用什麼做的？",
+     "p": "茶包外觀上看起來都差不多，但材質卻有很多種。最常見的是紙（紙漿）茶包，用蕉麻（馬尼拉麻）或木漿纖維製成的濾紙做成。不過，用加熱黏合封口的紙茶包，封口部分往往混有聚丙烯等熱黏合纖維，所以是紙做的並不意味著完全不含塑膠。用摺疊或壓合方式封口的紙茶包，也可以不用黏合纖維、只用纖維素製成。"
+    },
+    {
+     "h": "網布茶包與PLA",
+     "p": "像絲綢一樣透亮的金字塔茶包，大多是尼龍或PET網布。網孔大而規則，水容易通過，茶葉展開的空間也大，適合裝接近整葉的茶葉。近來，用玉米澱粉等植物原料製成的PLA（聚乳酸）網布和不織布也越來越多。PLA源於植物，但性質接近塑膠，堆肥通常需要在工業堆肥設施的條件下進行。在家裡直接埋起來，往往不會很快分解。"
+    },
+    {
+     "h": "棉、絲綢與可重複使用的茶包",
+     "p": "棉質細布或絲綢小袋，主要用作可重複使用的空茶包。把喜歡的散茶裝進去使用，沖洗晾乾後再用。它容易吸附氣味，所以最好把濃香調味茶和清淡綠茶用的分開。它不是一次性的，能減少垃圾，但濕著放容易發霉，因此用後馬上沖洗並徹底晾乾很重要。"
+    },
+    {
+     "h": "微塑膠，到底有多少是事實？",
+     "p": "有研究指出，用熱水泡塑膠網布茶包會釋放出微小顆粒。2019年加拿大麥吉爾大學的一項研究曾廣受關注，報告稱一個塑膠茶包在95℃的水中會釋放約116億個微塑膠顆粒。不過此後，德國聯邦風險評估研究所（BfR）等機構重新檢視了測量方法，實際數到的顆粒數量因研究而異，也有結果遠低於此。也有研究在PLA茶包中檢測到了奈米顆粒。重要的是，這類顆粒有害健康這一結論尚未確定。世界衛生組織（WHO）等也認為，僅憑目前的證據還無法斷定食品中微塑膠的健康風險。不必害怕，但如果介意，可以確認材質後再選擇。"
+    },
+    {
+     "h": "如何挑選",
+     "p": "如果想知道材質，先看包裝上的原料和材質標示。只憑「可生物分解」「植物性網布」這類說法無法判斷材質，最好確認是否寫明了是PLA、紙還是尼龍。想避開塑膠的話，可以選擇不含黏合纖維的紙茶包、棉布袋，或者用濾茶器直接泡散茶。單看味道，網布能讓茶葉充分展開、香氣容易出來，紙則適合細碎的茶葉、泡出來更濃。與其說哪種無條件更好，不如根據自己喝的茶和生活方式來選。"
+    },
+    {
+     "h": "如何丟棄",
+     "p": "用過的茶包，基本做法是擠乾水分後作為一般垃圾丟棄。即使是紙茶包，如果混有封口纖維，或帶有訂書針、棉線，也很難放入廚餘垃圾或堆肥。PLA茶包也因各地處理方式不同而異，不要只看「可生物分解」的標示就放入廚餘。有人只收集茶葉混入盆栽土中，但整包埋入只應在能確認材質時才做。棉、絲綢小袋應沖洗晾乾後重複使用，舊了就作為一般垃圾丟棄。"
+    }
+   ],
+   "yue": [
+    {
+     "h": "茶包係用咩做㗎？",
+     "p": "茶包望落差唔多都一樣，但係物料其實有好多種。最常見嘅係紙（紙漿）茶包，用蕉麻（馬尼拉麻）或者木漿纖維做嘅濾紙整成。不過，用熱力黐埋封口嘅紙茶包，封口位好多時會混咗聚丙烯呢類熱黏合纖維，所以係紙做都唔代表完全冇塑膠。用摺或者壓嚟封口嘅紙茶包，就可以唔使黏合纖維，淨係用纖維素整。"
+    },
+    {
+     "h": "網布茶包同PLA",
+     "p": "好似絲綢咁透嘅金字塔茶包，多數係尼龍或者PET網布。啲窿大又規則，水好易通過，茶葉展開嘅空間又大，好啱裝接近原葉嘅茶葉。近排，用粟米澱粉呢類植物原料整嘅PLA（聚乳酸）網布同不織布都愈嚟愈多。PLA係嚟自植物，但係性質接近塑膠，堆肥通常要喺工業堆肥設施嘅條件下先做到。喺屋企就咁埋咗佢，好多時唔會好快分解。"
+    },
+    {
+     "h": "棉、絲綢同可以重用嘅茶包",
+     "p": "棉質薄布或者絲綢小袋，主要係當可以重用嘅空茶包嚟用。將鍾意嘅散茶放入去用，沖洗晾乾之後再用。佢好易吸味，所以最好將濃味調味茶同清淡綠茶用嘅分開。佢唔係即棄嘅，可以減少垃圾，但係濕住放好易發霉，所以用完即刻沖洗、徹底晾乾好重要。"
+    },
+    {
+     "h": "微塑膠，到底有幾多係事實？",
+     "p": "有研究話，用熱水泡塑膠網布茶包會釋放出微細顆粒。2019年加拿大麥吉爾大學一項研究曾經好受關注，報告話一個塑膠茶包喺95℃嘅水入面會釋放約116億粒微塑膠。不過之後，德國聯邦風險評估研究所（BfR）等機構重新檢視測量方法，實際數到嘅顆粒數量每項研究都差好遠，亦都有結果低好多。亦都有研究喺PLA茶包入面驗到納米顆粒。最重要嘅係，呢類顆粒有害健康呢個結論仲未確定。世界衞生組織（WHO）等都認為，淨係憑而家嘅證據，仲未可以斷定食物入面微塑膠嘅健康風險。唔使驚，但係如果介意，可以確認咗物料先揀。"
+    },
+    {
+     "h": "點樣揀",
+     "p": "想知係咩物料，先睇包裝上面嘅原料同物料標示。淨係憑「可生物分解」「植物性網布」呢類講法，係判斷唔到物料嘅，最好確認有冇寫明係PLA、紙定尼龍。想避開塑膠嘅話，可以揀唔含黏合纖維嘅紙茶包、棉布袋，或者用濾茶器直接泡散茶。淨係講味道，網布可以令茶葉充分展開、香氣易出，紙就啱細碎茶葉、泡出嚟濃啲。與其話邊種無條件好啲，不如跟自己飲嘅茶同生活方式嚟揀。"
+    },
+    {
+     "h": "點樣掉",
+     "p": "用過嘅茶包，基本做法係揸乾水之後當一般垃圾掉。就算係紙茶包，如果混咗封口纖維，或者有釘書釘、棉線，都好難放入廚餘或者堆肥。PLA茶包亦都因應唔同地方嘅處理方法而唔同，唔好淨係睇「可生物分解」嘅標示就放入廚餘。有人淨係收集茶葉溝入盆栽泥入面，但係成包埋就只應該喺確認到物料嗰陣先做。棉、絲綢小袋要沖洗晾乾之後重用，舊咗就當一般垃圾掉。"
+    }
+   ]
+  },
+  "cat": "basics",
+  "id": "basics-teabag-material",
+  "img": "images/culture/basics-teabag-material.svg",
+  "newUntil": "2027-01-06",
+  "related": [],
+  "summary": {
+   "ar": "أكياس الشاي التي ظننّاها من الورق، هي في الحقيقة أنواع متعددة",
+   "da": "Troede du, at teposer var af papir? I virkeligheden findes der mange forskellige slags.",
+   "de": "Teebeutel, die wir für Papier hielten, gibt es in Wirklichkeit in vielen Arten",
+   "en": "You thought tea bags were paper — actually, they come in many different materials.",
+   "es": "Las bolsitas de té que creíamos de papel son, en realidad, de varios tipos",
+   "fi": "Luulitko teepussien olevan paperia? Todellisuudessa niitä on monenlaisia.",
+   "fr": "Les sachets de thé que l'on croyait en papier existent en fait en plusieurs sortes",
+   "hi": "जिसे हम कागज़ समझते थे, वह टी बैग असल में कई तरह की सामग्री से बना होता है",
+   "ind": "Dikira kantong teh itu kertas, ternyata bahannya bermacam-macam.",
+   "it": "Pensavate che le bustine di tè fossero di carta? In realtà ne esistono di molti tipi.",
+   "ja": "紙だと思っていたティーバッグ、実はいろいろな素材でできています。",
+   "km": "ថង់តែដែលយើងគិតថាជាក្រដាស តាមពិតធ្វើពីសម្ភារៈជាច្រើនប្រភេទ",
+   "ko": "종이인 줄 알았던 티백, 사실은 여러 가지예요",
+   "mn": "Цаас гэж бодсон цайны уут үнэндээ олон төрлийн материалаар хийгддэг",
+   "ms": "Uncang teh yang disangka kertas, sebenarnya diperbuat daripada pelbagai bahan",
+   "my": "စက္ကူဟု ထင်ခဲ့သော လက်ဖက်ရည်အိတ်မှာ တကယ်တော့ ပစ္စည်းအမျိုးမျိုးဖြင့် ပြုလုပ်ထားပါတယ်",
+   "nl": "Dacht je dat theezakjes van papier zijn? In werkelijkheid zijn er allerlei soorten.",
+   "pl": "Myślałeś, że torebki herbaty są z papieru? Tak naprawdę jest ich wiele rodzajów.",
+   "pt": "Os saquinhos de chá que pensávamos serem de papel são, na verdade, de vários tipos",
+   "ru": "Чайные пакетики, которые мы считали бумажными, на самом деле бывают разными",
+   "sv": "Trodde du att tepåsar är gjorda av papper? I själva verket finns det många olika sorters.",
+   "th": "นึกว่าถุงชาทำจากกระดาษ ที่จริงมีหลายวัสดุเลย",
+   "tur": "Kâğıt sandığımız çay poşetleri aslında birçok çeşitte",
+   "vi": "Tưởng túi trà làm bằng giấy, hóa ra có rất nhiều chất liệu khác nhau.",
+   "zh-CN": "原以为是纸做的茶包，其实材质多种多样。",
+   "he": "שקיקי התה שחשבנו שהם מנייר — למעשה יש מהם סוגים רבים",
+   "tl": "Ang tea bag na akala natin ay papel, sa totoo ay gawa sa iba’t ibang materyal",
+   "sw": "Ulidhani mifuko ya chai ni ya karatasi? Kwa kweli kuna aina nyingi tofauti.",
+   "si": "කඩදාසි යැයි සිතූ තේ බෑගය, ඇත්තටම විවිධ අමුද්‍රව්‍යවලින් සාදා ඇත",
+   "bn": "কাগজ ভেবেছিলাম যে টি ব্যাগ, আসলে তা নানা রকম উপাদানে তৈরি",
+   "zh-TW": "原以為是紙做的茶包，其實材質多種多樣。",
+   "yue": "以為係紙做嘅茶包，原來有好多種物料。"
+  },
+  "title": {
+   "ar": "خامة أكياس الشاي",
+   "da": "Teposernes materiale",
+   "de": "Das Material von Teebeuteln",
+   "en": "Tea Bag Materials",
+   "es": "El material de las bolsitas de té",
+   "fi": "Teepussien materiaalit",
+   "fr": "La matière des sachets de thé",
+   "hi": "टी बैग की सामग्री",
+   "ind": "Bahan Kantong Teh",
+   "it": "I materiali delle bustine di tè",
+   "ja": "ティーバッグの素材",
+   "km": "សម្ភារៈនៃថង់តែ",
+   "ko": "티백의 재질",
+   "mn": "Цайны уутны материал",
+   "ms": "Bahan Uncang Teh",
+   "my": "လက်ဖက်ရည်အိတ်၏ ပစ္စည်း",
+   "nl": "Het materiaal van theezakjes",
+   "pl": "Materiały torebek herbaty",
+   "pt": "O material dos saquinhos de chá",
+   "ru": "Материал чайных пакетиков",
+   "sv": "Tepåsarnas material",
+   "th": "วัสดุของถุงชา",
+   "tur": "Çay Poşetinin Malzemesi",
+   "vi": "Chất liệu túi trà",
+   "zh-CN": "茶包的材质",
+   "he": "החומר של שקיקי התה",
+   "tl": "Materyal ng Tea Bag",
+   "sw": "Nyenzo za mifuko ya chai",
+   "si": "තේ බෑගයේ අමුද්‍රව්‍ය",
+   "bn": "টি ব্যাগের উপাদান",
+   "zh-TW": "茶包的材質",
+   "yue": "茶包嘅物料"
+  }
+ },
  {
   "body": {
    "ar": [
