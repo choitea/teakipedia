@@ -706,6 +706,10 @@
   /* 등급 카드 안: 접속 국가 구간 가격을 크게(pb-price), 그 아래에
      어느 국가 기준 가격인지 보여 줍니다. */
   function planFutureLine(plan) {
+    if (isIOSNative()) {
+      var offer = iosIntroOfferText(plan);
+      return offer ? '<div style="font-size:.92em;font-weight:700;opacity:.88;margin:2px 0 6px">' + esc(offer) + "</div>" : "";
+    }
     refreshPriceCountry();
     var info = priceCountryInfo();
     var place = info.code ? countryName(info.code) : regionLabel(info.region);
@@ -715,6 +719,7 @@
   /* 가격 안내 카드: 접속 국가 구간 가격만 크게·굵게 보여 줍니다.
      연간 혜택은 다우 2개월 무료, 다실·다원 6개월 무료로 등급별로 안내합니다. */
   function earlyPriceHtml() {
+    if (isIOSNative()) return "";
     refreshPriceCountry();
     var info = priceCountryInfo();
     var place = info.code ? countryName(info.code) : regionLabel(info.region);
@@ -740,11 +745,21 @@
     he:"6 חודשים חינם", tl:"6 buwang libre", sw:"Miezi 6 bure", si:"මාස 6ක් නොමිලේ", bn:"6 মাস বিনামূল্যে"
   };
   function annualSaveText(plan) {
+    /* iOS에서는 소개 오퍼 조건을 StoreKit 값으로만 planFutureLine에 표시합니다.
+       오퍼가 없는데 "6개월 무료"를 약속하지 않습니다. */
+    if (isIOSNative()) return "";
     if (plan === "personal") return t("member.annualSave");
     return ANNUAL_SAVE6_I18N[lang()] || ANNUAL_SAVE6_I18N.en;
   }
   /* 접속 국가 구간 가격 (카드 현재가) */
   function planPriceText(plan) {
+    if (isIOSNative()) {
+      var prod = iosProductFor(plan);
+      /* App Store 심사: 가격은 StoreKit이 준 현지 가격(priceString)만 표시.
+         상품을 못 불러온 동안은 가격을 지어내지 않고 빈칸으로 둡니다. */
+      if (!prod || !prod.priceString) return "";
+      return prod.priceString + " / " + t(billingPeriod === "annual" ? "member.billingAnnual" : "member.billingMonthly");
+    }
     refreshPriceCountry();
     var info = priceCountryInfo();
     var annual = typeof billingPeriod !== "undefined" && billingPeriod === "annual";
@@ -1766,6 +1781,201 @@
     return rank() >= 3;
   }
 
+
+  /* ---------------- iOS StoreKit (Capacitor 네이티브 셸) ----------------
+     iOS 앱 안에서는 Google Play 결제를 절대 열지 않습니다(심사 3.1.1/3.1.2
+     외부 결제 유도 금지). @capgo/native-purchases(StoreKit 2)로 구매·복원하고,
+     가격 표시는 StoreKit priceString만 씁니다. 상품 6종은 SKU/SKU_ANNUAL과
+     같은 ID를 App Store Connect에 등록해야 합니다. */
+  function isIOSNative() {
+    try {
+      var C = window.Capacitor;
+      if (!C) return false;
+      if (typeof C.getPlatform === "function") return C.getPlatform() === "ios";
+      return C.platform === "ios";
+    } catch (e) { return false; }
+  }
+  var iosPluginCache = null;
+  function iosPurchases() {
+    if (iosPluginCache) return iosPluginCache;
+    try {
+      var C = window.Capacitor;
+      if (!C) return null;
+      if (C.Plugins && C.Plugins.NativePurchases) iosPluginCache = C.Plugins.NativePurchases;
+      else if (typeof C.registerPlugin === "function") iosPluginCache = C.registerPlugin("NativePurchases");
+    } catch (e) {}
+    return iosPluginCache;
+  }
+  var iosProducts = {}; /* sku -> StoreKit Product */
+  var iosProductsTried = false;
+  function iosProductFor(plan) {
+    return iosProducts[skuFor(plan)] || null;
+  }
+  function loadIOSProducts() {
+    var plugin = iosPurchases();
+    if (!plugin || iosProductsTried) return Promise.resolve(false);
+    iosProductsTried = true;
+    var ids = PLAN_ORDER.map(function (plan) { return SKU[plan]; })
+      .concat(PLAN_ORDER.map(function (plan) { return SKU_ANNUAL[plan]; }));
+    return plugin.getProducts({ productIdentifiers: ids, productType: "subs" })
+      .then(function (res) {
+        ((res && res.products) || []).forEach(function (prod) {
+          if (prod && prod.identifier) iosProducts[prod.identifier] = prod;
+        });
+        if (document.getElementById("memberPanel")) renderMemberPanel();
+        return true;
+      })
+      .catch(function () { iosProductsTried = false; return false; });
+  }
+  /* 소개 오퍼(다실·다원 연간 6개월 무료 등)는 App Store Connect 설정이
+     원본입니다. StoreKit이 introductoryPrice를 줄 때만 그 조건을 표시하고,
+     자격이 없다고 나오면 표시하지 않습니다. */
+  function iosIntroOfferText(plan) {
+    var prod = iosProductFor(plan);
+    if (!prod || !prod.introductoryPrice) return "";
+    if (prod.introEligibility && String(prod.introEligibility).indexOf("INELIGIBLE") >= 0) return "";
+    var intro = prod.introductoryPrice;
+    var periods = Number(intro.numberOfPeriods || 0);
+    var unit = intro.subscriptionPeriod && intro.subscriptionPeriod.unitString;
+    var units = Number((intro.subscriptionPeriod && intro.subscriptionPeriod.numberOfUnits) || 1);
+    var count = periods * units;
+    var free = Number(intro.price || 0) === 0;
+    if (free && count > 0 && unit === "month") {
+      return (IOS_I18N[lang()] || IOS_I18N.en).introFreeMonths.replace("{n}", count);
+    }
+    if (intro.priceString && count > 0 && unit) {
+      return intro.priceString + " × " + count + " " + unit + " → " + prod.priceString;
+    }
+    return "";
+  }
+  var IOS_I18N = {
+    ko: { restore: "구매 복원", manage: "구독 관리", terms: "이용약관", privacy: "개인정보처리방침",
+      introFreeMonths: "처음 {n}개월 무료, 이후 자동 갱신",
+      disclosure: "구독은 기간이 끝나기 최소 24시간 전에 해지하지 않으면 자동으로 갱신되며, 갱신 요금은 기간 종료 전 24시간 이내에 Apple ID 계정에 청구됩니다. 구매 후 App Store 계정 설정에서 구독을 관리·해지할 수 있습니다. 소개 오퍼가 있는 경우 오퍼 기간이 끝나면 표시된 정규 가격으로 자동 갱신됩니다." },
+    en: { restore: "Restore Purchases", manage: "Manage Subscription", terms: "Terms of Use", privacy: "Privacy Policy",
+      introFreeMonths: "First {n} months free, then auto-renews",
+      disclosure: "Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Your Apple ID account will be charged for renewal within 24 hours before the period ends. You can manage or cancel your subscription in your App Store account settings after purchase. If an introductory offer applies, it renews at the regular price shown after the offer period ends." },
+    ja: { restore: "購入を復元", manage: "サブスクリプション管理", terms: "利用規約", privacy: "プライバシーポリシー",
+      introFreeMonths: "最初の{n}か月無料、その後自動更新",
+      disclosure: "サブスクリプションは、現在の期間が終了する24時間前までに解約しない限り自動更新され、更新料金は期間終了前24時間以内にApple IDアカウントへ請求されます。購入後はApp Storeのアカウント設定で管理・解約できます。" },
+    "zh-CN": { restore: "恢复购买", manage: "管理订阅", terms: "使用条款", privacy: "隐私政策",
+      introFreeMonths: "前{n}个月免费，之后自动续订",
+      disclosure: "订阅将在当前周期结束前至少24小时未取消时自动续订，续订费用将在周期结束前24小时内从您的Apple ID账户扣除。购买后可在App Store账户设置中管理或取消订阅。" },
+    "zh-TW": { restore: "回復購買", manage: "管理訂閱", terms: "使用條款", privacy: "隱私權政策",
+      introFreeMonths: "前{n}個月免費，之後自動續訂",
+      disclosure: "訂閱將在目前週期結束前至少24小時未取消時自動續訂，續訂費用將在週期結束前24小時內從您的Apple ID帳戶扣除。購買後可在App Store帳戶設定中管理或取消訂閱。" }
+  };
+  function iosT(key) {
+    var pack = IOS_I18N[lang()] || IOS_I18N.en;
+    return pack[key] || IOS_I18N.en[key] || key;
+  }
+  function iosDisclosureHtml() {
+    if (!isIOSNative()) return "";
+    return '<p class="member-note" style="line-height:1.6">' + esc(iosT("disclosure")) + "</p>" +
+      '<p class="member-note"><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">' +
+      esc(iosT("terms")) + '</a> · <a href="https://teakipedia.wiki/privacy.html" target="_blank" rel="noopener">' +
+      esc(iosT("privacy")) + "</a></p>" +
+      '<button class="btn btn-ghost btn-block" type="button" id="memberManageSubs">' +
+      esc(iosT("manage")) + "</button>";
+  }
+  function iosBestPurchase(purchases) {
+    var best = null, bestSku = null, bestExpires = 0;
+    (purchases || []).forEach(function (tx) {
+      var sku = (tx && (tx.productIdentifier || tx.identifier)) || "";
+      var expires = tx && tx.expirationDate ? Date.parse(tx.expirationDate) : 0;
+      var active = tx && tx.isActive !== false && (!expires || expires > Date.now());
+      if (!active) return;
+      PLAN_ORDER.forEach(function (plan) {
+        if (sku === SKU[plan] || sku === SKU_ANNUAL[plan]) {
+          if (!best || RANK[plan] > RANK[best]) { best = plan; bestSku = sku; bestExpires = expires; }
+        }
+      });
+    });
+    return best ? { ok: true, plan: best, sku: bestSku, expiresAt: bestExpires || null } : { ok: false, reason: "none" };
+  }
+  function checkIOSPurchases() {
+    var plugin = iosPurchases();
+    if (!plugin) return Promise.resolve({ ok: false, reason: "no_service" });
+    return plugin.getPurchases({ productType: "subs" })
+      .then(function (res) {
+        var found = iosBestPurchase(res && res.purchases);
+        if (found.ok) {
+          savePlan(found.plan, found.sku, "storekit", found.expiresAt);
+        } else {
+          /* 환불·만료로 활성 구독이 없으면 StoreKit로 받은 등급만 내립니다.
+             증정 코드·관리자 등급은 건드리지 않습니다. */
+          var state = memberState();
+          if (state && state.source === "storekit" && !isOwnerDevice()) {
+            storeSet(MEMBER_KEY, { plan: "none", sku: null, since: Date.now(), source: "storekit-expired" });
+          }
+        }
+        return found;
+      })
+      .catch(function () { return { ok: false, reason: "error" }; });
+  }
+  function restoreIOSPurchases() {
+    var plugin = iosPurchases();
+    if (!plugin) return Promise.resolve({ ok: false, reason: "no_service" });
+    /* restorePurchases() = AppStore.sync() — Apple ID 로그인 확인 뒤
+       getPurchases로 활성 구독을 다시 읽습니다. */
+    return plugin.restorePurchases()
+      .then(function () { return checkIOSPurchases(); })
+      .catch(function () { return { ok: false, reason: "error" }; });
+  }
+  function startIOSSubscribe(plan) {
+    var plugin = iosPurchases();
+    if (!plugin) { toast(t("member.webNote")); return; }
+    toast(t("member.checking"));
+    loadIOSProducts().then(function () {
+      return checkIOSPurchases();
+    }).then(function (res) {
+      var targetSku = skuFor(plan);
+      if (res.ok && res.sku === targetSku) {
+        toast(t("member.unlocked"));
+        renderMemberPanel();
+        if (bridge()) A.renderPartnerShops();
+        return null;
+      }
+      return plugin.purchaseProduct({
+        productIdentifier: targetSku,
+        productType: "subs",
+        quantity: 1
+      }).then(function () {
+        return checkIOSPurchases();
+      }).then(function (r2) {
+        if (r2 && r2.ok) {
+          toast(t("member.unlocked"));
+          renderMemberPanel();
+          if (bridge()) A.renderPartnerShops();
+        }
+      });
+    }).catch(function () {
+      /* 사용자가 StoreKit 결제 창을 닫았거나 결제가 실패했습니다.
+         외부(Google/웹) 결제로 우회하지 않습니다. */
+    });
+  }
+  var iosInitDone = false;
+  function initIOSStoreKit() {
+    if (!isIOSNative() || iosInitDone) return;
+    iosInitDone = true;
+    loadIOSProducts();
+    checkIOSPurchases().then(function (res) {
+      if (res.ok && document.getElementById("memberPanel")) renderMemberPanel();
+    });
+    var plugin = iosPurchases();
+    if (plugin && typeof plugin.addListener === "function") {
+      try {
+        plugin.addListener("transactionUpdated", function () {
+          checkIOSPurchases().then(function () {
+            if (document.getElementById("memberPanel")) renderMemberPanel();
+          });
+        });
+      } catch (e) {}
+    }
+  }
+  /* 앱 시작 시 한 번: 상품 가격 로드 + 활성 구독 확인(등급 복원/만료 반영) */
+  initIOSStoreKit();
+
   /* Google Play 디지털 상품 서비스 어댑터 — 검증된 TWA 오리진에서만 열립니다.
      도메인을 바꾼 직후 옛 앱(옛 오리진 기준)이 새 오리진으로 리다이렉트되면
      이 서비스가 열리지 않으며, 웹 코드만으로는 옛 앱에 새 오리진을 신뢰하게
@@ -1874,6 +2084,7 @@
   }
 
   function checkPurchases() {
+    if (isIOSNative()) return checkIOSPurchases();
     return playService().then(function (service) {
       if (!service) return { ok: false, reason: "no_service" };
       return service
@@ -1908,6 +2119,7 @@
   }
 
   function startSubscribe(plan) {
+    if (isIOSNative()) { startIOSSubscribe(plan); return; }
     toast(t("member.checking"));
     checkPurchases().then(function (res) {
       var targetSku = skuFor(plan);
@@ -2623,6 +2835,7 @@
   }
 
   function renderMemberPanel() {
+    initIOSStoreKit();
     paintVersionBadge(); /* 언어 전환 시 rerender가 이 함수를 부르므로 배지 문구도 새 언어로 */
     var box = $("#memberPanel");
     var main = $("#partnerMain");
@@ -2698,12 +2911,12 @@
       "</div>" +
       (MEMBERSHIP_LIVE
         ? '<button class="btn btn-ghost btn-block" type="button" id="memberRestore">' +
-          esc(t("member.restore")) +
+          esc(isIOSNative() ? iosT("restore") : t("member.restore")) +
           "</button>"
         : "") +
-      '<p class="member-note">' +
-      esc(t("member.priceNote")) +
-      "</p>" +
+      (isIOSNative()
+        ? iosDisclosureHtml()
+        : '<p class="member-note">' + esc(t("member.priceNote")) + "</p>") +
       giftCodeHtml() +
       gradeTestHtml();
     bindGiftCode(box);
@@ -2725,11 +2938,20 @@
         startSubscribe(this.getAttribute("data-subscribe"));
       });
     }
+    var manageSubs = $("#memberManageSubs");
+    if (manageSubs) {
+      manageSubs.addEventListener("click", function () {
+        var plugin = iosPurchases();
+        if (plugin && typeof plugin.manageSubscriptions === "function") {
+          plugin.manageSubscriptions().catch(function () {});
+        }
+      });
+    }
     var restore = $("#memberRestore");
     if (restore) {
       restore.addEventListener("click", function () {
         toast(t("member.checking"));
-        checkPurchases().then(function (res) {
+        (isIOSNative() ? restoreIOSPurchases() : checkPurchases()).then(function (res) {
           toast(res.ok ? t("member.unlocked") : t("member.none"));
           renderMemberPanel();
           if (bridge()) A.renderPartnerShops();
