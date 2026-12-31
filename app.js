@@ -173,7 +173,7 @@
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
     reading: { files: ["reading.js?v=2165", "reading-i18n.js?v=2165", "reading-i18n-zh.js?v=2165", "green-reading.js?v=2165"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
     deep: { file: "deep.js", global: "TEAFaiDeep" },
-    events: { file: "events.js?v=2", global: "TEAFaiEvents" }
+    events: { file: "events.js?v=3", global: "TEAFaiEvents" }
   };
   var lazyState = {};
   var lazyWaiters = {};
