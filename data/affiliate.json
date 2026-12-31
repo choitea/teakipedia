@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "disclosure": {
     "ko": "쿠팡파트너스 활동의 일환으로, 이 링크를 통해 구매하시면 일정액의 수수료를 받습니다.",
     "en": "As a Coupang Partners affiliate, we receive a small commission when you buy through this link.",
@@ -1846,6 +1846,76 @@
         "product_id": "8582805600"
       },
       "thumb": "images/store/coupang-clipper-mango-citrus-20.svg"
+    },
+    {
+      "id": "coupang-mariage-wedding-imperial-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 5,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "가향차",
+        "en": "Blended",
+        "zh-CN": "调味茶",
+        "zh-TW": "調味茶"
+      },
+      "title": {
+        "ko": "마리아쥬 프레르 웨딩임페리얼 블랙틴 100g",
+        "en": "Mariage Frères Wedding Imperial black tin, 100 g",
+        "zh-CN": "Mariage Frères Wedding Imperial 黑罐红茶 100g",
+        "zh-TW": "Mariage Frères Wedding Imperial 黑罐紅茶 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 37760,
+      "url": "https://www.coupang.com/vp/products/8520287965?itemId=987977283&vendorItemId=95307811251&lptag=AF2343239",
+      "coupang": {
+        "product_id": "8520287965"
+      },
+      "group_ids": [
+        "blended"
+      ],
+      "thumb": "images/store/coupang-mariage-wedding-imperial-100.svg"
+    },
+    {
+      "id": "coupang-twg-french-earlgrey-100",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 5,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "가향차",
+        "en": "Blended",
+        "zh-CN": "调味茶",
+        "zh-TW": "調味茶"
+      },
+      "title": {
+        "ko": "TWG 프렌치 얼그레이 홍차 잎차 틴케이스 100g",
+        "en": "TWG French Earl Grey loose leaf tea tin, 100 g",
+        "zh-CN": "TWG French Earl Grey 红茶罐装 100g",
+        "zh-TW": "TWG French Earl Grey 紅茶罐裝 100g"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 77970,
+      "url": "https://www.coupang.com/vp/products/7488208446?vendorItemId=3388843276&lptag=AF2343239",
+      "coupang": {
+        "product_id": "7488208446"
+      },
+      "tea_ids": [
+        "blend-earlgrey"
+      ],
+      "thumb": "images/store/coupang-twg-french-earlgrey-100.svg"
     }
   ],
   "books": [
