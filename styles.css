@@ -8559,7 +8559,9 @@ h3 {
   }
 }
 
-/* 보유·위시리스트·마셔봄 표시 (2026-12-13) */
+/* 보유·위시리스트·마셔봄 표시 (2026-12-13)
+   (체크하세요)는 아래 줄로 내리고, 글자 확대에서도 세 버튼이
+   잘리지 않게 줄어들 수 있게 합니다 (2026-12-31 CHOI). */
 .tea-marks {
   display: flex;
   gap: 8px;
@@ -8567,21 +8569,39 @@ h3 {
 }
 .mark-btn {
   flex: 1 1 0;
+  min-width: 0;
   display: inline-flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 2px;
   min-height: 40px;
   padding: 8px 6px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 24px;
   background: var(--paper-2);
   color: var(--ink-soft);
   font: inherit;
   font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.mark-name {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: 100%;
+}
+.mark-check {
+  display: block;
+  max-width: 100%;
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.85;
 }
 .mark-btn.on {
   background: var(--ink);
