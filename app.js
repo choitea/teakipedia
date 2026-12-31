@@ -1936,6 +1936,7 @@
     requestWakeLock();
     requestNotifyPermission();
     scheduleTimerAlarm();
+    notifyTimerStart();
   }
 
   function pauseTimer() {
@@ -2328,6 +2329,20 @@
         }).catch(function () {});
       } else {
         new Notification("TEAKIPEDIA", opts);
+      }
+    } catch (e) {}
+  }
+  function notifyTimerStart() {
+    try {
+      if (!("Notification" in window) || Notification.permission !== "granted") return;
+      var end = new Date(timer.endAt);
+      var hh = String(end.getHours()).padStart(2, "0");
+      var mm = String(end.getMinutes()).padStart(2, "0");
+      var opts = { body: timerView().name + " · " + hh + ":" + mm, tag: "teakipedia-timer", silent: true, icon: "icons/logo_tea_mark.svg" };
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.getRegistration().then(function (reg) {
+          if (reg && reg.showNotification) reg.showNotification("TEAKIPEDIA", opts);
+        }).catch(function () {});
       }
     } catch (e) {}
   }

@@ -508,8 +508,8 @@
      구간 가격을 크게, 다른 구간은 작게 안내합니다. 인상 전 가입자는 구독
      유지 동안 지금 가격 유지. */
   var EARLY_PRICE_I18N = {
-    ko:{claim:"먼저 선점하세요",body:"지금은 프로모션 기간이오니 미리 선점하세요! 지금 구독하시면 구독을 유지하는 동안 지금 가격 그대로 이용하실 수 있어요."},
-    en:{claim:"Lock in this price",body:"Subscribe now and keep today's price for as long as your subscription stays active. Lock it in early!"},
+    ko:{claim:"창립 회원 가격 고정 안내입니다",body:"지금 가입하시면 구독을 유지하는 동안 가입하신 가격이 그대로 유지됩니다. 이후 신규 가입 가격이 오르더라도 먼저 가입하신 회원의 가격은 바뀌지 않습니다."},
+    en:{claim:"Founding member price lock",body:"Join now and your price stays the same for as long as you keep your subscription, even if the price for new members goes up later."},
     "zh-CN":{claim:"先锁定价格",body:"现在订阅，只要保持订阅，就能一直按现在的价格使用。请提前锁定！"},
     "zh-TW":{claim:"先鎖定價格",body:"現在訂閱，只要保持訂閱，就能一直按現在的價格使用。請提前鎖定！"},
     ja:{claim:"今の価格を確保",body:"現在の価格はリリース記念価格です。通常料金に上がる前に加入すれば、購読を続ける間、今の価格のまま利用できます。お早めに確保してください。"},
@@ -2861,6 +2861,8 @@
       '<div class="section-head"><h2>' +
       esc(t("partner.plansTitle")) +
       "</h2></div>" +
+      '<div class="lock-card"><h3>' + esc(earlyPriceT("claim")) + "</h3><p>" +
+      esc(earlyPriceT("body")) + "</p>" + earlyPriceHtml() + "</div>" +
       (MEMBERSHIP_LIVE
         ? '<div class="lock-card"><h3>' +
           esc(t("member.lockTitle")) +
