@@ -11381,10 +11381,18 @@
   }
 
   /* 다원 회원 사이트맵 — 로고와 사이트 링크가 등록된 매장을 푸터 격자에 게재합니다.
-     로고를 누르면 해당 사이트로 이동하고, 빈칸은 링크 대기중으로 남깁니다. */
+     등록된 매장이 5곳보다 적으면 남은 칸은 index.html에 적힌 티키피디아
+     SNS 채널 칸으로 채웁니다. 매장이 들어올수록 SNS 칸이 하나씩 밀려납니다. */
+  var sitemapFallback = null;
   function renderSitemap() {
     var grids = document.querySelectorAll(".comm-sitemap-grid");
     if (!grids.length) return;
+    if (!sitemapFallback) {
+      sitemapFallback = Array.prototype.map.call(
+        grids[0].querySelectorAll("a.comm-sitemap-cell"),
+        function (cell) { return cell.outerHTML; }
+      );
+    }
     var listed = (PARTNER.shops || []).filter(function (shop) {
       return shop.logo && shop.siteUrl && /^https?:\/\//i.test(shop.siteUrl);
     });
@@ -11403,6 +11411,9 @@
         "</span></a>"
       );
     });
+    for (var i = 0; i < sitemapFallback.length && cells.length < 5; i++) {
+      cells.push(sitemapFallback[i]);
+    }
     while (cells.length < 5) {
       cells.push(
         '<span class="comm-sitemap-cell"><span class="comm-sitemap-logo"></span>' +
@@ -11413,7 +11424,7 @@
     }
     grids.forEach(function (grid) {
       grid.innerHTML = cells.join("");
-      if (listed.length) grid.removeAttribute("aria-hidden");
+      if (listed.length || sitemapFallback.length) grid.removeAttribute("aria-hidden");
       else grid.setAttribute("aria-hidden", "true");
     });
   }
