@@ -33,7 +33,7 @@
 :root[data-season="spring"] { --amber:#6d9c3f; --amber-light:#9cc46a; --amber-soft:#eef3df; }
 :root[data-season="summer"] { --amber:#1f7a72; --amber-light:#4aa89e; --amber-soft:#e0f0ec; }
 :root[data-season="autumn"] { --amber:#b97a3d; --amber-light:#d9a66a; --amber-soft:#f3e6d6; }
-:root[data-season="winter"] { --amber:#1f3a5f; --amber-light:#4a6b94; --amber-soft:#e1e8f2; }
+:root[data-season="winter"] { --amber:#d95a2b; --amber-light:#ec8a5c; --amber-soft:#fbe9dd; }
 
 * {
   box-sizing: border-box;
@@ -7704,7 +7704,7 @@ h3 {
 :root[data-theme="dark"][data-season="spring"] { --amber:#a8cc7d; --amber-light:#c4e09c; --amber-soft:#2c3820; }
 :root[data-theme="dark"][data-season="summer"] { --amber:#5fbdb2; --amber-light:#8ad2c9; --amber-soft:#1d3532; }
 :root[data-theme="dark"][data-season="autumn"] { --amber:#d69f57; --amber-light:#e7c084; --amber-soft:#3a2f1e; }
-:root[data-theme="dark"][data-season="winter"] { --amber:#7fa3c8; --amber-light:#a8c2dd; --amber-soft:#1c2a3d; }
+:root[data-theme="dark"][data-season="winter"] { --amber:#f08a5c; --amber-light:#f5ab85; --amber-soft:#3d2a20; }
 
 
 :root[data-theme="dark"] .app-header {
