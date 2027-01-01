@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "disclosure": {
     "ko": "쿠팡파트너스 활동의 일환으로, 이 링크를 통해 구매하시면 일정액의 수수료를 받습니다.",
     "en": "As a Coupang Partners affiliate, we receive a small commission when you buy through this link.",
@@ -1916,6 +1916,73 @@
         "blend-earlgrey"
       ],
       "thumb": "images/store/coupang-twg-french-earlgrey-100.svg"
+    },
+    {
+      "id": "coupang-fortnum-earlgrey-classic-25",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 5,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "가향차",
+        "en": "Blended",
+        "zh-CN": "调味茶",
+        "zh-TW": "調味茶"
+      },
+      "title": {
+        "ko": "포트넘앤메이슨 얼그레이 클래식 2g 25개입",
+        "en": "Fortnum & Mason Earl Grey Classic tea bags, 2 g × 25",
+        "zh-CN": "Fortnum & Mason 伯爵经典红茶包 2g×25",
+        "zh-TW": "Fortnum & Mason 伯爵經典紅茶包 2g×25"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 35480,
+      "url": "https://www.coupang.com/vp/products/9865975055?vendorItemId=94636839920&lptag=AF2343239",
+      "coupang": {
+        "product_id": "9865975055"
+      },
+      "tea_ids": [
+        "blend-earlgrey"
+      ],
+      "thumb": "images/store/coupang-fortnum-earlgrey-classic-25.svg"
+    },
+    {
+      "id": "coupang-basilur-magic-nights-25x3",
+      "kind": "leaf",
+      "vendor": "coupang",
+      "priority": 5,
+      "is_active": true,
+      "paid": true,
+      "badge": {
+        "ko": "홍차",
+        "en": "Black tea",
+        "zh-CN": "红茶",
+        "zh-TW": "紅茶"
+      },
+      "title": {
+        "ko": "베질루르 퓨어 실론티 매직 나이트 25개입 3개",
+        "en": "Basilur Pure Ceylon Magic Nights tea bags, 25 × 3 boxes",
+        "zh-CN": "Basilur 纯锡兰 Magic Nights 红茶包 25包×3盒",
+        "zh-TW": "Basilur 純錫蘭 Magic Nights 紅茶包 25包×3盒"
+      },
+      "label": {
+        "ko": "쿠팡에서 보기",
+        "en": "View on Coupang",
+        "zh-CN": "在酷澎查看",
+        "zh-TW": "在酷澎查看"
+      },
+      "price_krw": 28900,
+      "url": "https://www.coupang.com/vp/products/8302024?vendorItemId=85998195118&lptag=AF2343239",
+      "coupang": {
+        "product_id": "8302024"
+      },
+      "thumb": "images/store/coupang-basilur-magic-nights-25x3.svg"
     }
   ],
   "books": [
