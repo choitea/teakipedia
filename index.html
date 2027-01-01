@@ -629,7 +629,7 @@
           <button class="btn btn-outline" id="resetBtn" type="button" data-i18n="btn.reset">초기화</button>
         </div>
 
-        <!-- 차 명언: 날짜 숫자로 하루 하나씩 (quotes.js) -->
+        <!-- 차 명언: 사용할 때마다 랜덤 (quotes.js) -->
         <div class="timer-quote" id="timerQuote" hidden></div>
 
         <div class="done-extra" id="doneExtra" hidden></div>
@@ -1270,7 +1270,7 @@
                   load("supabase-adapter.js?v=1186"),
                   load("sensory.js?v=12"),
                   load("features.js?v=1070"),
-                  load("quotes.js?v=1")
+                  load("quotes.js?v=2")
                 ]).then(function () {
                   if (window.TeaFaiApp && window.TeaFaiApp.loadMarkCounts) window.TeaFaiApp.loadMarkCounts();
                   if (window.TeaFaiApp && window.TeaFaiApp.refreshCommunityCounts) window.TeaFaiApp.refreshCommunityCounts();
