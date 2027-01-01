@@ -27,6 +27,14 @@
   --guide-top: calc(54px + var(--safe-top));
 }
 
+/* 계절 색 포인트 (2027-01-01 CHOI): 짙은 녹색·크림 기본은 유지하고
+   작은 포인트 색(amber 계열 변수)만 계절에 따라 바꿉니다.
+   봄 연두 · 여름 청록 · 가을 황토(기본) · 겨울 남색 */
+:root[data-season="spring"] { --amber:#6d9c3f; --amber-light:#9cc46a; --amber-soft:#eef3df; }
+:root[data-season="summer"] { --amber:#1f7a72; --amber-light:#4aa89e; --amber-soft:#e0f0ec; }
+:root[data-season="autumn"] { --amber:#b97a3d; --amber-light:#d9a66a; --amber-soft:#f3e6d6; }
+:root[data-season="winter"] { --amber:#33526e; --amber-light:#6f93b3; --amber-soft:#e3eaf1; }
+
 * {
   box-sizing: border-box;
   -webkit-tap-highlight-color: transparent;
@@ -7692,6 +7700,12 @@ h3 {
   --amber-soft: #3a2f1e;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 10px 28px -18px rgba(0, 0, 0, 0.85);
 }
+
+:root[data-theme="dark"][data-season="spring"] { --amber:#a8cc7d; --amber-light:#c4e09c; --amber-soft:#2c3820; }
+:root[data-theme="dark"][data-season="summer"] { --amber:#5fbdb2; --amber-light:#8ad2c9; --amber-soft:#1d3532; }
+:root[data-theme="dark"][data-season="autumn"] { --amber:#d69f57; --amber-light:#e7c084; --amber-soft:#3a2f1e; }
+:root[data-theme="dark"][data-season="winter"] { --amber:#8fb0cc; --amber-light:#b3cadd; --amber-soft:#22303e; }
+
 
 :root[data-theme="dark"] .app-header {
   background: var(--paper);
