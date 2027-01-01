@@ -30215,6 +30215,202 @@ window.TEAFaiI18N = (function () {
   }
 
   /* 2026-12-18 CHOI 지시: 차 상세 섹션 제목·소제목 구조를 전체 언어에 보정 */
+  /* 오늘의 차 한잔 (2027-01-01 CHOI: 티 큐레이션 표시 이름 변경, 기능 동일) */
+  var TODAY_TEA_LABELS = {
+  "ko": {
+    "begin.quizCta": "오늘의 차 한잔",
+    "begin.sub": "내게 맞는 차를 10개 문항을 통해 추천해드리는 오늘의 차 한잔입니다. 한번 해볼까요?",
+    "quiz.cardKicker": "오늘의 차 한잔",
+    "guide.quiz": "오늘의 차 한잔"
+  },
+  "en": {
+    "begin.quizCta": "A Cup of Tea for Today",
+    "begin.sub": "This «A Cup of Tea for Today» recommends a tea that suits you through 10 questions. Shall we give it a try?",
+    "quiz.cardKicker": "A Cup of Tea for Today",
+    "guide.quiz": "A Cup of Tea for Today"
+  },
+  "zh-CN": {
+    "begin.quizCta": "今日一杯茶",
+    "begin.sub": "这是一项今日一杯茶，通过10个问题为你推荐适合你的茶。要试一试吗？",
+    "quiz.cardKicker": "今日一杯茶",
+    "guide.quiz": "今日一杯茶"
+  },
+  "zh-TW": {
+    "begin.quizCta": "今日一杯茶",
+    "begin.sub": "這是一項今日一杯茶，透過10個問題為你推薦適合你的茶。要試一試嗎？",
+    "quiz.cardKicker": "今日一杯茶",
+    "guide.quiz": "今日一杯茶"
+  },
+  "ja": {
+    "begin.quizCta": "今日のお茶一杯",
+    "begin.sub": "10の質問を通して、あなたに合うお茶をおすすめする今日のお茶一杯です。やってみますか？",
+    "quiz.cardKicker": "今日のお茶一杯",
+    "guide.quiz": "今日のお茶一杯"
+  },
+  "yue": {
+    "begin.quizCta": "今日一杯茶",
+    "begin.sub": "呢個係今日一杯茶，會透過10條問題推介啱你嘅茶。試下好唔好？",
+    "quiz.cardKicker": "今日一杯茶",
+    "guide.quiz": "今日一杯茶"
+  },
+  "hi": {
+    "begin.quizCta": "आज की एक कप चाय",
+    "begin.sub": "यह «आज की एक कप चाय» 10 सवालों के ज़रिए आपके लिए सही चाय की सिफ़ारिश करता है। आज़माकर देखें?",
+    "quiz.cardKicker": "आज की एक कप चाय",
+    "guide.quiz": "आज की एक कप चाय"
+  },
+  "si": {
+    "begin.quizCta": "අද තේ කෝප්පයක්",
+    "begin.sub": "මෙය ප්‍රශ්න 10ක් හරහා ඔබට ගැළපෙන තේ වර්ගයක් නිර්දේශ කරන «අද තේ කෝප්පයක්»කි. උත්සාහ කර බලමුද?",
+    "quiz.cardKicker": "අද තේ කෝප්පයක්",
+    "guide.quiz": "අද තේ කෝප්පයක්"
+  },
+  "vi": {
+    "begin.quizCta": "Một tách trà hôm nay",
+    "begin.sub": "Đây là «Một tách trà hôm nay» giúp đề xuất loại trà phù hợp với bạn qua 10 câu hỏi. Bạn thử nhé?",
+    "quiz.cardKicker": "Một tách trà hôm nay",
+    "guide.quiz": "Một tách trà hôm nay"
+  },
+  "th": {
+    "begin.quizCta": "ชาหนึ่งถ้วยของวันนี้",
+    "begin.sub": "นี่คือ«ชาหนึ่งถ้วยของวันนี้»ที่แนะนำชาที่เหมาะกับคุณผ่าน 10 คำถาม ลองทำดูไหม?",
+    "quiz.cardKicker": "ชาหนึ่งถ้วยของวันนี้",
+    "guide.quiz": "ชาหนึ่งถ้วยของวันนี้"
+  },
+  "my": {
+    "begin.quizCta": "ဒီနေ့အတွက် လက်ဖက်ရည် တစ်ခွက်",
+    "begin.sub": "ဒါက မေးခွန်း ၁၀ ခုဖြင့် သင့်နှင့်ကိုက်ညီသော လက်ဖက်ရည်ကို အကြံပြုပေးသည့် «ဒီနေ့အတွက် လက်ဖက်ရည် တစ်ခွက်»ဖြစ်သည်။ စမ်းကြည့်မလား?",
+    "quiz.cardKicker": "ဒီနေ့အတွက် လက်ဖက်ရည် တစ်ခွက်",
+    "guide.quiz": "ဒီနေ့အတွက် လက်ဖက်ရည် တစ်ခွက်"
+  },
+  "km": {
+    "begin.quizCta": "តែមួយពែងសម្រាប់ថ្ងៃនេះ",
+    "begin.sub": "នេះគឺជា«តែមួយពែងសម្រាប់ថ្ងៃនេះ»ដែលណែនាំតែដែលសមនឹងអ្នកតាមរយៈសំណួរ ១០។ សាកល្បងទេ?",
+    "quiz.cardKicker": "តែមួយពែងសម្រាប់ថ្ងៃនេះ",
+    "guide.quiz": "តែមួយពែងសម្រាប់ថ្ងៃនេះ"
+  },
+  "ind": {
+    "begin.quizCta": "Secangkir Teh Hari Ini",
+    "begin.sub": "Ini adalah «Secangkir Teh Hari Ini» yang merekomendasikan teh yang cocok untukmu lewat 10 pertanyaan. Mau coba?",
+    "quiz.cardKicker": "Secangkir Teh Hari Ini",
+    "guide.quiz": "Secangkir Teh Hari Ini"
+  },
+  "ms": {
+    "begin.quizCta": "Secawan Teh Hari Ini",
+    "begin.sub": "Ini ialah «Secawan Teh Hari Ini» yang mengesyorkan teh yang sesuai untuk anda melalui 10 soalan. Nak cuba?",
+    "quiz.cardKicker": "Secawan Teh Hari Ini",
+    "guide.quiz": "Secawan Teh Hari Ini"
+  },
+  "tl": {
+    "begin.quizCta": "Isang Tasa ng Tsaa Ngayon",
+    "begin.sub": "Ito ay «Isang Tasa ng Tsaa Ngayon» na nagrerekomenda ng tsaang bagay sa iyo sa pamamagitan ng 10 tanong. Subukan natin?",
+    "quiz.cardKicker": "Isang Tasa ng Tsaa Ngayon",
+    "guide.quiz": "Isang Tasa ng Tsaa Ngayon"
+  },
+  "bn": {
+    "begin.quizCta": "আজকের এক কাপ চা",
+    "begin.sub": "এটি একটি «আজকের এক কাপ চা» যা 10টি প্রশ্নের মাধ্যমে আপনার জন্য মানানসই চা সুপারিশ করে। চেষ্টা করে দেখবেন?",
+    "quiz.cardKicker": "আজকের এক কাপ চা",
+    "guide.quiz": "আজকের এক কাপ চা"
+  },
+  "ar": {
+    "begin.quizCta": "كوب شاي اليوم",
+    "begin.sub": "هذا «كوب شاي اليوم» يوصي لك بالشاي المناسب من خلال 10 أسئلة. هل نجرّب؟",
+    "quiz.cardKicker": "كوب شاي اليوم",
+    "guide.quiz": "كوب شاي اليوم"
+  },
+  "he": {
+    "begin.quizCta": "כוס תה להיום",
+    "begin.sub": "זו «כוס תה להיום» שממליצה על תה שמתאים לכם באמצעות 10 שאלות. לנסות?",
+    "quiz.cardKicker": "כוס תה להיום",
+    "guide.quiz": "כוס תה להיום"
+  },
+  "tur": {
+    "begin.quizCta": "Bugünün Bir Fincan Çayı",
+    "begin.sub": "Bu, 10 soru aracılığıyla size uygun çayı öneren bir «Bugünün Bir Fincan Çayı»dur. Deneyelim mi?",
+    "quiz.cardKicker": "Bugünün Bir Fincan Çayı",
+    "guide.quiz": "Bugünün Bir Fincan Çayı"
+  },
+  "mn": {
+    "begin.quizCta": "Өнөөдрийн нэг аяга цай",
+    "begin.sub": "Энэ бол 10 асуултаар танд тохирох цайг санал болгодог «Өнөөдрийн нэг аяга цай» юм. Туршаад үзэх үү?",
+    "quiz.cardKicker": "Өнөөдрийн нэг аяга цай",
+    "guide.quiz": "Өнөөдрийн нэг аяга цай"
+  },
+  "sw": {
+    "begin.quizCta": "Kikombe cha Chai cha Leo",
+    "begin.sub": "Huu ni «Kikombe cha Chai cha Leo» unaopendekeza chai inayokufaa kupitia maswali 10. Tujaribu?",
+    "quiz.cardKicker": "Kikombe cha Chai cha Leo",
+    "guide.quiz": "Kikombe cha Chai cha Leo"
+  },
+  "fr": {
+    "begin.quizCta": "Une tasse de thé pour aujourd'hui",
+    "begin.sub": "Voici une «Une tasse de thé pour aujourd'hui» qui vous recommande le thé qui vous convient en 10 questions. On essaie ?",
+    "quiz.cardKicker": "Une tasse de thé pour aujourd'hui",
+    "guide.quiz": "Une tasse de thé pour aujourd'hui"
+  },
+  "es": {
+    "begin.quizCta": "Una taza de té para hoy",
+    "begin.sub": "Esta es una «Una taza de té para hoy» que te recomienda el té ideal a través de 10 preguntas. ¿Lo probamos?",
+    "quiz.cardKicker": "Una taza de té para hoy",
+    "guide.quiz": "Una taza de té para hoy"
+  },
+  "pt": {
+    "begin.quizCta": "Uma xícara de chá para hoje",
+    "begin.sub": "Esta é uma «Uma xícara de chá para hoje» que recomenda o chá ideal para você com 10 perguntas. Que tal tentar?",
+    "quiz.cardKicker": "Uma xícara de chá para hoje",
+    "guide.quiz": "Uma xícara de chá para hoje"
+  },
+  "ru": {
+    "begin.quizCta": "Чашка чая на сегодня",
+    "begin.sub": "Это «Чашка чая на сегодня», которая рекомендует подходящий вам чай по 10 вопросам. Попробуем?",
+    "quiz.cardKicker": "Чашка чая на сегодня",
+    "guide.quiz": "Чашка чая на сегодня"
+  },
+  "it": {
+    "begin.quizCta": "Una tazza di tè per oggi",
+    "begin.sub": "Questa è una «Una tazza di tè per oggi» che ti consiglia il tè giusto attraverso 10 domande. Proviamo?",
+    "quiz.cardKicker": "Una tazza di tè per oggi",
+    "guide.quiz": "Una tazza di tè per oggi"
+  },
+  "de": {
+    "begin.quizCta": "Eine Tasse Tee für heute",
+    "begin.sub": "Diese «Eine Tasse Tee für heute» empfiehlt Ihnen mit 10 Fragen den Tee, der zu Ihnen passt. Probieren wir es?",
+    "quiz.cardKicker": "Eine Tasse Tee für heute",
+    "guide.quiz": "Eine Tasse Tee für heute"
+  },
+  "nl": {
+    "begin.quizCta": "Een kop thee voor vandaag",
+    "begin.sub": "Dit is een «Een kop thee voor vandaag» die met 10 vragen de thee aanbeveelt die bij je past. Zullen we het proberen?",
+    "quiz.cardKicker": "Een kop thee voor vandaag",
+    "guide.quiz": "Een kop thee voor vandaag"
+  },
+  "pl": {
+    "begin.quizCta": "Filiżanka herbaty na dziś",
+    "begin.sub": "To «Filiżanka herbaty na dziś», która poleca herbatę dla Ciebie na podstawie 10 pytań. Spróbujemy?",
+    "quiz.cardKicker": "Filiżanka herbaty na dziś",
+    "guide.quiz": "Filiżanka herbaty na dziś"
+  },
+  "sv": {
+    "begin.quizCta": "En kopp te för i dag",
+    "begin.sub": "Detta är en «En kopp te för i dag» som rekommenderar teet som passar dig genom 10 frågor. Ska vi prova?",
+    "quiz.cardKicker": "En kopp te för i dag",
+    "guide.quiz": "En kopp te för i dag"
+  },
+  "da": {
+    "begin.quizCta": "En kop te til i dag",
+    "begin.sub": "Dette er en «En kop te til i dag», der anbefaler teen, der passer til dig, gennem 10 spørgsmål. Skal vi prøve?",
+    "quiz.cardKicker": "En kop te til i dag",
+    "guide.quiz": "En kop te til i dag"
+  },
+  "fi": {
+    "begin.quizCta": "Kuppi teetä tälle päivälle",
+    "begin.sub": "Tämä on «Kuppi teetä tälle päivälle», joka suosittelee sinulle sopivaa teetä 10 kysymyksen avulla. Kokeillaanko?",
+    "quiz.cardKicker": "Kuppi teetä tälle päivälle",
+    "guide.quiz": "Kuppi teetä tälle päivälle"
+  }
+};
+
   var SECTION_LABELS = {
     "bn": {
       "detail.sec.activeComponents": "সক্রিয় যৌগ",
@@ -31112,6 +31308,8 @@ window.TEAFaiI18N = (function () {
     }
     var secLabels = SECTION_LABELS[lang] || {};
     for (k in secLabels) merged[k] = secLabels[k];
+    var todayTea = TODAY_TEA_LABELS[lang] || {};
+    for (k in todayTea) merged[k] = todayTea[k];
     dictFor[lang] = merged;
     return merged;
   }
