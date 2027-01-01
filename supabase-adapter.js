@@ -678,7 +678,7 @@ window.TeaFaiSupabase = (function () {
     return '<svg class="ref-ico" viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17.5" text-anchor="middle" font-size="' + (size || 15) + '" font-weight="800" fill="' + color + '" font-family="Arial,sans-serif">' + t + "</text></svg>";
   }
   var REF_ICONS = {
-    teakipedia: '<img class="ref-ico ref-ico-img" src="icons/favicon-32.png" alt="" aria-hidden="true">',
+    teakipedia: '<img class="ref-ico ref-ico-img" src="icons/favicon.svg" alt="" aria-hidden="true">',
     youtube: refSvg('<rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="#ff0000" stroke="none"/><path d="M10.2 9.4v5.2L14.8 12z" fill="#fff" stroke="none"/>', "#ff0000"),
     instagram: refSvg('<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="#e1306c" stroke="none"/>', "#e1306c"),
     threads: '<svg class="ref-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="#000" stroke="rgba(255,255,255,.35)"/><text x="12" y="17.5" text-anchor="middle" font-size="15" font-weight="700" fill="#fff" font-family="Arial,sans-serif">@</text></svg>',
@@ -1026,6 +1026,7 @@ window.TeaFaiSupabase = (function () {
     FO: fNordic("#fff", "#ED2939", "#005EB8"),
     UA: fh2("#005BBB", "#FFD500"),
     AE: fh3("#00732F", "#fff", "#000") + '<path d="M0 0h9l-3 10 3 10H0z" fill="#FF0000"/>',
+    LY: '<rect width="30" height="5" fill="#E70013"/><rect y="5" width="30" height="10" fill="#000"/><rect y="15" width="30" height="5" fill="#239E46"/><circle cx="14.2" cy="10" r="3.1" fill="#fff"/><circle cx="15.3" cy="10" r="2.6" fill="#000"/><path d="M18.6 8.2l.55 1.25 1.35.1-1.05.85.35 1.3-1.2-.75-1.2.75.35-1.3-1.05-.85 1.35-.1z" fill="#fff"/>',
     EG: fh3("#CE1126", "#fff", "#000") + '<rect x="13.5" y="8" width="3" height="4" fill="#C09300"/>',
     ZA: fh3("#E03C31", "#fff", "#001489") + '<path d="M0 0l11 10L0 20z" fill="#007749"/><path d="M0 2.5L8.5 10 0 17.5" stroke="#FFB81C" stroke-width="1.6" fill="none"/>',
     MX: fv3("#006847", "#fff", "#CE1126") + '<circle cx="15" cy="10" r="2.4" fill="#8C6A3F"/>',
