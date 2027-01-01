@@ -26,7 +26,7 @@ var MIGRATE = [
   "./overlay-teas.js?v=2",
   "./sensory.js?v=12",
   "./features.js?v=1070",
-  "./app.js?v=1377",
+  "./app.js?v=1378",
   "./quotes.js?v=3"
 ];
 
