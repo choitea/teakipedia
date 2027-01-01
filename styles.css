@@ -12396,7 +12396,7 @@ html:not([lang="ko"]) [data-i18n="menu.join"] { display: none; }
 .member-actions .btn { min-height: 48px; font-size: 15px; font-weight: 700; }
 
 /* 첫 화면 라떼 인사 (2027-01-01 CHOI) */
-.latte-greet{display:flex;align-items:center;gap:10px;margin:0 0 8px;padding:7px 10px;border:1px solid var(--line);border-radius:14px;background:var(--paper-2)}
+.latte-greet{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 8px;padding:7px 10px;border:1px solid var(--line);border-radius:14px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;background:var(--paper-2)}
 .latte-greet img{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:center 22%;flex:none}
 .latte-greet p{margin:0;min-width:0}
 .latte-greet b{display:block;font-size:11px;color:var(--amber,var(--muted))}
