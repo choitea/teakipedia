@@ -5659,7 +5659,7 @@
         toast(cardSaveText("saved"));
         finish();
       };
-      var shareUrl = "https://choitea.github.io/teakipedia/#tea/" + item.id;
+      var shareUrl = "https://teakipedia.wiki/#tea/" + item.id;
       var shareText = item.name + " — " + (item.oneLine || "");
       var doDownload = function (blob) {
         var url = URL.createObjectURL(blob);
