@@ -12351,3 +12351,32 @@ html:not([lang="ko"]) [data-i18n="menu.join"] { display: none; }
    우선순위가 높아 이 화면만 제목 위 여백이 12px였습니다.
    다른 화면과 같은 8px(.view padding-top만)로 맞춥니다. */
 #view-timer .view-head { margin-top: 0; }
+
+/* ---------- 디자인 검토 나머지 (2027-01-01 CHOI) ----------
+   상단 라벨·관능 차트·뉴스/캘린더·다크 대비·멤버십 위계·새 아이콘 로고.
+   확정 사항(하단 메뉴 2줄·큰 제목/아이콘·프리텐다드·확정 문구)은 그대로. */
+.app-header .hdr-label { font-size: 11.5px; font-weight: 700; color: var(--ink); }
+.brand-mark, .sp-mark { border-radius: 22%; }
+.flavor-radar figcaption { font-size: 15px; }
+.radar-label { font-size: 12.5px; fill: var(--ink); font-weight: 600; }
+.radar-hint { font-size: 12.5px; color: var(--ink-soft); }
+.radar-score-name { font-size: 13.5px; }
+.radar-score-btn { min-height: 44px; }
+@media (max-width: 380px) { .radar-label { font-size: 11.5px; } }
+.news-row { gap: 10px; padding: 15px 2px; min-height: 52px; }
+.news-src { font-size: 13px; }
+.news-ttl { font-size: 15.5px; font-weight: 600; line-height: 1.45; }
+.news-date { font-size: 12.5px; }
+.news-sum { font-size: 13.5px; line-height: 1.65; }
+.cal-list { gap: 10px; }
+.cal-item { padding: 14px 12px 14px 10px; }
+.cal-txt b { font-size: 15.5px; line-height: 1.45; }
+.cal-place { font-size: 13.5px; line-height: 1.5; }
+:root[data-theme="dark"] { --ink-soft: #d8d0ba; --muted: #c4bba3; }
+.plan-grid { gap: 12px; }
+.plan-box { padding: 16px; }
+.pb-top b { font-size: 15px; font-weight: 700; }
+.price-main, .pb-price.price-main { font-size: 22px; }
+.plan-box ul { font-size: 12.5px; line-height: 1.7; }
+.billing-toggle button { padding: 10px 6px; font-size: 13px; min-height: 44px; }
+.member-actions .btn { min-height: 48px; font-size: 15px; font-weight: 700; }
