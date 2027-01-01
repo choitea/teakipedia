@@ -38,6 +38,7 @@ function writePage(rel, title, desc, bodyHtml, jsonLd) {
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<script>if(location.hostname==="choitea.github.io"){location.replace("https://teakipedia.wiki/"+location.pathname.replace(/^\\/teakipedia\\/?/,"")+location.search+location.hash);}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(clip(desc, 155))}">
