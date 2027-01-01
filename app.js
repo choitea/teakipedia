@@ -6179,7 +6179,7 @@
     );
   }
 
-  /* 차 백과 첫머리 — 나에게 맞는 차 10문항 설명은 왼쪽, 취향 테스트 버튼은 오른쪽, 높이 맞춤 (오늘의 차·입문추천은 삭제 유지) */
+  /* 차 백과 첫머리 — 라떼 인사를 누르면 오늘의 차 한잔(10문항) 화면으로 이동합니다. 별도 버튼 행은 두지 않습니다. */
   function renderBeginner() {
     var box = $("#beginnerBox");
     if (!box) return;
@@ -6187,24 +6187,11 @@
     if (guideState.filter !== "all") { box.hidden = true; box.innerHTML = ""; return; }
     var full =
       guideState.tab === "leaf" && !guideState.q.trim() && !guideState.mark;
+    if (!full) { box.hidden = true; box.innerHTML = ""; return; }
     box.hidden = false;
-    var tasteBtn =
-      '<button type="button" class="begin-quiz" id="beginQuiz"><span class="qs-spark" aria-hidden="true">✦</span><span class="qs-text"><b>' +
-      esc(t("begin.quizCta")) +
-      "</b></span>" +
-      '<span class="qs-cta"><svg width="13" height="13"><use href="#ic-arrow" /></svg></span></button>';
-    box.innerHTML =
-      (full ? latteGreetingHtml() : "") +
-      '<div class="begin-duo">' +
-      (full
-        ? '<div class="begin-head"><p>' + esc(t("begin.sub")) + "</p></div>"
-        : '<div class="begin-spacer" aria-hidden="true"></div>') +
-      tasteBtn +
-      "</div>";
-    var q = $("#beginQuiz", box);
-    if (q) q.addEventListener("click", openQuiz);
+    box.innerHTML = latteGreetingHtml();
     var lg = $("#latteGreetBtn", box);
-    if (lg) lg.addEventListener("click", function () { go("timer"); });
+    if (lg) lg.addEventListener("click", openQuiz);
   }
 
 
