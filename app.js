@@ -1632,7 +1632,7 @@
       btn.className = "chip small";
       btn.setAttribute("aria-pressed", String(timerPickGroup() === item.id));
       btn.setAttribute("data-timer-group-chip", item.id);
-      btn.textContent = item.name + " (" + item.count + ")";
+      btn.textContent = item.name;
       btn.addEventListener("click", function () {
         if (timerPickGroup() === item.id) return;
         /* 카테고리는 목록만 좁히고, 지금 고른 차와 타이머는 그대로 둡니다 */
@@ -2916,7 +2916,7 @@
       btn.className = "chip small";
       btn.setAttribute("aria-pressed", String(guideState.filter === item.id));
       btn.setAttribute("data-filter-chip", item.id);
-      btn.textContent = item.name + " (" + item.count + ")";
+      btn.textContent = item.name;
       btn.addEventListener("click", function () {
         guideState.focus = null;
         guideState.filter = item.id;
@@ -7310,7 +7310,7 @@
     return '<div class="chip-row wrap cmp-chips">' + items.map(function (item) {
       return '<button type="button" class="chip small" data-cmp-group="' + esc(item.id) +
         '" aria-pressed="' + (compareState.group === item.id) + '">' +
-        esc(item.name) + " (" + countOf(item.id) + ")</button>";
+        esc(item.name) + "</button>";
     }).join("") + "</div>";
   }
   function comparePickerHtml(base, q) {
