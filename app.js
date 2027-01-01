@@ -11413,6 +11413,11 @@
       return shop.logo && shop.siteUrl && /^https?:\/\//i.test(shop.siteUrl);
     });
     var cells = listed.map(function (shop) {
+      /* 링크명은 입력한 이름 그대로 표시하고 번역에서 제외합니다 */
+      var rawName =
+        typeof shop.name === "string"
+          ? shop.name
+          : (shop.name && (shop.name.ko || shop.name.en)) || "";
       return (
         '<a class="comm-sitemap-cell" href="' +
         esc(shop.siteUrl) +
@@ -11420,10 +11425,10 @@
         '<span class="comm-sitemap-logo"><img src="' +
         esc(shop.logo) +
         '" alt="' +
-        esc(l10n(shop.name)) +
+        esc(rawName) +
         '" loading="lazy" /></span>' +
-        '<span class="comm-sitemap-name">' +
-        esc(l10n(shop.name)) +
+        '<span class="comm-sitemap-name" translate="no">' +
+        esc(rawName) +
         "</span></a>"
       );
     });
