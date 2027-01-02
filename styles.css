@@ -12401,3 +12401,17 @@ html:not([lang="ko"]) [data-i18n="menu.join"] { display: none; }
 .latte-greet p{margin:0;min-width:0}
 .latte-greet b{display:block;font-size:11px;color:var(--amber,var(--muted))}
 .latte-greet span{display:block;font-size:13px;font-weight:700;line-height:1.35}
+
+/* 출처와 검증 (2027-01-02) — 상세 하단 기본 펼침 */
+.tea-sources{margin:14px 0 4px;border:1px solid var(--line);border-radius:14px;padding:10px 12px;background:var(--paper-2)}
+.tea-src-summary{cursor:pointer;font-weight:700;font-size:15px;min-height:44px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.tea-src-meta{font-weight:400;font-size:13px;color:var(--muted)}
+.tea-src-body{font-size:14px;line-height:1.6}
+.tea-src-note,.tea-src-status{margin:6px 0}
+.tea-src-status{font-weight:700}
+.tea-src-list{margin:8px 0;padding-left:18px}
+.tea-src-list li{margin:0 0 10px;overflow-wrap:anywhere}
+.tea-src-list a{font-weight:600}
+.tea-src-pub{display:block;color:var(--ink-soft)}
+.tea-src-line,.tea-src-scope{display:block;font-size:13px;color:var(--muted)}
+.tea-src-unc{margin:8px 0 2px}
