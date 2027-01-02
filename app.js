@@ -3205,7 +3205,8 @@
       '" preserveAspectRatio="xMidYMid slice" href="' + xmlEsc(href) + '" xlink:href="' + xmlEsc(href) + '"/></g>' +
       '<circle cx="1024" cy="1024" r="1022" fill="none" stroke="rgba(90,90,90,0.35)" stroke-width="4"/>' +
       '<rect x="401" y="2133" width="1247" height="165" rx="82" fill="#202622"/>' +
-      '<text x="1024" y="2237" text-anchor="middle" font-family="sans-serif" font-size="80" font-weight="700" fill="#fff">' + source + '</text></svg>';
+      '<text x="1024" y="2237" text-anchor="middle" font-family="sans-serif" font-size="80" font-weight="700" fill="#fff">' + source + '</text>' +
+      '<desc>' + xmlEsc(teaSourcesPlainText(item)) + '</desc></svg>';
     return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
   }
   function makeDirectSavePhoto(item) {
@@ -3272,7 +3273,8 @@
           lines.forEach(function (ln, i) {
             ctx.fillText(ln, cx, 2215 + (i - (lines.length - 1) / 2) * 98);
           });
-          resolve(canvas.toDataURL("image/png"));
+          resolve(pngWithSourcesText(canvas.toDataURL("image/png"),
+            teaSourcesPlainText(item)));
         } catch (e) {
           resolve(svgDirectSavePhoto(item));
         }
@@ -5168,6 +5170,91 @@
     return s;
   }
 
+  /* 저장·공유 경로용 출처 평문 (2027-01-02 CHOI 확정: 저장할 때 본문
+     각주와 출처 목록이 다 같이 저장됩니다). 화면 상세와 같은
+     TEA_SOURCES·SRC_L10N·anchors를 그대로 써서 번호가 어긋나지 않게 합니다. */
+  function teaCiteText(item, sectionKey, paraIdx, paraCount) {
+    var rec = (typeof TEA_SOURCES !== "undefined") && TEA_SOURCES[item.id];
+    if (!rec || !sectionKey) return "";
+    var out = "";
+    rec.sources.forEach(function (src, i) {
+      (src.anchors || []).forEach(function (a) {
+        if (a.section !== sectionKey) return;
+        if (Math.min(a.para, paraCount - 1) !== paraIdx) return;
+        out += "[" + (i + 1) + "]";
+      });
+    });
+    return out;
+  }
+  function teaSourcesPlainText(item) {
+    if (!item || item.kind === "group") return "";
+    var L10 = (typeof SRC_L10N !== "undefined" && (SRC_L10N[lang] || SRC_L10N.en)) || ["Sources"];
+    var rec = (typeof TEA_SOURCES !== "undefined") && TEA_SOURCES[item.id];
+    if (!rec) return L10[0] + ": " + L10[7] + " · " + L10[8];
+    var conf = rec.confidence === "high" ? L10[3] : rec.confidence === "low" ? L10[5] : L10[4];
+    var lines = [L10[0] + " (" + L10[1] + ": " + rec.checked + " · " + L10[2] + " " + conf + ")"];
+    rec.sources.forEach(function (src, i) {
+      lines.push("[" + (i + 1) + "] " + src.title + " — " + src.publisher);
+      lines.push(src.url);
+    });
+    var unc = rec.uncertainty && (rec.uncertainty[lang] || rec.uncertainty.en);
+    if (unc) lines.push(L10[6] + ": " + unc);
+    return lines.join("\n");
+  }
+  /* PNG iTXt 메타데이터에 출처 목록을 넣어 그림 파일 자체에도 남깁니다.
+     화면에 보이는 그림은 바꾸지 않습니다(관리자 그림 다운로드·직접 저장). */
+  function pngWithSourcesText(dataUrl, text) {
+    try {
+      if (!text || String(dataUrl).indexOf("data:image/png;base64,") !== 0) return dataUrl;
+      var bin = atob(String(dataUrl).slice(22));
+      var bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      var keyword = "Description";
+      var utf8 = new TextEncoder().encode(text);
+      var data = new Uint8Array(keyword.length + 1 + 1 + 1 + 1 + 1 + utf8.length);
+      var o = 0;
+      for (var k = 0; k < keyword.length; k++) data[o++] = keyword.charCodeAt(k);
+      data[o++] = 0; /* keyword 끝 */
+      data[o++] = 0; /* compression flag: 없음 */
+      data[o++] = 0; /* compression method */
+      data[o++] = 0; /* language tag 끝 (빈 값) */
+      data[o++] = 0; /* translated keyword 끝 (빈 값) */
+      data.set(utf8, o);
+      var type = [0x69, 0x54, 0x58, 0x74]; /* iTXt */
+      var crcTable = pngWithSourcesText._crc;
+      if (!crcTable) {
+        crcTable = [];
+        for (var n = 0; n < 256; n++) {
+          var c = n;
+          for (var m = 0; m < 8; m++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+          crcTable[n] = c >>> 0;
+        }
+        pngWithSourcesText._crc = crcTable;
+      }
+      var crc = 0xFFFFFFFF;
+      var feed = function (b) { crc = crcTable[(crc ^ b) & 0xFF] ^ (crc >>> 8); };
+      type.forEach(feed);
+      data.forEach(feed);
+      crc = (crc ^ 0xFFFFFFFF) >>> 0;
+      var chunk = new Uint8Array(12 + data.length);
+      var dv = new DataView(chunk.buffer);
+      dv.setUint32(0, data.length);
+      chunk.set(type, 4);
+      chunk.set(data, 8);
+      dv.setUint32(8 + data.length, crc);
+      /* IHDR 다음(서명 8 + IHDR 청크 25 = 33)에 끼웁니다 */
+      var out = new Uint8Array(bytes.length + chunk.length);
+      out.set(bytes.subarray(0, 33), 0);
+      out.set(chunk, 33);
+      out.set(bytes.subarray(33), 33 + chunk.length);
+      var s2 = "";
+      for (var j = 0; j < out.length; j += 32768) {
+        s2 += String.fromCharCode.apply(null, out.subarray(j, j + 32768));
+      }
+      return "data:image/png;base64," + btoa(s2);
+    } catch (e) { return dataUrl; }
+  }
+
   var cardSaveBusy = false;
   function saveTeaCardImage(item, readingReady, mode) {
     if (!item || cardSaveBusy) return;
@@ -5239,9 +5326,12 @@
       var sections = teaDetailSections(item).map(function (d) {
         ctx.font = "400 34px " + fontStack;
         var lines = [];
-        String(d[1] || "").split("\n\n").forEach(function (par, i) {
+        var paras = String(d[1] || "").split("\n\n");
+        paras.forEach(function (par, i) {
           if (i) lines.push("");
-          lines = lines.concat(canvasWrap(ctx, par, CW, 200));
+          /* 화면 상세와 같은 문단 끝에 같은 각주 번호를 붙입니다 */
+          var cite = teaCiteText(item, d[3], i, paras.length);
+          lines = lines.concat(canvasWrap(ctx, cite ? par + " " + cite : par, CW, 200));
         });
         return { title: d[0], lines: lines };
       });
@@ -5292,6 +5382,23 @@
       }
       if (rel.length) {
         H += 58 + Math.ceil(rel.length / 2) * 170 - 20 + 44;
+      }
+      /* 출처 목록 — 세로로 긴 카드라 별도 이미지가 아니라 카드 맨 아래
+         (연관 차종 다음, 브랜드 앞)에 같은 번호로 함께 저장합니다.
+         주소까지 적어 인쇄·전달 뒤에도 출처를 찾을 수 있게 합니다. */
+      var srcPlain = teaSourcesPlainText(item);
+      var srcLines = [];
+      if (srcPlain) {
+        srcPlain.split("\n").forEach(function (ln, li) {
+          var isUrl = /^https?:\/\//.test(ln);
+          var size = li === 0 ? 32 : isUrl ? 24 : 28;
+          ctx.font = (li === 0 ? "700 " : "400 ") + size + "px " + fontStack;
+          canvasWrap(ctx, ln, CW, 20).forEach(function (w) {
+            srcLines.push({ text: w, size: size, head: li === 0, url: isUrl,
+              lineH: li === 0 ? 58 : isUrl ? 36 : 44 });
+          });
+        });
+        H += 14 + srcLines.reduce(function (a, l) { return a + l.lineH; }, 0) + 30;
       }
       H += 70 + 64;
       canvas.height = H;
@@ -5663,6 +5770,25 @@
         y += Math.ceil(rel.length / 2) * 170 - 20 + 30;
       }
 
+      /* 출처 목록 그리기 */
+      if (srcLines.length) {
+        ctx.strokeStyle = lineCol;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(PAD, y);
+        ctx.lineTo(W - PAD, y);
+        ctx.stroke();
+        y += 14;
+        srcLines.forEach(function (l) {
+          ctx.fillStyle = l.head ? amber : l.url ? muted : inkSoft;
+          ctx.font = (l.head ? "700 " : "400 ") + l.size + "px " + fontStack;
+          ctx.textAlign = l.url ? "left" : rtl ? "right" : "left";
+          ctx.fillText(l.text, l.url ? PAD : textX, y + l.size + 6);
+          y += l.lineH;
+        });
+        y += 30;
+      }
+
       /* 아래쪽 브랜드 */
       ctx.fillStyle = muted;
       ctx.font = "600 26px " + fontStack;
@@ -5681,7 +5807,8 @@
         finish();
       };
       var shareUrl = "https://teakipedia.wiki/#tea/" + item.id;
-      var shareText = item.name + " — " + (item.oneLine || "");
+      var shareText = item.name + " — " + (item.oneLine || "") +
+        (srcPlain ? "\n\n" + srcPlain : "");
       var doDownload = function (blob) {
         var url = URL.createObjectURL(blob);
         download(url);
@@ -5696,7 +5823,7 @@
               doDownload(blob);
             });
         } else if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(shareUrl).then(function () {
+          navigator.clipboard.writeText(shareText + "\n" + shareUrl).then(function () {
             toast(cardSaveText("copied"));
             finish();
           }).catch(function () { doDownload(blob); });
@@ -5707,6 +5834,34 @@
       if (canvas.toBlob) {
         canvas.toBlob(function (blob) {
           if (!blob) { toast(cardSaveText("failed")); finish(); return; }
+          /* 보이는 출처 목록과 같은 내용을 PNG 메타데이터에도 남깁니다 */
+          if (srcPlain && blob.arrayBuffer) {
+            blob.arrayBuffer().then(function (buf) {
+              var bytes = new Uint8Array(buf), bin = "";
+              for (var bi = 0; bi < bytes.length; bi += 32768) {
+                bin += String.fromCharCode.apply(null, bytes.subarray(bi, bi + 32768));
+              }
+              var withMeta = pngWithSourcesText("data:image/png;base64," + btoa(bin), srcPlain);
+              var metaBlob = blob;
+              try {
+                var mb = atob(withMeta.slice(22)), marr = new Uint8Array(mb.length);
+                for (var mi = 0; mi < mb.length; mi++) marr[mi] = mb.charCodeAt(mi);
+                metaBlob = new Blob([marr], { type: "image/png" });
+              } catch (e) {}
+              deliverCardBlob(metaBlob);
+            }).catch(function () { deliverCardBlob(blob); });
+            return;
+          }
+          deliverCardBlob(blob);
+        }, "image/png");
+      } else {
+        download(pngWithSourcesText(canvas.toDataURL("image/png"), srcPlain));
+      }
+    }).catch(function () {
+      toast(cardSaveText("failed"));
+      finish();
+    });
+    function deliverCardBlob(blob) {
           if (mode !== "share") { doDownload(blob); return; }
           var file = null;
           try { file = new File([blob], fileName, { type: "image/png" }); } catch (e) {}
@@ -5720,14 +5875,7 @@
           } else {
             shareFallback(blob);
           }
-        }, "image/png");
-      } else {
-        download(canvas.toDataURL("image/png"));
-      }
-    }).catch(function () {
-      toast(cardSaveText("failed"));
-      finish();
-    });
+    }
   }
 
   /* 차 상세 섹션 — 화면 카드와 이미지 저장이 같은 순서·내용을 씁니다 */
