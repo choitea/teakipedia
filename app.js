@@ -37,7 +37,7 @@
     ms: "data_ms.js",
     ru: "data_ru.js",
     de: "data_de.js",
-    ja: "data_ja.js?v=4",
+    ja: "data_ja.js?v=5",
     pt: "data_pt.js",
     pl: "data_pl.js",
     nl: "data_nl.js",
@@ -171,7 +171,7 @@
   var LAZY_FILES = {
     culture: { file: "culture.js", global: "TEAFaiCulture" },
     glossary: { file: "glossary.js", global: "TEAFaiGlossary" },
-    reading: { files: ["reading.js?v=2171", "reading-i18n.js?v=2165", "reading-i18n-zh.js?v=2165", "green-reading.js?v=2166"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
+    reading: { files: ["reading.js?v=2172", "reading-i18n.js?v=2165", "reading-i18n-zh.js?v=2165", "green-reading.js?v=2166"], globals: ["TEAFaiReading", "TEAFaiReadingI18n"] },
     deep: { file: "deep.js", global: "TEAFaiDeep" },
     events: { file: "events.js?v=3", global: "TEAFaiEvents" }
   };
