@@ -3558,6 +3558,10 @@
    "type": "herb"
   },
   {
+   "affiliate": {
+    "price": 13500,
+    "url": "https://www.coupang.com/vp/products/188102832?lptag=AF2343239"
+   },
    "bag": "1.75g × 25",
    "brand": "eilles",
    "brewSource": "category",
@@ -3667,6 +3671,10 @@
   },
   
   {
+   "affiliate": {
+    "price": 13500,
+    "url": "https://www.coupang.com/vp/products/188102805?lptag=AF2343239"
+   },
    "bag": "1.5g × 25",
    "brand": "eilles",
    "brewSource": "category",
@@ -3698,6 +3706,134 @@
     "s-milk",
     "c-high",
     "p-dessert"
+   ],
+   "temp": 95,
+   "type": "black"
+  },
+  {
+   "affiliate": {
+    "price": 13500,
+    "url": "https://www.coupang.com/vp/products/6611504626?lptag=AF2343239"
+   },
+   "bag": "1.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "black",
+   "id": "eilles-teatime-decaf",
+   "name": {
+    "en": "Tea Time Decaffeinated",
+    "ko": "디카페인 티타임",
+    "zh-CN": "低因茶时光",
+    "zh-TW": "低因茶時光"
+   },
+   "note": {
+    "en": "A decaffeinated black tea for the evening — the body of black tea without the caffeine.",
+    "ko": "카페인을 뺀 홍차로, 저녁에도 홍차의 바디감을 즐길 수 있습니다.",
+    "zh-CN": "去除咖啡因的红茶，晚上也能享受红茶的醇厚。",
+    "zh-TW": "去除咖啡因的紅茶，晚上也能享受紅茶的醇厚。"
+   },
+   "seconds": 180,
+   "tags": [
+    "a-malt",
+    "k-sweet",
+    "s-hot",
+    "s-milk",
+    "c-none",
+    "t-night"
+   ],
+   "temp": 95,
+   "type": "black"
+  },
+  {
+   "bag": "2.5g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "fruit",
+   "id": "eilles-vita-orange",
+   "name": {
+    "en": "Vita Orange",
+    "ko": "비타오렌지",
+    "zh-CN": "维他橙",
+    "zh-TW": "維他橙"
+   },
+   "note": {
+    "en": "Orange and hibiscus with a warm cinnamon note — bright, sweet-tart and good iced.",
+    "ko": "오렌지와 히비스커스에 계피 향을 더한 과일차로, 새콤달콤해 차갑게 마셔도 좋습니다.",
+    "zh-CN": "橙子与洛神花配肉桂香的果茶，酸甜可口，冷饮也好。",
+    "zh-TW": "橙子與洛神花配肉桂香的果茶，酸甜可口，冷飲也好。"
+   },
+   "seconds": 300,
+   "tags": [
+    "a-fruit",
+    "k-sweet",
+    "s-hot",
+    "s-iced",
+    "c-none",
+    "m-refresh"
+   ],
+   "temp": 100,
+   "type": "fruit"
+  },
+  {
+   "bag": "1.7g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": false,
+   "guideGroup": "herb",
+   "id": "eilles-herbal-garden",
+   "name": {
+    "en": "Herbal Garden",
+    "ko": "허벌가든",
+    "zh-CN": "草本花园",
+    "zh-TW": "草本花園"
+   },
+   "note": {
+    "en": "Lemongrass, mint and rooibos in a soft herbal blend — caffeine-free and easy all day.",
+    "ko": "레몬그라스와 민트, 루이보스를 섞은 부드러운 허브 블렌드로 카페인이 없어 하루 종일 편합니다.",
+    "zh-CN": "柠檬草、薄荷与路易波士的柔和草本拼配，无咖啡因。",
+    "zh-TW": "檸檬草、薄荷與路易波士的柔和草本拼配，無咖啡因。"
+   },
+   "seconds": 240,
+   "tags": [
+    "a-herb",
+    "k-crisp",
+    "s-hot",
+    "s-iced",
+    "c-none",
+    "m-calm"
+   ],
+   "temp": 100,
+   "type": "herb"
+  },
+  {
+   "bag": "1.7g × 25",
+   "brand": "eilles",
+   "brewSource": "category",
+   "caffeine": true,
+   "guideGroup": "black",
+   "id": "eilles-english-select-ceylon",
+   "name": {
+    "en": "English Select Ceylon",
+    "ko": "잉글리쉬 셀렉트 실론",
+    "zh-CN": "英式精选锡兰",
+    "zh-TW": "英式精選錫蘭"
+   },
+   "note": {
+    "en": "A bright Ceylon black tea in the English style — crisp, brisk and good with milk.",
+    "ko": "영국식 실론 홍차로, 산뜻하고 또렷해 우유를 넣어도 좋습니다.",
+    "zh-CN": "英式锡兰红茶，清爽明快，加奶也好。",
+    "zh-TW": "英式錫蘭紅茶，清爽明快，加奶也好。"
+   },
+   "seconds": 180,
+   "tags": [
+    "a-floral",
+    "k-crisp",
+    "s-hot",
+    "s-milk",
+    "c-high",
+    "b-full"
    ],
    "temp": 95,
    "type": "black"
