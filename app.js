@@ -6013,8 +6013,9 @@
      스크롤이 무거워지고 기기가 뜨거워집니다 (2026-12-19 전수 점검). */
 
   /* 출처 절충안 (2027-01-02 CHOI 확정): '출처와 검증' 상자를 없애고
-     본문 문단 끝에 작은 출처 번호를 붙이며, 상세 맨 아래에 작은 출처
-     목록만 둡니다. 확인일·신뢰도는 목록 제목 옆에 작게 표시합니다.
+     본문 문단 끝에 작은 출처 번호를 붙이며, 연관 차종 바로 아래에 작은
+     출처 목록만 둡니다 (2027-01-02 CHOI 최종 위치 지시). 목록 제목·폰트·
+     색감·카드 질감은 관능 평가표(.detail 제목 + 레이더 카드)를 따릅니다. 확인일·신뢰도는 목록 제목 옆에 작게 표시합니다.
      파일럿 10종만 실제 출처를 표시하고, 나머지는 번호 없이 검증 진행
      중으로 표시합니다. 출처 제목·발행처 원문은 translate="no"로 번역에서
      제외합니다. 번호는 32개 언어 모두 같은 섹션/문단 구조를 전제로 문단
@@ -6039,8 +6040,8 @@
     var rec = TEA_SOURCES[item.id];
     var confWord = function (c) { return c === "high" ? L10[3] : c === "low" ? L10[5] : L10[4]; };
     if (!rec) {
-      return '<div class="tea-sources"><p class="tea-src-head"><span>' + esc(L10[0]) + "</span> " +
-        '<span class="tea-src-meta">' + esc(L10[7]) + " · " + esc(L10[8]) + "</span></p></div>";
+      return '<div class="detail tea-sources"><h4 class="tea-src-head"><span>' + esc(L10[0]) + "</span> " +
+        '<span class="tea-src-meta">' + esc(L10[7]) + " · " + esc(L10[8]) + "</span></h4></div>";
     }
     var unc = rec.uncertainty[lang] || rec.uncertainty.en;
     var items = rec.sources.map(function (src, i) {
@@ -6060,9 +6061,9 @@
         '<a href="' + esc(src.url) + '" target="_blank" rel="noopener noreferrer" translate="no">' + esc(src.title) + "</a> " +
         '<span class="tea-src-pub" translate="no">' + esc(src.publisher) + "</span></li>";
     }).join("");
-    return '<div class="tea-sources"><p class="tea-src-head"><span>' + esc(L10[0]) + "</span> " +
+    return '<div class="detail tea-sources"><h4 class="tea-src-head"><span>' + esc(L10[0]) + "</span> " +
       '<span class="tea-src-meta">' + esc(L10[1]) + ": " + esc(rec.checked) + " · " +
-      esc(L10[2]) + " " + esc(confWord(rec.confidence)) + "</span></p>" +
+      esc(L10[2]) + " " + esc(confWord(rec.confidence)) + "</span></h4>" +
       '<ol class="tea-src-list">' + items + "</ol>" +
       '<p class="tea-src-unc"><b>' + esc(L10[6]) + "</b> " + esc(unc) + "</p></div>";
   }
@@ -6150,6 +6151,7 @@
       detailHtml +
       (isGroup ? "" : '<div data-sensory-slot="' + item.id + '"></div>') +
       (isGroup ? "" : '<div data-related-slot="' + item.id + '"></div>') +
+      (isGroup ? "" : teaSourcesHtml(item, citeCounts)) +
       (isGroup ? "" : myRecordHtml(item)) +
       (isGroup ? "" : teaShopBlockHtml(item.id) + buyBlockHtml(item)) +
       (isGroup || !hasDirectStore(item)
@@ -6160,7 +6162,6 @@
           esc(t("store.forTea")) +
           "</button>") +
       detailActions +
-      (isGroup ? "" : teaSourcesHtml(item, citeCounts)) +
       '<p class="card-save-hint">' +
       esc(cardSaveText("hint")) +
       "</p>" 
