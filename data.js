@@ -54937,12 +54937,12 @@ window.TEAFaiData = (function () {
     "code": "tw"
   },
   "oolong-beauty": {
-    "ko": "대만",
-    "en": "Taiwan",
-    "zh-CN": "台湾",
-    "zh-TW": "台灣",
-    "yue": "台灣",
-    "ja": "台湾",
+    "ko": "대만 신주",
+    "en": "Hsinchu, Taiwan",
+    "zh-CN": "台湾新竹",
+    "zh-TW": "台灣新竹",
+    "yue": "台灣新竹",
+    "ja": "台湾・新竹",
     "code": "tw"
   },
   "blend-peach-oolong": {
@@ -55171,12 +55171,12 @@ window.TEAFaiData = (function () {
     "code": "kr"
   },
   "black-ruby18": {
-    "ko": "대만 일월담",
-    "en": "Sun Moon Lake, Taiwan",
-    "zh-CN": "台湾日月潭",
-    "zh-TW": "台灣日月潭",
-    "yue": "台灣日月潭",
-    "ja": "台湾・日月潭",
+    "ko": "대만 난터우",
+    "en": "Nantou, Taiwan",
+    "zh-CN": "台湾南投",
+    "zh-TW": "台灣南投",
+    "yue": "台灣南投",
+    "ja": "台湾・南投",
     "code": "tw"
   },
   "dark-sheng": {
@@ -55702,12 +55702,12 @@ window.TEAFaiData = (function () {
     "code": "tw"
   },
   "black-ziya": {
-    "ko": "대만 일월담",
-    "en": "Sun Moon Lake, Taiwan",
-    "zh-CN": "台湾日月潭",
-    "zh-TW": "台灣日月潭",
-    "yue": "台灣日月潭",
-    "ja": "台湾・日月潭",
+    "ko": "대만 난터우",
+    "en": "Nantou, Taiwan",
+    "zh-CN": "台湾南投",
+    "zh-TW": "台灣南投",
+    "yue": "台灣南投",
+    "ja": "台湾・南投",
     "code": "tw"
   },
   "oolong-dancong-huangzhi": {
@@ -55846,12 +55846,12 @@ window.TEAFaiData = (function () {
     "code": "tw"
   },
   "oolong-honey": {
-    "ko": "대만",
-    "en": "Taiwan",
-    "zh-CN": "台湾",
-    "zh-TW": "臺灣",
-    "yue": "台灣",
-    "ja": "台湾",
+    "ko": "대만 신주",
+    "en": "Hsinchu, Taiwan",
+    "zh-CN": "台湾新竹",
+    "zh-TW": "台灣新竹",
+    "yue": "台灣新竹",
+    "ja": "台湾・新竹",
     "code": "tw"
   },
   "oolong-red": {
