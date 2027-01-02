@@ -3990,6 +3990,13 @@
      펼친 카드에서만 계산해 목록 렌더링을 무겁게 하지 않습니다.
      ============================================================ */
   var REL_PINNED = {
+    /* 아쌈 말차 — 일본 말차, 같은 아쌈 산지 홍차·CTC, 말차 원료 텐차 */
+    "green-assam-matcha": [
+      { id: "green-matcha", reason: "rel.family" },
+      { id: "black-assam", reason: "rel.origin" },
+      { id: "black-assam-ctc", reason: "rel.origin" },
+      { id: "green-tencha", reason: "rel.family" }
+    ],
     /* 곤륜설국 — 이름이 겹치는 국화, 노란 꽃차 금잔화·메리골드·수레국화 */
     "herb-kunlun-snow-chrysanthemum": [
       { id: "herb-chrysanthemum", reason: "rel.family" },

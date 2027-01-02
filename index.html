@@ -1252,19 +1252,19 @@
           /* 매화·연꽃과 칡·이반차이 보강 파일, 앱 파일은 기본 데이터가
              있어야 실행할 수 있습니다. 실행은 지금 순서대로 하되, 받는
              일만 먼저 시작해 직렬 대기를 없앱니다. */
-          preload("overlay-teas.js?v=2");
-          preload("app.js?v=1381");
+          preload("overlay-teas.js?v=3");
+          preload("app.js?v=1382");
           Promise.all([
             load("i18n.js?v=1278"),
             load("data.js?v=1979")
           ])
             .then(function (ok) {
               if (ok.indexOf(false) >= 0) { showOffline(); return false; }
-              return load("overlay-teas.js?v=2");
+              return load("overlay-teas.js?v=3");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return false; }
-              return load("app.js?v=1381");
+              return load("app.js?v=1382");
             })
             .then(function (ok) {
               if (ok === false) { showOffline(); return; }
@@ -1280,7 +1280,7 @@
                 document.head.appendChild(font);
                 Promise.all([
                   load("supabase-adapter.js?v=1187"),
-                  load("sensory.js?v=12"),
+                  load("sensory.js?v=13"),
                   load("features.js?v=1070"),
                   load("quotes.js?v=3")
                 ]).then(function () {
